@@ -31,9 +31,13 @@ Areecheewakul S, Adamcakova-Dodd A, Haque E, Jing X, Meyerholz DK, O'Shaughnessy
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_copper"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life (T1/2) at the exposure site | t1/2z | 6.5 | days |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_copperii_oxide/CopperiiOxide_Areecheewakul2022_reference/CopperiiOxide_Areecheewakul2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -132,6 +136,7 @@ None of the extracted parameters is copperii oxide's own; they describe Copper.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -145,5 +150,5 @@ None of the extracted parameters is copperii oxide's own; they describe Copper.
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcopperii_oxide%5D%20CopperiiOxide_Areecheewakul2022_reference&body=Drug%3A%20copperii_oxide%0ARecord%3A%20CopperiiOxide_Areecheewakul2022_reference%0APaper%3A%20Areecheewakul_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_copperii_oxide/CopperiiOxide_Areecheewakul2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcopperii_oxide%5D%20CopperiiOxide_Areecheewakul2022_reference&amp;body=Drug%3A%20copperii_oxide%0ARecord%3A%20CopperiiOxide_Areecheewakul2022_reference%0APaper%3A%20Areecheewakul_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_copperii_oxide%2FCopperiiOxide_Areecheewakul2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-19 05:00 UTC</sub>

@@ -39,7 +39,7 @@ Ali I, Slizgi JR, Kaullen JD, Ivanovic M, Niemi M, Stewart PW et al. Transporter
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.222). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,7 +53,7 @@ Ali I, Slizgi JR, Kaullen JD, Ivanovic M, Niemi M, Stewart PW et al. Transporter
 
 Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — technetium 99mtc mebrofenin: AUCt 277 kcounts*min/sec, CLb 0.035 L/h.
 
-Independently confirmed by `gpt-oss-120b`.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has technetium_99mtc_mebrofenin, the second reading technetium-99m mebrofenin; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -86,14 +86,26 @@ Independently confirmed by `gpt-oss-120b`.
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | confirmed | 1.0 (6/6 fields) | none |
+| `gpt-oss-120b` | not confirmed | 0.222 (2/9 fields) | 7 |
 
-_All readers agree on the compared fields of this record._
+<details><summary>7 field discrepancies</summary>
+
+| second reader | field | first reading | second reading | agreement |
+|---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[auc0-180,liver]` |  | 277 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[auc0-180,liver]` | 277 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[biliary clearance]` |  | 0.035 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[biliary clearance]` | 0.035 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[p]` |  | 0.006 | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | technetium_99mtc_mebrofenin | technetium-99m mebrofenin | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | technetium_99mtc_mebrofenin | technetium-99m mebrofenin | mismatch |
+
+</details>
 
 <details class="legend">
 <summary>Cross-check definitions</summary>

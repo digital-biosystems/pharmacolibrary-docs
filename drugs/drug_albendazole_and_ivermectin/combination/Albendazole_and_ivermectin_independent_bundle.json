@@ -1,0 +1,86 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Albendazole_and_ivermectin_independent",
+ "combination": "drug_albendazole_and_ivermectin",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 2,
+   "dose_mg": 12.0,
+   "dose_note": "WHO ATC DDD 12 mg oral (P02CF01)",
+   "dose_source": "component_ddd",
+   "drug_dir": "drug_ivermectin",
+   "drugbank_id": "DB00602",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Ivermectin_Duthaler2019_reference",
+   "molar_mass_kg_per_mol": 1.7361849999999999,
+   "name": "ivermectin",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_ivermectin/Ivermectin_Duthaler2019_reference",
+   "paramsurl": "drugs/drug_albendazole_and_ivermectin/combination/Ivermectin_Duthaler2019_reference_params.json",
+   "population": "healthy volunteers",
+   "record_key": "Duthaler_2019::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": "Ivermectin_Alshehri2023_reference",
+   "selection_reason": "ranked first: needs_review, healthy volunteers, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 147600.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  }
+ ],
+ "generic_name": "albendazole and ivermectin",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "CYP3A4",
+    "drug_a": "albendazole",
+    "drug_b": "ivermectin",
+    "kind": "shared_substrate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "ABCB1",
+    "drug_a": "albendazole",
+    "drug_b": "ivermectin",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "inducer",
+     "inhibitor",
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 604800.0,
+ "warnings": [
+  "population differs: healthy volunteers vs review reference",
+  "doses not from the product label: albendazole component_ddd, ivermectin component_ddd",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): ABCB1, CYP3A4",
+  "needs review: albendazole, ivermectin"
+ ],
+ "weight_kg": 70.0
+}

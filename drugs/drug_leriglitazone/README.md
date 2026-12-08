@@ -30,7 +30,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 17:43 | 0:13 | 0/0/0 | 0/0/0 | 0/0/0 | 36,752/1,055 | einfracz / qwen3.8-27b | 1 | 0/2 | 1/0 | 0 |
+| 2026-12-07 06:33 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 1,754/86 | einfracz / qwen3.8-27b | 1 | 0/2 | 1/0 | 0 |
 
 ## Coverage
 
@@ -41,13 +41,14 @@ _not available_
 
 ## Full-text requests
 
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Lindauer_2024_PAGE_3.pdf` | Andreas Lindauer et al., Population Pharmacokinetic Modeling of…, PAGE (2024) | popPK | 10 |  |  | The paper describes a population PK model for leriglitazone with quantitative covariate effects (e.g., food effect on ka, CL, bioavailability), but typical parameter values (CL, V, Q) are not explicitly listed in the text provided. |
 | `Albassam_2015.pdf` | Albassam AA et al., Inhibitory effect of six herbal extract…, Xenobiotica; the fate of fo… (2015) | pd | 4 | [10.3109/00498254.2014.989935](https://doi.org/10.3109/00498254.2014.989935) | [25430798](https://www.ncbi.nlm.nih.gov/pubmed/25430798) | metadata signals extractable PD data (IC50) |
 
-<sub>queue written 2026-10-07 17:43 UTC</sub>
+<sub>queue written 2026-12-07 06:33 UTC</sub>
 
 ## Screened and excluded
 
@@ -62,6 +63,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Cavestro_2026 | not_relevant | 0 | 0 | The paper evaluates the therapeutic efficacy of leriglitazone in a mouse model of COPAN, but does not report pharmacogenomic effects on PK or PD parameters. |
 | popPK | Chinnalalaiah_2017 | irrelevant | 0 | 0 | The study reports an analytical method for pioglitazone and its metabolite, not for leriglitazone. |
 | popPK | Li_2012 | irrelevant | 0 | 0 | The study analyzes metoprolol in beagle dogs, not leriglitazone. |
+| popPK | Lindauer_2024_PAGE_3 | relevant | 10 | 2 | The paper describes a population PK model for leriglitazone with quantitative covariate effects (e.g., food effect on ka, CL, bioavailability), but typical parameter values (CL, V, Q) are not explicitly listed in the text provided. |
 | popPK | Patel_2011 | irrelevant | 0 | 0 | The study focuses on saxagliptin, metformin, glyburide, and pioglitazone, but does not involve leriglitazone. |
 | PD | Patel_2011 | not_relevant | 0 | 0 | The paper focuses on pharmacokinetic interactions of saxagliptin with other drugs and does not report any pharmacodynamic or exposure-response data for leriglitazone. |
 | popPK | Rodríguez-Pascau_2021 | irrelevant | 0 | 0 | The paper focuses on the neuroprotective and anti-inflammatory mechanisms of leriglitazone in disease models and does not report any pharmacokinetic parameters (CL, V, ka, etc.). |
@@ -72,5 +74,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bleriglitazone%5D&body=Drug%3A%20leriglitazone%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_leriglitazone/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bleriglitazone%5D&amp;body=Drug%3A%20leriglitazone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_leriglitazone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

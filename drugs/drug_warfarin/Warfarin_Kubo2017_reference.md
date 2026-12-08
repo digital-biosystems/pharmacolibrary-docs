@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B01A&quot;,&quot;href&quot;:&quot;atc/B01A.md&quot;},{&quot;label&quot;:&quot;warfarin&quot;,&quot;href&quot;:&quot;drugs/drug_warfarin/&quot;},{&quot;label&quot;:&quot;Kubo_2017 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Warfarin_Gomeni2026_reference&quot;,&quot;label&quot;:&quot;Gomeni_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_warfarin/Warfarin_Gomeni2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Ooi2017_reference&quot;,&quot;label&quot;:&quot;Ooi_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_warfarin/Warfarin_Ooi2017_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Sridharan2021_reference&quot;,&quot;label&quot;:&quot;Sridharan_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_warfarin/Warfarin_Sridharan2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Zhu2017_reference&quot;,&quot;label&quot;:&quot;Zhu_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_warfarin/Warfarin_Zhu2017_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Aoyama_2022_PT_INR&quot;,&quot;label&quot;:&quot;Aoyama_2022 \u00b7 PT-INR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_warfarin/pd_Aoyama_2022_PT_INR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ferrari_2017_INR&quot;,&quot;label&quot;:&quot;Ferrari_2017 \u00b7 INR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_warfarin/pd_Ferrari_2017_INR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hirai_2024_PT_INR&quot;,&quot;label&quot;:&quot;Hirai_2024 \u00b7 PT-INR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_warfarin/pd_Hirai_2024_PT_INR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Sasaki_2009_INR&quot;,&quot;label&quot;:&quot;Sasaki_2009 \u00b7 INR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_warfarin/pd_Sasaki_2009_INR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Warfarin_Krause2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Krause_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_warfarin/Warfarin_Krause2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Gomeni2026_reference&quot;,&quot;label&quot;:&quot;Gomeni_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_warfarin/Warfarin_Gomeni2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Ooi2017_reference&quot;,&quot;label&quot;:&quot;Ooi_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_warfarin/Warfarin_Ooi2017_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Sridharan2021_reference&quot;,&quot;label&quot;:&quot;Sridharan_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_warfarin/Warfarin_Sridharan2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Wanika2025_reference&quot;,&quot;label&quot;:&quot;Wanika_2025_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_warfarin/Warfarin_Wanika2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Xue2016_reference&quot;,&quot;label&quot;:&quot;Xue_2016_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_warfarin/Warfarin_Xue2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Zhu2017_reference&quot;,&quot;label&quot;:&quot;Zhu_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_warfarin/Warfarin_Zhu2017_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Aoyama_2022_PT_INR&quot;,&quot;label&quot;:&quot;Aoyama_2022 \u00b7 PT-INR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_warfarin/pd_Aoyama_2022_PT_INR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ferrari_2017_INR&quot;,&quot;label&quot;:&quot;Ferrari_2017 \u00b7 INR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_warfarin/pd_Ferrari_2017_INR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hirai_2024_PT_INR&quot;,&quot;label&quot;:&quot;Hirai_2024 \u00b7 PT-INR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_warfarin/pd_Hirai_2024_PT_INR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Sasaki_2009_INR&quot;,&quot;label&quot;:&quot;Sasaki_2009 \u00b7 INR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_warfarin/pd_Sasaki_2009_INR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -23,25 +23,20 @@ Kubo K, Ohara M, Tachikawa M, Cavallari LH, Lee MTM, Wen MS et al. Population di
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted, plus 7 covariate effects.  
+**Parameters:** 4 extracted, plus 2 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_s_warfarin v_s_warfarin theta_cl_age_s_warfarin theta_cl_weight_s_warfarin theta_cl_sex_s_warfarin theta_cl_cyp2c9_s_warfarin theta_cl_cyp2c9_s_warfarin_2 theta_cl_cyp2c9_s_warfarin_3 theta_cl_race_s_warfarin kabs_s_warfarin tlag_s_warfarin"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_s_warfarin v_s_warfarin theta_cl_cyp2c9_s_warfarin theta_cl_cyp2c9_s_warfarin_2 kabs_s_warfarin tlag_s_warfarin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| PK estimates: Cp(S) CL(S) (ml h -1 ) c | CL | 286 | ml h -1 |
-| Vd (l) | V | 18.0 | l |
-| theta_cl_age | theta_cl_age | -0.00478 |  |
-| theta_cl_weight | theta_cl_weight | 0.568 |  |
-| theta_cl_sex | theta_cl_sex | 0.897 |  |
+| PK estimates: Cp(S) CL(S) (ml h -1 ) c | CL | 285 | ml h -1 |
+| Vd (l) | V | 17.9 | l |
 | theta_cl_cyp2c9 | theta_cl_cyp2c9 | 0.707 |  |
-| theta_cl_cyp2c9 | theta_cl_cyp2c9 | 0.517 |  |
-| theta_cl_cyp2c9 | theta_cl_cyp2c9 | 0.665 |  |
-| theta_cl_race | theta_cl_race | 0.615 |  |
+| theta_cl_cyp2c9 | theta_cl_cyp2c9 | 0.661 |  |
 | ka (1/h) | kabs | 0.214 | 1/h |
 | Lag (h) | tlag | 1.29 | h |
 
@@ -61,7 +56,7 @@ Kubo K, Ohara M, Tachikawa M, Cavallari LH, Lee MTM, Wen MS et al. Population di
 
 **The clearance plausibility check could not be computed.**
 
-The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. None of the extracted parameters is warfarin's own; they describe S-warfarin. Extracted — S-warfarin: CL 286 ml h -1, V 18 l, kabs 0.214 1/h, tlag 1.29 h.
+The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. None of the extracted parameters is warfarin's own; they describe S-warfarin. Extracted — S-warfarin: CL 285 ml h -1, V 17.9 l, kabs 0.214 1/h, tlag 1.29 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has S-warfarin, the second reading warfarin; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -71,15 +66,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| PK estimates: Cp(S) CL(S) (ml h -1 ) c | `Q22` · CL | 286 | ml h -1 | 7.944e-08 | m3/s | ml/h | llm_confirmed (0.6) | tab_1:row2:col1, tab_1:row2:col3 |
-| Vd (l) | `Q61` · V | 18.0 | l | 0.018 | m3 | l | exact (1) | tab_1:row3:col1, tab_1:row3:col3 |
-| theta_cl_age | `Q900` · theta_cl_age | -0.00478 |  |  |  |  |  | tab_1:row4:col1, tab_1:row4:col3 |
-| theta_cl_weight | `Q900` · theta_cl_weight | 0.568 |  |  |  |  |  | tab_1:row5:col1, tab_1:row5:col3 |
-| theta_cl_sex | `Q900` · theta_cl_sex | 0.897 |  |  |  |  |  | tab_1:row6:col1, tab_1:row6:col3 |
+| PK estimates: Cp(S) CL(S) (ml h -1 ) c | `Q22` · CL | 285 | ml h -1 | 7.917e-08 | m3/s | ml/h | llm_confirmed (0.6) | tab_1:row2:col1, tab_1:row2:col3 |
+| Vd (l) | `Q61` · V | 17.9 | l | 0.0179 | m3 | l | exact (1) | tab_1:row3:col1, tab_1:row3:col3 |
 | theta_cl_cyp2c9 | `Q900` · theta_cl_cyp2c9 | 0.707 |  |  |  |  |  | tab_1:row7:col1, tab_1:row7:col3 |
-| theta_cl_cyp2c9 | `Q900` · theta_cl_cyp2c9 | 0.517 |  |  |  |  |  | tab_1:row8:col1, tab_1:row8:col3 |
-| theta_cl_cyp2c9 | `Q900` · theta_cl_cyp2c9 | 0.665 |  |  |  |  |  | tab_1:row9:col1, tab_1:row9:col3 |
-| theta_cl_race | `Q900` · theta_cl_race | 0.615 |  |  |  |  |  | tab_1:row10:col1, tab_1:row10:col3 |
+| theta_cl_cyp2c9 | `Q900` · theta_cl_cyp2c9 | 0.661 |  |  |  |  |  | tab_1:row9:col1, tab_1:row9:col3 |
 | ka (1/h) | `Q49` · kabs | 0.214 | 1/h | 5.944e-05 | 1/s | 1/h | review_gapfill (0.7) | Gomeni_2026:review |
 | Lag (h) | `Q83` · tlag | 1.29 | h | 4644 | s | h | review_gapfill (0.7) | Gomeni_2026:review |
 
@@ -94,6 +84,11 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - table section iiv: 'ω CL(S) (%)' routed out of structural estimates ('Inter-individual error')
 - table section iiv: 'ω Vd (%)' routed out of structural estimates ('Inter-individual error')
 - table section iiv: 'Residual error σ (μg ml -1 )' routed out of structural estimates ('Inter-individual error')
+- dropped unlinked row (NIL): 'Effect of age on CL(S)' — extend the ontology if this is a real PK parameter (source ['tab_1:row4:col1', 'tab_1:row4:col3'])
+- dropped unlinked row (NIL): 'Effect of weight on CL(S)' — extend the ontology if this is a real PK parameter (source ['tab_1:row5:col1', 'tab_1:row5:col3'])
+- dropped unlinked row (NIL): 'Effect of sex on CL(S)' — extend the ontology if this is a real PK parameter (source ['tab_1:row6:col1', 'tab_1:row6:col3'])
+- dropped unlinked row (NIL): 'Effect of CYP2C9*3 on CL(S)' — extend the ontology if this is a real PK parameter (source ['tab_1:row8:col1', 'tab_1:row8:col3'])
+- dropped unlinked row (NIL): 'Effect of race on CL(S)' — extend the ontology if this is a real PK parameter (source ['tab_1:row10:col1', 'tab_1:row10:col3'])
 - NIL: refused to back-fill base 'CL' from footnote/prose loose number None (source ['tab_1:footnote']); the table cell was unparseable — needs review
 - NIL: refused to back-fill base 'NIL' from footnote/prose loose number 65.7 (source ['tab_1:footnote']); the table cell was unparseable — needs review
 - NIL: refused to back-fill base 'NIL' from footnote/prose loose number 73.0 (source ['tab_1:footnote']); the table cell was unparseable — needs review
@@ -147,10 +142,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Gomeni_2026:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['tab_1:row3:col1', 'tab_1:row3:col3'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Gomeni_2026:review'] |
-| C6_cl_magnitude | fail | &lt;= 90.0 L/h | 286 | ['tab_1:row2:col1', 'tab_1:row2:col3'] |
+| C6_cl_magnitude | fail | &lt;= 90.0 L/h | 285 | ['tab_1:row2:col1', 'tab_1:row2:col3'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.286 L/h | ['tab_1:row2:col1', 'tab_1:row2:col3'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 18 L | ['tab_1:row3:col1', 'tab_1:row3:col3'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.285 L/h | ['tab_1:row2:col1', 'tab_1:row2:col3'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 17.9 L | ['tab_1:row3:col1', 'tab_1:row3:col3'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -172,6 +167,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

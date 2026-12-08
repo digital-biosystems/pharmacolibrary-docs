@@ -1,14 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01F&quot;,&quot;href&quot;:&quot;atc/L01F.md&quot;},{&quot;label&quot;:&quot;panitumumab&quot;,&quot;href&quot;:&quot;drugs/drug_panitumumab/&quot;},{&quot;label&quot;:&quot;Ma_2009 \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Panitumumab_Lobet2026_reference&quot;,&quot;label&quot;:&quot;Lobet_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_panitumumab/Panitumumab_Lobet2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # panitumumab — `Panitumumab_Ma2009_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> C8 unreachable/orphan compartment or unlinked metabolite.
+> C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints part of the model).
 
-<div class="pk-model-meta" hidden drug="panitumumab" model-id="Panitumumab_Ma2009_reference" status="rejected" stale="false" population="patients with advanced solid tumors" measured-compound="panitumumab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="panitumumab" model-id="Panitumumab_Ma2009_reference" status="needs_review" stale="false" population="patients with advanced solid tumors" measured-compound="panitumumab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Ma P, Yang BB, Wang YM, Peterson M, Narayanan A, Sutjandra L et al. Population pharmacokinetic analysis of panitumumab in patients with advanced solid tumors. Journal of clinical pharmacology 49(10):1142–1156 (2009).
@@ -26,7 +27,7 @@ Ma P, Yang BB, Wang YM, Peterson M, Narayanan A, Sutjandra L et al. Population p
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_panitumumab v1_panitumumab v2_panitumumab km_panitumumab"></div>
 
@@ -41,7 +42,7 @@ Ma P, Yang BB, Wang YM, Peterson M, Narayanan A, Sutjandra L et al. Population p
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.308). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.308). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,7 +52,7 @@ Ma P, Yang BB, Wang YM, Peterson M, Narayanan A, Sutjandra L et al. Population p
 
 ### Reviewer guidance
 
-**C8 unreachable/orphan compartment or unlinked metabolite.**
+**C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints part of the model).**
 
 Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — panitumumab: CL 0.273 L/d, V1 3.95 L, V2 2.59 L, Km 0.426 mcg/mL.
 
@@ -144,9 +145,20 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

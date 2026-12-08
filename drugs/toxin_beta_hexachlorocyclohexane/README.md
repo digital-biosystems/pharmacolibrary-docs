@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;beta-Hexachlorocyclohexane&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;BetaHexachlorocyclohexane_Chata2019_reference&quot;,&quot;label&quot;:&quot;Chata_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_beta_hexachlorocyclohexane/BetaHexachlorocyclohexane_Chata2019_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;BetaHexachlorocyclohexane_Chata2019_reference&quot;,&quot;label&quot;:&quot;Chata_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_beta_hexachlorocyclohexane/BetaHexachlorocyclohexane_Chata2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # beta-Hexachlorocyclohexane
 
@@ -39,7 +39,7 @@ Intermediate Oral: 0.0006 mg/kg/day
 
 ## Start here
 
-> **Chata_2019_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> Long-Evans rats. [Run it in the simulator](drugs/toxin_beta_hexachlorocyclohexane/BetaHexachlorocyclohexane_Chata2019_reference.md?tab=Simulation) · [record](drugs/toxin_beta_hexachlorocyclohexane/BetaHexachlorocyclohexane_Chata2019_reference.md)
+> **Chata_2019_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> Long-Evans rats. [Run it in the simulator](drugs/toxin_beta_hexachlorocyclohexane/BetaHexachlorocyclohexane_Chata2019_reference.md?tab=Simulation) · [record](drugs/toxin_beta_hexachlorocyclohexane/BetaHexachlorocyclohexane_Chata2019_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -47,7 +47,7 @@ Intermediate Oral: 0.0006 mg/kg/day
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Chata_2019_reference](drugs/toxin_beta_hexachlorocyclohexane/BetaHexachlorocyclohexane_Chata2019_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | Chata C et al., Blood pharmacokinetic of 17 common pest…, Archives of toxicology (2019) | [10.1007/s00204-019-02546-y](https://doi.org/10.1007/s00204-019-02546-y) |
+| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Chata_2019_reference](drugs/toxin_beta_hexachlorocyclohexane/BetaHexachlorocyclohexane_Chata2019_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | Chata C et al., Blood pharmacokinetic of 17 common pest…, Archives of toxicology (2019) | [10.1007/s00204-019-02546-y](https://doi.org/10.1007/s00204-019-02546-y) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

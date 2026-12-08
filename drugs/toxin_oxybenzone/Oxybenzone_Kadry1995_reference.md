@@ -31,6 +31,8 @@ Kadry AM, Okereke CS, Abdel-Rahman MS, Friedman MA, Davis RA. Pharmacokinetics o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2ka_benzophenone_3 t1_2_benzophenone_3 t1_2_benzophenone_3_2 t1_2z_benzophenone_3 cl_benzophenone_3"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | half-life of absorption | t1/2ka | 0.71 | h |
@@ -38,6 +40,8 @@ Kadry AM, Okereke CS, Abdel-Rahman MS, Friedman MA, Davis RA. Pharmacokinetics o
 | beta half-lives of elimination | t1/2β | 15.9 | h |
 | half-lives | t1/2z | 8.39 | h |
 | arithmetic mean human systemic clearance estimate | CL | 16.1 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_oxybenzone/Oxybenzone_Kadry1995_reference/Oxybenzone_Kadry1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -131,6 +135,7 @@ The model lacks a fitted structure, relying entirely on abstract-derived summary
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -142,5 +147,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Boxybenzone%5D%20Oxybenzone_Kadry1995_reference&body=Drug%3A%20oxybenzone%0ARecord%3A%20Oxybenzone_Kadry1995_reference%0APaper%3A%20Kadry_1995%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_oxybenzone/Oxybenzone_Kadry1995_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Boxybenzone%5D%20Oxybenzone_Kadry1995_reference&amp;body=Drug%3A%20oxybenzone%0ARecord%3A%20Oxybenzone_Kadry1995_reference%0APaper%3A%20Kadry_1995%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_oxybenzone%2FOxybenzone_Kadry1995_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-19 15:20 UTC</sub>

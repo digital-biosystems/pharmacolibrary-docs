@@ -23,7 +23,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 16:53 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 1,841/132 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 16:28 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 3,856/125 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -38,15 +38,17 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `MohdSaffian_2022_WCoP.pdf` | Shamin Mohd Saffian et al., Population pharmacokinetic modeling of…, CPT: Pharmacometrics & Syst… (2022) | popPK | 10 |  |  | The study is a population PK modeling study of intravenous immunoglobulin in humans, but the abstract describes the model structure without providing the specific numeric parameter estimates (CL, V, etc.). |
+| `Han_2018_PAGE.pdf` | Sungpil Han et al., Pharmacokinetic and pharmacodynamic mod…, PAGE (2018) | popPK | 9 |  |  | The paper describes a population PK/PD model for IVIg and reports a specific half-life value (t1/2β = 28.9 days), but the full numeric parameter estimates (CL, V, Q) are likely in the supplementary material or the full text not provided. |
 
-<sub>queue written 2026-12-06 16:53 UTC</sub>
+<sub>queue written 2026-12-07 16:28 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Han_2018_PAGE | relevant | 9 | 4 | The paper describes a population PK/PD model for IVIg and reports a specific half-life value (t1/2β = 28.9 days), but the full numeric parameter estimates (CL, V, Q) are likely in the supplementary material or the full text not provided. |
 | popPK | MohdSaffian_2022_WCoP | relevant | 10 | 0 | The study is a population PK modeling study of intravenous immunoglobulin in humans, but the abstract describes the model structure without providing the specific numeric parameter estimates (CL, V, etc.). |
+| popPK | VanTilburg_2023_PAGE | relevant | 6 | 0 | The paper describes a population PK model and evaluation of IVIg in humans but does not report the specific numeric PK parameters (CL, V) in the provided text. |
 
 
 </details>

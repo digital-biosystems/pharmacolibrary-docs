@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;V08A&quot;,&quot;href&quot;:&quot;atc/V08A.md&quot;},{&quot;label&quot;:&quot;iohexol&quot;,&quot;href&quot;:&quot;drugs/drug_iohexol/&quot;},{&quot;label&quot;:&quot;\u00c5sberg_2020 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Iohexol_sberg2020_reference&quot;,&quot;label&quot;:&quot;\u00c5sberg_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_iohexol/Iohexol_sberg2020_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Iohexol_Hooper2025_final&quot;,&quot;label&quot;:&quot;Hooper_2025_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_iohexol/Iohexol_Hooper2025_final.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iohexol_Hooper2025_stoch_approx&quot;,&quot;label&quot;:&quot;Hooper_2025_stoch_approx&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_iohexol/Iohexol_Hooper2025_stoch_approx.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iohexol_Taubert2018_reference&quot;,&quot;label&quot;:&quot;Taubert_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_iohexol/Iohexol_Taubert2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Iohexol_Taubert2018_nlmixr2lib&quot;,&quot;label&quot;:&quot;Taubert_2018_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_iohexol/Iohexol_Taubert2018_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iohexol_sberg2020_nlmixr2lib&quot;,&quot;label&quot;:&quot;\u00c5sberg_2020_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_iohexol/Iohexol_sberg2020_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iohexol_sberg2020_reference&quot;,&quot;label&quot;:&quot;\u00c5sberg_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_iohexol/Iohexol_sberg2020_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Iohexol_Hooper2025_final&quot;,&quot;label&quot;:&quot;Hooper_2025_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_iohexol/Iohexol_Hooper2025_final.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iohexol_Hooper2025_stoch_approx&quot;,&quot;label&quot;:&quot;Hooper_2025_stoch_approx&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_iohexol/Iohexol_Hooper2025_stoch_approx.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iohexol_Taubert2018_reference&quot;,&quot;label&quot;:&quot;Taubert_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_iohexol/Iohexol_Taubert2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -17,7 +17,7 @@
 
 **Population:** patients with renal impairment · condition renal impairment · age group mixed.
 
-**Dosing:** 3235 mg, iv, single.
+**Dosing:** 600, 3235 mg, iv, single.
 
 ## Model
 
@@ -33,10 +33,10 @@
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| CLs (L/h) | CL | 1.55 | L/h |
-| Qs (L/h) | Q | 5.99 | L/h |
-| Vs (L) | V1 | 10.47 | L |
-| Vps (L) | V2 | 8.02 | L |
+| CLs (L/h) | CL | 2.60 | L/h |
+| Qs (L/h) | Q | 9.44 | L/h |
+| Vs (L) | V1 | 10.96 | L |
+| Vps (L) | V2 | 9.44 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_iohexol/Iohexol_sberg2020_reference/Iohexol_sberg2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -62,10 +62,10 @@ Independently confirmed by `gpt-oss-120b`.
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| CLs (L/h) | `Q22` · CL | 1.55 | L/h | 4.306e-07 | m3/s | l/h | llm_confirmed (0.6) | tbl2:row1:col1, tbl2:row1:col2 |
-| Qs (L/h) | `Q30` · Q | 5.99 | L/h | 1.664e-06 | m3/s | l/h | llm_corrected (0.6) | tbl2:row2:col1, tbl2:row2:col2 |
-| Vs (L) | `Q63` · V1 | 10.47 | L | 0.01047 | m3 | l | llm_confirmed (0.6) | tbl2:row3:col1, tbl2:row3:col2 |
-| Vps (L) | `Q64` · V2 | 8.02 | L | 0.00802 | m3 | l | llm_confirmed (0.6) | tbl2:row4:col1, tbl2:row4:col2 |
+| CLs (L/h) | `Q22` · CL | 2.60 | L/h | 7.222e-07 | m3/s | l/h | llm_confirmed (0.6) | tbl2:row1:col1, tbl2:row1:col2 |
+| Qs (L/h) | `Q30` · Q | 9.44 | L/h | 2.622e-06 | m3/s | l/h | llm_corrected (0.6) | tbl2:row2:col1, tbl2:row2:col2 |
+| Vs (L) | `Q63` · V1 | 10.96 | L | 0.01096 | m3 | l | llm_confirmed (0.6) | tbl2:row3:col1, tbl2:row3:col2 |
+| Vps (L) | `Q64` · V2 | 9.44 | L | 0.00944 | m3 | l | llm_confirmed (0.6) | tbl2:row4:col1, tbl2:row4:col2 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -115,23 +115,23 @@ _All readers agree on the compared fields of this record._
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['tbl2:row2:col1', 'tbl2:row2:col2'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['tbl2:row3:col1', 'tbl2:row3:col2'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['tbl2:row4:col1', 'tbl2:row4:col2'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 1.55 | ['tbl2:row1:col1', 'tbl2:row1:col2'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 2.6 | ['tbl2:row1:col1', 'tbl2:row1:col2'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 1.55 L/h | ['tbl2:row1:col1', 'tbl2:row1:col2'] |
-| C9_phys_window_Q63 | pass | volume within physiological range | 10.5 L | ['tbl2:row3:col1', 'tbl2:row3:col2'] |
-| C9_phys_window_Q64 | pass | volume within physiological range | 8.02 L | ['tbl2:row4:col1', 'tbl2:row4:col2'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 2.6 L/h | ['tbl2:row1:col1', 'tbl2:row1:col2'] |
+| C9_phys_window_Q63 | pass | volume within physiological range | 11 L | ['tbl2:row3:col1', 'tbl2:row3:col2'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 9.44 L | ['tbl2:row4:col1', 'tbl2:row4:col2'] |
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=iohexol) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check | pass |  | verdict confirmed; agreement 1.0 (8 of 8 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=iohexol) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered | all structural parameters accounted for |
+| T3_topology_template | pass | 2C → PK_2C* | PK_2C | engineer template must match the scholar topology |
+| T6_deviations | pass |  |  | no engineer deviations to adjudicate |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -149,14 +149,15 @@ _All readers agree on the compared fields of this record._
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_iohexol/Iohexol_sberg2020_reference/Iohexol_sberg2020_reference_modelica.zip" download>Iohexol_sberg2020_reference_modelica.zip</a> <span class="pk-size">(3.7 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_iohexol/Iohexol_sberg2020_reference/Iohexol_sberg2020_reference_fmi.zip" download>Iohexol_sberg2020_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_2C.fmu" download>PK_2C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_iohexol/Iohexol_sberg2020_reference/Iohexol_sberg2020_reference_matlab.zip" download>Iohexol_sberg2020_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_iohexol/Iohexol_sberg2020_reference/Iohexol_sberg2020_reference_matlab.zip" download>Iohexol_sberg2020_reference_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_iohexol/Iohexol_sberg2020_reference/Iohexol_sberg2020_reference_matlab_simbio.zip" download>Iohexol_sberg2020_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_iohexol/Iohexol_sberg2020_reference/Iohexol_sberg2020_reference_sbml.zip" download>Iohexol_sberg2020_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_iohexol/Iohexol_sberg2020_reference/Iohexol_sberg2020_reference_cellml.zip" download>Iohexol_sberg2020_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_iohexol/Iohexol_sberg2020_reference/Iohexol_sberg2020_reference_nlmixr2.zip" download>Iohexol_sberg2020_reference_nlmixr2.zip</a> <span class="pk-size">(2.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -169,12 +170,12 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `F` | 1 | 1 |
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 0.003235 | kg |
-| input | model | `Cl` | 4.306e-07 | m3/s |
-| input | model | `VdPerKg` | 0.0001496 | m3/kg |
-| input | model | `VdpPerKg` | 0.0001146 | m3/kg |
-| input | model | `k12` | 1.664e-06 | m3/s |
-| input | model | `k21` | 1.664e-06 | m3/s |
+| input | dosing | `adminMass` | 0.0006 | kg |
+| input | model | `Cl` | 7.222e-07 | m3/s |
+| input | model | `VdPerKg` | 0.0001566 | m3/kg |
+| input | model | `VdpPerKg` | 0.0001349 | m3/kg |
+| input | model | `k12` | 2.622e-06 | m3/s |
+| input | model | `k21` | 2.622e-06 | m3/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -203,7 +204,7 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: intravenous** — 3235 mg infusion over 10 min, single dose. Dose in the paper: 3235 mg.
+**Administration: intravenous** — 600 mg infusion over 10 min, single dose. Doses in the paper: 600, 3235 mg.
 
 <dbs-fmusim paramsurl="drugs/drug_iohexol/Iohexol_sberg2020_reference/Iohexol_sberg2020_reference_params.json" metaurl="assets/fmu/PK_2C.vr.json" wasmurl="assets/fmu/PK_2C.js" controlsurl="drugs/drug_iohexol/Iohexol_sberg2020_reference/Iohexol_sberg2020_reference_sim_controls.json"></dbs-fmusim>
 

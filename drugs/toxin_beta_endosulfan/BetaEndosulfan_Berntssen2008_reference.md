@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record is rejected because no kinetic parameters were extracted, and the sole parameter, molecular weight, was misassigned the value 173 g.
 
 <div class="pk-model-meta" hidden drug="beta Endosulfan" model-id="BetaEndosulfan_Berntssen2008_reference" status="rejected" stale="false" population="seawater adapted Atlantic salmon (initial weigh 173+/-25 g)" measured-compound="beta Endosulfan" parameterization="mechanistic" topology="1C"></div>
 
@@ -50,9 +50,13 @@ Berntssen MH, Glover CN, Robb DH, Jakobsen JV, Petri D. Accumulation and elimina
 
 ### Reviewer guidance
 
+**The record is rejected because no kinetic parameters were extracted, and the sole parameter, molecular weight, was misassigned the value 173 g.**
+
+The source text was abstract-only, preventing the extraction of any rate constants, volumes, or clearances. The only parameter identified, intended to represent molecular weight, recorded the salmon's initial body weight of 173 g instead of the compound's mass. This caused a dimensional mismatch, as grams describe body mass, not the molecular weight required for molar conversion. Extracted — beta endosulfan: MW 173 g.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has beta Endosulfan, the second reading beta-Endosulfan; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

@@ -6,15 +6,15 @@
  ],
  "parameters": {
   "E0": 6.02,
-  "EC50": 4.64,
+  "EC50": 0.00464,
   "Emax": 55.11,
-  "exposure_per_s": 1.0,
+  "exposure_per_s": 0.001,
   "gamma": 1.0
  },
  "reference_peaks": {},
  "reference_points": {
   "0": 6.02,
-  "4.64": 33.575
+  "0.004639999999999999": 33.575
  },
  "stop_time": 47.0,
  "subtitle": "doxorubicin net efflux (Jnet) against amlodipine concentration",
@@ -29,10 +29,10 @@
    "si_unit": "1"
   },
   "EC50": {
-   "display_only": true,
+   "display_only": false,
    "display_unit": "µM",
-   "factor": 1.0,
-   "si_unit": "1"
+   "factor": 0.0009999999999999998,
+   "si_unit": "mol/m3"
   },
   "Emax": {
    "display_only": true,
@@ -41,18 +41,18 @@
    "si_unit": "1"
   },
   "exposure": {
-   "display_only": true,
+   "display_only": false,
    "display_unit": "µM",
-   "factor": 1.0,
-   "si_unit": "1"
+   "factor": 0.0009999999999999998,
+   "si_unit": "mol/m3"
   },
   "response_unit": "nM cm-2 h-1"
  },
  "x_axis": {
   "display_unit": "µM",
-  "factor": 1.0,
+  "factor": 0.0009999999999999998,
   "label": "amlodipine concentration",
-  "per_s": 1.0,
+  "per_s": 0.001,
   "variable": "exposure"
  },
  "y_axis": {

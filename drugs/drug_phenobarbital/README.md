@@ -28,6 +28,7 @@ Phenobarbital is a barbiturate antiepileptic drug used primarily to treat variou
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q88 — no SI value to build from</sub> | [Liu_2025_PAGE_3_reference](drugs/drug_phenobarbital/Phenobarbital_Liu2025_reference.md) | — | 1-compartment (no model) | 4 | Chenyao Liu et al., Impact of a mobile messaging service on…, PAGE (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Methaneethorn_2021_reference](drugs/drug_phenobarbital/Phenobarbital_Methaneethorn2021_reference.md) | — | 1-compartment (no model) | 0 | Methaneethorn J et al., Pharmacokinetic variability of phenobar…, European journal of clinica… (2021) | [10.1007/s00228-020-03011-x](https://doi.org/10.1007/s00228-020-03011-x) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Michaličková_2019_PAGE_reference](drugs/drug_phenobarbital/Phenobarbital_Michalikov2019PAGE_reference.md) | — | 1-compartment (no model) | 0 | Danica Michaličková et al., Pharmacokinetics of phenobarbital in ne…, PAGE (2019) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Stoschus_2025_reference](drugs/drug_phenobarbital/Phenobarbital_Stoschus2025_reference.md) | — | 1-compartment (no model) | 0 | Stoschus M et al., Optimizing phenobarbital dosing in crit…, Epilepsia (2025) | [10.1111/epi.18517](https://doi.org/10.1111/epi.18517) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Teixeira-da-Silva_2020_reference](drugs/drug_phenobarbital/Phenobarbital_TeixeiradaSilva2020_reference.md) | — | 1-compartment (no model) | 0 | Teixeira-da-Silva P et al., Population pharmacokinetics of phenobar…, European journal of pharmac… (2020) | [10.1016/j.ejps.2020.105484](https://doi.org/10.1016/j.ejps.2020.105484) |
 
@@ -67,13 +68,13 @@ Phenobarbital is a barbiturate antiepileptic drug used primarily to treat variou
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:03 | 0:26 | 1/3/0 | 1/0/0 | 2/0/4 | 14,095/4,501 | einfracz / qwen3.8-27b | 23 | 4/18 | 21/2 | 0 |
+| 2026-12-07 18:15 | 0:00 | 1/4/0 | 1/0/0 | 2/0/4 | 1,268/79 | einfracz / qwen3.8-27b | 23 | 4/18 | 21/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1038 matched, 88 returned
-- **screened:** 4  ·  **relevant:** 4
-- **records:** 4  ·  extracted 0  ·  needs review 1  ·  rejected 3  ·  stale 0
+- **screened:** 5  ·  **relevant:** 5
+- **records:** 5  ·  extracted 0  ·  needs review 1  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -82,7 +83,7 @@ _17 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Liu_2025_PAGE_3.pdf` | Chenyao Liu et al., Impact of a mobile messaging service on…, PAGE (2025) | popPK | 9 |  |  | The paper reports specific population PK parameters (CL, Vd) and IIV for phenobarbital based on a Bayesian analysis of clinical data. |
+| `Völler_2017_PAGE.pdf` | Swantje Völler et al., Normalisation weight in a covariate fun…, PAGE (2017) | popPK | 9 |  |  | The paper models phenobarbital PK in neonates and reports specific RSE values for clearance (CL), but lacks the primary parameter estimates (e.g., typical CL value, V, ka) required for full parameter extraction. |
 | `Falcão_2012.pdf` | Falcão A et al., Pharmacokinetics, drug interactions and…, CNS drugs (2012) | pd | 5 | [10.2165/11596290-000000000-00000](https://doi.org/10.2165/11596290-000000000-00000) | [22171585](https://www.ncbi.nlm.nih.gov/pubmed/22171585) | metadata signals extractable PD data (exposure-response) |
 | `Schoemaker_2016.pdf` | Schoemaker R et al., Brivaracetam Population Pharmacokinetic…, Journal of clinical pharmac… (2016) | pd | 5 | [10.1002/jcph.761](https://doi.org/10.1002/jcph.761) | [27146213](https://www.ncbi.nlm.nih.gov/pubmed/27146213) | metadata signals extractable PD data (Exposure-Response) |
 | `Yang_2024.pdf` | Yang J et al., A pharmacokinetic-pharmacodynamic model…, Biotechnology & genetic eng… (2024) | pd | 5 | [10.1080/02648725.2023.2199232](https://doi.org/10.1080/02648725.2023.2199232) | [37018446](https://www.ncbi.nlm.nih.gov/pubmed/37018446) | metadata signals extractable PD data (pharmacodynamicmodel) |
@@ -100,7 +101,7 @@ _17 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Wiemann_2023.pdf` | Wiemann C et al., Boscalid shows increased thyroxin-glucu…, Journal of applied toxicolo… (2023) | pgx | 7 | [10.1002/jat.4427](https://doi.org/10.1002/jat.4427) | [36549901](https://www.ncbi.nlm.nih.gov/pubmed/36549901) | metadata signals extractable PGX data (CYP1A, PK/PD-context) |
 | `Chiddarwar_2017.pdf` | Chiddarwar AS et al., Genetic Variations in Bilirubin Metabol…, Annals of human genetics (2017) | pgx | 5 | [10.1111/ahg.12179](https://doi.org/10.1111/ahg.12179) | [27943244](https://www.ncbi.nlm.nih.gov/pubmed/27943244) | metadata signals extractable PGX data (UGT1A1) |
 
-<sub>queue written 2026-12-07 03:03 UTC</sub>
+<sub>queue written 2026-12-07 18:15 UTC</sub>
 
 ## Screened and excluded
 
@@ -109,6 +110,7 @@ _17 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Abdul_2021 | not_relevant | 2 | 5 | The paper reports a clinical case of Crigler-Najjar syndrome where phenobarbital was used to lower bilirubin levels, but it does not report a pharmacogenomic study linking a specific genotype to a change in phenobarbital's PK or PD parameters. |
 | PGx | Acikgöz_2009 | not_relevant | 0 | 0 | The paper studies the induction of diazepam metabolism by phenobarbital in a cell model, but it does not report on the effect of a human gene variant on the pharmacokinetics or pharmacodynamics of phenobarbital itself. |
 | PGx | Almond_2016 | not_relevant | 0 | 0 | The paper investigates drug-drug interactions via enzyme induction in hepatocytes from different donors but does not report specific gene variant effects on PK parameters. |
+| popPK | Aoki_2018_PAGE | irrelevant | 1 | 0 | The paper is a methodological study on nonlinear mixed effects modeling that uses a phenobarbital dataset as a test case but reports only objective function values and computation times, not pharmacokinetic parameter estimates. |
 | popPK | Asai_2017 | irrelevant | 0 | 0 | The study characterizes the in vitro metabolism of beta-estradiol in rat brain, using phenobarbital only as an enzyme inducer, and reports no pharmacokinetic parameters for phenobarbital itself. |
 | PD | Asai_2017 | not_relevant | 0 | 0 | The paper characterizes the metabolism of beta-estradiol in rat brain; phenobarbital is only mentioned as an inducer that did not significantly affect the reaction, with no exposure-response or dose-response PD analysis for phenobarbital itself. |
 | PGx | Bai_2021 | not_relevant | 1 | 1 | The study reports clinical responses to phenobarbital in patients with UGT1A1 mutations but does not quantify specific pharmacokinetic or pharmacodynamic parameters (e.g., AUC, Cmax, enzyme induction magnitude) to report a pharmacogenomic effect. |
@@ -138,6 +140,7 @@ _17 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Lee_2019 | irrelevant | 0 | 0 | The study models the pharmacodynamic relationship between respiratory rate and end-tidal CO2, where phenobarbital is merely listed as a co-administered antiepileptic drug in a subset of patients, not as the subject of pharmacokinetic analysis. |
 | popPK | Leppik_1979 | irrelevant | 0 | 0 | no_text gate: only 104 chars of text extracted (&lt; 400) |
 | PD | Leppik_1979 | not_relevant | 0 | 0 | The paper focuses on pharmacokinetics (brain content, plasma binding) and qualitative anticonvulsant action, without reporting quantitative exposure-response or dose-response PD parameters for phenobarbital. |
+| popPK | Lesage_2024_PAGE | irrelevant | 1 | 0 | Phenobarbital is used only as a probe/test compound to demonstrate thyroid hormone disruption, and no specific PK parameter values for phenobarbital are provided in the text. |
 | PGx | Li_2020 | not_relevant | 0 | 0 | The paper reviews drug-drug interactions (DDIs) affecting Direct Oral Anticoagulants (DOACs) and does not report pharmacogenomic effects on phenobarbital. |
 | PGx | Magnusson_2006 | not_relevant | 0 | 0 | The study investigates phenobarbital-induced enzyme changes (pharmacodynamics) in rats but does not report any pharmacogenomic effects (gene variants) on phenobarbital pharmacokinetics. |
 | PGx | Majid_2016 | not_relevant | 0 | 0 | The study evaluates the impact of a concomitant drug (perampanel) on the pharmacokinetics of phenobarbital, not the effect of gene variants or genotypes. |
@@ -174,7 +177,9 @@ _17 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Tolbert_2016 | not_relevant | 0 | 0 | The paper reports the effect of phenobarbital on clobazam pharmacokinetics (drug-drug interaction), not the effect of a gene variant on phenobarbital pharmacokinetics or pharmacodynamics. |
 | PGx | Unterberger_2014 | not_relevant | 0 | 0 | The paper studies liver tumor biology and metabolic pathways in a mouse model, not the impact of human gene variants on phenobarbital pharmacokinetics or pharmacodynamics. |
 | PGx | Van_2021 | not_relevant | 0 | 0 | The paper reports that phenobarbital acts as a CYP3A inducer affecting isavuconazole PK, not that a genetic variant affects the PK or PD of phenobarbital. |
+| popPK | VeraYunca_2018_PAGE | irrelevant | 0 | 0 | Phenobarbital is used as a disease-inducing agent (probe) rather than the subject of pharmacokinetic study, and no PK parameters for it are reported. |
 | PGx | Voznesensky_1994 | not_relevant | 0 | 0 | The paper analyzes electrostatic interactions in P450 systems and mentions phenobarbital only as an induction protocol for microsomes, without reporting pharmacogenomic effects on PK or PD. |
+| popPK | Völler_2017_PAGE | relevant | 9 | 4 | The paper models phenobarbital PK in neonates and reports specific RSE values for clearance (CL), but lacks the primary parameter estimates (e.g., typical CL value, V, ka) required for full parameter extraction. |
 | PGx | Walzer_2012 | not_relevant | 0 | 0 | The paper investigates drug-drug interactions (clobazam with other agents) and does not report on gene variants or genotypes affecting phenobarbital pharmacokinetics. |
 | PGx | Wiemann_2023 | not_relevant | 0 | 0 | The paper studies the enzyme induction of the fungicide boscalid, using phenobarbital only as a reference inducer, and does not report any pharmacogenomic effect on the PK/PD of phenobarbital. |
 | PGx | Wolff_1992 | not_relevant | 0 | 0 | The paper discusses factors modifying enzyme activity and notes the absence of genetic polymorphism influence on the measured enzyme, rather than reporting a pharmacogenomic effect on a PK/PD parameter for phenobarbital. |
@@ -191,4 +196,4 @@ _17 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bphenobarbital%5D&amp;body=Drug%3A%20phenobarbital%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_phenobarbital%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-07 03:03 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 15:00 UTC</sub>

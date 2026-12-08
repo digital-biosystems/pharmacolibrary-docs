@@ -44,7 +44,7 @@ Huntjens DR, Spalding DJ, Danhof M, Della Pasqua OE. Correlation between in vitr
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.727). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 0.80).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.636). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 0.80).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,7 +58,7 @@ Huntjens DR, Spalding DJ, Danhof M, Della Pasqua OE. Correlation between in vitr
 
 Extracted — naproxen: CL 0.211 ml min À1, V1 47 ml, V2 28.7 ml, Q 1.7 ml min À1.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q31: this record has none, the second reading 41; it also differs on 2 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q313: this record has 51, the second reading none; it also differs on 3 more fields. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -85,19 +85,20 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.727 (8/11 fields) | 3 |
+| `gpt-oss-120b` | partly confirmed | 0.636 (7/11 fields) | 4 |
 
-<details><summary>3 field discrepancies</summary>
+<details><summary>4 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `values[Q312]` | 41 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q313]` | 51 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q31]` |  | 41 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q315]` |  | 20 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q316]` | 20 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q317]` | 146 |  | only_one_extracted |
 
 </details>
 

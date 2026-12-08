@@ -1,0 +1,29 @@
+{
+ "dose_source": "WHO ATC DDD 28.6 mg parenteral (L01FD01)",
+ "model_id": "Trastuzumab_Chen2019_nlmixr2lib_pf05280014",
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.888888888888889e-09,
+  "F": 1.0,
+  "VdPerKg": 4.5e-05,
+  "VdpPerKg": 7.928571428571429e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 2.86e-05,
+  "k12": 5.3888888888888894e-09,
+  "k21": 5.3888888888888894e-09,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662138
+ },
+ "reference_peaks": {
+  "C_central": 0.009072211937778388
+ },
+ "stop_time": 4233600.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

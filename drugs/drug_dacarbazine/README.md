@@ -88,7 +88,7 @@ Dacarbazine is an alkylating chemotherapy medication used to treat conditions in
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 03:05 | 38:22 | 2/3/0 | 17/0/0 | 0/0/2 | 1,370,607/169,901 | einfracz / qwen3.8-27b | 59 | 39/19 | 24/35 | 0 |
+| 2026-12-07 13:59 | 0:04 | 2/3/0 | 17/0/0 | 0/0/2 | 3,016/32 | einfracz / qwen3.8-27b | 59 | 39/19 | 24/35 | 0 |
 
 ## Coverage
 

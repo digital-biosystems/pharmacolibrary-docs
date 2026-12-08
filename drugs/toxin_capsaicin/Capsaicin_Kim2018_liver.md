@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Capsaicin&quot;,&quot;href&quot;:&quot;drugs/toxin_capsaicin/&quot;},{&quot;label&quot;:&quot;Kim_2018 \u00b7 liver&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Capsaicin_Robinson2021_po_cap&quot;,&quot;label&quot;:&quot;Robinson_2021_po_cap&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_capsaicin/Capsaicin_Robinson2021_po_cap.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Capsaicin_Robinson2021_top_cap&quot;,&quot;label&quot;:&quot;Robinson_2021_top_cap&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_capsaicin/Capsaicin_Robinson2021_top_cap.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Capsaicin_Robinson2021_po_cap&quot;,&quot;label&quot;:&quot;Robinson_2021_po_cap&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_capsaicin/Capsaicin_Robinson2021_po_cap.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Capsaicin_Robinson2021_top_cap&quot;,&quot;label&quot;:&quot;Robinson_2021_top_cap&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_capsaicin/Capsaicin_Robinson2021_top_cap.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record was refused for lacking kinetic quantities despite capsaicin’s recorded absorption lag time, tlag 1.0 min; its Kp 2488.1 is for doxorubicin.
 
 <div class="pk-model-meta" hidden drug="Capsaicin" model-id="Capsaicin_Kim2018_liver" status="rejected" stale="false" population="Mice" measured-compound="Capsaicin" parameterization="mechanistic" topology="1C"></div>
 
@@ -54,7 +54,13 @@ Kim TH, Shin S, Yoo SD, Shin BS. Effects of Phytochemical P-Glycoprotein Modulat
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**The record was refused for lacking kinetic quantities despite capsaicin’s recorded absorption lag time, tlag 1.0 min; its Kp 2488.1 is for doxorubicin.**
+
+The stated reason is that this exposure/outcome paper provides no half-life, rate constant, volume, or clearance. However, the record lists capsaicin tlag 1.0 min, an absorption lag time, while Kp 2488.1 is a doxorubicin tissue-to-plasma partition coefficient. Extracted — Doxorubicin: Kp 2.49e+03; capsaicin: tlag 1 min.
+
+<sub>reviewed by gpt-6-luna</sub>
 
 ### All parameter columns
 

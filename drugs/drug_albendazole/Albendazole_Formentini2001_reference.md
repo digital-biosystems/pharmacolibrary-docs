@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (cattle), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cattle</span>
 
-> param_derived: model built from a non-compartmental / descriptive PK analysis, not a model the paper fitted.
+> cross_check_disputed; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="albendazole" model-id="Albendazole_Formentini2001_reference" status="needs_review" stale="false" population="" measured-compound="albendazole" parameterization="mechanistic" topology="1C"></div>
 
@@ -54,11 +54,11 @@ Formentini EA, Mestorino ON, Mariño EL, Errecalde JO. Pharmacokinetics of ricob
 
 ### Reviewer guidance
 
-**param_derived: model built from a non-compartmental / descriptive PK analysis, not a model the paper fitted.**
+**cross_check_disputed; x1_cross_check.**
 
 Extracted — albendazole: CL 21 L/h, V1 27.8 L.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q23: this record has 0.18, the second reading 146.1; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q23: this record has 0.18, the second reading 0.16; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -83,7 +83,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
@@ -93,7 +93,7 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `values[Q23]` | 0.18 | 146.1 | mismatch |
+| `gpt-oss-120b` | `values[Q23]` | 0.18 | 0.16 | mismatch |
 | `gpt-oss-120b` | `values[Q40]` | 39.0 | 40.5 | mismatch |
 | `gpt-oss-120b` | `values[Q47]` | 0.5 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q59]` |  | 2.2 | only_one_extracted |
@@ -125,15 +125,15 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=albendazole) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
-| T6_deviations | pass |  |  | no engineer deviations to adjudicate |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=albendazole) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.632 (12 of 19 compared fields agree, 5 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.632 | cross-check contradicted by a second reader: verdict disputed; agreement 0.632 (12 of 19 compared fields agree, 5 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -155,6 +155,7 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_albendazole/Albendazole_Formentini2001_reference/Albendazole_Formentini2001_reference_matlab_simbio.zip" download>Albendazole_Formentini2001_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_albendazole/Albendazole_Formentini2001_reference/Albendazole_Formentini2001_reference_sbml.zip" download>Albendazole_Formentini2001_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_albendazole/Albendazole_Formentini2001_reference/Albendazole_Formentini2001_reference_cellml.zip" download>Albendazole_Formentini2001_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_albendazole/Albendazole_Formentini2001_reference/Albendazole_Formentini2001_reference_nlmixr2.zip" download>Albendazole_Formentini2001_reference_nlmixr2.zip</a> <span class="pk-size">(2.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

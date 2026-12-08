@@ -31,6 +31,8 @@ Christensen SR, Jensen CF, Heldrup J, Taylor Z, Ramsey LB, Rosthøj S. Hypoalbum
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v2_methotrexate v3_methotrexate cl_methotrexate auc_methotrexate v_methotrexate kabs_methotrexate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Peripheral compartment V2 L/1.73 m2 | V2 | 3.3 | L/1.73 m2 |
@@ -39,6 +41,8 @@ Christensen SR, Jensen CF, Heldrup J, Taylor Z, Ramsey LB, Rosthøj S. Hypoalbum
 | AUC µM*h | AUC | 1135 |  |
 | V | V | 0.025 | L |
 | 1st order absorption (1/min) | kabs | 0.0 | 1/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_methotrexate/Methotrexate_Christensen2024_group_a_25_g_l/Methotrexate_Christensen2024_group_a_25_g_l_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -173,5 +177,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmethotrexate%5D%20Methotrexate_Christensen2024_group_a_25_g_l&body=Drug%3A%20methotrexate%0ARecord%3A%20Methotrexate_Christensen2024_group_a_25_g_l%0APaper%3A%20Christensen_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_methotrexate/Methotrexate_Christensen2024_group_a_25_g_l%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmethotrexate%5D%20Methotrexate_Christensen2024_group_a_25_g_l&amp;body=Drug%3A%20methotrexate%0ARecord%3A%20Methotrexate_Christensen2024_group_a_25_g_l%0APaper%3A%20Christensen_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_methotrexate%2FMethotrexate_Christensen2024_group_a_25_g_l%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 05:46 UTC</sub>

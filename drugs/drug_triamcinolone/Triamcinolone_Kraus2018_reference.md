@@ -41,7 +41,7 @@ Kraus VB, Conaghan PG, Aazami HA, Mehra P, Kivitz AJ, Lufkin J et al. Synovial a
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.444). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,7 +55,7 @@ Kraus VB, Conaghan PG, Aazami HA, Mehra P, Kivitz AJ, Lufkin J et al. Synovial a
 
 Extracted — triamcinolone: CL 0.0001 mL/h/kg, V 0.0497 mL/kg.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q17: this record has 543, the second reading none; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q17: this record has 543, the second reading none; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -84,17 +84,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.444 (4/9 fields) | 5 |
+| `gpt-oss-120b` | not confirmed | 0.5 (6/12 fields) | 6 |
 
-<details><summary>5 field discrepancies</summary>
+<details><summary>6 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `values[Q17]` | 543 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q19]` | 3 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q22]` | 0.0001 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q32]` | 231 | 966.7 | mismatch |
-| `gpt-oss-120b` | `values[Q56]` | 168.0 | 7.0 | mismatch |
+| `gpt-oss-120b` | `values[Q61]` | 0.0497 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q65]` |  | 0.0497 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q75]` | 106.4 | 4991.1 | mismatch |
 
 </details>
 

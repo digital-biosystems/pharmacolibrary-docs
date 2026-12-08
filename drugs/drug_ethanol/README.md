@@ -20,12 +20,25 @@ Ethanol is a chemical compound that acts as a central nervous system depressant 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| ethanol | parent | 46.0684 | C2H6O | DrugBank | [702](https://pubchem.ncbi.nlm.nih.gov/compound/702) | Holford_1987 |
+| ethanol | parent | 46.0684 | C2H6O | DrugBank | [702](https://pubchem.ncbi.nlm.nih.gov/compound/702) | Han_2014_ACoP_2, Holford_1987, Holford_2015_PAGE, Li_2016_PAGE, Lim_2017, Nemoto_2017, Nemoto_2017_PAGE, Zhu_2021 |
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Li_2016_PAGE · V</text><circle cx="365.4" cy="30.0" r="4" fill="#ef6c00"><title>Li_2016_PAGE · V: 31.7 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Holford_2015_PAGE · V ·/kg</text><circle cx="395.3" cy="46.0" r="4" fill="#ef6c00"><title>Holford_2015_PAGE · V ·/kg: 38.6 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Han_2014_ACoP_2 · V/F</text><circle cx="411.0" cy="62.0" r="4" fill="#ef6c00"><title>Han_2014_ACoP_2 · V/F: 42.8 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Nemoto_2017_PAGE · V/F</text><circle cx="432.5" cy="78.0" r="4" fill="#ef6c00"><title>Nemoto_2017_PAGE · V/F: 49.3 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Han_2014_ACoP_2_reference](drugs/drug_ethanol/Ethanol_Han2014_reference.md) | — | 1-compartment (no model) | 5 | Seunghoon Han et al., Mixed-Effect Modeling of Ethanol Pharma… (2014) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q1 — no SI value to build from</sub> | [Holford_2015_PAGE_reference](drugs/drug_ethanol/Ethanol_Holford2015_reference.md) | — | 1-compartment (no model) | 5 | Nick Holford et al., The Influence of Body Composition on Et…, PAGE (2015) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q374 — no SI value to build from</sub> | [Li_2016_PAGE_reference](drugs/drug_ethanol/Ethanol_Li2016_reference.md) | — | 1-compartment (no model) | 4 | Xia Li et al., Population pharmacokinetics of multiple…, PAGE (2016) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [Lim_2017_nlmixr2lib](drugs/drug_ethanol/Ethanol_Lim2017_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Lim (2017) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [Nemoto_2017_nlmixr2lib](drugs/drug_ethanol/Ethanol_Nemoto2017_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Nemoto A et al., A Bayesian Approach for Population Phar…, Current therapeutic researc… (2017) | [10.1016/j.curtheres.2017.04.001](https://doi.org/10.1016/j.curtheres.2017.04.001) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q88 — no SI value to build from</sub> | [Nemoto_2017_PAGE_reference](drugs/drug_ethanol/Ethanol_Nemoto2017_reference.md) | — | 1-compartment (no model) | 2 | Asuka Nemoto et al., A Bayesian approach for population phar…, PAGE (2017) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states stomach, small_intestine_lumen, a_fat,…</sub> | [Zhu_2021_nlmixr2lib_pbpk](drugs/drug_ethanol/Ethanol_Zhu2021_nlmixr2lib_pbpk.md) | — | nonlinear / manual (no model) | 0 | Zhu (2021) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Holford_1987_reference](drugs/drug_ethanol/Ethanol_Holford1987_reference.md) | — | 1-compartment (no model) | 6 | Holford NH, Clinical pharmacokinetics of ethanol, Clinical pharmacokinetics (1987) | [10.2165/00003088-198713050-00001](https://doi.org/10.2165/00003088-198713050-00001) |
 
 ## Pharmacodynamics (PD)
@@ -41,6 +54,7 @@ Ethanol is a chemical compound that acts as a central nervous system depressant 
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **ADH3** | `Q26` · CLR | metabolism | [Couzigou_1991](drugs/drug_ethanol/pgx_Couzigou_1991_ADH3_Q26.md) | Couzigou P et al., Role of alcohol dehydrogenase polymorph…, Advances in experimental me… (1991) | [10.1007/978-1-4684-5901-2_28](https://doi.org/10.1007/978-1-4684-5901-2_28) |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **OPRM1** | `Q100` — no parameter target — an association/risk finding, not a parameter shift | target | [Heilig_2011](drugs/drug_ethanol/pgx_Heilig_2011_OPRM1_Q100.md) | Heilig M et al., Pharmacogenetic approaches to the treat…, Nature reviews. Neuroscience (2011) | [10.1038/nrn3110](https://doi.org/10.1038/nrn3110) |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **ALDH2** | `Q61` · V | metabolism | [Nemoto_2017](drugs/drug_ethanol/pgx_Nemoto_2017_ALDH2_Q61.md) | Nemoto A et al., A Bayesian Approach for Population Phar…, Current therapeutic researc… (2017) | [10.1016/j.curtheres.2017.04.001](https://doi.org/10.1016/j.curtheres.2017.04.001) |
+| <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **ALDH2** | `Q76` · apparent volume of distribution (apparent volume of distribution)<br>`Q88` · AUC (AUC) | metabolism | [Nemoto_2017_PAGE](drugs/drug_ethanol/pgx_Nemoto_2017_PAGE_ALDH2_Q76.md) | Asuka Nemoto et al., A Bayesian approach for population phar…, PAGE (2017) | — |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **ABCB1** | `Q100` — no parameter target — an association/risk finding, not a parameter shift | transport | [Sennesael_2018](drugs/drug_ethanol/pgx_Sennesael_2018_ABCB1_Q100.md) | Sennesael AL et al., Rivaroxaban plasma levels in patients a…, Thrombosis journal (2018) | [10.1186/s12959-018-0183-3](https://doi.org/10.1186/s12959-018-0183-3) |
 
 <details class="pk-legend"><summary>PGx evidence and model availability</summary><table><tbody><tr><td><span class="pk-badge pk-badge--green">quantitative</span></td><td>Phenotype/genotype-specific effect on a named model parameter (θ).</td></tr><tr><td><span class="pk-badge pk-badge--neutral">qualitative</span></td><td>Gene–drug association without a quantitative parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">guideline estimate</span></td><td>CPIC/DPWG-derived estimate, not a primary-paper estimate.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">safety allele</span></td><td>Adverse-reaction risk allele; no quantitative PK/PD parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--orange">needs review</span></td><td>the extraction is incomplete or inconsistent.</td></tr><tr><td><span class="pk-badge pk-badge--red">rejected</span></td><td>not accepted.</td></tr><tr><td><span class="pk-badge pk-badge--green">▶ simulatable</span></td><td>Phenotype-specific browser simulation and downloadable PGx model available.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">model only</span></td><td>PGx model available; browser simulation unavailable.</td></tr></tbody></table></details>
@@ -49,6 +63,28 @@ Ethanol is a chemical compound that acts as a central nervous system depressant 
 <summary>PGx field definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=ethanol).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` transport | PGx paper |
+| distribution | blood | `SLC29A1` unknown | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` transport | PGx paper |
+| distribution | liver | `SLC29A1` unknown | DrugBank actor |
+| distribution | placenta | `ABCB1` transport | PGx paper |
+| distribution | testis | `ABCB1` transport | PGx paper |
+| metabolism | liver | `ADH1B` substrate, `ALDH2` metabolism, `CYP1A2` substrate, `CYP2B6` inhibitor, `CYP2C19` inhibitor, `CYP2C9` inhibitor, `CYP2E1` inducer/substrate, `CYP3A4` inducer/inhibitor/substrate | DrugBank actor |
+| metabolism | lung | `CYP1A1` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP1A1` inhibitor, `CYP3A4` inducer/inhibitor/substrate | DrugBank actor |
+| excretion | kidney | `ABCB1` transport | PGx paper |
+| excretion | liver | `ABCB1` transport | PGx paper |
+| — | blood | `ACHE` activator | DrugBank actor |
+| — | neuromuscular junction | `ACHE` activator | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADH1A (substrate), ADH1C (substrate), ADH3 (metabolism), ADH4 (substrate), ADH5 (substrate), ADH6 (substrate), ADH7 (substrate), AKR1A1 (substrate), CACNA1C (inhibitor), CACNA1D (inhibitor), CACNA1S (inhibitor), CACNB1 (inhibitor), CACNG1 (unknown), CACNG2 (unknown), CHRNA10 (unknown), CHRNA2 (unknown), CHRNA3 (unknown), CHRNA4 (unknown), CHRNA5 (unknown), CHRNA6 (unknown), CHRNA7 (unknown), CHRNA9 (unknown), CHRNB2 (unknown), CHRNB3 (unknown), CHRNB4 (unknown), CYP4A11 (inducer), GABRA1 (target), GABRA2 (unknown), GABRA3 (unknown), GABRA4 (unknown), GABRA5 (unknown), GABRA6 (unknown), GABRB1 (unknown), GABRB2 (unknown), GABRB3 (unknown), GABRD (unknown), GABRE (unknown), GABRG1 (unknown), GABRG3 (unknown), GABRP (unknown), GABRQ (unknown), GLRA1 (target), GLRA2 (target), GRIA1 (unknown), GRIA2 (unknown), GRIA3 (unknown), GRIA4 (unknown), GRIN3A (target), HTR3A (unknown), HTR3B (unknown), HTR3C (unknown), HTR3D (unknown), HTR3E (unknown), KCNJ3 (unknown), KCNJ5 (unknown), KCNJ6 (unknown), KCNJ9 (unknown), L1CAM (unknown), OPRM1 (target), SLC29A2 (unknown), VCAM1 (unknown).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,21 +98,22 @@ Ethanol is a chemical compound that acts as a central nervous system depressant 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:21 | 0:01 | 0/1/0 | 1/0/0 | 0/0/4 | 2,059/88 | einfracz / qwen3.8-27b | 16 | 2/16 | 13/3 | 0 |
+| 2026-12-07 22:08 | 0:01 | 7/1/0 | 1/0/0 | 0/0/5 | 1,239/93 | einfracz / qwen3.8-27b | 16 | 2/16 | 13/3 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 5300 matched, 87 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **screened:** 5  ·  **relevant:** 5
+- **records:** 8  ·  extracted 0  ·  needs review 7  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_14 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Jiang_2015_ACoP.pdf` | Yu Jiang et al., Population Pharmacokinetics of Ethanol… (2015) | popPK | 10 |  |  | The paper describes a population PK study for ethanol but is an abstract that reports only qualitative findings and relative changes (e.g., 19% higher Vmax) without providing the actual numeric parameter estimates (CL, V, Vmax, etc.) or including tables/figures with the data. |
 | `Holford_1997.pdf` | Holford NH, Complex PK/PD models--an alcoholic expe…, International journal of cl… (1997) | pd | 5 |  | [9352397](https://www.ncbi.nlm.nih.gov/pubmed/9352397) | metadata signals extractable PD data (PK/PD) |
 | `Honoré_2014.pdf` | Honoré PM et al., What do we know about steroids metaboli…, Blood purification (2014) | pd | 5 | [10.1159/000368390](https://doi.org/10.1159/000368390) | [25471548](https://www.ncbi.nlm.nih.gov/pubmed/25471548) | metadata signals extractable PD data (PK/PD) |
 | `Grasmäder_2004.pdf` | Grasmäder K et al., Population pharmacokinetic analysis of…, European journal of clinica… (2004) | pgx | 8 | [10.1007/s00228-004-0737-0](https://doi.org/10.1007/s00228-004-0737-0) | [15289959](https://www.ncbi.nlm.nih.gov/pubmed/15289959) | metadata signals extractable PGX data (CYP2D6, PK/PD-context) |
@@ -92,7 +129,7 @@ _14 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Nakamura_2011.pdf` | Nakamura S et al., Ipso substitution of bisphenol A cataly…, Toxicology letters (2011) | pgx | 5 | [10.1016/j.toxlet.2011.03.010](https://doi.org/10.1016/j.toxlet.2011.03.010) | [21402134](https://www.ncbi.nlm.nih.gov/pubmed/21402134) | metadata signals extractable PGX data (CYP3A4) |
 | `Sam_2011.pdf` | Sam WJ et al., Associations of ABCB1 3435C&gt;T and IL-10…, Transplantation (2011) | pgx | 5 | [10.1097/TP.0b013e3182384ae2](https://doi.org/10.1097/TP.0b013e3182384ae2) | [22094953](https://www.ncbi.nlm.nih.gov/pubmed/22094953) | metadata signals extractable PGX data (ABCB1) |
 
-<sub>queue written 2026-12-07 02:21 UTC</sub>
+<sub>queue written 2026-12-07 22:08 UTC</sub>
 
 ## Screened and excluded
 
@@ -128,6 +165,7 @@ _14 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Honoré_2014 | irrelevant | 0 | 0 | no_text gate: only 125 chars of text extracted (&lt; 400) |
 | PD | Honoré_2014 | not_relevant | 0 | 0 | The paper is a review of steroid metabolism and PK/PD approaches in renal failure, not a study reporting specific PD parameters for ethanol. |
 | popPK | Hu_2017 | irrelevant | 0 | 0 | The paper is a review of Patchouli Alcohol (PA), not ethanol, and contains no pharmacokinetic parameters for ethanol. |
+| popPK | Jiang_2015_ACoP | relevant | 10 | 0 | The paper describes a population PK study for ethanol but is an abstract that reports only qualitative findings and relative changes (e.g., 19% higher Vmax) without providing the actual numeric parameter estimates (CL, V, Vmax, etc.) or including tables/figures with the data. |
 | popPK | Jogiraju_2025 | irrelevant | 0 | 0 | The study evaluates the pharmacokinetics of lenacapavir, an antiretroviral drug, where ethanol is merely an excipient in the formulation. |
 | PGx | Jörnvall_2000 | not_relevant | 2 | 1 | The text is a high-level abstract describing the complexity of the ADH enzyme system and suggesting future research directions, without reporting specific quantitative pharmacogenomic effects on PK/PD parameters for ethanol. |
 | PGx | Kuehn_2009 | not_relevant | 0 | 0 | The paper discusses alcohol dependence and targeted therapies but does not report pharmacogenomic effects on the PK or PD parameters of ethanol itself. |
@@ -181,4 +219,4 @@ _14 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bethanol%5D&amp;body=Drug%3A%20ethanol%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ethanol%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 21:45 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 20:59 UTC</sub>

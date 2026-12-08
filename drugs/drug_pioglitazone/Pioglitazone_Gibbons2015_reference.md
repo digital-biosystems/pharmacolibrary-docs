@@ -6,9 +6,9 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> C8 unreachable/orphan compartment or unlinked metabolite.
+> No volume or clearance — not a compartmental population PK model; c8 unreachable/orphan compartment or unlinked metabolite.
 
-<div class="pk-model-meta" hidden drug="pioglitazone" model-id="Pioglitazone_Gibbons2015_reference" status="rejected" stale="false" population="healthy male subjects" measured-compound="enzalutamide" parameterization="apparent" topology="general_linear"></div>
+<div class="pk-model-meta" hidden drug="pioglitazone" model-id="Pioglitazone_Gibbons2015_reference" status="rejected" stale="false" population="healthy male subjects" measured-compound="enzalutamide" parameterization="mechanistic" topology="general_linear"></div>
 
 ## Citation
 Gibbons JA, de Vries M, Krauwinkel W, Ohtsu Y, Noukens J, van der Walt JS et al. Pharmacokinetic Drug Interaction Studies with Enzalutamide. Clinical pharmacokinetics 54(10):1057–1069 (2015).
@@ -23,22 +23,19 @@ Gibbons JA, de Vries M, Krauwinkel W, Ohtsu Y, Noukens J, van der Walt JS et al.
 ## Model
 
 **Structure:** general linear; no model was built for this record.  
-**Parameterization:** CL/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameterization:** mechanistic.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="auc_enzalutamide cmax_enzalutamide ctrough_enzalutamide auct_enzalutamide cl_f_enzalutamide"></div>
+<div class="pk-prov-rows" hidden data-keys="auc_enzalutamide cmax_enzalutamide"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| AUC∞ (ng·h/mL) | AUC∞ | 30.0 | ng·h/mL |
-| C max (ng/mL) | Cmax | 9.45 | ng/mL |
-| C trough (μg/mL)a | Ctrough | 12.0 | μg/mL |
-| AUCτ (μg·h/mL)a | AUCt | 322 | μg·h/mL |
-| CL/F (L/h)a | CL/F | 0.52 | L/h |
+| AUC∞ (ng·h/mL) | AUC∞ | 4.23 | ng·h/mL |
+| C max (ng/mL) | Cmax | 2.18 | ng/mL |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pioglitazone/Pioglitazone_Gibbons2015_reference/Pioglitazone_Gibbons2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,9 +51,9 @@ Gibbons JA, de Vries M, Krauwinkel W, Ohtsu Y, Noukens J, van der Walt JS et al.
 
 ### Reviewer guidance
 
-**C8 unreachable/orphan compartment or unlinked metabolite.**
+**No volume or clearance — not a compartmental population PK model; c8 unreachable/orphan compartment or unlinked metabolite.**
 
-A reported unit could not be converted (AUC∞, Cmax, Ctrough and AUCt), so that value has no SI equivalent. Extracted — pioglitazone: AUC∞ 30 ng·h/mL, Cmax 9.45 ng/mL, Ctrough 12 μg/mL, AUCt 322 μg·h/mL, CL/F 0.52 L/h.
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. Extracted — pioglitazone: AUC∞ 4.23 ng·h/mL, Cmax 2.18 ng/mL.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has enzalutamide, the second reading pioglitazone; it also differs on 18 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -66,11 +63,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| AUC∞ (ng·h/mL) | `Q17` · AUC∞ | 30.0 | ng·h/mL |  |  | (h·ng)/ml | exact (1) | Tab6:row3:col1, Tab6:row3:col2, Tab6:row6:col1, Tab6:row6:col2, Tab6:row9:col1, Tab6:row9:col2, Tab6:row12:col1, Tab6:row12:col2, Tab6:row15:col1, Tab6:row15:col2, Gibbons_2015_table_5:row2:col1, Gibbons_2015_table_5:row2:col2, Gibbons_2015_table_5:row5:col1, Gibbons_2015_table_5:row5:col2, Gibbons_2015_table_5:row8:col1, Gibbons_2015_table_5:row8:col2, Gibbons_2015_table_5:row11:col1, Gibbons_2015_table_5:row11:col2 |
-| C max (ng/mL) | `Q32` · Cmax | 9.45 | ng/mL |  |  | ng/ml | space_fold (0.95) | Tab6:row4:col1, Tab6:row4:col2, Tab6:row7:col1, Tab6:row7:col2, Tab6:row10:col1, Tab6:row10:col2, Tab6:row13:col1, Tab6:row13:col2, Tab6:row16:col1, Tab6:row16:col2, Gibbons_2015_table_5:row3:col1, Gibbons_2015_table_5:row3:col2, Gibbons_2015_table_5:row6:col1, Gibbons_2015_table_5:row6:col2, Gibbons_2015_table_5:row9:col1, Gibbons_2015_table_5:row9:col2, Gibbons_2015_table_5:row12:col1, Gibbons_2015_table_5:row12:col2 |
-| C trough (μg/mL)a | `Q37` · Ctrough | 12.0 | μg/mL |  |  | μg/mL | llm_confirmed (0.6) | Gibbons_2015_table_4:row0:col1, Gibbons_2015_table_4:row0:col2, Gibbons_2015_table_4:row0:col3, Gibbons_2015_table_4:row0:col4 |
-| AUCτ (μg·h/mL)a | `Q19` · AUCt | 322 | μg·h/mL |  |  | μg·h/mL | llm_confirmed (0.6) | Gibbons_2015_table_4:row3:col1, Gibbons_2015_table_4:row3:col2, Gibbons_2015_table_4:row3:col3, Gibbons_2015_table_4:row3:col4 |
-| CL/F (L/h)a | `Q27` · CL/F | 0.52 | L/h | 1.444e-07 | m3/s | L/h | llm_confirmed (0.6) | Gibbons_2015_table_4:row4:col1 |
+| AUC∞ (ng·h/mL) | `Q17` · AUC∞ | 4.23 | ng·h/mL | 0.01523 | kg*s/m3 | (h·ng)/ml | exact (1) | Tab6:row3:col1, Tab6:row3:col2, Tab6:row6:col1, Tab6:row6:col2, Tab6:row9:col1, Tab6:row9:col2, Tab6:row12:col1, Tab6:row12:col2, Tab6:row15:col1, Tab6:row15:col2, Gibbons_2015_table_5:row2:col1, Gibbons_2015_table_5:row2:col2, Gibbons_2015_table_5:row5:col1, Gibbons_2015_table_5:row5:col2, Gibbons_2015_table_5:row8:col1, Gibbons_2015_table_5:row8:col2, Gibbons_2015_table_5:row11:col1, Gibbons_2015_table_5:row11:col2 |
+| C max (ng/mL) | `Q32` · Cmax | 2.18 | ng/mL | 2.18e-06 | kg/m3 | ng/ml | space_fold (0.95) | Tab6:row4:col1, Tab6:row4:col2, Tab6:row7:col1, Tab6:row7:col2, Tab6:row10:col1, Tab6:row10:col2, Tab6:row13:col1, Tab6:row13:col2, Tab6:row16:col1, Tab6:row16:col2, Gibbons_2015_table_5:row3:col1, Gibbons_2015_table_5:row3:col2, Gibbons_2015_table_5:row6:col1, Gibbons_2015_table_5:row6:col2, Gibbons_2015_table_5:row9:col1, Gibbons_2015_table_5:row9:col2, Gibbons_2015_table_5:row12:col1, Gibbons_2015_table_5:row12:col2 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -81,14 +75,11 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 **Interpretation flags:**
 - dropped value-less row: 'CYP substrate metabolite and exposure parameter'
-- dropped duplicate Q32 ('C max (μg/mL)a', value '16.6') — already have one for this compound
-- implicit units: 'C trough (μg/mL)a' → μg/mL (from the paper text: "The parameter label in the input list explicitly includes the unit: 'C trough (μg/mL)a'.")
-- implicit units: 'AUCτ (μg·h/mL)a' → μg·h/mL (from the paper text: "The parameter label in the input list explicitly includes the unit: 'AUCτ (μg·h/mL)a'.")
-- implicit units: 'CL/F (L/h)a' → L/h (from the paper text: "The parameter label in the input list explicitly includes the unit: 'CL/F (L/h)a'.")
-- apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=enzalutamide
+- apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=enzalutamide
 - topology: 3 first-order transfer(s) across 3 compounds → general_linear
 - template fit: none — noncompartmental model — not a compartmental parent–metabolite model
-- row roles (LLM): model_class=noncompartmental; 7/7 row label(s) assigned, 1 linked by role; re-tagged N-desmethyl enzalutamide→parent ×6, carboxylic acid metabolite→parent ×3
+- base model from table(s) without population columns (Gibbons_2015:other_prose, Gibbons_2015_table_5, Tab6); populations carboxylic acid metabolite, enzalutamide + n-desmethyl enzalutamide kept as separate records
+- row roles (LLM): model_class=noncompartmental; 7/7 row label(s) assigned, 0 linked by role; re-tagged N-desmethyl enzalutamide→parent ×6, carboxylic acid metabolite→parent ×3
 - molar mass: no plausible PubChem entry for 'carboxylic acid metabolite' ('carboxylic acid metabolite') — left in mass units
 - molar mass: none found for 'carboxylic acid metabolite' — its concentrations stay mass-only
 - review gap-fill skipped: this record measures 'enzalutamide', not pioglitazone — the review values are the parent's
@@ -162,17 +153,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |
-| C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | fail |  |  |  |
+| C0_has_structural_params | pass |  | 2 |  |
+| C0b_disposition_core | fail |  |  |  |
 | C5_dimension_Q17 | pass | [mass] * [time] / [length] ** 3 |  | ['Tab6:row3:col1', 'Tab6:row3:col2', 'Tab6:row6:col1', 'Tab6:row6:col2', 'Tab6:row9:col1', 'Tab6:row9:col2', 'Tab6:row12:col1', 'Tab6:row12:col2', 'Tab6:row15:col1', 'Tab6:row15:col2', 'Gibbons_2015_table_5:row2:col1', 'Gibbons_2015_table_5:row2:col2', 'Gibbons_2015_table_5:row5:col1', 'Gibbons_2015_table_5:row5:col2', 'Gibbons_2015_table_5:row8:col1', 'Gibbons_2015_table_5:row8:col2', 'Gibbons_2015_table_5:row11:col1', 'Gibbons_2015_table_5:row11:col2'] |
-| C5_dimension_Q19 | pass | [mass] * [time] / [length] ** 3 |  | ['Gibbons_2015_table_4:row3:col1', 'Gibbons_2015_table_4:row3:col2', 'Gibbons_2015_table_4:row3:col3', 'Gibbons_2015_table_4:row3:col4'] |
-| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Gibbons_2015_table_4:row4:col1'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Tab6:row4:col1', 'Tab6:row4:col2', 'Tab6:row7:col1', 'Tab6:row7:col2', 'Tab6:row10:col1', 'Tab6:row10:col2', 'Tab6:row13:col1', 'Tab6:row13:col2', 'Tab6:row16:col1', 'Tab6:row16:col2', 'Gibbons_2015_table_5:row3:col1', 'Gibbons_2015_table_5:row3:col2', 'Gibbons_2015_table_5:row6:col1', 'Gibbons_2015_table_5:row6:col2', 'Gibbons_2015_table_5:row9:col1', 'Gibbons_2015_table_5:row9:col2', 'Gibbons_2015_table_5:row12:col1', 'Gibbons_2015_table_5:row12:col2'] |
-| C5_dimension_Q37 | pass | [mass] / [length] ** 3 |  | ['Gibbons_2015_table_4:row0:col1', 'Gibbons_2015_table_4:row0:col2', 'Gibbons_2015_table_4:row0:col3', 'Gibbons_2015_table_4:row0:col4'] |
-| C7_apparent_coherence | pass |  |  |  |
 | C8_topology | fail |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 0.52 L/h | ['Gibbons_2015_table_4:row4:col1'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>

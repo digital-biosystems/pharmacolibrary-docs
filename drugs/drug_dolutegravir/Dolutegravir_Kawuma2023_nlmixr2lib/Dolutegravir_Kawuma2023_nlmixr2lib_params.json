@@ -1,0 +1,47 @@
+{
+ "dose_source": "WHO ATC DDD 50 mg oral (J05AJ03)",
+ "model_id": "Dolutegravir_Kawuma2023_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.4193788
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Kawuma_2023:results_prose",
+    "value_si": 15.1
+   },
+   {
+    "source": "Kawuma_2023:discussion_prose",
+    "value_si": 39.0
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 2.8611111111111115e-07,
+  "F": 1.0,
+  "MM": 0.4193788,
+  "Tlag": 738.0,
+  "VdPerKg": 0.00019,
+  "VdpPerKg": 5.0285714285714286e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 5e-05,
+  "k12": 1.875e-07,
+  "k21": 1.875e-07,
+  "ka": 0.00028026944444444445,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 9931.837297598333
+ },
+ "reference_peaks": {
+  "C_central": 0.002821931259152868
+ },
+ "stop_time": 172800.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

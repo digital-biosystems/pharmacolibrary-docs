@@ -83,7 +83,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
@@ -94,7 +94,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `values[Q17]` | 2257.7 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q75]` |  | 761.6 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q32]` |  | 761.6 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q900]` | 953.1 |  | only_one_extracted |
 
 </details>

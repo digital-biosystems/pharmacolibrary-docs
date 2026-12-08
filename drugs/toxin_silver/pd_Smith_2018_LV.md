@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> Silver ion mass AUC acts as the primary driver of cell viability loss, with silver ions causing toxicity through extracellular formation. The study identifies a consistent threshold where ~3 ng of intracellular silver ions result in a 20% loss of cellular viability, though specific PD parameters such as IC50, EC50, or rate constants are not reported in the provided text.
+> The paper states that silver ion mass within the cell directly inhibits cell viability, identifying ~3 ng of intracellular silver ions as causing 20% loss of viability. No specific PD model parameters such as Imax, IC50, Emax, kin, kout, or ke0 are provided in the text, and the mechanism is described as a direct concentration-dependent effect rather than a dynamic turnover process.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Smith_2018`
 - **model family:** `sigmoid_emax`
@@ -51,5 +51,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsilver%5D%20pd_Smith_2018_LV&body=Drug%3A%20silver%0ARecord%3A%20pd_Smith_2018_LV%0APaper%3A%20Smith_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_silver/pd_Smith_2018_LV%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsilver%5D%20pd_Smith_2018_LV&amp;body=Drug%3A%20silver%0ARecord%3A%20pd_Smith_2018_LV%0APaper%3A%20Smith_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_silver%2Fpd_Smith_2018_LV%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Silver](drugs/toxin_silver/)</sub>

@@ -28,6 +28,33 @@ _not available_
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [van_2012_11_deoxycortisol](drugs/drug_ketoconazole/pd_van_2012_11_deoxycortisol.md) | 11-deoxycortisol production ← ketoconazole · direct sigmoid Emax (Hill) effect | — | van der Pas R et al., Fluconazole inhibits human adrenocortic…, The Journal of endocrinology (2012) | [10.1530/JOE-12-0310](https://doi.org/10.1530/JOE-12-0310) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [van_2012_cortisol](drugs/drug_ketoconazole/pd_van_2012_cortisol.md) | cortisol production ← ketoconazole · direct sigmoid Emax (Hill) effect | — | van der Pas R et al., Fluconazole inhibits human adrenocortic…, The Journal of endocrinology (2012) | [10.1530/JOE-12-0310](https://doi.org/10.1530/JOE-12-0310) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=ketoconazole).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor | DrugBank actor |
+| distribution | blood | `ALB` target | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor | DrugBank actor |
+| metabolism | kidney | `CYP3A5` inhibitor, `CYP4F2` inhibitor, `UGT2B7` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP1A2` inhibitor, `CYP2A6` inhibitor, `CYP2B6` inhibitor, `CYP2C19` inhibitor, `CYP2C8` inhibitor, `CYP2C9` inhibitor, `CYP2D6` inhibitor, `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor, `CYP4F2` inhibitor, `SLCO1B1` inhibitor, `UGT1A1` inhibitor, `UGT2B7` inhibitor | DrugBank actor |
+| metabolism | lung | `CYP1A1` inducer/inhibitor, `CYP1B1` inhibitor | DrugBank actor |
+| metabolism | skin | `CYP1B1` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP1A1` inducer/inhibitor, `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor, `UGT1A1` inhibitor, `UGT2B7` inhibitor | DrugBank actor |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor, `ABCB11` inhibitor | DrugBank actor |
+| — | adipose tissue | `CYP19A1` inhibitor | DrugBank actor |
+| — | adrenal gland | `CYP11B1` inhibitor, `CYP17A1` inhibitor | DrugBank actor |
+| — | ovary | `CYP19A1` inhibitor | DrugBank actor |
+| — | prostate gland | `AR` binder | DrugBank actor |
+| — | testis | `CYP17A1` inhibitor, `CYP19A1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: CYP21A2 (inhibitor), CYP4F12 (inhibitor), ERG11 (inhibitor), KCNH2 (inhibitor), NR1I2 (target), NR1I3 (target), SHBG (target), UGT1A7 (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -40,7 +67,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:36 | 0:03 | 0/0/0 | 5/0/0 | 0/0/0 | 3,183/134 | einfracz / qwen3.8-27b | 48 | 5/38 | 46/2 | 0 |
+| 2026-12-08 03:34 | 0:01 | 0/0/0 | 5/0/0 | 0/0/0 | 1,288/84 | einfracz / qwen3.8-27b | 48 | 5/38 | 46/2 | 0 |
 
 ## Coverage
 
@@ -81,6 +108,7 @@ _not available_
 | popPK | Del_2022 | irrelevant | 0 | 0 | The study investigates the ocular pharmacokinetics of acetaminophen, brimonidine, cefuroxime axetil, and sunitinib in rabbits; ketoconazole is only mentioned in the introduction as a CYP substrate example and is not dosed or analyzed. |
 | PGx | Dorian_2010 | not_relevant | 0 | 0 | The paper discusses dronedarone pharmacokinetics and mentions ketoconazole only as a CYP3A4 inhibitor causing drug-drug interactions, not as a drug whose PK/PD is altered by a gene variant. |
 | popPK | Dresser_2000 | irrelevant | 0 | 0 | The paper is a review of CYP3A4 inhibition where ketoconazole is mentioned only as an inhibitor/comparator, not as the subject drug for PK parameter estimation. |
+| popPK | Dua_2010_PAGE | irrelevant | 0 | 0 | The paper focuses on the pharmacokinetics of SB-773812, using ketoconazole only as a CYP3A4 inhibitor for drug-drug interaction assessment, and does not report quantitative PK parameters for ketoconazole itself. |
 | popPK | Duan_2011 | irrelevant | 0 | 0 | The study simulates the pharmacokinetics of midazolam (the substrate) to evaluate DDI methodology, and does not report quantitative PK parameters for ketoconazole (the inhibitor). |
 | popPK | Dutreix_2004 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of imatinib (the subject drug) with ketoconazole acting as a CYP3A4 inhibitor/comparator, and no PK parameters for ketoconazole itself are reported. |
 | popPK | Eisenmann_2021 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of ibrutinib, with ketoconazole used only as a CYP3A inhibitor/comparator agent. |
@@ -105,6 +133,8 @@ _not available_
 | popPK | Haeba_2008 | irrelevant | 0 | 0 | The study is an ecotoxicology investigation of endocrine disruption in Daphnia magna, not a pharmacokinetic study, and reports no disposition parameters for ketoconazole. |
 | PGx | Hall_1987 | not_relevant | 0 | 0 | The paper focuses on mephenytoin metabolism and only mentions ketoconazole as a non-inhibitor in an in vitro assay, without reporting any pharmacogenomic effects on ketoconazole PK/PD. |
 | PGx | Halliday_1995 | not_relevant | 0 | 0 | The paper investigates the metabolism of halofantrine and its interaction with CYP enzymes, not the pharmacokinetics or pharmacodynamics of ketoconazole. |
+| popPK | Hatley_2016_PAGE | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics and DDI of paroxetine (victim drug), using ketoconazole only as a simulated inhibitor agent without reporting PK parameters for ketoconazole itself. |
+| PGx | Hatley_2016_PAGE | not_relevant | 2 | 5 | The paper simulates DDI between paroxetine and ketoconazole, using ketoconazole only as a CYP3A4 inhibitor to demonstrate the victim drug's (paroxetine) metabolic shifts; it does not report pharmacogenomic effects on the PK or PD parameters of ketoconazole itself. |
 | PGx | Hayes_1991 | not_relevant | 0 | 0 | The paper studies the effect of ketoconazole on a vitamin D enzyme in a cell line, not the pharmacokinetics or pharmacodynamics of ketoconazole itself. |
 | popPK | Huntjens_2026 | irrelevant | 0 | 0 | The study evaluates the pharmacokinetics of mocravimod, not ketoconazole. |
 | PGx | Iwata_2004 | not_relevant | 0 | 0 | The paper characterizes CYP3A4 inhibition by Schisandra components and compares potency to ketoconazole, but does not report any pharmacogenomic effect (gene variant/genotype) on the PK or PD of ketoconazole. |
@@ -126,10 +156,12 @@ _not available_
 | popPK | Kim_1995 | irrelevant | 0 | 0 | The study focuses on the gene expression and induction of microsomal epoxide hydrolase by ketoconazole, not on the pharmacokinetic disposition parameters (CL, V, ka) of the drug itself. |
 | popPK | Kotegawa_2002 | irrelevant | 2 | 0 | The study focuses on the pharmacokinetics of midazolam (the subject drug) and ketoconazole acts as a perpetrator/inhibitor, with no quantitative PK parameters reported for ketoconazole itself. |
 | popPK | Kourentas_2016 | irrelevant | 1 | 0 | The study is an in vitro methodology development for gastrointestinal transfer using ketoconazole as a model drug, not a pharmacokinetic study reporting systemic disposition parameters (CL, V, ka) for the drug. |
+| popPK | Krollik_2023_PAGE | irrelevant | 1 | 0 | The study focuses on in vitro/in silico precipitation modeling and fraction absorbed (Fa) predictions, not quantitative population pharmacokinetic parameters (CL, V, ka) for ketoconazole. |
 | popPK | Lacy_2017 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of cabozantinib, with ketoconazole serving only as a CYP3A4 inhibitor probe to assess drug-drug interactions, not as the subject drug. |
 | PGx | Lang_2020 | not_relevant | 0 | 0 | The paper focuses on PBPK/PD modeling of ivabradine and its interaction with ketoconazole, but does not report any pharmacogenomic effects (gene variants) on PK or PD parameters. |
 | PGx | Le_2020 | not_relevant | 0 | 0 | The paper investigates quetiapine metabolism using molecular networking and does not report pharmacogenomic effects on ketoconazole PK/PD parameters. |
 | popPK | Lee_2025 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for everolimus, not ketoconazole. |
+| popPK | Leil_2013_PAGE | irrelevant | 0 | 0 | Ketoconazole is used as a comparator drug to model CYP3A inhibition effects on midazolam and endogenous markers, not as the subject of a PK disposition study. |
 | popPK | Li_2018 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of dictamnine (DTN) in mice, using ketoconazole only as a CYP3A4 inhibitor to modulate DTN metabolism, not as the subject drug. |
 | popPK | Li_2023 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics and toxicity of retrorsine, with ketoconazole used only as a co-administered inhibitor/comparator. |
 | PGx | Lindh_2003 | not_relevant | 0 | 0 | The paper studies the effect of ketoconazole on venlafaxine pharmacokinetics, not the effect of a gene variant on ketoconazole pharmacokinetics or pharmacodynamics. |
@@ -140,6 +172,7 @@ _not available_
 | popPK | Maccecchini_2024 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of Posiphen, and ketoconazole is only mentioned as an in-vitro CYP3A4 inhibitor to demonstrate metabolic pathways, not as the subject drug. |
 | PGx | Malhotra_2009 | not_relevant | 0 | 0 | The paper reports drug-drug interactions (ketoconazole as an inhibitor) and CYP2D6 phenotype differences for fesoterodine, but does not report a pharmacogenomic effect on the PK/PD parameters of ketoconazole itself. |
 | PGx | Malhotra_2014 | not_relevant | 0 | 0 | The paper is a review of pharmacogenomic considerations in Barth syndrome and mentions ketoconazole only as a potential therapeutic agent to augment cardiolipin levels, without reporting any gene-variant effects on its PK or PD parameters. |
+| popPK | Marok_2022_PAGE | relevant | 7 | 2 | The paper describes a PBPK model for ketoconazole, but the extracted evidence only provides qualitative model performance metrics (GMFE) and literature references, lacking the specific numeric PK parameter values (CL, V, etc.) within the text provided. |
 | popPK | Marques_2024 | irrelevant | 0 | 0 | The paper is a general review of in silico approaches in precision medicine and does not report any quantitative pharmacokinetic parameters for ketoconazole. |
 | PGx | Marsousi_2018 | not_relevant | 0 | 0 | The paper focuses on drug-drug interactions (DDIs) and PBPK model validation, not on pharmacogenomic effects of gene variants on ketoconazole PK/PD. |
 | popPK | McEneny-King_2015 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of donepezil binding, where ketoconazole is used only as a reference inhibitor, and no pharmacokinetic parameters for ketoconazole are reported. |
@@ -147,12 +180,15 @@ _not available_
 | popPK | McLachlan_1998 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of cyclosporine, with ketoconazole serving only as a metabolic inhibitor/comparator. |
 | popPK | Mendes_2020 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of paclitaxel, with ketoconazole serving only as a co-administered inhibitor in a drug-drug interaction simulation. |
 | PGx | Michalets_2000 | not_relevant | 0 | 0 | The paper discusses drug-drug interactions (CYP3A4 inhibition) involving ketoconazole, not pharmacogenomic effects of gene variants on ketoconazole PK/PD. |
+| popPK | Mishra_2012_PAGE | irrelevant | 0 | 0 | The study models domperidone's pharmacokinetics and QTc prolongation, using ketoconazole only as a CYP3A inhibitor/co-administered drug, and does not report PK parameters for ketoconazole. |
 | popPK | Mudra_2010 | irrelevant | 0 | 0 | Ketoconazole is used only as a co-administered inhibitor to characterize the pharmacokinetics of atenolol and verapamil, not as the subject drug. |
 | popPK | Ngo_2023 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of rivaroxaban, and ketoconazole is only mentioned as a literature comparator for drug-drug interactions, not as the subject drug. |
 | popPK | Nielsen_2015 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic assay (H295R cell line) investigating endocrine disruption and steroidogenesis, not a pharmacokinetic study reporting disposition parameters for ketoconazole. |
 | PGx | Niemi_2003 | not_relevant | 0 | 0 | The paper discusses drug-drug interactions involving rifampicin and ketoconazole, not pharmacogenomic effects of gene variants on ketoconazole PK/PD. |
 | PGx | Niwa_2014 | not_relevant | 0 | 0 | The paper reviews drug-drug interactions (CYP inhibition) of antifungals, not pharmacogenomic effects of gene variants on ketoconazole PK/PD. |
 | PGx | Ogasawara_2020 | not_relevant | 0 | 0 | The study investigates a drug-drug interaction (ketoconazole inhibiting fedratinib metabolism) rather than a pharmacogenomic effect of a gene variant on ketoconazole's PK or PD. |
+| popPK | OlivaresMorales_2016_PAGE | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of oxybutynin and its metabolite, with ketoconazole used only as a comparator in a simulated drug-drug interaction study, not as the subject drug for PK parameter estimation. |
+| popPK | OlivaresMorales_2018_PAGE | irrelevant | 0 | 0 | The paper is a simulation study using ketoconazole only as a comparator/inhibitor for oxybutynin, and does not report original quantitative PK parameters for ketoconazole itself. |
 | PGx | Parasrampuria_2016 | not_relevant | 0 | 0 | The paper reports drug-drug interactions (ketoconazole inhibiting edoxaban metabolism/transport) in a general population, not a pharmacogenomic effect based on specific gene variants or genotypes. |
 | popPK | Park_2014 | irrelevant | 0 | 0 | The study evaluates the antiparasitic efficacy of ketoconazole in ascidians, not its pharmacokinetic parameters. |
 | popPK | Peron_2017 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological investigation of antiparasitic activity and drug combinations, containing no pharmacokinetic parameters for ketoconazole. |
@@ -167,6 +203,7 @@ _not available_
 | PGx | Ren_2021 | not_relevant | 0 | 0 | The paper focuses on a PBPK model for drug-drug interactions (CYP3A4 inhibition) and does not report pharmacogenomic effects (gene variants) on ketoconazole PK/PD. |
 | popPK | Ridtitid_2007 | irrelevant | 1 | 0 | The study reports pharmacokinetic parameters for praziquantel, with ketoconazole serving only as a co-administered CYP3A4 inhibitor. |
 | PGx | Ridtitid_2007 | not_relevant | 0 | 0 | The study investigates a drug-drug interaction (ketoconazole inhibiting praziquantel metabolism) in a general population, not a pharmacogenomic effect based on genetic variants. |
+| popPK | Rose_2017_ACoP | irrelevant | 2 | 0 | The paper describes a PBPK modeling approach to predict drug-drug interactions but does not report quantitative population PK parameters (CL, V, etc.) for ketoconazole, and specific numeric values are limited to AUC reductions in simulations rather than parameter estimates. |
 | PGx | Rytkönen_2020 | not_relevant | 0 | 0 | The paper focuses on drug-drug interactions (DDI) involving ketoconazole as a perpetrator, not on pharmacogenomic effects (gene variants) on ketoconazole's PK/PD. |
 | PGx | Santos_2000 | not_relevant | 0 | 0 | The paper focuses on the metabolism of irinotecan (CPT-11) by CYP3A4/3A5, and ketoconazole is only mentioned as a non-specific inhibitor used to confirm enzyme involvement, not as the subject of a pharmacogenomic study. |
 | PGx | Schmider_1995 | not_relevant | 0 | 0 | The paper studies the metabolism of amitriptyline and the inhibitory effect of ketoconazole on CYP3A, but does not report a pharmacogenomic effect on the PK/PD of ketoconazole itself. |
@@ -200,6 +237,7 @@ _not available_
 | popPK | Watt_2026 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for methadone, not ketoconazole. |
 | popPK | Weigand_2020 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of ferroptosis in adrenal cancer cells where ketoconazole is used solely as a steroidogenesis inhibitor to modulate cell death, not as a subject of pharmacokinetic analysis. |
 | popPK | Wen_2024 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of dexamethasone, not ketoconazole. |
+| popPK | Wendl_2012_PAGE | irrelevant | 3 | 0 | The paper describes a WB-PBPK model for ketoconazole, which is relevant to PK, but the abstract is a summary of a poster/conference proceeding that does not list specific quantitative parameter values (CL, V, etc.) within the provided evidence. |
 | popPK | Wendling_2015 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of mavoglurant, with ketoconazole serving only as a co-administered drug for drug-drug interaction assessment. |
 | popPK | Westra_2025 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of osimertinib and its metabolite AZ5104, with ketoconazole mentioned only as a hypothetical comparator for CYP3A4 inhibition. |
 | popPK | Westra_2026 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of venetoclax, with ketoconazole mentioned only as a background comparator for CYP3A4 inhibition. |

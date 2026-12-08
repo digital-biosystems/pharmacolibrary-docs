@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;2,3,7,8-Tetrachlorodibenzofuran&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/&quot;},{&quot;label&quot;:&quot;Steward_1996 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_DeVito1995_reference&quot;,&quot;label&quot;:&quot;DeVito_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_DeVito1995_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_Ioannou1983_reference&quot;,&quot;label&quot;:&quot;Ioannou_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Ioannou1983_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_Steward1996_reference&quot;,&quot;label&quot;:&quot;Steward_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Steward1996_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_Muir1992_reference&quot;,&quot;label&quot;:&quot;Muir_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Muir1992_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_Ioannou1983_reference&quot;,&quot;label&quot;:&quot;Ioannou_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Ioannou1983_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_DeVito1995_reference&quot;,&quot;label&quot;:&quot;DeVito_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_DeVito1995_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_Muir1992_reference&quot;,&quot;label&quot;:&quot;Muir_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Muir1992_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_Steward1996_reference&quot;,&quot;label&quot;:&quot;Steward_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Steward1996_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # 2,3,7,8-Tetrachlorodibenzofuran — `D_2378Tetrachlorodibenzofuran_Steward1996_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> The tetrachlorodibenzofuran record was held back because abstract-only statistics lacked terminal phase volumes for the 0.36 microgram/kg body burden.
 
-<div class="pk-model-meta" hidden drug="2,3,7,8-Tetrachlorodibenzofuran" model-id="D_2378Tetrachlorodibenzofuran_Steward1996_reference" status="extracted" stale="false" population="channel catfish (Ictalurus punctatus)" measured-compound="TCDF equivalents" parameterization="mechanistic" topology="retention"></div>
+<div class="pk-model-meta" hidden drug="2,3,7,8-Tetrachlorodibenzofuran" model-id="D_2378Tetrachlorodibenzofuran_Steward1996_reference" status="needs_review" stale="false" population="channel catfish (Ictalurus punctatus)" measured-compound="TCDF equivalents" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Steward AR, Maslanka R, Stuart KG, Kumar S, Sikka HC. Disposition and metabolism of 2,3,7,8-tetrachlorodibenzofuran by channel catfish (Ictalurus punctatus). Toxicology and applied pharmacology 139(2):430–436 (1996).
@@ -31,6 +31,8 @@ Steward AR, Maslanka R, Stuart KG, Kumar S, Sikka HC. Disposition and metabolism
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="body_burden_tcdf_equivalents t1_2z_tcdf_equivalents"></div>
 
 | label | parameter | value | unit |
@@ -42,7 +44,7 @@ Steward AR, Maslanka R, Stuart KG, Kumar S, Sikka HC. Disposition and metabolism
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.375). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.375). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,9 +54,13 @@ Steward AR, Maslanka R, Stuart KG, Kumar S, Sikka HC. Disposition and metabolism
 
 ### Reviewer guidance
 
+**The tetrachlorodibenzofuran record was held back because abstract-only statistics lacked terminal phase volumes for the 0.36 microgram/kg body burden.**
+
+The record was constructed from the abstract alone, so summary statistics stood in for a fitted model. The second reader disagreed on half-life values, citing 3.6 days instead of the 5.0 days in this record. One reader also identified a liver concentration of 5.7 that this record left null. These discrepancies resulted in a 0.375 agreement ratio across compared fields. Extracted — TCDF equivalents: body_burden 0.36 microgram/kg, t1/2z 5 days.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has 2,3,7,8-tetrachlorodibenzofuran (TCDF), the second reading 2,3,7,8-Tetrachlorodibenzofuran; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 
@@ -131,6 +137,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q57 | pass | [time] |  | ['Steward_1996:abstract'] |
 | C8_topology | pass |  |  |  |
 
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | retainedFraction (measured=TCDF equivalents) | retainedFraction |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.375 (3 of 8 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.375 | cross-check contradicted by a second reader: verdict disputed; agreement 0.375 (3 of 8 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -151,6 +169,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Steward1996_reference/D_2378Tetrachlorodibenzofuran_Steward1996_reference_sbml.zip" download>D_2378Tetrachlorodibenzofuran_Steward1996_reference_sbml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Steward1996_reference/D_2378Tetrachlorodibenzofuran_Steward1996_reference_cellml.zip" download>D_2378Tetrachlorodibenzofuran_Steward1996_reference_cellml.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

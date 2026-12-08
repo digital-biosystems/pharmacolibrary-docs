@@ -4,11 +4,11 @@
 
 # Englumafusp alfa — `EnglumafuspAlfa_Krishnan2025_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
 > The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="Englumafusp alfa" model-id="EnglumafuspAlfa_Krishnan2025_reference" status="rejected" stale="false" population="patients with relapsed/refractory aggressive Non Hodgkin Lymphoma" measured-compound="englumafusp_alfa" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="Englumafusp alfa" model-id="EnglumafuspAlfa_Krishnan2025_reference" status="needs_review" stale="false" population="patients with relapsed/refractory aggressive Non Hodgkin Lymphoma" measured-compound="englumafusp_alfa" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Sreenath Krishnan, Koorosh Korfi, Sylvia Herter, Marie-Helene Wasmer, Isabel Prieto, Heather Hinton et al. An Integrative Pharmacometric Approach Supports the Dose Selection Proposal of Englumafusp Alfa, a New Molecular Entity with No Single Agent Activity Developed in Combination. PAGE 33 (2025) (2025).
@@ -21,27 +21,25 @@ Sreenath Krishnan, Koorosh Korfi, Sylvia Herter, Marie-Helene Wasmer, Isabel Pri
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_englumafusp_alfa v1_englumafusp_alfa v2_englumafusp_alfa vmax_englumafusp_alfa km_englumafusp_alfa"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_englumafusp_alfa v1_englumafusp_alfa v2_englumafusp_alfa"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance | CL | 0.186 | L/day |
 | V1 | V1 | 3.4 | L |
 | V2 | V2 | 2.82 | L |
-| Vm | Vmax | 0.781 | L/day |
-| Km | Km | 0.167 | mg/day |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_englumafusp_alfa/EnglumafuspAlfa_Krishnan2025_reference/EnglumafuspAlfa_Krishnan2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.214). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.214). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,8 +60,6 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 | Clearance | `Q22` · CL | 0.186 | L/day | 2.153e-09 | m3/s | l/d | exact (1) | Krishnan_2025_PAGE_2:abstract |
 | V1 | `Q63` · V1 | 3.4 | L | 0.0034 | m3 | l | exact (1) | Krishnan_2025_PAGE_2:abstract, Krishnan_2025_PAGE_2:abstract |
 | V2 | `Q64` · V2 | 2.82 | L | 0.00282 | m3 | l | exact (1) | Krishnan_2025_PAGE_2:abstract, Krishnan_2025_PAGE_2:abstract |
-| Vm | `Q66` · Vmax | 0.781 | L/day |  |  | l/d | special_case (0.95) | Krishnan_2025_PAGE_2:abstract, Krishnan_2025_PAGE_2:abstract |
-| Km | `Q1` · Km | 0.167 | mg/day |  |  | mg/d | exact (1) | Krishnan_2025_PAGE_2:abstract, Krishnan_2025_PAGE_2:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -75,15 +71,15 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 **Interpretation flags:**
 - dropped value-less row: 'Cavg,ss'
 - unit_dimension_mismatch: 'Vm' → Q66 (unit '[length] ** 3 / [time]' vs ontology '[mass] / [time]') — route to review
+- 'Vm' left out of the parameters: its unit 'L/day' cannot be Q66 (Vmax) — see dimension_conflicts
 - unit_dimension_mismatch: 'Km' → Q1 (unit '[mass] / [time]' vs ontology '[mass] / [length] ** 3') — route to review
+- 'Km' left out of the parameters: its unit 'mg/day' cannot be Q1 (Km) — see dimension_conflicts
 - dropped duplicate Q22 ('CL', value 42) — already have one for this compound
 - dropped unlinked row (NIL): 'Dose Gx' — extend the ontology if this is a real PK parameter (source ['Krishnan_2025_PAGE_2:abstract'])
 - dropped unlinked row (NIL): 'Dose Hx' — extend the ontology if this is a real PK parameter (source ['Krishnan_2025_PAGE_2:abstract'])
 - dropped unlinked row (NIL): 'Dose Fx' — extend the ontology if this is a real PK parameter (source ['Krishnan_2025_PAGE_2:abstract'])
 - dropped unlinked row (NIL): 'exposure overlap' — extend the ontology if this is a real PK parameter (source ['Krishnan_2025_PAGE_2:abstract', 'Krishnan_2025_PAGE_2:abstract'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=englumafusp_alfa
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- status held at "Needs review" — not promoted
 - molar mass: none found for 'englumafusp_alfa' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
@@ -127,14 +123,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |
+| C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q1 | fail | [mass] / [length] ** 3 | mg/day ([mass] / [time]) | ['Krishnan_2025_PAGE_2:abstract', 'Krishnan_2025_PAGE_2:abstract'] |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Krishnan_2025_PAGE_2:abstract'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Krishnan_2025_PAGE_2:abstract', 'Krishnan_2025_PAGE_2:abstract'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Krishnan_2025_PAGE_2:abstract', 'Krishnan_2025_PAGE_2:abstract'] |
-| C5_dimension_Q66 | fail | [mass] / [time] | L/day ([length] ** 3 / [time]) | ['Krishnan_2025_PAGE_2:abstract', 'Krishnan_2025_PAGE_2:abstract'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.186 | ['Krishnan_2025_PAGE_2:abstract'] |
 | C8_topology | fail |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 0.00775 L/h | ['Krishnan_2025_PAGE_2:abstract'] |
@@ -151,9 +145,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

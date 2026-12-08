@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> param_derived: model built from a non-compartmental / descriptive PK analysis, not a model the paper fitted; volume derived as CL·t½/ln2.
+> cross_check_disputed; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="cilazapril" model-id="Cilazapril_Williams1989v2_reference" status="needs_review" stale="false" population="elderly and young healthy volunteers" measured-compound="cilazapril" parameterization="mechanistic" topology="1C"></div>
 
@@ -42,7 +42,7 @@ Williams PE, Brown AN, Rajaguru S, Walters GE, McEwen J, Durnin C. A pharmacokin
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.231). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.2). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,11 +52,11 @@ Williams PE, Brown AN, Rajaguru S, Walters GE, McEwen J, Durnin C. A pharmacokin
 
 ### Reviewer guidance
 
-**param_derived: model built from a non-compartmental / descriptive PK analysis, not a model the paper fitted; volume derived as CL·t½/ln2.**
+**cross_check_disputed; x1_cross_check.**
 
 Extracted — cilazapril: CL 89 ml min-1, V 322 L.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q19: this record has 46.4, the second reading none; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q26: this record has 29, the second reading none; it also differs on 7 more fields. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -80,27 +80,25 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.231 (3/13 fields) | 10 |
+| `gpt-oss-120b` | partly confirmed | 0.2 (2/10 fields) | 8 |
 
-<details><summary>10 field discrepancies</summary>
+<details><summary>8 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `values[Q19]` | 46.4 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q22]` | 89 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q26]` | 29 | 12.8 | mismatch |
+| `gpt-oss-120b` | `values[Q26]` | 29 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q322]` | 95.1 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q323]` |  | 95.1 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q38]` |  | 72.4 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q44]` |  | 43 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q32]` | 11.5 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q56]` | 1.9 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q57]` | 41.8 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q59]` | 2.9 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q84]` | 43 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q86]` |  | 22.2 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q88]` |  | 74.4 | only_one_extracted |
 
 </details>
 
@@ -126,15 +124,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=cilazapril) | C_central | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
-| T6_deviations | pass |  |  | no engineer deviations to adjudicate |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=cilazapril) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check | fail | no second reader contradicts | verdict partial; agreement 0.2 (2 of 10 compared fields agree, 8 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.2 | cross-check agreement 0.2 is below 0.5: verdict partial; agreement 0.2 (2 of 10 compared fields agree, 8 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

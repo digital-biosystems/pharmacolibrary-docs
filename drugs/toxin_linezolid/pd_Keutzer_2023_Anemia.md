@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> A Gompertz time-to-event model describes linezolid trough concentration (Cmin, mg/L) increasing the instantaneous risk of developing anemia, where a Cmin of 1.4 mg/L corresponds to a cumulative probability of developing anemia within 6 months. Key parameters include a scale factor of 0.004 day−1, a shape factor of −0.0056, and a risk coefficient of 0.417 (mg/L)−1 describing the exposure-response relationship.
+> Linezolid trough concentration (Cmin) was identified as the only risk factor for the time-to-onset of anemia in a Gompertz time-to-event model, where increasing Cmin increases the hazard proportionally with a coefficient of 0.417 (mg/L)−1. The paper does not specify the biological mechanism (e.g., production inhibition) by which linezolid causes anemia, only the statistical association between exposure and event time.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Keutzer_2023`
 - **model family:** `tte`
@@ -57,6 +57,7 @@ Keutzer L et al., Derivation and Clinical Utility of Safe…, Pharmaceuticals (B
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -68,5 +69,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blinezolid%5D%20pd_Keutzer_2023_Anemia&body=Drug%3A%20linezolid%0ARecord%3A%20pd_Keutzer_2023_Anemia%0APaper%3A%20Keutzer_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_linezolid/pd_Keutzer_2023_Anemia%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blinezolid%5D%20pd_Keutzer_2023_Anemia&amp;body=Drug%3A%20linezolid%0ARecord%3A%20pd_Keutzer_2023_Anemia%0APaper%3A%20Keutzer_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_linezolid%2Fpd_Keutzer_2023_Anemia%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Linezolid](drugs/toxin_linezolid/)</sub>

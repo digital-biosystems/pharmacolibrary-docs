@@ -15,7 +15,7 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Won_2026_PAGE_sIgE](drugs/drug_lesigercept/pd_Won_2026_PAGE_sIgE.md) | free IgE ← lesigercept · target-mediated drug disposition | — | Heejae Won et al., POPULATION PHARMACOKINETIC/PHARMACODYNA…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Won_2026_PAGE_sIgE](drugs/drug_lesigercept/pd_Won_2026_PAGE_sIgE.md) | free IgE ← lesigercept · target-mediated drug disposition | — | Heejae Won et al., POPULATION PHARMACOKINETIC/PHARMACODYNA…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -29,7 +29,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:21 | 0:08 | 0/0/0 | 0/1/0 | 0/0/0 | 10,527/1,062 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 00:21 | 0:08 | 0/0/0 | 1/0/0 | 0/0/0 | 10,527/1,062 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 

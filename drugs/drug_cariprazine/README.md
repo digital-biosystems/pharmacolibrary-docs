@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N05A&quot;,&quot;href&quot;:&quot;atc/N05A.md&quot;},{&quot;label&quot;:&quot;cariprazine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;pd_Girgis_2016_OCC_D2&quot;,&quot;label&quot;:&quot;Girgis_2016 \u00b7 OCC_D2&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cariprazine/pd_Girgis_2016_OCC_D2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Girgis_2016_OCC_D3&quot;,&quot;label&quot;:&quot;Girgis_2016 \u00b7 OCC_D3&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cariprazine/pd_Girgis_2016_OCC_D3.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Periclou_2020_PANSS_total&quot;,&quot;label&quot;:&quot;Periclou_2020 \u00b7 PANSS total&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cariprazine/pd_Periclou_2020_PANSS_total.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Periclou_2020_YMRS_total&quot;,&quot;label&quot;:&quot;Periclou_2020 \u00b7 YMRS total&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cariprazine/pd_Periclou_2020_YMRS_total.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;pd_Periclou_2020_PANSS_total&quot;,&quot;label&quot;:&quot;Periclou_2020 \u00b7 PANSS total&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cariprazine/pd_Periclou_2020_PANSS_total.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Periclou_2020_YMRS_total&quot;,&quot;label&quot;:&quot;Periclou_2020 \u00b7 YMRS total&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cariprazine/pd_Periclou_2020_YMRS_total.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Girgis_2016_OCC_D2&quot;,&quot;label&quot;:&quot;Girgis_2016 \u00b7 OCC_D2&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cariprazine/pd_Girgis_2016_OCC_D2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Girgis_2016_OCC_D3&quot;,&quot;label&quot;:&quot;Girgis_2016 \u00b7 OCC_D3&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cariprazine/pd_Girgis_2016_OCC_D3.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # cariprazine
 
@@ -21,13 +21,13 @@ Cariprazine is an atypical antipsychotic used to treat schizophrenia and bipolar
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| cariprazine | parent | 427.41 | C21H32Cl2N4O | DrugBank | [11154555](https://pubchem.ncbi.nlm.nih.gov/compound/11154555) | Periclou_2021 |
-| desmethyl-cariprazine (DCAR) | metabolite | 413.387 | C20H30Cl2N4O | PubChem | [11338928](https://pubchem.ncbi.nlm.nih.gov/compound/11338928) | Periclou_2021 |
-| didesmethyl-cariprazine (DDCAR) | metabolite | 399.36 | C19H28Cl2N4O | PubChem | [11200383](https://pubchem.ncbi.nlm.nih.gov/compound/11200383) | Periclou_2021 |
+| cariprazine | parent | 427.41 | C21H32Cl2N4O | DrugBank | [11154555](https://pubchem.ncbi.nlm.nih.gov/compound/11154555) | Khariton_2013_ACoP_2, Periclou_2021 |
+| desmethyl-cariprazine (DCAR) (desmethyl-cariprazine) | metabolite | 413.387 | C20H30Cl2N4O | PubChem | [11338928](https://pubchem.ncbi.nlm.nih.gov/compound/11338928) | Khariton_2013_ACoP_2, Periclou_2021 |
+| didesmethyl-cariprazine (DDCAR) (didesmethyl-cariprazine) | metabolite | 399.36 | C19H28Cl2N4O | PubChem | [11200383](https://pubchem.ncbi.nlm.nih.gov/compound/11200383) | Khariton_2013_ACoP_2, Periclou_2021 |
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Periclou_2021 · V1</text><circle cx="227.5" cy="30.0" r="4" fill="#ef6c00"><title>Periclou_2021 · V1: 128 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Periclou_2021 · V1/F</text><circle cx="338.7" cy="46.0" r="4" fill="#ef6c00"><title>Periclou_2021 · V1/F: 266 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Periclou_2021 · CL</text><circle cx="306.4" cy="30.0" r="4" fill="#ef6c00"><title>Periclou_2021 · CL: 21.5 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Khariton_2013_ACoP_2 · CL/F</text><circle cx="315.3" cy="46.0" r="4" fill="#ef6c00"><title>Khariton_2013_ACoP_2 · CL/F: 22.8 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Periclou_2021 · V1</text><circle cx="227.5" cy="30.0" r="4" fill="#ef6c00"><title>Periclou_2021 · V1: 128 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Periclou_2021 · V1/F</text><circle cx="338.7" cy="46.0" r="4" fill="#ef6c00"><title>Periclou_2021 · V1/F: 266 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Khariton_2013_ACoP_2 · V1/F</text><circle cx="420.0" cy="62.0" r="4" fill="#ef6c00"><title>Khariton_2013_ACoP_2 · V1/F: 454 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -35,6 +35,7 @@ Cariprazine is an atypical antipsychotic used to treat schizophrenia and bipolar
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_param_coverage</sub><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Khariton_2013_ACoP_2_reference](drugs/drug_cariprazine/Cariprazine_Khariton2013_reference.md) | model (no simulator) | 1-compartment general linear | 3 | Tatiana Khariton et al., A Population PK Model for Cariprazine a… (2013) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_t_half_beta</sub><br><sub>blocking: T1_t_half_terminal</sub> | [Periclou_2021_reference](drugs/drug_cariprazine/Cariprazine_Periclou2021_reference.md) | model (no simulator) | 2-compartment general linear | 6 | Periclou A et al., Population Pharmacokinetics of Caripraz…, European journal of drug me… (2021) | [10.1007/s13318-020-00650-4](https://doi.org/10.1007/s13318-020-00650-4) |
 
 ## Pharmacodynamics (PD)
@@ -45,14 +46,14 @@ Cariprazine is an atypical antipsychotic used to treat schizophrenia and bipolar
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Girgis_2016_OCC_D3_2](drugs/drug_cariprazine/pd_Girgis_2016_OCC_D3_2.md) | D3 receptor occupancy (dose-occupancy) ← cariprazine · direct Emax (saturable) effect | — | Girgis RR et al., Preferential binding to dopamine D3 ove…, Psychopharmacology (2016) | [10.1007/s00213-016-4382-y](https://doi.org/10.1007/s00213-016-4382-y) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Periclou_2020_PANSSN](drugs/drug_cariprazine/pd_Periclou_2020_PANSSN.md) | PANSS negative subscale score ← total cariprazine (sum of cariprazine, DCAR, and DDCAR) · direct sigmoid Emax (Hill) effect | — | Periclou A et al., Relationship Between Plasma Concentrati…, Clinical and translational… (2020) | [10.1111/cts.12720](https://doi.org/10.1111/cts.12720) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Periclou_2020_PANSSP](drugs/drug_cariprazine/pd_Periclou_2020_PANSSP.md) | PANSS positive subscale score ← total cariprazine (sum of cariprazine, DCAR, and DDCAR) · direct sigmoid Emax (Hill) effect | — | Periclou A et al., Relationship Between Plasma Concentrati…, Clinical and translational… (2020) | [10.1111/cts.12720](https://doi.org/10.1111/cts.12720) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Periclou_2020_PANSS_total](drugs/drug_cariprazine/pd_Periclou_2020_PANSS_total.md) | Positive and Negative Syndrome Scale total score ← total cariprazine (sum of cariprazine, DCAR, and DDCAR) · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Periclou A et al., Relationship Between Plasma Concentrati…, Clinical and translational… (2020) | [10.1111/cts.12720](https://doi.org/10.1111/cts.12720) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Periclou_2020_YMRS_total](drugs/drug_cariprazine/pd_Periclou_2020_YMRS_total.md) | Young Mania Rating Scale total score ← total cariprazine (sum of cariprazine, DCAR, and DDCAR) · direct Emax (saturable) effect | ▶ model + simulator | Periclou A et al., Relationship Between Plasma Concentrati…, Clinical and translational… (2020) | [10.1111/cts.12720](https://doi.org/10.1111/cts.12720) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Girgis_2016_OCC_D2](drugs/drug_cariprazine/pd_Girgis_2016_OCC_D2.md) | D2 receptor occupancy ← total active cariprazine (cariprazine + DCAR + DDCAR) · direct Emax (saturable) effect | ▶ model + simulator | Girgis RR et al., Preferential binding to dopamine D3 ove…, Psychopharmacology (2016) | [10.1007/s00213-016-4382-y](https://doi.org/10.1007/s00213-016-4382-y) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Girgis_2016_OCC_D3](drugs/drug_cariprazine/pd_Girgis_2016_OCC_D3.md) | D3 receptor occupancy ← total active cariprazine (cariprazine + DCAR + DDCAR) · direct Emax (saturable) effect | ▶ model + simulator | Girgis RR et al., Preferential binding to dopamine D3 ove…, Psychopharmacology (2016) | [10.1007/s00213-016-4382-y](https://doi.org/10.1007/s00213-016-4382-y) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Periclou_2020_AKA](drugs/drug_cariprazine/pd_Periclou_2020_AKA.md) | akathisia (treatment-emergent adverse event) ← total cariprazine (TCave) · categorical (graded) response model | — | Periclou A et al., Relationship Between Plasma Concentrati…, Clinical and translational… (2020) | [10.1111/cts.12720](https://doi.org/10.1111/cts.12720) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Periclou_2020_EPS](drugs/drug_cariprazine/pd_Periclou_2020_EPS.md) | extrapyramidal symptoms without akathisia or restlessness (treatment-emergent adverse event) ← total cariprazine (TCave) · categorical (graded) response model | — | Periclou A et al., Relationship Between Plasma Concentrati…, Clinical and translational… (2020) | [10.1111/cts.12720](https://doi.org/10.1111/cts.12720) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Periclou_2020_NAV](drugs/drug_cariprazine/pd_Periclou_2020_NAV.md) | nausea and/or vomiting (treatment-emergent adverse event) ← total cariprazine (TCave) · categorical (graded) response model | — | Periclou A et al., Relationship Between Plasma Concentrati…, Clinical and translational… (2020) | [10.1111/cts.12720](https://doi.org/10.1111/cts.12720) |
-| <span class="pk-badge pk-badge--orange">Needs review</span> | [Periclou_2020_PANSS_total](drugs/drug_cariprazine/pd_Periclou_2020_PANSS_total.md) | Positive and Negative Syndrome Scale total score ← total cariprazine (sum of cariprazine, DCAR, and DDCAR) · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Periclou A et al., Relationship Between Plasma Concentrati…, Clinical and translational… (2020) | [10.1111/cts.12720](https://doi.org/10.1111/cts.12720) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Periclou_2020_PKC](drugs/drug_cariprazine/pd_Periclou_2020_PKC.md) | parkinsonism cluster (treatment-emergent adverse event) ← total cariprazine (TCave) · categorical (graded) response model | — | Periclou A et al., Relationship Between Plasma Concentrati…, Clinical and translational… (2020) | [10.1111/cts.12720](https://doi.org/10.1111/cts.12720) |
-| <span class="pk-badge pk-badge--orange">Needs review</span> | [Periclou_2020_YMRS_total](drugs/drug_cariprazine/pd_Periclou_2020_YMRS_total.md) | Young Mania Rating Scale total score ← total cariprazine (sum of cariprazine, DCAR, and DDCAR) · direct Emax (saturable) effect | ▶ model + simulator | Periclou A et al., Relationship Between Plasma Concentrati…, Clinical and translational… (2020) | [10.1111/cts.12720](https://doi.org/10.1111/cts.12720) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -66,14 +67,24 @@ Cariprazine is an atypical antipsychotic used to treat schizophrenia and bipolar
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 20:00 | 0:03 | 1/0/0 | 12/0/0 | 0/0/0 | 3,898/179 | einfracz / qwen3.8-27b | 7 | 1/6 | 7/0 | 0 |
+| 2026-12-07 16:32 | 2:33 | 2/0/0 | 12/0/0 | 0/0/0 | 45,741/14,894 | einfracz / qwen3.8-27b | 7 | 1/6 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 21 matched, 14 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Khariton_2013_ACoP_2.pdf` | Tatiana Khariton et al., A Population PK Model for Cariprazine a… (2013) | popPK | 10 |  |  | The abstract explicitly reports numeric population PK parameters (CL/F, Vc/F) for cariprazine and its metabolites in patients. |
+
+<sub>queue written 2026-12-07 16:29 UTC</sub>
 
 ## Screened and excluded
 
@@ -83,6 +94,7 @@ Cariprazine is an atypical antipsychotic used to treat schizophrenia and bipolar
 | popPK | Falkai_2023 | irrelevant | 0 | 0 | This is a post hoc efficacy/safety analysis of cariprazine in schizophrenia with no pharmacokinetic parameters reported. |
 | popPK | Girgis_2016 | irrelevant | 3 | 2 | PET receptor-occupancy study with only noncompartmental exposure summaries (Cmax, AUC, troughs) and no CL/V/ka/population-PK parameters; detailed PK values are in Supplemental Table 1 and figures not provided. |
 | popPK | Hovgesen_2025 | irrelevant | 0 | 0 | This is a clinical trial protocol for efficacy/tolerability of lithium vs cariprazine in bipolar depression, with no pharmacokinetic parameters or quantitative disposition data for cariprazine. |
+| PGx | Khariton_2013_ACoP_2 | not_relevant | 4 | 6 | The paper reports that CYP2D6 poor metabolizer status was not a statistically significant covariate for cariprazine PK, showing only a 16% increase in DDCAR exposure that was deemed not clinically relevant. |
 | popPK | Kiss_2010 | irrelevant | 0 | 0 | The paper describes in vitro and neurochemical pharmacological profiles (binding affinities and functional assays) rather than pharmacokinetic disposition parameters. |
 | PGx | Kiss_2010 | not_relevant | 0 | 0 | The paper describes the in vitro pharmacological profile and receptor affinities of cariprazine, containing no information on genetic variants, genotypes, or pharmacogenomic effects on PK/PD parameters. |
 | popPK | McIntyre_2025 | irrelevant | 0 | 0 | This is a clinical efficacy (anhedonia) post hoc analysis with no PK parameters for cariprazine. |
@@ -102,4 +114,4 @@ Cariprazine is an atypical antipsychotic used to treat schizophrenia and bipolar
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcariprazine%5D&amp;body=Drug%3A%20cariprazine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cariprazine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-06 15:24 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 16:29 UTC</sub>

@@ -31,6 +31,8 @@ Abdullah-Koolmees H, van den Nieuwendijk JF, Hoope SMKT, de Leeuw DC, Franken LG
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kp_flucloxacillin v_flucloxacillin qb_flucloxacillin cl_posaconazole kabs_posaconazole tlag_posaconazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Pharmacokinetic input parameters / Kpu Posaconazole | Kp | 7.09 | lumen |
@@ -39,6 +41,8 @@ Abdullah-Koolmees H, van den Nieuwendijk JF, Hoope SMKT, de Leeuw DC, Franken LG
 | CL (L/h) | CL | 8.02 | L/h |
 | Ka (h−1) | kabs | 0.16 | h−1 |
 | M4 (Dolton et al., 2014) Tlag | tlag | 1.79 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_posaconazole/Posaconazole_AbdullahKoolmees2024_rest_of_the_body/Posaconazole_AbdullahKoolmees2024_rest_of_the_body_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -140,5 +144,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bposaconazole%5D%20Posaconazole_AbdullahKoolmees2024_rest_of_the_body&body=Drug%3A%20posaconazole%0ARecord%3A%20Posaconazole_AbdullahKoolmees2024_rest_of_the_body%0APaper%3A%20Abdullah-Koolmees_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_posaconazole/Posaconazole_AbdullahKoolmees2024_rest_of_the_body%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bposaconazole%5D%20Posaconazole_AbdullahKoolmees2024_rest_of_the_body&amp;body=Drug%3A%20posaconazole%0ARecord%3A%20Posaconazole_AbdullahKoolmees2024_rest_of_the_body%0APaper%3A%20Abdullah-Koolmees_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_posaconazole%2FPosaconazole_AbdullahKoolmees2024_rest_of_the_body%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-12 22:01 UTC</sub>

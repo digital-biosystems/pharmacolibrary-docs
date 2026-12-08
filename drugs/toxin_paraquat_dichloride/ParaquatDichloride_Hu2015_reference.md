@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Paraquat dichloride&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/&quot;},{&quot;label&quot;:&quot;Hu_2015 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;ParaquatDichloride_Breckenridge2013_reference&quot;,&quot;label&quot;:&quot;Breckenridge_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Breckenridge2013_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ParaquatDichloride_Lacher2014_reference&quot;,&quot;label&quot;:&quot;Lacher_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Lacher2014_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ParaquatDichloride_Wunnapuk2014_reference&quot;,&quot;label&quot;:&quot;Wunnapuk_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Wunnapuk2014_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ParaquatDichloride_Liu2011_reference&quot;,&quot;label&quot;:&quot;Liu_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Liu2011_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;ParaquatDichloride_Breckenridge2013_reference&quot;,&quot;label&quot;:&quot;Breckenridge_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Breckenridge2013_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ParaquatDichloride_Lacher2014_reference&quot;,&quot;label&quot;:&quot;Lacher_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Lacher2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ParaquatDichloride_Liu2011_reference&quot;,&quot;label&quot;:&quot;Liu_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Liu2011_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ParaquatDichloride_Wunnapuk2014_reference&quot;,&quot;label&quot;:&quot;Wunnapuk_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Wunnapuk2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Only clearance was extracted — no volume; cL has no unit.
 
 <div class="pk-model-meta" hidden drug="Paraquat dichloride" model-id="ParaquatDichloride_Hu2015_reference" status="needs_review" stale="false" population="PQ-poisoned patients" measured-compound="Paraquat" parameterization="mechanistic" topology="1C"></div>
 
@@ -51,9 +51,13 @@ Hu L, Hong G, Ma J, Wang X, Lin G, Zhang X et al. Clearance rate and BP-ANN mode
 
 ### Reviewer guidance
 
+**Only clearance was extracted — no volume; cL has no unit.**
+
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Without a unit the value cannot be converted, so the model cannot use it. Extracted — paraquat dichloride: CL 73.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of is working solution added volume: this record has none, the second reading 20. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -140,6 +144,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

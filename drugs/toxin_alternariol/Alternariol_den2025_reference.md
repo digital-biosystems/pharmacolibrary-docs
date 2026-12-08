@@ -32,6 +32,8 @@ den Hollander D, De Baere S, Holvoet C, Devreese M, Antonissen G, Martens A et a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_alternariol fab_alternariol c0_alternariol cmax_alternariol tmax_alternariol t1_2z_alternariol kel_alternariol clnorm_alternariol v_alternariol fe_alternariol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0-∞ (ng*h/mL) | AUC∞ | 125.6 | ng*h/mL |
@@ -44,6 +46,8 @@ den Hollander D, De Baere S, Holvoet C, Devreese M, Antonissen G, Martens A et a
 | CL (L/(h*kg)) | CLnorm | 12.9 | h*kg |
 | Vd (L/kg) | V | 4.97 | L/kg |
 | fe (%) | fe | 3.79 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_alternariol/Alternariol_den2025_reference/Alternariol_den2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -179,5 +183,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Balternariol%5D%20Alternariol_den2025_reference&body=Drug%3A%20alternariol%0ARecord%3A%20Alternariol_den2025_reference%0APaper%3A%20den_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_alternariol/Alternariol_den2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Balternariol%5D%20Alternariol_den2025_reference&amp;body=Drug%3A%20alternariol%0ARecord%3A%20Alternariol_den2025_reference%0APaper%3A%20den_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_alternariol%2FAlternariol_den2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 14:09 UTC</sub>

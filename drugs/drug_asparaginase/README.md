@@ -24,6 +24,7 @@ Asparaginase is an enzyme antineoplastic medication used to treat lymphoblastic 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Völler_2016_PAGE_reference](drugs/drug_asparaginase/Asparaginase_Vller2016PAGE_reference.md) | — | 2-compartment (no model) | 4 | Swantje Völler et al., Dose Recommendations for Recombinant As…, PAGE (2016) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Borghorst_2012_reference](drugs/drug_asparaginase/Asparaginase_Borghorst2012_reference.md) | ▶ model + simulator | 2-compartment, IV | 4 | Borghorst S et al., Population pharmacokinetics of native E…, Pediatric hematology and on… (2012) | [10.3109/08880018.2011.627978](https://doi.org/10.3109/08880018.2011.627978) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Centanni_2026_PAGE_reference](drugs/drug_asparaginase/Asparaginase_Centanni2026_reference.md) | — | 1-compartment (no model) | 1 | Daniel Centanni et al., An Integrated Population Pharmacokineti…, PAGE (2026) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: Cl, Vd, Tlag left at base-class defaults</sub> | [Lin_2021_reference](drugs/drug_asparaginase/Asparaginase_Lin2021_reference.md) | held back | 1-compartment, oral | 4 | Lin T et al., Population Pharmacokinetic Model Develo…, Clinical pharmacology in dr… (2021) | [10.1002/cpdd.1002](https://doi.org/10.1002/cpdd.1002) |
@@ -51,13 +52,13 @@ Asparaginase is an enzyme antineoplastic medication used to treat lymphoblastic 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 23:35 | 0:59 | 5/3/0 | 1/0/0 | 0/0/0 | 34,084/9,176 | einfracz / qwen3.8-27b | 6 | 1/5 | 5/1 | 0 |
+| 2026-12-07 18:44 | 0:38 | 6/3/0 | 1/0/0 | 0/0/0 | 10,060/4,862 | einfracz / qwen3.8-27b | 6 | 1/5 | 5/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 44 matched, 20 returned
-- **screened:** 7  ·  **relevant:** 7
-- **records:** 8  ·  extracted 0  ·  needs review 5  ·  rejected 3  ·  stale 0
+- **screened:** 8  ·  **relevant:** 8
+- **records:** 9  ·  extracted 1  ·  needs review 5  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -66,9 +67,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Centanni_2026_PAGE.pdf` | Daniel Centanni et al., An Integrated Population Pharmacokineti…, PAGE (2026) | popPK | 10 |  |  | The paper presents a population PK model for peg-asparaginase with specific numeric estimates for clearance dynamics (T50, rate constants) and covariate effects, but specific typical parameter values (e.g., mean CL, V) are not explicitly listed in the abstract text. |
+| `Völler_2016_PAGE.pdf` | Swantje Völler et al., Dose Recommendations for Recombinant As…, PAGE (2016) | popPK | 10 |  |  | The paper reports a population pharmacokinetic model for recombinant asparaginase in children with all key numeric parameters (CL, V1, Q, V2) explicitly listed in the results section. |
 
-<sub>queue written 2026-12-06 23:34 UTC</sub>
+<sub>queue written 2026-12-07 18:43 UTC</sub>
 
 ## Screened and excluded
 
@@ -93,4 +94,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Basparaginase%5D&amp;body=Drug%3A%20asparaginase%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_asparaginase%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-06 23:34 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 18:43 UTC</sub>

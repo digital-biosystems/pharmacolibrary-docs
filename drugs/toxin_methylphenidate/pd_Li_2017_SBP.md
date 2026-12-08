@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The provided record indicates that methylphenidate concentrations act on Systolic Blood Pressure via a linear, additive stimulation effect, likely using a pharmacokinetic driver from a cited source. However, the paper excerpts are unavailable, so the specific potency and rate values (e.g., EC50, kout) are not stated in the provided text.
+> The record describes a linear, additive stimulatory effect of methylphenidate on Systolic Blood Pressure based on a cited PK driver, but as no full text is available, the paper does not specify the mechanism or provide any potency or rate values.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Li_2017`
 - **model family:** `linear`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmethylphenidate%5D%20pd_Li_2017_SBP&body=Drug%3A%20methylphenidate%0ARecord%3A%20pd_Li_2017_SBP%0APaper%3A%20Li_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_methylphenidate/pd_Li_2017_SBP%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmethylphenidate%5D%20pd_Li_2017_SBP&amp;body=Drug%3A%20methylphenidate%0ARecord%3A%20pd_Li_2017_SBP%0APaper%3A%20Li_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_methylphenidate%2Fpd_Li_2017_SBP%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Methylphenidate](drugs/toxin_methylphenidate/)</sub>

@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper identifies triphenyltin as associated with lethal effects measured as a time-to-event response, but does not give the concentration or dose driver or the mechanism. No potency or rate values are reported in the available text.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Gergs_2016`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

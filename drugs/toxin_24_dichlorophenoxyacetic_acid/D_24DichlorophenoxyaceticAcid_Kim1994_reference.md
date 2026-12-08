@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Transfer rate constants k12 and k21 were recorded in volume per time instead of inverse time, conflicting with their defined first-order structural meanings.
 
 <div class="pk-model-meta" hidden drug="2,4-Dichlorophenoxyacetic acid" model-id="D_24DichlorophenoxyaceticAcid_Kim1994_reference" status="rejected" stale="false" population="rat and rabbit" measured-compound="2" parameterization="mechanistic" topology="1C"></div>
 
@@ -55,9 +55,13 @@ Kim CS, Gargas ML, Andersen ME. Pharmacokinetic modeling of 2,4-dichlorophenoxya
 
 ### Reviewer guidance
 
+**Transfer rate constants k12 and k21 were recorded in volume per time instead of inverse time, conflicting with their defined first-order structural meanings.**
+
+The record lists k12 as 0.013 l/h and k21 as 0.048 l/h, units that represent volume flow rather than time constants. This dimensional mismatch contradicts the parameters' meanings as first-order transfer rate constants between central and peripheral compartments. Additionally, the record was constructed solely from the abstract, causing reported summary statistics to stand in for fitted model values. Extracted — 2: Vmax 3.45 mg/h, Km 86 mg/l, k12 0.013 l/h, k21 0.048 l/h.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Only volume was extracted — no clearance.
 
 <div class="pk-model-meta" hidden drug="Anabasine" model-id="Anabasine_Zheng2022_reference" status="needs_review" stale="false" population="rats" measured-compound="Anabasine" parameterization="apparent" topology="1C"></div>
 
@@ -57,7 +57,13 @@ Zheng L, Zhou T, Liu H, Zhou Z, Chi M, Li Y et al. Pharmacokinetics Study of Jin
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**Only volume was extracted — no clearance.**
+
+A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Extracted — anabasine: tmax 2.83 h, Cmax 7.76 ng/mL, AUC 123 hr × ng/mL, CLnorm/F 0.15 L/h/kg, V/F 3.72 L/kg, MRT 15.2 h.
+
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -141,6 +147,7 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -15,7 +15,9 @@ Satralizumab is a humanized monoclonal antibody used to treat neuromyelitis opti
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Gibiansky_2021_PAGE_reference](drugs/drug_satralizumab/Satralizumab_Gibiansky2021_reference.md) | — | 2-compartment (no model) | 7 | Leonid Gibiansky et al., Population pharmacokinetic analysis of…, PAGE (2021) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -29,13 +31,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:18 | 0:00 | 0/0/0 | 0/0/0 | 0/0/0 | 1,868/78 | einfracz / qwen3.8-27b | 3 | 0/1 | 3/0 | 0 |
+| 2026-12-07 12:48 | 1:11 | 1/0/0 | 0/0/0 | 0/0/0 | 30,937/8,129 | einfracz / qwen3.8-27b | 3 | 0/1 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 3 matched, 3 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -44,19 +46,20 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Baumann_2025_PAGE.pdf` | Hanna Silber Baumann et al., Confirming pharmacokinetic properties o…, PAGE (2025) | popPK | 7 |  |  | The paper describes a population pharmacokinetic analysis for satralizumab in humans but the abstract does not report specific numeric parameter values (CL, V, Q, etc.) and references a legacy model for the values. |
+| `Gibiansky_2021_PAGE.pdf` | Leonid Gibiansky et al., Population pharmacokinetic analysis of…, PAGE (2021) | popPK | 10 |  |  | The paper reports a population PK model for satralizumab in humans with all numeric parameter values (CL, V, Q, Ka, Vmax, Km) explicitly listed in the text. |
 
-<sub>queue written 2026-12-07 03:18 UTC</sub>
+<sub>queue written 2026-12-07 12:47 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Baumann_2025_PAGE | relevant | 7 | 0 | The paper describes a population pharmacokinetic analysis for satralizumab in humans but the abstract does not report specific numeric parameter values (CL, V, Q, etc.) and references a legacy model for the values. |
+| popPK | SilberBaumann_2023_PAGE | irrelevant | 3 | 0 | The paper discusses the design of a PK study and references existing models, but does not report specific quantitative parameter values (e.g., median CL, V) for satralizumab in this text. |
 
 
 </details>
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsatralizumab%5D&amp;body=Drug%3A%20satralizumab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_satralizumab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 12:47 UTC</sub>

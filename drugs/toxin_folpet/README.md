@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Folpet&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Folpet_Berthet2012v3_reference&quot;,&quot;label&quot;:&quot;Berthet_2012_3_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_folpet/Folpet_Berthet2012v3_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Folpet_HerediaOrtiz2013_reference&quot;,&quot;label&quot;:&quot;Heredia-Ortiz_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_folpet/Folpet_HerediaOrtiz2013_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Folpet_Berthet2012_reference&quot;,&quot;label&quot;:&quot;Berthet_2012_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_folpet/Folpet_Berthet2012_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Folpet_Berthet2012_reference&quot;,&quot;label&quot;:&quot;Berthet_2012_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_folpet/Folpet_Berthet2012_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Folpet_Berthet2012v3_reference&quot;,&quot;label&quot;:&quot;Berthet_2012_3_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_folpet/Folpet_Berthet2012v3_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Folpet_HerediaOrtiz2013_reference&quot;,&quot;label&quot;:&quot;Heredia-Ortiz_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_folpet/Folpet_HerediaOrtiz2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Folpet
 
@@ -32,7 +32,7 @@ Folpet is a protective leaf-fungicide. Its mode of action inhibits normal cell d
 
 ## Start here
 
-> **Berthet_2012_3_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> volunteers, n = 5. [Run it in the simulator](drugs/toxin_folpet/Folpet_Berthet2012v3_reference.md?tab=Simulation) · [record](drugs/toxin_folpet/Folpet_Berthet2012v3_reference.md)
+> **Berthet_2012_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> dermally exposed volunteers. [Run it in the simulator](drugs/toxin_folpet/Folpet_Berthet2012_reference.md?tab=Simulation) · [record](drugs/toxin_folpet/Folpet_Berthet2012_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -40,9 +40,9 @@ Folpet is a protective leaf-fungicide. Its mode of action inhibits normal cell d
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Berthet_2012_3_reference](drugs/toxin_folpet/Folpet_Berthet2012v3_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | Berthet A et al., Toxicokinetics of captan and folpet bio…, Journal of applied toxicolo… (2012) | [10.1002/jat.1653](https://doi.org/10.1002/jat.1653) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Heredia-Ortiz_2013_reference](drugs/toxin_folpet/Folpet_HerediaOrtiz2013_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Heredia-Ortiz R et al., Toxicokinetic modeling of folpet fungic…, Journal of applied toxicolo… (2013) | [10.1002/jat.1782](https://doi.org/10.1002/jat.1782) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: a value printed only as a range — the record carries its midpoint</sub> | [Berthet_2012_reference](drugs/toxin_folpet/Folpet_Berthet2012_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Berthet A et al., Toxicokinetics of captan and folpet bio…, Journal of applied toxicolo… (2012) | [10.1002/jat.1659](https://doi.org/10.1002/jat.1659) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Berthet_2012_3_reference](drugs/toxin_folpet/Folpet_Berthet2012v3_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | Berthet A et al., Toxicokinetics of captan and folpet bio…, Journal of applied toxicolo… (2012) | [10.1002/jat.1653](https://doi.org/10.1002/jat.1653) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Heredia-Ortiz_2013_reference](drugs/toxin_folpet/Folpet_HerediaOrtiz2013_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Heredia-Ortiz R et al., Toxicokinetic modeling of folpet fungic…, Journal of applied toxicolo… (2013) | [10.1002/jat.1782](https://doi.org/10.1002/jat.1782) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,7 +62,7 @@ Folpet is a protective leaf-fungicide. Its mode of action inhibits normal cell d
 
 - **PubMed hits:** 25 matched, 25 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 2  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

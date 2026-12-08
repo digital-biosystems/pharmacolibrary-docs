@@ -42,7 +42,7 @@ Chiang M, Back H, Lee JB, Oh S, Guo T, Girgis S et al. Pharmacokinetic Modeling 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.4). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.421). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,7 +56,7 @@ Chiang M, Back H, Lee JB, Oh S, Guo T, Girgis S et al. Pharmacokinetic Modeling 
 
 Extracted — ondansetron: CL 525 mL⋅h -1, V1 17.5 mL.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q301: this record has 2.14, the second reading none; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q301: this record has 2.14, the second reading none; it also differs on 10 more fields. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -80,14 +80,14 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.4 (8/20 fields) | 12 |
+| `gpt-oss-120b` | partly confirmed | 0.421 (8/19 fields) | 11 |
 
-<details><summary>12 field discrepancies</summary>
+<details><summary>11 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
@@ -100,8 +100,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | `gpt-oss-120b` | `values[Q348]` | 71.0 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q47]` | 3.6 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q51]` | 6.84 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q57]` | 0.638 | 0.58 | mismatch |
-| `gpt-oss-120b` | `values[Q60]` |  | 0.638 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q61]` | 1.8 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q63]` | 17.5 |  | only_one_extracted |
 
 </details>

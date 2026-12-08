@@ -24,7 +24,7 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Belgers_2011_growth](drugs/toxin_metsulfuron_methyl/pd_Belgers_2011_growth.md) | growth ← metsulfuron-methyl · inhibition effect | — | Belgers JD et al., Can time-weighted average concentration…, Chemosphere (2011) | [10.1016/j.chemosphere.2011.07.025](https://doi.org/10.1016/j.chemosphere.2011.07.025) |
+| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Data from bacteria, fungi or plants, not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">other organism</span> | [Belgers_2011_growth](drugs/toxin_metsulfuron_methyl/pd_Belgers_2011_growth.md) | growth ← metsulfuron-methyl · inhibition effect | — | Belgers JD et al., Can time-weighted average concentration…, Chemosphere (2011) | [10.1016/j.chemosphere.2011.07.025](https://doi.org/10.1016/j.chemosphere.2011.07.025) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

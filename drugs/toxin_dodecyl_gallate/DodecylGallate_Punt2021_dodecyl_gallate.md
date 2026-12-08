@@ -30,10 +30,14 @@ Punt A, Pinckaers N, Peijnenburg A, Louisse J. Development of a Web-Based Toolbo
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_dodecyl_gallate kp_dodecyl_gallate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | molecular weight (g/mol) | MW | 338.4 | g/mol |
 | logPb | Kp | 6.37 | A |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_dodecyl_gallate/DodecylGallate_Punt2021_dodecyl_gallate/DodecylGallate_Punt2021_dodecyl_gallate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -142,5 +146,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdodecyl_gallate%5D%20DodecylGallate_Punt2021_dodecyl_gallate&body=Drug%3A%20dodecyl_gallate%0ARecord%3A%20DodecylGallate_Punt2021_dodecyl_gallate%0APaper%3A%20Punt_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_dodecyl_gallate/DodecylGallate_Punt2021_dodecyl_gallate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdodecyl_gallate%5D%20DodecylGallate_Punt2021_dodecyl_gallate&amp;body=Drug%3A%20dodecyl_gallate%0ARecord%3A%20DodecylGallate_Punt2021_dodecyl_gallate%0APaper%3A%20Punt_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_dodecyl_gallate%2FDodecylGallate_Punt2021_dodecyl_gallate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 03:20 UTC</sub>

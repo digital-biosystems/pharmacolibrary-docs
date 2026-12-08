@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Anisatin&quot;,&quot;href&quot;:&quot;drugs/toxin_anisatin/&quot;},{&quot;label&quot;:&quot;Bao_2020 \u00b7 iv_0_5_mg_kg&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Anisatin_Bao2020_iv_0_5_mg_kg&quot;,&quot;label&quot;:&quot;Bao_2020_iv_0_5_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_anisatin/Anisatin_Bao2020_iv_0_5_mg_kg.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Anisatin_Bao2020_po_1_mg_kg&quot;,&quot;label&quot;:&quot;Bao_2020_po_1_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_anisatin/Anisatin_Bao2020_po_1_mg_kg.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Anisatin_Bao2020_iv_0_5_mg_kg&quot;,&quot;label&quot;:&quot;Bao_2020_iv_0_5_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_anisatin/Anisatin_Bao2020_iv_0_5_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Anisatin_Bao2020_po_1_mg_kg&quot;,&quot;label&quot;:&quot;Bao_2020_po_1_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_anisatin/Anisatin_Bao2020_po_1_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Anisatin — `Anisatin_Bao2020_iv_0_5_mg_kg`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> Anisatin’s terminal half-life was 1.42 h versus the paper’s 5.1 h, and its absorption-rate parameter lacked a reported estimate, so the record was held back.
 
-<div class="pk-model-meta" hidden drug="Anisatin" model-id="Anisatin_Bao2020_iv_0_5_mg_kg" status="extracted" stale="false" population="mice" measured-compound="Anisatin" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Anisatin" model-id="Anisatin_Bao2020_iv_0_5_mg_kg" status="needs_review" stale="false" population="mice" measured-compound="Anisatin" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Bao X, Jiang X, Ma J, Wang X, Zhou Q. Bioavailability and Pharmacokinetics of Anisatin in Mouse Blood by Ultra-Performance Liquid Chromatography-Tandem Mass Spectrometry. BioMed research international 2020:8835447 (2020).
@@ -33,6 +33,8 @@ Bao X, Jiang X, Ma J, Wang X, Zhou Q. Bioavailability and Pharmacokinetics of An
 <figure class="pk-models-diagram"><img src="drugs/toxin_anisatin/Anisatin_Bao2020_iv_0_5_mg_kg/Anisatin_Bao2020_iv_0_5_mg_kg.svg" alt="Anisatin_Bao2020_iv_0_5_mg_kg diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="auc_anisatin mrt_anisatin t1_2z_anisatin cl_f_anisatin v_f_anisatin cmax_anisatin"></div>
 
 | label | parameter | value | unit |
@@ -48,7 +50,7 @@ Bao X, Jiang X, Ma J, Wang X, Zhou Q. Bioavailability and Pharmacokinetics of An
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,7 +58,13 @@ Bao X, Jiang X, Ma J, Wang X, Zhou Q. Bioavailability and Pharmacokinetics of An
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**Anisatin’s terminal half-life was 1.42 h versus the paper’s 5.1 h, and its absorption-rate parameter lacked a reported estimate, so the record was held back.**
+
+The model does not reproduce the paper's terminal half-life (paper 5.1, model 1.42); simulated as the paper dosed it, the model's terminal half-life differs from the reported value by more than the tolerance. The absorption rate and absorption lag time were left at library placeholders rather than estimated from the paper, so these profile-affecting values are unsupported. The model assumed first-order depot absorption, F=1 and Fm=1, with no molar correction; one reported parameter had a unit that could not be converted to SI, leaving its SI value unavailable. Extracted — anisatin: AUC 804 ng/mL·h, MRT 1.2 h, t1/2z 1.2 h, CL/F 0.7 l/h/kg, V/F 1.1 l/kg, Cmax 795 ng/ml.
+
+<sub>reviewed by gpt-6-luna</sub>
 
 ### All parameter columns
 
@@ -117,6 +125,20 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 | C9_phys_window_Q27 | pass | clearance within physiological range | 49 L/h | ['tab2:row6:col3'] |
 | C9_phys_window_Q76 | pass | volume within physiological range | 77 L | ['tab2:row7:col3'] |
 
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable |  | pass | C_central (measured=Anisatin) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | fail | 5.1 | 1.418 | 0.2781 | reported 5.1 h→SI vs simulated h |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -137,6 +159,7 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_anisatin/Anisatin_Bao2020_iv_0_5_mg_kg/Anisatin_Bao2020_iv_0_5_mg_kg_matlab_simbio.zip" download>Anisatin_Bao2020_iv_0_5_mg_kg_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_anisatin/Anisatin_Bao2020_iv_0_5_mg_kg/Anisatin_Bao2020_iv_0_5_mg_kg_sbml.zip" download>Anisatin_Bao2020_iv_0_5_mg_kg_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_anisatin/Anisatin_Bao2020_iv_0_5_mg_kg/Anisatin_Bao2020_iv_0_5_mg_kg_cellml.zip" download>Anisatin_Bao2020_iv_0_5_mg_kg_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

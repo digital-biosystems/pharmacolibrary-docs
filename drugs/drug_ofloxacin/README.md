@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01M&quot;,&quot;href&quot;:&quot;atc/J01M.md&quot;},{&quot;label&quot;:&quot;ofloxacin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ofloxacin_Zhuo1994_reference&quot;,&quot;label&quot;:&quot;Zhuo_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ofloxacin_Lfling2015PAGE_reference&quot;,&quot;label&quot;:&quot;L\u00f6fling_2015_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ofloxacin/Ofloxacin_Lfling2015PAGE_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ofloxacin_Zhuo1994_reference&quot;,&quot;label&quot;:&quot;Zhuo_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # ofloxacin
 
@@ -21,17 +21,17 @@ Ofloxacin is a fluoroquinolone antibiotic used to treat bacterial infections suc
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| ofloxacin | parent | 361.368 | C18H20FN3O4 | DrugBank | [4583](https://pubchem.ncbi.nlm.nih.gov/compound/4583) | Fillastre_1987, Zhuo_1994 |
+| ofloxacin | parent | 361.368 | C18H20FN3O4 | DrugBank | [4583](https://pubchem.ncbi.nlm.nih.gov/compound/4583) | Chigutsa_2012, Fillastre_1987, Kim_2015_ACoP_2, Löfling_2015_PAGE, Zhuo_1994 |
 
 ## Start here
 
-> **Zhuo_1994_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> patients with respiratory tract infections. [Run it in the simulator](drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference.md?tab=Simulation) · [record](drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference.md)
+> **Löfling_2015_PAGE_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> South African children. [Run it in the simulator](drugs/drug_ofloxacin/Ofloxacin_Lfling2015PAGE_reference.md?tab=Simulation) · [record](drugs/drug_ofloxacin/Ofloxacin_Lfling2015PAGE_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="144" viewBox="0 0 560 144" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="122" stroke="#ddd"/><text x="190.0" y="136" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="122" stroke="#ddd"/><text x="365.0" y="136" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="122" stroke="#ddd"/><text x="540.0" y="136" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Zhuo_1994 · V</text><circle cx="323.6" cy="30.0" r="4" fill="#ef6c00"><title>Zhuo_1994 · V: 58 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Fillastre_1987 · V/F ·/kg</text><circle cx="391.3" cy="46.0" r="4" fill="#ef6c00"><title>Fillastre_1987 · V/F ·/kg: 141.4 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Fillastre_1987 · V/F ·/kg</text><circle cx="391.3" cy="62.0" r="4" fill="#ef6c00"><title>Fillastre_1987 · V/F ·/kg: 141.4 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Fillastre_1987 · V/F ·/kg</text><circle cx="395.7" cy="78.0" r="4" fill="#ef6c00"><title>Fillastre_1987 · V/F ·/kg: 149.8 L</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">Fillastre_1987 · V/F ·/kg</text><circle cx="396.1" cy="94.0" r="4" fill="#ef6c00"><title>Fillastre_1987 · V/F ·/kg: 150.5 L</title></circle><text x="184" y="114.0" font-size="11" text-anchor="end">Fillastre_1987 · V/F ·/kg</text><circle cx="408.4" cy="110.0" r="4" fill="#ef6c00"><title>Fillastre_1987 · V/F ·/kg: 177.1 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="90" stroke="#ddd"/><text x="365.0" y="104" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Löfling_2015_PAGE · CL</text><circle cx="315.3" cy="30.0" r="4" fill="#78909c"><title>Löfling_2015_PAGE · CL: 5.2 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Chigutsa_2012 · CL</text><circle cx="351.7" cy="46.0" r="4" fill="#ef6c00"><title>Chigutsa_2012 · CL: 8.4 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Zhuo_1994 · CL</text><circle cx="384.9" cy="62.0" r="4" fill="#ef6c00"><title>Zhuo_1994 · CL: 13 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Kim_2015_ACoP_2 · CL/F</text><circle cx="443.0" cy="78.0" r="4" fill="#ef6c00"><title>Kim_2015_ACoP_2 · CL/F: 27.9 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="176" viewBox="0 0 560 176" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="154" stroke="#ddd"/><text x="190.0" y="168" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="154" stroke="#ddd"/><text x="365.0" y="168" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="154" stroke="#ddd"/><text x="540.0" y="168" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Löfling_2015_PAGE · V</text><circle cx="259.6" cy="30.0" r="4" fill="#78909c"><title>Löfling_2015_PAGE · V: 25 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Zhuo_1994 · V</text><circle cx="323.6" cy="46.0" r="4" fill="#ef6c00"><title>Zhuo_1994 · V: 58 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Fillastre_1987 · V/F ·/kg</text><circle cx="391.3" cy="62.0" r="4" fill="#ef6c00"><title>Fillastre_1987 · V/F ·/kg: 141.4 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Fillastre_1987 · V/F ·/kg</text><circle cx="391.3" cy="78.0" r="4" fill="#ef6c00"><title>Fillastre_1987 · V/F ·/kg: 141.4 L</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">Fillastre_1987 · V/F ·/kg</text><circle cx="395.7" cy="94.0" r="4" fill="#ef6c00"><title>Fillastre_1987 · V/F ·/kg: 149.8 L</title></circle><text x="184" y="114.0" font-size="11" text-anchor="end">Fillastre_1987 · V/F ·/kg</text><circle cx="396.1" cy="110.0" r="4" fill="#ef6c00"><title>Fillastre_1987 · V/F ·/kg: 150.5 L</title></circle><text x="184" y="130.0" font-size="11" text-anchor="end">Fillastre_1987 · V/F ·/kg</text><circle cx="408.4" cy="126.0" r="4" fill="#ef6c00"><title>Fillastre_1987 · V/F ·/kg: 177.1 L</title></circle><text x="184" y="146.0" font-size="11" text-anchor="end">Chigutsa_2012 · V1</text><circle cx="315.3" cy="142.0" r="4" fill="#ef6c00"><title>Chigutsa_2012 · V1: 52 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -39,11 +39,14 @@ Ofloxacin is a fluoroquinolone antibiotic used to treat bacterial infections suc
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Löfling_2015_PAGE_reference](drugs/drug_ofloxacin/Ofloxacin_Lfling2015PAGE_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Lukas Löfling et al., Population Pharmacokinetics of Ofloxaci…, PAGE (2015) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span><br><sub>stale — current check: Needs review</sub><br><sub>blocking: nonlinear topology</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: depot without a first-order ka</sub> | [Chigutsa_2012_nlmixr2lib](drugs/drug_ofloxacin/Ofloxacin_Chigutsa2012_nlmixr2lib.md) | — | nonlinear / manual (no model) | 5 | Chigutsa (2012) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q88, Q27, Q26 — no SI value to buil…</sub> | [Fillastre_1987_group_i](drugs/drug_ofloxacin/Ofloxacin_Fillastre1987_group_i.md) | — | 1-compartment (no model) | 9 | Fillastre JP et al., Ofloxacin pharmacokinetics in renal fai…, Antimicrobial agents and ch… (1987) | [10.1128/AAC.31.2.156](https://doi.org/10.1128/AAC.31.2.156) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q88, Q27, Q26 — no SI value to buil…</sub> | [↳ group_ii](drugs/drug_ofloxacin/Ofloxacin_Fillastre1987_group_ii.md) | — | 1-compartment (no model) | 9 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q88, Q27, Q26 — no SI value to buil…</sub> | [↳ group_iii](drugs/drug_ofloxacin/Ofloxacin_Fillastre1987_group_iii.md) | — | 1-compartment (no model) | 9 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q27 — no SI value to build from</sub> | [↳ group_iv](drugs/drug_ofloxacin/Ofloxacin_Fillastre1987_group_iv.md) | — | 1-compartment (no model) | 7 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q27, Q26 — no SI value to build from</sub> | [↳ normal](drugs/drug_ofloxacin/Ofloxacin_Fillastre1987_normal.md) | — | 1-compartment (no model) | 8 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Kim_2015_ACoP_2_reference](drugs/drug_ofloxacin/Ofloxacin_Kim2015_reference.md) | — | 1-compartment (no model) | 1 | Bo-Hyung Kim et al., Comparative Population Pharmacokinetics… (2015) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Zhuo_1994_reference](drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference.md) | ▶ model + simulator | 1-compartment, IV | 5 | Zhuo HT et al., Pharmacokinetics of ofloxacin through t…, Zhongguo yao li xue bao = A… (1994) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Lode_1988_reference](drugs/drug_ofloxacin/Ofloxacin_Lode1988_reference.md) | — | 1-compartment (no model) | 0 | Lode H et al., Comparative pharmacokinetics of intrave…, The Journal of antimicrobia… (1988) | [10.1093/jac/22.supplement_c.73](https://doi.org/10.1093/jac/22.supplement_c.73) |
 
@@ -52,6 +55,23 @@ Ofloxacin is a fluoroquinolone antibiotic used to treat bacterial infections suc
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span> | [Lopez_2021_nitrification_activity](drugs/drug_ofloxacin/pd_Lopez_2021_nitrification_activity.md) | nitrification activity ← ofloxacin · direct linear effect | — | Lopez C et al., Pharmaceuticals and personal care produ…, Environmental science and p… (2021) | [10.1007/s11356-021-14696-7](https://doi.org/10.1007/s11356-021-14696-7) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=ofloxacin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCC2` inhibitor, `SLC22A4` inhibitor, `SLC22A5` inhibitor | DrugBank actor |
+| distribution | blood-brain barrier | `ABCC1` inhibitor | DrugBank actor |
+| distribution | lung | `ABCC1` inhibitor | DrugBank actor |
+| distribution | skeletal muscle | `SLC22A5` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP1A2` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCC2` inhibitor, `SLC22A4` inhibitor, `SLC22A5` inhibitor, `SLC22A6` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB11` substrate, `ABCC2` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: TOP2A (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,29 +85,24 @@ Ofloxacin is a fluoroquinolone antibiotic used to treat bacterial infections suc
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 11:44 | 6:28 | 6/1/0 | 1/0/0 | 0/0/0 | 322,408/29,430 | einfracz / qwen3.8-27b | 22 | 3/5 | 8/0 | 0 |
+| 2026-12-07 22:30 | 0:23 | 9/1/0 | 1/0/0 | 0/0/0 | 8,700/2,553 | einfracz / qwen3.8-27b | 22 | 3/5 | 8/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 62 matched, 20 returned
-- **screened:** 5  ·  **relevant:** 5
-- **records:** 7  ·  extracted 0  ·  needs review 6  ·  rejected 1  ·  stale 0
+- **screened:** 7  ·  **relevant:** 7
+- **records:** 10  ·  extracted 1  ·  needs review 8  ·  rejected 1  ·  stale 1
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Lode_1988.pdf` | Lode H et al., Comparative pharmacokinetics of intrave…, The Journal of antimicrobia… (1988) | popPK | 10 | [10.1093/jac/22.supplement_c.73](https://doi.org/10.1093/jac/22.supplement_c.73) | [3182465](https://pubmed.ncbi.nlm.nih.gov/3182465) | The text provides specific quantitative PK parameters (volume of distribution, renal/extrarenal elimination percentages, half-life description) for ofloxacin in a three-compartment model, although full table values for CL and ka are not explicitly listed. |
-| `Stambaugh_2002.pdf` | Stambaugh JJ et al., Ofloxacin population pharmacokinetics i…, The international journal o… (2002) | popPK | 10 | [10.5588/09640569513011](https://doi.org/10.5588/09640569513011) | [12068983](https://pubmed.ncbi.nlm.nih.gov/12068983) | The paper reports on a population PK study of ofloxacin, but the provided abstract only contains qualitative descriptions (e.g., "concentrations increased linearly") and lacks specific numeric parameter values (CL, V, ka, etc.). |
-| `Zhuo_1994.pdf` | Zhuo HT et al., Pharmacokinetics of ofloxacin through t…, Zhongguo yao li xue bao = A… (1994) | popPK | 10 |  | [7717063](https://pubmed.ncbi.nlm.nih.gov/7717063) | The paper reports specific quantitative pharmacokinetic parameters (CL, V, T1/2, etc.) for ofloxacin in humans, and all numeric values are present in the evidence. |
-| `Nix_1997.pdf` | Nix DE et al., Pharmacodynamic modeling of the in vivo…, Antimicrobial agents and ch… (1997) | popPK | 9 | [10.1128/AAC.41.5.1108](https://doi.org/10.1128/AAC.41.5.1108) | [9145877](https://pubmed.ncbi.nlm.nih.gov/9145877) | The study reports quantitative pharmacokinetic parameters (clearance and volume of distribution) for ofloxacin in healthy adults, with specific numeric values provided in the text. |
-| `Mukherjee_2025.pdf` | Mukherjee A et al., Pharmacokinetic-Pharmacodynamic (PK-PD)…, Indian journal of pediatrics (2025) | popPK | 7 | [10.1007/s12098-024-05135-9](https://doi.org/10.1007/s12098-024-05135-9) | [38802673](https://pubmed.ncbi.nlm.nih.gov/38802673) | The paper is a PK-PD study of ofloxacin in children, but the provided abstract contains no specific numeric PK parameter values (CL, V, ka, etc.) for ofloxacin, only qualitative descriptions of Cmax/AUC targets. |
-| `Lu_2000.pdf` | Lu Y et al., [Antituberculosis effect of levofloxaci…, Zhonghua jie he he hu xi za… (2000) | popPK | 6 |  | [11778184](https://pubmed.ncbi.nlm.nih.gov/11778184) | The study reports a one-compartment PK model for ofloxacin in humans, but the specific numeric parameter values are not provided in the extracted evidence. |
+| `Kim_2015_ACoP_2.pdf` | Bo-Hyung Kim et al., Comparative Population Pharmacokinetics… (2015) | popPK | 10 |  |  | The paper reports a population PK model for ofloxacin with quantitative parameters like CL/F (9.96 L/h) and V3/F, though specific values for V2, Q, and Ka are not explicitly listed in the abstract text. |
 
-<sub>queue written 2026-10-07 11:38 UTC</sub>
+<sub>queue written 2026-12-07 22:30 UTC</sub>
 
 ## Screened and excluded
 
@@ -114,4 +129,4 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bofloxacin%5D&amp;body=Drug%3A%20ofloxacin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ofloxacin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 11:38 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 22:30 UTC</sub>

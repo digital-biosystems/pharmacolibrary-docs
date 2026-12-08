@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 240 mg parenteral (J01GB03)",
+ "model_id": "Gentamicin_Staatz2005_nlmixr2lib",
+ "molar_masses": {
+  "central.C": 1.390728
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 7.805555555555556e-07,
+  "F": 1.0,
+  "MM": 1.390728,
+  "VdPerKg": 0.0002581714285714286,
+  "VdpPerKg": 0.00016045714285714283,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.00024,
+  "k12": 4.0277777777777773e-07,
+  "k21": 4.0277777777777773e-07,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.0000000662062
+ },
+ "reference_peaks": {
+  "central.C": 0.01302334530195173
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

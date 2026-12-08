@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The copper clearance value of 0.00674 cc/min is physiologically implausible, causing the rejection of this abstract-only record.
 
 <div class="pk-model-meta" hidden drug="Copper tartrate" model-id="CopperTartrate_Coleman1984_reference" status="rejected" stale="false" population="patients with chorea" measured-compound="Copper" parameterization="mechanistic" topology="1C"></div>
 
@@ -47,9 +47,13 @@ Coleman M. Copper clearance in a subgroup of patients with chorea. Biological ps
 
 ### Reviewer guidance
 
+**The copper clearance value of 0.00674 cc/min is physiologically implausible, causing the rejection of this abstract-only record.**
+
+The record relies on summary statistics from the abstract rather than fitted model parameters. The clearance value of 0.00674 cc/min falls outside the physiological window for copper in patients with chorea. A second reader disagreed on the dose compound identification and the specific clearance parameter value. Extracted — copper tartrate: CL 0.00674 cc/min.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Copper, the second reading unknown; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

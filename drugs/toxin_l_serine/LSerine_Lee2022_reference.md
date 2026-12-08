@@ -31,6 +31,8 @@ Lee S, Hwang SK, Nam HS, Cho JS, Chung JY. Population Pharmacokinetic Model of A
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_f_l_serine cl_f_l_serine v2_f_l_serine q_f_l_serine d1_l_serine r1_l_serine kabs_l_serine_ast_001"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | V1/F (L) | V1/F | 68.4 | L | 6.7 | 29.0 (13.1% RSE) |
@@ -40,6 +42,8 @@ Lee S, Hwang SK, Nam HS, Cho JS, Chung JY. Population Pharmacokinetic Model of A
 | D1 (h) | D1 | 1.26 | h | 7.6 | 38.0 (13.6% RSE) |
 | R1 (g/h) | R1 | 0.287 | g/h | 6.2 | 18.0 (23.6% RSE) |
 | ka, 1/h | kabs | 0.67 | 1/h |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_l_serine/LSerine_Lee2022_reference/LSerine_Lee2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -147,6 +151,7 @@ The record lists only apparent parameters like CL/F, omitting the true clearance
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_l_serine/LSerine_Lee2022_reference/LSerine_Lee2022_reference_matlab_simbio.zip" download>LSerine_Lee2022_reference_matlab_simbio.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_l_serine/LSerine_Lee2022_reference/LSerine_Lee2022_reference_sbml.zip" download>LSerine_Lee2022_reference_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_l_serine/LSerine_Lee2022_reference/LSerine_Lee2022_reference_cellml.zip" download>LSerine_Lee2022_reference_cellml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -175,5 +180,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bl_serine%5D%20LSerine_Lee2022_reference&body=Drug%3A%20l_serine%0ARecord%3A%20LSerine_Lee2022_reference%0APaper%3A%20Lee_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_l_serine/LSerine_Lee2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bl_serine%5D%20LSerine_Lee2022_reference&amp;body=Drug%3A%20l_serine%0ARecord%3A%20LSerine_Lee2022_reference%0APaper%3A%20Lee_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_l_serine%2FLSerine_Lee2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-10 12:48 UTC</sub>

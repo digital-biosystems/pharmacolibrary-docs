@@ -26,14 +26,14 @@ Fingolimod is an immunomodulating medication and sphingosine-1-phosphate recepto
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM popPK screen).">mouse</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Tsiros_2025_PAGE_2_reference](drugs/drug_fingolimod/Fingolimod_Tsiros2025_reference.md) | — | 1-compartment (no model) | 0 | Periklis Tsiros et al., Semi-Mechanistic Pharmacokinetic Model…, PAGE (2025) | — |
+| <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Tsiros_2025_PAGE_2_reference](drugs/drug_fingolimod/Fingolimod_Tsiros2025_reference.md) | — | 1-compartment (no model) | 0 | Periklis Tsiros et al., Semi-Mechanistic Pharmacokinetic Model…, PAGE (2025) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Singh_2026_PAGE_ALC](drugs/drug_fingolimod/pd_Singh_2026_PAGE_ALC.md) | absolute lymphocyte counts ← fingolimod · direct Emax (saturable) effect | — | Tarini Singh et al., USING PKPD MODELLING AND EXTERNAL EVIDE…, PAGE (2026) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Lee_2013_peripheral_lymphocyte_counts_at_SS](drugs/drug_fingolimod/pd_Lee_2013_peripheral_lymphocyte_counts_at_SS.md) | peripheral lymphocyte counts at SS ← fingolimod phosphate · direct sigmoid Emax (Hill) effect | — | Lee JY et al., Use of a biomarker in exposure-response…, CPT: pharmacometrics & syst… (2013) | [10.1038/psp.2013.44](https://doi.org/10.1038/psp.2013.44) |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Singh_2026_PAGE_ALC](drugs/drug_fingolimod/pd_Singh_2026_PAGE_ALC.md) | absolute lymphocyte counts ← fingolimod · direct Emax (saturable) effect | — | Tarini Singh et al., USING PKPD MODELLING AND EXTERNAL EVIDE…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,7 +47,7 @@ Fingolimod is an immunomodulating medication and sphingosine-1-phosphate recepto
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:22 | 0:20 | 0/1/0 | 0/2/0 | 0/0/0 | 13,140/3,304 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
+| 2026-12-07 16:15 | 0:03 | 0/1/0 | 1/1/0 | 0/0/0 | 4,529/296 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
 
 ## Coverage
 
@@ -62,9 +62,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Tsiros_2025_PAGE_2.pdf` | Periklis Tsiros et al., Semi-Mechanistic Pharmacokinetic Model…, PAGE (2025) | popPK | 9 |  |  | The paper reports a semi-mechanistic PK model for fingolimod in mice with specific numeric values for absorption rate constants (e.g., 0.012 h-1, 0.0009 h-1), but does not explicitly list central clearance (CL) or volume (V) values in the provided text. |
+| `Thapar_2018_PAGE.pdf` | Mita M Thapar et al., Population pharmacokinetic and exposure…, PAGE (2018) | popPK | 10 |  |  | This is a population PK study of fingolimod (FTY720-P) in humans, but the specific numeric parameter estimates (CL, V) are not explicitly listed, only derived concentration impacts and covariate effects. |
 
-<sub>queue written 2026-12-07 02:22 UTC</sub>
+<sub>queue written 2026-12-07 16:15 UTC</sub>
 
 ## Screened and excluded
 
@@ -83,6 +83,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Rüger_2014 | irrelevant | 0 | 0 | The paper investigates the immunomodulatory effects and signaling pathways of fingolimod in immune cells (in vitro/mechanistic), not its pharmacokinetic disposition parameters (CL, V, ka, etc.). |
 | popPK | Singh_2026_PAGE | relevant | 9 | 0 | The paper describes a population PK model for fingolimod with specific covariates (CL, V, Q), but no numeric parameter values are provided in the abstract or text. |
 | popPK | Taylor_2012 | irrelevant | 5 | 0 | The paper describes a PK-PD modeling approach in rats for S1P(1) agonists but provides no quantitative fingolimod PK parameter values in the evidence. |
+| popPK | Thapar_2018_PAGE | relevant | 10 | 4 | This is a population PK study of fingolimod (FTY720-P) in humans, but the specific numeric parameter estimates (CL, V) are not explicitly listed, only derived concentration impacts and covariate effects. |
 | popPK | Valentine_2010 | irrelevant | 0 | 0 | The study focuses on the pharmacological characterization and mechanism of action of FTY720 analogues, reporting receptor binding affinities (EC50, Ki) rather than population pharmacokinetic parameters for fingolimod. |
 | popPK | Wu_2012 | relevant | 9 | 0 | The paper describes a population PK model for fingolimod phosphate, but no specific numeric parameter values (CL, V, etc.) are present in the provided evidence. |
 | popPK | You_2021 | irrelevant | 0 | 0 | The paper is a neuro-ophthalmology study analyzing retinal nerve fiber layer loss in MS patients treated with various drugs, including fingolimod, but contains no pharmacokinetic data or models. |

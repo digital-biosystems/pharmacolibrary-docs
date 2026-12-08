@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;atazanavir&quot;,&quot;href&quot;:&quot;drugs/drug_atazanavir/&quot;},{&quot;label&quot;:&quot;Castillo-Mancilla_2016 \u00b7 45_expressers_24_non_expressers&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Atazanavir_Savic2012_reference&quot;,&quot;label&quot;:&quot;Savic_2012_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_atazanavir/Atazanavir_Savic2012_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Atazanavir_Savic2010_reference&quot;,&quot;label&quot;:&quot;Savic_2010_PAGE_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_atazanavir/Atazanavir_Savic2010_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Atazanavir_Savic2012_reference&quot;,&quot;label&quot;:&quot;Savic_2012_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_atazanavir/Atazanavir_Savic2012_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Atazanavir_Sevinsky2016_reference&quot;,&quot;label&quot;:&quot;Sevinsky_2016_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_atazanavir/Atazanavir_Sevinsky2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Atazanavir_Colombo2006_nlmixr2lib&quot;,&quot;label&quot;:&quot;Colombo_2006_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_atazanavir/Atazanavir_Colombo2006_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Atazanavir_Dickinson2009_nlmixr2lib&quot;,&quot;label&quot;:&quot;Dickinson_2009_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_atazanavir/Atazanavir_Dickinson2009_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Atazanavir_Dumond2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Dumond_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_atazanavir/Atazanavir_Dumond2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Atazanavir_Foissac2011_nlmixr2lib&quot;,&quot;label&quot;:&quot;Foissac_2011_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_atazanavir/Atazanavir_Foissac2011_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Atazanavir_Hong2011_nlmixr2lib&quot;,&quot;label&quot;:&quot;Hong_2011_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_atazanavir/Atazanavir_Hong2011_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Reki_2011_PAGE_bilirubin&quot;,&quot;label&quot;:&quot;Reki\u0107_2011_PAGE \u00b7 bilirubin&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_atazanavir/pd_Reki_2011_PAGE_bilirubin.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,17 +25,17 @@ Castillo-Mancilla JR, Aquilante CL, Wempe MF, Smeaton LM, Firnhaber C, LaRosa AM
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="fg_atazanavir ct_atazanavir cl_atazanavir kabs_atazanavir"></div>
+<div class="pk-prov-rows" hidden data-keys="equation_variable_atazanavir ct_atazanavir cl_atazanavir kabs_atazanavir"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| GG | FG | 13.1 |  |
+| GG | equation variable | 13.1 |  |
 | CT | Ct | 14.0 | ng/mL |
 | atazanavir clearance | CL | 7.57 | L/h |
 | k a | kabs | 0.41 | h Ϫ1 |
@@ -56,7 +56,7 @@ Castillo-Mancilla JR, Aquilante CL, Wempe MF, Smeaton LM, Firnhaber C, LaRosa AM
 
 **This paper's disposition core is incomplete.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Goutelle_2013, Kengo_2025) cannot stand in for this paper's evidence. A reported unit could not be converted (Ct), so that value has no SI equivalent. Extracted — atazanavir: FG 13.1, Ct 14 ng/mL, CL 7.57 L/h, kabs 0.41 h Ϫ1.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Goutelle_2013, Kengo_2025) cannot stand in for this paper's evidence. A reported unit could not be converted (Ct), so that value has no SI equivalent. Extracted — atazanavir: Ct 14 ng/mL, CL 7.57 L/h, kabs 0.41 h Ϫ1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has mechanistic, the second reading apparent; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -66,7 +66,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| GG | `Q41` · FG | 13.1 |  | 0.131 |  |  | llm (0.6) | Castillo-Mancilla_2016_table_4:row15:col1, Castillo-Mancilla_2016_table_4:row30:col1 |
+| GG | `Q900` · equation variable | 13.1 |  | 13.1 |  |  | llm (0.6) | Castillo-Mancilla_2016_table_4:row15:col1, Castillo-Mancilla_2016_table_4:row30:col1 |
 | CT | `Q75` · Ct | 14.0 | ng/mL |  |  | ng/mL | exact (1) | Castillo-Mancilla_2016_table_4:row25:col1 |
 | atazanavir clearance | `Q22` · CL | 7.57 | L/h | 2.103e-06 | m3/s | L/h | review_gapfill (0.7) | Kengo_2025:review |
 | k a | `Q49` · kabs | 0.41 | h Ϫ1 | 0.0001139 | 1/s | 1/h | review_gapfill (0.7) | Goutelle_2013:review |
@@ -79,6 +79,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 ## Departures & gaps
 
 **Interpretation flags:**
+- column 'n= 69 (45 expressers; 24 non-expressers)' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - dropped unlinked row (NIL): '*1/*1 (reference)' — extend the ontology if this is a real PK parameter (source ['Castillo-Mancilla_2016_table_4:row2:col1', 'Castillo-Mancilla_2016_table_4:row6:col1'])
 - dropped unlinked row (NIL): '*1/*3' — extend the ontology if this is a real PK parameter (source ['Castillo-Mancilla_2016_table_4:row3:col1'])
 - dropped unlinked row (NIL): '*3/*3' — extend the ontology if this is a real PK parameter (source ['Castillo-Mancilla_2016_table_4:row4:col1'])
@@ -88,13 +89,12 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 - dropped unlinked row (NIL): '2' — extend the ontology if this is a real PK parameter (source ['Castillo-Mancilla_2016_table_4:row11:col1'])
 - dropped unlinked row (NIL): 'AA (reference)' — extend the ontology if this is a real PK parameter (source ['Castillo-Mancilla_2016_table_4:row13:col1', 'Castillo-Mancilla_2016_table_4:row28:col1'])
 - dropped unlinked row (NIL): 'AG' — extend the ontology if this is a real PK parameter (source ['Castillo-Mancilla_2016_table_4:row14:col1', 'Castillo-Mancilla_2016_table_4:row29:col1'])
-- 'GG' → Q41: printed without a unit and above 1 — read as a percentage
 - dropped unlinked row (NIL): 'TT (reference)' — extend the ontology if this is a real PK parameter (source ['Castillo-Mancilla_2016_table_4:row17:col1', 'Castillo-Mancilla_2016_table_4:row20:col1'])
 - dropped unlinked row (NIL): 'TC' — extend the ontology if this is a real PK parameter (source ['Castillo-Mancilla_2016_table_4:row18:col1', 'Castillo-Mancilla_2016_table_4:row21:col1'])
 - dropped unlinked row (NIL): 'CC' — extend the ontology if this is a real PK parameter (source ['Castillo-Mancilla_2016_table_4:row22:col1'])
 - dropped unlinked row (NIL): 'CC (reference)' — extend the ontology if this is a real PK parameter (source ['Castillo-Mancilla_2016_table_4:row24:col1'])
 - dropped unlinked row (NIL): 'TT' — extend the ontology if this is a real PK parameter (source ['Castillo-Mancilla_2016_table_4:row26:col1'])
-- implicit units: 'CT' → ng/mL (from the paper text: "The text describing the results for CYP3A5 genotype states: 'C 24 also differed ... [49.8 (28.4 -87.2) versus 134.3 ng/m")
+- implicit units: 'CT' → ng/mL (from the paper text: "The text describes C24 as a concentration parameter and provides values in ng/mL, stating: 'with lower atazanavir levels")
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=atazanavir
 - population split: 'n= 69 (45 expressers; 24 non-expressers)' subgroup of Castillo-Mancilla_2016 (paper reports 2 populations: n= 69 (45 expressers; 24 non-expressers), n= 75 (49 expressers; 26 non-expressers))
 - gap-filled Q22 (CL) from Kengo_2025's review values (primary lacked it)
@@ -139,7 +139,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 2 |  |
+| C0_has_structural_params | pass |  | 1 |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Kengo_2025:review'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Goutelle_2013:review'] |
@@ -168,6 +168,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

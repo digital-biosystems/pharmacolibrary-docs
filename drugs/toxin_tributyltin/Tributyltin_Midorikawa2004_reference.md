@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Tributyltin’s Kp of 2.01 is a tissue-to-plasma partition coefficient, not a kinetic quantity, so this abstract-only exposure/outcome record was rejected.
 
 <div class="pk-model-meta" hidden drug="Tributyltin" model-id="Tributyltin_Midorikawa2004_reference" status="rejected" stale="false" population="Meretrix spp. clams collected from coastal areas in Vietnam" measured-compound="Tributyltin" parameterization="mechanistic" topology="1C"></div>
 
@@ -51,7 +51,13 @@ Midorikawa S, Arai T, Harino H, Ohji M, Duc Cu N, Miyazaki N. Concentrations of 
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**Tributyltin’s Kp of 2.01 is a tissue-to-plasma partition coefficient, not a kinetic quantity, so this abstract-only exposure/outcome record was rejected.**
+
+The only reported parameter is Kp, the tissue-to-plasma partition coefficient; the record contains no half-life, rate constant, volume, or clearance. Only the abstract was read, so reported summary statistics stood in for a fitted model. Extracted — tributyltin: Kp 2.01.
+
+<sub>reviewed by gpt-6-luna</sub>
 
 ### All parameter columns
 

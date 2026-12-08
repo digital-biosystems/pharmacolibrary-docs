@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper describes a GUTS-RED-SD model where chlorothalonil modifies the scaled damage (Dw) dynamics of the primary toxicant (cypermethrin) via an interaction factor I that scales the damage elimination term, with zI = 19.3 mg/kg CHL acting as the threshold and bI = 0.094 1/(mg/kg CHL) representing the strength of the interaction.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Bart_2022`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

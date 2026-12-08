@@ -14,15 +14,26 @@ Vilazodone is an antidepressant medication used to treat major depressive disord
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q408588](https://www.wikidata.org/wiki/Q408588), [Wikipedia](https://en.wikipedia.org/wiki/Vilazodone?oldid=1378607890) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| vilazodone | parent | 441.525 | C26H27N5O2 | DrugBank | [6918314](https://pubchem.ncbi.nlm.nih.gov/compound/6918314) | Khariton_2015_ACoP_2 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Khariton_2015_ACoP_2_reference](drugs/drug_vilazodone/Vilazodone_Khariton2015_reference.md) | — | 1-compartment (no model) | 1 | Tatiana Khariton et al., Population Pharmacokinetic (PPK) Modeli… (2015) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Edwards_2013_QTcI](drugs/drug_vilazodone/pd_Edwards_2013_QTcI.md) | QT interval corrected for heart rate (QTcI) ← vilazodone · direct linear effect | — | Edwards J et al., Vilazodone lacks proarrhythmogenic pote…, International journal of cl… (2013) | [10.5414/CP201826](https://doi.org/10.5414/CP201826) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Edwards_2013_QTcI](drugs/drug_vilazodone/pd_Edwards_2013_QTcI.md) | QT interval corrected for heart rate (QTcI) ← vilazodone · direct linear effect | — | Edwards J et al., Vilazodone lacks proarrhythmogenic pote…, International journal of cl… (2013) | [10.5414/CP201826](https://doi.org/10.5414/CP201826) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Khariton_2015_ACoP_CSFQ](drugs/drug_vilazodone/pd_Khariton_2015_ACoP_CSFQ.md) | sexual functioning questionnaire total score ← VLZ · categorical (graded) response model | — | Tatiana Khariton et al., PKPD Modeling of Vilazodone (VLZ) in Ad… (2015) | — |
 
 ## Pharmacogenomics (PGx)
 
@@ -41,6 +52,22 @@ _not available_
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=vilazodone).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | brain | `CYP2D6` metabolism/substrate | DrugBank actor |
+| metabolism | liver | `CYP2B6` metabolism, `CYP2C19` metabolism/substrate, `CYP2D6` metabolism/substrate, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| — | brain | `SLC6A4` inhibitor/target | DrugBank actor |
+| — | platelet | `SLC6A4` inhibitor/target | DrugBank actor |
+
+<sub>Actors without a tissue in the table: HTR1A (target), HTR2A (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -53,25 +80,26 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 19:03 | 0:31 | 0/0/0 | 1/0/0 | 0/0/5 | 76,985/1,339 | einfracz / qwen3.8-27b | 18 | 1/4 | 4/0 | 0 |
+| 2026-12-07 23:27 | 0:41 | 0/1/0 | 2/0/0 | 0/0/5 | 16,563/5,293 | einfracz / qwen3.8-27b | 18 | 1/4 | 4/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 40 matched, 39 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 1  ·  **relevant:** 1
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Khariton_2015_ACoP_2.pdf` | Tatiana Khariton et al., Population Pharmacokinetic (PPK) Modeli… (2015) | popPK | 10 |  |  | The paper reports a PPK model for vilazodone with specific CL/F and Vc/F estimates and AUC values, although the primary parameter estimates are described rather than listed in a table. |
 | `Bundgaard_2016.pdf` | Bundgaard C et al., P-glycoprotein differentially affects e…, Neuropharmacology (2016) | pd | 5 | [10.1016/j.neuropharm.2015.12.009](https://doi.org/10.1016/j.neuropharm.2015.12.009) | [26700248](https://www.ncbi.nlm.nih.gov/pubmed/26700248) | metadata signals extractable PD data (EC50) |
 | `Edwards_2013.pdf` | Edwards J et al., Vilazodone lacks proarrhythmogenic pote…, International journal of cl… (2013) | pd | 5 | [10.5414/CP201826](https://doi.org/10.5414/CP201826) | [23611569](https://www.ncbi.nlm.nih.gov/pubmed/23611569) | metadata signals extractable PD data (pharmacodynamicmodel) |
 
-<sub>queue written 2026-10-07 19:03 UTC</sub>
+<sub>queue written 2026-12-07 23:26 UTC</sub>
 
 ## Screened and excluded
 
@@ -102,6 +130,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Italiano_2014_2 | not_relevant | 1 | 0 | The paper is a review of PK/PD interactions that explicitly states the absence of PD DI studies and provides no numeric PD parameters or concentration-effect data for vilazodone. |
 | popPK | Jiménez_2023 | irrelevant | 0 | 0 | no_text gate: only 58 chars of text extracted (&lt; 400) |
 | PD | Jiménez_2023 | not_relevant | 0 | 0 | The paper focuses on drug repurposing for histamine N-methyl transferase inhibition and does not report pharmacodynamic or exposure-response data for vilazodone. |
+| popPK | Khariton_2015_ACoP | irrelevant | 2 | 0 | The paper is a PKPD modeling study for efficacy and safety (HAM-A, CSFQ) that uses a "previously developed population PK model" but does not report new quantitative PK parameters (CL, V, etc.) in the provided evidence. |
 | popPK | Li_2017 | irrelevant | 0 | 0 | The study focuses on the synthesis and biological evaluation of novel hybrid compounds, not the pharmacokinetic disposition parameters of vilazodone itself. |
 | popPK | Liu_2018 | irrelevant | 0 | 0 | The study focuses on the design, synthesis, and in-vitro biological evaluation of vilazodone-tacrine hybrid compounds, not the pharmacokinetics of vilazodone itself. |
 | PD | Liu_2018 | not_relevant | 0 | 0 | The paper reports in vitro pharmacological potency (EC50/IC50) for novel vilazodone-tacrine hybrids, not a pharmacodynamic or exposure-response relationship for the drug vilazodone itself. |
@@ -135,5 +164,5 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvilazodone%5D&body=Drug%3A%20vilazodone%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_vilazodone/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvilazodone%5D&amp;body=Drug%3A%20vilazodone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vilazodone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 23:26 UTC</sub>

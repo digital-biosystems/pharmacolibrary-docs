@@ -31,6 +31,8 @@ Qian Y, Wu W, Ke C, Liu S, Chen J, Chen Y et al. Toward Precision Dosing of Lamo
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="d1_lamotrigine cmin_lamotrigine cl_lamotrigine v_lamotrigine kabs_lamotrigine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 400 mg qd | D1 | 32.81 | μmol/L |
@@ -38,6 +40,8 @@ Qian Y, Wu W, Ke C, Liu S, Chen J, Chen Y et al. Toward Precision Dosing of Lamo
 | lamotrigine CL increased | CL | 72.9 |  |
 | volume of distribution (Vd) | V | 1.13 | L/kg |
 | Ka | kabs | 1.57 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_lamotrigine/Lamotrigine_Qian2025_reference/Lamotrigine_Qian2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -150,5 +154,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blamotrigine%5D%20Lamotrigine_Qian2025_reference&body=Drug%3A%20lamotrigine%0ARecord%3A%20Lamotrigine_Qian2025_reference%0APaper%3A%20Qian_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_lamotrigine/Lamotrigine_Qian2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blamotrigine%5D%20Lamotrigine_Qian2025_reference&amp;body=Drug%3A%20lamotrigine%0ARecord%3A%20Lamotrigine_Qian2025_reference%0APaper%3A%20Qian_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_lamotrigine%2FLamotrigine_Qian2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-19 07:40 UTC</sub>

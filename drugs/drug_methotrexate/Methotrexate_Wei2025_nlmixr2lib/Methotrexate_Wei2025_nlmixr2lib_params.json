@@ -1,0 +1,36 @@
+{
+ "dose_source": "WHO ATC DDD 2.5 mg parenteral (L04AX03)",
+ "model_id": "Methotrexate_Wei2025_nlmixr2lib",
+ "molar_masses": {
+  "central.C": 0.4544393
+ },
+ "note": "Values for the shared PK_3C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 2.2777777777777776e-06,
+  "F": 1.0,
+  "MM": 0.4544393,
+  "VdPerKg": 0.00047700000000000005,
+  "Vdp2PerKg": 1.6285714285714287e-05,
+  "VdpPerKg": 0.0002557142857142857,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 2.5e-06,
+  "k12": 1.1111111111111112e-08,
+  "k13": 2.5e-08,
+  "k21": 1.1111111111111112e-08,
+  "k31": 2.5e-08,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.0000000662142
+ },
+ "reference_peaks": {
+  "central.C": 7.333802448029196e-05
+ },
+ "stop_time": 86400.0,
+ "template": "PK_3C",
+ "template_fmu": "PK_3C.fmu"
+}

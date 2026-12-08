@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Thiacloprid external concentration (Cext; μg/L) drives a scaled internal concentration dose metric, which is linked in GUTS-SIC models to survival through stochastic death (SIC-SD) or individual tolerance (SIC-IT). The excerpts do not state a production/elimination mechanism or provide potency or rate values (such as IC50, EC50, kin, kout, or ke0).
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Focks_2018`
 - **model family:** `tte`
 - **driver:** `cited_pk`
@@ -45,6 +49,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

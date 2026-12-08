@@ -31,6 +31,8 @@ Fromage Y, Sayadi H, Koloskoff K, Marquet P, Labriffe M, Monchaud C et al. Killi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="c0_mycophenolic_acid_mpa a1_mycophenolic_acid_mpa kabs_mycophenolic_acid_mpa a2_mycophenolic_acid_mpa kel_mycophenolic_acid_mpa equation_variable_mycophenolic_acid_mpa 2_mycophenolic_acid_mpa v_mycophenolic_acid_mpa"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | C0 (mg/L) | C0 | 2.21 | mg/L | 6.50 |
@@ -41,6 +43,8 @@ Fromage Y, Sayadi H, Koloskoff K, Marquet P, Labriffe M, Monchaud C et al. Killi
 | r | equation variable | 0.79 |  | 2.14 |
 | FAIV | λ2 | 0.12 |  | 11.00 |
 | volume of distribution from | V | 3.73 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_mycophenolic_acid/MycophenolicAcid_Fromage2025_reference/MycophenolicAcid_Fromage2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -187,5 +191,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmycophenolic_acid%5D%20MycophenolicAcid_Fromage2025_reference&body=Drug%3A%20mycophenolic_acid%0ARecord%3A%20MycophenolicAcid_Fromage2025_reference%0APaper%3A%20Fromage_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_mycophenolic_acid/MycophenolicAcid_Fromage2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmycophenolic_acid%5D%20MycophenolicAcid_Fromage2025_reference&amp;body=Drug%3A%20mycophenolic_acid%0ARecord%3A%20MycophenolicAcid_Fromage2025_reference%0APaper%3A%20Fromage_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_mycophenolic_acid%2FMycophenolicAcid_Fromage2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 04:51 UTC</sub>

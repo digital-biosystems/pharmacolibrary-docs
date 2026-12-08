@@ -48,7 +48,7 @@ Moclobemide is a reversible monoamine oxidase A inhibitor used primarily to trea
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 01:18 | 0:53 | 1/2/0 | 1/0/0 | 0/0/0 | 18,243/5,481 | einfracz / qwen3.8-27b | 18 | 3/0 | 2/0 | 0 |
+| 2026-12-07 12:32 | 0:02 | 1/2/0 | 1/0/0 | 0/0/0 | 2,994/154 | einfracz / qwen3.8-27b | 18 | 3/0 | 2/0 | 0 |
 
 ## Coverage
 
@@ -63,9 +63,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Raaflaub_1984.pdf` | Raaflaub J et al., Single-dose pharmacokinetics of the MAO…, Arzneimittel-Forschung (1984) | popPK | 10 |  | [6538424](https://pubmed.ncbi.nlm.nih.gov/6538424) | The study reports quantitative PK parameters (half-life, Vss, bioavailability) for moclobemide in humans, with numeric values present in the text. |
+| `Kanacher_2021_PAGE.pdf` | Tobias Kanacher et al., A physiologically-based pharmacokinetic…, PAGE (2021) | popPK | 8 |  |  | The paper describes a PBPK model for moclobemide as part of a DDI network, but the specific quantitative parameter values are not listed in the provided evidence. |
 
-<sub>queue written 2026-11-24 01:17 UTC</sub>
+<sub>queue written 2026-12-07 12:32 UTC</sub>
 
 ## Screened and excluded
 
@@ -92,6 +92,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Ginovart_2006 | irrelevant | 0 | 0 | The study is a PET receptor binding analysis using moclobemide as a blocking agent for MAO-A, not a pharmacokinetic study of moclobemide itself. |
 | PGx | Ginovart_2006 | not_relevant | 0 | 0 | The paper studies the pharmacokinetics and PET quantification of the radioligand [11C]-harmine and the pharmacodynamic blockade of MAO-A by moclobemide, but it does not investigate any gene variants, genotypes, or pharmacogenomic effects on these parameters. |
 | PGx | Główka_2019 | not_relevant | 0 | 0 | The study compares bioavailability between two formulations in healthy volunteers and does not investigate gene variants or genotypes. |
+| popPK | Kanacher_2021_PAGE | relevant | 8 | 2 | The paper describes a PBPK model for moclobemide as part of a DDI network, but the specific quantitative parameter values are not listed in the provided evidence. |
+| PGx | Kanacher_2021_PAGE | not_relevant | 3 | 5 | The paper models drug-drug interactions involving moclobemide but does not report the direct effect of a specific gene variant on moclobemide's PK parameters; it focuses on DDI predictions and CYP2C19 polymorphism impacts on other substrates or as a general network feature. |
 | PGx | Raaflaub_1984 | not_relevant | 0 | 0 | The paper describes the pharmacokinetics of moclobemide in healthy subjects but does not report any pharmacogenomic associations or effects of genetic variants. |
 
 

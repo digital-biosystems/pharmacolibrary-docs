@@ -18,7 +18,7 @@ Winter EA, Pelligand L, Toutain PL, Lees P, Milanova A, Gehring R. Determination
 
 **Population:** calves and adult cattle · condition healthy · age group mixed.
 
-**Dosing:** 1400, 2800 mg, im, iv, multiple, every 48 h.
+**Dosing:** 1400, 2800 mg, intramuscular and intravenous, single.
 
 > **Species: cattle.** This record comes from an animal study (cattle), not from people. The values, the model and its simulation are shown as the paper reports them — they describe that system, not human pharmacology (read from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).
 
@@ -26,25 +26,30 @@ Winter EA, Pelligand L, Toutain PL, Lees P, Milanova A, Gehring R. Determination
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted, plus 1 covariate effect.  
+**Parameters:** 12 extracted, plus 1 covariate effect.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v1_oxytetracycline v2_oxytetracycline v3_oxytetracycline cl_oxytetracycline kabs_oxytetracycline fab_oxytetracycline equation_variable_oxytetracycline tlag_oxytetracycline theta_tlag_category_oxytetracycline"></div>
+<div class="pk-prov-rows" hidden data-keys="v1_oxytetracycline v2_oxytetracycline v3_oxytetracycline cl_oxytetracycline kabs_oxytetracycline equation_variable_oxytetracycline fab_oxytetracycline allometric_exponent_oxytetracycline d1_oxytetracycline tlag_oxytetracycline n_transit_oxytetracycline km_oxytetracycline clint_oxytetracycline theta_tlag_category_oxytetracycline"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| tvV1 (adult) | V1 | 143 | L |
-| tvV2 (adult) | V2 | 973 | L |
-| tvV3 (adult) | V3 | 2458 | L |
-| tvCl (adult) | CL | 68.35 | L/h |
-| tvKa1 | kabs | 0.235 | 1/h |
-| tvF1 | Fab | 1.422 |  |
-| dadult_calfCla | equation variable | 0.570 |  |
+| tvV1 (adult) | V1 | 126 | L |
+| tvV2 (adult) | V2 | 914 | L |
+| tvV3 (adult) | V3 | 2564 | L |
+| tvCl (adult) | CL | 62.67 | L/h |
+| tvKa1 | kabs | 0.214 | 1/h |
+| tvFrapid | equation variable | 0.757 |  |
+| tvF1 | Fab | 1.281 |  |
+| dadult_calfCld2b | allometric_exponent | 0.190 |  |
+| dadult_calfV1d | D1 | 0.320 | h |
 | nTlag | tlag | 0.040549 | h |
-| theta_tlag_category | theta_tlag_category | 15.74 |  |
+| nFrapid | n_transit | 0.015948 |  |
+| nCl2 | Km | 0.047794 |  |
+| nCl3 | CLint | 0.19877 |  |
+| theta_tlag_category | theta_tlag_category | 14.96 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oxytetracycline/Oxytetracycline_Winter2024_reference/Oxytetracycline_Winter2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -62,7 +67,7 @@ Winter EA, Pelligand L, Toutain PL, Lees P, Milanova A, Gehring R. Determination
 
 **C8 unreachable/orphan compartment or unlinked metabolite.**
 
-Extracted — oxytetracycline: V1 143 L, V2 973 L, V3 2.46e+03 L, CL 68.3 L/h, kabs 0.235 1/h, Fab 1.42, tlag 0.0405 h.
+Extracted — oxytetracycline: V1 126 L, V2 914 L, V3 2.56e+03 L, CL 62.7 L/h, kabs 0.214 1/h, Fab 1.28, allometric_exponent 0.19, D1 0.32 h, … (+4).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has mechanistic, the second reading apparent; it also differs on 18 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -72,15 +77,20 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| tvV1 (adult) | `Q63` · V1 | 143 | L | 0.143 | m3 | L | tv_prefix (0.95) | tab1:row3:col1, tab1:row3:col3, tab1:row3:col4, tab1:row3:col5, tab1:row3:col6 |
-| tvV2 (adult) | `Q64` · V2 | 973 | L | 0.973 | m3 | L | tv_prefix (0.95) | tab1:row4:col1, tab1:row4:col3, tab1:row4:col4, tab1:row4:col5, tab1:row4:col6 |
-| tvV3 (adult) | `Q77` · V3 | 2458 | L | 2.458 | m3 | L | tv_prefix (0.95) | tab1:row5:col1, tab1:row5:col3, tab1:row5:col4, tab1:row5:col5, tab1:row5:col6 |
-| tvCl (adult) | `Q22` · CL | 68.35 | L/h | 1.899e-05 | m3/s | L/h | tv_prefix (0.95) | tab1:row6:col1, tab1:row6:col3, tab1:row6:col4, tab1:row6:col5, tab1:row6:col6 |
-| tvKa1 | `Q49` · kabs | 0.235 | 1/h | 6.528e-05 | 1/s | 1/h | llm (0.6) | tab1:row9:col1, tab1:row9:col2, tab1:row9:col3, tab1:row9:col4, tab1:row9:col5, tab1:row9:col6 |
-| tvF1 | `Q40` · Fab | 1.422 |  |  |  |  | tv_prefix (0.95) | tab1:row13:col1, tab1:row13:col3, tab1:row13:col4, tab1:row13:col5, tab1:row13:col6, tab1:row13:col7 |
-| dadult_calfCla | `Q900` · equation variable | 0.570 |  |  |  |  | llm (0.6) | tab1:row14:col1, tab1:row14:col3, tab1:row14:col4, tab1:row14:col5, tab1:row14:col6 |
+| tvV1 (adult) | `Q63` · V1 | 126 | L | 0.126 | m3 | L | tv_prefix (0.95) | tab1:row3:col1, tab1:row3:col3, tab1:row3:col4, tab1:row3:col5, tab1:row3:col6 |
+| tvV2 (adult) | `Q64` · V2 | 914 | L | 0.914 | m3 | L | tv_prefix (0.95) | tab1:row4:col1, tab1:row4:col3, tab1:row4:col4, tab1:row4:col5, tab1:row4:col6 |
+| tvV3 (adult) | `Q77` · V3 | 2564 | L | 2.564 | m3 | L | tv_prefix (0.95) | tab1:row5:col1, tab1:row5:col3, tab1:row5:col4, tab1:row5:col5, tab1:row5:col6 |
+| tvCl (adult) | `Q22` · CL | 62.67 | L/h | 1.741e-05 | m3/s | L/h | tv_prefix (0.95) | tab1:row6:col1, tab1:row6:col3, tab1:row6:col4, tab1:row6:col5, tab1:row6:col6 |
+| tvKa1 | `Q49` · kabs | 0.214 | 1/h | 5.944e-05 | 1/s | 1/h | llm (0.6) | tab1:row9:col1, tab1:row9:col2, tab1:row9:col3, tab1:row9:col4, tab1:row9:col5, tab1:row9:col6 |
+| tvFrapid | `Q900` · equation variable | 0.757 |  | 0.757 |  |  | llm (0.6) | tab1:row12:col1, tab1:row12:col3, tab1:row12:col4, tab1:row12:col5, tab1:row12:col6, tab1:row12:col7 |
+| tvF1 | `Q40` · Fab | 1.281 |  | 0.01281 |  |  | tv_prefix (0.95) | tab1:row13:col1, tab1:row13:col3, tab1:row13:col4, tab1:row13:col5, tab1:row13:col6, tab1:row13:col7 |
+| dadult_calfCld2b | `Q319` · allometric_exponent | 0.190 |  | 0.19 |  |  | llm (0.6) | tab1:row15:col1, tab1:row15:col3, tab1:row15:col4, tab1:row15:col5, tab1:row15:col6 |
+| dadult_calfV1d | `Q310` · D1 | 0.320 | h | 1152 | s | h | llm (0.6) | tab1:row17:col1, tab1:row17:col3, tab1:row17:col4, tab1:row17:col5, tab1:row17:col6 |
 | nTlag | `Q83` · tlag | 0.040549 | h | 146 | s | h | llm (0.6) | Winter_2024_table_2:row4:col1, Winter_2024_table_2:row4:col2, Winter_2024_table_2:row4:col3, Winter_2024_table_2:row4:col4 |
-| theta_tlag_category | `Q900` · theta_tlag_category | 15.74 |  |  |  |  |  | tab1:row11:col1, tab1:row11:col3, tab1:row11:col4, tab1:row11:col5, tab1:row11:col6 |
+| nFrapid | `Q311` · n_transit | 0.015948 |  | 0.01595 |  |  | llm (0.6) | Winter_2024_table_2:row5:col1, Winter_2024_table_2:row5:col2, Winter_2024_table_2:row5:col3, Winter_2024_table_2:row5:col4, Winter_2024_table_2:row5:col5 |
+| nCl2 | `Q1` · Km | 0.047794 |  |  |  |  | llm (0.6) | Winter_2024_table_2:row10:col6, Winter_2024_table_2:row10:col7, Winter_2024_table_2:row10:col8, Winter_2024_table_2:row10:col9, Winter_2024_table_2:row10:col10 |
+| nCl3 | `Q3` · CLint | 0.19877 |  |  |  |  | llm (0.6) | Winter_2024_table_2:row11:col6, Winter_2024_table_2:row11:col7, Winter_2024_table_2:row11:col8, Winter_2024_table_2:row11:col9, Winter_2024_table_2:row11:col10, Winter_2024_table_2:row11:col11 |
+| theta_tlag_category | `Q900` · theta_tlag_category | 14.96 |  |  |  |  |  | tab1:row11:col1, tab1:row11:col3, tab1:row11:col4, tab1:row11:col5, tab1:row11:col6 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -106,37 +116,37 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 - unit_dimension_unknown: 'adult' (V2)
 - unit_dimension_unknown: 'adult' (V3)
 - unit_dimension_unknown: 'adult' (CL)
-- dropped duplicate Q22 ('tvCld2 (adult)', value '549') — already have one for this compound
-- dropped duplicate Q22 ('tvCld3 (adult)', value '23.20') — already have one for this compound
-- dropped duplicate Q49 ('tvKa2', value '0.0491') — already have one for this compound
-- dropped unlinked row (NIL): 'tvFrapid' — extend the ontology if this is a real PK parameter (source ['tab1:row12:col1', 'tab1:row12:col3', 'tab1:row12:col4', 'tab1:row12:col5', 'tab1:row12:col6', 'tab1:row12:col7'])
-- dropped duplicate Q900 ('dadult_calfCld2b', value '0.201') — already have one for this compound
-- dropped duplicate Q900 ('dadult_calfCld3c', value '0.228') — already have one for this compound
-- dropped duplicate Q900 ('dadult_calfV1d', value '0.353') — already have one for this compound
-- dropped duplicate Q900 ('dadult_calfV2e', value '0.154') — already have one for this compound
-- dropped duplicate Q900 ('dadult_calfV3f', value '0.535') — already have one for this compound
+- dropped unlinked row (NIL): 'tvCld2 (adult)' — extend the ontology if this is a real PK parameter (source ['tab1:row7:col1', 'tab1:row7:col3', 'tab1:row7:col4', 'tab1:row7:col5', 'tab1:row7:col6'])
+- dropped duplicate Q22 ('tvCld3 (adult)', value '19.96') — already have one for this compound
+- dropped duplicate Q49 ('tvKa2', value '0.0441') — already have one for this compound
+- 'tvF1' → Q40: printed without a unit and above 1 — read as a percentage
+- dropped unlinked row (NIL): 'dadult_calfCla' — extend the ontology if this is a real PK parameter (source ['tab1:row14:col1', 'tab1:row14:col3', 'tab1:row14:col4', 'tab1:row14:col5', 'tab1:row14:col6'])
+- dropped duplicate Q900 ('dadult_calfCld3c', value '0.293') — already have one for this compound
+- dropped duplicate Q64 ('dadult_calfV2e', value '0.159') — already have one for this compound
+- dropped unlinked row (NIL): 'dadult_calfV3f' — extend the ontology if this is a real PK parameter (source ['tab1:row19:col1', 'tab1:row19:col3', 'tab1:row19:col4', 'tab1:row19:col5', 'tab1:row19:col6'])
 - routed 'tvCMultStdev' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
-- routed 'stdev0' → Q315 (sigma) to residual_error — variability estimate, not a structural parameter
+- dropped duplicate Q900 ('stdev0', value '0.0069') — already have one for this compound
 - dropped unlinked row (NIL): 'nKa1' — extend the ontology if this is a real PK parameter (source ['Winter_2024_table_2:row1:col1'])
-- dropped unlinked row (NIL): 'nKa2' — extend the ontology if this is a real PK parameter (source ['Winter_2024_table_2:row2:col1', 'Winter_2024_table_2:row2:col2'])
+- dropped duplicate Q900 ('nKa2', value '0.19011') — already have one for this compound
 - dropped unlinked row (NIL): 'nF1' — extend the ontology if this is a real PK parameter (source ['Winter_2024_table_2:row3:col1', 'Winter_2024_table_2:row3:col2', 'Winter_2024_table_2:row3:col3'])
-- dropped unlinked row (NIL): 'nFrapid' — extend the ontology if this is a real PK parameter (source ['Winter_2024_table_2:row5:col1', 'Winter_2024_table_2:row5:col2', 'Winter_2024_table_2:row5:col3', 'Winter_2024_table_2:row5:col4', 'Winter_2024_table_2:row5:col5'])
 - dropped duplicate Q63 ('nV1', value '0.527444') — already have one for this compound
 - dropped duplicate Q64 ('nV2', value '0.031032') — already have one for this compound
 - dropped duplicate Q77 ('nV3', value '0.107616') — already have one for this compound
 - dropped unlinked row (NIL): 'nCl' — extend the ontology if this is a real PK parameter (source ['Winter_2024_table_2:row9:col6', 'Winter_2024_table_2:row9:col7', 'Winter_2024_table_2:row9:col8', 'Winter_2024_table_2:row9:col9'])
-- dropped unlinked row (NIL): 'nCl2' — extend the ontology if this is a real PK parameter (source ['Winter_2024_table_2:row10:col6', 'Winter_2024_table_2:row10:col7', 'Winter_2024_table_2:row10:col8', 'Winter_2024_table_2:row10:col9', 'Winter_2024_table_2:row10:col10'])
-- dropped unlinked row (NIL): 'nCl3' — extend the ontology if this is a real PK parameter (source ['Winter_2024_table_2:row11:col6', 'Winter_2024_table_2:row11:col7', 'Winter_2024_table_2:row11:col8', 'Winter_2024_table_2:row11:col9', 'Winter_2024_table_2:row11:col10', 'Winter_2024_table_2:row11:col11'])
 - covariate category for CL from footnote/prose kept as documentation only (['tab1:footnote', 'tab1:footnote'])
+- covariate category for Q from footnote/prose kept as documentation only (['tab1:footnote', 'tab1:footnote'])
 - covariate category for V1 from footnote/prose kept as documentation only (['tab1:footnote', 'tab1:footnote'])
 - covariate category for V2 from footnote/prose kept as documentation only (['tab1:footnote', 'tab1:footnote'])
 - covariate category for V3 from footnote/prose kept as documentation only (['tab1:footnote', 'tab1:footnote'])
-- implicit units: 'tvV1 (adult)' → L (from the popPK convention: 'V1 is a volume of distribution. In population PK modeling for cattle, volumes are typically expressed in liters (L). The')
-- implicit units: 'tvV2 (adult)' → L (from the popPK convention: 'V2 is a volume of distribution. In population PK modeling for cattle, volumes are typically expressed in liters (L). The')
-- implicit units: 'tvV3 (adult)' → L (from the popPK convention: 'V3 is a volume of distribution. In population PK modeling for cattle, volumes are typically expressed in liters (L). The')
-- implicit units: 'tvCl (adult)' → L/h (from the popPK convention: 'Cl is total clearance. In population PK modeling, clearances are typically expressed in L/h. The magnitude (68.35) is co')
-- implicit units: 'tvKa1' → 1/h (from the popPK convention: 'Ka1 is an absorption rate constant. First-order rate constants are typically expressed in 1/h. The magnitude (0.235) is ')
-- implicit units: 'nTlag' → h (from the popPK convention: 'nTlag is a lag time. Lag times are typically expressed in hours (h). The magnitude (0.040549) is consistent with a lag t')
+- implicit units: 'tvV1 (adult)' → L (from the popPK convention: 'The table caption and text do not explicitly state a unit for V1. Based on population PK conventions and the magnitude o')
+- implicit units: 'tvV2 (adult)' → L (from the popPK convention: 'The table caption and text do not explicitly state a unit for V2. Based on population PK conventions and the magnitude o')
+- implicit units: 'tvV3 (adult)' → L (from the popPK convention: 'The table caption and text do not explicitly state a unit for V3. Based on population PK conventions and the magnitude o')
+- implicit units: 'tvCl (adult)' → L/h (from the popPK convention: 'The table caption and text do not explicitly state a unit for CL. Based on population PK conventions and the magnitude o')
+- implicit units: 'tvKa1' → 1/h (from the popPK convention: 'The table caption and text do not explicitly state a unit for Ka1. Based on population PK conventions and the nature of ')
+- implicit units: 'dadult_calfV1d' → h (from the popPK convention: 'The table caption and text do not explicitly state a unit for dadult_calfV1d. Based on population PK conventions and the')
+- implicit units: 'nTlag' → h (from the popPK convention: 'The table caption and text do not explicitly state a unit for nTlag. Based on population PK conventions and the paramete')
+- implicit units: 'nCl2' — the LLM proposed 'L/h', whose dimension does not fit Q1; left unset
+- implicit units: 'nCl3' — the LLM proposed 'L/h', whose dimension does not fit Q3; left unset
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=oxytetracycline
 - structure disagreement: deterministic 2C vs LLM 3C — review compartment count
 
@@ -200,21 +210,24 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 7 |  |
+| C0_has_structural_params | pass |  | 12 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C2_reference | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['tab1:row6:col1', 'tab1:row6:col3', 'tab1:row6:col4', 'tab1:row6:col5', 'tab1:row6:col6'] |
+| C5_dimension_Q310 | pass | [time] |  | ['tab1:row17:col1', 'tab1:row17:col3', 'tab1:row17:col4', 'tab1:row17:col5', 'tab1:row17:col6'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['tab1:row9:col1', 'tab1:row9:col2', 'tab1:row9:col3', 'tab1:row9:col4', 'tab1:row9:col5', 'tab1:row9:col6'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['tab1:row3:col1', 'tab1:row3:col3', 'tab1:row3:col4', 'tab1:row3:col5', 'tab1:row3:col6'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['tab1:row4:col1', 'tab1:row4:col3', 'tab1:row4:col4', 'tab1:row4:col5', 'tab1:row4:col6'] |
 | C5_dimension_Q77 | pass | [length] ** 3 |  | ['tab1:row5:col1', 'tab1:row5:col3', 'tab1:row5:col4', 'tab1:row5:col5', 'tab1:row5:col6'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Winter_2024_table_2:row4:col1', 'Winter_2024_table_2:row4:col2', 'Winter_2024_table_2:row4:col3', 'Winter_2024_table_2:row4:col4'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 68.35 | ['tab1:row6:col1', 'tab1:row6:col3', 'tab1:row6:col4', 'tab1:row6:col5', 'tab1:row6:col6'] |
+| C5_unit_missing_Q1 | fail | [mass] / [length] ** 3 |  | ['Winter_2024_table_2:row10:col6', 'Winter_2024_table_2:row10:col7', 'Winter_2024_table_2:row10:col8', 'Winter_2024_table_2:row10:col9', 'Winter_2024_table_2:row10:col10'] |
+| C5_unit_missing_Q3 | fail | [length] ** 3 / [time] / [mass] |  | ['Winter_2024_table_2:row11:col6', 'Winter_2024_table_2:row11:col7', 'Winter_2024_table_2:row11:col8', 'Winter_2024_table_2:row11:col9', 'Winter_2024_table_2:row11:col10', 'Winter_2024_table_2:row11:col11'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 62.67 | ['tab1:row6:col1', 'tab1:row6:col3', 'tab1:row6:col4', 'tab1:row6:col5', 'tab1:row6:col6'] |
 | C8_topology | fail |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 68.3 L/h | ['tab1:row6:col1', 'tab1:row6:col3', 'tab1:row6:col4', 'tab1:row6:col5', 'tab1:row6:col6'] |
-| C9_phys_window_Q63 | pass | volume within physiological range | 143 L | ['tab1:row3:col1', 'tab1:row3:col3', 'tab1:row3:col4', 'tab1:row3:col5', 'tab1:row3:col6'] |
-| C9_phys_window_Q64 | pass | volume within physiological range | 973 L | ['tab1:row4:col1', 'tab1:row4:col3', 'tab1:row4:col4', 'tab1:row4:col5', 'tab1:row4:col6'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 62.7 L/h | ['tab1:row6:col1', 'tab1:row6:col3', 'tab1:row6:col4', 'tab1:row6:col5', 'tab1:row6:col6'] |
+| C9_phys_window_Q63 | pass | volume within physiological range | 126 L | ['tab1:row3:col1', 'tab1:row3:col3', 'tab1:row3:col4', 'tab1:row3:col5', 'tab1:row3:col6'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 914 L | ['tab1:row4:col1', 'tab1:row4:col3', 'tab1:row4:col4', 'tab1:row4:col5', 'tab1:row4:col6'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -237,5 +250,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Boxytetracycline%5D%20Oxytetracycline_Winter2024_reference&body=Drug%3A%20oxytetracycline%0ARecord%3A%20Oxytetracycline_Winter2024_reference%0APaper%3A%20Winter_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_oxytetracycline/Oxytetracycline_Winter2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Boxytetracycline%5D%20Oxytetracycline_Winter2024_reference&amp;body=Drug%3A%20oxytetracycline%0ARecord%3A%20Oxytetracycline_Winter2024_reference%0APaper%3A%20Winter_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_oxytetracycline%2FOxytetracycline_Winter2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-04 02:53 UTC</sub>

@@ -42,14 +42,24 @@ Gadoxetic acid is a gadolinium-based magnetic resonance imaging contrast agent u
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 22:02 | 0:05 | 0/5/0 | 1/0/0 | 0/0/0 | 4,152/184 | einfracz / qwen3.8-27b | 13 | 1/12 | 13/0 | 0 |
+| 2026-12-07 12:15 | 2:18 | 0/5/0 | 1/0/0 | 0/0/0 | 8,104/1,121 | einfracz / qwen3.8-27b | 13 | 1/12 | 13/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 55 matched, 46 returned
-- **screened:** 7  ·  **relevant:** 6
+- **screened:** 8  ·  **relevant:** 7
 - **records:** 5  ·  extracted 0  ·  needs review 0  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Melillo_2021_PAGE.pdf` | Nicola Melillo et al., Development and validation of a physiol…, PAGE (2021) | popPK | 8 |  |  | The study reports quantitative PBPK model parameters (CLactive, CLbiliary) for gadoxetic acid (gadoxetate) in rats, with specific numeric values provided in the text. |
+
+<sub>queue written 2026-12-07 12:15 UTC</sub>
 
 ## Screened and excluded
 

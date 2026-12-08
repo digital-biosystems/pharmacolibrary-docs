@@ -31,6 +31,8 @@ Simon MA, Vree TB, Gielen MJ, Booij LH, Lagerwerf AJ. Similar motor block effect
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_lidocaine auct_lidocaine cl_lidocaine t1_2_lidocaine t1_2ka_lidocaine mrt_lidocaine tmax_lidocaine cmax_lidocaine v_mepivacaine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC∞ | AUC∞ | 30.4 | mg h L⁻¹ |
@@ -42,6 +44,8 @@ Simon MA, Vree TB, Gielen MJ, Booij LH, Lagerwerf AJ. Similar motor block effect
 | tmax | tmax | 0.41 | h |
 | Cmax | Cmax | 3.89 | mg/L |
 | MEV90 | V | 15.0 | ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_mepivacaine/Mepivacaine_Simon2002_mepivacaine/Mepivacaine_Simon2002_mepivacaine_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -168,5 +172,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmepivacaine%5D%20Mepivacaine_Simon2002_mepivacaine&body=Drug%3A%20mepivacaine%0ARecord%3A%20Mepivacaine_Simon2002_mepivacaine%0APaper%3A%20Simon_2002%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_mepivacaine/Mepivacaine_Simon2002_mepivacaine%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmepivacaine%5D%20Mepivacaine_Simon2002_mepivacaine&amp;body=Drug%3A%20mepivacaine%0ARecord%3A%20Mepivacaine_Simon2002_mepivacaine%0APaper%3A%20Simon_2002%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_mepivacaine%2FMepivacaine_Simon2002_mepivacaine%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 01:54 UTC</sub>

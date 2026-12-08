@@ -1,5 +1,5 @@
-<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;dolutegravir&quot;,&quot;href&quot;:&quot;drugs/drug_dolutegravir/&quot;},{&quot;label&quot;:&quot;Kawuma_2021 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dolutegravir_Kengo2022_reference&quot;,&quot;label&quot;:&quot;Kengo_2022_WCoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dolutegravir/Dolutegravir_Kengo2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dolutegravir_Kengo2023_reference&quot;,&quot;label&quot;:&quot;Kengo_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dolutegravir/Dolutegravir_Kengo2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;dolutegravir&quot;,&quot;href&quot;:&quot;drugs/drug_dolutegravir/&quot;},{&quot;label&quot;:&quot;Kawuma_2021_PAGE \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dolutegravir_Almett2023_reference&quot;,&quot;label&quot;:&quot;Almett_2023_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dolutegravir/Dolutegravir_Almett2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dolutegravir_Bevers2025_reference&quot;,&quot;label&quot;:&quot;Bevers_2025_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dolutegravir/Dolutegravir_Bevers2025_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dolutegravir_Chanruang2023_reference&quot;,&quot;label&quot;:&quot;Chanruang_2023_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dolutegravir/Dolutegravir_Chanruang2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dolutegravir_Dickinson2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Dickinson_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dolutegravir/Dolutegravir_Dickinson2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dolutegravir_Kawuma2019_reference&quot;,&quot;label&quot;:&quot;Kawuma_2019_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dolutegravir/Dolutegravir_Kawuma2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dolutegravir_Kawuma2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Kawuma_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dolutegravir/Dolutegravir_Kawuma2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dolutegravir_Kengo2022_reference&quot;,&quot;label&quot;:&quot;Kengo_2022_WCoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dolutegravir/Dolutegravir_Kengo2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dolutegravir_Punyawudho2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Punyawudho_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dolutegravir/Dolutegravir_Punyawudho2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dolutegravir_Singh2016_reference&quot;,&quot;label&quot;:&quot;Singh_2016_ACoP_3_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dolutegravir/Dolutegravir_Singh2016_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dolutegravir_Zhang2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhang_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dolutegravir/Dolutegravir_Zhang2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dolutegravir_Aouri2016_reference&quot;,&quot;label&quot;:&quot;Aouri_2016_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dolutegravir/Dolutegravir_Aouri2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dolutegravir_Chandasana2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Chandasana_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dolutegravir/Dolutegravir_Chandasana2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dolutegravir_Chandasana2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Chandasana_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dolutegravir/Dolutegravir_Chandasana2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dolutegravir_Kengo2023_reference&quot;,&quot;label&quot;:&quot;Kengo_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dolutegravir/Dolutegravir_Kengo2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dolutegravir_Waalewijn2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Waalewijn_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dolutegravir/Dolutegravir_Waalewijn2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_ResendizGalvan_2024_PAGE_VL&quot;,&quot;label&quot;:&quot;ResendizGalvan_2024_PAGE \u00b7 VL&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dolutegravir/pd_ResendizGalvan_2024_PAGE_VL.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -12,38 +12,36 @@
 <div class="pk-model-meta" hidden drug="dolutegravir" model-id="Dolutegravir_Kawuma2021_reference" status="rejected" stale="false" population="healthy adults" measured-compound="dolutegravir" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
-Kawuma AN, Walimbwa SI, Pillai GC, Khoo S, Lamorde M, Wasmann RE et al. Dolutegravir pharmacokinetics during co-administration with either artemether/lumefantrine or artesunate/amodiaquine. The Journal of antimicrobial chemotherapy 76(5):1269–1272 (2021).
-  ·  DOI: [10.1093/jac/dkab022](https://doi.org/10.1093/jac/dkab022)
+Aida N Kawuma, Roeland E Wasmann, Kelly E. Dooley, Marta Boffito, Gary Maartens, Paolo Denti. Rifabutin changes dolutegravir’s half-life but not area under the curve when co-administered. PAGE 29 (2021) (2021).
 
 ## Population and dosing
 
-**Population:** healthy adults · condition healthy · age group adult · n = 26.
+**Population:** healthy adults · condition healthy · age group adult · n = 41.
 
 ## Model
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_dolutegravir kabs_dolutegravir v1_dolutegravir v2_dolutegravir mat_dolutegravir"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_dolutegravir kabs_dolutegravir v1_dolutegravir v2_dolutegravir"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| clearance | CL | 0.713 | L/h |
-| absorption rate constant | kabs | 1.68 | h-1 |
-| central volume | V1 | 13.2 | L |
-| peripheral volume | V2 | 5.73 | L |
-| mean absorption transit time | MAT | 1.18 | h |
+| clearance | CL | 1.01 | L/h |
+| absorption rate constant | kabs | 1.63 | h-1 |
+| central volume (Vc) | V1 | 13.3 | L |
+| peripheral volume | V2 | 3.52 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dolutegravir/Dolutegravir_Kawuma2021_reference/Dolutegravir_Kawuma2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.8). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,9 +53,9 @@ Kawuma AN, Walimbwa SI, Pillai GC, Khoo S, Lamorde M, Wasmann RE et al. Dolutegr
 
 **C8 unreachable/orphan compartment or unlinked metabolite.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — dolutegravir: CL 0.713 L/h, kabs 1.68 h-1, V1 13.2 L, V2 5.73 L, MAT 1.18 h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — dolutegravir: CL 1.01 L/h, kabs 1.63 h-1, V1 13.3 L, V2 3.52 L.
 
-Independently confirmed by `gpt-oss-120b`.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of rifabutin co-administration decreased dtg c24: this record has none, the second reading 22.9; it also differs on 1 more field. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -65,11 +63,10 @@ Independently confirmed by `gpt-oss-120b`.
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| clearance | `Q22` · CL | 0.713 | L/h | 1.981e-07 | m3/s | l/h | exact (1) | Kawuma_2021:abstract |
-| absorption rate constant | `Q49` · kabs | 1.68 | h-1 | 0.0004667 | 1/s | 1/h | exact (1) | Kawuma_2021:abstract |
-| central volume | `Q63` · V1 | 13.2 | L | 0.0132 | m3 | l | exact (1) | Kawuma_2021:abstract |
-| peripheral volume | `Q64` · V2 | 5.73 | L | 0.00573 | m3 | l | exact (1) | Kawuma_2021:abstract |
-| mean absorption transit time | `Q73` · MAT | 1.18 | h | 4248 | s | h | llm_corrected (0.6) | Kawuma_2021:abstract |
+| clearance | `Q22` · CL | 1.01 | L/h | 2.806e-07 | m3/s | l/h | exact (1) | Kawuma_2021_PAGE:abstract |
+| absorption rate constant | `Q49` · kabs | 1.63 | h-1 | 0.0004528 | 1/s | 1/h | exact (1) | Kawuma_2021_PAGE:abstract |
+| central volume (Vc) | `Q63` · V1 | 13.3 | L | 0.0133 | m3 | l | exact (1) | Kawuma_2021_PAGE:abstract |
+| peripheral volume | `Q64` · V2 | 3.52 | L | 0.00352 | m3 | l | exact (1) | Kawuma_2021_PAGE:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -79,26 +76,30 @@ Independently confirmed by `gpt-oss-120b`.
 ## Departures & gaps
 
 **Interpretation flags:**
-- dropped unlinked row (NIL): 'Co-administration of artemether/lumefantrine' — extend the ontology if this is a real PK parameter (source ['Kawuma_2021:abstract'])
-- dropped unlinked row (NIL): 'Co-administration of artesunate/amodiaquine' — extend the ontology if this is a real PK parameter (source ['Kawuma_2021:abstract'])
-- apparent-by-design (ADVISORY, codes unchanged): extravascular dosing with no identifiable F, so these reported disposition parameters are likely apparent unless the model puts first-pass in its structure — Q22 (clearance); Q63 (central volume); Q64 (peripheral volume)
+- apparent-by-design (ADVISORY, codes unchanged): extravascular dosing with no identifiable F, so these reported disposition parameters are likely apparent unless the model puts first-pass in its structure — Q22 (clearance); Q63 (central volume (Vc)); Q64 (peripheral volume)
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=dolutegravir
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
-- no GROBID TEI available — transcribed from abstract in Kawuma_2021_metadata.yaml (7 record(s)); values are summary statistics, not a fitted model
+- no GROBID TEI available — transcribed from abstract in Kawuma_2021_PAGE_metadata.yaml (4 record(s)); values are summary statistics, not a fitted model
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | confirmed | 1.0 (9/9 fields) | none |
+| `gpt-oss-120b` | partly confirmed | 0.8 (8/10 fields) | 2 |
 
-_All readers agree on the compared fields of this record._
+<details><summary>2 field discrepancies</summary>
+
+| second reader | field | first reading | second reading | agreement |
+|---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[rifabutin co-administration decreased dtg c24]` |  | 22.9 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[rifabutin co-administration increased dtg peak concentrations]` |  | 25 | only_one_extracted |
+
+</details>
 
 <details class="legend">
 <summary>Cross-check definitions</summary>
@@ -110,19 +111,18 @@ _All readers agree on the compared fields of this record._
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |
+| C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Kawuma_2021:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Kawuma_2021:abstract'] |
-| C5_dimension_Q63 | pass | [length] ** 3 |  | ['Kawuma_2021:abstract'] |
-| C5_dimension_Q64 | pass | [length] ** 3 |  | ['Kawuma_2021:abstract'] |
-| C5_dimension_Q73 | pass | [time] |  | ['Kawuma_2021:abstract'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.713 | ['Kawuma_2021:abstract'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Kawuma_2021_PAGE:abstract'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Kawuma_2021_PAGE:abstract'] |
+| C5_dimension_Q63 | pass | [length] ** 3 |  | ['Kawuma_2021_PAGE:abstract'] |
+| C5_dimension_Q64 | pass | [length] ** 3 |  | ['Kawuma_2021_PAGE:abstract'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 1.01 | ['Kawuma_2021_PAGE:abstract'] |
 | C8_topology | fail |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.713 L/h | ['Kawuma_2021:abstract'] |
-| C9_phys_window_Q63 | pass | volume within physiological range | 13.2 L | ['Kawuma_2021:abstract'] |
-| C9_phys_window_Q64 | pass | volume within physiological range | 5.73 L | ['Kawuma_2021:abstract'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 1.01 L/h | ['Kawuma_2021_PAGE:abstract'] |
+| C9_phys_window_Q63 | pass | volume within physiological range | 13.3 L | ['Kawuma_2021_PAGE:abstract'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 3.52 L | ['Kawuma_2021_PAGE:abstract'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -145,5 +145,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdolutegravir%5D%20Dolutegravir_Kawuma2021_reference&amp;body=Drug%3A%20dolutegravir%0ARecord%3A%20Dolutegravir_Kawuma2021_reference%0APaper%3A%20Kawuma_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dolutegravir%2FDolutegravir_Kawuma2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-23 21:24 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdolutegravir%5D%20Dolutegravir_Kawuma2021_reference&amp;body=Drug%3A%20dolutegravir%0ARecord%3A%20Dolutegravir_Kawuma2021_reference%0APaper%3A%20Kawuma_2021_PAGE%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dolutegravir%2FDolutegravir_Kawuma2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · extracted 2026-12-07 11:57 UTC</sub>

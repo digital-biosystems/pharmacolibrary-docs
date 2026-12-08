@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;(E)-Monocrotophos&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;EMonocrotophos_Jose2015_reference&quot;,&quot;label&quot;:&quot;Jose_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_e_monocrotophos/EMonocrotophos_Jose2015_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;EMonocrotophos_Jose2015_reference&quot;,&quot;label&quot;:&quot;Jose_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_e_monocrotophos/EMonocrotophos_Jose2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # (E)-Monocrotophos
 
@@ -30,7 +30,7 @@ Monocrotophos is an organophosphorus insecticide and acaricide which works syste
 
 ## Start here
 
-> **Jose_2015_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> male patients with monocrotophos overdose, n = 5. [Run it in the simulator](drugs/toxin_e_monocrotophos/EMonocrotophos_Jose2015_reference.md?tab=Simulation) · [record](drugs/toxin_e_monocrotophos/EMonocrotophos_Jose2015_reference.md)
+> **Jose_2015_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> male patients with monocrotophos overdose, n = 5. [Run it in the simulator](drugs/toxin_e_monocrotophos/EMonocrotophos_Jose2015_reference.md?tab=Simulation) · [record](drugs/toxin_e_monocrotophos/EMonocrotophos_Jose2015_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -38,7 +38,7 @@ Monocrotophos is an organophosphorus insecticide and acaricide which works syste
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Jose_2015_reference](drugs/toxin_e_monocrotophos/EMonocrotophos_Jose2015_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Jose A et al., Estimation of Monocrotophos renal elimi…, Clinical toxicology (Philad… (2015) | [10.3109/15563650.2015.1054500](https://doi.org/10.3109/15563650.2015.1054500) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Jose_2015_reference](drugs/toxin_e_monocrotophos/EMonocrotophos_Jose2015_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Jose A et al., Estimation of Monocrotophos renal elimi…, Clinical toxicology (Philad… (2015) | [10.3109/15563650.2015.1054500](https://doi.org/10.3109/15563650.2015.1054500) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,7 +58,7 @@ Monocrotophos is an organophosphorus insecticide and acaricide which works syste
 
 - **PubMed hits:** 1 matched, 1 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

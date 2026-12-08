@@ -36,8 +36,8 @@ Ivabradine is a pacemaker current inhibitor used to treat stable heart-related c
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Skerlep_2025_PAGE_HR](drugs/drug_ivabradine/pd_Skerlep_2025_PAGE_HR.md) | heart rate biomarker turnover ← ivabradine and its active metabolite (S18982) | — | Myra Skerlep et al., Model-Based Approach for a New Prolonge…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Lang_2021_HR](drugs/drug_ivabradine/pd_Lang_2021_HR.md) | heart rate ← ivabradine and metabolite · direct Emax (saturable) effect | — | Lang J et al., Impact of Hepatic CYP3A4 Ontogeny Funct…, Clinical pharmacology and t… (2021) | [10.1002/cpt.2134](https://doi.org/10.1002/cpt.2134) |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Skerlep_2025_PAGE_HR](drugs/drug_ivabradine/pd_Skerlep_2025_PAGE_HR.md) | heart rate biomarker turnover ← ivabradine and its active metabolite (S18982) | — | Myra Skerlep et al., Model-Based Approach for a New Prolonge…, PAGE (2025) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,7 +51,7 @@ Ivabradine is a pacemaker current inhibitor used to treat stable heart-related c
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:35 | 0:05 | 0/5/0 | 0/2/0 | 0/0/0 | 12,401/720 | einfracz / qwen3.8-27b | 6 | 4/2 | 5/1 | 0 |
+| 2026-12-07 14:42 | 0:01 | 0/5/0 | 1/1/0 | 0/0/0 | 2,809/156 | einfracz / qwen3.8-27b | 6 | 4/2 | 5/1 | 0 |
 
 ## Coverage
 
@@ -66,7 +66,7 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Dang_2025_PAGE.pdf` | Huong Tra Dang et al., Physiological-based pharmacokinetics/ph…, PAGE (2025) | popPK | 9 |  |  | The paper reports a PBPK model for ivabradine with specific numeric parameters (fu, logP, permeability, CYP3A4 clearance) for both ivabradine and its metabolite S18982. |
+| `Lang_2019_PAGE.pdf` | Jennifer Lang et al., Combining physiologically-based-pharmac…, PAGE (2019) | popPK | 9 |  |  | The paper describes a population-PBPK model for ivabradine in humans, but the specific quantitative parameter values (e.g., CL, V, posterior distributions) are not provided in the abstract or text, only the method and qualitative results are reported. |
 | `Peigné_2016.pdf` | Peigné S et al., Model-based approaches for ivabradine d…, Journal of pharmacokinetics… (2016) | pd | 5 | [10.1007/s10928-015-9452-y](https://doi.org/10.1007/s10928-015-9452-y) | [26578442](https://www.ncbi.nlm.nih.gov/pubmed/26578442) | metadata signals extractable PD data (PK/PD) |
 | `Ragueneau_1998.pdf` | Ragueneau I et al., Pharmacokinetic-pharmacodynamic modelin…, Clinical pharmacology and t… (1998) | pd | 5 | [10.1016/S0009-9236(98)90153-9](https://doi.org/10.1016/S0009-9236(98)90153-9) | [9728900](https://www.ncbi.nlm.nih.gov/pubmed/9728900) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Cao_2018.pdf` | Cao Y et al., Inhibition of hyperpolarization-activat…, British journal of pharmaco… (2018) | pd | 4 | [10.1111/bph.14469](https://doi.org/10.1111/bph.14469) | [30098004](https://www.ncbi.nlm.nih.gov/pubmed/30098004) | metadata signals extractable PD data (EC50) |
@@ -76,7 +76,7 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Sun_2015.pdf` | Sun W et al., The effect of clopidogrel on pharmacoki…, Drug development and indust… (2015) | pgx | 7 | [10.3109/03639045.2014.959970](https://doi.org/10.3109/03639045.2014.959970) | [25250618](https://www.ncbi.nlm.nih.gov/pubmed/25250618) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Yu_2018.pdf` | Yu J et al., Risk of Clinically Relevant Pharmacokin…, Drug metabolism and disposi… (2018) | pgx | 7 | [10.1124/dmd.117.078691](https://doi.org/10.1124/dmd.117.078691) | [29572333](https://www.ncbi.nlm.nih.gov/pubmed/29572333) | metadata signals extractable PGX data (CYP3A, PK/PD-context) |
 
-<sub>queue written 2026-12-07 02:35 UTC</sub>
+<sub>queue written 2026-12-07 14:41 UTC</sub>
 
 ## Screened and excluded
 
@@ -95,6 +95,8 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Duffull_2000 | relevant | 10 | 0 | The paper describes a population PK model for ivabradine in humans, but the specific numeric parameter values are not present in the provided evidence text. |
 | PGx | Iliza_2016 | not_relevant | 0 | 0 | The paper is a pharmacoeconomic modeling study regarding the cost-effectiveness of a hypothetical test and does not report actual pharmacogenomic effects on ivabradine PK/PD parameters. |
 | PGx | Izzo_2009 | not_relevant | 0 | 0 | The paper reports herbal-drug interactions and does not mention ivabradine or pharmacogenomic effects. |
+| popPK | Lang_2019_PAGE | relevant | 9 | 2 | The paper describes a population-PBPK model for ivabradine in humans, but the specific quantitative parameter values (e.g., CL, V, posterior distributions) are not provided in the abstract or text, only the method and qualitative results are reported. |
+| PGx | Lang_2019_PAGE | not_relevant | 0 | 0 | The paper describes PBPK modelling for ivabradine pharmacokinetics and drug-drug interactions (CYP3A4/P-gp) but does not report any pharmacogenomic effects or specific gene variant impacts. |
 | PGx | Lang_2020 | not_relevant | 0 | 0 | The paper describes a PBPK/PD model for ivabradine and its metabolite focusing on CYP3A4 inhibitors, but does not report any pharmacogenomic effects (gene variants) on PK or PD parameters. |
 | PGx | Lang_2021 | not_relevant | 0 | 0 | The paper investigates the impact of CYP3A4 ontogeny (age-dependent enzyme maturation) on PK/PD, not the effect of specific gene variants or genotypes (pharmacogenomics). |
 | PGx | Legault_2020 | not_relevant | 0 | 0 | The paper uses a genetic variant as a proxy for the drug's target (HCN4) to predict clinical outcomes (heart failure, AF), but does not report pharmacokinetic or pharmacodynamic parameters of ivabradine itself. |

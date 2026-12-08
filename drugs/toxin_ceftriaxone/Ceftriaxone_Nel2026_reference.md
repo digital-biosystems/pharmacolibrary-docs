@@ -31,6 +31,8 @@ Nel H, Murray F, Yoo O, Rawlins M, Raby E, Page-Sharp M et al. Safety, tolerabil
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clr_ceftriaxone equation_variable_ceftriaxone v2_ceftriaxone q_ceftriaxone fab_ceftriaxone kabs_ceftriaxone theta_q63_category_ceftriaxone v_ceftriaxone"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL, l.h-1.(100 mL/min)−1 | CLR | 1.57 | mL/min | 10 |
@@ -41,6 +43,8 @@ Nel H, Murray F, Yoo O, Rawlins M, Raby E, Page-Sharp M et al. Safety, tolerabil
 | KASC, h−1 | kabs | 0.764 | h−1 | 13 |
 | theta_q63_category | theta_q63_category | 17.6 |  | 6 |
 | median Vd (children of 1–6 years) | V | 0.399 | L/kg |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_ceftriaxone/Ceftriaxone_Nel2026_reference/Ceftriaxone_Nel2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -164,6 +168,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -175,5 +180,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bceftriaxone%5D%20Ceftriaxone_Nel2026_reference&body=Drug%3A%20ceftriaxone%0ARecord%3A%20Ceftriaxone_Nel2026_reference%0APaper%3A%20Nel_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ceftriaxone/Ceftriaxone_Nel2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bceftriaxone%5D%20Ceftriaxone_Nel2026_reference&amp;body=Drug%3A%20ceftriaxone%0ARecord%3A%20Ceftriaxone_Nel2026_reference%0APaper%3A%20Nel_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ceftriaxone%2FCeftriaxone_Nel2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 02:28 UTC</sub>

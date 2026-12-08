@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper does not state the specific mechanism by which rotenone acts on cell viability, only describing it as an inducer of oxidative stress and reporting a direct sigmoid Emax inhibitory effect on viability. The record specifies an EC50 of 0.23 µM for rotenone in the 3D model, but no rate constants or maximum effect values are provided in the excerpts.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Balogh_2024`
 - **model family:** `sigmoid_emax`
 - **driver:** `conc_no_pk`
@@ -74,6 +78,7 @@ Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Endoxifen_Ralya2015_reference",
+ "molar_masses": {
+  "C_central": 0.373496
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.286111111111111e-06,
+  "F": 1.0,
+  "MM": 0.373496,
+  "Tlag": 1504.8,
+  "VdPerKg": 0.0036142857142857144,
+  "VdpPerKg": 0.0012585714285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 4.194444444444445e-06,
+  "k21": 4.194444444444445e-06,
+  "ka": 0.00027333333333333333,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 12999.12760287617
+ },
+ "reference_peaks": {
+  "C_central": 0.0003248600692515109
+ },
+ "stop_time": 777600.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

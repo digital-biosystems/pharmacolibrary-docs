@@ -44,6 +44,7 @@ Prednisolone is a glucocorticoid steroid used to manage inflammation, allergic r
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Almquist_2019_PAGE_TNFa](drugs/drug_prednisolone/pd_Almquist_2019_PAGE_TNFa.md) | TNFα ← prednisolone · direct sigmoid Emax (Hill) effect | — | Joachim Almquist et al., Estimation of equipotent doses of the o…, PAGE (2019) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Magee_2002_Ex_vivo_WBLP](drugs/drug_prednisolone/pd_Magee_2002_Ex_vivo_WBLP.md) | Ex vivo whole blood lymphocyte proliferation ← prednisolone · delayed effect through transit (transduction) compartments | — | Magee MH et al., Pharmacokinetic/pharmacodynamic model f…, British journal of clinical… (2002) | [10.1046/j.1365-2125.2002.01567.x](https://doi.org/10.1046/j.1365-2125.2002.01567.x) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Magee_2002_In_vitro_WBLP](drugs/drug_prednisolone/pd_Magee_2002_In_vitro_WBLP.md) | In vitro whole blood lymphocyte proliferation ← prednisolone · direct Emax (saturable) effect | — | Magee MH et al., Pharmacokinetic/pharmacodynamic model f…, British journal of clinical… (2002) | [10.1046/j.1365-2125.2002.01567.x](https://doi.org/10.1046/j.1365-2125.2002.01567.x) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Oosterhuis_1984_OKT3](drugs/drug_prednisolone/pd_Oosterhuis_1984_OKT3.md) | OKT3-positive lymphocyte count ← prednisolone · direct Emax (saturable) effect | — | Oosterhuis B et al., Pharmacokinetic-pharmacodynamic modelin…, The Journal of pharmacology… (1984) | — |
@@ -175,7 +176,7 @@ Prednisolone is a glucocorticoid steroid used to manage inflammation, allergic r
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:08 | 0:24 | 2/3/0 | 6/0/0 | 1/0/99 | 11,564/3,081 | einfracz / qwen3.8-27b | 29 | 10/19 | 27/2 | 0 |
+| 2026-12-07 16:55 | 0:01 | 2/3/0 | 7/0/0 | 1/0/99 | 4,023/101 | einfracz / qwen3.8-27b | 29 | 10/19 | 27/2 | 0 |
 
 ## Coverage
 
@@ -186,11 +187,10 @@ Prednisolone is a glucocorticoid steroid used to manage inflammation, allergic r
 
 ## Full-text requests
 
-_16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Möhlmann_2025_PAGE.pdf` | JE Möhlmann et al., Population pharmacokinetics of total an…, PAGE (2025) | popPK | 10 |  |  | The study reports a population PK model for prednisolone in children with specific numeric values for clearance (155 L/h) and binding affinities provided in the text. |
 | `Honoré_2014.pdf` | Honoré PM et al., What do we know about steroids metaboli…, Blood purification (2014) | pd | 5 | [10.1159/000368390](https://doi.org/10.1159/000368390) | [25471548](https://www.ncbi.nlm.nih.gov/pubmed/25471548) | metadata signals extractable PD data (PK/PD) |
 | `Möllmann_1995.pdf` | Möllmann H et al., Pharmacokinetic/pharmacodynamic evaluat…, Pharmaceutical research (1995) | pd | 5 | [10.1023/a:1016287104656](https://doi.org/10.1023/a:1016287104656) | [7494809](https://www.ncbi.nlm.nih.gov/pubmed/7494809) | metadata signals extractable PD data (PK-PD) |
 | `Benkali_2010.pdf` | Benkali K et al., Population pharmacokinetics and Bayesia…, Clinical pharmacokinetics (2010) | pgx | 8 | [10.2165/11535950-000000000-00000](https://doi.org/10.2165/11535950-000000000-00000) | [20818834](https://www.ncbi.nlm.nih.gov/pubmed/20818834) | metadata signals extractable PGX data (CYP3A5, PK/PD-context) |
@@ -207,12 +207,13 @@ _16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Zhang_2009.pdf` | Zhang ZY et al., Biotransformation and in vitro assessme…, Journal of pharmaceutical a… (2009) | pgx | 7 | [10.1016/j.jpba.2009.04.013](https://doi.org/10.1016/j.jpba.2009.04.013) | [19467820](https://www.ncbi.nlm.nih.gov/pubmed/19467820) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `van_2003.pdf` | van Duijnhoven EM et al., Increase in tacrolimus trough levels af…, Transplant international :… (2003) | pgx | 7 | [10.1007/s00147-003-0615-1](https://doi.org/10.1007/s00147-003-0615-1) | [12827231](https://www.ncbi.nlm.nih.gov/pubmed/12827231) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-12-07 03:07 UTC</sub>
+<sub>queue written 2026-12-07 16:55 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Almquist_2019_PAGE | relevant | 9 | 1 | The paper describes a two-compartment PK model for prednisolone and reports a half-life of 1.9 h, but specific parameter values for clearance and volume are not provided in the text. |
 | PGx | Appanna_2021 | not_relevant | 0 | 0 | The paper investigates the metabolic activity of AKR1D1 splice variants in vitro, but does not report a pharmacogenomic effect of a specific gene variant on the PK/PD of prednisolone in humans. |
 | PGx | Ardizzone_2002 | not_relevant | 0 | 0 | The paper discusses pharmacogenomics for sulfasalazine (acetylator phenotype) and azathioprine (TPMT), but does not report any pharmacogenomic effects on the PK or PD of prednisolone. |
 | PGx | Benkali_2010 | not_relevant | 0 | 0 | The paper reports pharmacogenomic effects on tacrolimus pharmacokinetics, not prednisolone. |
@@ -231,6 +232,7 @@ _16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Fakhfakh_2021 | not_relevant | 0 | 0 | The study investigates the association between CYP27B1 polymorphism and Vitamin D levels in SLE patients, not the pharmacokinetics or pharmacodynamics of prednisolone. |
 | PGx | Farooq_2016 | not_relevant | 0 | 0 | The paper investigates the induction of CYP2D6 by corticosteroids (including prednisolone) but does not report how a gene variant or genotype affects the PK/PD of prednisolone. |
 | PGx | Gummert_1995 | not_relevant | 0 | 0 | The paper focuses on the pharmacogenomics of azathioprine (TPMT), not prednisolone. |
+| popPK | Han_2018_PAGE | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of IVIg, with prednisolone serving only as a co-administered glucocorticoid in the pharmacodynamic model without specific PK parameter reporting. |
 | PGx | Hessels_2019 | not_relevant | 0 | 0 | The paper investigates azathioprine hypersensitivity and TPMT activity, not the pharmacokinetics or pharmacodynamics of prednisolone. |
 | popPK | Honoré_2014 | irrelevant | 0 | 0 | no_text gate: only 125 chars of text extracted (&lt; 400) |
 | PD | Honoré_2014 | not_relevant | 1 | 0 | The paper is a review discussing the status of PK/PD approaches in 2014 and does not present original data or numeric PD parameters for prednisolone. |

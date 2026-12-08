@@ -12,6 +12,30 @@
  "paper_doses_mg": [
   500.0
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Dai_2026:other_prose",
+    "value_si": 3620.83
+   },
+   {
+    "source": "Dai_2026:other_prose",
+    "value_si": 947.29
+   },
+   {
+    "source": "Dai_2026:other_prose",
+    "value_si": 449.17
+   },
+   {
+    "source": "Dai_2026:discussion_prose",
+    "value_si": 3620.83
+   },
+   {
+    "source": "Dai_2026:discussion_prose",
+    "value_si": 947.29
+   }
+  ]
+ },
  "parameters": {
   "A[1]": 1.0,
   "MM": 0.27024000000000004,

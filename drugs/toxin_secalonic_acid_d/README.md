@@ -36,7 +36,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-19 03:15 | 54:21 | 0/0/0 | 0/0/0 | 0/0/0 | 1,249,759/17,995 | einfracz / qwen3.8-flash-next | 57 | 13/44 | 57/0 | 0 |
+| 2026-11-19 03:15 | 54:21 | 0/0/0 | 0/0/0 | 0/0/0 | 1,249,759/17,995 | einfracz / qwen3.8-flash-next | 58 | 13/44 | 58/0 | 0 |
 
 ## Coverage
 
@@ -198,5 +198,5 @@ _12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsecalonic_acid_d%5D&body=Drug%3A%20secalonic_acid_d%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_secalonic_acid_d/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsecalonic_acid_d%5D&amp;body=Drug%3A%20secalonic_acid_d%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_secalonic_acid_d%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> Lorazepam dose acts on the latency of the P3 waveform via a direct additive Emax stimulation mechanism, with a dose for half maximum effect of 0.3 mg.
+> Lorazepam was modeled with an Emax effect on the latency of the P3 waveform, where the drug stimulates this response with a half-maximal effect dose of 0.3 mg. The paper does not provide full text or explicit mechanistic details such as rate constants or the specific mode of action (e.g., production vs. elimination inhibition).
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Lombard_2018`
 - **model family:** `emax`
@@ -55,6 +55,7 @@ Lombard A et al., Population Pharmacokinetic/ Pharmacodyn…, Basic & clinical p
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -66,5 +67,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blorazepam%5D%20pd_Lombard_2018_latency_of_the_P3_waveform&body=Drug%3A%20lorazepam%0ARecord%3A%20pd_Lombard_2018_latency_of_the_P3_waveform%0APaper%3A%20Lombard_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_lorazepam/pd_Lombard_2018_latency_of_the_P3_waveform%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blorazepam%5D%20pd_Lombard_2018_latency_of_the_P3_waveform&amp;body=Drug%3A%20lorazepam%0ARecord%3A%20pd_Lombard_2018_latency_of_the_P3_waveform%0APaper%3A%20Lombard_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_lorazepam%2Fpd_Lombard_2018_latency_of_the_P3_waveform%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Lorazepam](drugs/toxin_lorazepam/)</sub>

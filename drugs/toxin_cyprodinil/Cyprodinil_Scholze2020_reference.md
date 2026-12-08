@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Cyprodinil absorption, biliary excretion, and metabolism rates use volume flow units (L/h) conflicting with their rate constant or dimensionless definitions.
 
 <div class="pk-model-meta" hidden drug="Cyprodinil" model-id="Cyprodinil_Scholze2020_reference" status="rejected" stale="false" population="pregnant rats" measured-compound="Cyprodinil" parameterization="mechanistic" topology="1C"></div>
 
@@ -59,9 +59,13 @@ Scholze M, Taxvig C, Kortenkamp A, Boberg J, Christiansen S, Svingen T et al. Qu
 
 ### Reviewer guidance
 
+**Cyprodinil absorption, biliary excretion, and metabolism rates use volume flow units (L/h) conflicting with their rate constant or dimensionless definitions.**
+
+The record defines absorption (1 L/h), biliary excretion (1.6 L/h), and liver metabolism (0.01 L/h) with volume flow units, but their meanings describe first-order rate constants or fractions requiring time-based or dimensionless units. A dimensional check failed because the volume units conflicted with the expected physical dimensions for these structural parameters. Additionally, the provided unit could not be converted to standard International System units, leaving the parameters without a valid numerical value for modeling. Extracted — cyprodinil: MW 225 g/mol, fu 0.5 %, kabs 1 L/h, kexcr 1.6 L/h, fe 1 L/h, CLu 0.2 L/h, kmet 0.01 L/h, Kp 1.7.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of fecal excretion rate from gut (l/h) kfaeces: this record has 1, the second reading none; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

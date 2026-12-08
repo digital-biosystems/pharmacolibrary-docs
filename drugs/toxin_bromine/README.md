@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Bromine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bromine_Honma1985_reference&quot;,&quot;label&quot;:&quot;Honma_1985_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromine/Bromine_Honma1985_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bromine_Honma1985_reference&quot;,&quot;label&quot;:&quot;Honma_1985_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromine/Bromine_Honma1985_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # Bromine
 
@@ -33,17 +33,11 @@ LC50: 750 ppm over 9 minutes (Inhalation, Mouse)
 | bromine | parent | 159.808 | Br2 | PubChem | [24408](https://pubchem.ncbi.nlm.nih.gov/compound/24408) | Honma_1985 |
 | methyl bromide | metabolite | 94.939 | CH3Br | PubChem | [6323](https://pubchem.ncbi.nlm.nih.gov/compound/6323) | Honma_1985 |
 
-## Start here
-
-> **Honma_1985_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> rats. [Run it in the simulator](drugs/toxin_bromine/Bromine_Honma1985_reference.md?tab=Simulation) · [record](drugs/toxin_bromine/Bromine_Honma1985_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Honma_1985_reference](drugs/toxin_bromine/Bromine_Honma1985_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Honma T et al., Neurotoxicity and metabolism of methyl…, Toxicology and applied phar… (1985) | [10.1016/0041-008x(85)90154-1](https://doi.org/10.1016/0041-008x(85)90154-1) |
+| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Honma_1985_reference](drugs/toxin_bromine/Bromine_Honma1985_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Honma T et al., Neurotoxicity and metabolism of methyl…, Toxicology and applied phar… (1985) | [10.1016/0041-008x(85)90154-1](https://doi.org/10.1016/0041-008x(85)90154-1) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,13 +51,13 @@ LC50: 750 ppm over 9 minutes (Inhalation, Mouse)
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 06:50 | 35:24 | 1/0/0 | 0/0/0 | 0/0/0 | 765,824/33,421 | einfracz / qwen3.8-27b | 32 | 6/26 | 32/0 | 0 |
+| 2026-12-06 06:50 | 35:24 | 0/1/0 | 0/0/0 | 0/0/0 | 765,824/33,421 | einfracz / qwen3.8-27b | 32 | 6/26 | 32/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 211 matched, 165 returned
 - **screened:** 24  ·  **relevant:** 6
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

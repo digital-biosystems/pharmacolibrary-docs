@@ -46,7 +46,7 @@ _No resolved parameters._
 
 No clearance, volume or rate constant of the model is reported in it. Only the abstract was available, so reported summary statistics stand in for a fitted model. No parameter values were extracted.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has porfimer sodium, the second reading unknown; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has porfimer sodium, the second reading Photofrin; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -62,7 +62,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
@@ -72,8 +72,8 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['none', 'none', 'none']] | [] | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | porfimer sodium | unknown | mismatch |
+| `gpt-oss-120b` | `screen.dose_compound` | porfimer sodium | Photofrin | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | porfimer sodium | Photofrin | mismatch |
 
 </details>
 
@@ -112,5 +112,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bporfimer_sodium%5D%20PorfimerSodium_Bellnier2006_reference&body=Drug%3A%20porfimer_sodium%0ARecord%3A%20PorfimerSodium_Bellnier2006_reference%0APaper%3A%20Bellnier_2006%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_porfimer_sodium/PorfimerSodium_Bellnier2006_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bporfimer_sodium%5D%20PorfimerSodium_Bellnier2006_reference&amp;body=Drug%3A%20porfimer_sodium%0ARecord%3A%20PorfimerSodium_Bellnier2006_reference%0APaper%3A%20Bellnier_2006%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_porfimer_sodium%2FPorfimerSodium_Bellnier2006_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 22:48 UTC</sub>

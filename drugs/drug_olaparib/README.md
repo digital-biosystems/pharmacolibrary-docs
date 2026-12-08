@@ -21,7 +21,7 @@ Olaparib is a poly (ADP-ribose) polymerase (PARP) inhibitor used to treat cancer
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| olaparib | parent | 434.463 | C24H23FN4O3 | DrugBank | — | DeJongh_2025, Overbeek_2025, Staudinger_2025_PAGE, Velev_2021 |
+| olaparib | parent | 434.463 | C24H23FN4O3 | DrugBank | — | DeJongh_2025, Hodson_2023, Overbeek_2025, Richardson_2025, Staudinger_2025_PAGE, Velev_2021 |
 
 ## Start here
 
@@ -39,10 +39,14 @@ Olaparib is a poly (ADP-ribose) polymerase (PARP) inhibitor used to treat cancer
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q3 — no SI value to build from</sub> | [Overbeek_2025_reference](drugs/drug_olaparib/Olaparib_Overbeek2025_reference.md) | — | parent + metabolite (no model) | 3 | Overbeek JK et al., Population Pharmacokinetics of Cobicist…, Clinical pharmacokinetics (2025) | [10.1007/s40262-025-01480-w](https://doi.org/10.1007/s40262-025-01480-w) |
+| <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates DOSE_AZD764…</sub> | [DeJongh_2025_nlmixr2lib_mouse](drugs/drug_olaparib/Olaparib_DeJongh2025_nlmixr2lib_mouse.md) | — | nonlinear / manual (no model) | 0 | DeJongh J et al., Defining preclinical efficacy with the…, Journal of pharmacokinetics… (2025) | [10.1007/s10928-025-09962-x](https://doi.org/10.1007/s10928-025-09962-x) |
+| <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ reference](drugs/drug_olaparib/Olaparib_DeJongh2025_reference.md) | — | general linear (no model) | 7 (+1 cov.) |  |  |
+| <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states rim, core, apc_cells, cd8_cells</sub> | [Hodson_2023_nlmixr2lib_radiotherapy_antipdl1_azd0156_mouse](drugs/drug_olaparib/Olaparib_Hodson2023_nlmixr2lib_radiotherapy_antipdl1_azd0156.md) | — | nonlinear / manual (no model) | 0 | Hodson D et al., Mixed effects modeling of radiotherapy…, CPT: pharmacometrics & syst… (2023) | [10.1002/psp4.13026](https://doi.org/10.1002/psp4.13026) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, liver</sub> | [Overbeek_2025_nlmixr2lib](drugs/drug_olaparib/Olaparib_Overbeek2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Overbeek JK et al., Population Pharmacokinetics of Cobicist…, Clinical pharmacokinetics (2025) | [10.1007/s40262-025-01480-w](https://doi.org/10.1007/s40262-025-01480-w) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q3 — no SI value to build from</sub> | [↳ reference](drugs/drug_olaparib/Olaparib_Overbeek2025_reference.md) | — | parent + metabolite (no model) | 3 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, transit4</sub> | [Richardson_2025_nlmixr2lib](drugs/drug_olaparib/Olaparib_Richardson2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Richardson (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Staudinger_2025_PAGE_reference](drugs/drug_olaparib/Olaparib_Staudinger2025_reference.md) | — | 1-compartment (no model) | 1 | Juliane Staudinger et al., Covariate Analysis of Metabolizing Enzy…, PAGE (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Velev_2021_reference](drugs/drug_olaparib/Olaparib_Velev2021_reference.md) | ▶ model + simulator | 2-compartment, oral | 7 | Velev M et al., Association between Olaparib Exposure a…, Pharmaceuticals (Basel, Swi… (2021) | [10.3390/ph14080804](https://doi.org/10.3390/ph14080804) |
-| <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [DeJongh_2025_reference](drugs/drug_olaparib/Olaparib_DeJongh2025_reference.md) | — | general linear (no model) | 7 (+1 cov.) | DeJongh J et al., Defining preclinical efficacy with the…, Journal of pharmacokinetics… (2025) | [10.1007/s10928-025-09962-x](https://doi.org/10.1007/s10928-025-09962-x) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Peer_2017_reference](drugs/drug_olaparib/Olaparib_Peer2017_reference.md) | — | 1-compartment (no model) | 0 | Peer CJ et al., Population pharmacokinetic analyses of…, Cancer chemotherapy and pha… (2017) | [10.1007/s00280-017-3346-1](https://doi.org/10.1007/s00280-017-3346-1) |
 
 ## Pharmacodynamics (PD)
@@ -50,10 +54,37 @@ Olaparib is a poly (ADP-ribose) polymerase (PARP) inhibitor used to treat cancer
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Alghaith_2026_PAGE_gamma_H2AX](drugs/drug_olaparib/pd_Alghaith_2026_PAGE_gamma_H2AX.md) | fraction of gamma-H2AX positive cells ← olaparib (tumour) · indirect response — drug inhibits the loss of fraction of gamma-H2AX positive cells | — | Arwa Alghaith et al., Understanding the effect of administrat…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Anon_2017_ACoP_QTcF](drugs/drug_olaparib/pd_Anon_2017_ACoP_QTcF.md) | QTcF interval ← olaparib · direct linear effect | — | Anon_2017_ACoP, Using pre-dose or time-matched baseline… (2017) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Carrot_2023_PAGE_CA_125](drugs/drug_olaparib/pd_Carrot_2023_PAGE_CA_125.md) | CA-125 ← olaparib · indirect response — drug inhibits the production of CA-125 | — | Aurore Carrot et al., Prognostic value of the modeled CA-125…, PAGE (2023) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Jackson_2024_SF](drugs/drug_olaparib/pd_Jackson_2024_SF.md) | surviving fraction ← olaparib · inhibition effect | — | Jackson MR et al., ClonoScreen3D - A Novel 3-Dimensional C…, International journal of ra… (2024) | [10.1016/j.ijrobp.2024.02.046](https://doi.org/10.1016/j.ijrobp.2024.02.046) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Li_2017_ACoP_7_Hb](drugs/drug_olaparib/pd_Li_2017_ACoP_7_Hb.md) | hemoglobin concentration ← olaparib · direct sigmoid Emax (Hill) effect | — | Jianguo Li et al., Population Pharmacokinetic (PopPK) and… (2017) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Li_2017_ACoP_7_Hb_2](drugs/drug_olaparib/pd_Li_2017_ACoP_7_Hb_2.md) | hemoglobin concentration ← olaparib · indirect response — drug inhibits the production of hemoglobin concentration | — | Jianguo Li et al., Population Pharmacokinetic (PopPK) and… (2017) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Sterlé_2024_CREAT](drugs/drug_olaparib/pd_Sterl_2024_CREAT.md) | creatininaemia ← olaparib · indirect response — drug inhibits the loss of creatininaemia | — | Sterlé M et al., Improving olaparib exposure to optimize…, Therapeutic advances in med… (2024) | [10.1177/17588359241248328](https://doi.org/10.1177/17588359241248328) |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Sterlé_2024_HB](drugs/drug_olaparib/pd_Sterl_2024_HB.md) | haemoglobinaemia ← olaparib · disease-progression model | ▶ model + simulator | Sterlé M et al., Improving olaparib exposure to optimize…, Therapeutic advances in med… (2024) | [10.1177/17588359241248328](https://doi.org/10.1177/17588359241248328) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [DeJongh_2025_TXeno](drugs/drug_olaparib/pd_DeJongh_2025_TXeno.md) | Tumor volume ← olaparib · delayed effect through an effect compartment | ▶ model + simulator | DeJongh J et al., Defining preclinical efficacy with the…, Journal of pharmacokinetics… (2025) | [10.1007/s10928-025-09962-x](https://doi.org/10.1007/s10928-025-09962-x) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Li_2017_ACoP_7_fatigue](drugs/drug_olaparib/pd_Li_2017_ACoP_7_fatigue.md) | fatigue events ← olaparib · categorical (graded) response model | — | Jianguo Li et al., Population Pharmacokinetic (PopPK) and… (2017) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=olaparib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor | DrugBank actor |
+| distribution | blood | `ALB` binder, `ORM1` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor | DrugBank actor |
+| metabolism | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | kidney | `CYP3A5` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP2B6` inducer, `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate, `UGT1A1` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate, `UGT1A1` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: AKR1C3 (inhibitor), PARP1 (inhibitor), PARP2 (inhibitor), PARP3 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -67,14 +98,24 @@ Olaparib is a poly (ADP-ribose) polymerase (PARP) inhibitor used to treat cancer
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:59 | 0:00 | 3/2/0 | 5/0/0 | 0/0/0 | 1,748/66 | einfracz / qwen3.8-27b | 11 | 1/10 | 11/0 | 0 |
+| 2026-12-08 03:38 | 0:19 | 7/2/0 | 10/0/0 | 0/0/0 | 6,258/2,485 | einfracz / qwen3.8-27b | 11 | 1/10 | 11/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 22 matched, 19 returned
 - **screened:** 8  ·  **relevant:** 8
-- **records:** 5  ·  extracted 0  ·  needs review 3  ·  rejected 2  ·  stale 0
+- **records:** 9  ·  extracted 0  ·  needs review 7  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Li_2017_ACoP_7.pdf` | Jianguo Li et al., Population Pharmacokinetic (PopPK) and… (2017) | popPK | 10 |  |  | The paper describes a population PK model for olaparib, but the specific quantitative parameter values (CL, V, etc.) are not provided in the text, likely residing in the referenced presentation or supplementary material. |
+
+<sub>queue written 2026-12-08 03:37 UTC</sub>
 
 ## Screened and excluded
 
@@ -89,9 +130,13 @@ Olaparib is a poly (ADP-ribose) polymerase (PARP) inhibitor used to treat cancer
 | popPK | Hodson_2023 | irrelevant | 0 | 0 | The study models tumor-immune interactions and efficacy, explicitly excluding pharmacokinetic modeling as uninformative for the high doses used; no PK parameters for olaparib are reported. |
 | popPK | Hodson_2023_2 | irrelevant | 0 | 0 | This is a tumor pharmacodynamic modeling study in mice where olaparib is used as a co-administered agent, and no olaparib-specific pharmacokinetic parameters are reported. |
 | popPK | Jackson_2024 | irrelevant | 0 | 0 | This is an in vitro mechanistic/cytotoxicity study (clonogenic survival assay) assessing radiosensitization; it reports EC50 and Radiation Interaction Ratios (RIR), not pharmacokinetic parameters (CL, V, ka, half-life) for olaparib. |
+| popPK | Li_2017_ACoP_7 | relevant | 10 | 0 | The paper describes a population PK model for olaparib, but the specific quantitative parameter values (CL, V, etc.) are not provided in the text, likely residing in the referenced presentation or supplementary material. |
 | popPK | Majeed_2022 | irrelevant | 0 | 0 | The study is a preclinical efficacy trial of TAK-243 where olaparib is used only as a comparator agent for synergy testing, with no PK parameters reported. |
 | popPK | Mekhaeil_2023 | irrelevant | 0 | 0 | This is an in-vitro mechanistic and toxicology study investigating the therapeutic effects of olaparib on astrocytes, not a pharmacokinetic study, and reports no disposition parameters (CL, V, ka). |
 | popPK | Mohmaed_2023 | irrelevant | 4 | 0 | The study is an exposure-response analysis reporting only median Cmin values, without quantitative compartmental PK parameters (CL, V, ka, t1/2) or a population PK model. |
+| popPK | Reddy_2017_ACoP | irrelevant | 4 | 0 | The paper describes a PBPK modeling framework for CNS distribution of 8 TKIs including olaparib, but provides no specific quantitative PK parameters (CL, V, Q, etc.) for olaparib in the text, only general validation ranges for the model. |
+| PGx | Reddy_2017_ACoP | not_relevant | 0 | 0 | The paper focuses on PBPK modelling of brain distribution for various oncology drugs including olaparib, but does not report pharmacogenomic effects or genotype-specific PK/PD parameters. |
+| popPK | Richardson_2024_PAGE | irrelevant | 3 | 0 | The study is a methodology paper on automating model development; olaparib is used only as a test case with no specific numeric PK parameter values reported in the text. |
 | PGx | Staudinger_2025_PAGE | not_relevant | 5 | 0 | The paper tested ABCB1/ABCG2 genotypes and CYP phenotypes as covariates for olaparib PK but found no significant effects, likely due to the small sample size. |
 | popPK | Zhou_2019 | relevant | 10 | 1 | The study reports a population PK model, but the specific numeric parameter values (CL, V, Ka, etc.) are not explicitly listed in the provided abstract text, appearing only as qualitative descriptions or exposure metrics like AUC/Cmax. |
 | popPK | Zhou_2019_2 | irrelevant | 1 | 0 | The study focuses on exposure-response relationships for efficacy and safety, not the quantification of population pharmacokinetic parameters (CL, V, ka, etc.). |

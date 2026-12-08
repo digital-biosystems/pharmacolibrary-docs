@@ -13,6 +13,30 @@
   140.0,
   2800.0
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Hoelzen_2025:other_prose",
+    "value_si": 0.87
+   },
+   {
+    "source": "Hoelzen_2025:other_prose",
+    "value_si": 1.65
+   },
+   {
+    "source": "Hoelzen_2025:other_prose",
+    "value_si": 0.85
+   },
+   {
+    "source": "Hoelzen_2025:other_prose",
+    "value_si": 5.78
+   },
+   {
+    "source": "Hoelzen_2025:discussion_prose",
+    "value_si": 6.8
+   }
+  ]
+ },
  "parameters": {
   "A[1]": 1.0,
   "MM": 0.327117,

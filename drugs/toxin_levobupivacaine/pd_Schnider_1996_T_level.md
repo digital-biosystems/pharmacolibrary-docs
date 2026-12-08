@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> Bupivacaine concentrations drive central neural blockade (analgesia to pinprick) via an Emax mechanism characterized as stimulation. The maximal effect is a coded level of 18, corresponding to T4, with no further potency or rate parameters provided.
+> The record specifies a direct Emax model where bupivacaine concentrations stimulate the response of central neural blockade (coded level) to a maximum effect of 18, but the paper does not provide the mechanism, potency, or rate parameters.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Schnider_1996`
 - **model family:** `emax`
@@ -55,6 +55,7 @@ Schnider TW et al., Population pharmacodynamic modeling and…, Anesthesiology (
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -66,5 +67,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevobupivacaine%5D%20pd_Schnider_1996_T_level&body=Drug%3A%20levobupivacaine%0ARecord%3A%20pd_Schnider_1996_T_level%0APaper%3A%20Schnider_1996%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_levobupivacaine/pd_Schnider_1996_T_level%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevobupivacaine%5D%20pd_Schnider_1996_T_level&amp;body=Drug%3A%20levobupivacaine%0ARecord%3A%20pd_Schnider_1996_T_level%0APaper%3A%20Schnider_1996%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_levobupivacaine%2Fpd_Schnider_1996_T_level%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Levobupivacaine](drugs/toxin_levobupivacaine/)</sub>

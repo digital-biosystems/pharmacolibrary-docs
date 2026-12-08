@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N05A&quot;,&quot;href&quot;:&quot;atc/N05A.md&quot;},{&quot;label&quot;:&quot;asenapine&quot;,&quot;href&quot;:&quot;drugs/drug_asenapine/&quot;},{&quot;label&quot;:&quot;Dogterom_2018 \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Asenapine_Dogterom2018_nlmixr2lib&quot;,&quot;label&quot;:&quot;Dogterom_2018_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_asenapine/Asenapine_Dogterom2018_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Asenapine_Dogterom2018_reference&quot;,&quot;label&quot;:&quot;Dogterom_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_asenapine/Asenapine_Dogterom2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -22,10 +23,12 @@ Dogterom P, Riesenberg R, de Greef R, Dennie J, Johnson M, Pilla Reddy V et al. 
 
 ## Model
 
-**Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V2/F, V3/F — apparent, F unknown (apparent — bioavailability not identifiable).  
 **Parameters:** 5 extracted.  
-**Availability:** Model withheld: a core parameter is unspecified.
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference.svg" alt="Asenapine_Dogterom2018_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
@@ -79,6 +82,11 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 ## Departures & gaps
 
+**Deviations:**
+- `defaulted_parameters`: ['Tlag']
+- `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
+- `topology_from_parameters`: topology 1C but the record's peripheral parameters describe 2 compartment(s) — built as 2C
+
 **Interpretation flags:**
 - table section iiv: 'IIV (Cl/F)' routed out of structural estimates ('Interindividual variability, %CV')
 - table section iiv: 'Correlation (Cl/F–V2/F)' routed out of structural estimates ('Interindividual variability, %CV')
@@ -93,6 +101,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - implicit units: 'KA (hours)b' → 1/h (from the popPK convention: "KA is a first-order absorption rate constant; table label says 'hours' but rate constants are conventionally in 1/h, con")
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=asenapine
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
+- nonmem_v2_central: 'V2/F (L)b' read as the central volume and 'V3/F (L)b' as the peripheral one (ADVAN4 numbering, no V1/Vc reported)
 
 **Extraction notes:**
 - unparsed cell t3-dddt-12-2677:row2:col4 = '296 (283–312)'
@@ -184,22 +193,72 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_modelica.zip" download>Asenapine_Dogterom2018_reference_modelica.zip</a> <span class="pk-size">(4.7 kB)</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_fmi.zip" download>Asenapine_Dogterom2018_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_matlab.zip" download>Asenapine_Dogterom2018_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_matlab_simbio.zip" download>Asenapine_Dogterom2018_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_sbml.zip" download>Asenapine_Dogterom2018_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_cellml.zip" download>Asenapine_Dogterom2018_reference_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_nlmixr2.zip" download>Asenapine_Dogterom2018_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 </tbody></table>
-<p>No model archives available.</p>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | compound | `MM` | 0.2858 | kg/mol |
+| input | dosing | `F` | 1 | 1 |
+| input | dosing | `Tlag` | 0 | s |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 1e-06 | kg |
+| input | model | `Cl` | 8.222e-05 | m3/s |
+| input | model | `VdPerKg` | 0.03914 | m3/kg |
+| input | model | `VdpPerKg` | 0.03557 | m3/kg |
+| input | model | `k12` | 3.333e-05 | m3/s |
+| input | model | `k21` | 3.333e-05 | m3/s |
+| input | model | `ka` | 0.0008278 | 1/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `C_central` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Dogterom P, Riesenberg R, de Greef R, Dennie J, Johnson M, Pilla Reddy V et al. Asenapine pharmacokinetics and tolerability in a pediatric population. Drug design, development and therapy 12:2677–2693 (2018). [doi:10.2147/DDDT.S171475](https://doi.org/10.2147/DDDT.S171475)
+
+**This record:** Pharmacolibrary, model `Asenapine_Dogterom2018_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_asenapine/Asenapine_Dogterom2018_reference>
+
+```bibtex
+@misc{pharmacolibrary_AsenapineDogterom2018reference,
+  title  = {{Pharmacolibrary model Asenapine_Dogterom2018_reference}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_asenapine/Asenapine_Dogterom2018_reference},
+  note   = {Parameters from doi:10.2147/DDDT.S171475},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 1 mg, single dose, first-order absorption (ka 2.98 /h, F 1). Doses in the paper: 1, 2.5, 5, 10 mg.
+
+<dbs-fmusim paramsurl="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_asenapine/Asenapine_Dogterom2018_reference/Asenapine_Dogterom2018_reference_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `Asenapine_Dogterom2018_reference_params.json` · controls `Asenapine_Dogterom2018_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Basenapine%5D%20Asenapine_Dogterom2018_reference&body=Drug%3A%20asenapine%0ARecord%3A%20Asenapine_Dogterom2018_reference%0APaper%3A%20Dogterom_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_asenapine/Asenapine_Dogterom2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Basenapine%5D%20Asenapine_Dogterom2018_reference&amp;body=Drug%3A%20asenapine%0ARecord%3A%20Asenapine_Dogterom2018_reference%0APaper%3A%20Dogterom_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_asenapine%2FAsenapine_Dogterom2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 15:11 UTC</sub>

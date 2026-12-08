@@ -42,7 +42,7 @@ Levothyroxine is a synthetic thyroid hormone prescribed for hypothyroidism, goit
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — no disposition parameter from this paper; review-gap-f…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q349 — no SI value to build from</sub> | [Geola_1981_before_therapy](drugs/drug_levothyroxine/Levothyroxine_Geola1981_before_therapy.md) | — | 1-compartment (no model) | 2 | Geola FL et al., Circulating thyroid hormone autoantibod…, The Journal of clinical end… (1981) | [10.1210/jcem-53-3-580](https://doi.org/10.1210/jcem-53-3-580) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ after_therapy_a](drugs/drug_levothyroxine/Levothyroxine_Geola1981_after_therapy_a.md) | — | 1-compartment (no model) | 2 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q77, Q30 — no SI value to build from</sub> | [Inada_1975_reference](drugs/drug_levothyroxine/Levothyroxine_Inada1975_reference.md) | — | parent + metabolite (no model) | 3 | Inada M et al., Estimation of thyroxine and triiodothyr…, The Journal of clinical inv… (1975) | [10.1172/JCI108053](https://doi.org/10.1172/JCI108053) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — no disposition parameter from this paper; review-gap-f…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q3 — no SI value to build from</sub> | [Nicoloff_1968_reference](drugs/drug_levothyroxine/Levothyroxine_Nicoloff1968_reference.md) | — | 1-compartment (no model) | 2 | Nicoloff JT et al., Studies of peripheral thyroxine distrib…, The Journal of clinical inv… (1968) | [10.1172/JCI105887](https://doi.org/10.1172/JCI105887) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — no disposition parameter from this paper; review-gap-f…</sub> | [Nicoloff_1968_reference](drugs/drug_levothyroxine/Levothyroxine_Nicoloff1968_reference.md) | — | 1-compartment (no model) | 2 | Nicoloff JT et al., Studies of peripheral thyroxine distrib…, The Journal of clinical inv… (1968) | [10.1172/JCI105887](https://doi.org/10.1172/JCI105887) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Younis_2018_reference](drugs/drug_levothyroxine/Levothyroxine_Younis2018_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Younis IR et al., Stable Isotope Pharmacokinetic Studies…, Thyroid : official journal… (2018) | [10.1089/thy.2017.0380](https://doi.org/10.1089/thy.2017.0380) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Fitch_2025_1200_g_xp_8121_sc](drugs/drug_levothyroxine/Levothyroxine_Fitch2025_1200_g_xp_8121_sc.md) | — | 1-compartment (no model) | 0 | Fitch R et al., Phase 1 Study Evaluating the Pharmacoki…, Clinical and translational… (2025) | [10.1111/cts.70244](https://doi.org/10.1111/cts.70244) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ 1500_g_xp_8121_sc](drugs/drug_levothyroxine/Levothyroxine_Fitch2025_1500_g_xp_8121_sc.md) | — | 1-compartment (no model) | 0 |  |  |
@@ -81,6 +81,30 @@ Levothyroxine is a synthetic thyroid hormone prescribed for hypothyroidism, goit
 <summary>PGx field definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=levothyroxine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | mammary gland | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` inducer, `SLCO1A2` substrate, `SLCO2B1` inhibitor | DrugBank actor |
+| absorption | stomach | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| distribution | blood | `ALB` unknown | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inducer, `SLCO1A2` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inducer | DrugBank actor |
+| distribution | testis | `ABCB1` inducer | DrugBank actor |
+| metabolism | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP2C8` inhibitor, `SLCO1B1` substrate, `SLCO2B1` inhibitor, `UGT1A1` substrate, `UGT1A3` metabolism | DrugBank actor |
+| metabolism | small intestine | `UGT1A1` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inducer | DrugBank actor |
+| excretion | liver | `ABCB1` inducer | DrugBank actor |
+
+<sub>Actors without a tissue in the table: DIO1 (formation), DIO2 (formation), DIO3 (metabolism), ITGAV (binder), ITGB3 (binder), RXRA (target), SERPINA7 (substrate), SLC16A2 (inhibitor), SLC7A5 (unknown), SLCO1C1 (substrate), SLCO4A1 (substrate), THRA (target), THRB (target), TTR (unknown).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

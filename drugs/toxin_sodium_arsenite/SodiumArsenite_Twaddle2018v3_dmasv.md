@@ -35,12 +35,16 @@ Twaddle NC, Vanlandingham M, Fisher JW, Doerge DR. Metabolism and disposition of
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_dma_v auc_dma_v cmax_dma_v tmax_dma_v"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2Elim (h) | t1/2z | 13 | h |
 | AUC0-∞ (nM x h) | AUC∞ | 935 | nM x h |
 | Cmax (nM) | Cmax | 217 | nM |
 | Tmax (h) | tmax | 0.5 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_sodium_arsenite/SodiumArsenite_Twaddle2018v3_dmasv/SodiumArsenite_Twaddle2018v3_dmasv_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -135,5 +139,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsodium_arsenite%5D%20SodiumArsenite_Twaddle2018v3_dmasv&body=Drug%3A%20sodium_arsenite%0ARecord%3A%20SodiumArsenite_Twaddle2018v3_dmasv%0APaper%3A%20Twaddle_2018_3%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_sodium_arsenite/SodiumArsenite_Twaddle2018v3_dmasv%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsodium_arsenite%5D%20SodiumArsenite_Twaddle2018v3_dmasv&amp;body=Drug%3A%20sodium_arsenite%0ARecord%3A%20SodiumArsenite_Twaddle2018v3_dmasv%0APaper%3A%20Twaddle_2018_3%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_sodium_arsenite%2FSodiumArsenite_Twaddle2018v3_dmasv%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-08 23:37 UTC</sub>

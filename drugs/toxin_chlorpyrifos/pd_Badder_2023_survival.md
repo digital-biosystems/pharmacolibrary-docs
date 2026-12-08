@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Chlorpyrifos&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpyrifos/&quot;},{&quot;label&quot;:&quot;Badder_2023 \u00b7 PD survival&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chlorpyrifos_Smith2010_reference&quot;,&quot;label&quot;:&quot;Smith_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpyrifos/Chlorpyrifos_Smith2010_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chlorpyrifos_Smith2010_reference&quot;,&quot;label&quot;:&quot;Smith_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpyrifos/Chlorpyrifos_Smith2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # survival — PD  <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span>
@@ -19,6 +19,10 @@
 **As extracted:** Chlorpyrifos (concentrations from the PK model of Algharably_2023) drives survival: disease-progression model.
 
 **Model:** No model was generated from this record.
+
+> Chlorpyrifos exposure concentrations drive the probability of death in Mamestra brassicae larvae through the GUTS-RED-SD model, which simulates time-dependent toxicity by combining toxicokinetics and toxicodynamics rather than a direct dose-response mechanism. Key estimated parameters include a median of the threshold distribution ranging from 3.214 to 15.6 mg kg-1 and killing rates between 0.061 and 0.155 kg mg-1 d-1 across the three assays.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Badder_2023`
 - **model family:** `disease_progression`

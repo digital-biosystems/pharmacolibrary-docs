@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A08A&quot;,&quot;href&quot;:&quot;atc/A08A.md&quot;},{&quot;label&quot;:&quot;topiramate&quot;,&quot;href&quot;:&quot;drugs/drug_topiramate/&quot;},{&quot;label&quot;:&quot;Majid_2016 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Topiramate_Lee2024_reference&quot;,&quot;label&quot;:&quot;Lee_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_topiramate/Topiramate_Lee2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ahmed_2015_COWA&quot;,&quot;label&quot;:&quot;Ahmed_2015 \u00b7 COWA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_topiramate/pd_Ahmed_2015_COWA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Lim_2016_SDMT&quot;,&quot;label&quot;:&quot;Lim_2016 \u00b7 SDMT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_topiramate/pd_Lim_2016_SDMT.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Topiramate_Bamgboye2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Bamgboye_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_topiramate/Topiramate_Bamgboye2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Topiramate_Jovanovic2013_reference&quot;,&quot;label&quot;:&quot;Jovanovic_2013_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_topiramate/Topiramate_Jovanovic2013_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Topiramate_Smania2016_nlmixr2lib_adult&quot;,&quot;label&quot;:&quot;Smania_2016_nlmixr2lib_adult&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_topiramate/Topiramate_Smania2016_nlmixr2lib_adult.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Topiramate_Smania2016_nlmixr2lib_pediatric&quot;,&quot;label&quot;:&quot;Smania_2016_nlmixr2lib_pediatric&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_topiramate/Topiramate_Smania2016_nlmixr2lib_pediatric.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Topiramate_Lee2024_reference&quot;,&quot;label&quot;:&quot;Lee_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_topiramate/Topiramate_Lee2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Topiramate_Jovanovic2016_reference&quot;,&quot;label&quot;:&quot;Jovanovic_2016_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_topiramate/Topiramate_Jovanovic2016_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ahmed_2015_COWA&quot;,&quot;label&quot;:&quot;Ahmed_2015 \u00b7 COWA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_topiramate/pd_Ahmed_2015_COWA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Lim_2014_ACoP_SDMT&quot;,&quot;label&quot;:&quot;Lim_2014_ACoP \u00b7 SDMT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_topiramate/pd_Lim_2014_ACoP_SDMT.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Lim_2016_SDMT&quot;,&quot;label&quot;:&quot;Lim_2016 \u00b7 SDMT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_topiramate/pd_Lim_2016_SDMT.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Only clearance was extracted — no volume; cLb has no unit.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="topiramate" model-id="Topiramate_Majid2016_reference" status="needs_review" stale="false" population="patients with refractory partial-onset seizures" measured-compound="topiramate" parameterization="mechanistic" topology="1C"></div>
 
@@ -19,7 +19,7 @@ Majid O, Laurenza A, Ferry J, Hussein Z. Impact of perampanel on pharmacokinetic
 
 **Population:** patients with refractory partial-onset seizures · age group adult · n = 226.
 
-**Dosing:** 2, 12 mg, oral, multiple, every 24 h.
+**Dosing:** 2, 12 mg/day, oral, multiple, every 24 h.
 
 **Dosed compound ≠ measured compound:** dosed perampanel, measured topiramate.
 
@@ -33,12 +33,12 @@ Majid O, Laurenza A, Ferry J, Hussein Z. Impact of perampanel on pharmacokinetic
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_topiramate clb_topiramate"></div>
+<div class="pk-prov-rows" hidden data-keys="clb_topiramate cl_topiramate"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
-| CBZ | CL | 3.65 | l h −1 | 15.7 |
-| CLB (males) | CLb | 3.38 | males | 16.1 |
+| CLB (males) | CLb | 3.27 | L/h | 16.1 |
+| VPA | CL | 0.60 | l h −1 | 17.5 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_topiramate/Topiramate_Majid2016_reference/Topiramate_Majid2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,9 +54,9 @@ Majid O, Laurenza A, Ferry J, Hussein Z. Impact of perampanel on pharmacokinetic
 
 ### Reviewer guidance
 
-**Only clearance was extracted — no volume; cLb has no unit.**
+**Only clearance was extracted — no volume.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (CLb), so that value has no SI equivalent. Extracted — topiramate: CL 3.65 l h −1, CLb 3.38 males.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — topiramate: CLb 3.27 L/h, CL 0.6 l h −1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has topiramate, the second reading unknown; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -66,8 +66,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source |
 |---|---|---|---|---|---|---|---|---|---|
-| CBZ | `Q22` · CL | 3.65 | l h −1 | 1.014e-06 | m3/s | l/h | 15.7 | llm (0.6) | bcp12951-tbl-0002:row3:col3, bcp12951-tbl-0002:row3:col4, bcp12951-tbl-0002:row3:col5, bcp12951-tbl-0002:row3:col6, bcp12951-tbl-0002:row3:col7 |
-| CLB (males) | `Q23` · CLb | 3.38 | males |  |  | m·ales | 16.1 | exact (1) | bcp12951-tbl-0002:row4:col3, bcp12951-tbl-0002:row4:col4, bcp12951-tbl-0002:row4:col5, bcp12951-tbl-0002:row4:col6, bcp12951-tbl-0002:row4:col7 |
+| CLB (males) | `Q23` · CLb | 3.27 | L/h | 9.083e-07 | m3/s | L/h | 16.1 | exact (1) | bcp12951-tbl-0002:row4:col3, bcp12951-tbl-0002:row4:col4, bcp12951-tbl-0002:row4:col5, bcp12951-tbl-0002:row4:col6, bcp12951-tbl-0002:row4:col7 |
+| VPA | `Q22` · CL | 0.60 | l h −1 | 1.667e-07 | m3/s | l/h | 17.5 | llm (0.6) | bcp12951-tbl-0002:row16:col3, bcp12951-tbl-0002:row16:col4, bcp12951-tbl-0002:row16:col5, bcp12951-tbl-0002:row16:col6, bcp12951-tbl-0002:row16:col7 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -77,11 +77,12 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 ## Departures & gaps
 
 **Interpretation flags:**
+- dropped unlinked row (NIL): 'CBZ' — extend the ontology if this is a real PK parameter (source ['bcp12951-tbl-0002:row3:col3', 'bcp12951-tbl-0002:row3:col4', 'bcp12951-tbl-0002:row3:col5', 'bcp12951-tbl-0002:row3:col6', 'bcp12951-tbl-0002:row3:col7'])
 - unit_dimension_unknown: 'males' (CLb)
 - unit_dimension_unknown: 'females' (CLb)
-- dropped duplicate Q23 ('CLB (females)', value '1.54') — already have one for this compound
+- dropped duplicate Q23 ('CLB (females)', value '1.43') — already have one for this compound
 - dropped value-less row: 'CLN'
-- dropped duplicate Q22 ('LTG', value '1.29') — already have one for this compound
+- dropped unlinked row (NIL): 'LTG' — extend the ontology if this is a real PK parameter (source ['bcp12951-tbl-0002:row7:col3', 'bcp12951-tbl-0002:row7:col4', 'bcp12951-tbl-0002:row7:col5', 'bcp12951-tbl-0002:row7:col6', 'bcp12951-tbl-0002:row7:col7'])
 - dropped value-less row: 'LEV'
 - dropped unlinked row (NIL): 'OXC (males, no PHT)' — extend the ontology if this is a real PK parameter (source ['bcp12951-tbl-0002:row9:col3', 'bcp12951-tbl-0002:row9:col4', 'bcp12951-tbl-0002:row9:col5', 'bcp12951-tbl-0002:row9:col6', 'bcp12951-tbl-0002:row9:col7'])
 - dropped unlinked row (NIL): 'OXC (females, no PHT)' — extend the ontology if this is a real PK parameter (source ['bcp12951-tbl-0002:row10:col3', 'bcp12951-tbl-0002:row10:col4', 'bcp12951-tbl-0002:row10:col5'])
@@ -90,11 +91,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 - dropped value-less row: 'PHB'
 - dropped value-less row: 'PHT'
 - dropped value-less row: 'TPM'
-- dropped duplicate Q22 ('VPA', value '0.63') — already have one for this compound
 - dropped value-less row: 'ZNS'
+- implicit units: 'CLB (males)' → L/h (from the paper text: "The text explicitly states: 'predicted clobazam clearance without perampanel is 3.27 l h−1'.")
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=topiramate
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- status held at "Needs review" — not promoted
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -137,11 +136,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['bcp12951-tbl-0002:row3:col3', 'bcp12951-tbl-0002:row3:col4', 'bcp12951-tbl-0002:row3:col5', 'bcp12951-tbl-0002:row3:col6', 'bcp12951-tbl-0002:row3:col7'] |
-| C5_unit_missing_Q23 | fail | [length] ** 3 / [time] | males | ['bcp12951-tbl-0002:row4:col3', 'bcp12951-tbl-0002:row4:col4', 'bcp12951-tbl-0002:row4:col5', 'bcp12951-tbl-0002:row4:col6', 'bcp12951-tbl-0002:row4:col7'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 3.38 | ['bcp12951-tbl-0002:row4:col3', 'bcp12951-tbl-0002:row4:col4', 'bcp12951-tbl-0002:row4:col5', 'bcp12951-tbl-0002:row4:col6', 'bcp12951-tbl-0002:row4:col7'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['bcp12951-tbl-0002:row16:col3', 'bcp12951-tbl-0002:row16:col4', 'bcp12951-tbl-0002:row16:col5', 'bcp12951-tbl-0002:row16:col6', 'bcp12951-tbl-0002:row16:col7'] |
+| C5_dimension_Q23 | pass | [length] ** 3 / [time] |  | ['bcp12951-tbl-0002:row4:col3', 'bcp12951-tbl-0002:row4:col4', 'bcp12951-tbl-0002:row4:col5', 'bcp12951-tbl-0002:row4:col6', 'bcp12951-tbl-0002:row4:col7'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 3.27 | ['bcp12951-tbl-0002:row4:col3', 'bcp12951-tbl-0002:row4:col4', 'bcp12951-tbl-0002:row4:col5', 'bcp12951-tbl-0002:row4:col6', 'bcp12951-tbl-0002:row4:col7'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 3.65 L/h | ['bcp12951-tbl-0002:row3:col3', 'bcp12951-tbl-0002:row3:col4', 'bcp12951-tbl-0002:row3:col5', 'bcp12951-tbl-0002:row3:col6', 'bcp12951-tbl-0002:row3:col7'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.6 L/h | ['bcp12951-tbl-0002:row16:col3', 'bcp12951-tbl-0002:row16:col4', 'bcp12951-tbl-0002:row16:col5', 'bcp12951-tbl-0002:row16:col6', 'bcp12951-tbl-0002:row16:col7'] |
+| C9_phys_window_Q23 | pass | clearance within physiological range | 3.27 L/h | ['bcp12951-tbl-0002:row4:col3', 'bcp12951-tbl-0002:row4:col4', 'bcp12951-tbl-0002:row4:col5', 'bcp12951-tbl-0002:row4:col6', 'bcp12951-tbl-0002:row4:col7'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -163,6 +163,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

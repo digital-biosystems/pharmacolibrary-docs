@@ -31,11 +31,15 @@ Alderson RF, Kreitman RJ, Chen T, Yeung P, Herbst R, Fox JA et al. CAT-8015: a s
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_cat_8015_pe38_based_recombinant_immunotoxin_containing_pseudomonas_exotoxin_a_fragment vss_cat_8015_pe38_based_recombinant_immunotoxin_containing_pseudomonas_exotoxin_a_fragment v_cat_8015_pe38_based_recombinant_immunotoxin_containing_pseudomonas_exotoxin_a_fragment"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 mouse | t1/2z | 0.42 | hours |
 | Vss mouse | Vss | 1.37 | mL |
 | Texas red®-dextran volume | V | 8.0 | µl |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_exotoxin_a_pseudomonas_aeruginosa/ExotoxinAPseudomonasAeruginosa_Alderson2009_reference/ExotoxinAPseudomonasAeruginosa_Alderson2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -158,5 +162,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bexotoxin_a_pseudomonas_aeruginosa%5D%20ExotoxinAPseudomonasAeruginosa_Alderson2009_reference&body=Drug%3A%20exotoxin_a_pseudomonas_aeruginosa%0ARecord%3A%20ExotoxinAPseudomonasAeruginosa_Alderson2009_reference%0APaper%3A%20Alderson_2009%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_exotoxin_a_pseudomonas_aeruginosa/ExotoxinAPseudomonasAeruginosa_Alderson2009_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bexotoxin_a_pseudomonas_aeruginosa%5D%20ExotoxinAPseudomonasAeruginosa_Alderson2009_reference&amp;body=Drug%3A%20exotoxin_a_pseudomonas_aeruginosa%0ARecord%3A%20ExotoxinAPseudomonasAeruginosa_Alderson2009_reference%0APaper%3A%20Alderson_2009%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_exotoxin_a_pseudomonas_aeruginosa%2FExotoxinAPseudomonasAeruginosa_Alderson2009_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-10 21:18 UTC</sub>

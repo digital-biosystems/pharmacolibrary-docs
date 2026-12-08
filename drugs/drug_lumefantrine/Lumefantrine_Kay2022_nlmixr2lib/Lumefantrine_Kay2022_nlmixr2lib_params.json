@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Lumefantrine_Kay2022_nlmixr2lib",
+ "molar_masses": {
+  "central.C": 0.5289400000000001
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 1.058361111111111e-06,
+  "F": 1.586293,
+  "MM": 0.5289400000000001,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0016066714285714286,
+  "VdpPerKg": 0.051133285714285714,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 3.351472222222223e-07,
+  "k21": 3.351472222222223e-07,
+  "ka": 5.972222222222221e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 114276.5531062124
+ },
+ "reference_peaks": {
+  "central.C": 0.000344981697814528
+ },
+ "stop_time": 950400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

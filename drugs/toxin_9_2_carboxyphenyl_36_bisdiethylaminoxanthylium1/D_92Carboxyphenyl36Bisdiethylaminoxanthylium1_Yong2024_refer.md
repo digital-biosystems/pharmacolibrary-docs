@@ -33,10 +33,14 @@ Yong J, Zhang C, Cao Y, Tang S, Long F, Cao Z et al. In Vivo Pharmacokinetic Stu
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_9_2_carboxyphenyl_36_bisdiethylaminoxanthylium1 v_f_9_2_carboxyphenyl_36_bisdiethylaminoxanthylium1"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLZ/F (oral 50 mg kg−1) | CL/F | 0.495 | L h−1 kg−1 |
 | Vz/F (oral 50 mg kg−1) | V/F | 1.823 | L kg−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_9_2_carboxyphenyl_36_bisdiethylaminoxanthylium1/D_92Carboxyphenyl36Bisdiethylaminoxanthylium1_Yong2024_refer/D_92Carboxyphenyl36Bisdiethylaminoxanthylium1_Yong2024_refer_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -128,6 +132,7 @@ Absorption parameters were assigned generic library values because the source pa
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -143,5 +148,5 @@ Absorption parameters were assigned generic library values because the source pa
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5B9_2_carboxyphenyl_36_bisdiethylaminoxanthylium1%5D%20D_92Carboxyphenyl36Bisdiethylaminoxanthylium1_Yong2024_refer&body=Drug%3A%209_2_carboxyphenyl_36_bisdiethylaminoxanthylium1%0ARecord%3A%20D_92Carboxyphenyl36Bisdiethylaminoxanthylium1_Yong2024_refer%0APaper%3A%20Yong_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_9_2_carboxyphenyl_36_bisdiethylaminoxanthylium1/D_92Carboxyphenyl36Bisdiethylaminoxanthylium1_Yong2024_refer%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5B9_2_carboxyphenyl_36_bisdiethylaminoxanthylium1%5D%20D_92Carboxyphenyl36Bisdiethylaminoxanthylium1_Yong2024_refer&amp;body=Drug%3A%209_2_carboxyphenyl_36_bisdiethylaminoxanthylium1%0ARecord%3A%20D_92Carboxyphenyl36Bisdiethylaminoxanthylium1_Yong2024_refer%0APaper%3A%20Yong_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_9_2_carboxyphenyl_36_bisdiethylaminoxanthylium1%2FD_92Carboxyphenyl36Bisdiethylaminoxanthylium1_Yong2024_refer%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 10:30 UTC</sub>

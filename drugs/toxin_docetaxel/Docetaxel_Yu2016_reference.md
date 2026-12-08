@@ -33,6 +33,8 @@ Yu H, Hendrikx JJ, Rottenberg S, Schellens JH, Beijnen JH, Huitema AD. Developme
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_docetaxel v1_docetaxel q2_docetaxel v2_docetaxel kabs_docetaxel kel_docetaxel cl_ratio_docetaxel"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Systemic clearance in DOC group (CLDOC) | CL | 1.39 | L/h/kg | 0.4 |  |
@@ -42,6 +44,8 @@ Yu H, Hendrikx JJ, Rottenberg S, Schellens JH, Beijnen JH, Huitema AD. Developme
 | Absorption rate in tumour (KaTDOC) | kabs | 0.32 | h/kg | 9.6 | 35.4 (15.1% RSE) |
 | Elimination rate in tumour (KeTDOC) | kel | 0.0044 | h/kg | 52.4 |  |
 | Percentage of clearance DOC+RTV versus DOC group (ERTV) | CL_ratio | 91.8 | ERTV | 0.4 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_docetaxel/Docetaxel_Yu2016_reference/Docetaxel_Yu2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -147,5 +151,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdocetaxel%5D%20Docetaxel_Yu2016_reference&body=Drug%3A%20docetaxel%0ARecord%3A%20Docetaxel_Yu2016_reference%0APaper%3A%20Yu_2016%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_docetaxel/Docetaxel_Yu2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdocetaxel%5D%20Docetaxel_Yu2016_reference&amp;body=Drug%3A%20docetaxel%0ARecord%3A%20Docetaxel_Yu2016_reference%0APaper%3A%20Yu_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_docetaxel%2FDocetaxel_Yu2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 20:28 UTC</sub>

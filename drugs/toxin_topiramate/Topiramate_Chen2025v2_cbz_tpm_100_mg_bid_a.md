@@ -31,6 +31,8 @@ Chen S, Shen C, Tian Y, Peng Y, Hu J, Xie H et al. Physiologically based pharmac
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_topiramate mw_topiramate fu_topiramate q_topiramate qh_topiramate cl_topiramate v_topiramate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C max | Cmax | 3.49 | h*μg/mL |
@@ -40,6 +42,8 @@ Chen S, Shen C, Tian Y, Peng Y, Hu J, Xie H et al. Physiologically based pharmac
 | Hepatic arterial 28 | QH | 0.42 | L/min |
 | CL (L/h) | CL | 1.31 | L/h |
 | Vd (L/kg) | V | 0.8 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_topiramate/Topiramate_Chen2025v2_cbz_tpm_100_mg_bid_a/Topiramate_Chen2025v2_cbz_tpm_100_mg_bid_a_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -151,5 +155,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btopiramate%5D%20Topiramate_Chen2025v2_cbz_tpm_100_mg_bid_a&body=Drug%3A%20topiramate%0ARecord%3A%20Topiramate_Chen2025v2_cbz_tpm_100_mg_bid_a%0APaper%3A%20Chen_2025_2%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_topiramate/Topiramate_Chen2025v2_cbz_tpm_100_mg_bid_a%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btopiramate%5D%20Topiramate_Chen2025v2_cbz_tpm_100_mg_bid_a&amp;body=Drug%3A%20topiramate%0ARecord%3A%20Topiramate_Chen2025v2_cbz_tpm_100_mg_bid_a%0APaper%3A%20Chen_2025_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_topiramate%2FTopiramate_Chen2025v2_cbz_tpm_100_mg_bid_a%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 13:58 UTC</sub>

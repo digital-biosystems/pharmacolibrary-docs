@@ -33,6 +33,8 @@ Zhou Y, Meng D, Chen F, Wu Z, Wang B, Wang S et al. Inhibitory Effect of Imperat
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_diazepam mrt_diazepam t1_2z_diazepam tmax_diazepam v_f_diazepam clnorm_f_diazepam cmax_diazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC(0-12h) (μg/h/L) | AUC | 219.77 | μg/h/L |
@@ -42,6 +44,8 @@ Zhou Y, Meng D, Chen F, Wu Z, Wang B, Wang S et al. Inhibitory Effect of Imperat
 | Vz/F (L/kg) | V/F | 200.19 | L/kg |
 | CLz/F(L/h/kg) | CLnorm/F | 42.38 | L/h/kg |
 | Cmax (μg/L) | Cmax | 107.11 | μg/L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_temazepam/Temazepam_Zhou2020_treatment_group/Temazepam_Zhou2020_treatment_group_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -170,5 +174,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btemazepam%5D%20Temazepam_Zhou2020_treatment_group&body=Drug%3A%20temazepam%0ARecord%3A%20Temazepam_Zhou2020_treatment_group%0APaper%3A%20Zhou_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_temazepam/Temazepam_Zhou2020_treatment_group%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btemazepam%5D%20Temazepam_Zhou2020_treatment_group&amp;body=Drug%3A%20temazepam%0ARecord%3A%20Temazepam_Zhou2020_treatment_group%0APaper%3A%20Zhou_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_temazepam%2FTemazepam_Zhou2020_treatment_group%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 00:25 UTC</sub>

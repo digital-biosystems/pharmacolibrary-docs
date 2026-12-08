@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> param_derived: model built from a descriptive PD paper's PK values, not a model the paper fitted.
+> cross_check_disputed; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="brivaracetam" model-id="Brivaracetam_Schoemaker2018_reference" status="needs_review" stale="false" population="" measured-compound="brivaracetam" parameterization="apparent" topology="1C"></div>
 
@@ -43,7 +43,7 @@ Schoemaker R, Wade JR, Stockis A. Extrapolation of a Brivaracetam Exposure-Respo
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.545). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.385). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,11 +53,11 @@ Schoemaker R, Wade JR, Stockis A. Extrapolation of a Brivaracetam Exposure-Respo
 
 ### Reviewer guidance
 
-**param_derived: model built from a descriptive PD paper's PK values, not a model the paper fitted.**
+**cross_check_disputed; x1_cross_check.**
 
 Extracted — brivaracetam: CL/F 3.38 L/h, V/F 48.7 L, kabs 2.98 1/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q320: this record has -95.6, the second reading 260.2; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q315: this record has none, the second reading 26.9; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -87,18 +87,21 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.545 (6/11 fields) | 5 |
+| `gpt-oss-120b` | not confirmed | 0.385 (5/13 fields) | 8 |
 
-<details><summary>5 field discrepancies</summary>
+<details><summary>8 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
+| `gpt-oss-120b` | `values[Q315]` |  | 26.9 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q316]` | 26.9 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q320]` | -95.6 | 260.2 | mismatch |
 | `gpt-oss-120b` | `values[Q321]` | 2.75 | 31.4 | mismatch |
+| `gpt-oss-120b` | `values[Q324]` |  | 52.2 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q341]` |  | -14.8 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q47]` |  | 0.337 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q67]` |  | 0.442 | only_one_extracted |
@@ -128,16 +131,16 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
-| T3_output_variable | pass | C_central (measured=brivaracetam) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable | pass | C_central (measured=brivaracetam) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.385 (5 of 13 compared fields agree, 6 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.385 | cross-check contradicted by a second reader: verdict disputed; agreement 0.385 (5 of 13 compared fields agree, 6 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

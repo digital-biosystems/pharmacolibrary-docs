@@ -5,11 +5,11 @@
 
 # gemcitabine — `Gemcitabine_Stolk2026_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 0.80).">mouse</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 0.80).">mouse</span>
 
 > The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="gemcitabine" model-id="Gemcitabine_Stolk2026_reference" status="rejected" stale="false" population="pediatric patients with diffuse midline glioma" measured-compound="gemcitabine" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="gemcitabine" model-id="Gemcitabine_Stolk2026_reference" status="needs_review" stale="false" population="pediatric patients with diffuse midline glioma" measured-compound="gemcitabine" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Stolk, Scheffers, de Lange, Huitema, van Vuurden, Huisman-Siebinga. Time matters: Predicting gemcitabine exposure in the pediatric brain with diffuse midline glioma using LeiCNS-PK3.0. PAGE 34 (2026) (2026).
@@ -24,27 +24,23 @@ Stolk, Scheffers, de Lange, Huitema, van Vuurden, Huisman-Siebinga. Time matters
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="vmax_dfdu vmax_dfdctp auc_dfdctp auc_dfdctp_2 auct_dfdctp"></div>
+<div class="pk-prov-rows" hidden data-keys="vmax_dfdu"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | vmax,hENT,BBB | Vmax | 14.1 | ng/min |
-| vmax,DCK | Vmax | 24.0 | ng/min |
-| ICF dFdCTP AUC | AUC∞ | 82.6 | µM·h |
-| tumor dFdCTP exposure | AUC | 59.8 | µM·h |
-| simulated tumor dFdCTP AUC | AUCt | 169.8 | µM·h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gemcitabine/Gemcitabine_Stolk2026_reference/Gemcitabine_Stolk2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.364). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 0.80).">mouse</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.364). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 0.80).">mouse</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,10 +59,6 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | vmax,hENT,BBB | `Q66` · Vmax | 14.1 | ng/min | 2.35e-13 | kg/s | ng/min | llm_confirmed (0.6) | Stolk_2026_PAGE:abstract, Stolk_2026_PAGE:abstract |
-| vmax,DCK | `Q66` · Vmax | 24.0 | ng/min | 4e-13 | kg/s | ng/min | llm_confirmed (0.6) | Stolk_2026_PAGE:abstract |
-| ICF dFdCTP AUC | `Q17` · AUC∞ | 82.6 | µM·h |  |  | (µM·ol)/(h·l) | llm_corrected (0.6) | Stolk_2026_PAGE:abstract |
-| tumor dFdCTP exposure | `Q88` · AUC | 59.8 | µM·h |  |  | (µM·ol)/(h·l) | llm_confirmed (0.6) | Stolk_2026_PAGE:abstract |
-| simulated tumor dFdCTP AUC | `Q19` · AUCt | 169.8 | µM·h |  |  | (µM·ol)/(h·l) | llm_corrected (0.6) | Stolk_2026_PAGE:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -77,18 +69,21 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 
 **Interpretation flags:**
 - dropped value-less row: 'vmax,hENT,CM'
+- dropped duplicate Q66 ('vmax,DCK', value 24.0) — already have one for this compound
 - dropped value-less row: 'CL,dFdCTP'
 - dropped value-less row: 'gemcitabine AUC in tumor ICF'
 - dropped value-less row: 'active metabolite dFdCTP AUC in tumor ICF'
-- unit_dimension_mismatch: 'ICF dFdCTP AUC' → Q17 (unit '[substance] * [time] / [length] ** 3' vs ontology '[mass] * [time] / [length] ** 3') — route to review
+- unit_dimension_mismatch: 'ICF dFdCTP AUC' → Q88 (unit '[substance] * [time] / [length] ** 3' vs ontology '[mass] * [time] / [length] ** 3') — route to review
+- 'ICF dFdCTP AUC' left out of the parameters: its unit 'µM·h' cannot be Q88 (AUC) — see dimension_conflicts
 - unit_dimension_mismatch: 'tumor dFdCTP exposure' → Q88 (unit '[substance] * [time] / [length] ** 3' vs ontology '[mass] * [time] / [length] ** 3') — route to review
-- unit_dimension_mismatch: 'simulated tumor dFdCTP AUC' → Q19 (unit '[substance] * [time] / [length] ** 3' vs ontology '[mass] * [time] / [length] ** 3') — route to review
+- 'tumor dFdCTP exposure' left out of the parameters: its unit 'µM·h' cannot be Q88 (AUC) — see dimension_conflicts
+- unit_dimension_mismatch: 'simulated tumor dFdCTP AUC' → Q88 (unit '[substance] * [time] / [length] ** 3' vs ontology '[mass] * [time] / [length] ** 3') — route to review
+- 'simulated tumor dFdCTP AUC' left out of the parameters: its unit 'µM·h' cannot be Q88 (AUC) — see dimension_conflicts
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=gemcitabine
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - topology: prose indicates saturable/MM/TMDD/time-varying kinetics — manual_model_class
 - template fit: none — nonlinear / manual model class
 - status held at "Needs review" — not promoted
-- row roles (LLM): model_class=other; 9/9 row label(s) assigned, 1 linked by role; re-tagged gemcitabine→dFdU ×4, gemcitabine→dFdCTP ×6, gemcitabine→parent ×1
+- row roles (LLM): model_class=pbpk; 9/9 row label(s) assigned, 1 linked by role; re-tagged gemcitabine→dFdU ×5, gemcitabine→dFdCTP ×5, gemcitabine→parent ×1
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
 **Extraction notes:**
@@ -127,14 +122,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |
+| C0_has_structural_params | pass |  | 1 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q17 | fail | [mass] * [time] / [length] ** 3 | µM·h ([substance] * [time] / [length] ** 3) | ['Stolk_2026_PAGE:abstract'] |
-| C5_dimension_Q19 | fail | [mass] * [time] / [length] ** 3 | µM·h ([substance] * [time] / [length] ** 3) | ['Stolk_2026_PAGE:abstract'] |
 | C5_dimension_Q66 | pass | [mass] / [time] |  | ['Stolk_2026_PAGE:abstract', 'Stolk_2026_PAGE:abstract'] |
-| C5_dimension_Q66 | pass | [mass] / [time] |  | ['Stolk_2026_PAGE:abstract'] |
-| C5_dimension_Q88 | fail | [mass] * [time] / [length] ** 3 | µM·h ([substance] * [time] / [length] ** 3) | ['Stolk_2026_PAGE:abstract'] |
 | C8_topology | fail |  |  |  |
 
 <details class="legend">
@@ -147,9 +138,20 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

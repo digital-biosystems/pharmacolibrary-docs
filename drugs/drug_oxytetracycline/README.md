@@ -26,7 +26,21 @@ Oxytetracycline is a broad-spectrum tetracycline antibiotic that treats infectio
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="cattle" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (cattle), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">cattle</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Winter_2024_reference](drugs/drug_oxytetracycline/Oxytetracycline_Winter2024_reference.md) | — | 2-compartment (no model) | 7 (+1 cov.) | Winter EA et al., Determination of pharmacokinetic-pharma…, Frontiers in microbiology (2024) | [10.3389/fmicb.2024.1498219](https://doi.org/10.3389/fmicb.2024.1498219) |
+| <span class="pk-rf" hidden data-species="cattle" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (cattle), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">cattle</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot1, depot2</sub> | [Winter_2024_nlmixr2lib_cattle](drugs/drug_oxytetracycline/Oxytetracycline_Winter2024_nlmixr2lib_cattle.md) | — | nonlinear / manual (no model) | 0 | Winter EA et al., Determination of pharmacokinetic-pharma…, Frontiers in microbiology (2024) | [10.3389/fmicb.2024.1498219](https://doi.org/10.3389/fmicb.2024.1498219) |
+| <span class="pk-rf" hidden data-species="cattle" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (cattle), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">cattle</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ reference](drugs/drug_oxytetracycline/Oxytetracycline_Winter2024_reference.md) | — | 2-compartment (no model) | 12 (+1 cov.) |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=oxytetracycline).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| distribution | blood | `ALB` binder | DrugBank actor |
+| metabolism | kidney | `SLC22A7` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `SLC22A7` inhibitor/substrate | DrugBank actor |
+| excretion | kidney | `SLC22A6` inhibitor/substrate, `SLC22A8` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: SLC22A11 (inhibitor), SLC22A11 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -40,18 +54,35 @@ Oxytetracycline is a broad-spectrum tetracycline antibiotic that treats infectio
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 02:59 | 6:38 | 0/1/0 | 0/0/0 | 0/0/0 | 120,008/19,700 | ollama / qwen3.8:27b-mtp-q8_0 | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 12:35 | 0:00 | 1/1/0 | 0/0/0 | 0/0/0 | 1,517/81 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 79 matched, 20 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Tardiveau_2021_PAGE.pdf` | Tardiveau J. et al., A Physiologically Based Pharmacokinetic…, PAGE (2021) | popPK | 8 |  |  | The paper describes a PBPK study for oxytetracycline, but specific PK parameter values (CL, V, etc.) are not listed in the evidence, only the excretion percentage in milk. |
+
+<sub>queue written 2026-12-07 12:35 UTC</sub>
+
+## Screened and excluded
+
+| domain | paper | verdict | relevance | extractability | reason |
+|---|---|---|---|---|---|
+| popPK | Dubbelboer_2023_PAGE | relevant | 7 | 0 | The paper implements a PBPK model for oxytetracycline in cows but presents no numeric parameter values (CL, V, etc.) in the provided text, stating only that they are the same as the reference model. |
+| popPK | Tardiveau_2021_PAGE | relevant | 8 | 2 | The paper describes a PBPK study for oxytetracycline, but specific PK parameter values (CL, V, etc.) are not listed in the evidence, only the excretion percentage in milk. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Boxytetracycline%5D&body=Drug%3A%20oxytetracycline%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_oxytetracycline/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Boxytetracycline%5D&amp;body=Drug%3A%20oxytetracycline%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_oxytetracycline%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-04 02:53 UTC</sub>

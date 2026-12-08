@@ -39,7 +39,16 @@ Coproporphyrin III is a porphyrin metabolite arising from heme synthesis. Porphy
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from keyword rules on the title and abstract — no LLM answer yet).">mouse</span> | [Yamamoto_2003_1O2_emission](drugs/toxin_coproporphyrin_iii/pd_Yamamoto_2003_1O2_emission.md) | intensity of the 1O2-specific emission ← Zinc-coproporphyrin III (Zincphyrin) · direct linear effect | — | Yamamoto M et al., Production of singlet oxygen on irradia…, Biometals : an internationa… (2003) | [10.1023/a:1023472508073](https://doi.org/10.1023/a:1023472508073) |
+| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">mouse</span> | [Yamamoto_2003_1O2_emission](drugs/toxin_coproporphyrin_iii/pd_Yamamoto_2003_1O2_emission.md) | intensity of the 1O2-specific emission ← Zinc-coproporphyrin III (Zincphyrin) · direct linear effect | — | Yamamoto M et al., Production of singlet oxygen on irradia…, Biometals : an internationa… (2003) | [10.1023/a:1023472508073](https://doi.org/10.1023/a:1023472508073) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=coproporphyrin_iii).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: UROD (unknown).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

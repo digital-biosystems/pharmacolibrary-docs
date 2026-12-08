@@ -31,6 +31,8 @@ Chen Y, Jiang W, Wang P, Yu L, Qian X, Wang G et al. Population pharmacokinetics
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_busulfan v2_busulfan v3_busulfan cl_busulfan q_busulfan"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | θ₁ | V | 12.4 | L/h | 10.4 |
@@ -38,6 +40,8 @@ Chen Y, Jiang W, Wang P, Yu L, Qian X, Wang G et al. Population pharmacokinetics
 | θ₄ | V3 | 1.27 | L | 20.8 |
 | Cl | CL | 5.02 | L/h |  |
 | Q (L/h) | Q | 14.5 | L/h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_busulfan/Busulfan_Chen2026_reference/Busulfan_Chen2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -136,5 +140,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbusulfan%5D%20Busulfan_Chen2026_reference&body=Drug%3A%20busulfan%0ARecord%3A%20Busulfan_Chen2026_reference%0APaper%3A%20Chen_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_busulfan/Busulfan_Chen2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbusulfan%5D%20Busulfan_Chen2026_reference&amp;body=Drug%3A%20busulfan%0ARecord%3A%20Busulfan_Chen2026_reference%0APaper%3A%20Chen_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_busulfan%2FBusulfan_Chen2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 14:59 UTC</sub>

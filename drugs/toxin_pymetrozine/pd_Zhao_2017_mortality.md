@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper does not specify a pharmacodynamic mechanism for pymetrozine, only reporting that oligo-rhamnoside analogues were screened against a 100 mmol·L−1 reference concentration of pymetrozine to determine LC50 values. The record describes a linear model of mortality with an intercept of 7.25 and a slope of 1.68, but the provided excerpts do not contain these specific parameter values or a defined time-dependent effect mechanism.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Zhao_2017`
 - **model family:** `linear`
 - **driver:** `not_resolved`

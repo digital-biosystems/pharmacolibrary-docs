@@ -31,6 +31,8 @@ Ng W, Uchida H, Ismail Z, Mamo DC, Rajji TK, Remington G et al. Clozapine exposu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_clozapine cl_f_clozapine cl_norclozapine cl_f_norclozapine kabs_clozapine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Apparent volume of distribution | V/F | 7 | L/kg |
@@ -38,6 +40,8 @@ Ng W, Uchida H, Ismail Z, Mamo DC, Rajji TK, Remington G et al. Clozapine exposu
 | The population-predicted oral clearance of norclozapine | CL | 39.0 | L/h |
 | For norclozapine, smokers ... were associated with an increased oral clearance | CL/F | 11.3 | L/h |
 | absorption rate median | kabs | 0.69 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_clozapine/Clozapine_Ng2009_reference/Clozapine_Ng2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 
@@ -172,5 +176,5 @@ Norclozapine is defined as a metabolite with zero compartments but lacks a conve
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bclozapine%5D%20Clozapine_Ng2009_reference&body=Drug%3A%20clozapine%0ARecord%3A%20Clozapine_Ng2009_reference%0APaper%3A%20Ng_2009%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_clozapine/Clozapine_Ng2009_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bclozapine%5D%20Clozapine_Ng2009_reference&amp;body=Drug%3A%20clozapine%0ARecord%3A%20Clozapine_Ng2009_reference%0APaper%3A%20Ng_2009%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_clozapine%2FClozapine_Ng2009_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 20:47 UTC</sub>

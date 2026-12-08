@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Triclopyr&quot;,&quot;href&quot;:&quot;drugs/toxin_triclopyr/&quot;},{&quot;label&quot;:&quot;Barron_1991 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Triclopyr_Timchalk1990_reference&quot;,&quot;label&quot;:&quot;Timchalk_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triclopyr/Triclopyr_Timchalk1990_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triclopyr_Timchalk1997_reference&quot;,&quot;label&quot;:&quot;Timchalk_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triclopyr/Triclopyr_Timchalk1997_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triclopyr_Barron1991_reference&quot;,&quot;label&quot;:&quot;Barron_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triclopyr/Triclopyr_Barron1991_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Triclopyr_Timchalk1990_reference&quot;,&quot;label&quot;:&quot;Timchalk_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triclopyr/Triclopyr_Timchalk1990_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triclopyr_Timchalk1997_reference&quot;,&quot;label&quot;:&quot;Timchalk_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triclopyr/Triclopyr_Timchalk1997_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triclopyr_Barron1991_reference&quot;,&quot;label&quot;:&quot;Barron_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triclopyr/Triclopyr_Barron1991_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Triclopyr’s terminal elimination half-life is recorded as 12 days, but this is only the midpoint of a reported range, so the record was held back.
 
 <div class="pk-model-meta" hidden drug="Triclopyr" model-id="Triclopyr_Barron1991_reference" status="needs_review" stale="false" population="Crayfish (Procambarus clarkii)" measured-compound="Triclopyr" parameterization="mechanistic" topology="retention"></div>
 
@@ -51,7 +51,13 @@ Barron MG, Hansen SC, Ball T. Pharmacokinetics and metabolism of triclopyr in th
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**Triclopyr’s terminal elimination half-life is recorded as 12 days, but this is only the midpoint of a reported range, so the record was held back.**
+
+The record gives the terminal elimination half-life as 12 days, although the source printed a range and the record carries its midpoint. Only the paper’s abstract was read, so its summary statistics stood in for a fitted model. Extracted — triclopyr: Kp 0.2, t1/2z 12 days.
+
+<sub>reviewed by gpt-6-luna</sub>
 
 ### All parameter columns
 
@@ -122,6 +128,7 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_triclopyr/Triclopyr_Barron1991_reference/Triclopyr_Barron1991_reference_sbml.zip" download>Triclopyr_Barron1991_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_triclopyr/Triclopyr_Barron1991_reference/Triclopyr_Barron1991_reference_cellml.zip" download>Triclopyr_Barron1991_reference_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

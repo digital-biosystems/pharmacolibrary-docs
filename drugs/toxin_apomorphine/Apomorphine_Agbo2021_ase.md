@@ -29,6 +29,8 @@ Agbo F, Crass RL, Chiu YY, Chapel S, Galluppi G, Blum D et al. Population pharma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_apomorphine v2_f_apomorphine v3_f_apomorphine ki0_apomorphine frel_apomorphine kabs_apomorphine equation_variable_apomorphine auc_apomorphine contact_time_under_the_tongue_for_sublingual_film_on_k_a_for_sublingual_administration_apomorphine female_sex_on_v_3_f_apomorphine theta_kabs_category_apomorphine theta_q305_category_apomorphine_sulfate theta_q40_category_apomorphine theta_v2_f_body_weight_apomorphine v_f_apomorphine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 20.2 | L/h |
@@ -46,6 +48,8 @@ Agbo F, Crass RL, Chiu YY, Chapel S, Galluppi G, Blum D et al. Population pharma
 | theta_q40_category | theta_q40_category | 0.0533 |  |
 | theta_v2_f_body_weight | theta_v2_f_body_weight | 0.379 |  |
 | V/F (L) | V/F | 153.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_apomorphine/Apomorphine_Agbo2021_ase/Apomorphine_Agbo2021_ase_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -216,5 +220,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bapomorphine%5D%20Apomorphine_Agbo2021_ase&body=Drug%3A%20apomorphine%0ARecord%3A%20Apomorphine_Agbo2021_ase%0APaper%3A%20Agbo_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_apomorphine/Apomorphine_Agbo2021_ase%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bapomorphine%5D%20Apomorphine_Agbo2021_ase&amp;body=Drug%3A%20apomorphine%0ARecord%3A%20Apomorphine_Agbo2021_ase%0APaper%3A%20Agbo_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_apomorphine%2FApomorphine_Agbo2021_ase%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-12 22:34 UTC</sub>

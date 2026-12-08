@@ -46,7 +46,7 @@ Tatami S, Sarashina A, Yamamura N, Igarashi T, Tanigawara Y. Population pharmaco
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.556). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.385). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,7 +60,7 @@ Tatami S, Sarashina A, Yamamura N, Igarashi T, Tanigawara Y. Population pharmaco
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Chae_2018, Jeong_2025) cannot stand in for this paper's evidence. A reported unit could not be converted (equation variable), so that value has no SI equivalent. Extracted — telmisartan: Q2 40 L/h, CL 22 L/h, V 500 L, kabs 4.53 /h, tlag 0.25 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[1].parameter_id`: this record has Q900, the second reading Q86; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 1: this record has 40, the second reading none; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -124,16 +124,20 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.556 (5/9 fields) | 4 |
+| `gpt-oss-120b` | not confirmed | 0.385 (5/13 fields) | 8 |
 
-<details><summary>4 field discrepancies</summary>
+<details><summary>8 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[1].parameter_id` | Q900 | Q86 | mismatch |
-| `gpt-oss-120b` | `parameters[2]` | 40 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[1]` | 40 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[2].parameter_id` | Q99 | Q32 | mismatch |
 | `gpt-oss-120b` | `parameters[3m a l e80]` |  | 192 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[5m a l e6 0]` |  | 125 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[4m a l e6 0]` |  | 367 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl]` | 22.04 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ka]` | 4.53 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[tlag]` | 0.25 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[volume of distribution]` | 500.0 |  | only_one_extracted |
 
 </details>
 
@@ -179,6 +183,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

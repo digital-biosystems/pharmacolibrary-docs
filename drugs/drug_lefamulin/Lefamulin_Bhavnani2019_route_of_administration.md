@@ -42,7 +42,7 @@ Bhavnani SM, Zhang L, Hammel JP, Rubino CM, Bader JC, Sader HS et al. Pharmacoki
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.667). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.625). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,7 +56,7 @@ Bhavnani SM, Zhang L, Hammel JP, Rubino CM, Bader JC, Sader HS et al. Pharmacoki
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Hu_2023) cannot stand in for this paper's evidence. A reported unit could not be converted (fu), so that value has no SI equivalent. Extracted — lefamulin: fu 1.67 mg, CL 20.5 L/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of free-drug plasma: this record has 1.67, the second reading none; it also differs on 1 more field. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 150: this record has none, the second reading 13.1; it also differs on 2 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -102,13 +102,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.667 (4/6 fields) | 2 |
+| `gpt-oss-120b` | partly confirmed | 0.625 (5/8 fields) | 3 |
 
-<details><summary>2 field discrepancies</summary>
+<details><summary>3 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[free-drug plasma]` | 1.67 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[150]` |  | 13.1 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl]` | 20.5 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[total-drug elf]` |  | 9.46 | only_one_extracted |
 
 </details>

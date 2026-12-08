@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Body_burden has no unit.
 
 <div class="pk-model-meta" hidden drug="2,3-Dichloropropene" model-id="D_23Dichloropropene_Dutcher1985_reference" status="needs_review" stale="false" population="male Fischer-344 rats" measured-compound="2" parameterization="mechanistic" topology="retention"></div>
 
@@ -54,9 +54,13 @@ Dutcher JS, Medinsky MA, Bond JA, Cheng YS, Snipes MB, Henderson RF et al. Effec
 
 ### Reviewer guidance
 
+**Body_burden has no unit.**
+
+Without a unit the value cannot be converted, so the model cannot use it. Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is 23 dichloropropene's own; they describe 2. Extracted — 2: t1/2z 9.9 hr, body_burden 29.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has 2, the second reading 14C-DCP (total radioactivity); it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -149,6 +153,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_23_dichloropropene/D_23Dichloropropene_Dutcher1985_reference/D_23Dichloropropene_Dutcher1985_reference_sbml.zip" download>D_23Dichloropropene_Dutcher1985_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_23_dichloropropene/D_23Dichloropropene_Dutcher1985_reference/D_23Dichloropropene_Dutcher1985_reference_cellml.zip" download>D_23Dichloropropene_Dutcher1985_reference_cellml.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

@@ -29,6 +29,8 @@ Loisios-Konstantinidis I, Cristofoletti R, Jamei M, Turner D, Dressman J. Physio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_flurbiprofen kp_flurbiprofen ki0_flurbiprofen fu_flurbiprofen km_flurbiprofen vss_flurbiprofen cyp2c9_isef_flurbiprofen clint_flurbiprofen clr_flurbiprofen theta_q66_cyp2c9_flurbiprofen theta_km_cyp2c9_flurbiprofen theta_clint_cyp2c9_flurbiprofen theta_km_cyp2c9_flurbiprofen_2 theta_q66_cyp2c9_flurbiprofen_2 theta_km_cyp2c9_flurbiprofen_3 theta_q66_cyp2c9_flurbiprofen_3 theta_km_cyp2c9_flurbiprofen_4 theta_q66_cyp2c9_flurbiprofen_4 theta_q321_cyp2c9_flurbiprofen theta_q66_ugt2b7_flurbiprofen theta_km_ugt2b7_flurbiprofen theta_q66_ugt1a9_flurbiprofen theta_km_ugt1a9_flurbiprofen cl_f_flurbiprofen cl_flurbiprofen tlag_flurbiprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | MW (g/mol) | MW | 244.3 | g/mol |
@@ -57,6 +59,8 @@ Loisios-Konstantinidis I, Cristofoletti R, Jamei M, Turner D, Dressman J. Physio
 | adequate predictions of CL/F (25% deviation) | CL/F | 74 |  |
 | decrease in the clearance of CYP2C9 1*/2* individuals | CL | 27 |  |
 | incubation time | tlag | 30.0 | minutes |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_flurbiprofen/Flurbiprofen_LoisiosKonstantinidis2020_reference/Flurbiprofen_LoisiosKonstantinidis2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -231,6 +235,7 @@ Without a unit the value cannot be converted, so the model cannot use it. A repo
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -242,5 +247,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bflurbiprofen%5D%20Flurbiprofen_LoisiosKonstantinidis2020_reference&body=Drug%3A%20flurbiprofen%0ARecord%3A%20Flurbiprofen_LoisiosKonstantinidis2020_reference%0APaper%3A%20Loisios-Konstantinidis_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_flurbiprofen/Flurbiprofen_LoisiosKonstantinidis2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bflurbiprofen%5D%20Flurbiprofen_LoisiosKonstantinidis2020_reference&amp;body=Drug%3A%20flurbiprofen%0ARecord%3A%20Flurbiprofen_LoisiosKonstantinidis2020_reference%0APaper%3A%20Loisios-Konstantinidis_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_flurbiprofen%2FFlurbiprofen_LoisiosKonstantinidis2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 09:50 UTC</sub>

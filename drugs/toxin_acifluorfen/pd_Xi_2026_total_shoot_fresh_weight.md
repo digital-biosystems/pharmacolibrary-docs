@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Acifluorfen dose directly inhibits the total shoot fresh weight (g) of Arabidopsis thaliana following a sigmoidal Emax model. The paper reports that acifluorfen has a steep dose-response slope indicating a rapid transition to inhibition, but the specific numeric values for IC50, IC99, Emax, or gamma are not provided in the excerpts.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Xi_2026`
 - **model family:** `sigmoid_emax`
 - **driver:** `not_resolved`

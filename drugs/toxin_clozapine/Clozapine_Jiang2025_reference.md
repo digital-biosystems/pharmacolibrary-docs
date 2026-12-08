@@ -29,12 +29,16 @@ Jiang L, Zhang Y, Wang J, Zhang C, Wang D. Drug-Drug Interactions and Individual
 <figure class="pk-models-diagram"><img src="drugs/toxin_clozapine/Clozapine_Jiang2025_reference/Clozapine_Jiang2025_reference.svg" alt="Clozapine_Jiang2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_clozapine v_f_clozapine kabs_clozapine flu_clozapine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/h) | CL/F | 21.6 | L/h | 11.0 | 0.168 (36.6% RSE) |
 | V/F (L) | V/F | 140 | L | 22.8 | 0.529 (21.6% RSE) |
 | Ka (h−1) | kabs | 1.3 | h−1 |  |  |
 | θFLU | θFLU | -0.565 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_clozapine/Clozapine_Jiang2025_reference/Clozapine_Jiang2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 
@@ -138,6 +142,7 @@ The base model was simulated, not the covariate effects the record defines.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_clozapine/Clozapine_Jiang2025_reference/Clozapine_Jiang2025_reference_matlab_simbio.zip" download>Clozapine_Jiang2025_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_clozapine/Clozapine_Jiang2025_reference/Clozapine_Jiang2025_reference_sbml.zip" download>Clozapine_Jiang2025_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_clozapine/Clozapine_Jiang2025_reference/Clozapine_Jiang2025_reference_cellml.zip" download>Clozapine_Jiang2025_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -195,5 +200,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bclozapine%5D%20Clozapine_Jiang2025_reference&body=Drug%3A%20clozapine%0ARecord%3A%20Clozapine_Jiang2025_reference%0APaper%3A%20Jiang_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_clozapine/Clozapine_Jiang2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bclozapine%5D%20Clozapine_Jiang2025_reference&amp;body=Drug%3A%20clozapine%0ARecord%3A%20Clozapine_Jiang2025_reference%0APaper%3A%20Jiang_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_clozapine%2FClozapine_Jiang2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 20:45 UTC</sub>

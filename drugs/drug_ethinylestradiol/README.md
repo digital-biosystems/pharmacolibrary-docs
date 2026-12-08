@@ -54,7 +54,7 @@ Ethinylestradiol is a synthetic estrogen used in contraceptives, hormone therapy
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:21 | 0:01 | 1/1/0 | 1/0/0 | 0/0/0 | 1,801/86 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
+| 2026-12-07 14:13 | 0:00 | 1/1/0 | 1/0/0 | 0/0/0 | 1,733/82 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
 
 ## Coverage
 
@@ -63,6 +63,16 @@ Ethinylestradiol is a synthetic estrogen used in contraceptives, hormone therapy
 - **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Encinas_2019_PAGE.pdf` | Esther Encinas et al., Use of modeling and simulation methods…, PAGE (2019) | popPK | 6 |  |  | The paper describes a population PK/IVIVC model for ethinylestradiol and etonogestrel in a vaginal ring, but the specific numeric parameter estimates are not provided in the text, only qualitative statements of estimation quality. |
+
+<sub>queue written 2026-12-07 14:13 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
@@ -70,6 +80,7 @@ Ethinylestradiol is a synthetic estrogen used in contraceptives, hormone therapy
 | popPK | Cvetkovic_2003 | irrelevant | 0 | 0 | The paper is a review of lopinavir/ritonavir, and ethinylestradiol is mentioned only as a contraindicated interacting drug, with no pharmacokinetic parameters reported for it. |
 | popPK | DiazDeLeonOrtega_2026_PAGE | irrelevant | 1 | 0 | Ethinylestradiol is used only as a simulated comparator in a PBPK model to predict drug-drug interactions, with no original disposition parameters (CL, V, etc.) reported. |
 | popPK | Duft_2007 | irrelevant | 0 | 0 | The paper is an ecotoxicological review of endocrine effects (imposex, reproduction) in snails, not a pharmacokinetic study, and provides no PK parameters for ethinylestradiol. |
+| popPK | Encinas_2019_PAGE | relevant | 6 | 2 | The paper describes a population PK/IVIVC model for ethinylestradiol and etonogestrel in a vaginal ring, but the specific numeric parameter estimates are not provided in the text, only qualitative statements of estimation quality. |
 | popPK | Fernández_1997 | irrelevant | 8 | 0 | The study reports that pharmacokinetic parameters were unchanged but does not provide the specific numeric values for clearance, volume, or half-life for ethinylestradiol in the evidence. |
 | popPK | Fernández_1998 | relevant | 10 | 1 | The study is a relevant PK analysis of ethinylestradiol in rabbits, but the specific numeric parameter values are not listed in the provided text evidence. |
 | popPK | Fetter_2015 | irrelevant | 0 | 0 | The study is a toxicological/gene expression analysis in zebrafish where ethinylestradiol is used only as a comparative steroidal hormone, not as the subject of a pharmacokinetic parameter estimation. |
@@ -78,6 +89,8 @@ Ethinylestradiol is a synthetic estrogen used in contraceptives, hormone therapy
 | popPK | Ikeda_2023 | irrelevant | 0 | 0 | This is a clinical outcome study measuring work productivity and activity impairment, not a pharmacokinetic study reporting disposition parameters. |
 | popPK | Jaber_2023 | irrelevant | 0 | 0 | The study is an analytical chemistry/bioassay paper focusing on bisphenol detection, where ethinylestradiol is used only as a reference standard for sensitivity comparison and no PK parameters are reported. |
 | popPK | Jensen_2023 | irrelevant | 0 | 0 | The paper describes a bioanalytical method validation for monitoring compliance, not a pharmacokinetic study reporting disposition parameters for ethinylestradiol. |
+| popPK | Kanacher_2021_PAGE | irrelevant | 2 | 0 | Ethinylestradiol is included only as a component of a CYP1A2 inhibition network to predict the pharmacokinetics of other substrates (caffeine, tizanidine), not as the primary subject for disposition parameter extraction, and no specific PK parameter values for ethinylestradiol are provided in the text. |
+| PGx | Kanacher_2021_PAGE | not_relevant | 0 | 0 | The paper reports on the impact of CYP2C19 polymorphism on the pharmacokinetics of other drugs (e.g., omeprazole, S-mephenytoin), but ethinylestradiol is only used as a CYP1A2 inhibitor to modulate the exposure of caffeine and tizanidine, with no analysis of how genotype affects ethinylestradiol's own PK/PD. |
 | popPK | Lindim_2019 | irrelevant | 0 | 0 | The study is an ecotoxicological risk assessment modeling environmental concentrations in water, not a pharmacokinetic study providing disposition parameters (CL, V, etc.) for ethinylestradiol. |
 | popPK | Massaux_2025_PAGE | irrelevant | 2 | 2 | The paper is a methodological comparison of PBPK software platforms (Simcyp vs PK-Sim) rather than a primary PK parameter study, and it only reports simulated peak concentrations (Cmax) rather than fundamental disposition parameters (CL, V, ka) for ethinylestradiol. |
 | popPK | Ramírez-Montero_2022 | irrelevant | 0 | 0 | The study is a toxicological investigation in zebrafish measuring teratogenic effects and oxidative stress biomarkers, not a pharmacokinetic study reporting disposition parameters. |

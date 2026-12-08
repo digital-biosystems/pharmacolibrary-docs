@@ -31,6 +31,8 @@ Saini A, Gallo JM. Introduction to Single-Cell Physiologically-Based Pharmacokin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_midazolam clint_midazolam v_midazolam r1_midazolam equation_variable_midazolam v1_midazolam v2_midazolam cl_midazolam vmax_midazolam km_midazolam fu_midazolam qb_midazolam kabs_midazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Q (L/hr) bo | Q | 9.2 | L/hr |
@@ -46,6 +48,8 @@ Saini A, Gallo JM. Introduction to Single-Cell Physiologically-Based Pharmacokin
 | f up | fu | 0.03 | L/min |
 | 𝑛 𝑏𝑢𝑙𝑘 | Qb | 1.129E11 | L/min |
 | Ka | kabs | 6.4 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_midazolam/Midazolam_Saini2026_reference/Midazolam_Saini2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -202,5 +206,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmidazolam%5D%20Midazolam_Saini2026_reference&body=Drug%3A%20midazolam%0ARecord%3A%20Midazolam_Saini2026_reference%0APaper%3A%20Saini_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_midazolam/Midazolam_Saini2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmidazolam%5D%20Midazolam_Saini2026_reference&amp;body=Drug%3A%20midazolam%0ARecord%3A%20Midazolam_Saini2026_reference%0APaper%3A%20Saini_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_midazolam%2FMidazolam_Saini2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 09:26 UTC</sub>

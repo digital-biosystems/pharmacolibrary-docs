@@ -1,5 +1,5 @@
 {
- "dose_source": "paper",
+ "dose_source": "library default",
  "model_id": "Tezacaftor_Truong2025_reference",
  "molar_masses": {
   "central.C": 0.520505
@@ -8,36 +8,25 @@
  "observables": [
   "central.C"
  ],
- "paper_doses_kind": "discrete",
- "paper_doses_mg": [
-  40.0,
-  50.0,
-  59.5,
-  75.0,
-  80.0,
-  100.0,
-  150.0,
-  200.0
- ],
  "parameters": {
-  "Cl": 3.722222222222223e-06,
+  "Cl": 4.361111111111111e-07,
   "F": 1.0,
   "MM": 0.520505,
   "Tlag": 0.0,
-  "VdPerKg": 0.0026142857142857144,
+  "VdPerKg": 0.0008014285714285715,
   "adminCount": 1.0,
   "adminDuration": 600.0,
-  "adminMass": 4e-05,
-  "ka": 0.00011666666666666667,
+  "adminMass": 0.0001,
+  "ka": 0.00016388888888888887,
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 18353.50701402805
+  "central.C": 19940.82902092248
  },
  "reference_peaks": {
-  "central.C": 0.0001511472200301841
+  "central.C": 0.001531451484941191
  },
- "stop_time": 172800.0,
+ "stop_time": 518400.0,
  "template": "PK_1C_enteral",
  "template_fmu": "PK_1C_enteral.fmu"
 }

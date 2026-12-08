@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;D07A&quot;,&quot;href&quot;:&quot;atc/D07A.md&quot;},{&quot;label&quot;:&quot;methylprednisolone&quot;,&quot;href&quot;:&quot;drugs/drug_methylprednisolone/&quot;},{&quot;label&quot;:&quot;Coll_2026 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Methylprednisolone_Coll2026_reference&quot;,&quot;label&quot;:&quot;Coll_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylprednisolone/Methylprednisolone_Coll2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Methylprednisolone_Rantanen2026_reference&quot;,&quot;label&quot;:&quot;Rantanen_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylprednisolone/Methylprednisolone_Rantanen2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methylprednisolone_Yates2001_reference&quot;,&quot;label&quot;:&quot;Yates_2001_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylprednisolone/Methylprednisolone_Yates2001_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methylprednisolone_van2021_reference&quot;,&quot;label&quot;:&quot;van_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylprednisolone/Methylprednisolone_van2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Methylprednisolone_Rantanen2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Rantanen_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylprednisolone/Methylprednisolone_Rantanen2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methylprednisolone_Coll2026_reference&quot;,&quot;label&quot;:&quot;Coll_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylprednisolone/Methylprednisolone_Coll2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Methylprednisolone_Rantanen2026_reference&quot;,&quot;label&quot;:&quot;Rantanen_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylprednisolone/Methylprednisolone_Rantanen2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methylprednisolone_Yates2001_reference&quot;,&quot;label&quot;:&quot;Yates_2001_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylprednisolone/Methylprednisolone_Yates2001_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methylprednisolone_van2021_reference&quot;,&quot;label&quot;:&quot;van_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylprednisolone/Methylprednisolone_van2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 9.08e-05, model 0.000414); the model does not reproduce the paper's time of the peak (tmax) (paper 1.6, model 1.31) (+2 more).
+> The model does not reproduce the paper's time of the peak (tmax) (paper 1.6, model 1.59); the model does not reproduce the paper's terminal half-life (paper 0.83, model 0.95).
 
 <div class="pk-model-meta" hidden drug="methylprednisolone" model-id="Methylprednisolone_Coll2026_reference" status="needs_review" stale="false" population="healthy male adults" measured-compound="methylprednisolone" parameterization="apparent" topology="1C"></div>
 
@@ -37,18 +37,18 @@ Coll S, Bressan C, Monfort N, Aldea-Perona A, Carbó ML, Ventura R. Revisited Ph
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| AUC0–last | AUClast | 244.7 | ng·h/mL |
-| AUC0–∞ | AUC∞ | 245.1 | ng·h/mL |
-| Cmaxobs | Cmax | 20.7 | ng/mL |
-| Tmaxobs | tmax | 1.0 | h |
-| ka | kabs | 0.75 | 1/h |
-| Ke | kel | 0.24 | 1/h |
-| t1/2 | t1/2z | 0.35 | h |
-| Clp | CL | 8.6 | L/h |
-| Clr | CLR | 2.1 | L/h |
-| Clm | CLm/F | 8.8 | L/h |
-| V | V | 9.6 | L |
-| Fel | Fab | 5.4 |  |
+| AUC0–last | AUClast | 473.2 | ng·h/mL |
+| AUC0–∞ | AUC∞ | 478.7 | ng·h/mL |
+| Cmaxobs | Cmax | 82.7 | ng/mL |
+| Tmaxobs | tmax | 2.25 | h |
+| ka | kabs | 0.69 | 1/h |
+| Ke | kel | 0.71 | 1/h |
+| t1/2 | t1/2z | 1.07 | h |
+| Clp | CL | 31.7 | L/h |
+| Clr | CLR | 1.56 | L/h |
+| Clm | CLm/F | 30.2 | L/h |
+| V | V | 45.9 | L |
+| Fel | Fab | 4.9 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methylprednisolone/Methylprednisolone_Coll2026_reference/Methylprednisolone_Coll2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -64,30 +64,30 @@ Coll S, Bressan C, Monfort N, Aldea-Perona A, Carbó ML, Ventura R. Revisited Ph
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 9.08e-05, model 0.000414); the model does not reproduce the paper's time of the peak (tmax) (paper 1.6, model 1.31) (+2 more).**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 1.6, model 1.59); the model does not reproduce the paper's terminal half-life (paper 0.83, model 0.95).**
 
-Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (AUClast, AUC∞ and Cmax), so that value has no SI equivalent. Extracted — methylprednisolone: AUClast 245 ng·h/mL, AUC∞ 245 ng·h/mL, Cmax 20.7 ng/mL, tmax 1 h, kabs 0.75 1/h, kel 0.24 1/h, t1/2z 0.35 h, CL 8.6 L/h, … (+4).
+Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (AUClast, AUC∞ and Cmax), so that value has no SI equivalent. Extracted — methylprednisolone: AUClast 473 ng·h/mL, AUC∞ 479 ng·h/mL, Cmax 82.7 ng/mL, tmax 2.25 h, kabs 0.69 1/h, kel 0.71 1/h, t1/2z 1.07 h, CL 31.7 L/h, … (+4).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[fel].parameter_id`: this record has Q40, the second reading Q44. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| AUC0–last | `Q74` · AUClast | 244.7 | ng·h/mL |  |  | ng·h/mL | exact (1) | Tab2:row2:col3, Tab2:row2:col4, Tab2:row2:col5, Tab2:row2:col6, Tab2:row15:col3, Tab2:row15:col4, Tab2:row15:col5, Tab2:row15:col6 |
-| AUC0–∞ | `Q17` · AUC∞ | 245.1 | ng·h/mL |  |  | ng·h/mL | exact (1) | Tab2:row3:col3, Tab2:row3:col4, Tab2:row3:col5, Tab2:row3:col6, Tab2:row16:col3, Tab2:row16:col4, Tab2:row16:col5, Tab2:row16:col6 |
-| Cmaxobs | `Q32` · Cmax | 20.7 | ng/mL |  |  | ng/mL | llm (0.6) | Tab2:row4:col3, Tab2:row4:col4, Tab2:row4:col5, Tab2:row4:col6, Tab2:row17:col3, Tab2:row17:col4, Tab2:row17:col5, Tab2:row17:col6 |
-| Tmaxobs | `Q56` · tmax | 1.0 | h | 3600 | s | h | llm (0.6) | Tab2:row5:col3, Tab2:row5:col4, Tab2:row5:col5, Tab2:row5:col6, Tab2:row18:col3, Tab2:row18:col4, Tab2:row18:col5, Tab2:row18:col6 |
-| ka | `Q49` · kabs | 0.75 | 1/h | 0.0002083 | 1/s | 1/h | exact (1) | Tab2:row6:col3, Tab2:row6:col4, Tab2:row6:col5, Tab2:row6:col6, Tab2:row19:col3, Tab2:row19:col4, Tab2:row19:col5, Tab2:row19:col6 |
-| Ke | `Q47` · kel | 0.24 | 1/h | 6.667e-05 | 1/s | 1/h | exact (1) | Tab2:row7:col3, Tab2:row7:col4, Tab2:row7:col5, Tab2:row7:col6, Tab2:row20:col3, Tab2:row20:col4, Tab2:row20:col5, Tab2:row20:col6 |
-| t1/2 | `Q57` · t1/2z | 0.35 | h | 1260 | s | h | exact (1) | Tab2:row8:col3, Tab2:row8:col4, Tab2:row8:col5, Tab2:row8:col6, Tab2:row21:col1, Tab2:row21:col3, Tab2:row21:col4, Tab2:row21:col5, Tab2:row21:col6 |
-| Clp | `Q22` · CL | 8.6 | L/h | 2.389e-06 | m3/s | L/h | exact (1) | Tab2:row9:col3, Tab2:row9:col4, Tab2:row9:col5, Tab2:row9:col6, Tab2:row22:col3, Tab2:row22:col4, Tab2:row22:col5, Tab2:row22:col6 |
-| Clr | `Q26` · CLR | 2.1 | L/h | 5.833e-07 | m3/s | L/h | exact (1) | Tab2:row10:col3, Tab2:row10:col4, Tab2:row10:col5, Tab2:row10:col6, Tab2:row23:col3, Tab2:row23:col4, Tab2:row23:col5, Tab2:row23:col6 |
-| Clm | `Q351` · CLm/F | 8.8 | L/h | 2.444e-06 | m3/s | L/h | exact (1) | Tab2:row11:col3, Tab2:row11:col4, Tab2:row11:col5, Tab2:row11:col6, Tab2:row24:col3, Tab2:row24:col4, Tab2:row24:col5, Tab2:row24:col6 |
-| V | `Q61` · V | 9.6 | L | 0.0096 | m3 | L | exact (1) | Tab2:row12:col3, Tab2:row12:col4, Tab2:row12:col5, Tab2:row12:col6, Tab2:row25:col3, Tab2:row25:col4, Tab2:row25:col5, Tab2:row25:col6 |
-| Fel | `Q40` · Fab | 5.4 |  |  |  |  | llm (0.6) | Tab2:row13:col3, Tab2:row13:col4, Tab2:row13:col5, Tab2:row13:col6, Tab2:row26:col3, Tab2:row26:col4, Tab2:row26:col5, Tab2:row26:col6 |
+| AUC0–last | `Q74` · AUClast | 473.2 | ng·h/mL |  |  | ng·h/mL | exact (1) | Tab2:row2:col3, Tab2:row2:col4, Tab2:row2:col5, Tab2:row2:col6, Tab2:row15:col3, Tab2:row15:col4, Tab2:row15:col5, Tab2:row15:col6 |
+| AUC0–∞ | `Q17` · AUC∞ | 478.7 | ng·h/mL |  |  | ng·h/mL | exact (1) | Tab2:row3:col3, Tab2:row3:col4, Tab2:row3:col5, Tab2:row3:col6, Tab2:row16:col3, Tab2:row16:col4, Tab2:row16:col5, Tab2:row16:col6 |
+| Cmaxobs | `Q32` · Cmax | 82.7 | ng/mL |  |  | ng/mL | llm (0.6) | Tab2:row4:col3, Tab2:row4:col4, Tab2:row4:col5, Tab2:row4:col6, Tab2:row17:col3, Tab2:row17:col4, Tab2:row17:col5, Tab2:row17:col6 |
+| Tmaxobs | `Q56` · tmax | 2.25 | h | 8100 | s | h | llm (0.6) | Tab2:row5:col3, Tab2:row5:col4, Tab2:row5:col5, Tab2:row5:col6, Tab2:row18:col3, Tab2:row18:col4, Tab2:row18:col5, Tab2:row18:col6 |
+| ka | `Q49` · kabs | 0.69 | 1/h | 0.0001917 | 1/s | 1/h | exact (1) | Tab2:row6:col3, Tab2:row6:col4, Tab2:row6:col5, Tab2:row6:col6, Tab2:row19:col3, Tab2:row19:col4, Tab2:row19:col5, Tab2:row19:col6 |
+| Ke | `Q47` · kel | 0.71 | 1/h | 0.0001972 | 1/s | 1/h | exact (1) | Tab2:row7:col3, Tab2:row7:col4, Tab2:row7:col5, Tab2:row7:col6, Tab2:row20:col3, Tab2:row20:col4, Tab2:row20:col5, Tab2:row20:col6 |
+| t1/2 | `Q57` · t1/2z | 1.07 | h | 3852 | s | h | half_life_rule (0.95) | Tab2:row8:col3, Tab2:row8:col4, Tab2:row8:col5, Tab2:row8:col6, Tab2:row21:col1, Tab2:row21:col3, Tab2:row21:col4, Tab2:row21:col5, Tab2:row21:col6 |
+| Clp | `Q22` · CL | 31.7 | L/h | 8.806e-06 | m3/s | L/h | exact (1) | Tab2:row9:col3, Tab2:row9:col4, Tab2:row9:col5, Tab2:row9:col6, Tab2:row22:col3, Tab2:row22:col4, Tab2:row22:col5, Tab2:row22:col6 |
+| Clr | `Q26` · CLR | 1.56 | L/h | 4.333e-07 | m3/s | L/h | exact (1) | Tab2:row10:col3, Tab2:row10:col4, Tab2:row10:col5, Tab2:row10:col6, Tab2:row23:col3, Tab2:row23:col4, Tab2:row23:col5, Tab2:row23:col6 |
+| Clm | `Q351` · CLm/F | 30.2 | L/h | 8.389e-06 | m3/s | L/h | exact (1) | Tab2:row11:col3, Tab2:row11:col4, Tab2:row11:col5, Tab2:row11:col6, Tab2:row24:col3, Tab2:row24:col4, Tab2:row24:col5, Tab2:row24:col6 |
+| V | `Q61` · V | 45.9 | L | 0.0459 | m3 | L | exact (1) | Tab2:row12:col3, Tab2:row12:col4, Tab2:row12:col5, Tab2:row12:col6, Tab2:row25:col3, Tab2:row25:col4, Tab2:row25:col5, Tab2:row25:col6 |
+| Fel | `Q40` · Fab | 4.9 |  | 0.049 |  |  | llm (0.6) | Tab2:row13:col3, Tab2:row13:col4, Tab2:row13:col5, Tab2:row13:col6, Tab2:row26:col3, Tab2:row26:col4, Tab2:row26:col5, Tab2:row26:col6 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -102,17 +102,18 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 **Interpretation flags:**
 - column 'units' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- 'Fel' → Q40: printed without a unit and above 1 — read as a percentage
 - implicit units: 'AUC0–last' → ng·h/mL (from the paper text: "The text states: 'The calculated mean AUC0–∞ (477.6 ng·h/mL) and AUC0–last (460.1 ng·h/mL) after the single dose (Table ")
 - implicit units: 'AUC0–∞' → ng·h/mL (from the paper text: "The text states: 'The calculated mean AUC0–∞ (477.6 ng·h/mL) and AUC0–last (460.1 ng·h/mL) after the single dose (Table ")
 - implicit units: 'Cmaxobs' → ng/mL (from the paper text: "The text states: 'In the multiple-dose study (Table 2B), Cmaxobs after the last dose was 82.7 ng/mL (IC95% 65.4–100.0 ng")
-- implicit units: 'Tmaxobs' → h (from the paper text: "The text states: 'Tmaxobs 2.25 hours (IC95% 1.4–3.1 h) was also similar with a slightly wider IC95%.'")
-- implicit units: 'ka' → 1/h (from the popPK convention: "The text defines ka as an 'absorption first order rate constant'. First-order rate constants are conventionally expresse")
+- implicit units: 'Tmaxobs' → h (from the paper text: "The text states: 'Tmaxobs 2.25 hours (IC95% 1.4–3.1 h) was also similar'. This directly provides the unit for the Tmaxob")
+- implicit units: 'ka' → 1/h (from the paper text: "The text states: 'where ka and Ke the absorption and elimination first order rate constants, respectively.' and later me")
 - implicit units: 'Ke' → 1/h (from the paper text: "The text states: 'The calculated elimination constant Ke was similar in the single dose study (0.86 h−1) and the multipl")
-- implicit units: 't1/2' → h (from the paper text: "The text states: 'as well as the t1/2 (0.83 and 1.07 h, respectively) (Table 2).' and 'Earlier studies reported a t1/2 t")
-- implicit units: 'Clp' → L/h (from the paper text: "The text states: 'Plasma clearance Clp showed similar mean values in the multiple dosing assay (31.7 L/h) and after inta")
-- implicit units: 'Clr' → L/h (from the popPK convention: 'Clr is the renal clearance, a component of total clearance (Clp). The text provides Clp in L/h. Clearance parameters are')
+- implicit units: 't1/2' → h (from the paper text: "The text states: 'as well as the t1/2 (0.83 and 1.07 h, respectively) (Table 2)'. This directly provides the unit for th")
+- implicit units: 'Clp' → L/h (from the paper text: "The text states: 'Plasma clearance Clp showed similar mean values in the multiple dosing assay (31.7 L/h)'. This directl")
+- implicit units: 'Clr' → L/h (from the paper text: "The text states: 'leading a urinary excretion of unchanged MP (Fel) of 2.1 and 4.9%, in the single-dose and multiple-dos")
 - implicit units: 'Clm' → L/h (from the paper text: "The text states: 'systemic elimination can be mainly attributed to the CLm (39.5 L/h, in the single-dose study; 30.2 L/h")
-- implicit units: 'V' → L (from the popPK convention: "V is the volume of distribution. The text states 'V is the volume of distribution'. Volumes of distribution are conventi")
+- implicit units: 'V' → L (from the paper text: "The text states: 'The V obtained after single dose and after multiple dosing were similar (Table 2).' and 'V is the volu")
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=methylprednisolone
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
@@ -159,7 +160,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 12 |  |  |  |
 | C0b_disposition_core | pass |  |  |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |  |  |
-| C1_half_life_beta | pass | 0.83 | 0.774 | 0.9325 | 0.25 | reported t½β |
+| C1_half_life_beta | pass | 0.83 | 1.004 | 1.21 | 0.25 | reported t½β |
 | C5_dimension_Q17 | pass | [mass] * [time] / [length] ** 3 |  |  |  | ['Tab2:row3:col3', 'Tab2:row3:col4', 'Tab2:row3:col5', 'Tab2:row3:col6', 'Tab2:row16:col3', 'Tab2:row16:col4', 'Tab2:row16:col5', 'Tab2:row16:col6'] |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  |  |  | ['Tab2:row9:col3', 'Tab2:row9:col4', 'Tab2:row9:col5', 'Tab2:row9:col6', 'Tab2:row22:col3', 'Tab2:row22:col4', 'Tab2:row22:col5', 'Tab2:row22:col6'] |
 | C5_dimension_Q26 | pass | [length] ** 3 / [time] |  |  |  | ['Tab2:row10:col3', 'Tab2:row10:col4', 'Tab2:row10:col5', 'Tab2:row10:col6', 'Tab2:row23:col3', 'Tab2:row23:col4', 'Tab2:row23:col5', 'Tab2:row23:col6'] |
@@ -173,8 +174,8 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q74 | pass | [mass] * [time] / [length] ** 3 |  |  |  | ['Tab2:row2:col3', 'Tab2:row2:col4', 'Tab2:row2:col5', 'Tab2:row2:col6', 'Tab2:row15:col3', 'Tab2:row15:col4', 'Tab2:row15:col5', 'Tab2:row15:col6'] |
 | C7_apparent_coherence | pass |  |  |  |  |  |
 | C8_topology | pass |  |  |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 8.6 L/h |  |  | ['Tab2:row9:col3', 'Tab2:row9:col4', 'Tab2:row9:col5', 'Tab2:row9:col6', 'Tab2:row22:col3', 'Tab2:row22:col4', 'Tab2:row22:col5', 'Tab2:row22:col6'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 9.6 L |  |  | ['Tab2:row12:col3', 'Tab2:row12:col4', 'Tab2:row12:col5', 'Tab2:row12:col6', 'Tab2:row25:col3', 'Tab2:row25:col4', 'Tab2:row25:col5', 'Tab2:row25:col6'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 31.7 L/h |  |  | ['Tab2:row9:col3', 'Tab2:row9:col4', 'Tab2:row9:col5', 'Tab2:row9:col6', 'Tab2:row22:col3', 'Tab2:row22:col4', 'Tab2:row22:col5', 'Tab2:row22:col6'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 45.9 L |  |  | ['Tab2:row12:col3', 'Tab2:row12:col4', 'Tab2:row12:col5', 'Tab2:row12:col6', 'Tab2:row25:col3', 'Tab2:row25:col4', 'Tab2:row25:col5', 'Tab2:row25:col6'] |
 
 **Reviewer per-scenario checks:**
 
@@ -187,16 +188,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.941 (16 of 17 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.941 | cross-check contradicted by a second reader: verdict disputed; agreement 0.941 (16 of 17 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_cmax | reference | fail | 9.08e-05 | 0.0004142 | 4.562 | reported 90.8 ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 8.27e-05 | 0.0004142 | 5.009 | reported 82.7 ng/mL→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | pass | 0.83 | 0.9484 | 1.143 | reported 0.83 h→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 1.07 | 0.9484 | 0.8864 | reported 1.07 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.5 | 0.9484 | 0.6323 | reported 1.5 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.3 | 0.9484 | 0.7296 | reported 1.3 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.5 | 0.9484 | 0.6323 | reported 1.5 h→SI vs simulated h |
-| T1_tmax | reference | pass | 1.6 | 1.307 | 0.817 | reported 1.6 hours→SI vs simulated h |
-| T1_tmax | reference | fail | 2.25 | 1.307 | 0.581 | reported 2.25 hours→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | pass | 9.08e-05 | 9.842e-05 | 1.084 | reported 90.8 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | pass | 8.27e-05 | 9.842e-05 | 1.19 | reported 82.7 ng/mL→SI vs simulated kg/m3 |
+| T1_t_half_terminal | reference | pass | 0.83 | 0.9503 | 1.145 | reported 0.83 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.07 | 0.9503 | 0.8881 | reported 1.07 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.5 | 0.9503 | 0.6335 | reported 1.5 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.3 | 0.9503 | 0.731 | reported 1.3 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.5 | 0.9503 | 0.6335 | reported 1.5 h→SI vs simulated h |
+| T1_tmax | reference | pass | 1.6 | 1.587 | 0.992 | reported 1.6 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 2.25 | 1.587 | 0.7054 | reported 2.25 hours→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -218,10 +219,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_methylprednisolone/Methylprednisolone_Coll2026_reference/Methylprednisolone_Coll2026_reference_matlab_simbio.zip" download>Methylprednisolone_Coll2026_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_methylprednisolone/Methylprednisolone_Coll2026_reference/Methylprednisolone_Coll2026_reference_sbml.zip" download>Methylprednisolone_Coll2026_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_methylprednisolone/Methylprednisolone_Coll2026_reference/Methylprednisolone_Coll2026_reference_cellml.zip" download>Methylprednisolone_Coll2026_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_methylprednisolone/Methylprednisolone_Coll2026_reference/Methylprednisolone_Coll2026_reference_nlmixr2.zip" download>Methylprednisolone_Coll2026_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -236,9 +238,9 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 1.2e-05 | kg |
-| input | model | `Cl` | 2.444e-06 | m3/s |
-| input | model | `VdPerKg` | 0.0001371 | m3/kg |
-| input | model | `ka` | 0.0002083 | 1/s |
+| input | model | `Cl` | 8.389e-06 | m3/s |
+| input | model | `VdPerKg` | 0.0006557 | m3/kg |
+| input | model | `ka` | 0.0001917 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -267,7 +269,7 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 12 mg, single dose, first-order absorption (ka 0.75 /h, F 1). Dose in the paper: 12 mg.
+**Administration: oral** — 12 mg, single dose, first-order absorption (ka 0.69 /h, F 1). Dose in the paper: 12 mg.
 
 <dbs-fmusim paramsurl="drugs/drug_methylprednisolone/Methylprednisolone_Coll2026_reference/Methylprednisolone_Coll2026_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_methylprednisolone/Methylprednisolone_Coll2026_reference/Methylprednisolone_Coll2026_reference_sim_controls.json"></dbs-fmusim>
 

@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Pymetrozine inhibits insecticidal activity with a stated LC50 of 50.45 μmol L-1. The specific pharmacodynamic mechanism and rate parameters are not described in the available text.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Lu_2021`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

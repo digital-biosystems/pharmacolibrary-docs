@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Pyronaridine_Chu2025_reference",
+ "molar_masses": {
+  "C_central": 0.51806
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.2083333333333335e-05,
+  "F": 56.5,
+  "MM": 0.51806,
+  "Tlag": 0.0,
+  "VdPerKg": 0.002242857142857143,
+  "VdpPerKg": 0.09128571428571429,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 4.0833333333333334e-05,
+  "k21": 4.0833333333333334e-05,
+  "ka": 4.472222222222222e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 7553.997177798708
+ },
+ "reference_peaks": {
+  "C_central": 0.003554250492929901
+ },
+ "stop_time": 115200.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

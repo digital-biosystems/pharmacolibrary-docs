@@ -4,11 +4,11 @@
 
 # BGA002 — `Bga002_Grosdani2026_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
 > The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="BGA002" model-id="Bga002_Grosdani2026_reference" status="rejected" stale="false" population="paediatric oncology patients" measured-compound="BGA002" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="BGA002" model-id="Bga002_Grosdani2026_reference" status="needs_review" stale="false" population="paediatric oncology patients" measured-compound="BGA002" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Stefano Grosdani, Pietro Laddomada, Oscar Della Pasqua. Translational pharmacology and optimisation of a first-time-in-children protocol for the evaluation of the safety, tolerability, pharmacokinetics and preliminary efficacy of BGA002 in refractory MYCN-altered tumours. PAGE 34 (2026) (2026).
@@ -25,20 +25,21 @@ Stefano Grosdani, Pietro Laddomada, Oscar Della Pasqua. Translational pharmacolo
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="auc_bga002 cl_bga002"></div>
+<div class="pk-prov-rows" hidden data-keys="auc_bga002 equation_variable_bga002 cl_bga002"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | BGA002 AUC levels | AUC | 350 | h·ng/mL |
-| Clearance estimates | CL | 40 | kg |
+| deviation | equation variable | 50 |  |
+| clearance estimates | CL | 4.4 | L/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bga002/Bga002_Grosdani2026_reference/Bga002_Grosdani2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.5). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.5). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,7 +58,8 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | BGA002 AUC levels | `Q88` · AUC | 350 | h·ng/mL | 1.26 | kg*s/m3 | (h·ng)/ml | llm_confirmed (0.6) | Grosdani_2026_PAGE:abstract, Grosdani_2026_PAGE:abstract, Grosdani_2026_PAGE:abstract |
-| Clearance estimates | `Q22` · CL | 40 | kg |  |  | kg | llm_confirmed (0.6) | Grosdani_2026_PAGE:abstract |
+| deviation | `Q900` · equation variable | 50 |  | 50 |  |  | llm (0.6) | Grosdani_2026_PAGE:abstract |
+| clearance estimates | `Q22` · CL | 4.4 | L/h | 1.222e-06 | m3/s | l/h | llm_confirmed (0.6) | Grosdani_2026_PAGE:abstract, Grosdani_2026_PAGE:abstract, Grosdani_2026_PAGE:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -67,14 +69,11 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 ## Departures & gaps
 
 **Interpretation flags:**
-- dropped unlinked row (NIL): 'deviation' — extend the ontology if this is a real PK parameter (source ['Grosdani_2026_PAGE:abstract'])
 - dropped unlinked row (NIL): 'higher systemic exposure' — extend the ontology if this is a real PK parameter (source ['Grosdani_2026_PAGE:abstract'])
 - unit_dimension_mismatch: 'Clearance estimates' → Q22 (unit '[mass]' vs ontology '[length] ** 3 / [time]') — route to review
-- dropped duplicate Q22 ('clearance estimates', value 4.4) — already have one for this compound
+- 'Clearance estimates' left out of the parameters: its unit 'kg' cannot be Q22 (CL) — see dimension_conflicts
 - dropped duplicate Q88 ('AUC values', value 149.9) — already have one for this compound
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=BGA002
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- status held at "Needs review" — not promoted
 - molar mass: none found for 'bga002' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
@@ -114,10 +113,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | fail | [length] ** 3 / [time] | kg ([mass]) | ['Grosdani_2026_PAGE:abstract'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Grosdani_2026_PAGE:abstract', 'Grosdani_2026_PAGE:abstract', 'Grosdani_2026_PAGE:abstract'] |
 | C5_dimension_Q88 | pass | [mass] * [time] / [length] ** 3 |  | ['Grosdani_2026_PAGE:abstract', 'Grosdani_2026_PAGE:abstract', 'Grosdani_2026_PAGE:abstract'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 40 | ['Grosdani_2026_PAGE:abstract'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 4.4 | ['Grosdani_2026_PAGE:abstract', 'Grosdani_2026_PAGE:abstract', 'Grosdani_2026_PAGE:abstract'] |
 | C8_topology | pass |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 4.4 L/h | ['Grosdani_2026_PAGE:abstract', 'Grosdani_2026_PAGE:abstract', 'Grosdani_2026_PAGE:abstract'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -129,9 +129,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

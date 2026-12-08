@@ -33,6 +33,8 @@ Frymoyer A, Van Meurs KP, Drover DR, Klawitter J, Christians U, Chock VY. Theoph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v3_theophylline kp_theophylline theta_q22_category_theophylline t1_2z_theophylline clearance_theophylline volume_theophylline kabs_theophylline tlag_theophylline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V (L per 3.3 kg)3 | V3 | 2.70 | L |
@@ -43,6 +45,8 @@ Frymoyer A, Van Meurs KP, Drover DR, Klawitter J, Christians U, Chock VY. Theoph
 | volume | volume | 2.7 | L |
 | Ka | kabs | 1.5082 | h⁻¹ |
 | Human expert ALAG | tlag | 0.825 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_theophylline/Theophylline_Frymoyer2020_reference/Theophylline_Frymoyer2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -167,5 +171,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btheophylline%5D%20Theophylline_Frymoyer2020_reference&body=Drug%3A%20theophylline%0ARecord%3A%20Theophylline_Frymoyer2020_reference%0APaper%3A%20Frymoyer_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_theophylline/Theophylline_Frymoyer2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btheophylline%5D%20Theophylline_Frymoyer2020_reference&amp;body=Drug%3A%20theophylline%0ARecord%3A%20Theophylline_Frymoyer2020_reference%0APaper%3A%20Frymoyer_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_theophylline%2FTheophylline_Frymoyer2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 07:04 UTC</sub>

@@ -31,6 +31,8 @@ Jayachandran P, Mathad JS, Zhang N, Britto P, Wiesner L, Montepiedra G et al. Ph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_rifapentine v_f_rifapentine fab_rifapentine mtt_rifapentine clfm_desacetyl_rifapentine v_desacetyl_rifapentine kp_rifapentine kd_rifapentine kabs_rifapentine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | [HIV-uninfected, antepartum] | CL | 1.20 | L/h |  |  |
@@ -42,6 +44,8 @@ Jayachandran P, Mathad JS, Zhang N, Britto P, Wiesner L, Montepiedra G et al. Ph
 | K_P-BM | Kp | 1.22 | 1/h | 12 |  |
 | R_P-BM | KD | 0.0236 | - | 6 |  |
 | KA (h−1) | kabs | 0.12 | h−1 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_rifapentine/Rifapentine_Jayachandran2026_reference/Rifapentine_Jayachandran2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -163,5 +167,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brifapentine%5D%20Rifapentine_Jayachandran2026_reference&body=Drug%3A%20rifapentine%0ARecord%3A%20Rifapentine_Jayachandran2026_reference%0APaper%3A%20Jayachandran_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_rifapentine/Rifapentine_Jayachandran2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brifapentine%5D%20Rifapentine_Jayachandran2026_reference&amp;body=Drug%3A%20rifapentine%0ARecord%3A%20Rifapentine_Jayachandran2026_reference%0APaper%3A%20Jayachandran_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_rifapentine%2FRifapentine_Jayachandran2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 13:00 UTC</sub>

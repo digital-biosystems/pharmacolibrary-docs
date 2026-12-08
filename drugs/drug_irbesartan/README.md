@@ -21,7 +21,7 @@ This angiotensin II receptor blocker treats high blood pressure, heart failure, 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| irbesartan | parent | 428.529 | C25H28N6O | DrugBank | [3749](https://pubchem.ncbi.nlm.nih.gov/compound/3749) | Karatza_2020 |
+| irbesartan | parent | 428.529 | C25H28N6O | DrugBank | [3749](https://pubchem.ncbi.nlm.nih.gov/compound/3749) | Karatza_2019_PAGE_2, Karatza_2020 |
 
 ## Start here
 
@@ -31,7 +31,7 @@ This angiotensin II receptor blocker treats high blood pressure, heart failure, 
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Carlucci_2013 · CL ·/kg</text><circle cx="326.2" cy="30.0" r="4" fill="#ef6c00"><title>Carlucci_2013 · CL ·/kg: 24.5 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Karatza_2020 · CL/F</text><circle cx="235.6" cy="46.0" r="4" fill="#78909c"><title>Karatza_2020 · CL/F: 13.5 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Carlucci_2013 · V ·/kg</text><circle cx="408.7" cy="30.0" r="4" fill="#ef6c00"><title>Carlucci_2013 · V ·/kg: 177.8 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Karatza_2020 · V1/F</text><circle cx="214.5" cy="46.0" r="4" fill="#78909c"><title>Karatza_2020 · V1/F: 13.8 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Carlucci_2013 · CL ·/kg</text><circle cx="433.1" cy="30.0" r="4" fill="#ef6c00"><title>Carlucci_2013 · CL ·/kg: 24.5 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Karatza_2019_PAGE_2 · CL/F</text><circle cx="212.2" cy="46.0" r="4" fill="#ef6c00"><title>Karatza_2019_PAGE_2 · CL/F: 1.34 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Karatza_2020 · CL/F</text><circle cx="387.8" cy="62.0" r="4" fill="#78909c"><title>Karatza_2020 · CL/F: 13.5 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="306.7" y1="18" x2="306.7" y2="74" stroke="#ddd"/><text x="306.7" y="88" font-size="10" text-anchor="middle">10</text><line x1="423.3" y1="18" x2="423.3" y2="74" stroke="#ddd"/><text x="423.3" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Carlucci_2013 · V ·/kg</text><circle cx="452.5" cy="30.0" r="4" fill="#ef6c00"><title>Carlucci_2013 · V ·/kg: 177.8 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Karatza_2019_PAGE_2 · V/F</text><circle cx="255.5" cy="46.0" r="4" fill="#ef6c00"><title>Karatza_2019_PAGE_2 · V/F: 3.64 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Karatza_2020 · V1/F</text><circle cx="323.0" cy="62.0" r="4" fill="#78909c"><title>Karatza_2020 · V1/F: 13.8 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -40,12 +40,14 @@ This angiotensin II receptor blocker treats high blood pressure, heart failure, 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Karatza_2020_reference](drugs/drug_irbesartan/Irbesartan_Karatza2020_reference.md) | ▶ model + simulator | 2-compartment, oral | 5 | Karatza E et al., Delay differential equations for the de…, European journal of pharmac… (2020) | [10.1016/j.ejps.2020.105498](https://doi.org/10.1016/j.ejps.2020.105498) |
-| <span class="pk-rf" hidden data-species="dog" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span><br><sub>blocking: param_derived: model built from a descriptive PD paper's PK values, not a model…</sub> | [Carlucci_2013_reference](drugs/drug_irbesartan/Irbesartan_Carlucci2013_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Carlucci L et al., Pharmacokinetics and pharmacodynamics (…, Polish journal of veterinar… (2013) | [10.2478/pjvs-2013-0088](https://doi.org/10.2478/pjvs-2013-0088) |
+| <span class="pk-rf" hidden data-species="dog" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span><br><sub>blocking: cross_check_disputed</sub> | [Carlucci_2013_reference](drugs/drug_irbesartan/Irbesartan_Carlucci2013_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Carlucci L et al., Pharmacokinetics and pharmacodynamics (…, Polish journal of veterinar… (2013) | [10.2478/pjvs-2013-0088](https://doi.org/10.2478/pjvs-2013-0088) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'V2/F' 6.61 l/h ≠…</sub> | [Karatza_2019_PAGE_2_reference](drugs/drug_irbesartan/Irbesartan_Karatza2019_reference.md) | — | 1-compartment (no model) | 5 | Eleni Karatza et al., An In Vitro – In Vivo Simulation Method…, PAGE (2019) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Chan_2016_ACoP_eGFR](drugs/drug_irbesartan/pd_Chan_2016_ACoP_eGFR.md) | glomerular filtration rate (eGFR) ← irbesartan · disease-progression model | — | Phyllis Chan et al., Clinical Trial Design Based on Disease… (2016) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Elmfeldt_2002_DBP](drugs/drug_irbesartan/pd_Elmfeldt_2002_DBP.md) | reduction in trough (24 h post-dose) supine or sitting diastolic blood pressure ← irbesartan · direct Emax (saturable) effect | — | Elmfeldt D et al., The relationships between dose and anti…, Blood pressure (2002) | [10.1080/080370502320779502](https://doi.org/10.1080/080370502320779502) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hedaya_2015_DBP](drugs/drug_irbesartan/pd_Hedaya_2015_DBP.md) | diastolic blood pressure ← irbesartan · direct Emax (saturable) effect | — | Hedaya MA et al., Modeling of the pharmacokinetic/pharmac…, Biopharmaceutics & drug dis… (2015) | [10.1002/bdd.1935](https://doi.org/10.1002/bdd.1935) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hedaya_2015_SBP](drugs/drug_irbesartan/pd_Hedaya_2015_SBP.md) | systolic blood pressure ← irbesartan · direct Emax (saturable) effect | — | Hedaya MA et al., Modeling of the pharmacokinetic/pharmac…, Biopharmaceutics & drug dis… (2015) | [10.1002/bdd.1935](https://doi.org/10.1002/bdd.1935) |
@@ -65,6 +67,20 @@ This angiotensin II receptor blocker treats high blood pressure, heart failure, 
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=irbesartan).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| distribution | blood | `ALB` binder, `ORM1` binder | DrugBank actor |
+| metabolism | liver | `CYP2C8` inhibitor/substrate, `CYP2C9` substrate, `CYP3A4` inhibitor, `UGT1A3` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: AGTR1 (target), JUN (other/unknown), KNG1 (unknown), PTGS1 (substrate).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -77,25 +93,22 @@ This angiotensin II receptor blocker treats high blood pressure, heart failure, 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 07:53 | 6:18 | 2/0/0 | 5/0/0 | 0/0/1 | 94,312/14,394 | ollama / qwen3.8:27b-mtp-q8_0 | 8 | 4/4 | 6/2 | 0 |
+| 2026-12-08 00:53 | 0:08 | 3/0/0 | 6/0/0 | 0/0/1 | 5,231/1,264 | einfracz / qwen3.8-27b | 8 | 4/4 | 6/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 94 matched, 59 returned
-- **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **screened:** 4  ·  **relevant:** 4
+- **records:** 3  ·  extracted 1  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Karatza_2020.pdf` | Karatza E et al., Delay differential equations for the de…, European journal of pharmac… (2020) | popPK | 10 | [10.1016/j.ejps.2020.105498](https://doi.org/10.1016/j.ejps.2020.105498) | [32736091](https://pubmed.ncbi.nlm.nih.gov/32736091) | The abstract explicitly lists quantitative population PK parameters (ka, V1/F, V2/F, CL/F, Q/F) for irbesartan. |
-| `Hedaya_2015.pdf` | Hedaya MA et al., Modeling of the pharmacokinetic/pharmac…, Biopharmaceutics & drug dis… (2015) | popPK | 9 | [10.1002/bdd.1935](https://doi.org/10.1002/bdd.1935) | [25545238](https://pubmed.ncbi.nlm.nih.gov/25545238) | The study reports a two-compartment PK model for irbesartan in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-| `Huang_2005_2.pdf` | Huang XH et al., Pharmacokinetic and pharmacodynamic of…, European journal of drug me… (2005) | popPK | 9 | [10.1007/BF03226417](https://doi.org/10.1007/BF03226417) | [16010871](https://pubmed.ncbi.nlm.nih.gov/16010871) | The study reports a two-compartment PK model for irbesartan in dogs, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence. |
-| `Huang_2006.pdf` | Huang XH et al., PK-PD modeling of irbesartan in healthy…, European journal of drug me… (2006) | popPK | 9 | [10.1007/BF03190465](https://doi.org/10.1007/BF03190465) | [17315536](https://pubmed.ncbi.nlm.nih.gov/17315536) | The study reports a two-compartment PK model for irbesartan in humans, but the specific numeric values for clearance, volume, and half-life are not explicitly listed in the provided text, only PD parameters (Emax, EC50, Keo) are given. |
+| `Karatza_2019_PAGE_2.pdf` | Eleni Karatza et al., An In Vitro – In Vivo Simulation Method…, PAGE (2019) | popPK | 9 |  |  | The text explicitly reports quantitative population PK parameters (ka, CL/F, V1/F, Q/F, V2/F) for irbesartan derived from NLME modeling. |
 | `Huang_2005.pdf` | Huang XH et al., Pharmacokinetic and pharmacodynamic int…, Journal of cardiovascular p… (2005) | pd | 5 | [10.1097/01.fjc.0000191289.35182.7e](https://doi.org/10.1097/01.fjc.0000191289.35182.7e) | [16306814](https://www.ncbi.nlm.nih.gov/pubmed/16306814) | metadata signals extractable PD data (PK/PD) |
 | `García-Sáinz_1997.pdf` | García-Sáinz JA et al., Characterization of the AT1 angiotensin…, The Journal of endocrinology (1997) | pd | 4 | [10.1677/joe.0.1540133](https://doi.org/10.1677/joe.0.1540133) | [9246947](https://www.ncbi.nlm.nih.gov/pubmed/9246947) | metadata signals extractable PD data (EC50) |
 | `Choi_2012.pdf` | Choi CI et al., CYP2C9 3 and 13 alleles significantly a…, European journal of clinica… (2012) | pgx | 8 | [10.1007/s00228-011-1098-0](https://doi.org/10.1007/s00228-011-1098-0) | [21842338](https://www.ncbi.nlm.nih.gov/pubmed/21842338) | metadata signals extractable PGX data (CYP2C9, PK/PD-context) |
@@ -108,7 +121,7 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Kurland_2002.pdf` | Kurland L et al., Polymorphisms in the angiotensinogen an…, Journal of hypertension (2002) | pgx | 5 | [10.1097/00004872-200204000-00023](https://doi.org/10.1097/00004872-200204000-00023) | [11910301](https://www.ncbi.nlm.nih.gov/pubmed/11910301) | metadata signals extractable PGX data (CYP11B2) |
 | `Wen_2003.pdf` | Wen SY et al., Rapid detection of the known SNPs of CY…, World journal of gastroente… (2003) | pgx | 5 | [10.3748/wjg.v9.i6.1342](https://doi.org/10.3748/wjg.v9.i6.1342) | [12800253](https://www.ncbi.nlm.nih.gov/pubmed/12800253) | metadata signals extractable PGX data (CYP2C9) |
 
-<sub>queue written 2026-10-07 07:47 UTC</sub>
+<sub>queue written 2026-12-07 14:35 UTC</sub>
 
 ## Screened and excluded
 
@@ -155,4 +168,4 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Birbesartan%5D&amp;body=Drug%3A%20irbesartan%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_irbesartan%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 07:47 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 14:35 UTC</sub>

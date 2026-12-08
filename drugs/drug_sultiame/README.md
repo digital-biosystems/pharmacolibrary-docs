@@ -20,11 +20,11 @@ Sultiame is a sulfonamide antiepileptic drug used to treat epilepsy. It is given
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| sultiame | parent | 290.359 | C10H14N2O4S2 | DrugBank | [5356](https://pubchem.ncbi.nlm.nih.gov/compound/5356) | Dao_2020 |
+| sultiame | parent | 290.359 | C10H14N2O4S2 | DrugBank | [5356](https://pubchem.ncbi.nlm.nih.gov/compound/5356) | Dao_2019_PAGE, Dao_2020 |
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Dao_2020 · V</text><circle cx="280.0" cy="30.0" r="4" fill="#ef6c00"><title>Dao_2020 · V: 3.27 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Dao_2020 · V1</text><circle cx="507.0" cy="46.0" r="4" fill="#ef6c00"><title>Dao_2020 · V1: 64.8 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Dao_2020 · CL</text><circle cx="364.6" cy="30.0" r="4" fill="#ef6c00"><title>Dao_2020 · CL: 9.95 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Dao_2019_PAGE · CL</text><circle cx="372.2" cy="46.0" r="4" fill="#ef6c00"><title>Dao_2019_PAGE · CL: 11 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Dao_2020 · V</text><circle cx="280.0" cy="30.0" r="4" fill="#ef6c00"><title>Dao_2020 · V: 3.27 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Dao_2019_PAGE · V</text><circle cx="496.3" cy="46.0" r="4" fill="#ef6c00"><title>Dao_2019_PAGE · V: 56.3 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Dao_2020 · V1</text><circle cx="507.0" cy="62.0" r="4" fill="#ef6c00"><title>Dao_2020 · V1: 64.8 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -32,6 +32,7 @@ Sultiame is a sulfonamide antiepileptic drug used to treat epilepsy. It is given
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'kon' 0.949 mg/h…</sub> | [Dao_2019_PAGE_reference](drugs/drug_sultiame/Sultiame_Dao2019_reference.md) | — | 1-compartment (no model) | 4 | Kim Dao et al., Pharmacokinetic Profile of Sultiame in…, PAGE (2019) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q329 — no SI value to build from</sub> | [Dao_2020_reference](drugs/drug_sultiame/Sultiame_Dao2020_reference.md) | — | 2-compartment (no model) | 7 | Dao K et al., Sultiame pharmacokinetic profile in pla…, Pharmacology research & per… (2020) | [10.1002/prp2.558](https://doi.org/10.1002/prp2.558) |
 
 <details class="legend">
@@ -46,14 +47,24 @@ Sultiame is a sulfonamide antiepileptic drug used to treat epilepsy. It is given
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 07:52 | 2:42 | 1/0/0 | 0/0/0 | 0/0/0 | 104,191/3,541 | einfracz / qwen3.8-27b | 3 | 0/2 | 3/0 | 0 |
+| 2026-12-07 15:19 | 0:46 | 2/0/0 | 0/0/0 | 0/0/0 | 24,498/6,586 | einfracz / qwen3.8-27b | 3 | 0/2 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 26 matched, 23 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Dao_2019_PAGE.pdf` | Kim Dao et al., Pharmacokinetic Profile of Sultiame in…, PAGE (2019) | popPK | 10 |  |  | The paper reports detailed quantitative population pharmacokinetic parameters (CL, V, ka, etc.) for sultiame in healthy human volunteers. |
+
+<sub>queue written 2026-12-07 15:18 UTC</sub>
 
 ## Screened and excluded
 
@@ -70,4 +81,4 @@ Sultiame is a sulfonamide antiepileptic drug used to treat epilepsy. It is given
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsultiame%5D&amp;body=Drug%3A%20sultiame%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sultiame%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 07:50 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 15:18 UTC</sub>

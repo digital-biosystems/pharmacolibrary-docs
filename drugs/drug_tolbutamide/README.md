@@ -48,7 +48,7 @@ Tolbutamide is a first-generation sulfonylurea anti-diabetic medication used for
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 01:00 | 0:00 | 1/0/0 | 3/0/0 | 0/0/0 | 1,746/79 | einfracz / qwen3.8-27b | 16 | 14/2 | 4/0 | 0 |
+| 2026-12-07 07:30 | 0:00 | 1/0/0 | 3/0/0 | 0/0/0 | 1,799/70 | einfracz / qwen3.8-27b | 16 | 14/2 | 4/0 | 0 |
 
 ## Coverage
 
@@ -83,6 +83,7 @@ Tolbutamide is a first-generation sulfonylurea anti-diabetic medication used for
 | popPK | Shi_2021 | irrelevant | 2 | 8 | Tolbutamide is used as a probe substrate to assess CYP2C11 activity in rats, not as the subject drug for PK characterization. |
 | popPK | So_2020 | irrelevant | 0 | 0 | The study is an in-vitro electrophysiology investigation of pterostilbene's effects on ion channels, where tolbutamide is used only as a pharmacological tool to block KATP channels, not as the subject of pharmacokinetic analysis. |
 | PD | So_2020 | not_relevant | 0 | 0 | The paper reports PD parameters (IC50, EC50) for pterostilbene, not tolbutamide; tolbutamide is only used as a negative control. |
+| popPK | VandeKreeke_2024_PAGE | irrelevant | 1 | 0 | Tolbutamide is used as a CYP2C9 probe drug in a PBPK simulation study, and no original quantitative PK parameters for tolbutamide are reported in the text. |
 | popPK | Verspohl_1982 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of insulin secretion using tolbutamide as a stimulant, not a pharmacokinetic study of tolbutamide disposition. |
 | PD | Verspohl_1982 | not_relevant | 0 | 0 | The paper reports PD parameters (EC50) for the inhibitory effect of exogenous insulin on insulin secretion, not for tolbutamide itself; tolbutamide is only used as a stimulator to test the mechanism of insulin's inhibition. |
 | popPK | Walzer_2012 | irrelevant | 1 | 0 | Tolbutamide is used only as a CYP2C9 probe substrate to assess drug-drug interactions with clobazam, not as the subject drug for PK parameter estimation. |

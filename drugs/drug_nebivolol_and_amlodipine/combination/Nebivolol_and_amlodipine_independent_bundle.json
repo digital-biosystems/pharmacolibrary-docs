@@ -1,0 +1,98 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Nebivolol_and_amlodipine_independent",
+ "combination": "drug_nebivolol_and_amlodipine",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 2.5,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_nebivolol",
+   "drugbank_id": "DB04861",
+   "metaurl": "assets/fmu/PK_2C_enteral.vr.json",
+   "model_id": "Nebivolol_Marques2022_reference",
+   "molar_mass_kg_per_mol": 0.405435,
+   "name": "nebivolol",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_nebivolol/Nebivolol_Marques2022_reference",
+   "paramsurl": "drugs/drug_nebivolol_and_amlodipine/combination/Nebivolol_Marques2022_reference_params.json",
+   "population": "young and healthy individuals",
+   "record_key": "Marques_2022::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, young and healthy individuals, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 259200.0,
+   "template": "PK_2C_enteral",
+   "template_fmu": "PK_2C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_2C_enteral.js"
+  }
+ ],
+ "generic_name": "nebivolol and amlodipine",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "CYP3A4",
+    "drug_a": "amlodipine",
+    "drug_b": "nebivolol",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor",
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "CYP2C19",
+    "drug_a": "amlodipine",
+    "drug_b": "nebivolol",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "CYP2D6",
+    "drug_a": "amlodipine",
+    "drug_b": "nebivolol",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 259200.0,
+ "warnings": [
+  "population differs: virtual healthy adults vs young and healthy individuals",
+  "doses not from the product label: nebivolol paper, amlodipine paper",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): CYP2C19, CYP2D6, CYP3A4",
+  "needs review: nebivolol"
+ ],
+ "weight_kg": 70.0
+}

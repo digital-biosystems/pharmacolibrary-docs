@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> Simvastatin acid inhibits the production of low-density lipoprotein-cholesterol (LDL-C) via an indirect response model type II with a proportional effect relationship. Specific potency and rate values (e.g., IC50, kin, kout) are not provided in the available text.
+> No explicit mechanism or parameter values (e.g., Imax, IC50, kout, ke0) are provided in the excerpts; the record indicates a proportional indirect response inhibition model driven by cited simvastatin acid PK, but the paper does not state the specific kinetic or potency parameters.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Kim_2011`
 - **model family:** `indirect_response_ii`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsimvastatin%5D%20pd_Kim_2011_LDL_C&body=Drug%3A%20simvastatin%0ARecord%3A%20pd_Kim_2011_LDL_C%0APaper%3A%20Kim_2011%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_simvastatin/pd_Kim_2011_LDL_C%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsimvastatin%5D%20pd_Kim_2011_LDL_C&amp;body=Drug%3A%20simvastatin%0ARecord%3A%20pd_Kim_2011_LDL_C%0APaper%3A%20Kim_2011%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_simvastatin%2Fpd_Kim_2011_LDL_C%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Simvastatin](drugs/toxin_simvastatin/)</sub>

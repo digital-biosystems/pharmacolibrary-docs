@@ -41,6 +41,18 @@ Eplerenone is a selective aldosterone receptor antagonist prescribed mainly for 
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Orena_2013_urinary_Na_K](drugs/drug_eplerenone/pd_Orena_2013_urinary_Na_K.md) | urinary Na+/K+ ratio ← eplerenone · indirect response — drug stimulates the production of urinary Na+/K+ ratio | — | Orena S et al., PF-03882845, a non-steroidal mineraloco…, Frontiers in pharmacology (2013) | [10.3389/fphar.2013.00115](https://doi.org/10.3389/fphar.2013.00115) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Jaisser_2021_UACR](drugs/drug_eplerenone/pd_Jaisser_2021_UACR.md) | UACR ← eplerenone · indirect response — drug inhibits the production of UACR | — | Jaisser F et al., The Non-Steroidal Mineralocorticoid Rec…, Frontiers in pharmacology (2021) | [10.3389/fphar.2021.604928](https://doi.org/10.3389/fphar.2021.604928) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=eplerenone).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | kidney | `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `CYP3A4` substrate, `CYP3A5` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: CYP11B2 (inhibitor), NR3C2 (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -53,7 +65,7 @@ Eplerenone is a selective aldosterone receptor antagonist prescribed mainly for 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 18:27 | 10:27 | 1/1/0 | 6/1/0 | 0/0/0 | 201,365/27,561 | ollama / qwen3.8:27b-mtp-q8_0 | 6 | 2/4 | 6/0 | 0 |
+| 2026-12-08 02:57 | 0:02 | 1/1/0 | 6/1/0 | 0/0/0 | 3,883/112 | einfracz / qwen3.8-27b | 6 | 2/4 | 6/0 | 0 |
 
 ## Coverage
 
@@ -61,17 +73,6 @@ Eplerenone is a selective aldosterone receptor antagonist prescribed mainly for 
 - **screened:** 2  ·  **relevant:** 2
 - **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Mori_2010.pdf` | Mori Y et al., A population approach to eplerenone pha…, Drug metabolism and pharmac… (2010) | popPK | 10 | [10.2133/dmpk.dmpk-09-rg-024](https://doi.org/10.2133/dmpk.dmpk-09-rg-024) | [20962434](https://pubmed.ncbi.nlm.nih.gov/20962434) | The paper describes a population PK model for eplerenone, but the specific numeric parameter values are not present in the provided evidence text. |
-| `Oishi_2017.pdf` | Oishi M et al., Population Pharmacokinetics of Eplereno…, Journal of clinical pharmac… (2017) | popPK | 10 | [10.1002/jcph.861](https://doi.org/10.1002/jcph.861) | [28032902](https://pubmed.ncbi.nlm.nih.gov/28032902) | The paper reports a population PK model for eplerenone with specific numeric values for apparent oral clearance (CL/F) and covariate effects. |
-
-<sub>queue written 2026-10-06 18:18 UTC</sub>
 
 ## Screened and excluded
 
@@ -84,8 +85,10 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Harvey_2017 | irrelevant | 0 | 0 | The study investigates vascular mechanisms and signaling pathways in rats, using eplerenone as a pharmacological tool, but does not report any pharmacokinetic parameters. |
 | popPK | Kobayashi_2023 | irrelevant | 0 | 0 | The paper is a clinical efficacy trial (EARLIER) reporting clinical outcomes and hemodynamic changes, not a pharmacokinetic study with disposition parameters. |
 | popPK | Mori_2010 | relevant | 10 | 0 | The paper describes a population PK model for eplerenone, but the specific numeric parameter values are not present in the provided evidence text. |
+| popPK | Nakada_2017_ACoP | irrelevant | 2 | 0 | This is a qualitative systems pharmacology (QSP) modeling abstract that mentions incorporating a PK model for eplerenone but does not report any original quantitative PK parameter values (CL, V, ka) in the provided text. |
 | popPK | Orena_2013 | relevant | 8 | 2 | The study performs population PK modeling for eplerenone in rats, but the specific numeric parameter values (CL, V, Q, KA) are not listed in the provided text, likely residing in figures or supplementary tables. |
 | popPK | Ren_2014 | irrelevant | 0 | 0 | The study is a mechanistic renal physiology experiment using eplerenone as a pharmacological antagonist to block aldosterone effects, not a pharmacokinetic study of eplerenone. |
+| popPK | Sadiq_2016_PAGE | irrelevant | 2 | 0 | The study focuses on pharmacodynamic modeling of sodium excretion and tolerance in rats, and while eplerenone PK was measured, no specific quantitative PK parameters (CL, V, t1/2) are reported in the text. |
 
 
 </details>

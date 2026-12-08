@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01B&quot;,&quot;href&quot;:&quot;atc/L01B.md&quot;},{&quot;label&quot;:&quot;fluorouracil&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/&quot;},{&quot;label&quot;:&quot;Gieschke_2003 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fluorouracil_Deyme2019_beaty_31&quot;,&quot;label&quot;:&quot;Deyme_2019_beaty_31&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Deyme2019_beaty_31.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Deyme2019_berg_37&quot;,&quot;label&quot;:&quot;Deyme_2019_berg_37&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Deyme2019_berg_37.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Deyme2019_bressolle_33&quot;,&quot;label&quot;:&quot;Deyme_2019_bressolle_33&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Deyme2019_bressolle_33.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Deyme2019_khoo_24&quot;,&quot;label&quot;:&quot;Deyme_2019_khoo_24&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Deyme2019_khoo_24.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Deyme2019_klein_38&quot;,&quot;label&quot;:&quot;Deyme_2019_klein_38&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Deyme2019_klein_38.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Deyme2019_porta_oltra_34&quot;,&quot;label&quot;:&quot;Deyme_2019_porta_oltra_34&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Deyme2019_porta_oltra_34.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Deyme2019_poujol_27&quot;,&quot;label&quot;:&quot;Deyme_2019_poujol_27&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Deyme2019_poujol_27.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Deyme2019_thompson_28&quot;,&quot;label&quot;:&quot;Deyme_2019_thompson_28&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Deyme2019_thompson_28.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Jarugula1997_100_mg_kg&quot;,&quot;label&quot;:&quot;Jarugula_1997_100_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Jarugula1997_100_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Jarugula1997_10_mg_kg&quot;,&quot;label&quot;:&quot;Jarugula_1997_10_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Jarugula1997_10_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Jarugula1997_50_mg_kg&quot;,&quot;label&quot;:&quot;Jarugula_1997_50_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Jarugula1997_50_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Joel2004_reference&quot;,&quot;label&quot;:&quot;Joel_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Joel2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Kobuchi2013_day_3_07_00_h&quot;,&quot;label&quot;:&quot;Kobuchi_2013_day_3_07_00_h&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Kobuchi2013_day_3_07_00_h.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Tan2026_woloch_20127&quot;,&quot;label&quot;:&quot;Tan_2026_woloch_20127&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Tan2026_woloch_20127.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Pierik_2024_V&quot;,&quot;label&quot;:&quot;Pierik_2024 \u00b7 V&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/pd_Pierik_2024_V.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Sakai_2021_tumor_volume&quot;,&quot;label&quot;:&quot;Sakai_2021 \u00b7 tumor volume&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/pd_Sakai_2021_tumor_volume.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Daryani_2016_tumor_growth&quot;,&quot;label&quot;:&quot;Daryani_2016 \u00b7 tumor growth&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/pd_Daryani_2016_tumor_growth.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ma_2022_TGI&quot;,&quot;label&quot;:&quot;Ma_2022 \u00b7 TGI&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/pd_Ma_2022_TGI.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Arshad_2020_WBC&quot;,&quot;label&quot;:&quot;Arshad_2020 \u00b7 WBC&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/pd_Arshad_2020_WBC.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Trump_1991_stomatitis&quot;,&quot;label&quot;:&quot;Trump_1991 \u00b7 % stomatitis&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/pd_Trump_1991_stomatitis.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Trump_1991_stomatitis_2&quot;,&quot;label&quot;:&quot;Trump_1991 \u00b7 % stomatitis&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/pd_Trump_1991_stomatitis_2.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fluorouracil_Deyme2019_beaty_31&quot;,&quot;label&quot;:&quot;Deyme_2019_beaty_31&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Deyme2019_beaty_31.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Deyme2019_berg_37&quot;,&quot;label&quot;:&quot;Deyme_2019_berg_37&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Deyme2019_berg_37.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Deyme2019_bressolle_33&quot;,&quot;label&quot;:&quot;Deyme_2019_bressolle_33&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Deyme2019_bressolle_33.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Deyme2019_khoo_24&quot;,&quot;label&quot;:&quot;Deyme_2019_khoo_24&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Deyme2019_khoo_24.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Deyme2019_klein_38&quot;,&quot;label&quot;:&quot;Deyme_2019_klein_38&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Deyme2019_klein_38.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Deyme2019_porta_oltra_34&quot;,&quot;label&quot;:&quot;Deyme_2019_porta_oltra_34&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Deyme2019_porta_oltra_34.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Deyme2019_poujol_27&quot;,&quot;label&quot;:&quot;Deyme_2019_poujol_27&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Deyme2019_poujol_27.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Deyme2019_thompson_28&quot;,&quot;label&quot;:&quot;Deyme_2019_thompson_28&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Deyme2019_thompson_28.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Jarugula1997_100_mg_kg&quot;,&quot;label&quot;:&quot;Jarugula_1997_100_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Jarugula1997_100_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Jarugula1997_10_mg_kg&quot;,&quot;label&quot;:&quot;Jarugula_1997_10_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Jarugula1997_10_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Jarugula1997_50_mg_kg&quot;,&quot;label&quot;:&quot;Jarugula_1997_50_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Jarugula1997_50_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Joel2004_reference&quot;,&quot;label&quot;:&quot;Joel_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Joel2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Kobuchi2013_day_3_07_00_h&quot;,&quot;label&quot;:&quot;Kobuchi_2013_day_3_07_00_h&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Kobuchi2013_day_3_07_00_h.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluorouracil_Tan2026_woloch_20127&quot;,&quot;label&quot;:&quot;Tan_2026_woloch_20127&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/Fluorouracil_Tan2026_woloch_20127.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Pierik_2024_V&quot;,&quot;label&quot;:&quot;Pierik_2024 \u00b7 V&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/pd_Pierik_2024_V.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Sakai_2021_tumor_volume&quot;,&quot;label&quot;:&quot;Sakai_2021 \u00b7 tumor volume&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/pd_Sakai_2021_tumor_volume.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Arshad_2019_PAGE_ALC&quot;,&quot;label&quot;:&quot;Arshad_2019_PAGE \u00b7 ALC&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/pd_Arshad_2019_PAGE_ALC.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Arshad_2020_WBC&quot;,&quot;label&quot;:&quot;Arshad_2020 \u00b7 WBC&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/pd_Arshad_2020_WBC.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Daryani_2016_tumor_growth&quot;,&quot;label&quot;:&quot;Daryani_2016 \u00b7 tumor growth&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/pd_Daryani_2016_tumor_growth.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ma_2022_TGI&quot;,&quot;label&quot;:&quot;Ma_2022 \u00b7 TGI&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/pd_Ma_2022_TGI.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Trump_1991_stomatitis&quot;,&quot;label&quot;:&quot;Trump_1991 \u00b7 % stomatitis&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/pd_Trump_1991_stomatitis.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Trump_1991_stomatitis_2&quot;,&quot;label&quot;:&quot;Trump_1991 \u00b7 % stomatitis&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_fluorouracil/pd_Trump_1991_stomatitis_2.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q49 unit l h -1 ([length] ** 3 / [time]) vs 1 / [time]; c8 unreachable/orphan compartment or unlinked metabolite.
+> C8 unreachable/orphan compartment or unlinked metabolite; parameter(s) whose unit cannot belong to their code left out: 'KA (l h -1 )' 1.09 l h -1 ≠ Q49.
 
 <div class="pk-model-meta" hidden drug="fluorouracil" model-id="Fluorouracil_Gieschke2003_reference" status="rejected" stale="false" population="adults with advanced or metastatic colorectal cancer" measured-compound="5-fluorouracil" parameterization="apparent" topology="general_linear"></div>
 
@@ -26,25 +26,25 @@ Gieschke R, Burger HU, Reigner B, Blesch KS, Steimer JL. Population pharmacokine
 ## Model
 
 **Structure:** general linear; no model was built for this record.  
-**Parameterization:** CLm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameterization:** CLm/F, Vm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
 **Parameters:** 8 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_5_deoxy_5_fluorouridine tlag_5_deoxy_5_fluorouridine v_5_deoxy_5_fluorouridine cl_5_deoxy_5_fluorouridine v_5_fluorouracil clm_f_5_fluorouracil v_alpha_fluorobeta_alanine cl_alpha_fluorobeta_alanine"></div>
+<div class="pk-prov-rows" hidden data-keys="tlag_5_fluorouracil v_5_deoxy_5_fluorouridine cl_5_deoxy_5_fluorouridine vm_f_5_fluorouracil clm_f_5_fluorouracil v_alpha_fluorobeta_alanine cl_alpha_fluorobeta_alanine kabs_5_fluorouracil"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| KA (l h -1 ) | kabs | 70 | l h -1 |
 | TLAG (h) | tlag | 5.52E-4 | h |
-| V1 (l) | V | 30 | l |
-| CL1 (l h -1 ) | CL | 24 | l h -1 |
-| V2 (l) | V | 17.8 | l |
-| CL2 (l h -1 ) | CLm/F | 33 | l h -1 |
-| V3 (l) | V | 26 | l |
-| CL3 (l h -1 ) | CL | 32 | l h -1 |
+| V1 (l) | V | 90.6 | l |
+| CL1 (l h -1 ) | CL | 75.8 | l h -1 |
+| V2 (l) | Vm/F | 17.8 | l |
+| CL2 (l h -1 ) | CLm/F | 1190 | l h -1 |
+| V3 (l) | V | 73.6 | l |
+| CL3 (l h -1 ) | CL | 27.5 | l h -1 |
+| absorption rate | kabs | 0.13 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluorouracil/Fluorouracil_Gieschke2003_reference/Fluorouracil_Gieschke2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -60,9 +60,9 @@ Gieschke R, Burger HU, Reigner B, Blesch KS, Steimer JL. Population pharmacokine
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q49 unit l h -1 ([length] ** 3 / [time]) vs 1 / [time]; c8 unreachable/orphan compartment or unlinked metabolite.**
+**C8 unreachable/orphan compartment or unlinked metabolite; parameter(s) whose unit cannot belong to their code left out: 'KA (l h -1 )' 1.09 l h -1 ≠ Q49.**
 
-A reported unit could not be converted (kabs), so that value has no SI equivalent. Extracted — 5'-deoxy-5-fluorouridine: kabs 70 l h -1, tlag 0.000552 h, V 30 l, CL 24 l h -1; fluorouracil: V 17.8 l, CLm/F 33 l h -1; alpha-fluorobeta-alanine: V 26 l, CL 32 l h -1.
+Extracted — fluorouracil: tlag 0.000552 h, Vm/F 17.8 l, CLm/F 1.19e+03 l h -1, kabs 0.13 1/h; 5'-deoxy-5-fluorouridine: V 90.6 l, CL 75.8 l h -1; alpha-fluorobeta-alanine: V 73.6 l, CL 27.5 l h -1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has 5-fluorouracil, the second reading capecitabine; it also differs on 19 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -72,14 +72,14 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| KA (l h -1 ) | `Q49` · kabs | 70 | l h -1 |  |  | l/h | exact (1) | tab_3:row2:col1, tab_3:row2:col3 |
 | TLAG (h) | `Q83` · tlag | 5.52E-4 | h | 1.987 | s | h | exact (1) | tab_3:row3:col1 |
-| V1 (l) | `Q61` · V | 30 | l | 0.03 | m3 | l | exact (1) | tab_3:row4:col1, tab_3:row4:col3 |
-| CL1 (l h -1 ) | `Q22` · CL | 24 | l h -1 | 6.667e-06 | m3/s | l/h | exact (1) | tab_3:row5:col1, tab_3:row5:col3 |
-| V2 (l) | `Q61` · V | 17.8 | l | 0.0178 | m3 | l | exact (1) | tab_3:row6:col1 |
-| CL2 (l h -1 ) | `Q351` · CLm/F | 33 | l h -1 | 9.167e-06 | m3/s | l/h | exact (1) | tab_3:row7:col1, tab_3:row7:col3 |
-| V3 (l) | `Q61` · V | 26 | l | 0.026 | m3 | l | exact (1) | tab_3:row8:col1, tab_3:row8:col3 |
-| CL3 (l h -1 ) | `Q22` · CL | 32 | l h -1 | 8.889e-06 | m3/s | l/h | exact (1) | tab_3:row9:col1, tab_3:row9:col3 |
+| V1 (l) | `Q61` · V | 90.6 | l | 0.0906 | m3 | l | exact (1) | tab_3:row4:col1, tab_3:row4:col3 |
+| CL1 (l h -1 ) | `Q22` · CL | 75.8 | l h -1 | 2.106e-05 | m3/s | l/h | exact (1) | tab_3:row5:col1, tab_3:row5:col3 |
+| V2 (l) | `Q367` · Vm/F | 17.8 | l | 0.0178 | m3 | l | exact (1) | tab_3:row6:col1 |
+| CL2 (l h -1 ) | `Q351` · CLm/F | 1190 | l h -1 | 0.0003306 | m3/s | l/h | exact (1) | tab_3:row7:col1, tab_3:row7:col3 |
+| V3 (l) | `Q61` · V | 73.6 | l | 0.0736 | m3 | l | exact (1) | tab_3:row8:col1, tab_3:row8:col3 |
+| CL3 (l h -1 ) | `Q22` · CL | 27.5 | l h -1 | 7.639e-06 | m3/s | l/h | exact (1) | tab_3:row9:col1, tab_3:row9:col3 |
+| absorption rate | `Q49` · kabs | 0.13 | 1/h | 3.611e-05 | 1/s | 1/h | review_gapfill (0.7) | Valderrama_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -98,20 +98,19 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 - table section iov: 'Res. Error 5-FU' routed out of structural estimates ('IOV TLAG 52 915 193 000')
 - table section iov: 'Res. Error FBAL*' routed out of structural estimates ('IOV TLAG 52 915 193 000')
 - unit_dimension_mismatch: 'KA (l h -1 )' → Q49 (unit '[length] ** 3 / [time]' vs ontology '1 / [time]') — route to review
+- 'KA (l h -1 )' left out of the parameters: its unit 'l h -1' cannot be Q49 (kabs) — see dimension_conflicts
+- metabolite 5-fluorouracil: Q63→Q367 — only the metabolite is measured and fm is not identifiable, so its CL/V are apparent (fm-divided)
 - metabolite 5-fluorouracil: Q22→Q351 — only the metabolite is measured and fm is not identifiable, so its CL/V are apparent (fm-divided)
 - metabolite volume: 'V1 (l)' Q63→Q61 for 5'-deoxy-5-fluorouridine — it is 1-compartment, so its central volume is its only volume
-- metabolite volume: 'V2 (l)' Q63→Q61 for 5-fluorouracil — it is 1-compartment, so its central volume is its only volume
 - metabolite volume: 'V3 (l)' Q63→Q61 for alpha-fluorobeta-alanine — it is 1-compartment, so its central volume is its only volume
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=5-fluorouracil
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - topology: transfer parameter unlinked (Q100) — add Kfm/formation-rate/rate-constant to the ontology; routing to review
 - template fit: none — only the metabolite is modelled — no parent compartment
 - status held at "Needs review" — not promoted
-- row roles (LLM): model_class=compartmental; 16/16 row label(s) assigned, 14 linked by role; re-tagged parent→5'-deoxy-5-fluorouridine ×9, parent→5-fluorouracil ×6, parent→alpha-fluorobeta-alanine ×12
-- molar mass: none of 1 PubChem candidate(s) is "5'-deoxy-5-fluorouridine" (LLM) — left in mass units
-- molar mass: none found for "5'-deoxy-5-fluorouridine" — its concentrations stay mass-only
+- row roles (LLM): model_class=compartmental; 16/16 row label(s) assigned, 14 linked by role; re-tagged parent→5'-deoxy-5-fluorouridine ×5, parent→5-fluorouracil ×6, parent→alpha-fluorobeta-alanine ×12
 - skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
+- gap-filled Q49 (kabs) from Valderrama_2025's review values (primary lacked it)
 
 **Extraction notes:**
 - table tab_3: unbound_uncertainty
@@ -164,24 +163,23 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 8 |  |
+| C0_has_structural_params | pass |  | 7 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['tab_3:row5:col1', 'tab_3:row5:col3'] |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['tab_3:row9:col1', 'tab_3:row9:col3'] |
 | C5_dimension_Q351 | pass | [length] ** 3 / [time] |  | ['tab_3:row7:col1', 'tab_3:row7:col3'] |
-| C5_dimension_Q49 | fail | 1 / [time] | l h -1 ([length] ** 3 / [time]) | ['tab_3:row2:col1', 'tab_3:row2:col3'] |
+| C5_dimension_Q367 | pass | [length] ** 3 |  | ['tab_3:row6:col1'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Valderrama_2025:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['tab_3:row4:col1', 'tab_3:row4:col3'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['tab_3:row6:col1'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['tab_3:row8:col1', 'tab_3:row8:col3'] |
 | C5_dimension_Q83 | pass | [time] |  | ['tab_3:row3:col1'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | fail | ontology-linked transfer parameter on every edge | ['none', 'none', 'none'] |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 24 L/h | ['tab_3:row5:col1', 'tab_3:row5:col3'] |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 32 L/h | ['tab_3:row9:col1', 'tab_3:row9:col3'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 30 L | ['tab_3:row4:col1', 'tab_3:row4:col3'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 17.8 L | ['tab_3:row6:col1'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 26 L | ['tab_3:row8:col1', 'tab_3:row8:col3'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 75.8 L/h | ['tab_3:row5:col1', 'tab_3:row5:col3'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 27.5 L/h | ['tab_3:row9:col1', 'tab_3:row9:col3'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 90.6 L | ['tab_3:row4:col1', 'tab_3:row4:col3'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 73.6 L | ['tab_3:row8:col1', 'tab_3:row8:col3'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>

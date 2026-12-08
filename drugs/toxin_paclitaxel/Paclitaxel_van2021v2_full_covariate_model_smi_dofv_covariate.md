@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Paclitaxel&quot;,&quot;href&quot;:&quot;drugs/toxin_paclitaxel/&quot;},{&quot;label&quot;:&quot;van_2021_2 \u00b7 full_covariate_model_smi_dofv_covariate_model_smi_estimate&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Paclitaxel_Fujita1994_reference&quot;,&quot;label&quot;:&quot;Fujita_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paclitaxel/Paclitaxel_Fujita1994_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Paclitaxel_Fujita1994_reference&quot;,&quot;label&quot;:&quot;Fujita_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paclitaxel/Paclitaxel_Fujita1994_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q66 unit μmol/h ([substance] / [time]) vs [mass] / [time]; Q1 unit μmol/L ([substance] / [length] ** 3) vs [mass] / [length] ** 3; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="Paclitaxel" model-id="Paclitaxel_van2021v2_full_covariate_model_smi_dofv_covariate" status="rejected" stale="false" population="esophageal cancer patients" measured-compound="Paclitaxel" parameterization="mechanistic" topology="2C"></div>
 
@@ -59,9 +59,13 @@ van Doorn L, Crombag MBS, Rier HN, van Vugt JLA, van Kesteren C, Bins S et al. T
 
 ### Reviewer guidance
 
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q66 unit μmol/h ([substance] / [time]) vs [mass] / [time]; Q1 unit μmol/L ([substance] / [length] ** 3) vs [mass] / [length] ** 3; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
+
+A reported unit could not be converted (Vmax and Km), so that value has no SI equivalent. Extracted — paclitaxel: Vmax 32.4 μmol/h, V1 24.7 L, V2 267 L, Km 0.51 μmol/L, Q 19.8 L/h, CL 0.909 mL/h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of age_on_vmel: this record has -0.30, the second reading none; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

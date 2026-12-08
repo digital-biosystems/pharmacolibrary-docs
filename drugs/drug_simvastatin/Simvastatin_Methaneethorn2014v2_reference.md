@@ -59,7 +59,7 @@ Methaneethorn J, Chamnansua M, Kaewdang N, Lohitnavy M. A pharmacokinetic drug-d
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.656). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.387). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -73,7 +73,7 @@ Methaneethorn J, Chamnansua M, Kaewdang N, Lohitnavy M. A pharmacokinetic drug-d
 
 A reported unit could not be converted (Vmax, Km, kic and ki0), so that value has no SI equivalent. Extracted — simvastatin: Fab 0.17, kabs 0.6 h⁻¹, V 150 L, Vmax 4 μM/h, Km 0.726 μM, kel 0.02 h⁻¹; simvastatin hydroxy acid: V 22.5 L, kel 0.4 h⁻¹; verapamil: kic 0.5 μM, kabs 2.6 h⁻¹, V 37.6 L, V2 7.7 L, Q 19.4 h⁻¹, Vmax 0.00125 μM/h, Km 0.726 μM, kel 1.16 h⁻¹; norverapamil: ki0 5.9 μM, V 173 L, kel 0.6 h⁻¹.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of km: this record has 0.726, the second reading none; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has simvastatin, the second reading unknown; it also differs on 18 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -142,23 +142,31 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.656 (21/32 fields) | 11 |
+| `gpt-oss-120b` | not confirmed | 0.387 (12/31 fields) | 19 |
 
-<details><summary>11 field discrepancies</summary>
+<details><summary>19 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
+| `gpt-oss-120b` | `model.links` | [['simvastatin', 'simvastatin hydroxy acid', 'metabolism'], ['verapamil', 'norverapamil', 'metabolism']] | [['verapamil', 'norverapamil', 'metabolism'], ['simvastatin', 'simvastatin hydroxy acid', 'metabolism']] | mismatch |
+| `gpt-oss-120b` | `parameters[f]` | 0.17 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[f]` |  | 0.25 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k21]` |  | 4.24 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ki(nv)].parameter_id` | Q373 | Q350 | mismatch |
-| `gpt-oss-120b` | `parameters[ki(v)].parameter_id` | Q350 | Q331 | mismatch |
-| `gpt-oss-120b` | `parameters[km]` | 0.726 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[km]` |  | 0.726 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[f]` |  | 0.17 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ka(lumen)]` | 2.6 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ka]` | 0.6 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ka]` |  | 0.6 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ke(s)]` | 0.02 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ke(s)]` |  | 0.02 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ki(nv)]` | 5.9 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[km(wall)]` | 0.726 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[vd(2)].parameter_id` | Q64 | Q77 | mismatch |
-| `gpt-oss-120b` | `parameters[vmax(wall)]` |  | 0.00125 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vd(i)]` |  | 37.65 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vd(i)]` | 37.65 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vd(s)]` | 150 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vd(s)]` |  | 150 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[vmax(wall)]` | 0.00125 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vmax]` | 4 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vmax]` |  | 4 | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | simvastatin | unknown | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | simvastatin | unknown | mismatch |
 
 </details>
 

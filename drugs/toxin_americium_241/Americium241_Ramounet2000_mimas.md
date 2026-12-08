@@ -33,10 +33,14 @@ Ramounet B, Matton S, Guezingar-Liebard F, Abram MC, Rateau G, Grillon G et al. 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vh_americium_241 cl_americium_241"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Liver | VH | 10 | L |
 | clearance rate | CL | 3e+18 | ml g À1 min À1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_americium_241/Americium241_Ramounet2000_mimas/Americium241_Ramounet2000_mimas_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -128,5 +132,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bamericium_241%5D%20Americium241_Ramounet2000_mimas&body=Drug%3A%20americium_241%0ARecord%3A%20Americium241_Ramounet2000_mimas%0APaper%3A%20Ramounet_2000%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_americium_241/Americium241_Ramounet2000_mimas%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bamericium_241%5D%20Americium241_Ramounet2000_mimas&amp;body=Drug%3A%20americium_241%0ARecord%3A%20Americium241_Ramounet2000_mimas%0APaper%3A%20Ramounet_2000%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_americium_241%2FAmericium241_Ramounet2000_mimas%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-09 04:24 UTC</sub>

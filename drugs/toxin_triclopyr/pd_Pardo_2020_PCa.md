@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Triclopyr&quot;,&quot;href&quot;:&quot;drugs/toxin_triclopyr/&quot;},{&quot;label&quot;:&quot;Pardo_2020 \u00b7 PD aggressive PCa&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Triclopyr_Timchalk1990_reference&quot;,&quot;label&quot;:&quot;Timchalk_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triclopyr/Triclopyr_Timchalk1990_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triclopyr_Timchalk1997_reference&quot;,&quot;label&quot;:&quot;Timchalk_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triclopyr/Triclopyr_Timchalk1997_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triclopyr_Barron1991_reference&quot;,&quot;label&quot;:&quot;Barron_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triclopyr/Triclopyr_Barron1991_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Triclopyr_Timchalk1990_reference&quot;,&quot;label&quot;:&quot;Timchalk_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triclopyr/Triclopyr_Timchalk1990_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triclopyr_Timchalk1997_reference&quot;,&quot;label&quot;:&quot;Timchalk_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triclopyr/Triclopyr_Timchalk1997_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triclopyr_Barron1991_reference&quot;,&quot;label&quot;:&quot;Barron_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triclopyr/Triclopyr_Barron1991_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # aggressive PCa — PD  <span class="pk-badge pk-badge--orange">Needs review</span>
@@ -17,6 +17,10 @@
 **As extracted:** Triclopyr (the dose) drives aggressive PCa: time-to-event model.
 
 **Model:** No model was generated from this record.
+
+> Triclopyr use (ever use and lifetime use duration in years) was associated with aggressive prostate cancer risk in a time-to-event analysis; the reported hazard ratios were 0.68 for ever use, 0.99 for use under 4 years, and 0.44 for use of 4 years or more. The paper does not give a pharmacological mechanism for this association.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
 
 - **paper:** `Pardo_2020`
 - **model family:** `tte`
@@ -53,6 +57,7 @@ Pardo LA et al., Pesticide exposure and risk of aggressi…, Environmental healt
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

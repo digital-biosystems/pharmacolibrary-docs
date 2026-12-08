@@ -29,6 +29,8 @@ Jamois C, Gibiansky E, Gibiansky L, Chavanne C, Morcos PN, McIntyre C et al. Qua
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_rituximab cl_rituximab v1_rituximab v2_rituximab q_rituximab kabs_rituximab fab_rituximab equation_variable_rituximab vmax_rituximab vc_age_rituximab clnorm_rituximab theta_kabs_age_power_rituximab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | k des (1/day) | kel | 0.0745 | 1/day | 8.57 |
@@ -43,6 +45,8 @@ Jamois C, Gibiansky E, Gibiansky L, Chavanne C, Morcos PN, McIntyre C et al. Qua
 | vc_age | vc_age | 0.211 | ng/mL | 23.9 |
 | CLBSA = CLT , BSA = QBSA | CLnorm | 1.54 |  | 8.25 |
 | theta_kabs_age_power | theta_kabs_age_power | -2.40 |  | 22.1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_rituximab/Rituximab_Jamois2021_estimate/Rituximab_Jamois2021_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -179,5 +183,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brituximab%5D%20Rituximab_Jamois2021_estimate&body=Drug%3A%20rituximab%0ARecord%3A%20Rituximab_Jamois2021_estimate%0APaper%3A%20Jamois_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_rituximab/Rituximab_Jamois2021_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brituximab%5D%20Rituximab_Jamois2021_estimate&amp;body=Drug%3A%20rituximab%0ARecord%3A%20Rituximab_Jamois2021_estimate%0APaper%3A%20Jamois_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_rituximab%2FRituximab_Jamois2021_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-11 14:56 UTC</sub>

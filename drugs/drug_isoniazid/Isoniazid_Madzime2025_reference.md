@@ -105,7 +105,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 1 |  |
 | C0b_disposition_core | fail |  |  |  |
-| C5_dimension_Q88 | pass | [time] * [mass] / [length] ** 3 |  | ['Madzime_2025_PAGE:abstract'] |
+| C5_dimension_Q88 | pass | [mass] * [time] / [length] ** 3 |  | ['Madzime_2025_PAGE:abstract'] |
 | C8_topology | pass |  |  |  |
 
 <details class="legend">

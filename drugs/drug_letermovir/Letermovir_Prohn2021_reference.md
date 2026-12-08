@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;letermovir&quot;,&quot;href&quot;:&quot;drugs/drug_letermovir/&quot;},{&quot;label&quot;:&quot;Prohn_2021 \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Letermovir_Prohn2021_nlmixr2lib_hsct&quot;,&quot;label&quot;:&quot;Prohn_2021_nlmixr2lib_hsct&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_letermovir/Letermovir_Prohn2021_nlmixr2lib_hsct.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Letermovir_Royston2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Royston_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_letermovir/Letermovir_Royston2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -6,9 +7,9 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> C2 negative clearance/volume in a covariate scenario or base (implausible — base value or shift is wrong).
+> C7 apparent-parameter coherence violated (double correction); c8 unreachable/orphan compartment or unlinked metabolite.
 
-<div class="pk-model-meta" hidden drug="letermovir" model-id="Letermovir_Prohn2021_reference" status="rejected" stale="false" population="healthy participants and allogeneic hematopoietic cell transplantation recipients" measured-compound="letermovir" parameterization="mechanistic" topology="3C"></div>
+<div class="pk-model-meta" hidden drug="letermovir" model-id="Letermovir_Prohn2021_reference" status="rejected" stale="false" population="healthy participants and allogeneic hematopoietic cell transplantation recipients" measured-compound="letermovir" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Prohn M, Viberg A, Zhang D, Dykstra K, Davis C, Macha S et al. Population pharmacokinetics of letermovir following oral and intravenous administration in healthy participants and allogeneic hematopoietic cell transplantation recipients. CPT: pharmacometrics & systems pharmacology 10(3):255–267 (2021).
@@ -22,31 +23,30 @@ Prohn M, Viberg A, Zhang D, Dykstra K, Davis C, Macha S et al. Population pharma
 
 ## Model
 
-**Structure:** 3-compartment; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 11 extracted, plus 2 covariate effects.  
+**Structure:** 2-compartment; no model was built for this record.  
+**Parameterization:** CLm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 10 extracted, plus 2 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_letermovir v1_letermovir v_letermovir n_transit_letermovir mtt_letermovir v2_letermovir fab_letermovir fg_letermovir kabs_letermovir tlag_letermovir theta_q367_weight_letermovir theta_v_weight_letermovir q_letermovir"></div>
+<div class="pk-prov-rows" hidden data-keys="clm_f_letermovir v1_letermovir weight_effect_on_vd_letermovir n_transit_letermovir mtt_letermovir cl_letermovir v2_letermovir fab_letermovir fe_letermovir kabs_letermovir tlag_letermovir theta_q319_weight_letermovir"></div>
 
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
-| Clearance Vmax, L/h | CL | 12.2 | L/h | 2.60 | 0.0641 (9.90% RSE) |
+| Clearance Vmax, L/h | CLm/F | 12.2 | L/h | 2.60 |  |
 | Central volume of distribution, L | V1 | 7.45 | L | 6.30 | 0.0613 (30.7% RSE) |
-| Asian effect on Vd | V | -0.280 |  | 8.80 |  |
+| weight_effect_on_vd | weight_effect_on_vd | 0.656 |  | 10.9 |  |
 | Number of transit compartments | n_transit | 3.60 |  | 1.70 |  |
 | Mean transit time, h | MTT | 1.04 | h | 4.20 | 0.0836 (14.2% RSE) |
+| Intercompartment clearance Vmax, L/h | CL | 4.41 | L/h | 4.90 | 0.0641 (9.90% RSE) |
 | Peripheral volume, L | V2 | 25.8 | L | 4.00 | 0.229 (36.7% RSE) |
 | Bioavailability | Fab | 0.938 |  | 2.10 | 0.137 (24.5% RSE) |
-| Bioavailability without CSA | FG | 0.346 |  |  |  |
+| Bioavailability with CSA | fe | 0.849 |  |  |  |
 | Absorption rate, 1/h | kabs | 0.150 | 1/h |  | 0.719 (41.4% RSE) |
 | Absorption lag, h | tlag | 0.674 | h |  |  |
-| theta_q367_weight | theta_q367_weight | 0.560 |  | 26.4 |  |
-| theta_v_weight | theta_v_weight | 0.656 |  | 10.9 |  |
-| Q | Q | 1.54 | L/h |  |  |
+| theta_q319_weight | theta_q319_weight | 0.560 |  | 26.4 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_letermovir/Letermovir_Prohn2021_reference/Letermovir_Prohn2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -62,9 +62,9 @@ Prohn M, Viberg A, Zhang D, Dykstra K, Davis C, Macha S et al. Population pharma
 
 ### Reviewer guidance
 
-**C2 negative clearance/volume in a covariate scenario or base (implausible — base value or shift is wrong).**
+**C7 apparent-parameter coherence violated (double correction); c8 unreachable/orphan compartment or unlinked metabolite.**
 
-A reported unit could not be converted (MTT), so that value has no SI equivalent. Extracted — letermovir: CL 12.2 L/h, V1 7.45 L, V -0.28, n_transit 3.6, MTT 1.04 h, V2 25.8 L, Fab 0.938, FG 0.346, … (+3).
+Extracted — letermovir: CLm/F 12.2 L/h, V1 7.45 L, n_transit 3.6, MTT 1.04 h, CL 4.41 L/h, V2 25.8 L, Fab 0.938, fe 0.849, … (+2).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has letermovir, the second reading unknown; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -74,19 +74,18 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source | IIV |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Clearance Vmax, L/h | `Q22` · CL | 12.2 | L/h | 3.389e-06 | m3/s | l/h | 2.60 | boundary_llm_dim_refused (0.8) | psp412593-tbl-0002:row1:col2, psp412593-tbl-0002:row1:col3, psp412593-tbl-0002:row1:col4, psp412593-tbl-0002:row1:col5 | 0.0641 (9.90% RSE) |
+| Clearance Vmax, L/h | `Q351` · CLm/F | 12.2 | L/h | 3.389e-06 | m3/s | l/h | 2.60 | llm_corrected (0.6) | psp412593-tbl-0002:row1:col2, psp412593-tbl-0002:row1:col3, psp412593-tbl-0002:row1:col4, psp412593-tbl-0002:row1:col5 |  |
 | Central volume of distribution, L | `Q63` · V1 | 7.45 | L | 0.00745 | m3 | l | 6.30 | boundary_compartment (0.9) | psp412593-tbl-0002:row3:col2, psp412593-tbl-0002:row3:col3, psp412593-tbl-0002:row3:col4, psp412593-tbl-0002:row3:col5 | 0.0613 (30.7% RSE) |
-| Asian effect on Vd | `Q61` · V | -0.280 |  |  |  |  | 8.80 | llm_confirmed (0.6) | psp412593-tbl-0002:row5:col2, psp412593-tbl-0002:row5:col3, psp412593-tbl-0002:row5:col4 |  |
-| Number of transit compartments | `Q311` · n_transit | 3.60 |  |  |  |  | 1.70 | exact (1) | psp412593-tbl-0002:row6:col2, psp412593-tbl-0002:row6:col3, psp412593-tbl-0002:row6:col4, psp412593-tbl-0002:row6:col5 |  |
-| Mean transit time, h | `Q81` · MTT | 1.04 | h |  |  | h | 4.20 | exact (1) | psp412593-tbl-0002:row7:col2, psp412593-tbl-0002:row7:col3, psp412593-tbl-0002:row7:col4, psp412593-tbl-0002:row7:col5 | 0.0836 (14.2% RSE) |
+| weight_effect_on_vd | `Q900` · weight_effect_on_vd | 0.656 |  |  |  |  | 10.9 |  | psp412593-tbl-0002:row4:col2, psp412593-tbl-0002:row4:col3, psp412593-tbl-0002:row4:col4, psp412593-tbl-0002:row4:col5 |  |
+| Number of transit compartments | `Q311` · n_transit | 3.60 |  | 3.6 |  |  | 1.70 | exact (1) | psp412593-tbl-0002:row6:col2, psp412593-tbl-0002:row6:col3, psp412593-tbl-0002:row6:col4, psp412593-tbl-0002:row6:col5 |  |
+| Mean transit time, h | `Q81` · MTT | 1.04 | h | 3744 | s | h | 4.20 | exact (1) | psp412593-tbl-0002:row7:col2, psp412593-tbl-0002:row7:col3, psp412593-tbl-0002:row7:col4, psp412593-tbl-0002:row7:col5 | 0.0836 (14.2% RSE) |
+| Intercompartment clearance Vmax, L/h | `Q22` · CL | 4.41 | L/h | 1.225e-06 | m3/s | l/h | 4.90 | boundary_llm_dim_refused (0.8) | psp412593-tbl-0002:row9:col2, psp412593-tbl-0002:row9:col3, psp412593-tbl-0002:row9:col4, psp412593-tbl-0002:row9:col5 | 0.0641 (9.90% RSE) |
 | Peripheral volume, L | `Q64` · V2 | 25.8 | L | 0.0258 | m3 | l | 4.00 | exact (1) | psp412593-tbl-0002:row10:col2, psp412593-tbl-0002:row10:col3, psp412593-tbl-0002:row10:col4, psp412593-tbl-0002:row10:col5, psp412593-tbl-0002:row12:col2, psp412593-tbl-0002:row12:col3, psp412593-tbl-0002:row12:col4, psp412593-tbl-0002:row12:col5, psp412593-tbl-0002:row19:col2, psp412593-tbl-0002:row19:col3, psp412593-tbl-0002:row19:col4, psp412593-tbl-0002:row19:col5, Prohn_2021_table_3:row3:col1, Prohn_2021_table_3:row3:col3, Prohn_2021_table_3:row3:col4 | 0.229 (36.7% RSE) |
 | Bioavailability | `Q40` · Fab | 0.938 |  |  |  |  | 2.10 | exact (1) | psp412593-tbl-0002:row17:col2, psp412593-tbl-0002:row17:col3, psp412593-tbl-0002:row17:col4, psp412593-tbl-0002:row17:col5 | 0.137 (24.5% RSE) |
-| Bioavailability without CSA | `Q41` · FG | 0.346 |  |  |  |  |  | llm_corrected (0.6) | Prohn_2021_table_3:row5:col1, Prohn_2021_table_3:row5:col3, Prohn_2021_table_3:row5:col4 |  |
+| Bioavailability with CSA | `Q44` · fe | 0.849 |  |  |  |  |  | llm_corrected (0.6) | Prohn_2021_table_3:row7:col1, Prohn_2021_table_3:row7:col3, Prohn_2021_table_3:row7:col4 |  |
 | Absorption rate, 1/h | `Q49` · kabs | 0.150 | 1/h | 4.167e-05 | 1/s | 1/h |  | exact (1) | Prohn_2021_table_3:row8:col1, Prohn_2021_table_3:row8:col3, Prohn_2021_table_3:row8:col4 | 0.719 (41.4% RSE) |
 | Absorption lag, h | `Q83` · tlag | 0.674 | h | 2426 | s | h |  | exact (1) | Prohn_2021_table_3:row10:col1, Prohn_2021_table_3:row10:col3, Prohn_2021_table_3:row10:col4 |  |
-| theta_q367_weight | `Q900` · theta_q367_weight | 0.560 |  |  |  |  | 26.4 |  | psp412593-tbl-0002:row2:col2, psp412593-tbl-0002:row2:col3, psp412593-tbl-0002:row2:col4, psp412593-tbl-0002:row2:col5 |  |
-| theta_v_weight | `Q900` · theta_v_weight | 0.656 |  |  |  |  | 10.9 |  | psp412593-tbl-0002:row4:col2, psp412593-tbl-0002:row4:col3, psp412593-tbl-0002:row4:col4, psp412593-tbl-0002:row4:col5 |  |
-| Q | `Q30` · Q | 1.54 | L/h | 4.278e-07 | m3/s | L/h |  | review_gapfill (0.7) | Fromage_2025:review |  |
+| theta_q319_weight | `Q900` · theta_q319_weight | 0.560 |  |  |  |  | 26.4 |  | psp412593-tbl-0002:row2:col2, psp412593-tbl-0002:row2:col3, psp412593-tbl-0002:row2:col4, psp412593-tbl-0002:row2:col5 |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -96,22 +95,21 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 ## Departures & gaps
 
 **Interpretation flags:**
+- covariate level 'Weight effect on Vd' → Q900:weight_effect_on_vd = 0.656 (linear_fractional on Q351)
+- dropped unlinked row (NIL): 'Asian effect on Vd' — extend the ontology if this is a real PK parameter (source ['psp412593-tbl-0002:row5:col2', 'psp412593-tbl-0002:row5:col3', 'psp412593-tbl-0002:row5:col4'])
 - dropped unlinked row (NIL): 'Dose effect on MTT' — extend the ontology if this is a real PK parameter (source ['psp412593-tbl-0002:row8:col2', 'psp412593-tbl-0002:row8:col3', 'psp412593-tbl-0002:row8:col4', 'psp412593-tbl-0002:row8:col5'])
-- dropped duplicate Q22 ('Intercompartment clearance Vmax, L/h', value '4.41') — already have one for this compound
-- dropped unlinked row (NIL): 'Intercompartment clearance, L/h' — extend the ontology if this is a real PK parameter (source ['psp412593-tbl-0002:row11:col2', 'psp412593-tbl-0002:row11:col3', 'psp412593-tbl-0002:row11:col4', 'psp412593-tbl-0002:row11:col5', 'psp412593-tbl-0002:row18:col2', 'psp412593-tbl-0002:row18:col3', 'psp412593-tbl-0002:row18:col4', 'psp412593-tbl-0002:row18:col5'])
+- dropped duplicate Q22 ('Intercompartment clearance, L/h', value '4.91') — already have one for this compound
 - dropped value-less row: 'Michaelis‐Menten constant, ng/ml'
-- dropped PD-category row 'Turnover rate induction,/h' → Q328 (kout, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['psp412593-tbl-0002:row15:col2', 'psp412593-tbl-0002:row15:col4', 'psp412593-tbl-0002:row15:col5'])
-- dropped PD-category row 'Slope of induction effect' → Q335 (slope, category G13) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['psp412593-tbl-0002:row16:col2', 'psp412593-tbl-0002:row16:col4', 'psp412593-tbl-0002:row16:col5'])
+- dropped PD-category row 'Turnover rate induction,/h' → Q326 (ke0, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['psp412593-tbl-0002:row15:col2', 'psp412593-tbl-0002:row15:col4', 'psp412593-tbl-0002:row15:col5'])
+- dropped unlinked row (NIL): 'Slope of induction effect' — extend the ontology if this is a real PK parameter (source ['psp412593-tbl-0002:row16:col2', 'psp412593-tbl-0002:row16:col4', 'psp412593-tbl-0002:row16:col5'])
 - dropped duplicate Q22 ('CL non‐CSA treatment, L/h', value '4.84') — already have one for this compound
 - dropped duplicate Q22 ('CL CSA treatment, L/h', value '3.38') — already have one for this compound
 - dropped duplicate Q63 ('Central volume, L', value '19.7') — already have one for this compound
 - dropped duplicate Q22 ('Intercompartment CL, L/h', value '1.54') — already have one for this compound
 - dropped duplicate Q49 ('Absorption rate HP, 1/h', value '1.26') — already have one for this compound
 - dropped duplicate Q64 ('Asian effect peripheral volume', value '0.609') — already have one for this compound
-- covariate effect for Q367 has no base parameter row (kept as unattached equation-variable)
-- apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=letermovir
-- structure disagreement: deterministic 3C vs LLM 2C — review compartment count
-- gap-filled Q30 (Q) from Fromage_2025's review values (primary lacked it)
+- covariate effect for Q319 has no base parameter row (kept as unattached equation-variable)
+- apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=letermovir
 
 **Extraction notes:**
 - unparsed cell psp412593-tbl-0002:row3:col1 = 'V1'
@@ -173,18 +171,17 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 10 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C2_base_sign_Q61 | fail |  | -0.28 |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['psp412593-tbl-0002:row1:col2', 'psp412593-tbl-0002:row1:col3', 'psp412593-tbl-0002:row1:col4', 'psp412593-tbl-0002:row1:col5'] |
-| C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Fromage_2025:review'] |
+| C2_reference | pass |  |  |  |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['psp412593-tbl-0002:row9:col2', 'psp412593-tbl-0002:row9:col3', 'psp412593-tbl-0002:row9:col4', 'psp412593-tbl-0002:row9:col5'] |
+| C5_dimension_Q351 | pass | [length] ** 3 / [time] |  | ['psp412593-tbl-0002:row1:col2', 'psp412593-tbl-0002:row1:col3', 'psp412593-tbl-0002:row1:col4', 'psp412593-tbl-0002:row1:col5'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Prohn_2021_table_3:row8:col1', 'Prohn_2021_table_3:row8:col3', 'Prohn_2021_table_3:row8:col4'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['psp412593-tbl-0002:row3:col2', 'psp412593-tbl-0002:row3:col3', 'psp412593-tbl-0002:row3:col4', 'psp412593-tbl-0002:row3:col5'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['psp412593-tbl-0002:row10:col2', 'psp412593-tbl-0002:row10:col3', 'psp412593-tbl-0002:row10:col4', 'psp412593-tbl-0002:row10:col5', 'psp412593-tbl-0002:row12:col2', 'psp412593-tbl-0002:row12:col3', 'psp412593-tbl-0002:row12:col4', 'psp412593-tbl-0002:row12:col5', 'psp412593-tbl-0002:row19:col2', 'psp412593-tbl-0002:row19:col3', 'psp412593-tbl-0002:row19:col4', 'psp412593-tbl-0002:row19:col5', 'Prohn_2021_table_3:row3:col1', 'Prohn_2021_table_3:row3:col3', 'Prohn_2021_table_3:row3:col4'] |
+| C5_dimension_Q81 | pass | [time] |  | ['psp412593-tbl-0002:row7:col2', 'psp412593-tbl-0002:row7:col3', 'psp412593-tbl-0002:row7:col4', 'psp412593-tbl-0002:row7:col5'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Prohn_2021_table_3:row10:col1', 'Prohn_2021_table_3:row10:col3', 'Prohn_2021_table_3:row10:col4'] |
-| C5_unit_missing_Q61 | fail | [length] ** 3 |  | ['psp412593-tbl-0002:row5:col2', 'psp412593-tbl-0002:row5:col3', 'psp412593-tbl-0002:row5:col4'] |
-| C5_unit_missing_Q81 | fail | [time] | h | ['psp412593-tbl-0002:row7:col2', 'psp412593-tbl-0002:row7:col3', 'psp412593-tbl-0002:row7:col4', 'psp412593-tbl-0002:row7:col5'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 12.2 | ['psp412593-tbl-0002:row1:col2', 'psp412593-tbl-0002:row1:col3', 'psp412593-tbl-0002:row1:col4', 'psp412593-tbl-0002:row1:col5'] |
-| C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 12.2 L/h | ['psp412593-tbl-0002:row1:col2', 'psp412593-tbl-0002:row1:col3', 'psp412593-tbl-0002:row1:col4', 'psp412593-tbl-0002:row1:col5'] |
+| C7_apparent_coherence | fail | F==1, Fm==1, no molar corr. | absolute F=0.938 with apparent parameterization |  |
+| C8_topology | fail |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 4.41 L/h | ['psp412593-tbl-0002:row9:col2', 'psp412593-tbl-0002:row9:col3', 'psp412593-tbl-0002:row9:col4', 'psp412593-tbl-0002:row9:col5'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 7.45 L | ['psp412593-tbl-0002:row3:col2', 'psp412593-tbl-0002:row3:col3', 'psp412593-tbl-0002:row3:col4', 'psp412593-tbl-0002:row3:col5'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 25.8 L | ['psp412593-tbl-0002:row10:col2', 'psp412593-tbl-0002:row10:col3', 'psp412593-tbl-0002:row10:col4', 'psp412593-tbl-0002:row10:col5', 'psp412593-tbl-0002:row12:col2', 'psp412593-tbl-0002:row12:col3', 'psp412593-tbl-0002:row12:col4', 'psp412593-tbl-0002:row12:col5', 'psp412593-tbl-0002:row19:col2', 'psp412593-tbl-0002:row19:col3', 'psp412593-tbl-0002:row19:col4', 'psp412593-tbl-0002:row19:col5', 'Prohn_2021_table_3:row3:col1', 'Prohn_2021_table_3:row3:col3', 'Prohn_2021_table_3:row3:col4'] |
 

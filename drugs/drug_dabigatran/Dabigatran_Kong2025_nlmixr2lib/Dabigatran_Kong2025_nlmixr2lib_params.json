@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Dabigatran_Kong2025_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.471521
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 4.055555555555555e-05,
+  "F": 1.0,
+  "MM": 0.471521,
+  "Tlag": 0.0,
+  "VdPerKg": 0.011342857142857144,
+  "VdpPerKg": 0.0061285714285714285,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 2.5694444444444445e-05,
+  "k21": 2.5694444444444445e-05,
+  "ka": 0.0003388888888888889,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 6060.120240480962
+ },
+ "reference_peaks": {
+  "C_central": 8.079254318612228e-05
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

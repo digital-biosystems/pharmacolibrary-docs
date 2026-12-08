@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The extracted clearance of 0.0031 mL/min for o,p'-DDT falls outside the physiological window due to abstract-only data.
 
 <div class="pk-model-meta" hidden drug="O,P&#39;-DDT" model-id="OPDdt_Del2010_reference" status="rejected" stale="false" population="male Nile Tilapia (Oreochromis niloticus)" measured-compound="O" parameterization="mechanistic" topology="1C"></div>
 
@@ -54,9 +54,13 @@ Del Rocío Barreto-Castro M, Gómez-Martínez LE, Gold-Bouchot G. Tamoxifen affe
 
 ### Reviewer guidance
 
+**The extracted clearance of 0.0031 mL/min for o,p'-DDT falls outside the physiological window due to abstract-only data.**
+
+The record was built from the abstract alone, so reported summary statistics stand in for a fitted model. A clearance check identified 0.0031 mL/min as an implausible magnitude, indicating a unit or scale extraction error. A second reader could not locate these specific values in the source text, recording them as null. Extracted — O: t1/2z 20.4 days, MRT 28.7 days, CL 0.0031 mL/min.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of o,p'-ddt clearance: this record has 0.0031, the second reading none; it also differs on 4 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

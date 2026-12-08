@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper does not provide the specific mechanism of action or quantify the key potency and rate values (such as IC50, Emax, or kout) for fluroxypyr, noting only that it was tested in a sigmoidal manner on mitochondrial succinate dehydrogenase activity in HEK293, JEG3, and HepG2 cell lines after 24 hours of exposure.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Mesnage_2014`
 - **model family:** `sigmoid_emax`
 - **driver:** `not_resolved`

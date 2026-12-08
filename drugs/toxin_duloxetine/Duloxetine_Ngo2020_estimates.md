@@ -33,6 +33,8 @@ Ngo TL, Lee CH, Han N, Back HM, Rhee SJ, Noh K et al. Application of an Inter-Sp
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_duloxetine fm_duloxetine fm_4_hydroxy_duloxetine cl_duloxetine v2_duloxetine clmp_duloxetine clfm_4_hydroxy_duloxetine cl_f_4_hydroxy_duloxetine v1_f_4_hydroxy_duloxetine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Ka | kabs | 1.35 | 1/h | 8.10 |
@@ -44,6 +46,8 @@ Ngo TL, Lee CH, Han N, Back HM, Rhee SJ, Noh K et al. Application of an Inter-Sp
 | CLpm/Fp | CLfm | 1.26 | L/h/kg | 30.7 |
 | CLm/Fm | CL/F | 12.3 | L/h/kg | 13.6 |
 | Vm/Fm | V1/F | 84.2 | L/kg | 21.6 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_duloxetine/Duloxetine_Ngo2020_estimates/Duloxetine_Ngo2020_estimates_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -158,5 +162,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bduloxetine%5D%20Duloxetine_Ngo2020_estimates&body=Drug%3A%20duloxetine%0ARecord%3A%20Duloxetine_Ngo2020_estimates%0APaper%3A%20Ngo_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_duloxetine/Duloxetine_Ngo2020_estimates%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bduloxetine%5D%20Duloxetine_Ngo2020_estimates&amp;body=Drug%3A%20duloxetine%0ARecord%3A%20Duloxetine_Ngo2020_estimates%0APaper%3A%20Ngo_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_duloxetine%2FDuloxetine_Ngo2020_estimates%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 09:52 UTC</sub>

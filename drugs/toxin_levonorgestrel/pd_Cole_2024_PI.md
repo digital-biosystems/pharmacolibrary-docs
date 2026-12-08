@@ -18,9 +18,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> Plasma levonorgestrel concentrations act via a direct Imax inhibition model to reduce the Pearl Index, described by the equation PI = E0 * (1 - (Imax * conc)/(IC50 + conc)). Key potency parameters include IC50 values of 5, 45, and 12 pg/mL for Norplant, Sino-Implant, and Jadelle, respectively, with baseline PI fixed at 84%.
+> Levonorgestrel plasma concentrations (pg/mL) inhibit the Pearl Index (percentage) via an indirect response model where the drug reduces the rate of appearance of pregnancies (proportional inhibition of response production), defined by the equation PI = E0 * (1 - (Imax * conc)/(IC50 + conc)) with a fixed baseline E0 of 84%. The fitted inhibition parameters are Imax of 101% (IC50 5 pg/mL), 117% (IC50 45 pg/mL), and 103% (IC50 12 pg/mL) for Norplant, Sino-Implant, and Jadelle, respectively.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Cole_2024`
 - **model family:** `indirect_response_ii`
@@ -97,6 +97,7 @@ Advisory:
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_levonorgestrel/Levonorgestrel_Cole2024_PD_pi/Levonorgestrel_Cole2024_PD_pi_sbml.zip" download>Levonorgestrel_Cole2024_PD_pi_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_levonorgestrel/Levonorgestrel_Cole2024_PD_pi/Levonorgestrel_Cole2024_PD_pi_cellml.zip" download>Levonorgestrel_Cole2024_PD_pi_cellml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -122,5 +123,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevonorgestrel%5D%20pd_Cole_2024_PI&body=Drug%3A%20levonorgestrel%0ARecord%3A%20pd_Cole_2024_PI%0APaper%3A%20Cole_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_levonorgestrel/pd_Cole_2024_PI%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevonorgestrel%5D%20pd_Cole_2024_PI&amp;body=Drug%3A%20levonorgestrel%0ARecord%3A%20pd_Cole_2024_PI%0APaper%3A%20Cole_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_levonorgestrel%2Fpd_Cole_2024_PI%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Levonorgestrel](drugs/toxin_levonorgestrel/)</sub>

@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> V, CL, Q and CLnorm have no unit.
+> This paper's disposition core is incomplete; parameter(s) whose unit cannot belong to their code left out: 'CLinitial [L/day/m2]' 0.107 L/day/m2 ≠ Q3.
 
 <div class="pk-model-meta" hidden drug="pegaspargase" model-id="Pegaspargase_Wrthwein2021_reference" status="needs_review" stale="false" population="children with acute lymphoblastic leukemia" measured-compound="pegaspargase" parameterization="mechanistic" topology="1C"></div>
 
@@ -24,20 +24,22 @@ Würthwein G, Lanvers-Kaminsky C, Siebel C, Gerß J, Möricke A, Zimmermann M et
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 5 extracted, plus 1 covariate effect.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v_pegaspargase cl_pegaspargase q_pegaspargase clnorm_pegaspargase"></div>
+<div class="pk-prov-rows" hidden data-keys="vnorm_pegaspargase cl_pegaspargase q_pegaspargase fab_pegaspargase theta_q41_age_fd_gt_8_years_pegaspargase v_pegaspargase"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
-| V [L/m2] | V | 1.69 |  | 1.6 |
-| CLinitial [L/day/m2] | CL | 0.126 |  | 0.9 |
-| Qtr [L/day/m2] | Q | 0.918 |  | 2.4 |
-| FbBSA on CLinitial + Qtr | CLnorm | 1.44 |  | 2.3 |
+| V [L/m2] | Vnorm | 1.27 | L/m2 | 1.6 |
+| CLinduceda [L/day/m2] | CL | 0.740 | L/day/m2 | 10.9 |
+| Qtr [L/day/m2] | Q | 0.848 | L/day/m2 | 2.4 |
+| FbBSA on all PK parameters | Fab | 1.52 |  | 1.8 |
+| theta_q41_age_fd_gt_8_years | theta_q41_age_fd_gt_8_years | 0.021 |  | 22.2 |
+| Volume of distribution | V | 4.81 | L/70 kg |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pegaspargase/Pegaspargase_Wrthwein2021_reference/Pegaspargase_Wrthwein2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -53,42 +55,46 @@ Würthwein G, Lanvers-Kaminsky C, Siebel C, Gerß J, Möricke A, Zimmermann M et
 
 ### Reviewer guidance
 
-**V, CL, Q and CLnorm have no unit.**
+**This paper's disposition core is incomplete; parameter(s) whose unit cannot belong to their code left out: 'CLinitial [L/day/m2]' 0.107 L/day/m2 ≠ Q3.**
 
-Without a unit the value cannot be converted, so the model cannot use it. Extracted — pegaspargase: V 1.69, CL 0.126, Q 0.918, CLnorm 1.44.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Dam_2024) cannot stand in for this paper's evidence. Extracted — pegaspargase: Vnorm 1.27 L/m2, CL 0.74 L/day/m2, Q 0.848 L/day/m2, Fab 1.52, V 4.81 L/70 kg.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has pegaspargase, the second reading PEG‑ASNase; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | RSE% | link | source |
-|---|---|---|---|---|---|---|
-| V [L/m2] | `Q61` · V | 1.69 |  | 1.6 | llm (0.6) | Tab3:row2:col1, Tab3:row2:col2, Tab3:row2:col3, Tab3:row2:col4, Tab3:row2:col5 |
-| CLinitial [L/day/m2] | `Q22` · CL | 0.126 |  | 0.9 | llm (0.6) | Tab3:row3:col1, Tab3:row3:col2, Tab3:row3:col3, Tab3:row3:col4, Tab3:row3:col5 |
-| Qtr [L/day/m2] | `Q30` · Q | 0.918 |  | 2.4 | llm (0.6) | Tab3:row5:col1, Tab3:row5:col2, Tab3:row5:col3, Tab3:row5:col4, Tab3:row5:col5 |
-| FbBSA on CLinitial + Qtr | `Q354` · CLnorm | 1.44 |  | 2.3 | llm (0.6) | Tab3:row8:col2, Tab3:row8:col3, Tab3:row8:col4, Tab3:row8:col5 |
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source |
+|---|---|---|---|---|---|---|---|---|---|
+| V [L/m2] | `Q352` · Vnorm | 1.27 | L/m2 | 0.002197 | m3 | l/m2 | 1.6 | llm (0.6) | Tab3:row2:col1, Tab3:row2:col2, Tab3:row2:col3, Tab3:row2:col4, Tab3:row2:col5 |
+| CLinduceda [L/day/m2] | `Q22` · CL | 0.740 | L/day/m2 | 1.482e-08 | m3/s | l/(d·m2) | 10.9 | llm (0.6) | Tab3:row4:col1 |
+| Qtr [L/day/m2] | `Q30` · Q | 0.848 | L/day/m2 | 1.698e-08 | m3/s | l/(d·m2) | 2.4 | llm (0.6) | Tab3:row5:col1, Tab3:row5:col2, Tab3:row5:col3, Tab3:row5:col4, Tab3:row5:col5 |
+| FbBSA on all PK parameters | `Q40` · Fab | 1.52 |  | 0.0152 |  |  | 1.8 | llm (0.6) | Tab3:row6:col1 |
+| theta_q41_age_fd_gt_8_years | `Q900` · theta_q41_age_fd_gt_8_years | 0.021 |  |  |  |  | 22.2 |  | Tab3:row15:col2, Tab3:row15:col3, Tab3:row15:col4, Tab3:row15:col5 |
+| Volume of distribution | `Q61` · V | 4.81 | L/70 kg | 0.00481 | m3 | L |  | review_gapfill (0.7) | Dam_2024:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>RSE%</code></td><td>Reported relative standard error (%).</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>RSE%</code></td><td>Reported relative standard error (%).</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ## Departures & gaps
 
 **Interpretation flags:**
+- column 'typical values (%rse)' classified 'rse' by the LLM but kept as the estimate: the header names the point value
 - column '1000 bootstrap replicates (92.9% successful)' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
-- dropped duplicate Q22 ('CLinduceda [L/day/m2]', value '0.740') — already have one for this compound
-- dropped unlinked row (NIL): 'FbBSA on all PK parameters' — extend the ontology if this is a real PK parameter (source ['Tab3:row6:col1'])
+- unit_dimension_mismatch: 'CLinitial [L/day/m2]' → Q3 (unit '[length] ** 3 / [time]' vs ontology '[length] ** 3 / [time] / [mass]') — route to review
+- 'CLinitial [L/day/m2]' left out of the parameters: its unit 'L/day/m2' cannot be Q3 (CLint) — see dimension_conflicts
+- 'FbBSA on all PK parameters' → Q40: printed without a unit and above 1 — read as a percentage
 - dropped unlinked row (NIL): 'FbBSA on V' — extend the ontology if this is a real PK parameter (source ['Tab3:row7:col2', 'Tab3:row7:col3', 'Tab3:row7:col4', 'Tab3:row7:col5'])
-- dropped unlinked row (NIL): 'Fd (Age&gt; 8 years)' — extend the ontology if this is a real PK parameter (source ['Tab3:row15:col2', 'Tab3:row15:col3', 'Tab3:row15:col4', 'Tab3:row15:col5'])
-- implicit units: 'V [L/m2]' — the LLM proposed 'L/m2', whose dimension does not fit Q61; left unset
-- implicit units: 'CLinitial [L/day/m2]' — the LLM proposed 'L/day/m2', whose dimension does not fit Q22; left unset
-- implicit units: 'Qtr [L/day/m2]' — the LLM proposed 'L/day/m2', whose dimension does not fit Q30; left unset
+- 'FbBSA on CLinitial + Qtr' → Q40: printed without a unit and above 1 — read as a percentage
+- dropped duplicate Q40 ('FbBSA on CLinitial + Qtr', value '1.43') — already have one for this compound
+- covariate effect for Q41 has no base parameter row (kept as unattached equation-variable)
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=pegaspargase
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - molar mass: none found for 'pegaspargase' — its concentrations stay mass-only
+- gap-filled Q61 (V) from Dam_2024's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 
 **Extraction notes:**
@@ -126,13 +132,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | pass |  |  |  |
-| C5_unit_missing_Q22 | fail | [length] ** 3 / [time] |  | ['Tab3:row3:col1', 'Tab3:row3:col2', 'Tab3:row3:col3', 'Tab3:row3:col4', 'Tab3:row3:col5'] |
-| C5_unit_missing_Q30 | fail | [length] ** 3 / [time] |  | ['Tab3:row5:col1', 'Tab3:row5:col2', 'Tab3:row5:col3', 'Tab3:row5:col4', 'Tab3:row5:col5'] |
-| C5_unit_missing_Q354 | fail | [length] ** 3 / [time] |  | ['Tab3:row8:col2', 'Tab3:row8:col3', 'Tab3:row8:col4', 'Tab3:row8:col5'] |
-| C5_unit_missing_Q61 | fail | [length] ** 3 |  | ['Tab3:row2:col1', 'Tab3:row2:col2', 'Tab3:row2:col3', 'Tab3:row2:col4', 'Tab3:row2:col5'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.126 | ['Tab3:row3:col1', 'Tab3:row3:col2', 'Tab3:row3:col3', 'Tab3:row3:col4', 'Tab3:row3:col5'] |
+| C0c_disposition_complete | fail |  |  |  |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Tab3:row4:col1'] |
+| C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Tab3:row5:col1', 'Tab3:row5:col2', 'Tab3:row5:col3', 'Tab3:row5:col4', 'Tab3:row5:col5'] |
+| C5_dimension_Q352 | pass | [length] ** 3 |  | ['Tab3:row2:col1', 'Tab3:row2:col2', 'Tab3:row2:col3', 'Tab3:row2:col4', 'Tab3:row2:col5'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Dam_2024:review'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.74 | ['Tab3:row4:col1'] |
 | C8_topology | pass |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.0533 L/h | ['Tab3:row4:col1'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 4.81 L | ['Dam_2024:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -154,6 +162,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

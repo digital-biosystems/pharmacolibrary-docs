@@ -31,12 +31,16 @@ Duthaler U, Weber M, Hofer L, Chaccour C, Maia M, Müller P et al. The pharmacok
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_ivermectin_22_23_dihydroavermectin_b1 tlag_ivermectin_22_23_dihydroavermectin_b1 v_ivermectin kabs_ivermectin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | kel [ng/h] | kel | 0.0055 | ng/h | 5.2 | 0.25 (13.8% RSE) |
 | Tlag [h] | tlag | 18.5 | h | 4.5 |  |
 | Vd | V | 1.07 | mL/kg |  |  |
 | Ka (/h) | kabs | 0.7082 | /h |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Duthaler2021_reference/D_2223DihydroavermectinB1b_Duthaler2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -153,5 +157,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5B2223_dihydroavermectin_b1b%5D%20D_2223DihydroavermectinB1b_Duthaler2021_reference&body=Drug%3A%202223_dihydroavermectin_b1b%0ARecord%3A%20D_2223DihydroavermectinB1b_Duthaler2021_reference%0APaper%3A%20Duthaler_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Duthaler2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5B2223_dihydroavermectin_b1b%5D%20D_2223DihydroavermectinB1b_Duthaler2021_reference&amp;body=Drug%3A%202223_dihydroavermectin_b1b%0ARecord%3A%20D_2223DihydroavermectinB1b_Duthaler2021_reference%0APaper%3A%20Duthaler_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_2223_dihydroavermectin_b1b%2FD_2223DihydroavermectinB1b_Duthaler2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-11 17:11 UTC</sub>

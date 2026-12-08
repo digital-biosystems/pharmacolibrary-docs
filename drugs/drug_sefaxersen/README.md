@@ -15,8 +15,8 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Retout_2026_PAGE_AH50_WAP](drugs/drug_sefaxersen/pd_Retout_2026_PAGE_AH50_WAP.md) | AH50 WAP ← sefaxersen · indirect response — drug inhibits the production of AH50 WAP | — | Sylvie Retout et al., Pharmacokinetic/Pharmacodynamic and Dis…, PAGE (2026) | — |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Retout_2026_PAGE_FB](drugs/drug_sefaxersen/pd_Retout_2026_PAGE_FB.md) | Factor B ← sefaxersen · indirect response — drug inhibits the production of Factor B | — | Sylvie Retout et al., Pharmacokinetic/Pharmacodynamic and Dis…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Retout_2026_PAGE_AH50_WAP](drugs/drug_sefaxersen/pd_Retout_2026_PAGE_AH50_WAP.md) | AH50 WAP ← sefaxersen · indirect response — drug inhibits the production of AH50 WAP | — | Sylvie Retout et al., Pharmacokinetic/Pharmacodynamic and Dis…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Retout_2026_PAGE_FB](drugs/drug_sefaxersen/pd_Retout_2026_PAGE_FB.md) | Factor B ← sefaxersen · indirect response — drug inhibits the production of Factor B | — | Sylvie Retout et al., Pharmacokinetic/Pharmacodynamic and Dis…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -30,7 +30,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:51 | 0:07 | 0/0/0 | 0/2/0 | 0/0/0 | 7,689/1,346 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 00:51 | 0:07 | 0/0/0 | 2/0/0 | 0/0/0 | 7,689/1,346 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 

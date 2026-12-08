@@ -4,11 +4,11 @@
 
 # Telacebec — `Telacebec_Boles2025_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--neutral">Not simulated</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
 
-<div class="pk-model-meta" hidden drug="Telacebec" model-id="Telacebec_Boles2025_reference" status="rejected" stale="false" population="healthy adults" measured-compound="telacebec" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Telacebec" model-id="Telacebec_Boles2025_reference" status="extracted" stale="false" population="healthy adults" measured-compound="telacebec" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Laura Boles, Umberto Villani, Alessandro Di Deo, Jerry Nedelman, Todd Black, Ece Auffarth et al. A translational PKPD framework for the prediction of the early bactericidal activity of telacebec for the treatment of pulmonary tuberculosis. PAGE 33 (2025) (2025).
@@ -25,15 +25,13 @@ Laura Boles, Umberto Villani, Alessandro Di Deo, Jerry Nedelman, Todd Black, Ece
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
-
-<div class="pk-prov-rows" hidden data-keys="kel_telacebec cl_telacebec q3_telacebec v2_telacebec v3_telacebec"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_telacebec q3_telacebec q2_telacebec v2_telacebec v3_telacebec"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| Knet | kel | 0.766 | day-1 |
 | CL | CL | 17.2 | L/h |
 | Q3 | Q3 | 23.6 | L/h |
+| Q4 | Q2 | 30.1 | L/h |
 | V2 | V2 | 57.5 | L |
 | V3 | V3 | 3140 | L |
 
@@ -41,7 +39,7 @@ Laura Boles, Umberto Villani, Alessandro Di Deo, Jerry Nedelman, Todd Black, Ece
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.286). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.286). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,9 +57,9 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| Knet | `Q47` · kel | 0.766 | day-1 | 8.866e-06 | 1/s | 1/d | llm (0.6) | Boles_2025_PAGE:abstract |
 | CL | `Q22` · CL | 17.2 | L/h | 4.778e-06 | m3/s | l/h | exact (1) | Boles_2025_PAGE:abstract |
 | Q3 | `Q308` · Q3 | 23.6 | L/h | 6.556e-06 | m3/s | l/h | exact (1) | Boles_2025_PAGE:abstract |
+| Q4 | `Q99` · Q2 | 30.1 | L/h | 8.361e-06 | m3/s | l/h | llm (0.6) | Boles_2025_PAGE:abstract |
 | V2 | `Q64` · V2 | 57.5 | L | 0.0575 | m3 | l | exact (1) | Boles_2025_PAGE:abstract |
 | V3 | `Q77` · V3 | 3140 | L | 3.14 | m3 | l | exact (1) | Boles_2025_PAGE:abstract |
 
@@ -73,9 +71,9 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 ## Departures & gaps
 
 **Interpretation flags:**
+- dropped unlinked row (NIL): 'Knet' — extend the ontology if this is a real PK parameter (source ['Boles_2025_PAGE:abstract'])
 - dropped PD-category row 'EC50' → Q321 (EC50, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Boles_2025_PAGE:abstract'])
 - dropped PD-category row 'Emax' → Q320 (Emax, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Boles_2025_PAGE:abstract'])
-- dropped unlinked row (NIL): 'Q4' — extend the ontology if this is a real PK parameter (source ['Boles_2025_PAGE:abstract'])
 - dropped unlinked row (NIL): 'V4' — extend the ontology if this is a real PK parameter (source ['Boles_2025_PAGE:abstract'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=telacebec
 - structure disagreement: deterministic 1C vs LLM 3C — review compartment count
@@ -125,11 +123,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Boles_2025_PAGE:abstract'] |
 | C5_dimension_Q308 | pass | [length] ** 3 / [time] |  | ['Boles_2025_PAGE:abstract'] |
-| C5_dimension_Q47 | pass | 1 / [time] |  | ['Boles_2025_PAGE:abstract'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Boles_2025_PAGE:abstract'] |
 | C5_dimension_Q77 | pass | [length] ** 3 |  | ['Boles_2025_PAGE:abstract'] |
+| C5_dimension_Q99 | pass | [length] ** 3 / [time] |  | ['Boles_2025_PAGE:abstract'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 17.2 | ['Boles_2025_PAGE:abstract'] |
-| C8_topology | fail |  |  |  |
+| C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 17.2 L/h | ['Boles_2025_PAGE:abstract'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 57.5 L | ['Boles_2025_PAGE:abstract'] |
 
@@ -143,9 +141,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

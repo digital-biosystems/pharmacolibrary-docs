@@ -65,7 +65,7 @@ It is taken by mouth in the form of tablets or liquid-filled capsules. The medic
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 01:19 | 1:28 | 2/2/0 | 1/0/0 | 0/0/0 | 22,228/10,668 | einfracz / qwen3.8-27b | 3 | 2/1 | 2/1 | 0 |
+| 2026-12-07 16:40 | 0:02 | 2/2/0 | 1/0/0 | 0/0/0 | 5,256/182 | einfracz / qwen3.8-27b | 3 | 2/1 | 2/1 | 0 |
 
 ## Coverage
 
@@ -73,16 +73,6 @@ It is taken by mouth in the form of tablets or liquid-filled capsules. The medic
 - **screened:** 4  ·  **relevant:** 4
 - **records:** 4  ·  extracted 1  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Willavize_2017.pdf` | Willavize S et al., Population Pharmacokinetic Modeling of…, Journal of clinical pharmac… (2017) | popPK | 8 | [10.1002/jcph.800](https://doi.org/10.1002/jcph.800) | [27436172](https://pubmed.ncbi.nlm.nih.gov/27436172) | The paper reports population PK parameters for armodafinil (the enantiomer of modafinil) and its direct metabolites (R-modafinil acid and modafinil sulfone), which constitutes the pharmacokinetic disposition of the modafinil molecule. |
-
-<sub>queue written 2026-11-24 01:18 UTC</sub>
 
 ## Screened and excluded
 
@@ -93,6 +83,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Darwish_2012 | not_relevant | 0 | 0 | The paper describes general PK/PD modeling comparing armodafinil and modafinil in the general population, but does not report any effects of specific gene variants (pharmacogenomics) on the parameters. |
 | popPK | Lees_2017 | irrelevant | 0 | 0 | This is a cognitive-effects trial of modafinil with no PK disposition parameters (CL, V, ka, half-life, or PK model) reported; the only numbers are neuropsychological test scores. |
 | PGx | Ma_2012 | not_relevant | 0 | 0 | The study investigates PK/PD in wild-type mice but does not report any effects of gene variants, genotypes, or phenotypes on modafinil parameters. |
+| popPK | Mao_2018_PAGE | irrelevant | 2 | 0 | The paper focuses on modafinil's role as a CYP3A inducer in drug-drug interaction modeling, and while it mentions verifying PK profiles, no quantitative pharmacokinetic parameters (CL, V, etc.) for modafinil are provided in the text. |
+| PGx | Mao_2018_PAGE | not_relevant | 0 | 0 | The paper focuses on PBPK modeling of CYP3A induction by modafinil and does not investigate the impact of genetic variants or genotypes on PK/PD parameters. |
 | popPK | Novotna_2014 | irrelevant | 0 | 0 | The study investigates in-vitro receptor binding and cytotoxicity (IC50/EC50) in cell lines, not pharmacokinetic disposition parameters for modafinil. |
 | PGx | Novotna_2014 | not_relevant | 0 | 0 | The paper reports direct in vitro receptor binding activities (AhR, GR, PXR) of modafinil enantiomers, not the effect of a specific genetic variant on modafinil's pharmacokinetics or pharmacodynamics. |
 | popPK | Seng_2011 | relevant | 10 | 0 | The paper describes a population PK study of modafinil, but the specific numeric parameter values (CL, V, etc.) are not present in the provided text, which only summarizes the model structure and covariates. |

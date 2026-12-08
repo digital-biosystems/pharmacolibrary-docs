@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> F use library defaults, not estimates from this paper; the covariate scenarios were not simulated (+2 more).
+> F use library defaults, not estimates from this paper; the covariate scenarios were not simulated (+1 more).
 
 <div class="pk-model-meta" hidden drug="bisoprolol" model-id="Bisoprolol_Cvan2016_reference" status="needs_review" stale="false" population="patients with chronic heart failure" measured-compound="bisoprolol" parameterization="mechanistic" topology="1C"></div>
 
@@ -19,13 +19,13 @@ KatjaCvan Trobec katja.cvan.trobec@gmail.com Faculty of Pharmacy University of L
 
 **Population:** patients with chronic heart failure · condition chronic heart failure · age group adult · n = 46.
 
-**Dosing:** 1.25, 20 mg, oral, multiple, every 24 h.
+**Dosing:** 1.25, 20 mg/day, oral, multiple.
 
 ## Model
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 3 extracted, plus 1 covariate effect.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_bisoprolol/Bisoprolol_Cvan2016_reference/Bisoprolol_Cvan2016_reference.svg" alt="Bisoprolol_Cvan2016_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -33,14 +33,14 @@ KatjaCvan Trobec katja.cvan.trobec@gmail.com Faculty of Pharmacy University of L
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_bisoprolol cl_bisoprolol v_bisoprolol add_error_bisoprolol"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_bisoprolol cl_bisoprolol v_bisoprolol theta_v_wt_bisoprolol"></div>
 
-| label | parameter | value | unit | covariates |
-|---|---|---|---|---|
-| Ka (h -1 ) | kabs | 12.2 | h -1 | — |
-| CL (L/h) | CL | 3.5 | L/h | — |
-| V (L) | V | 3.6 | L | linear_fractional on wt=31.8 |
-| Additive (ng/mL) | add_error | 49.9 | ng/mL | — |
+| label | parameter | value | unit |
+|---|---|---|---|
+| Ka (h -1 ) | kabs | 2.31 | h -1 |
+| CL (L/h) | CL | 10.4 | L/h |
+| V (L) | V | 218 | L |
+| theta_v_wt | theta_v_wt | 0.00568 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bisoprolol/Bisoprolol_Cvan2016_reference/Bisoprolol_Cvan2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -60,9 +60,9 @@ KatjaCvan Trobec katja.cvan.trobec@gmail.com Faculty of Pharmacy University of L
 
 ### Reviewer guidance
 
-**F use library defaults, not estimates from this paper; the covariate scenarios were not simulated (+2 more).**
+**F use library defaults, not estimates from this paper; the covariate scenarios were not simulated (+1 more).**
 
-These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. The base model was simulated, not the covariate effects the record defines. A reported unit could not be converted (add_error), so that value has no SI equivalent. Extracted — bisoprolol: kabs 12.2 h -1, CL 3.5 L/h, V 3.6 L, add_error 49.9 ng/mL.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. The base model was simulated, not the covariate effects the record defines. Extracted — bisoprolol: kabs 2.31 h -1, CL 10.4 L/h, V 218 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has bisoprolol, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -70,16 +70,16 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source | covariates |
-|---|---|---|---|---|---|---|---|---|---|
-| Ka (h -1 ) | `Q49` · kabs | 12.2 | h -1 | 0.003389 | 1/s | 1/h | exact (1) | tab_0:row3:col1, tab_0:row3:col2 | — |
-| CL (L/h) | `Q22` · CL | 3.5 | L/h | 9.722e-07 | m3/s | l/h | exact (1) | tab_0:row4:col1, tab_0:row4:col2 | — |
-| V (L) | `Q61` · V | 3.6 | L | 0.0036 | m3 | l | exact (1) | tab_0:row6:col1, tab_0:row6:col2 | linear_fractional on wt=31.8 |
-| Additive (ng/mL) | `Q317` · add_error | 49.9 | ng/mL |  |  | ng/ml | llm (0.5) | tab_0:row20:col1, tab_0:row20:col2 | — |
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
+|---|---|---|---|---|---|---|---|---|
+| Ka (h -1 ) | `Q49` · kabs | 2.31 | h -1 | 0.0006417 | 1/s | 1/h | exact (1) | tab_0:row3:col1, tab_0:row3:col2 |
+| CL (L/h) | `Q22` · CL | 10.4 | L/h | 2.889e-06 | m3/s | l/h | exact (1) | tab_0:row4:col1, tab_0:row4:col2 |
+| V (L) | `Q61` · V | 218 | L | 0.218 | m3 | l | exact (1) | tab_0:row6:col1, tab_0:row6:col2 |
+| theta_v_wt | `Q900` · theta_v_wt | 0.00568 |  |  |  |  |  | tab_0:row7:col1, tab_0:row7:col2 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><td><code>covariates</code></td><td>Parameter-specific covariate effects.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ## Departures & gaps
@@ -88,12 +88,14 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - `defaulted_parameters`: ['F', 'Tlag']
 
 **Interpretation flags:**
-- dropped duplicate Q22 ('Effect of MDRD4 on CL a', value '12.8') — already have one for this compound
-- dropped duplicate Q61 ('Effect of SMI on V b', value '27.1') — already have one for this compound
-- dropped duplicate Q22 ('CL-V correlation', value '63.8') — already have one for this compound
-- dropped unlinked row (NIL): 'Proportional (%)' — extend the ontology if this is a real PK parameter (source ['tab_0:row21:col1'])
+- dropped duplicate Q22 ('Effect of MDRD4 on CL a', value '0.620') — already have one for this compound
+- dropped duplicate Q61 ('Effect of SMI on V b', value '0.715') — already have one for this compound
+- dropped unlinked row (NIL): 'CL-V correlation' — extend the ontology if this is a real PK parameter (source ['tab_0:row13:col1', 'tab_0:row13:col2', 'tab_0:row18:col1', 'tab_0:row18:col2'])
+- routed 'Additive (ng/mL)' → Q317 (add_error) to residual_error — variability estimate, not a structural parameter
+- dropped PD-category row 'Proportional (%)' → Q345 (proportional_odds, category G14) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['tab_0:row21:col1'])
 - NIL: refused to back-fill base 'CL' from footnote/prose loose number None (source ['tab_0:footnote']); the table cell was unparseable — needs review
 - NIL: refused to back-fill base 'V' from footnote/prose loose number None (source ['tab_0:footnote']); the table cell was unparseable — needs review
+- apparent-by-design (ADVISORY, codes unchanged): extravascular dosing with no identifiable F, so these reported disposition parameters are likely apparent unless the model puts first-pass in its structure — Q22 (CL (L/h)); Q61 (V (L))
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=bisoprolol
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
@@ -158,29 +160,29 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 4 |  |
+| C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
+| C2_reference | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['tab_0:row4:col1', 'tab_0:row4:col2'] |
-| C5_dimension_Q317 | pass | [mass] / [length] ** 3 |  | ['tab_0:row20:col1', 'tab_0:row20:col2'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['tab_0:row3:col1', 'tab_0:row3:col2'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['tab_0:row6:col1', 'tab_0:row6:col2'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 3.5 | ['tab_0:row4:col1', 'tab_0:row4:col2'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 10.4 | ['tab_0:row4:col1', 'tab_0:row4:col2'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 3.5 L/h | ['tab_0:row4:col1', 'tab_0:row4:col2'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 3.6 L | ['tab_0:row6:col1', 'tab_0:row6:col2'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 10.4 L/h | ['tab_0:row4:col1', 'tab_0:row4:col2'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 218 L | ['tab_0:row6:col1', 'tab_0:row6:col2'] |
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|---|
-| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_output_variable |  | pass | C_central (measured=bisoprolol) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.2 (2 of 10 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.2 | cross-check contradicted by a second reader: verdict disputed; agreement 0.2 (2 of 10 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| check | scenario | status | expected | obtained | note |
+|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_output_variable |  | pass | C_central (measured=bisoprolol) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -196,16 +198,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_bisoprolol/Bisoprolol_Cvan2016_reference/Bisoprolol_Cvan2016_reference_modelica.zip" download>Bisoprolol_Cvan2016_reference_modelica.zip</a> <span class="pk-size">(4.6 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_bisoprolol/Bisoprolol_Cvan2016_reference/Bisoprolol_Cvan2016_reference_modelica.zip" download>Bisoprolol_Cvan2016_reference_modelica.zip</a> <span class="pk-size">(5.1 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_bisoprolol/Bisoprolol_Cvan2016_reference/Bisoprolol_Cvan2016_reference_fmi.zip" download>Bisoprolol_Cvan2016_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_bisoprolol/Bisoprolol_Cvan2016_reference/Bisoprolol_Cvan2016_reference_matlab.zip" download>Bisoprolol_Cvan2016_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_bisoprolol/Bisoprolol_Cvan2016_reference/Bisoprolol_Cvan2016_reference_matlab_simbio.zip" download>Bisoprolol_Cvan2016_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_bisoprolol/Bisoprolol_Cvan2016_reference/Bisoprolol_Cvan2016_reference_sbml.zip" download>Bisoprolol_Cvan2016_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_bisoprolol/Bisoprolol_Cvan2016_reference/Bisoprolol_Cvan2016_reference_sbml.zip" download>Bisoprolol_Cvan2016_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_bisoprolol/Bisoprolol_Cvan2016_reference/Bisoprolol_Cvan2016_reference_cellml.zip" download>Bisoprolol_Cvan2016_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_bisoprolol/Bisoprolol_Cvan2016_reference/Bisoprolol_Cvan2016_reference_nlmixr2.zip" download>Bisoprolol_Cvan2016_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -219,10 +222,10 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `Tlag` | 0 | s |
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 1.25e-06 | kg |
-| input | model | `Cl` | 9.722e-07 | m3/s |
-| input | model | `VdPerKg` | 5.143e-05 | m3/kg |
-| input | model | `ka` | 0.003389 | 1/s |
+| input | dosing | `adminMass` | 1e-05 | kg |
+| input | model | `Cl` | 2.889e-06 | m3/s |
+| input | model | `VdPerKg` | 0.003114 | m3/kg |
+| input | model | `ka` | 0.0006417 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -251,7 +254,7 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 1.25 mg, single dose, first-order absorption (ka 12.2 /h, F 0.9). Doses in the paper: 1.25–20 mg.
+**Administration: oral** — 10 mg, single dose, first-order absorption (ka 2.31 /h, F 0.9). _The paper's dose was not captured; the default is the WHO ATC DDD 10 mg oral (C07AB07) (defined daily dose)._
 
 <dbs-fmusim paramsurl="drugs/drug_bisoprolol/Bisoprolol_Cvan2016_reference/Bisoprolol_Cvan2016_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_bisoprolol/Bisoprolol_Cvan2016_reference/Bisoprolol_Cvan2016_reference_sim_controls.json"></dbs-fmusim>
 

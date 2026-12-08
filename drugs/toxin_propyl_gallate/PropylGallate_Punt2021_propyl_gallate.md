@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.80).">human + animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Propyl gallate" model-id="PropylGallate_Punt2021_propyl_gallate" status="rejected" stale="false" population="rats and humans (PBK model predictions)" measured-compound="propyl gallate" parameterization="mechanistic" topology="1C"></div>
 
@@ -52,9 +52,13 @@ Punt A, Pinckaers N, Peijnenburg A, Louisse J. Development of a Web-Based Toolbo
 
 ### Reviewer guidance
 
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
+
+Extracted — propyl gallate: MW 212 g/mol.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

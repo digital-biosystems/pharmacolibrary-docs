@@ -20,19 +20,20 @@ Temocapril is an ACE inhibitor, a class of drugs that acts on the renin-angioten
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| temocapril (temocapril and temocaprilat) | parent | 476.609 | C23H28N2O5S2 | DrugBank | [443874](https://pubchem.ncbi.nlm.nih.gov/compound/443874) | Luo_2024 |
-| benazeprilat | metabolite | 396.443 | C22H24N2O5 | PubChem | [5463984](https://pubchem.ncbi.nlm.nih.gov/compound/5463984) | Luo_2024 |
-| cilazaprilat | metabolite | 389.452 | C20H27N3O5 | PubChem | [64766](https://pubchem.ncbi.nlm.nih.gov/compound/64766) | Luo_2024 |
-| enalaprilat | metabolite | 348.399 | C18H24N2O5 | PubChem | [5462501](https://pubchem.ncbi.nlm.nih.gov/compound/5462501) | Luo_2024 |
-| oseltamivir carboxylate | metabolite | 284.356 | C14H24N2O4 | PubChem | [449381](https://pubchem.ncbi.nlm.nih.gov/compound/449381) | Luo_2024 |
-| perindoprilat | metabolite | 340.42 | C17H28N2O5 | PubChem | [72022](https://pubchem.ncbi.nlm.nih.gov/compound/72022) | Luo_2024 |
+| temocapril | parent | 476.609 | C23H28N2O5S2 | DrugBank | [443874](https://pubchem.ncbi.nlm.nih.gov/compound/443874) | Luo_2024 |
+| benazeprilat | metabolite | — (mass units only) | — | — | — | — |
+| cilazaprilat | metabolite | — (mass units only) | — | — | — | — |
+| enalaprilat | metabolite | — (mass units only) | — | — | — | — |
+| oseltamivir carboxylate | metabolite | — (mass units only) | — | — | — | — |
+| perindoprilat | metabolite | — (mass units only) | — | — | — | — |
 | temocaprilat | metabolite | 448.552 | C21H24N2O5S2 | PubChem | [443151](https://pubchem.ncbi.nlm.nih.gov/compound/443151) | Luo_2024 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Luo_2024_reference](drugs/drug_temocapril/Temocapril_Luo2024_reference.md) | — | general linear (no model) | 2 | Luo X et al., Simultaneously Predicting the Pharmacok…, Pharmaceutics (2024) | [10.3390/pharmaceutics16020234](https://doi.org/10.3390/pharmaceutics16020234) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states stomach, duodenum, jejunum, ileum, wal…</sub> | [Luo_2024_nlmixr2lib_pbpk](drugs/drug_temocapril/Temocapril_Luo2024_nlmixr2lib_pbpk.md) | — | nonlinear / manual (no model) | 0 | Luo X et al., Simultaneously Predicting the Pharmacok…, Pharmaceutics (2024) | [10.3390/pharmaceutics16020234](https://doi.org/10.3390/pharmaceutics16020234) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ reference](drugs/drug_temocapril/Temocapril_Luo2024_reference.md) | — | general linear (no model) | 8 |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -53,6 +54,20 @@ Temocapril is an ACE inhibitor, a class of drugs that acts on the renin-angioten
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=temocapril).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `SLC15A1` unknown, `SLCO1A2` unknown | DrugBank actor |
+| distribution | blood-brain barrier | `SLCO1A2` unknown | DrugBank actor |
+| metabolism | liver | `SLCO1B1` transport | PGx paper |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ACE (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -65,13 +80,13 @@ Temocapril is an ACE inhibitor, a class of drugs that acts on the renin-angioten
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 07:38 | 3:06 | 0/1/0 | 0/1/0 | 0/0/1 | 94,871/3,672 | ollama / qwen3.8:27b-mtp-q8_0 | 10 | 9/1 | 1/9 | 0 |
+| 2026-10-07 07:38 | 3:06 | 1/1/0 | 0/1/0 | 0/0/1 | 94,871/3,672 | ollama / qwen3.8:27b-mtp-q8_0 | 10 | 9/1 | 1/9 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 43 matched, 43 returned
 - **screened:** 11  ·  **relevant:** 7
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -121,5 +136,5 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btemocapril%5D&body=Drug%3A%20temocapril%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_temocapril/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btemocapril%5D&amp;body=Drug%3A%20temocapril%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_temocapril%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 07:35 UTC</sub>

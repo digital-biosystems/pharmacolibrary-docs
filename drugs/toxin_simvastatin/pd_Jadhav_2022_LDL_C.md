@@ -18,9 +18,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> Simvastatin dose acts on LDL-C concentration via an indirect response inhibition mechanism that reduces the baseline production or increases the elimination of LDL-C, characterized by a baseline LDL-C of 160.4 mg/dL, an elimination rate constant (kout) of 0.01 h–1, a maximum inhibition effect (Emax) of -0.787, an ED50 of 30.5 mg, and a Hill coefficient of 0.451.
+> The model predicts simvastatin dose (mg) to reduce LDL-C (mg/dL) via an indirect response mechanism, where the drug inhibits the production of the response (kin) proportional to the current response. The fitted parameters for simvastatin include a baseline LDL-C of 160.4 mg/dL, an elimination rate constant (kout) of 0.01 h⁻¹, a maximum effect (Emax) of -0.787, and a half-maximal effective dose (ED50) of 30.5 mg.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Jadhav_2022`
 - **model family:** `indirect_response_ii`
@@ -91,5 +91,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsimvastatin%5D%20pd_Jadhav_2022_LDL_C&body=Drug%3A%20simvastatin%0ARecord%3A%20pd_Jadhav_2022_LDL_C%0APaper%3A%20Jadhav_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_simvastatin/pd_Jadhav_2022_LDL_C%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsimvastatin%5D%20pd_Jadhav_2022_LDL_C&amp;body=Drug%3A%20simvastatin%0ARecord%3A%20pd_Jadhav_2022_LDL_C%0APaper%3A%20Jadhav_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_simvastatin%2Fpd_Jadhav_2022_LDL_C%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Simvastatin](drugs/toxin_simvastatin/)</sub>

@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L04A&quot;,&quot;href&quot;:&quot;atc/L04A.md&quot;},{&quot;label&quot;:&quot;ciclosporin&quot;,&quot;href&quot;:&quot;drugs/drug_ciclosporin/&quot;},{&quot;label&quot;:&quot;Gao_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;pd_Albitar_2022_eGFR&quot;,&quot;label&quot;:&quot;Albitar_2022 \u00b7 eGFR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ciclosporin/pd_Albitar_2022_eGFR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Wan_2025_EASI&quot;,&quot;label&quot;:&quot;Wan_2025 \u00b7 EASI&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ciclosporin/pd_Wan_2025_EASI.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Wan_2025_o_SCORAD&quot;,&quot;label&quot;:&quot;Wan_2025 \u00b7 o-SCORAD&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ciclosporin/pd_Wan_2025_o_SCORAD.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ciclosporin_Gao2022_reference&quot;,&quot;label&quot;:&quot;Gao_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ciclosporin/Ciclosporin_Gao2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Albitar_2022_eGFR&quot;,&quot;label&quot;:&quot;Albitar_2022 \u00b7 eGFR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ciclosporin/pd_Albitar_2022_eGFR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Wan_2025_EASI&quot;,&quot;label&quot;:&quot;Wan_2025 \u00b7 EASI&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ciclosporin/pd_Wan_2025_EASI.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Wan_2025_o_SCORAD&quot;,&quot;label&quot;:&quot;Wan_2025 \u00b7 o-SCORAD&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ciclosporin/pd_Wan_2025_o_SCORAD.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # ciclosporin — `Ciclosporin_Gao2022_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--blue">Simulated</span>
 
-> C2 negative clearance/volume in a covariate scenario or base (implausible — base value or shift is wrong).
-
-<div class="pk-model-meta" hidden drug="ciclosporin" model-id="Ciclosporin_Gao2022_reference" status="rejected" stale="false" population="Chinese pediatric patients with acquired aplastic anemia" measured-compound="cyclosporine" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="ciclosporin" model-id="Ciclosporin_Gao2022_reference" status="simulated" stale="false" population="Chinese pediatric patients with acquired aplastic anemia" measured-compound="cyclosporine" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Gao X, Bian ZL, Qiao XH, Qian XW, Li J, Shen GM et al. Population Pharmacokinetics of Cyclosporine in Chinese Pediatric Patients With Acquired Aplastic Anemia. Frontiers in pharmacology 13:933739 (2022).
@@ -19,19 +17,19 @@ Gao X, Bian ZL, Qiao XH, Qian XW, Li J, Shen GM et al. Population Pharmacokineti
 
 **Population:** Chinese pediatric patients with acquired aplastic anemia · condition acquired aplastic anemia · age group mixed · n = 157.
 
-**Dosing:** 5, 8, 10 mg/kg/day, oral, multiple, every 12 h.
+**Dosing:** 350, 560, 700 mg, oral, multiple, every 12 h.
 
 ## Model
 
-**Structure:** 2-compartment; no model was built for this record.  
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
-**Availability:** No model was generated from this record.
+**Parameters:** 5 extracted.  
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_ciclosporin/Ciclosporin_Gao2022_reference/Ciclosporin_Gao2022_reference.svg" alt="Ciclosporin_Gao2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
-
-<div class="pk-prov-rows" hidden data-keys="kabs_cyclosporine cl_f_cyclosporine v1_f_cyclosporine q_f_cyclosporine v2_f_cyclosporine cl_cyclosporine"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_cyclosporine cl_f_cyclosporine v1_f_cyclosporine q_f_cyclosporine v2_f_cyclosporine"></div>
 
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
@@ -40,13 +38,12 @@ Gao X, Bian ZL, Qiao XH, Qian XW, Li J, Shen GM et al. Population Pharmacokineti
 | VC/F (L) | V1/F | 325 | L | 62.1 (29.3% RSE) |
 | Q/F (L/h) | Q/F | 3.1 | L/h |  |
 | VP/F—(L) | V2/F | 262 | L |  |
-| TBIL on CL (%) | CL | -1.07 |  |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciclosporin/Ciclosporin_Gao2022_reference/Ciclosporin_Gao2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,13 +53,11 @@ Gao X, Bian ZL, Qiao XH, Qian XW, Li J, Shen GM et al. Population Pharmacokineti
 
 ### Reviewer guidance
 
-**C2 negative clearance/volume in a covariate scenario or base (implausible — base value or shift is wrong).**
-
-Extracted — ciclosporin: kabs 1.26 /h, CL/F 29.1 L/h, V1/F 325 L, Q/F 3.1 L/h, V2/F 262 L, CL -1.07.
+**Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
 
 Independently confirmed by `gpt-oss-120b`.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -73,7 +68,6 @@ Independently confirmed by `gpt-oss-120b`.
 | VC/F (L) | `Q290` · V1/F | 325 | L | 0.325 | m3 | l | exact (1) | T2:row3:col1 | 62.1 (29.3% RSE) |
 | Q/F (L/h) | `Q69` · Q/F | 3.1 | L/h | 8.611e-07 | m3/s | l/h | exact (1) | T2:row4:col1 |  |
 | VP/F—(L) | `Q82` · V2/F | 262 | L | 0.262 | m3 | l | llm_confirmed (0.6) | T2:row5:col1 |  |
-| TBIL on CL (%) | `Q22` · CL | -1.07 |  |  |  |  | llm_confirmed (0.6) | T2:row6:col1 |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -82,10 +76,14 @@ Independently confirmed by `gpt-oss-120b`.
 
 ## Departures & gaps
 
+**Deviations:**
+- `defaulted_parameters`: ['Tlag']
+- `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
+
 **Interpretation flags:**
 - table section iiv: 'CL/F (L/h)' routed out of structural estimates ('CV for IIV')
 - table section iiv: 'VC/F (L)' routed out of structural estimates ('CV for IIV')
-- implicit units: 'TBIL on CL (%)' — the LLM proposed '%', whose dimension does not fit Q22; left unset
+- dropped unlinked row (NIL): 'TBIL on CL (%)' — extend the ontology if this is a real PK parameter (source ['T2:row6:col1'])
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=cyclosporine
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
@@ -120,21 +118,32 @@ _All readers agree on the compared fields of this record._
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 6 |  |
+| C0_has_structural_params | pass |  | 5 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C2_base_sign_Q22 | fail |  | -1.07 |  |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['T2:row2:col1'] |
 | C5_dimension_Q290 | pass | [length] ** 3 |  | ['T2:row3:col1'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['T2:row1:col1'] |
 | C5_dimension_Q69 | pass | [length] ** 3 / [time] |  | ['T2:row4:col1'] |
 | C5_dimension_Q82 | pass | [length] ** 3 |  | ['T2:row5:col1'] |
-| C5_unit_missing_Q22 | fail | [length] ** 3 / [time] |  | ['T2:row6:col1'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 29.1 L/h | ['T2:row2:col1'] |
 | C9_phys_window_Q290 | pass | volume within physiological range | 325 L | ['T2:row3:col1'] |
 | C9_phys_window_Q82 | pass | volume within physiological range | 262 L | ['T2:row5:col1'] |
+
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
+| T3_output_variable | pass | C_central (measured=cyclosporine) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 5 scholar param(s) emitted or defaulted | 5 covered | all structural parameters accounted for |
+| T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral | engineer template must match the scholar topology |
+| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -146,13 +155,73 @@ _All readers agree on the compared fields of this record._
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_ciclosporin/Ciclosporin_Gao2022_reference/Ciclosporin_Gao2022_reference_modelica.zip" download>Ciclosporin_Gao2022_reference_modelica.zip</a> <span class="pk-size">(4.5 kB)</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_ciclosporin/Ciclosporin_Gao2022_reference/Ciclosporin_Gao2022_reference_fmi.zip" download>Ciclosporin_Gao2022_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_ciclosporin/Ciclosporin_Gao2022_reference/Ciclosporin_Gao2022_reference_matlab.zip" download>Ciclosporin_Gao2022_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_ciclosporin/Ciclosporin_Gao2022_reference/Ciclosporin_Gao2022_reference_matlab_simbio.zip" download>Ciclosporin_Gao2022_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_ciclosporin/Ciclosporin_Gao2022_reference/Ciclosporin_Gao2022_reference_sbml.zip" download>Ciclosporin_Gao2022_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_ciclosporin/Ciclosporin_Gao2022_reference/Ciclosporin_Gao2022_reference_cellml.zip" download>Ciclosporin_Gao2022_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_ciclosporin/Ciclosporin_Gao2022_reference/Ciclosporin_Gao2022_reference_nlmixr2.zip" download>Ciclosporin_Gao2022_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
+</tbody></table>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+</div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | compound | `MM` | 1.203 | kg/mol |
+| input | dosing | `F` | 1 | 1 |
+| input | dosing | `Tlag` | 0 | s |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 0.00035 | kg |
+| input | model | `Cl` | 8.083e-06 | m3/s |
+| input | model | `VdPerKg` | 0.004643 | m3/kg |
+| input | model | `VdpPerKg` | 0.003743 | m3/kg |
+| input | model | `k12` | 8.611e-07 | m3/s |
+| input | model | `k21` | 8.611e-07 | m3/s |
+| input | model | `ka` | 0.00035 | 1/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `central.C` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Gao X, Bian ZL, Qiao XH, Qian XW, Li J, Shen GM et al. Population Pharmacokinetics of Cyclosporine in Chinese Pediatric Patients With Acquired Aplastic Anemia. Frontiers in pharmacology 13:933739 (2022). [doi:10.3389/fphar.2022.933739](https://doi.org/10.3389/fphar.2022.933739)
+
+**This record:** Pharmacolibrary, model `Ciclosporin_Gao2022_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_ciclosporin/Ciclosporin_Gao2022_reference>
+
+```bibtex
+@misc{pharmacolibrary_CiclosporinGao2022reference,
+  title  = {{Pharmacolibrary model Ciclosporin_Gao2022_reference}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_ciclosporin/Ciclosporin_Gao2022_reference},
+  note   = {Parameters from doi:10.3389/fphar.2022.933739},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 350 mg, single dose, first-order absorption (ka 1.26 /h, F 1). Doses in the paper: 350, 560, 700 mg.
+
+<dbs-fmusim paramsurl="drugs/drug_ciclosporin/Ciclosporin_Gao2022_reference/Ciclosporin_Gao2022_reference_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_ciclosporin/Ciclosporin_Gao2022_reference/Ciclosporin_Gao2022_reference_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `Ciclosporin_Gao2022_reference_params.json` · controls `Ciclosporin_Gao2022_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

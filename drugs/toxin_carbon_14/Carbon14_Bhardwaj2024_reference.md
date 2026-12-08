@@ -107,6 +107,7 @@ The record incorrectly attributes clearance of 266.0 L/h and volume of 1774.0 L 
 | T0_analyte_identity | fail | carbon_14 (or metabolite) | paper about another drug | paper subject is not carbon_14: the screen says the paper does not model this drug: The paper reports quantitative toxicokinetic parameters (clearance, volume of distribution, half-life, mass balance/excretion percentages) f |
 | T2_covariates | skipped |  |  | no covariate effects in record |
 | T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
+| T3_output_variable | pass | C_central (measured=carbon_14) | central.C | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
 | T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |

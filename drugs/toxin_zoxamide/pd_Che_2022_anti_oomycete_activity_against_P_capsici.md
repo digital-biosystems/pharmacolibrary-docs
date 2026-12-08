@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Zoxamide concentration (mg/L) inhibits the measured anti-oomycete activity against *P. capsici*, with an EC50 of 23.15 mg/L. The mechanism is not given in the available paper excerpt.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Che_2022`
 - **model family:** `unknown`
 - **driver:** `conc_no_pk`
@@ -52,6 +56,7 @@ Che Z et al., Synthesis of Hinokitiol Sulfonate Deriv…, Chemistry & biodiversi
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

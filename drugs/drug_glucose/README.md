@@ -17,6 +17,15 @@ Glucose is a simple sugar classified as a diagnostic agent and nutrient, used to
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states X1, X, Z1, Z, xHL1, xHL2, xPER1, xPER2…</sub> | [Bizzotto_2016_nlmixr2lib](drugs/drug_glucose/Glucose_Bizzotto2016_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Bizzotto (2016) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states glc_dose, glc_buffer, glc_gut1, glc_gu…</sub> | [Bosch_2022_nlmixr2lib_liraglutide_qsp](drugs/drug_glucose/Glucose_Bosch2022_nlmixr2lib_liraglutide_qsp.md) | — | nonlinear / manual (no model) | 0 | Bosch (2022) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states glu_pct1, glu_pct2, glu_pct3, glu_pct4…</sub> | [Lu_2014_nlmixr2lib_sglt_qsp](drugs/drug_glucose/Glucose_Lu2014_nlmixr2lib_sglt_qsp.md) | — | nonlinear / manual (no model) | 0 | Lu (2014) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states glucose, insulin, glucagon, target_gcg…</sub> | [Masroor_2019_nlmixr2lib_isis325568_posttreatment](drugs/drug_glucose/Glucose_Masroor2019_nlmixr2lib_isis325568_posttreatment.md) | — | nonlinear / manual (no model) | 0 | Masroor (2019) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states glucose, insulin, glucagon, target_gcg…</sub> | [↳ nlmixr2lib_isis325568_pretreatment](drugs/drug_glucose/Glucose_Masroor2019_nlmixr2lib_isis325568_pretreatment.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states glucose, glucose_peripheral, effect, i…</sub> | [Peng_2014_nlmixr2lib_mk3577](drugs/drug_glucose/Glucose_Peng2014_nlmixr2lib_mk3577.md) | — | nonlinear / manual (no model) | 0 | Peng (2014) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states glucose, glucose_peripheral, insulin,…</sub> | [↳ nlmixr2lib_mk3577_t2dm](drugs/drug_glucose/Glucose_Peng2014_nlmixr2lib_mk3577_t2dm.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states glucose_depot, glucose_transit, glucos…</sub> | [SheikhGhadzi_2017_nlmixr2lib_t2dm_igi_ogtt](drugs/drug_glucose/Glucose_SheikhGhadzi2017_nlmixr2lib_t2dm_igi_ogtt.md) | — | nonlinear / manual (no model) | 0 | SheikhGhadzi (2017) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states glucose, hba1c</sub> | [Stringer_2014_nlmixr2lib_sipoglitazar](drugs/drug_glucose/Glucose_Stringer2014_nlmixr2lib_sipoglitazar.md) | — | nonlinear / manual (no model) | 0 | Stringer (2014) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [McGuire_1976_reference](drugs/drug_glucose/Glucose_McGuire1976_reference.md) | — | 1-compartment (no model) | 0 | McGuire EA et al., Effects of arterial versus venous sampl…, Journal of applied physiolo… (1976) | [10.1152/jappl.1976.41.4.565](https://doi.org/10.1152/jappl.1976.41.4.565) |
 
 ## Pharmacogenomics (PGx)
@@ -53,6 +62,25 @@ Glucose is a simple sugar classified as a diagnostic agent and nutrient, used to
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=glucose).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` transport | PGx paper |
+| distribution | blood-brain barrier | `ABCB1` transport | PGx paper |
+| distribution | placenta | `ABCB1` transport | PGx paper |
+| distribution | testis | `ABCB1` transport | PGx paper |
+| metabolism | kidney | `CYP3A5` metabolism, `UGT1A9` metabolism | PGx paper |
+| metabolism | liver | `CYP1A2` metabolism, `CYP2B6` metabolism, `CYP3A5` metabolism, `SLC22A1` transport, `UGT1A9` metabolism | PGx paper |
+| metabolism | small intestine | `CYP3A5` metabolism | PGx paper |
+| excretion | kidney | `ABCB1` transport, `SLC47A1` transport | PGx paper |
+| excretion | liver | `ABCB1` transport, `SLC47A1` transport | PGx paper |
+| — | kidney | `SLC5A2` transport | PGx paper |
+
+<sub>Actors without a tissue in the table: ABCC8 (target), ADORA2A (target), ARRB1 (target), GLP1R (target), KCNJ11 (target), RASGRP1 (target), SLC2A2 (transport), TCF7L2 (target), UMOD (unknown), UNKNOWN (unknown), ZMIZ1 (unknown).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -65,25 +93,21 @@ Glucose is a simple sugar classified as a diagnostic agent and nutrient, used to
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 15:04 | 30:42 | 0/1/0 | 0/0/0 | 0/0/22 | 1,731,371/148,596 | einfracz / qwen3.8-27b | 75 | 13/88 | 74/1 | 0 |
+| 2026-12-07 22:10 | 0:03 | 9/1/0 | 0/0/0 | 0/0/22 | 2,542/35 | einfracz / qwen3.8-27b | 75 | 13/88 | 74/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 21590 matched, 257 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 10  ·  extracted 0  ·  needs review 9  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_42 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_38 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Erlandsen_2018.pdf` | Erlandsen M et al., Integrated model of insulin and glucose…, Computer methods and progra… (2018) | popPK | 10 | [10.1016/j.cmpb.2017.12.009](https://doi.org/10.1016/j.cmpb.2017.12.009) | [29428063](https://pubmed.ncbi.nlm.nih.gov/29428063) | The paper describes a population pharmacokinetic/pharmacodynamic model for glucose with parameter estimation methods, but the specific numeric parameter values are not present in the provided evidence text. |
-| `McGuire_1976.pdf` | McGuire EA et al., Effects of arterial versus venous sampl…, Journal of applied physiolo… (1976) | popPK | 8 | [10.1152/jappl.1976.41.4.565](https://doi.org/10.1152/jappl.1976.41.4.565) | [985402](https://pubmed.ncbi.nlm.nih.gov/985402) | The study presents a compartmental model for glucose kinetics in humans and reports specific quantitative values for blood transit time and irreversible glucose loss, though explicit clearance/volume parameters are likely in the full text or figures. |
-| `Mari_1994.pdf` | Mari A et al., Glucose absorption and production follo…, Metabolism: clinical and ex… (1994) | popPK | 6 | [10.1016/0026-0495(94)90038-8](https://doi.org/10.1016/0026-0495(94)90038-8) | [7968597](https://pubmed.ncbi.nlm.nih.gov/7968597) | The study models glucose kinetics in humans but reports only methodological comparison metrics (bias, correlation, percent difference) rather than extractable population PK parameter values (CL, V, ka) in the provided text. |
-| `Largajolli_2012.pdf` | Largajolli A et al., Identification of the glucose minimal m…, Annual International Confer… (2012) | popPK | 5 | [10.1109/EMBC.2012.6347235](https://doi.org/10.1109/EMBC.2012.6347235) | [23367170](https://pubmed.ncbi.nlm.nih.gov/23367170) | The paper is a simulation study applying NLMEM methods to the glucose minimal model, which is relevant to glucose PK modeling, but the provided evidence contains no quantitative parameter values (simulation results are likely in the full text or figures not included). |
 | `Al-Saleh_2026.pdf` | Al-Saleh I et al., Associations between exposure to enviro…, International journal of hy… (2026) | pd | 5 | [10.1016/j.ijheh.2025.114720](https://doi.org/10.1016/j.ijheh.2025.114720) | [41353993](https://www.ncbi.nlm.nih.gov/pubmed/41353993) | metadata signals extractable PD data (exposure-response) |
 | `Derendorf_1993.pdf` | Derendorf H et al., Receptor-based pharmacokinetic-pharmaco…, Journal of clinical pharmac… (1993) | pd | 5 | [10.1002/j.1552-4604.1993.tb03930.x](https://doi.org/10.1002/j.1552-4604.1993.tb03930.x) | [8440759](https://www.ncbi.nlm.nih.gov/pubmed/8440759) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Dunne_2015.pdf` | Dunne A et al., The method of averaging applied to phar…, Journal of pharmacokinetics… (2015) | pd | 5 | [10.1007/s10928-015-9426-0](https://doi.org/10.1007/s10928-015-9426-0) | [26142076](https://www.ncbi.nlm.nih.gov/pubmed/26142076) | metadata signals extractable PD data (indirectresponse) |
@@ -123,7 +147,7 @@ _42 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Liang_1992.pdf` | Liang HC et al., "Oxidative stress" response in liver of…, Biochemical and biophysical… (1992) | pgx | 5 | [10.1016/0006-291x(92)91853-i](https://doi.org/10.1016/0006-291x(92)91853-i) | [1540161](https://www.ncbi.nlm.nih.gov/pubmed/1540161) | metadata signals extractable PGX data (CYP1A1) |
 | `Liang_2023.pdf` | Liang S et al., Tacrolimus and Diabetes in Kidney Trans…, Transplantation proceedings (2023) | pgx | 5 | [10.1016/j.transproceed.2023.09.029](https://doi.org/10.1016/j.transproceed.2023.09.029) | [37891021](https://www.ncbi.nlm.nih.gov/pubmed/37891021) | metadata signals extractable PGX data (Cyp3a5) |
 
-<sub>queue written 2026-10-07 14:40 UTC</sub>
+<sub>queue written 2026-12-07 22:09 UTC</sub>
 
 ## Screened and excluded
 
@@ -179,6 +203,7 @@ _42 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Elenjickal_2025 | not_relevant | 0 | 0 | The paper reports a population pharmacokinetic (popPK) model for canagliflozin but does not include any pharmacodynamic (PD) modeling, exposure-response analysis, or numeric PD parameters (e.g., Emax, EC50) for glucose or other endpoints. |
 | PGx | Erbas_2017 | not_relevant | 1 | 10 | The study investigates the association of ACE and AGT polymorphisms with cardiovascular risk and metabolic parameters in acromegaly, but does not report a pharmacogenomic effect of a gene on the PK or PD of a specific drug. |
 | popPK | Erlandsen_2018 | relevant | 10 | 1 | The paper describes a population pharmacokinetic/pharmacodynamic model for glucose with parameter estimation methods, but the specific numeric parameter values are not present in the provided evidence text. |
+| popPK | Fancourt_2015_ACoP | irrelevant | 0 | 0 | The paper models insulin pharmacokinetics and glucose pharmacodynamics (disposal rate) rather than glucose pharmacokinetic disposition parameters. |
 | popPK | Farahmand_2023 | irrelevant | 2 | 0 | The paper presents a control engineering strategy using the Sorensen physiological model for simulation; it does not report empirical pharmacokinetic parameter estimates (e.g., CL, V) derived from dosing studies, and specific numeric values are not provided in the text. |
 | popPK | Fayed_2023 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of N-acetylcysteine (NAC), using glucose only as the context for induced hypoglycemia, and does not report PK parameters for glucose. |
 | PGx | Fediuk_2021 | not_relevant | 4 | 1 | The paper reports a pharmacogenomic effect (UGT1A9 genotype) on the PK parameter (AUC) of ertugliflozin, not glucose. |
@@ -325,6 +350,7 @@ _42 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Weigle_1984 | irrelevant | 0 | 0 | no_text gate: only 84 chars of text extracted (&lt; 400) |
 | popPK | Weigle_1985 | irrelevant | 0 | 0 | no_text gate: only 77 chars of text extracted (&lt; 400) |
 | PD | Weigle_1985 | not_relevant | 0 | 0 | The paper focuses on a mechanistic model of hepatocyte response to glucagon, not a pharmacodynamic or exposure-response analysis for glucose. |
+| popPK | Wilbaux_2015_PAGE | relevant | 7 | 1 | The paper describes a population pharmacokinetic model for glucose in humans using NONMEM, but the specific numeric parameter values (CL, V, Ka, etc.) are not listed in the text, appearing to be in supplementary material or figures not provided. |
 | popPK | Woodworth_1994 | irrelevant | 0 | 0 | no_text gate: only 96 chars of text extracted (&lt; 400) |
 | PGx | Wu_2021 | not_relevant | 0 | 0 | The paper studies drug-drug interactions and metabolism of ilexsaponin A1 in vitro, containing no information on gene variants affecting glucose pharmacokinetics or pharmacodynamics. |
 | popPK | Xiang_2025 | irrelevant | 0 | 0 | The study reports population pharmacokinetic parameters for the immunosuppressant tacrolimus; glucose is measured only as a pharmacodynamic endpoint (fasting plasma glucose) to assess adverse effects, not as the subject drug for PK modeling. |

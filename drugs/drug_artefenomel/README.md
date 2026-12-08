@@ -50,8 +50,10 @@
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [AbdRahman_2019_PAGE_parasitemia](drugs/drug_artefenomel/pd_AbdRahman_2019_PAGE_parasitemia.md) | parasitemia ← artefenomel · direct sigmoid Emax (Hill) effect | — | Azrin N. Abd-Rahman et al., A population pharmacokinetic/pharmacody…, PAGE (2019) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span> | [Burgert_2021_P](drugs/drug_artefenomel/pd_Burgert_2021_P.md) | parasite density ← artefenomel · direct Emax (saturable) effect | — | Burgert L et al., Parasite-Host Dynamics throughout Antim…, Antimicrobial agents and ch… (2021) | [10.1128/aac.01539-20](https://doi.org/10.1128/aac.01539-20) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span> | [Burgert_2021_kret](drugs/drug_artefenomel/pd_Burgert_2021_kret.md) | parasite growth retardation ← artefenomel · direct Emax (saturable) effect | — | Burgert L et al., Parasite-Host Dynamics throughout Antim…, Antimicrobial agents and ch… (2021) | [10.1128/aac.01539-20](https://doi.org/10.1128/aac.01539-20) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kümmel_2018_PAGE_parasite_clearance](drugs/drug_artefenomel/pd_K_mmel_2018_PAGE_parasite_clearance.md) | parasite clearance ← artefenomel · direct sigmoid Emax (Hill) effect | — | Anne Kümmel et al., Building predictive longitudinal PKPD m…, PAGE (2018) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Abd-Rahman_2024_PRU](drugs/drug_artefenomel/pd_Abd_Rahman_2024_PRU.md) | parasitemia ← artefenomel · direct Emax (saturable) effect | ▶ model + simulator | Abd-Rahman AN et al., Characterizing the pharmacological inte…, BMC medicine (2024) | [10.1186/s12916-024-03787-0](https://doi.org/10.1186/s12916-024-03787-0) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Adoke_2021_ACPR](drugs/drug_artefenomel/pd_Adoke_2021_ACPR.md) | PCR-adjusted ACPR at Day 28 ← artefenomel · categorical (graded) response model | — | Adoke Y et al., A randomized, double-blind, phase 2b st…, Malaria journal (2021) | [10.1186/s12936-021-03749-4](https://doi.org/10.1186/s12936-021-03749-4) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Macintyre_2017_ACPR28](drugs/drug_artefenomel/pd_Macintyre_2017_ACPR28.md) | PCR-adjusted adequate clinical and parasitological response at day 28 post-dose (ACPR28) ← artefenomel · categorical (graded) response model | — | Macintyre F et al., A randomised, double-blind clinical pha…, BMC medicine (2017) | [10.1186/s12916-017-0940-3](https://doi.org/10.1186/s12916-017-0940-3) |
@@ -69,7 +71,7 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 10:55 | 11:30 | 3/3/0 | 6/0/0 | 0/0/0 | 539,425/36,870 | einfracz / qwen3.8-27b | 24 | 1/23 | 24/0 | 0 |
+| 2026-12-07 15:46 | 0:14 | 3/3/0 | 8/0/0 | 0/0/0 | 6,864/1,753 | einfracz / qwen3.8-27b | 24 | 1/23 | 24/0 | 0 |
 
 ## Coverage
 
@@ -84,6 +86,7 @@
 |---|---|---|---|---|---|
 | popPK | Abd-Rahman_2020 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of chloroquine and its metabolite desethylchloroquine, not artefenomel. |
 | popPK | Abd-Rahman_2024 | relevant | 9 | 2 | The paper describes a population PK/PD study of artefenomel in humans and mentions specific PK parameters (CL/F, Vz/F, t1/2), but the numeric values are contained in supplementary tables (S4, S6) and data files not provided in the evidence. |
+| popPK | AbdRahman_2019_PAGE | relevant | 9 | 0 | The study presents a population PK/PD model for artefenomel, but specific numeric disposition parameters (CL, V, Q, ka) are described qualitatively rather than provided as readable numeric values in the text. |
 | popPK | Adoke_2021 | irrelevant | 2 | 0 | The study is a clinical efficacy trial where PK parameters (CL, V, half-life) are not quantitatively reported in the text or tables; only qualitative exposure-response relationships and drug concentrations are discussed. |
 | PGx | Bower-Lepts_2026 | not_relevant | 0 | 0 | The paper reports a parasite genetic mechanism (K13 mutations) driving resistance to the drug, which is not a pharmacogenomic effect on a pharmacokinetic/pharmacodynamic parameter. |
 | popPK | Burgert_2020 | irrelevant | 2 | 0 | The study focuses on within-host parasite dynamics and pharmacodynamic models (EC50, Emax) for artefenomel, but does not report quantitative pharmacokinetic disposition parameters (e.g., clearance, volume) for the drug itself; PK parameters were fixed from literature/supplementary material not fully provided here. |
@@ -95,6 +98,7 @@
 | popPK | Demarta-Gatsi_2023 | irrelevant | 0 | 0 | The paper is a study of antimalarial drug combinations in humanized mice that uses drug exposure (AUC) as a variable for efficacy modeling but does not report quantitative pharmacokinetic parameters (clearance, volume, rate constants) for artefenomel. |
 | popPK | Gansane_2023 | irrelevant | 3 | 1 | The study reports parasite clearance kinetics and efficacy outcomes rather than quantitative pharmacokinetic parameters (CL, V, ka) for artefenomel, with individual exposure data referenced in supplementary files not provided. |
 | popPK | Kim_2017 | irrelevant | 0 | 0 | The paper is a discovery/structure-activity report describing the chemical development of artefenomel and lacks any quantitative pharmacokinetic parameter values. |
+| popPK | Kümmel_2018_PAGE | irrelevant | 4 | 1 | The paper describes a PKPD model for artefenomel but is a poster abstract that does not provide the actual numeric PK parameter estimates (CL, V, etc.) in the text. |
 | popPK | Macintyre_2017 | irrelevant | 2 | 1 | The paper is a Phase II clinical trial focused on efficacy and safety, where PK results are described qualitatively or in relation to parasite clearance; specific quantitative PK parameters (CL, V, ka) for artefenomel are not reported in the provided text or tables, likely residing in supplementary material. |
 | popPK | McCarthy_2017 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of DSM265, not artefenomel; artefenomel is only mentioned as a reference to a fast-acting agent in the background. |
 | popPK | McCarthy_2020 | irrelevant | 0 | 0 | The paper focuses on the pharmacokinetics of MMV390048; artefenomel is only mentioned in passing as a comparator for parasite clearance rates in a different study. |

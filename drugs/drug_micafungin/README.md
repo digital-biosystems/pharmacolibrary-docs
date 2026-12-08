@@ -21,12 +21,13 @@ It is widely used and authorised in the European Union.
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| micafungin | parent | 1270.27 | C56H71N9O23S | DrugBank | [477468](https://pubchem.ncbi.nlm.nih.gov/compound/477468) | Albanell-Fernández_2025 |
+| micafungin | parent | 1270.27 | C56H71N9O23S | DrugBank | [477468](https://pubchem.ncbi.nlm.nih.gov/compound/477468) | Albanell-Fernández_2025, Martial_2016_PAGE |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Martial_2016_PAGE_reference](drugs/drug_micafungin/Micafungin_Martial2016_reference.md) | — | 2-compartment (no model) | 6 | Martial LC et al., Population PK model and pharmacokinetic…, PAGE (2016) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: Cl, Vd left at base-class defaults</sub> | [Albanell-Fernández_2025_dowell_2004_46](drugs/drug_micafungin/Micafungin_AlbanellFernndez2025_dowell_2004_46.md) | held back | 1-compartment, IV | 0 | Albanell-Fernández M, Echinocandins Pharmacokinetics: A Compr…, Clinical pharmacokinetics (2025) | [10.1007/s40262-024-01461-5](https://doi.org/10.1007/s40262-024-01461-5) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: Cl, Vd left at base-class defaults</sub> | [↳ dupont_2017_45](drugs/drug_micafungin/Micafungin_AlbanellFernndez2025_dupont_2017_45.md) | held back | 1-compartment, IV | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: Cl, Vd left at base-class defaults</sub> | [↳ garbez_2021_16](drugs/drug_micafungin/Micafungin_AlbanellFernndez2025_garbez_2021_16.md) | held back | 1-compartment, IV | 0 |  |  |
@@ -84,26 +85,24 @@ It is widely used and authorised in the European Union.
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 12:46 | 10:08 | 37/0/0 | 2/0/0 | 0/0/0 | 332,578/20,400 | einfracz / qwen3.8-27b | 8 | 0/8 | 8/0 | 0 |
+| 2026-12-07 19:13 | 2:59 | 38/0/0 | 2/0/0 | 0/0/0 | 22,524/6,011 | einfracz / qwen3.8-27b | 8 | 0/8 | 8/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 65 matched, 20 returned
-- **screened:** 2  ·  **relevant:** 2
-- **records:** 37  ·  extracted 0  ·  needs review 37  ·  rejected 0  ·  stale 0
+- **screened:** 3  ·  **relevant:** 3
+- **records:** 38  ·  extracted 1  ·  needs review 37  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Hope_2010.pdf` | Hope WW et al., Population pharmacokinetics of micafung…, Antimicrobial agents and ch… (2010) | popPK | 10 | [10.1128/AAC.01679-09](https://doi.org/10.1128/AAC.01679-09) | [20308367](https://pubmed.ncbi.nlm.nih.gov/20308367) | The study describes a population PK model and mentions specific parameter trends, but the specific numeric values for clearance, volume, or intercompartmental clearance are not explicitly listed in the provided text. |
-| `Mainas_2020.pdf` | Mainas E et al., Comparative pharmacokinetics of the thr…, The Journal of antimicrobia… (2020) | popPK | 9 | [10.1093/jac/dkaa265](https://doi.org/10.1093/jac/dkaa265) | [32696036](https://pubmed.ncbi.nlm.nih.gov/32696036) | The study reports quantitative PK parameters (AUC24) and discusses Clearance (CL) and Volume (V) contributions for micafungin in humans, but specific numeric values for CL and V are not explicitly listed in the abstract text. |
-| `Wei_2023.pdf` | Wei XC et al., Assessment of micafungin dosage regimen…, Journal of chemotherapy (Fl… (2023) | popPK | 5 | [10.1080/1120009X.2023.2212986](https://doi.org/10.1080/1120009X.2023.2212986) | [37190751](https://pubmed.ncbi.nlm.nih.gov/37190751) | The study uses micafungin PK parameters for Monte Carlo simulations, but the specific numeric PK values (CL, V, etc.) are not provided in the evidence; they are likely in the methods or supplementary material. |
+| `Martial_2016_PAGE.pdf` | Martial LC et al., Population PK model and pharmacokinetic…, PAGE (2016) | popPK | 10 |  |  | The paper reports a complete population PK model with explicit numeric values for CL, V1, V2, and Q for micafungin in ICU patients. |
 
-<sub>queue written 2026-10-07 12:37 UTC</sub>
+<sub>queue written 2026-12-07 19:10 UTC</sub>
 
 ## Screened and excluded
 
@@ -112,6 +111,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Beredaki_2023 | irrelevant | 3 | 0 | The study is an in vitro PK/PD model determining MIC breakpoints and pharmacodynamic indices (fAUC/MIC), rather than reporting quantitative disposition parameters (CL, V, Q) for micafungin; specific PK values are either simulated or referenced from other studies. |
 | popPK | Beredaki_2024 | irrelevant | 1 | 0 | The study is an in vitro pharmacodynamic (PD) model that simulates PK profiles to assess efficacy, rather than measuring population pharmacokinetic parameters (CL, V, ka) for micafungin in vivo. |
 | popPK | Caballero_2023 | irrelevant | 0 | 0 | The study is an in vitro PK/PD modeling study where micafungin is a co-administered drug, and no quantitative PK parameters (CL, V, etc.) for micafungin are reported or extracted. |
+| popPK | Gastine_2017_PAGE | relevant | 10 | 3 | Reports a population PK model for micafungin in humans with specific quantitative covariate effects (e.g., SOFA impact on CL and V1), but lacks the primary parameter estimates (CL, V, Q, ka, t1/2) which are likely in the full paper or figures not provided. |
 | popPK | Gumbo_2007 | irrelevant | 2 | 0 | This is a review article summarizing the impact of PK/PD on dosing strategies; it discusses findings from other studies but does not provide original quantitative PK parameter values (CL, V, etc.) for micafungin in the text. |
 | popPK | Gumbo_2015 | irrelevant | 2 | 0 | The text is a review/opinion piece that cites literature values (e.g., t1/2 = 14h) but does not report original quantitative PK parameters (CL, V, Q, ka) or a compartmental model derived from the study. |
 | popPK | Hope_2010 | relevant | 10 | 3 | The study describes a population PK model and mentions specific parameter trends, but the specific numeric values for clearance, volume, or intercompartmental clearance are not explicitly listed in the provided text. |
@@ -129,4 +129,4 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmicafungin%5D&amp;body=Drug%3A%20micafungin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_micafungin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 12:37 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 19:12 UTC</sub>

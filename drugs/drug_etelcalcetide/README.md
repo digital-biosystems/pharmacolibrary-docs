@@ -39,7 +39,21 @@ Etelcalcetide is a calcimimetic agent indicated for secondary hyperparathyroidis
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Chen_2016_ACoP_4_cCa](drugs/drug_etelcalcetide/pd_Chen_2016_ACoP_4_cCa.md) | corrected serum calcium ← etelcalcetide · indirect response — drug inhibits the production of corrected serum calcium | — | Ping Chen et al., Population Pharmacokinetics and Pharmac… (2016) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Chen_2016_ACoP_4_iPTH](drugs/drug_etelcalcetide/pd_Chen_2016_ACoP_4_iPTH.md) | intact PTH ← etelcalcetide · indirect response — drug inhibits the loss of intact PTH | — | Ping Chen et al., Population Pharmacokinetics and Pharmac… (2016) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Chen_2018_PTH](drugs/drug_etelcalcetide/pd_Chen_2018_PTH.md) | serum parathyroid hormone ← etelcalcetide · indirect response — drug inhibits the production of serum parathyroid hormone | — | Chen P et al., Population Pharmacokinetic and Pharmaco…, Clinical pharmacokinetics (2018) | [10.1007/s40262-017-0550-4](https://doi.org/10.1007/s40262-017-0550-4) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=etelcalcetide).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: CASR (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,7 +67,7 @@ Etelcalcetide is a calcimimetic agent indicated for secondary hyperparathyroidis
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:28 | 0:39 | 1/0/0 | 1/0/0 | 0/0/0 | 21,290/1,780 | einfracz / qwen3.8-27b | 2 | 1/1 | 1/1 | 0 |
+| 2026-12-08 00:37 | 0:19 | 1/0/0 | 3/0/0 | 0/0/0 | 6,864/2,497 | einfracz / qwen3.8-27b | 2 | 1/1 | 1/1 | 0 |
 
 ## Coverage
 
@@ -68,15 +82,16 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Chen_2018.pdf` | Chen P et al., Population Pharmacokinetic and Pharmaco…, Clinical pharmacokinetics (2018) | popPK | 10 | [10.1007/s40262-017-0550-4](https://doi.org/10.1007/s40262-017-0550-4) | [28508378](https://pubmed.ncbi.nlm.nih.gov/28508378) | The paper reports a population PK model for etelcalcetide with specific numeric values for clearance (0.472 L/h) and central volume of distribution (49.9 L) provided in the text. |
+| `Chen_2016_ACoP_4.pdf` | Ping Chen et al., Population Pharmacokinetics and Pharmac… (2016) | popPK | 9 |  |  | The paper is a population PK/PD study of etelcalcetide in humans, but the text only provides turnover half-lives for PD markers (iPTH, cCa) and lacks specific numeric values for etelcalcetide PK parameters (CL, V), which are likely in the full paper or supplementary material. |
 
-<sub>queue written 2026-10-07 10:27 UTC</sub>
+<sub>queue written 2026-12-08 00:37 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Chen_2016 | irrelevant | 4 | 2 | The paper reports a population PK/PD model for etelcalcetide in humans, but the specific PK parameter values (CL, V, Q) are stated to have been developed previously and are not provided in the text, which focuses on PD parameters. |
+| popPK | Chen_2016_ACoP_4 | relevant | 9 | 1 | The paper is a population PK/PD study of etelcalcetide in humans, but the text only provides turnover half-lives for PD markers (iPTH, cCa) and lacks specific numeric values for etelcalcetide PK parameters (CL, V), which are likely in the full paper or supplementary material. |
 | popPK | Harada_2019 | irrelevant | 0 | 0 | The paper focuses on the in vitro pharmacological profile and in vivo pharmacodynamic effects (PTH/Ca levels) rather than pharmacokinetic disposition parameters. |
 | popPK | Wu_2017 | relevant | 7 | 2 | The paper describes a population PK model and provides mass balance data (50.8% in dialysate) but lacks explicit numeric values for clearance, volume, or half-life in the provided text. |
 | popPK | Wu_2018 | irrelevant | 3 | 2 | The paper is a clinical pharmacokinetics/pharmacodynamics review/summary that describes qualitative mechanisms (dialysis clearance, albumin binding) and efficacy, but does not report specific numeric compartmental parameters (CL, V, Q, ka) for etelcalcetide, mentioning only a qualitative half-life range and qualitative clearance mechanisms. |

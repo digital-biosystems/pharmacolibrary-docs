@@ -25,11 +25,15 @@ Kondo S, Fukasawa T, Yasui-Furukori N, Aoshima T, Suzuki A, Inoue Y et al. Induc
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cmax_etizolam auc_etizolam t1_2z_etizolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | peak plasma concentration | Cmax | 17.5 | ng/ml |
 | total area under the plasma concentration-time curve | AUC∞ | 194.8 | ng h/ml |
 | elimination half-life | t1/2z | 11.1 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_etizolam/Etizolam_Kondo2005_reference/Etizolam_Kondo2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -129,6 +133,7 @@ Only the abstract was available, so reported summary statistics stand in for a f
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_etizolam/Etizolam_Kondo2005_reference/Etizolam_Kondo2005_reference_sbml.zip" download>Etizolam_Kondo2005_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_etizolam/Etizolam_Kondo2005_reference/Etizolam_Kondo2005_reference_cellml.zip" download>Etizolam_Kondo2005_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -180,5 +185,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Betizolam%5D%20Etizolam_Kondo2005_reference&body=Drug%3A%20etizolam%0ARecord%3A%20Etizolam_Kondo2005_reference%0APaper%3A%20Kondo_2005%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_etizolam/Etizolam_Kondo2005_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Betizolam%5D%20Etizolam_Kondo2005_reference&amp;body=Drug%3A%20etizolam%0ARecord%3A%20Etizolam_Kondo2005_reference%0APaper%3A%20Kondo_2005%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_etizolam%2FEtizolam_Kondo2005_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 16:24 UTC</sub>

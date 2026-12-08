@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01D&quot;,&quot;href&quot;:&quot;atc/J01D.md&quot;},{&quot;label&quot;:&quot;cefazolin&quot;,&quot;href&quot;:&quot;drugs/drug_cefazolin/&quot;},{&quot;label&quot;:&quot;Lanoisel\u00e9e_2021 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cefazolin_Ryan2022_reference&quot;,&quot;label&quot;:&quot;Ryan_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefazolin/Cefazolin_Ryan2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefazolin_Santavy2023_reference&quot;,&quot;label&quot;:&quot;Santavy_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefazolin/Cefazolin_Santavy2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Smith_2024_Kmax_ECs&quot;,&quot;label&quot;:&quot;Smith_2024 \u00b7 Kmax,ECs&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cefazolin/pd_Smith_2024_Kmax_ECs.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Smith_2024_Kmax_SC&quot;,&quot;label&quot;:&quot;Smith_2024 \u00b7 Kmax,SC&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cefazolin/pd_Smith_2024_Kmax_SC.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cefazolin_OHanlon2023_reference&quot;,&quot;label&quot;:&quot;OHanlon_2023_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefazolin/Cefazolin_OHanlon2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefazolin_Ryan2022_reference&quot;,&quot;label&quot;:&quot;Ryan_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefazolin/Cefazolin_Ryan2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Smith_2024_Kmax_ECs&quot;,&quot;label&quot;:&quot;Smith_2024 \u00b7 Kmax,ECs&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cefazolin/pd_Smith_2024_Kmax_ECs.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Smith_2024_Kmax_SC&quot;,&quot;label&quot;:&quot;Smith_2024 \u00b7 Kmax,SC&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cefazolin/pd_Smith_2024_Kmax_SC.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Only volume was extracted — no clearance.
+> Only volume was extracted — no clearance; λ1 has no unit.
 
 <div class="pk-model-meta" hidden drug="cefazolin" model-id="Cefazolin_Lanoisele2021_reference" status="needs_review" stale="false" population="adults undergoing total hip arthroplasty" measured-compound="cefazolin" parameterization="mechanistic" topology="2C"></div>
 
@@ -19,25 +19,26 @@ Lanoiselée J, Chaux R, Hodin S, Bourayou S, Gibert A, Philippot R et al. Popula
 
 **Population:** adults undergoing total hip arthroplasty · condition total hip arthroplasty · age group adult · n = 100.
 
-**Dosing:** 2000 mg, iv, single.
+**Dosing:** 1000, 2000, 4000 mg, iv, multiple, every 4 h.
 
 ## Model
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v1_cefazolin q_cefazolin v2_cefazolin"></div>
+<div class="pk-prov-rows" hidden data-keys="1_cefazolin v1_cefazolin q_cefazolin v2_cefazolin"></div>
 
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
-| Vc (L) | V1 | 5.2 | L | 7.93 | 57 (9.92% RSE) |
-| Q (L/h) | Q | 10.9 | L/h | 11.2 | 66 (15.6% RSE) |
-| Vp (L) | V2 | 4.56 | L | 3.99 | 10 (31.8% RSE) |
+| Ɵ1 | λ1 | 2.87 |  | 3.92 |  |
+| Vc (L) | V1 | 4.97 | L | 7.93 | 59 (9.92% RSE) |
+| Q (L/h) | Q | 10.5 | L/h | 11.2 | 60 (15.6% RSE) |
+| Vp (L) | V2 | 4.73 | L | 3.99 | 15 (31.8% RSE) |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefazolin/Cefazolin_Lanoisele2021_reference/Cefazolin_Lanoisele2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -53,9 +54,9 @@ Lanoiselée J, Chaux R, Hodin S, Bourayou S, Gibert A, Philippot R et al. Popula
 
 ### Reviewer guidance
 
-**Only volume was extracted — no clearance.**
+**Only volume was extracted — no clearance; λ1 has no unit.**
 
-A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Extracted — cefazolin: V1 5.2 L, Q 10.9 L/h, V2 4.56 L.
+A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Without a unit the value cannot be converted, so the model cannot use it. Extracted — cefazolin: λ1 2.87, V1 4.97 L, Q 10.5 L/h, V2 4.73 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has cefazolin, the second reading unknown; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -65,9 +66,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source | IIV |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Vc (L) | `Q63` · V1 | 5.2 | L | 0.0052 | m3 | l | 7.93 | exact (1) | Tab2:row5:col1, Tab2:row5:col2 | 57 (9.92% RSE) |
-| Q (L/h) | `Q30` · Q | 10.9 | L/h | 3.028e-06 | m3/s | l/h | 11.2 | exact (1) | Tab2:row6:col1, Tab2:row6:col2 | 66 (15.6% RSE) |
-| Vp (L) | `Q64` · V2 | 4.56 | L | 0.00456 | m3 | l | 3.99 | exact (1) | Tab2:row7:col1, Tab2:row7:col2 | 10 (31.8% RSE) |
+| Ɵ1 | `Q67` · λ1 | 2.87 |  |  |  |  | 3.92 | llm (0.6) | Tab2:row3:col1, Tab2:row3:col2 |  |
+| Vc (L) | `Q63` · V1 | 4.97 | L | 0.00497 | m3 | l | 7.93 | exact (1) | Tab2:row5:col1, Tab2:row5:col2 | 59 (9.92% RSE) |
+| Q (L/h) | `Q30` · Q | 10.5 | L/h | 2.917e-06 | m3/s | l/h | 11.2 | exact (1) | Tab2:row6:col1, Tab2:row6:col2 | 60 (15.6% RSE) |
+| Vp (L) | `Q64` · V2 | 4.73 | L | 0.00473 | m3 | l | 3.99 | exact (1) | Tab2:row7:col1, Tab2:row7:col2 | 15 (31.8% RSE) |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -77,9 +79,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 ## Departures & gaps
 
 **Interpretation flags:**
-- dropped unlinked row (NIL): 'Ɵ1' — extend the ontology if this is a real PK parameter (source ['Tab2:row3:col1', 'Tab2:row3:col2'])
-- dropped unlinked row (NIL): 'Ɵ2' — extend the ontology if this is a real PK parameter (source ['Tab2:row4:col1', 'Tab2:row4:col2'])
+- column 'estimate (% rse)' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- dropped 'Ɵ2' → Q99 = 0: a clearance of 0 is not a parameter value (source ['Tab2:row4:col1', 'Tab2:row4:col2'])
 - dropped unlinked row (NIL): 'BIC' — extend the ontology if this is a real PK parameter (source ['Tab2:row14:col1', 'Tab2:row14:col2'])
+- implicit units: 'Ɵ1' — the LLM proposed 'L/h', whose dimension does not fit Q67; left unset
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=cefazolin
 
 **Extraction notes:**
@@ -122,15 +125,16 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 3 |  |
+| C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Tab2:row6:col1', 'Tab2:row6:col2'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Tab2:row5:col1', 'Tab2:row5:col2'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Tab2:row7:col1', 'Tab2:row7:col2'] |
+| C5_unit_missing_Q67 | fail | 1 / [time] |  | ['Tab2:row3:col1', 'Tab2:row3:col2'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q63 | pass | volume within physiological range | 5.2 L | ['Tab2:row5:col1', 'Tab2:row5:col2'] |
-| C9_phys_window_Q64 | pass | volume within physiological range | 4.56 L | ['Tab2:row7:col1', 'Tab2:row7:col2'] |
+| C9_phys_window_Q63 | pass | volume within physiological range | 4.97 L | ['Tab2:row5:col1', 'Tab2:row5:col2'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 4.73 L | ['Tab2:row7:col1', 'Tab2:row7:col2'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -152,6 +156,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

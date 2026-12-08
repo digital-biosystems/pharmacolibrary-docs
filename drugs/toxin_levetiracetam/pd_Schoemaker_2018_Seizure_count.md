@@ -18,9 +18,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> Levetiracetam plasma concentrations reduce seizure counts via a negative binomial model with an inhibitory Emax relationship, where the drug effect is applied to a subset of patients defined by a mixture fraction of 0.335. The model specifies an Emax of -95.6% change and an EC50 of 31.4 mg/L.
+> Levetiracetam concentrations (mg/L) inhibit daily seizure counts (count/day) via a direct Emax model, where the drug effect is superimposed on a placebo response and separated into responder and placebo-like subpopulations using a mixture fraction of 0.335. Key parameters include an EC50 of 31.4 mg/L, an Emax of -95.6% change, a baseline seizure rate (S0) of 0.337 day-1, and a placebo effect of -14.8% change.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Schoemaker_2018`
 - **model family:** `emax`
@@ -97,6 +97,7 @@ Advisory:
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_levetiracetam/Levetiracetam_Schoemaker2018_PD_seizure_count/Levetiracetam_Schoemaker2018_PD_seizure_count_sbml.zip" download>Levetiracetam_Schoemaker2018_PD_seizure_count_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_levetiracetam/Levetiracetam_Schoemaker2018_PD_seizure_count/Levetiracetam_Schoemaker2018_PD_seizure_count_cellml.zip" download>Levetiracetam_Schoemaker2018_PD_seizure_count_cellml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -122,5 +123,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevetiracetam%5D%20pd_Schoemaker_2018_Seizure_count&body=Drug%3A%20levetiracetam%0ARecord%3A%20pd_Schoemaker_2018_Seizure_count%0APaper%3A%20Schoemaker_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_levetiracetam/pd_Schoemaker_2018_Seizure_count%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevetiracetam%5D%20pd_Schoemaker_2018_Seizure_count&amp;body=Drug%3A%20levetiracetam%0ARecord%3A%20pd_Schoemaker_2018_Seizure_count%0APaper%3A%20Schoemaker_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_levetiracetam%2Fpd_Schoemaker_2018_Seizure_count%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Levetiracetam](drugs/toxin_levetiracetam/)</sub>

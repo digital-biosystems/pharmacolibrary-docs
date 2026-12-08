@@ -13,9 +13,20 @@ Inclisiran is a small interfering RNA lipid-modifying agent used to treat hyperc
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q48969359](https://www.wikidata.org/wiki/Q48969359), [Wikipedia](https://en.wikipedia.org/wiki/Inclisiran?oldid=1379579447) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Sten_2023 · CL/F</text><circle cx="270.7" cy="30.0" r="4" fill="#78909c"><title>Sten_2023 · CL/F: 17 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sten_2023 · CL/F</text><circle cx="311.9" cy="46.0" r="4" fill="#78909c"><title>Sten_2023 · CL/F: 22.3 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Sten_2023 · CL/F</text><circle cx="337.0" cy="62.0" r="4" fill="#78909c"><title>Sten_2023 · CL/F: 26.3 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Sten_2023 · CL/F</text><circle cx="383.0" cy="78.0" r="4" fill="#78909c"><title>Sten_2023 · CL/F: 35.6 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Sten_2023 · V1/F</text><circle cx="370.6" cy="30.0" r="4" fill="#78909c"><title>Sten_2023 · V1/F: 32.8 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sten_2023 · V1/F</text><circle cx="372.4" cy="46.0" r="4" fill="#78909c"><title>Sten_2023 · V1/F: 33.2 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Sten_2023 · V1/F</text><circle cx="395.7" cy="62.0" r="4" fill="#78909c"><title>Sten_2023 · V1/F: 38.7 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Sten_2023 · V1/F</text><circle cx="409.6" cy="78.0" r="4" fill="#78909c"><title>Sten_2023 · V1/F: 42.4 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Sten_2023_nlmixr2lib_renalmild](drugs/drug_inclisiran/Inclisiran_Sten2023_nlmixr2lib_renalmild.md) | — | 1-compartment (no model) | 3 | Sten (2023) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [↳ nlmixr2lib_renalmoderate](drugs/drug_inclisiran/Inclisiran_Sten2023_nlmixr2lib_renalmoderate.md) | — | 1-compartment (no model) | 3 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [↳ nlmixr2lib_renalnormal](drugs/drug_inclisiran/Inclisiran_Sten2023_nlmixr2lib_renalnormal.md) | — | 1-compartment (no model) | 3 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [↳ nlmixr2lib_renalsevere](drugs/drug_inclisiran/Inclisiran_Sten2023_nlmixr2lib_renalsevere.md) | — | 1-compartment (no model) | 3 |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -23,6 +34,17 @@ _not available_
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Gosselin_2023_LDL_C](drugs/drug_inclisiran/pd_Gosselin_2023_LDL_C.md) | low-density lipoprotein cholesterol ← inclisiran · indirect response — drug inhibits the production of low-density lipoprotein cholesterol | — | Gosselin NH et al., Translational Population-Pharmacodynami…, Clinical pharmacology and t… (2023) | [10.1002/cpt.2774](https://doi.org/10.1002/cpt.2774) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Gosselin_2023_PCSK9](drugs/drug_inclisiran/pd_Gosselin_2023_PCSK9.md) | proprotein convertase subtilisin/kexin type 9 ← inclisiran · indirect response — drug inhibits the production of proprotein convertase subtilisin/kexin type 9 | — | Gosselin NH et al., Translational Population-Pharmacodynami…, Clinical pharmacology and t… (2023) | [10.1002/cpt.2774](https://doi.org/10.1002/cpt.2774) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=inclisiran).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: PCSK9 (antisense oligonucleotide).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -36,13 +58,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:30 | 0:02 | 0/0/0 | 0/2/0 | 0/0/0 | 4,882/122 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 02:30 | 0:02 | 4/0/0 | 0/2/0 | 0/0/0 | 4,882/122 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 6 matched, 6 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 4  ·  extracted 4  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

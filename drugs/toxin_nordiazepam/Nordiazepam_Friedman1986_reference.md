@@ -33,11 +33,15 @@ Friedman H, Abernethy DR, Greenblatt DJ, Shader RI. The pharmacokinetics of diaz
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_desmethyldiazepam_nordiazepam v_f_desmethyldiazepam_nordiazepam cl_f_desmethyldiazepam_nordiazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | DZ half-life plasma | t1/2z | 0.88 | h |
 | Apparent volume of distribution | V/F | 19.3 | 1/kg |
 | apparent total clearance | CL/F | 255 | ml/kg/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_nordiazepam/Nordiazepam_Friedman1986_reference/Nordiazepam_Friedman1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -164,5 +168,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnordiazepam%5D%20Nordiazepam_Friedman1986_reference&body=Drug%3A%20nordiazepam%0ARecord%3A%20Nordiazepam_Friedman1986_reference%0APaper%3A%20Friedman_1986%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_nordiazepam/Nordiazepam_Friedman1986_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnordiazepam%5D%20Nordiazepam_Friedman1986_reference&amp;body=Drug%3A%20nordiazepam%0ARecord%3A%20Nordiazepam_Friedman1986_reference%0APaper%3A%20Friedman_1986%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_nordiazepam%2FNordiazepam_Friedman1986_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 08:45 UTC</sub>

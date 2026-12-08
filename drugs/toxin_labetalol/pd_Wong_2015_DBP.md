@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper does not state the mechanism, so the relationship between labetalol dose and diastolic blood pressure cannot be defined mechanistically from the provided text. A fixed blood pressure lowering effect of 7 mm Hg is observed with labetalol dosing, but no potency or rate parameters are reported.
+> The record indicates that labetalol acts as a driver to inhibit diastolic blood pressure (DBP), but no pharmacokinetic concentration, dose-response curve parameters (such as EC50), or rate constants (such as ke0) are provided. As the paper is not available and the model family is unknown, the specific mechanism of action (e.g., production vs. inhibition) and functional effect form cannot be determined from the provided data.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Wong_2015`
 - **model family:** `unknown`
@@ -55,6 +55,7 @@ Wong GW et al., Blood pressure lowering efficacy of dua…, The Cochrane databas
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -66,5 +67,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blabetalol%5D%20pd_Wong_2015_DBP&body=Drug%3A%20labetalol%0ARecord%3A%20pd_Wong_2015_DBP%0APaper%3A%20Wong_2015%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_labetalol/pd_Wong_2015_DBP%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blabetalol%5D%20pd_Wong_2015_DBP&amp;body=Drug%3A%20labetalol%0ARecord%3A%20pd_Wong_2015_DBP%0APaper%3A%20Wong_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_labetalol%2Fpd_Wong_2015_DBP%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Labetalol](drugs/toxin_labetalol/)</sub>

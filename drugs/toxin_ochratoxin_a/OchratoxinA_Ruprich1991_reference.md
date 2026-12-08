@@ -30,6 +30,8 @@ Ruprich J, Kosutzký J, Ostrý V, Kosutzká E. [Long-term administration of the 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="body_burden_ochratoxin_a a1_ochratoxin_a t1_2_ochratoxin_a cl_ochratoxin_a v_f_ochratoxin_a tlag_ochratoxin_a"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | level of OA residues | body_burden | 5 | micrograms per kg |
@@ -38,6 +40,8 @@ Ruprich J, Kosutzký J, Ostrý V, Kosutzká E. [Long-term administration of the 
 | total clearance (CL) | CL | 34.2 | ml/min/kg lw. |
 | apparent distribution volume (Vd(area)) | V/F | 9.8 | l/kg lw. |
 | GT | tlag | 6.32 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_ochratoxin_a/OchratoxinA_Ruprich1991_reference/OchratoxinA_Ruprich1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -166,6 +170,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -177,5 +182,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bochratoxin_a%5D%20OchratoxinA_Ruprich1991_reference&body=Drug%3A%20ochratoxin_a%0ARecord%3A%20OchratoxinA_Ruprich1991_reference%0APaper%3A%20Ruprich_1991%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ochratoxin_a/OchratoxinA_Ruprich1991_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bochratoxin_a%5D%20OchratoxinA_Ruprich1991_reference&amp;body=Drug%3A%20ochratoxin_a%0ARecord%3A%20OchratoxinA_Ruprich1991_reference%0APaper%3A%20Ruprich_1991%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ochratoxin_a%2FOchratoxinA_Ruprich1991_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 15:43 UTC</sub>

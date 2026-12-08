@@ -19,9 +19,23 @@ Pegaspargase is an antineoplastic agent, specifically a PEGylated form of aspara
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22 — no SI value to build from</sub> | [Dam_2024_reference](drugs/drug_pegaspargase/Pegaspargase_Dam2024_reference.md) | — | 1-compartment (no model) | 1 | Dam M et al., Increase in peg-asparaginase clearance…, Leukemia (2024) | [10.1038/s41375-024-02153-6](https://doi.org/10.1038/s41375-024-02153-6) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22, Q61 — no SI value to build from</sub> | [Kloos_2021_reference](drugs/drug_pegaspargase/Pegaspargase_Kloos2021_reference.md) | — | 1-compartment (no model) | 2 | Kloos RQH et al., Individualized dosing guidelines for PE…, Haematologica (2021) | [10.3324/haematol.2019.242289](https://doi.org/10.3324/haematol.2019.242289) |
-| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q61, Q22, Q30, Q354 — no SI value t…</sub> | [Würthwein_2021_reference](drugs/drug_pegaspargase/Pegaspargase_Wrthwein2021_reference.md) | — | 1-compartment (no model) | 4 | Würthwein G et al., Population Pharmacokinetics of PEGylate…, European journal of drug me… (2021) | [10.1007/s13318-021-00670-8](https://doi.org/10.1007/s13318-021-00670-8) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'CLinitial [L/day…</sub><br><sub>blocking: disposition incomplete — clearance/elimination from this paper; review-gap-fill…</sub> | [Würthwein_2021_reference](drugs/drug_pegaspargase/Pegaspargase_Wrthwein2021_reference.md) | — | 1-compartment (no model) | 5 (+1 cov.) | Würthwein G et al., Population Pharmacokinetics of PEGylate…, European journal of drug me… (2021) | [10.1007/s13318-021-00670-8](https://doi.org/10.1007/s13318-021-00670-8) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Acharya_2023_PAGE_reference](drugs/drug_pegaspargase/Pegaspargase_Acharya2023_reference.md) | — | 1-compartment (no model) | 5 | Chayan Acharya et al., Population PK analysis of Pegaspargase…, PAGE (2023) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Hempel_2010_reference](drugs/drug_pegaspargase/Pegaspargase_Hempel2010_reference.md) | — | 1-compartment (no model) | 0 | Hempel G et al., A population pharmacokinetic model for…, British journal of haematol… (2010) | [10.1111/j.1365-2141.2009.07923.x](https://doi.org/10.1111/j.1365-2141.2009.07923.x) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Koh_2025_reference](drugs/drug_pegaspargase/Pegaspargase_Koh2025_reference.md) | — | 1-compartment (no model) | 0 | Koh K et al., Phase 2 multicenter study of pegasparga…, International journal of he… (2025) | [10.1007/s12185-025-03976-4](https://doi.org/10.1007/s12185-025-03976-4) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=pegaspargase).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | skeletal muscle | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: L-asparagine (substrate), SERPINA7 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -35,27 +49,24 @@ Pegaspargase is an antineoplastic agent, specifically a PEGylated form of aspara
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 22:45 | 9:23 | 3/2/0 | 0/0/0 | 0/0/0 | 1,132,853/56,637 | einfracz / qwen3.8-27b | 26 | 1/24 | 24/2 | 0 |
+| 2026-12-07 18:15 | 0:02 | 3/3/0 | 0/0/0 | 0/0/0 | 1,238/76 | einfracz / qwen3.8-27b | 26 | 1/24 | 24/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 150 matched, 72 returned
-- **screened:** 6  ·  **relevant:** 6
-- **records:** 5  ·  extracted 0  ·  needs review 3  ·  rejected 2  ·  stale 0
+- **screened:** 7  ·  **relevant:** 7
+- **records:** 6  ·  extracted 0  ·  needs review 3  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Hempel_2010.pdf` | Hempel G et al., A population pharmacokinetic model for…, British journal of haematol… (2010) | popPK | 10 | [10.1111/j.1365-2141.2009.07923.x](https://doi.org/10.1111/j.1365-2141.2009.07923.x) | [19821822](https://pubmed.ncbi.nlm.nih.gov/19821822) | The study provides a population pharmacokinetic model for pegaspargase with explicit numeric values for volume of distribution and initial clearance. |
-| `Würthwein_2017.pdf` | Würthwein G et al., Population Pharmacokinetics to Model th…, European journal of drug me… (2017) | popPK | 10 | [10.1007/s13318-017-0410-5](https://doi.org/10.1007/s13318-017-0410-5) | [28349335](https://pubmed.ncbi.nlm.nih.gov/28349335) | The paper reports a population PK model for pegaspargase (Oncaspar) in humans with specific modeling details, but no quantitative parameter values (e.g., median CL, V) are provided in the extracted evidence text. |
-| `Panetta_2021.pdf` | Panetta JC et al., Pharmacodynamics of cerebrospinal fluid…, Cancer chemotherapy and pha… (2021) | popPK | 9 | [10.1007/s00280-021-04315-0](https://doi.org/10.1007/s00280-021-04315-0) | [34170389](https://pubmed.ncbi.nlm.nih.gov/34170389) | The study is a PK-PD investigation of pegaspargase in humans, but the provided evidence contains pharmacodynamic outcomes (depletion duration) rather than quantitative pharmacokinetic parameters (CL, V, etc.) which are likely in the full text or supplementary materials. |
-| `Avramis_2002.pdf` | Avramis VI et al., A randomized comparison of native Esche…, Blood (2002) | popPK | 8 | [10.1182/blood.v99.6.1986](https://doi.org/10.1182/blood.v99.6.1986) | [11877270](https://pubmed.ncbi.nlm.nih.gov/11877270) | The abstract reports a specific half-life for pegaspargase, but the full text indicates the population pharmacodynamic/kinetic model details (CL, V, etc.) are in the full article or supplementary data not provided here, and the primary focus is clinical efficacy/PD. |
+| `Würthwein_2017_PAGE.pdf` | Gudrun Würthwein et al., Population Pharmacokinetics to model th…, PAGE (2017) | popPK | 10 |  |  | The paper describes a population PK model for pegaspargase with time-varying clearance, but the specific numeric parameter estimates (CL, V, etc.) are not provided in the abstract or evidence text. |
 
-<sub>queue written 2026-10-06 22:38 UTC</sub>
+<sub>queue written 2026-12-07 18:15 UTC</sub>
 
 ## Screened and excluded
 
@@ -69,7 +80,9 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Avramis_2007 | relevant | 3 | 0 | The paper reports population PK-PD modeling results for pegaspargase in humans, but the provided abstract text lacks specific numeric parameter values (CL, V, etc.), which are likely in the full text or figures. |
 | popPK | Avramis_2007_2 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for Erwinia asparaginase (erwinase), not pegaspargase, which is only mentioned as a background comparator. |
 | popPK | Borghorst_2014 | irrelevant | 2 | 0 | Pegaspargase (Oncaspar) is a comparator drug to the subject MC0609, and no numeric PK parameters for pegaspargase are provided in the evidence. |
+| popPK | Brooks_2024_PAGE | relevant | 9 | 1 | The paper is a population pharmacokinetic study of pegaspargase, but specific numeric parameter values (CL, V) are described qualitatively or referenced from previous models rather than tabulated in the provided abstract/text. |
 | PGx | Cecconello_2025 | not_relevant | 3 | 5 | The paper reports no statistically significant association between specific genetic variants and the tested PK/PD outcomes (toxicities), so it does not report a pharmacogenomic effect. |
+| popPK | Centanni_2024_PAGE | relevant | 9 | 2 | The paper describes a population pharmacokinetic model for pegaspargase in humans with specific structural details (1-compartment, time-varying CL, absorption mix), but the specific numeric parameter estimates (values for CL, V, ka, etc.) are not provided in the extracted text. |
 | popPK | Chen_2024 | irrelevant | 0 | 0 | The paper is a study on human antibody polyreactivity and sequence features, not a pharmacokinetic study of pegaspargase. |
 | popPK | Christensen_2024 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for methotrexate (MTX), using asparaginase/pegaspargase only as a co-administered agent causing hypoalbuminemia, not as the subject of PK analysis. |
 | popPK | Dam_2025 | relevant | 9 | 4 | The paper reports a pharmacokinetic model for pegaspargase with quantitative values for bioavailability (0.844) and absorption rate constant (0.323 1/day), but specific clearance and volume parameters are not explicitly listed in the text, likely residing in supplementary material or figures. |
@@ -92,6 +105,8 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Siebel_2022 | relevant | 10 | 4 | The paper is a population PK study of pegaspargase in humans and reports specific numeric values for Q and CL covariates, but the primary population typical values for CL and V are in the referenced Table 3 which is not fully visible in the provided evidence snippet. |
 | popPK | Vasović_2026 | irrelevant | 0 | 0 | The paper is a review of oral peptide delivery technologies and does not report pharmacokinetic parameters for pegaspargase. |
 | popPK | Würthwein_2017 | relevant | 10 | 0 | The paper reports a population PK model for pegaspargase (Oncaspar) in humans with specific modeling details, but no quantitative parameter values (e.g., median CL, V) are provided in the extracted evidence text. |
+| popPK | Würthwein_2017_PAGE | relevant | 10 | 1 | The paper describes a population PK model for pegaspargase with time-varying clearance, but the specific numeric parameter estimates (CL, V, etc.) are not provided in the abstract or evidence text. |
+| popPK | Würthwein_2018_PAGE | relevant | 9 | 0 | The study describes a population pharmacokinetic model for pegaspargase in children and reports qualitative changes in parameters (e.g., 68% decrease in CLP), but the specific numeric PK parameter estimates (CL, V, Q, etc.) are not provided in the text. |
 | popPK | Würthwein_2025 | relevant | 10 | 2 | The paper is a population pharmacokinetic study of pegaspargase reporting model-based parameter changes (e.g., -60% clearance, -30% volume), but specific numeric parameter values (CL, V, Q, half-life) are contained in the Electronic Supplementary Material (Table S4, S7) which is not provided in the evidence. |
 | popPK | Yao_2025 | irrelevant | 0 | 0 | The paper is a bibliometric analysis of population pharmacokinetic modeling research generally and does not report specific PK parameters for pegaspargase. |
 | popPK | Zhao_2026 | irrelevant | 0 | 0 | The paper is a network meta-analysis comparing the efficacy and safety of chemotherapy regimens for peripheral T-cell lymphoma and does not report pharmacokinetic parameters for pegaspargase. |
@@ -101,4 +116,4 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpegaspargase%5D&amp;body=Drug%3A%20pegaspargase%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pegaspargase%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-06 22:38 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 09:18 UTC</sub>

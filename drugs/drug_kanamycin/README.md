@@ -72,7 +72,7 @@ Kanamycin is an aminoglycoside antibiotic used to treat upper respiratory tract 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:36 | 0:02 | 6/2/0 | 7/0/0 | 0/0/0 | 3,155/35 | einfracz / qwen3.8-27b | 26 | 7/4 | 11/0 | 0 |
+| 2026-12-07 09:00 | 0:03 | 6/2/0 | 7/0/0 | 0/0/0 | 2,798/35 | einfracz / qwen3.8-27b | 26 | 7/4 | 11/0 | 0 |
 
 ## Coverage
 
@@ -81,20 +81,6 @@ Kanamycin is an aminoglycoside antibiotic used to treat upper respiratory tract 
 - **records:** 8  ·  extracted 0  ·  needs review 6  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** True
 
-## Full-text requests
-
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Chang_2017_2.pdf` | Chang MJ et al., Population pharmacokinetics of moxiflox…, International journal of an… (2017) | popPK | 10 | [10.1016/j.ijantimicag.2017.01.024](https://doi.org/10.1016/j.ijantimicag.2017.01.024) | [28408267](https://pubmed.ncbi.nlm.nih.gov/28408267) | The study reports specific quantitative population PK parameters (ka, CL, V) for kanamycin in the abstract. |
-| `Firsov_1980.pdf` | Firsov AA et al., [Pharmacokinetic interpretation of the…, Antibiotiki (1980) | popPK | 8 |  | [7387129](https://pubmed.ncbi.nlm.nih.gov/7387129) | The paper describes a pharmacokinetic model in cats, but the specific numeric parameter values (CL, V, etc.) are not present in the provided text. |
-| `Lashev_1992_2.pdf` | Lashev LD et al., Interspecies differences in the pharmac…, Veterinary research communi… (1992) | popPK | 8 | [10.1007/BF01839328](https://doi.org/10.1007/BF01839328) | [1466147](https://pubmed.ncbi.nlm.nih.gov/1466147) | The paper reports quantitative PK parameters (Vda, ClB, half-life) for kanamycin, but the specific numeric values are not present in the provided evidence, only correlations and model descriptions. |
-| `Mukherjee_2025.pdf` | Mukherjee A et al., Pharmacokinetic-Pharmacodynamic (PK-PD)…, Indian journal of pediatrics (2025) | popPK | 6 | [10.1007/s12098-024-05135-9](https://doi.org/10.1007/s12098-024-05135-9) | [38802673](https://pubmed.ncbi.nlm.nih.gov/38802673) | The study performs non-compartmental PK analysis on kanamycin in children, but the evidence text only reports general findings (e.g., Cmax targets met) without listing specific numeric values for clearance, volume, or half-life. |
-| `Kaka_1983.pdf` | Kaka JS et al., Aminoglycoside pharmacokinetics on a mi…, Drug intelligence & clinica… (1983) | popPK | 5 | [10.1177/106002808301700106](https://doi.org/10.1177/106002808301700106) | [6687453](https://pubmed.ncbi.nlm.nih.gov/6687453) | The paper describes a dosing algorithm/computer program for aminoglycosides including kanamycin but provides no original quantitative PK parameter data (CL, V, etc.) in the evidence. |
-
-<sub>queue written 2026-10-22 13:11 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
@@ -102,6 +88,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Ahn_2022 | irrelevant | 0 | 0 | The paper describes an in vitro microfluidic system for studying microbial interactions where kanamycin is used solely as a selective agent to inhibit bacterial growth, without reporting any pharmacokinetic parameters for the drug itself. |
 | popPK | Cabrera_2000 | irrelevant | 0 | 0 | The study is an in-vitro virology paper assessing anti-HIV activity of aminoglycoside conjugates and reports no pharmacokinetic parameters for kanamycin. |
 | popPK | Dimitrova_2009 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of tobramycin in ducks, and kanamycin is only mentioned in the conclusion as a comparator species/drug with no data provided. |
+| popPK | Ernest_2023_PAGE | irrelevant | 0 | 0 | Kanamycin is used as a comparator drug in a tuberculosis modeling study, and no specific PK parameters (CL, V, etc.) are reported in the text. |
 | popPK | Firsov_1980 | irrelevant | 8 | 0 | The paper describes a pharmacokinetic model in cats, but the specific numeric parameter values (CL, V, etc.) are not present in the provided text. |
 | popPK | Gausi_2022 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of isoniazid; kanamycin is only mentioned as a co-administered drug in the MDR-TB regimen and is not the subject of PK analysis. |
 | popPK | Gergawy_1998 | irrelevant | 0 | 0 | This is a mechanistic in-vitro study on vascular smooth muscle contraction and calcium levels, not a pharmacokinetic study reporting disposition parameters like clearance or volume. |

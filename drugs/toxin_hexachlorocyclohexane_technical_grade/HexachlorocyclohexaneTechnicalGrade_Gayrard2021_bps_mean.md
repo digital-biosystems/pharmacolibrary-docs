@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record is rejected because it lists DEHP metabolite MEHP despite the drug being hexachlorocyclohexane, and all parameters are attributed to the wrong molecule BDE-47.
 
 <div class="pk-model-meta" hidden drug="Hexachlorocyclohexane, technical Grade" model-id="HexachlorocyclohexaneTechnicalGrade_Gayrard2021_bps_mean" status="rejected" stale="false" population="rabbits" measured-compound="β-Hexachlorocyclohexane" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -57,9 +57,13 @@ Gayrard V, Moreau J, Picard-Hagen N, Helies V, Marchand P, Antignac JP et al. Us
 
 ### Reviewer guidance
 
+**The record is rejected because it lists DEHP metabolite MEHP despite the drug being hexachlorocyclohexane, and all parameters are attributed to the wrong molecule BDE-47.**
+
+The measured compound is β-Hexachlorocyclohexane, yet every parameter such as clearance 3.2 L/kg/h and volume 18 L/kg is assigned to 2,2′,4,4′-tetrabromodiphenyl ether (BDE-47). The model includes a metabolite link from DEHP to MEHP, which has no path from the administered hexachlorocyclohexane dose, leaving an orphan structure. A second reader disagreed on the dose compound and primary analyte, identifying them as β-HCH rather than the full chemical name. Extracted — 2,2′,4,4′-tetrabromodiphenyl ether (BDE-47): Fab 0.63, CL 3.2 L/kg/h, V2 18 L/kg, AUC 3.3 μmol×h/L, AUC/dose 0.2 μmol×h/L per μmol/kg BW, Vss 20 L/kg, t1/2z 9.9 h, MRT 6.3 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has β-Hexachlorocyclohexane, the second reading β-HCH; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

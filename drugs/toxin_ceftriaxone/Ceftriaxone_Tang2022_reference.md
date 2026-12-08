@@ -33,6 +33,8 @@ Tang Girdwood S, Dong M, Tang P, Stoneman E, Jones R, Yunger T et al. Population
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clnorm_ceftriaxone_total_and_free v1_ceftriaxone_total_and_free v2_ceftriaxone_total_and_free cl_ceftriaxone_total_and_free q_ceftriaxone_total_and_free kabs_ceftriaxone_total_and_free"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | population clearance value | CLnorm | 6.54 | L/h/70 kg |
@@ -41,6 +43,8 @@ Tang Girdwood S, Dong M, Tang P, Stoneman E, Jones R, Yunger T et al. Population
 | Central clearance L/h/70kg (CLpop) | CL | 6.53 | L/h/70kg |
 | intercompartmental clearance between the CSF and the central compartment | Q | 0.0023 | L/h/kg |
 | KASC, h−1 | kabs | 0.764 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_ceftriaxone/Ceftriaxone_Tang2022_reference/Ceftriaxone_Tang2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -168,6 +172,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_ceftriaxone/Ceftriaxone_Tang2022_reference/Ceftriaxone_Tang2022_reference_matlab_simbio.zip" download>Ceftriaxone_Tang2022_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_ceftriaxone/Ceftriaxone_Tang2022_reference/Ceftriaxone_Tang2022_reference_sbml.zip" download>Ceftriaxone_Tang2022_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_ceftriaxone/Ceftriaxone_Tang2022_reference/Ceftriaxone_Tang2022_reference_cellml.zip" download>Ceftriaxone_Tang2022_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -186,8 +191,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 0.0001 | kg |
 | input | model | `Cl` | 1.814e-06 | m3/s |
 | input | model | `VdPerKg` | 0.0003629 | m3/kg |
-| input | model | `k12` | 1.761e-06 | 1/s |
-| input | model | `k21` | 2.282e-06 | 1/s |
+| input | model | `k12` | 1.761e-06 | m3/s |
+| input | model | `k21` | 2.282e-06 | m3/s |
 | input | model | `ka` | 0.0002122 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
@@ -228,5 +233,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bceftriaxone%5D%20Ceftriaxone_Tang2022_reference&body=Drug%3A%20ceftriaxone%0ARecord%3A%20Ceftriaxone_Tang2022_reference%0APaper%3A%20Tang_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ceftriaxone/Ceftriaxone_Tang2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bceftriaxone%5D%20Ceftriaxone_Tang2022_reference&amp;body=Drug%3A%20ceftriaxone%0ARecord%3A%20Ceftriaxone_Tang2022_reference%0APaper%3A%20Tang_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ceftriaxone%2FCeftriaxone_Tang2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 02:28 UTC</sub>

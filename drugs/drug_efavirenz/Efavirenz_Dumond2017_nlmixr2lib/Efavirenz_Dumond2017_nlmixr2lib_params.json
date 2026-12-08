@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 600 mg oral (J05AG03)",
+ "model_id": "Efavirenz_Dumond2017_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.31567500000000004
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.925666666666667e-06,
+  "F": 1.0,
+  "MM": 0.31567500000000004,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0018592285714285712,
+  "VdpPerKg": 0.002270314285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0006,
+  "k12": 1.0791e-05,
+  "k21": 1.0791e-05,
+  "ka": 0.0001286111111111111,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 12053.43916794988
+ },
+ "reference_peaks": {
+  "C_central": 0.002152527213852586
+ },
+ "stop_time": 259200.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

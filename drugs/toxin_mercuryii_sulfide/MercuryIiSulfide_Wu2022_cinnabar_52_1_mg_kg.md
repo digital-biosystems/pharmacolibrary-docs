@@ -34,12 +34,16 @@ Wu X, Zhong Z, Lin K, Liu X, Wu Z, Liu Z et al. Comparative pharmacokinetics and
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_mercury tmax_mercury auct_mercury mrt_mercury"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (μg/mL) | Cmax | 0.21 | μg/mL |
 | Tmax (h) | tmax | 12.7 | h |
 | AUC0-48h (h·μg/mL) | AUCt | 4.8 | h·μg/mL |
 | MRT (h) | MRT | 22.2 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_mercuryii_sulfide/MercuryIiSulfide_Wu2022_cinnabar_52_1_mg_kg/MercuryIiSulfide_Wu2022_cinnabar_52_1_mg_kg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -121,5 +125,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmercuryii_sulfide%5D%20MercuryIiSulfide_Wu2022_cinnabar_52_1_mg_kg&body=Drug%3A%20mercuryii_sulfide%0ARecord%3A%20MercuryIiSulfide_Wu2022_cinnabar_52_1_mg_kg%0APaper%3A%20Wu_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_mercuryii_sulfide/MercuryIiSulfide_Wu2022_cinnabar_52_1_mg_kg%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmercuryii_sulfide%5D%20MercuryIiSulfide_Wu2022_cinnabar_52_1_mg_kg&amp;body=Drug%3A%20mercuryii_sulfide%0ARecord%3A%20MercuryIiSulfide_Wu2022_cinnabar_52_1_mg_kg%0APaper%3A%20Wu_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_mercuryii_sulfide%2FMercuryIiSulfide_Wu2022_cinnabar_52_1_mg_kg%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-09 13:19 UTC</sub>

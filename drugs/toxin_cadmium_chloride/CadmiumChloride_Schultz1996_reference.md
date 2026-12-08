@@ -33,11 +33,15 @@ Schultz IR, Peters EL, Newman MC. Toxicokinetics and disposition of inorganic me
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vss_cadmium cl_cadmium t1_2z_cadmium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | steady-state volume of distribution | Vss | 13.8 | Hg |
 | total body clearance | CL | 0.021 | Hg |
 | biological half-life (t1/2, beta) | t1/2z | 722 | Hg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_cadmium_chloride/CadmiumChloride_Schultz1996_reference/CadmiumChloride_Schultz1996_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -127,5 +131,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcadmium_chloride%5D%20CadmiumChloride_Schultz1996_reference&body=Drug%3A%20cadmium_chloride%0ARecord%3A%20CadmiumChloride_Schultz1996_reference%0APaper%3A%20Schultz_1996%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_cadmium_chloride/CadmiumChloride_Schultz1996_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcadmium_chloride%5D%20CadmiumChloride_Schultz1996_reference&amp;body=Drug%3A%20cadmium_chloride%0ARecord%3A%20CadmiumChloride_Schultz1996_reference%0APaper%3A%20Schultz_1996%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_cadmium_chloride%2FCadmiumChloride_Schultz1996_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-09 09:15 UTC</sub>

@@ -12,6 +12,14 @@
  "paper_doses_mg": [
   3500.0
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Personne_2021:discussion_prose",
+    "value_si": 260.0
+   }
+  ]
+ },
  "parameters": {
   "A[1]": 1.0,
   "MM": 0.391288,

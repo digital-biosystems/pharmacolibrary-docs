@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Riboflavin&quot;,&quot;href&quot;:&quot;drugs/toxin_riboflavin/&quot;},{&quot;label&quot;:&quot;Dancis_1988 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Riboflavin_Zempleni1996v2_reference&quot;,&quot;label&quot;:&quot;Zempleni_1996_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_riboflavin/Riboflavin_Zempleni1996v2_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Riboflavin_Miller1981_reference&quot;,&quot;label&quot;:&quot;Miller_1981_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_riboflavin/Riboflavin_Miller1981_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Riboflavin_Zempleni1996v2_reference&quot;,&quot;label&quot;:&quot;Zempleni_1996_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_riboflavin/Riboflavin_Zempleni1996v2_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Riboflavin_Miller1981_reference&quot;,&quot;label&quot;:&quot;Miller_1981_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_riboflavin/Riboflavin_Miller1981_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Riboflavin" model-id="Riboflavin_Dancis1988_reference" status="rejected" stale="false" population="perfused human placenta (ex vivo)" measured-compound="riboflavin" parameterization="mechanistic" topology="1C"></div>
 
@@ -51,9 +51,13 @@ Dancis J, Lehanka J, Levitz M. Placental transport of riboflavin: differential r
 
 ### Reviewer guidance
 
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — riboflavin: CL_ratio 3.3, Q2 0.87, kuptake 35.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of uptake of riboflavin after bolus injection into the maternal perfusate: this record has none, the second reading 35; it also differs on 2 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

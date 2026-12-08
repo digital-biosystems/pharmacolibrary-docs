@@ -4,11 +4,11 @@
 
 # gocatamig — `Gocatamig_Freshwater2026_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
 > The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="gocatamig" model-id="Gocatamig_Freshwater2026_reference" status="rejected" stale="false" population="patients with small cell lung cancer and other neuroendocrine cancers" measured-compound="gocatamig" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="gocatamig" model-id="Gocatamig_Freshwater2026_reference" status="needs_review" stale="false" population="patients with small cell lung cancer and other neuroendocrine cancers" measured-compound="gocatamig" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Tomoko Freshwater, Miao Zhao, Inmaculada C. Sorribes, Ann Gramza, Andrew Chow, Douglas A Levine et al. MODEL-INFORMED DOSAGE SELECTION FOR GOCATAMIG, A TRI-SPECIFIC, HALF-LIFE–EXTENDED DLL3-DIRECTED T-CELL ENGAGER IN PATIENTS WITH SMALL CELL LUNG CANCER AND OTHER NEUROENDOCRINE CANCERS. PAGE 34 (2026) (2026).
@@ -21,17 +21,16 @@ Tomoko Freshwater, Miao Zhao, Inmaculada C. Sorribes, Ann Gramza, Andrew Chow, D
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="auc_gocatamig cl_gocatamig v_gocatamig t1_2z_gocatamig"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_gocatamig v_gocatamig t1_2z_gocatamig"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| serum exposure of gocatamig increased in a dose-proportional manner from | AUC | 0.015 | mg |
 | The clearance was estimated to be | CL | 0.0254 | L/h |
 | central volume of distribution was | V | 3.4 | L |
 | half-life (t½) was | t1/2z | 13.5 | days |
@@ -40,7 +39,7 @@ Tomoko Freshwater, Miao Zhao, Inmaculada C. Sorribes, Ann Gramza, Andrew Chow, D
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.333). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.333). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,7 +57,6 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| serum exposure of gocatamig increased in a dose-proportional manner from | `Q88` · AUC | 0.015 | mg |  |  | mg | llm_confirmed (0.6) | Freshwater_2026_PAGE:abstract |
 | The clearance was estimated to be | `Q22` · CL | 0.0254 | L/h | 7.056e-09 | m3/s | l/h | llm_confirmed (0.6) | Freshwater_2026_PAGE:abstract, Freshwater_2026_PAGE:abstract |
 | central volume of distribution was | `Q61` · V | 3.4 | L | 0.0034 | m3 | l | boundary_compartment (0.9) | Freshwater_2026_PAGE:abstract, Freshwater_2026_PAGE:abstract |
 | half-life (t½) was | `Q57` · t1/2z | 13.5 | days | 1.166e+06 | s | d | llm (0.6) | Freshwater_2026_PAGE:abstract, Freshwater_2026_PAGE:abstract |
@@ -72,10 +70,9 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 
 **Interpretation flags:**
 - unit_dimension_mismatch: 'serum exposure of gocatamig increased in a dose-proportional manner from' → Q88 (unit '[mass]' vs ontology '[mass] * [time] / [length] ** 3') — route to review
+- 'serum exposure of gocatamig increased in a dose-proportional manner from' left out of the parameters: its unit 'mg' cannot be Q88 (AUC) — see dimension_conflicts
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=gocatamig
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - 1C volume normalization: Q63→Q61 (single-compartment model has no central/peripheral split; 'central volume of distribution was' is the general volume)
-- status held at "Needs review" — not promoted
 - molar mass: none found for 'gocatamig' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
@@ -116,13 +113,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 4 |  |
+| C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Freshwater_2026_PAGE:abstract', 'Freshwater_2026_PAGE:abstract'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Freshwater_2026_PAGE:abstract', 'Freshwater_2026_PAGE:abstract'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Freshwater_2026_PAGE:abstract', 'Freshwater_2026_PAGE:abstract'] |
-| C5_dimension_Q88 | fail | [mass] * [time] / [length] ** 3 | mg ([mass]) | ['Freshwater_2026_PAGE:abstract'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.0254 | ['Freshwater_2026_PAGE:abstract', 'Freshwater_2026_PAGE:abstract'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 0.0254 L/h | ['Freshwater_2026_PAGE:abstract', 'Freshwater_2026_PAGE:abstract'] |
@@ -138,9 +134,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

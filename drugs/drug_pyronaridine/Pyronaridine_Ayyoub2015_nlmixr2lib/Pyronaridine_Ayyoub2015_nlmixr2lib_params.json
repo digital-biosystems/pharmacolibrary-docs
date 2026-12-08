@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Pyronaridine_Ayyoub2015_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.51806
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 4.363416666666667e-06,
+  "F": 1.0,
+  "MM": 0.51806,
+  "Tlag": 0.0,
+  "VdPerKg": 0.031857142857142855,
+  "VdpPerKg": 0.046142857142857145,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 9.305555555555555e-06,
+  "k21": 9.305555555555555e-06,
+  "ka": 0.00020717583333333334,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 18180.36072144288
+ },
+ "reference_peaks": {
+  "C_central": 4.032407274635899e-05
+ },
+ "stop_time": 1814400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

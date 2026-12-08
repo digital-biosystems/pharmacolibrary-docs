@@ -29,6 +29,8 @@ Chykharivska A, Kagan L, Wagner M, Brunetti L. Real-world interpatient variabili
 <figure class="pk-models-diagram"><img src="drugs/toxin_levetiracetam/Levetiracetam_Chykharivska2025_reference/Levetiracetam_Chykharivska2025_reference.svg" alt="Levetiracetam_Chykharivska2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_levetiracetam v_f_levetiracetam v_bsa_levetiracetam cl_f_levetiracetam cl_crcl_levetiracetam"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Ka (h−1) | kabs | 2.31 | h−1 | 51.2 | 2.11 (27.1% RSE) |
@@ -36,6 +38,8 @@ Chykharivska A, Kagan L, Wagner M, Brunetti L. Real-world interpatient variabili
 | v_bsa | v_bsa | 0.46 |  | 65.3 |  |
 | CL/F (mL/min) | CL/F | 2.04 | mL/min | 31.6 |  |
 | cl_crcl | cl_crcl | 0.42 |  | 21.4 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_levetiracetam/Levetiracetam_Chykharivska2025_reference/Levetiracetam_Chykharivska2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 
@@ -144,6 +148,7 @@ The base model was simulated, not the covariate effects the record defines.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_levetiracetam/Levetiracetam_Chykharivska2025_reference/Levetiracetam_Chykharivska2025_reference_matlab_simbio.zip" download>Levetiracetam_Chykharivska2025_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_levetiracetam/Levetiracetam_Chykharivska2025_reference/Levetiracetam_Chykharivska2025_reference_sbml.zip" download>Levetiracetam_Chykharivska2025_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_levetiracetam/Levetiracetam_Chykharivska2025_reference/Levetiracetam_Chykharivska2025_reference_cellml.zip" download>Levetiracetam_Chykharivska2025_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -201,5 +206,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevetiracetam%5D%20Levetiracetam_Chykharivska2025_reference&body=Drug%3A%20levetiracetam%0ARecord%3A%20Levetiracetam_Chykharivska2025_reference%0APaper%3A%20Chykharivska_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_levetiracetam/Levetiracetam_Chykharivska2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevetiracetam%5D%20Levetiracetam_Chykharivska2025_reference&amp;body=Drug%3A%20levetiracetam%0ARecord%3A%20Levetiracetam_Chykharivska2025_reference%0APaper%3A%20Chykharivska_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_levetiracetam%2FLevetiracetam_Chykharivska2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 07:08 UTC</sub>

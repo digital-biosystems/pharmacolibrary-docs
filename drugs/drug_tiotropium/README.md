@@ -39,7 +39,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 12:25 | 10:57 | 0/0/0 | 5/0/0 | 0/0/0 | 208,182/10,884 | ollama / qwen3.8:27b-mtp-q8_0 | 28 | 1/27 | 27/1 | 0 |
+| 2026-12-07 20:13 | 0:01 | 0/0/0 | 5/0/0 | 0/0/0 | 1,249/80 | einfracz / qwen3.8-27b | 28 | 1/27 | 27/1 | 0 |
 
 ## Coverage
 
@@ -50,19 +50,17 @@ _not available_
 
 ## Full-text requests
 
-_7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Borse_2025.pdf` | Borse K et al., Dendrimer-mediated proton sponge effect…, Drug delivery and translati… (2025) | popPK | 8 | [10.1007/s13346-024-01752-1](https://doi.org/10.1007/s13346-024-01752-1) | [39661313](https://pubmed.ncbi.nlm.nih.gov/39661313) | The study reports quantitative PK parameters (Cmax, AUC, t1/2) for tiotropium in a rat model, though specific clearance or volume values are not explicitly listed. |
-| `Horhota_2015.pdf` | Horhota ST et al., In Vitro, Pharmacokinetic, Pharmacodyna…, The AAPS journal (2015) | popPK | 5 | [10.1208/s12248-015-9751-7](https://doi.org/10.1208/s12248-015-9751-7) | [25794622](https://pubmed.ncbi.nlm.nih.gov/25794622) | Human COPD PK study of tiotropium reporting bioequivalence comparisons (AUC, Cmax,ss, urinary excretion), but only relative percentages appear in the abstract; full numeric PK parameters likely in tables/supplementary not provided. |
-| `Trifilieff_2015.pdf` | Trifilieff A et al., Comparing the cardiovascular therapeuti…, Toxicology and applied phar… (2015) | popPK | 5 | [10.1016/j.taap.2015.05.012](https://doi.org/10.1016/j.taap.2015.05.012) | [26026369](https://pubmed.ncbi.nlm.nih.gov/26026369) | Rat PK data for tiotropium were determined and used in an integrated model, but no numeric PK parameter values (CL, V, etc.) appear in the evidence, likely in supplementary material. |
+| `ParraGuilln_2014_ACoP.pdf` | Z Parra-Guilln et al., Population Pharmacokinetic Analysis of… (2014) | popPK | 10 |  |  | The study is a population PK analysis of tiotropium in humans, but the specific central parameters (CL, V, Q) are not explicitly listed as numeric values in the text, only qualitative descriptors and absorption half-lives. |
 | `Barton_2010.pdf` | Barton AK et al., Pharmacological studies of bronchial co…, Berliner und Munchener tier… (2010) | pd | 4 |  | [20496830](https://www.ncbi.nlm.nih.gov/pubmed/20496830) | metadata signals extractable PD data (EC50) |
 | `Calzetta_2017.pdf` | Calzetta L et al., Pharmacological characterization of the…, COPD (2017) | pd | 4 | [10.1080/15412555.2017.1344627](https://doi.org/10.1080/15412555.2017.1344627) | [28745522](https://www.ncbi.nlm.nih.gov/pubmed/28745522) | metadata signals extractable PD data (Emax) |
 | `Hegde_2014.pdf` | Hegde SS et al., Pharmacologic characterization of GSK-9…, The Journal of pharmacology… (2014) | pd | 4 | [10.1124/jpet.114.216861](https://doi.org/10.1124/jpet.114.216861) | [25100753](https://www.ncbi.nlm.nih.gov/pubmed/25100753) | metadata signals extractable PD data (EC50) |
 | `Keam_2004.pdf` | Keam SJ et al., Tiotropium bromide. A review of its use…, Treatments in respiratory m… (2004) | pgx | 7 | [10.2165/00151829-200403040-00005](https://doi.org/10.2165/00151829-200403040-00005) | [15350163](https://www.ncbi.nlm.nih.gov/pubmed/15350163) | metadata signals extractable PGX data (CYP2D6, PK/PD-context) |
 
-<sub>queue written 2026-10-13 12:22 UTC</sub>
+<sub>queue written 2026-12-07 20:13 UTC</sub>
 
 ## Screened and excluded
 
@@ -111,6 +109,7 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Norris_2014 | irrelevant | 0 | 0 | The study investigates the pharmacology and pharmacokinetics of GSK961081, not tiotropium, which is only mentioned as a comparator in the introduction. |
 | PGx | Novelli_2012 | not_relevant | 3 | 2 | Mentions β2-receptor polymorphism only in context of tiotropium efficacy vs salmeterol, with no PK/PD parameter or effect size reported. |
 | PGx | Novelli_2013 | not_relevant | 3 | 4 | The Bateman study enrolled only B16 Arg/Arg asthmatics but reports no genotype-stratified comparison or fitted effect of genotype on tiotropium PK/PD parameters—only overall drug efficacy outcomes. |
+| popPK | ParraGuilln_2014_ACoP | relevant | 10 | 4 | The study is a population PK analysis of tiotropium in humans, but the specific central parameters (CL, V, Q) are not explicitly listed as numeric values in the text, only qualitative descriptors and absorption half-lives. |
 | popPK | Pleasants_2016 | irrelevant | 0 | 0 | The paper is a review of umeclidinium, and tiotropium is only mentioned as a comparator for efficacy, with no PK parameters reported for tiotropium. |
 | PGx | Rabe_2014 | not_relevant | 3 | 5 | ADRB2 genotype affects clinical exacerbation outcomes (efficacy), not a PK parameter or a defined PD parameter of tiotropium; no fitted effect sizes on PK/PD endpoints. |
 | popPK | Radovanovic_2016 | irrelevant | 0 | 0 | The paper reviews formoterol/glycopyrronium, and tiotropium is only mentioned as a comparator in efficacy trials, with no PK parameters for tiotropium reported. |
@@ -140,5 +139,5 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btiotropium%5D&body=Drug%3A%20tiotropium%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_tiotropium/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btiotropium%5D&amp;body=Drug%3A%20tiotropium%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tiotropium%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

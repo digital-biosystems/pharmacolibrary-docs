@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> The record identifies Sn (tin) as the driver of a binary congenital heart defects (CHDs) response and classifies the model as linear and stimulatory, but does not specify a concentration or dose. The paper excerpt does not give the mechanism or any potency or rate values.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Nie_2024`
 - **model family:** `linear`
 - **driver:** `not_resolved`

@@ -21,7 +21,7 @@ Lamotrigine is a phenyltriazine anticonvulsant prescribed for epilepsy and bipol
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| lamotrigine | parent | 256.091 | C9H7Cl2N5 | DrugBank | [3878](https://pubchem.ncbi.nlm.nih.gov/compound/3878) | Huo_2025, Karanam_2025 |
+| lamotrigine | parent | 256.091 | C9H7Cl2N5 | DrugBank | [3878](https://pubchem.ncbi.nlm.nih.gov/compound/3878) | Costa_2024_PAGE, Huo_2025, Karanam_2025 |
 
 ## Start here
 
@@ -31,7 +31,7 @@ Lamotrigine is a phenyltriazine anticonvulsant prescribed for epilepsy and bipol
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Huo_2025 · CL</text><circle cx="324.3" cy="30.0" r="4" fill="#ef6c00"><title>Huo_2025 · CL: 2.42 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Karanam_2025 · CL</text><circle cx="346.0" cy="46.0" r="4" fill="#ef6c00"><title>Karanam_2025 · CL: 2.79 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Huo_2025 · CL</text><circle cx="377.4" cy="62.0" r="4" fill="#ef6c00"><title>Huo_2025 · CL: 3.43 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Huo_2025 · V</text><circle cx="483.2" cy="30.0" r="4" fill="#ef6c00"><title>Huo_2025 · V: 68.8 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Huo_2025 · V</text><circle cx="483.2" cy="46.0" r="4" fill="#ef6c00"><title>Huo_2025 · V: 68.8 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Huo_2025 · CL</text><circle cx="324.3" cy="30.0" r="4" fill="#ef6c00"><title>Huo_2025 · CL: 2.42 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Karanam_2025 · CL</text><circle cx="346.0" cy="46.0" r="4" fill="#ef6c00"><title>Karanam_2025 · CL: 2.79 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Costa_2024_PAGE · CL</text><circle cx="369.1" cy="62.0" r="4" fill="#78909c"><title>Costa_2024_PAGE · CL: 3.248 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Huo_2025 · CL</text><circle cx="377.4" cy="78.0" r="4" fill="#ef6c00"><title>Huo_2025 · CL: 3.43 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Huo_2025 · V</text><circle cx="483.2" cy="30.0" r="4" fill="#ef6c00"><title>Huo_2025 · V: 68.8 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Huo_2025 · V</text><circle cx="483.2" cy="46.0" r="4" fill="#ef6c00"><title>Huo_2025 · V: 68.8 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -39,6 +39,7 @@ Lamotrigine is a phenyltriazine anticonvulsant prescribed for epilepsy and bipol
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Costa_2024_PAGE_reference](drugs/drug_lamotrigine/Lamotrigine_Costa2024_reference.md) | — | 1-compartment (no model) | 3 | Bárbara Costa et al., Pharmacokinetic Simulation Study: Explo…, PAGE (2024) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Huo_2025_base](drugs/drug_lamotrigine/Lamotrigine_Huo2025_base.md) | ▶ model + simulator | 1-compartment, oral | 3 | Huo J et al., Dosing Optimization of Lamotrigine in P…, Drug design, development an… (2025) | [10.2147/DDDT.S541597](https://doi.org/10.2147/DDDT.S541597) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [↳ final](drugs/drug_lamotrigine/Lamotrigine_Huo2025_final.md) | ▶ model + simulator | 1-compartment, oral | 3 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Karanam_2025_reference](drugs/drug_lamotrigine/Lamotrigine_Karanam2025_reference.md) | — | 1-compartment (no model) | 1 | Karanam A et al., Characterization of lamotrigine disposi…, Pharmacotherapy (2025) | [10.1002/phar.4640](https://doi.org/10.1002/phar.4640) |
@@ -71,14 +72,24 @@ Lamotrigine is a phenyltriazine anticonvulsant prescribed for epilepsy and bipol
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:36 | 0:01 | 3/3/0 | 8/0/0 | 0/0/0 | 4,075/76 | einfracz / qwen3.8-27b | 16 | 11/5 | 8/0 | 0 |
+| 2026-12-07 19:06 | 0:00 | 4/3/0 | 8/0/0 | 0/0/0 | 1,068/74 | einfracz / qwen3.8-27b | 16 | 11/5 | 8/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 100 matched, 20 returned
-- **screened:** 20  ·  **relevant:** 6
-- **records:** 6  ·  extracted 0  ·  needs review 3  ·  rejected 3  ·  stale 0
+- **screened:** 21  ·  **relevant:** 7
+- **records:** 7  ·  extracted 1  ·  needs review 3  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Zhang_2016_PAGE.pdf` | Fan Zhang et al., Population pharmacokinetic modeling of…, PAGE (2016) | popPK | 10 |  |  | The paper describes a population PK model for lamotrigine with numeric parameter values, but the specific numeric estimates are not included in the provided abstract/text evidence (likely in tables or figures not provided). |
+
+<sub>queue written 2026-12-07 19:06 UTC</sub>
 
 ## Screened and excluded
 
@@ -88,6 +99,7 @@ Lamotrigine is a phenyltriazine anticonvulsant prescribed for epilepsy and bipol
 | popPK | Calabresi_2000 | irrelevant | 0 | 0 | The study is an in-vitro electrophysiological experiment on rat brain slices investigating neuroprotection and glutamate release, not a pharmacokinetic study of lamotrigine. |
 | popPK | Citraro_2016 | irrelevant | 0 | 0 | The study focuses on pharmacodynamic interactions and seizure severity in mice, explicitly stating that plasma and brain levels of AEDs (including lamotrigine) were not significantly influenced, and no quantitative PK parameters (CL, V, t1/2) are reported. |
 | popPK | Costa_2025_PAGE | irrelevant | 2 | 0 | The paper describes a PBPK modeling study focused on drug-drug interactions, but no quantitative pharmacokinetic parameter values (CL, V, ka, etc.) for lamotrigine are present in the evidence. |
+| popPK | Damnjanovic_2024_PAGE | relevant | 8 | 2 | The paper reports a population PK model for lamotrigine in children, but specific numeric parameter values (e.g., typical CL, V) are described qualitatively (covariates identified) without the actual estimates being provided in the text, likely located in the full conference proceedings or supplementary materials not included here. |
 | popPK | Della_2000 | irrelevant | 2 | 0 | The study is a PK-PD modeling paper that describes the methods but does not provide specific quantitative lamotrigine PK parameter values in the text, and the evidence suggests no numeric data is present. |
 | popPK | Ernest_2026_PAGE | irrelevant | 0 | 0 | The paper describes a software application for PBPK reporting using a lamotrigine/valproic acid project as a methodological example, but it does not report original quantitative disposition parameters (CL, V, etc.) for lamotrigine. |
 | popPK | Falcão_2012 | irrelevant | 1 | 0 | The study focuses on the population PK of eslicarbazepine, reporting only a minor change in lamotrigine clearance as a secondary outcome without providing quantitative PK parameter values for lamotrigine. |
@@ -101,10 +113,11 @@ Lamotrigine is a phenyltriazine anticonvulsant prescribed for epilepsy and bipol
 | popPK | Vivekanandam_2024 | irrelevant | 0 | 0 | This is a clinical efficacy trial comparing mexiletine and lamotrigine for myotonia, not a pharmacokinetic study reporting quantitative disposition parameters (CL, V, etc.). |
 | popPK | Walsh_2021 | irrelevant | 0 | 0 | The study is an in-vitro electrophysiology experiment characterizing lamotrigine's mechanism of action on ion channels, reporting no pharmacokinetic disposition parameters such as clearance, volume, or half-life. |
 | popPK | Yang_2024 | relevant | 10 | 0 | The paper reports a population PK model for lamotrigine, but the specific numeric parameter values (clearance, etc.) are missing from the provided text (indicated by the phrase "were and for" in the abstract). |
+| popPK | Zhang_2016_PAGE | relevant | 10 | 0 | The paper describes a population PK model for lamotrigine with numeric parameter values, but the specific numeric estimates are not included in the provided abstract/text evidence (likely in tables or figures not provided). |
 
 
 </details>
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blamotrigine%5D&amp;body=Drug%3A%20lamotrigine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lamotrigine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 07:02 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 06:32 UTC</sub>

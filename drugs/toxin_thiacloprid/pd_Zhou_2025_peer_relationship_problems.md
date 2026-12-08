@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> Urinary thiacloprid concentration (μg/g Cr) was assessed in relation to SDQ peer relationship problem scores; no significant association was observed in the total sample. The paper does not specify a mechanism or provide potency or rate parameters for this response.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Zhou_2025`
 - **model family:** `linear`
 - **driver:** `not_resolved`

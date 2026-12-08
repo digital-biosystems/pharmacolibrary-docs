@@ -5,11 +5,11 @@
 
 # ruxolitinib — `Ruxolitinib_Tachet2025_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
 > The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="ruxolitinib" model-id="Ruxolitinib_Tachet2025_reference" status="rejected" stale="false" population="adults with myelofibrosis, GvHD, and polycythaemia vera" measured-compound="ruxolitinib" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="ruxolitinib" model-id="Ruxolitinib_Tachet2025_reference" status="needs_review" stale="false" population="adults with myelofibrosis, GvHD, and polycythaemia vera" measured-compound="ruxolitinib" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Jérémie Tachet, Paul Thoueille, Francesco Grandoni, Monika Nagy-Hulliger, Jörg Halter, Prof. Jakob Passweg et al. Optimizing ruxolitinib therapy using a population approach: insights from a real-world prospective observational study. PAGE 33 (2025) (2025).
@@ -22,17 +22,16 @@ Jérémie Tachet, Paul Thoueille, Francesco Grandoni, Monika Nagy-Hulliger, Jör
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_ruxolitinib cl_ruxolitinib v_ruxolitinib tmax_ruxolitinib t1_2z_ruxolitinib cmin_ruxolitinib"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_ruxolitinib v_ruxolitinib tmax_ruxolitinib t1_2z_ruxolitinib cmin_ruxolitinib"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| absorption rate constant (ka) | kabs | 4.25 | h?¹ |
 | CL | CL | 14.5 | L/h |
 | V | V | 78 | L |
 | Tmax | tmax | 0.77 | h |
@@ -43,7 +42,7 @@ Jérémie Tachet, Paul Thoueille, Francesco Grandoni, Monika Nagy-Hulliger, Jör
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.9). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.9). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,7 +60,6 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| absorption rate constant (ka) | `Q49` · kabs | 4.25 | h?¹ |  |  | h?1 | exact (1) | Tachet_2025_PAGE:abstract |
 | CL | `Q22` · CL | 14.5 | L/h | 4.028e-06 | m3/s | l/h | exact (1) | Tachet_2025_PAGE:abstract |
 | V | `Q61` · V | 78 | L | 0.078 | m3 | l | exact (1) | Tachet_2025_PAGE:abstract |
 | Tmax | `Q56` · tmax | 0.77 | h | 2772 | s | h | exact (1) | Tachet_2025_PAGE:abstract |
@@ -77,11 +75,9 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 
 **Interpretation flags:**
 - unit_dimension_mismatch: 'absorption rate constant (ka)' → Q49 (unit '[time]' vs ontology '1 / [time]') — route to review
+- 'absorption rate constant (ka)' left out of the parameters: its unit 'h?¹' cannot be Q49 (kabs) — see dimension_conflicts
 - dropped value-less row: 'strong CYP3A4 inhibitors'
-- apparent-by-design (ADVISORY, codes unchanged): extravascular dosing with no identifiable F, so these reported disposition parameters are likely apparent unless the model puts first-pass in its structure — Q22 (CL); Q61 (V)
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=ruxolitinib
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- status held at "Needs review" — not promoted
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
 **Extraction notes:**
@@ -114,12 +110,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 6 |  |
+| C0_has_structural_params | pass |  | 5 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Tachet_2025_PAGE:abstract'] |
 | C5_dimension_Q36 | pass | [mass] / [length] ** 3 |  | ['Tachet_2025_PAGE:abstract', 'Tachet_2025_PAGE:abstract'] |
-| C5_dimension_Q49 | fail | 1 / [time] | h?¹ ([time]) | ['Tachet_2025_PAGE:abstract'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Tachet_2025_PAGE:abstract'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Tachet_2025_PAGE:abstract'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Tachet_2025_PAGE:abstract'] |
@@ -138,9 +133,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

@@ -32,6 +32,8 @@ Penland RC, Åstrand M, Boulton DW, Någård M. Population Pharmacodynamic Dose-
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mtt_potassium_k theta_q321_body_weight_potassium_k theta_q900_egfr_potassium_k theta_q900_egfr_potassium_k_2 theta_q314_sex_potassium_k"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | SZC MTT, h | MTT | 137 | h | 5.0 |
@@ -39,6 +41,8 @@ Penland RC, Åstrand M, Boulton DW, Någård M. Population Pharmacodynamic Dose-
 | theta_q900_egfr | theta_q900_egfr | 0.316 |  | 14 |
 | theta_q900_egfr | theta_q900_egfr | 0.0371 |  | 8.7 |
 | theta_q314_sex | theta_q314_sex | 0.254 |  | 50 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_potassium/Potassium_Penland2024_full/Potassium_Penland2024_full_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -156,5 +160,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpotassium%5D%20Potassium_Penland2024_full&body=Drug%3A%20potassium%0ARecord%3A%20Potassium_Penland2024_full%0APaper%3A%20Penland_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_potassium/Potassium_Penland2024_full%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpotassium%5D%20Potassium_Penland2024_full&amp;body=Drug%3A%20potassium%0ARecord%3A%20Potassium_Penland2024_full%0APaper%3A%20Penland_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_potassium%2FPotassium_Penland2024_full%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-11 07:04 UTC</sub>

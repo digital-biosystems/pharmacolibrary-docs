@@ -33,6 +33,8 @@ Jacobs BAW, Deenen MJ, Joerger M, Rosing H, de Vries N, Meulendijks D et al. Pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ktr_5_fluorouracil cl_f_5_fluorouracil v1_f_5_fluorouracil q_f_5_fluorouracil v2_f_5_fluorouracil cl_f_5_deoxy_5_fluorocytidine_dfcr v1_f_5_deoxy_5_fluorocytidine_dfcr q_f_5_deoxy_5_fluorocytidine_dfcr v2_f_5_deoxy_5_fluorocytidine_dfcr kfm_5_deoxy_5_fluorouridine_dfur kmet_fluoro_beta_alanine_fbal cl_f_fluoro_beta_alanine_fbal effect_of_age_5_fluorouracil effect_of_gender_female_5_fluorouracil v1_f_fluoro_beta_alanine_fbal q_f_fluoro_beta_alanine_fbal v2_f_fluoro_beta_alanine_fbal theta_q314_dpyd_5_fluorouracil kabs_5_fluorouracil"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | k tr (hour−1) | ktr | 5.08 | hour−1 | 8.7 |
@@ -54,6 +56,8 @@ Jacobs BAW, Deenen MJ, Joerger M, Rosing H, de Vries N, Meulendijks D et al. Pha
 | Vp/F FBAL (L) | V2/F | 39 | L | 33.3 |
 | theta_q314_dpyd | theta_q314_dpyd | 0.785 |  | 11.2 |
 | 5-FU K a | kabs | 0.551 | (1/h) |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_fluorouracil/Fluorouracil_Jacobs2019_reference/Fluorouracil_Jacobs2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -233,5 +237,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfluorouracil%5D%20Fluorouracil_Jacobs2019_reference&body=Drug%3A%20fluorouracil%0ARecord%3A%20Fluorouracil_Jacobs2019_reference%0APaper%3A%20Jacobs_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_fluorouracil/Fluorouracil_Jacobs2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluorouracil%5D%20Fluorouracil_Jacobs2019_reference&amp;body=Drug%3A%20fluorouracil%0ARecord%3A%20Fluorouracil_Jacobs2019_reference%0APaper%3A%20Jacobs_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_fluorouracil%2FFluorouracil_Jacobs2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 07:05 UTC</sub>

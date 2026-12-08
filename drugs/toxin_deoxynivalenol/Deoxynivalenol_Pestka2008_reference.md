@@ -31,12 +31,16 @@ Pestka JJ, Islam Z, Amuzie CJ. Immunochemical assessment of deoxynivalenol tissu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_deoxynivalenol t1_2_deoxynivalenol_2 cl_deoxynivalenol v_deoxynivalenol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t(1/2)alpha | t1/2α | 20.4 | min |
 | t 1/2 beta | t1/2β | 11.8 | h |
 | systemic clearance | CL | 6.5 | L/h/kg |
 | volume | V | 200.0 | µL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_deoxynivalenol/Deoxynivalenol_Pestka2008_reference/Deoxynivalenol_Pestka2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -142,5 +146,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdeoxynivalenol%5D%20Deoxynivalenol_Pestka2008_reference&body=Drug%3A%20deoxynivalenol%0ARecord%3A%20Deoxynivalenol_Pestka2008_reference%0APaper%3A%20Pestka_2008%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_deoxynivalenol/Deoxynivalenol_Pestka2008_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdeoxynivalenol%5D%20Deoxynivalenol_Pestka2008_reference&amp;body=Drug%3A%20deoxynivalenol%0ARecord%3A%20Deoxynivalenol_Pestka2008_reference%0APaper%3A%20Pestka_2008%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_deoxynivalenol%2FDeoxynivalenol_Pestka2008_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-19 00:13 UTC</sub>

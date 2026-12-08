@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> S-norketamine concentrations in an effect compartment proportionally decrease cardiac output, with a C25 value of 0.67 nmol ml−1 and an equilibration half-life of 29.3 min. The response mechanism is a direct inhibition (proportional to concentration with gamma = 1) acting via an effect-site equilibration delay rather than an elimination or production rate change.
+> S-norketamine plasma concentrations (driver) are linked to a decrease in Cardiac Output via an effect compartment model with a linear proportional effect form, where the effect is defined by a 25% change threshold rather than a direct inhibition mechanism. The estimated S-norketamine concentration causing a 25% reduction (C25) is 0.673 nmol ml−1, with an effect-site equilibration half-life (t1/2ke0) of 29.3 min and a Hill coefficient (γ) of 1.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Kamp_2021`
 - **model family:** `effect_compartment`
@@ -58,5 +58,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bketamine%5D%20pd_Kamp_2021_CO_2&body=Drug%3A%20ketamine%0ARecord%3A%20pd_Kamp_2021_CO_2%0APaper%3A%20Kamp_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ketamine/pd_Kamp_2021_CO_2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bketamine%5D%20pd_Kamp_2021_CO_2&amp;body=Drug%3A%20ketamine%0ARecord%3A%20pd_Kamp_2021_CO_2%0APaper%3A%20Kamp_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ketamine%2Fpd_Kamp_2021_CO_2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Ketamine](drugs/toxin_ketamine/)</sub>

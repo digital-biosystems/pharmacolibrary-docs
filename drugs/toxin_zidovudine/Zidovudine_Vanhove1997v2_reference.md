@@ -29,6 +29,8 @@ Vanhove GF, Kastrissios H, Gries JM, Verotta D, Park K, Collier AC et al. Pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_zidovudine v_f_zidovudine t1_2z_zidovudine cmax_zidovudine tmax_zidovudine auc_zidovudine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance [CL]/bioavailability [F] | CL/F | 168 | liters/h |
@@ -37,6 +39,8 @@ Vanhove GF, Kastrissios H, Gries JM, Verotta D, Park K, Collier AC et al. Pharma
 | maximum concentration of drug in serum [Cmax] | Cmax | 70.8 | ng/ml |
 | time to Cmax | tmax | 3.11 | h |
 | area under the curve | AUC | 809 | ng x h/ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_zidovudine/Zidovudine_Vanhove1997v2_reference/Zidovudine_Vanhove1997v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -138,6 +142,7 @@ Without a unit the value cannot be converted, so the model cannot use it. Only t
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -149,5 +154,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bzidovudine%5D%20Zidovudine_Vanhove1997v2_reference&body=Drug%3A%20zidovudine%0ARecord%3A%20Zidovudine_Vanhove1997v2_reference%0APaper%3A%20Vanhove_1997_2%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_zidovudine/Zidovudine_Vanhove1997v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bzidovudine%5D%20Zidovudine_Vanhove1997v2_reference&amp;body=Drug%3A%20zidovudine%0ARecord%3A%20Zidovudine_Vanhove1997v2_reference%0APaper%3A%20Vanhove_1997_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_zidovudine%2FZidovudine_Vanhove1997v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 17:39 UTC</sub>

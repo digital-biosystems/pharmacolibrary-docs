@@ -33,6 +33,8 @@ Mc Laughlin AM, Hess D, Michelet R, Colombo I, Haefliger S, Bastian S et al. Pop
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_doxorubicinentrapped clfm_doxorubicinfree v1_doxorubicinfree v2_doxorubicinfree q_doxorubicinfree v3_doxorubicinfree clfm_doxorubicinol v_doxorubicinol kel_doxorubicinol equation_variable_doxorubicin_entrapped_and_free_and_doxorubicinol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V1 [L] | V1 | 3.39 | L |
@@ -45,6 +47,8 @@ Mc Laughlin AM, Hess D, Michelet R, Colombo I, Haefliger S, Bastian S et al. Pop
 | V4 [L] | V | 8152 | L |
 | CL4 [L/h] | kel | 74.6 | L/h |
 | θshared | equation variable | 0.643 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_doxorubicin/Doxorubicin_Mc2024_reference/Doxorubicin_Mc2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -157,5 +161,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdoxorubicin%5D%20Doxorubicin_Mc2024_reference&body=Drug%3A%20doxorubicin%0ARecord%3A%20Doxorubicin_Mc2024_reference%0APaper%3A%20Mc_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_doxorubicin/Doxorubicin_Mc2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdoxorubicin%5D%20Doxorubicin_Mc2024_reference&amp;body=Drug%3A%20doxorubicin%0ARecord%3A%20Doxorubicin_Mc2024_reference%0APaper%3A%20Mc_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_doxorubicin%2FDoxorubicin_Mc2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 07:55 UTC</sub>

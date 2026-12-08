@@ -37,7 +37,7 @@ Susskind H, Atkins HL, Cohn SH, Ellis KJ, Richards P. Whole-body retention of ra
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.571). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.286). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,7 +51,7 @@ Susskind H, Atkins HL, Cohn SH, Ellis KJ, Richards P. Whole-body retention of ra
 
 A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — xenon 127xe gas: t1/2z 21.7 sec.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of biologic half-time: this record has none, the second reading 21.7; it also differs on 2 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has xenon_127xe_gas, the second reading xenon (127xe) gas; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -79,20 +79,22 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.571 (4/7 fields) | 3 |
+| `gpt-oss-120b` | not confirmed | 0.286 (2/7 fields) | 5 |
 
-<details><summary>3 field discrepancies</summary>
+<details><summary>5 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[biologic half-time]` |  | 21.7 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[biologic half-times]` | 21.7 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[long-term component]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[percentage associated with the slowest component of clearance]` |  | 13 | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | xenon_127xe_gas | xenon (127xe) gas | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | xenon_127xe_gas | xenon (127xe) gas | mismatch |
 
 </details>
 
@@ -143,5 +145,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bxenon_127xe_gas%5D%20Xenon127xeGas_Susskind1977_reference&body=Drug%3A%20xenon_127xe_gas%0ARecord%3A%20Xenon127xeGas_Susskind1977_reference%0APaper%3A%20Susskind_1977%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_xenon_127xe_gas/Xenon127xeGas_Susskind1977_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bxenon_127xe_gas%5D%20Xenon127xeGas_Susskind1977_reference&amp;body=Drug%3A%20xenon_127xe_gas%0ARecord%3A%20Xenon127xeGas_Susskind1977_reference%0APaper%3A%20Susskind_1977%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_xenon_127xe_gas%2FXenon127xeGas_Susskind1977_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 05:38 UTC</sub>

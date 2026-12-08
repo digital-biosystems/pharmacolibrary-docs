@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N02C&quot;,&quot;href&quot;:&quot;atc/N02C.md&quot;},{&quot;label&quot;:&quot;lasmiditan&quot;,&quot;href&quot;:&quot;drugs/drug_lasmiditan/&quot;},{&quot;label&quot;:&quot;Tsai_2021 \u00b7 lasmiditan_geometric_mean_cv&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv&quot;,&quot;label&quot;:&quot;Tsai_2021_lasmiditan_geometric_mean_cv&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lasmiditan/Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv&quot;,&quot;label&quot;:&quot;Tsai_2021_lasmiditan_geometric_mean_cv&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lasmiditan/Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Lasmiditan_Tsai2021_population_mean_see&quot;,&quot;label&quot;:&quot;Tsai_2021_population_mean_see&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lasmiditan/Lasmiditan_Tsai2021_population_mean_see.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # lasmiditan — `Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--green">Reproduces paper</span>
 
-> cross_check_disputed; x1_cross_check.
-
-<div class="pk-model-meta" hidden drug="lasmiditan" model-id="Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv" status="needs_review" stale="false" population="pediatric patients with migraine" measured-compound="lasmiditan" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="lasmiditan" model-id="Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv" status="curated_candidate" stale="false" population="pediatric patients with migraine" measured-compound="lasmiditan" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Tsai M, Nery ESM, Kerr L, Khanna R, Komori M, Dennehy EB et al. Pharmacokinetics, Safety, and Tolerability of Lasmiditan in Pediatric Patients with Migraine. Clinical pharmacokinetics 60(6):819-828 (2021).
@@ -25,30 +23,29 @@ Tsai M, Nery ESM, Kerr L, Khanna R, Komori M, Dennehy EB et al. Pharmacokinetics
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 7 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_lasmiditan/Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv/Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv.svg" alt="Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
-
-<div class="pk-prov-rows" hidden data-keys="cmax_lasmiditan auclast_lasmiditan auc_lasmiditan cl_f_lasmiditan v_f_lasmiditan kabs_lasmiditan"></div>
+<div class="pk-prov-rows" hidden data-keys="cmax_lasmiditan auclast_lasmiditan auc_lasmiditan cl_f_lasmiditan v_f_lasmiditan vss_lasmiditan kabs_lasmiditan"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
-| Cmax, ng/mL | Cmax | 426 | ng/mL | 46.7 |
-| AUCtlast, ng*h/mL | AUClast | 2220 | ng*h/mL | 38.2 |
+| Cmax, ng/mL | Cmax | 362 | ng/mL | 46.7 |
+| AUCtlast, ng*h/mL | AUClast | 2020 | ng*h/mL | 38.2 |
 | AUC∞, ng*h/mL | AUC∞ | 2050 | ng*h/mL | 38.4 |
 | CL/F, L/h | CL/F | 48.9 | L/h | 38.4 |
 | Vz/F, L | V/F | 261 | L | 35.5 |
+| Vss/F, L | Vss | 293 | L | 36.4 |
 | Ka, 1/h | kabs | 0.295 | 1/h |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lasmiditan/Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv/Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.263). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green">Reproduces paper</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.263). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,23 +55,22 @@ Tsai M, Nery ESM, Kerr L, Khanna R, Komori M, Dennehy EB et al. Pharmacokinetics
 
 ### Reviewer guidance
 
-**cross_check_disputed; x1_cross_check.**
-
-A reported unit could not be converted (Cmax, AUClast and AUC∞), so that value has no SI equivalent. Extracted — lasmiditan: Cmax 426 ng/mL, AUClast 2.22e+03 ng*h/mL, AUC∞ 2.05e+03 ng*h/mL, CL/F 48.9 L/h, V/F 261 L, kabs 0.295 1/h.
+**Reproduces paper: every check that could be run on this record passed.**
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of aucinf: this record has 2050, the second reading none; it also differs on 13 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source |
 |---|---|---|---|---|---|---|---|---|---|
-| Cmax, ng/mL | `Q32` · Cmax | 426 | ng/mL |  |  | ng/ml | 46.7 | exact (1) | Tsai_2021_table_2:row1:col1, Tsai_2021_table_2:row1:col2 |
-| AUCtlast, ng*h/mL | `Q74` · AUClast | 2220 | ng*h/mL |  |  | (h·ng)/ml | 38.2 | llm_confirmed (0.6) | Tsai_2021_table_2:row3:col1, Tsai_2021_table_2:row3:col2 |
-| AUC∞, ng*h/mL | `Q17` · AUC∞ | 2050 | ng*h/mL |  |  | (h·ng)/ml | 38.4 | exact (1) | Tsai_2021_table_2:row4:col1 |
+| Cmax, ng/mL | `Q32` · Cmax | 362 | ng/mL | 0.000362 | kg/m3 | ng/ml | 46.7 | exact (1) | Tsai_2021_table_2:row1:col1, Tsai_2021_table_2:row1:col2 |
+| AUCtlast, ng*h/mL | `Q74` · AUClast | 2020 | ng*h/mL | 7.272 | kg*s/m3 | (h·ng)/ml | 38.2 | llm_confirmed (0.6) | Tsai_2021_table_2:row3:col1, Tsai_2021_table_2:row3:col2 |
+| AUC∞, ng*h/mL | `Q17` · AUC∞ | 2050 | ng*h/mL | 7.38 | kg*s/m3 | (h·ng)/ml | 38.4 | exact (1) | Tsai_2021_table_2:row4:col1 |
 | CL/F, L/h | `Q27` · CL/F | 48.9 | L/h | 1.358e-05 | m3/s | l/h | 38.4 | exact (1) | Tsai_2021_table_2:row6:col1 |
 | Vz/F, L | `Q76` · V/F | 261 | L | 0.261 | m3 | l | 35.5 | exact (1) | Tsai_2021_table_2:row7:col1 |
+| Vss/F, L | `Q65` · Vss | 293 | L | 0.293 | m3 | l | 36.4 | llm (0.6) | Tsai_2021_table_2:row8:col1 |
 | Ka, 1/h | `Q49` · kabs | 0.295 | 1/h | 8.194e-05 | 1/s | 1/h |  | review_gapfill (0.7) | Tsai_2021:review |
 
 <details class="legend">
@@ -90,7 +86,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 **Interpretation flags:**
 - dropped unlinked row (NIL): 'Cohort 1: 100 mg [n = 11][15 to ≤ 40 kg]' — extend the ontology if this is a real PK parameter (source ['Tsai_2021_table_2:row0:col1'])
-- dropped unlinked row (NIL): 'Vss/F, L' — extend the ontology if this is a real PK parameter (source ['Tsai_2021_table_2:row8:col1'])
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=lasmiditan
 - population split: 'lasmiditan geometric mean (cv%)' subgroup of Tsai_2021 (paper reports 2 populations: lasmiditan geometric mean (cv%), population mean (%see))
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
@@ -145,7 +140,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | ratio | tol | source |
 |---|---|---|---|---|---|---|
-| C0_has_structural_params | pass |  | 6 |  |  |  |
+| C0_has_structural_params | pass |  | 7 |  |  |  |
 | C0b_disposition_core | pass |  |  |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |  |  |
 | C1_half_life_beta | pass | 4 | 3.7 | 0.925 | 0.25 | reported t½β |
@@ -153,11 +148,13 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  |  |  | ['Tsai_2021_table_2:row6:col1'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  |  |  | ['Tsai_2021_table_2:row1:col1', 'Tsai_2021_table_2:row1:col2'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  |  |  | ['Tsai_2021:review'] |
+| C5_dimension_Q65 | pass | [length] ** 3 |  |  |  | ['Tsai_2021_table_2:row8:col1'] |
 | C5_dimension_Q74 | pass | [mass] * [time] / [length] ** 3 |  |  |  | ['Tsai_2021_table_2:row3:col1', 'Tsai_2021_table_2:row3:col2'] |
 | C5_dimension_Q76 | pass | [length] ** 3 |  |  |  | ['Tsai_2021_table_2:row7:col1'] |
 | C7_apparent_coherence | pass |  |  |  |  |  |
 | C8_topology | pass |  |  |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 48.9 L/h |  |  | ['Tsai_2021_table_2:row6:col1'] |
+| C9_phys_window_Q65 | pass | volume within physiological range | 293 L |  |  | ['Tsai_2021_table_2:row8:col1'] |
 | C9_phys_window_Q76 | pass | volume within physiological range | 261 L |  |  | ['Tsai_2021_table_2:row7:col1'] |
 
 **Reviewer per-scenario checks:**
@@ -171,7 +168,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.263 (5 of 19 compared fields agree, 10 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.263 | cross-check contradicted by a second reader: verdict disputed; agreement 0.263 (5 of 19 compared fields agree, 10 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_t_half_beta | reference | pass | 4 | 3.889 | 0.9721 | reported 4.0 h→SI vs simulated h |
 | T1_t_half_beta | reference | pass | 4 | 3.889 | 0.9721 | reported 4.0 h→SI vs simulated h |
 | T1_tmax | reference | skipped |  | 4.301 |  | the transcribed record carries no number for this value |
@@ -197,10 +194,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_lasmiditan/Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv/Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv_matlab_simbio.zip" download>Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_lasmiditan/Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv/Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv_sbml.zip" download>Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_lasmiditan/Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv/Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv_cellml.zip" download>Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_lasmiditan/Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv/Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv_nlmixr2.zip" download>Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface

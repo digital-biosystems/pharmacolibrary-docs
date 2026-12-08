@@ -57,7 +57,7 @@ Cladribine is a purine analogue used to treat hairy cell leukemia, chronic lymph
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 16:38 | 1:45 | 2/2/0 | 1/0/0 | 0/0/0 | 152,555/9,733 | einfracz / qwen3.8-27b | 13 | 3/10 | 13/0 | 0 |
+| 2026-12-07 17:40 | 0:00 | 2/2/0 | 1/0/0 | 0/0/0 | 2,765/30 | einfracz / qwen3.8-27b | 13 | 3/10 | 13/0 | 0 |
 
 ## Coverage
 

@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Atrazine model rejected due to Km unit mismatch and an unreachable metabolite compartment.
 
 <div class="pk-model-meta" hidden drug="Atrazine" model-id="Atrazine_Campbell2016_human" status="rejected" stale="false" population="55-kg adult female; female SD rats" measured-compound="Atrazine" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -70,9 +70,13 @@ Campbell JL, Andersen ME, Hinderliter PM, Yi KD, Pastoor TP, Breckenridge CB et 
 
 ### Reviewer guidance
 
+**Atrazine model rejected due to Km unit mismatch and an unreachable metabolite compartment.**
+
+The Km parameter for the parent compound is reported in µmol/L, which conflicts with the expected mass-based dimension, causing a calculation failure. Additionally, the Deisopropylatrazine and Deethylatrazine metabolites are defined with a compartment count of zero, rendering them unreachable from the dose. Consequently, these metabolites cannot serve as valid intermediates for the formation of Diaminochlorotriazine. Extracted — atrazine: kabs 0.09 /h*BW0.25, kel 41 L/h-kg Liver, Km 30 µmol/L; Deisopropylatrazine: kfm 1.05 /h*BW0.25, kabs 0.8 /h*BW0.25, Vmax 188 µmol/h/BW0.75, QH 48.4 L/h-kg Liver, CL 0.2 L/h*BW; Deethylatrazine: kfm 0.26 /h*BW0.25, kabs 0.6 /h*BW0.25, Vmax 753 µmol/h/BW0.75, QH 7.07 L/h-kg Liver, Km 13 µmol/L, CL 0.2 L/h*BW; Diaminochlorotriazine: kabs 0.6 /h*BW0.25, Vmax 25.1 µmol/h/BW0.75, QH 20.6 L/h-kg Liver, CL 0.069 L/h*BW.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has atrazine → deisopropylatrazine (metabolism); atrazine → deethylatrazine (metabolism); deisopropylatrazine → diaminochlorotriazine (metabolism) …, the second reading atrazine → deethylatrazine (metabolic_conversion); atrazine → deisopropylatrazine (metabolic_conversion); deethylatrazine → diaminochlorotriazine (metabolic_conversion) …; it also differs on 13 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

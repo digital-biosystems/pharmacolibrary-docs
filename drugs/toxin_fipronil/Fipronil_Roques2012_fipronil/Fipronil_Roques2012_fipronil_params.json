@@ -8,6 +8,22 @@
  "observables": [
   "retainedFraction"
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Roques_2012:other_prose",
+    "value_si": 1.55e-08
+   },
+   {
+    "source": "Roques_2012:other_prose",
+    "value_si": 7.900000000000001e-09
+   },
+   {
+    "source": "Roques_2012:other_prose",
+    "value_si": 8.7e-09
+   }
+  ]
+ },
  "parameters": {
   "A[1]": 1.0,
   "MM": 0.437139,

@@ -29,12 +29,16 @@ Bae S, Choi JY, Hong KT, Kim BK, Park HJ, Yu KS et al. Clinical Impact of Maximu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clnorm_busulfan kel_busulfan theta_q319_weight_power_busulfan 1_typical_v_value_with_bsa_1_73_m2_busulfan"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | θ3; typical CL value with BSA 1.73 m2 | CLnorm | 11 | L/h | 2 |
 | K ENZ; Enzyme turnover rate (h−1) | kel | 0.0404 | h−1 | 17 |
 | theta_q319_weight_power | theta_q319_weight_power | 1.21 |  | 3 |
 | θ1; typical V value with BSA 1.73 m2 | θ1; typical V value with BSA 1.73 m2 | 42 | L | 2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_busulfan/Busulfan_Bae2026_reference/Busulfan_Bae2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 
@@ -176,5 +180,5 @@ The topology was mapped to a retention model instead of the declared one-compart
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbusulfan%5D%20Busulfan_Bae2026_reference&body=Drug%3A%20busulfan%0ARecord%3A%20Busulfan_Bae2026_reference%0APaper%3A%20Bae_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_busulfan/Busulfan_Bae2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbusulfan%5D%20Busulfan_Bae2026_reference&amp;body=Drug%3A%20busulfan%0ARecord%3A%20Busulfan_Bae2026_reference%0APaper%3A%20Bae_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_busulfan%2FBusulfan_Bae2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 14:59 UTC</sub>

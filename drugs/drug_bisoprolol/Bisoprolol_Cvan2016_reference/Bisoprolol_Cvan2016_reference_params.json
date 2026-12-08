@@ -1,5 +1,5 @@
 {
- "dose_source": "paper",
+ "dose_source": "WHO ATC DDD 10 mg oral (C07AB07)",
  "model_id": "Bisoprolol_Cvan2016_reference",
  "molar_masses": {
   "central.C": 0.325443
@@ -8,30 +8,25 @@
  "observables": [
   "central.C"
  ],
- "paper_doses_kind": "range",
- "paper_doses_mg": [
-  1.25,
-  20.0
- ],
  "parameters": {
-  "Cl": 9.722222222222222e-07,
+  "Cl": 2.8888888888888894e-06,
   "F": 0.9,
   "MM": 0.325443,
   "Tlag": 0.0,
-  "VdPerKg": 5.1428571428571436e-05,
+  "VdPerKg": 0.0031142857142857144,
   "adminCount": 1.0,
   "adminDuration": 600.0,
-  "adminMass": 1.25e-06,
-  "ka": 0.0033888888888888888,
+  "adminMass": 1e-05,
+  "ka": 0.0006416666666666667,
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 1224.642906335388
+  "central.C": 6233.266533066132
  },
  "reference_peaks": {
-  "central.C": 0.0002477227931879425
+  "central.C": 3.801916554336098e-05
  },
- "stop_time": 86400.0,
+ "stop_time": 345600.0,
  "template": "PK_1C_enteral",
  "template_fmu": "PK_1C_enteral.fmu"
 }

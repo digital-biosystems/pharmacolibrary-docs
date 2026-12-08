@@ -46,7 +46,7 @@ Cabazitaxel is a taxane microtubule inhibitor used to treat hormone-refractory p
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 17:34 | 1:17 | 7/0/0 | 0/0/0 | 0/0/0 | 93,816/8,546 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 17:39 | 0:00 | 7/0/0 | 0/0/0 | 0/0/0 | 2,718/36 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
@@ -61,9 +61,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Agema_2024.pdf` | Agema BC et al., Early Identification of Patients at Ris…, European urology oncology (2024) | popPK | 5 | [10.1016/j.euo.2023.10.015](https://doi.org/10.1016/j.euo.2023.10.015) | [37925350](https://pubmed.ncbi.nlm.nih.gov/37925350) | The study describes a population PK/PD model but does not report specific quantitative disposition parameters (CL, V, etc.) in the evidence, only a predictive plasma concentration threshold. |
+| `VanEijk_2022_PAGE.pdf` | M. van Eijk et al., Optimizing the value of preclinical dat…, PAGE (2022) | popPK | 9 |  |  | The paper reports a population PK model for cabazitaxel in mice, but specific numeric values for clearance, volume, or half-life are not listed in the text (only Ki and predicted human doses are provided). |
 
-<sub>queue written 2026-10-07 17:33 UTC</sub>
+<sub>queue written 2026-12-07 10:06 UTC</sub>
 
 ## Screened and excluded
 
@@ -71,10 +71,11 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 |---|---|---|---|---|---|
 | popPK | Agema_2024 | irrelevant | 5 | 0 | The study describes a population PK/PD model but does not report specific quantitative disposition parameters (CL, V, etc.) in the evidence, only a predictive plasma concentration threshold. |
 | popPK | Lange_2017 | irrelevant | 0 | 0 | The paper is an in-vitro cytotoxicity study investigating radiosensitization effects, not a pharmacokinetic study, and contains no disposition parameters. |
+| popPK | VanEijk_2022_PAGE | relevant | 9 | 2 | The paper reports a population PK model for cabazitaxel in mice, but specific numeric values for clearance, volume, or half-life are not listed in the text (only Ki and predicted human doses are provided). |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcabazitaxel%5D&body=Drug%3A%20cabazitaxel%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cabazitaxel/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcabazitaxel%5D&amp;body=Drug%3A%20cabazitaxel%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cabazitaxel%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 17:34 UTC</sub>

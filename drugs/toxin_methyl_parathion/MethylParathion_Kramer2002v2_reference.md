@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Methyl parathion&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_parathion/&quot;},{&quot;label&quot;:&quot;Kramer_2002_2 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;MethylParathion_AbuQare2000_reference&quot;,&quot;label&quot;:&quot;Abu-Qare_2000_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_parathion/MethylParathion_AbuQare2000_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;MethylParathion_Kramer2002_reference&quot;,&quot;label&quot;:&quot;Kramer_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_parathion/MethylParathion_Kramer2002_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;MethylParathion_Kramer2002v2_reference&quot;,&quot;label&quot;:&quot;Kramer_2002_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_parathion/MethylParathion_Kramer2002v2_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Glover_2022_DBP&quot;,&quot;label&quot;:&quot;Glover_2022 \u00b7 DBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_parathion/pd_Glover_2022_DBP.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Glover_2022_SBP&quot;,&quot;label&quot;:&quot;Glover_2022 \u00b7 SBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_parathion/pd_Glover_2022_SBP.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;MethylParathion_Kramer2002_reference&quot;,&quot;label&quot;:&quot;Kramer_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_parathion/MethylParathion_Kramer2002_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;MethylParathion_AbuQare2000_reference&quot;,&quot;label&quot;:&quot;Abu-Qare_2000_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_parathion/MethylParathion_AbuQare2000_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;MethylParathion_Kramer2002v2_reference&quot;,&quot;label&quot;:&quot;Kramer_2002_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_parathion/MethylParathion_Kramer2002v2_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Glover_2022_DBP&quot;,&quot;label&quot;:&quot;Glover_2022 \u00b7 DBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_parathion/pd_Glover_2022_DBP.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Glover_2022_SBP&quot;,&quot;label&quot;:&quot;Glover_2022 \u00b7 SBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_parathion/pd_Glover_2022_SBP.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The clearance plausibility check could not be computed.
 
 <div class="pk-model-meta" hidden drug="Methyl parathion" model-id="MethylParathion_Kramer2002v2_reference" status="needs_review" stale="false" population="adult female rats" measured-compound="Methyl parathion" parameterization="mechanistic" topology="1C"></div>
 
@@ -54,9 +54,13 @@ Kramer RE, Ho IK. Pharmacokinetics and pharmacodynamics of methyl parathion. Zho
 
 ### Reviewer guidance
 
+**The clearance plausibility check could not be computed.**
+
+The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — methyl parathion: t1/2z 51 minutes, V 10.1 L/kg, CL 108 ml/min/kg.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of concentrations in blood: this record has none, the second reading none; it also differs on 4 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -159,6 +163,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_methyl_parathion/MethylParathion_Kramer2002v2_reference/MethylParathion_Kramer2002v2_reference_matlab_simbio.zip" download>MethylParathion_Kramer2002v2_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_methyl_parathion/MethylParathion_Kramer2002v2_reference/MethylParathion_Kramer2002v2_reference_sbml.zip" download>MethylParathion_Kramer2002v2_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_methyl_parathion/MethylParathion_Kramer2002v2_reference/MethylParathion_Kramer2002v2_reference_cellml.zip" download>MethylParathion_Kramer2002v2_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

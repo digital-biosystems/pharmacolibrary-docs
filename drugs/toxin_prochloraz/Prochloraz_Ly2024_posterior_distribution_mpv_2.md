@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="Prochloraz" model-id="Prochloraz_Ly2024_posterior_distribution_mpv_2" status="needs_review" stale="false" population="zebrafish, rainbow trout" measured-compound="Prochloraz" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -58,9 +58,13 @@ Ly TK, De Oliveira J, Chadili E, Le Menach K, Budzinski H, James A et al. Imazal
 
 ### Reviewer guidance
 
+**Only clearance was extracted — no volume.**
+
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. A reported unit could not be converted (Kp, fu, Fab and Vmax), so that value has no SI equivalent. Extracted — prochloraz: Kp 698 No unit, fu 0.99 No unit, Km 0.99 µg/mL, Vmax 225 µg/d, kel 0.25 1/d; Imazalil: Fab 0.06 No unit; Prochloraz glucuronate conjugates: kel 2.3 1/d.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has prochloraz → prochloraz glucuronate conjugates (metabolism), the second reading none; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -178,6 +182,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

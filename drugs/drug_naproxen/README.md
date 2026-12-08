@@ -21,7 +21,8 @@ Naproxen is a nonsteroidal anti-inflammatory drug used to treat pain, fever, and
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| naproxen | parent | 230.259 | C14H14O3 | DrugBank | [156391](https://pubchem.ncbi.nlm.nih.gov/compound/156391) | Björnsson_2011, Calvo_1979, Välitalo_2012 |
+| naproxen | parent | 230.259 | C14H14O3 | DrugBank | [156391](https://pubchem.ncbi.nlm.nih.gov/compound/156391) | Björnsson_2011, Calvo_1979, Jeong_2023_PAGE, Välitalo_2012 |
+| naproxen metabolite | metabolite | — (mass units only) | — | — | — | — |
 
 ## Start here
 
@@ -38,6 +39,7 @@ Naproxen is a nonsteroidal anti-inflammatory drug used to treat pain, fever, and
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Björnsson_2011_reference](drugs/drug_naproxen/Naproxen_Bjrnsson2011_reference.md) | — | 1-compartment (no model) | 9 | Björnsson MA et al., Modelling of pain intensity and informa…, British journal of clinical… (2011) | [10.1111/j.1365-2125.2011.03924.x](https://doi.org/10.1111/j.1365-2125.2011.03924.x) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Calvo_1979_reference](drugs/drug_naproxen/Naproxen_Calvo1979_reference.md) | — | 1-compartment (no model) | 9 | Calvo MV et al., Pharmacokinetics of naproxen in healthy…, International journal of cl… (1979) | — |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 0.80).">rat</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Huntjens_2006_reference](drugs/drug_naproxen/Naproxen_Huntjens2006_reference.md) | — | 2-compartment (no model) | 4 | Huntjens DR et al., Correlation between in vitro and in viv…, British journal of pharmaco… (2006) | [10.1038/sj.bjp.0706737](https://doi.org/10.1038/sj.bjp.0706737) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Jeong_2023_PAGE_reference](drugs/drug_naproxen/Naproxen_Jeong2023_reference.md) | — | parent + metabolite (no model) | 6 | Seongmee Jeong et al., Human effective dose prediction of anal…, PAGE (2023) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -50,6 +52,7 @@ Naproxen is a nonsteroidal anti-inflammatory drug used to treat pain, fever, and
 | <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 0.80).">rat</span> | [Huntjens_2006_TXB2](drugs/drug_naproxen/pd_Huntjens_2006_TXB2.md) | TXB2 inhibition (in vivo rat) ← naproxen · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Huntjens DR et al., Correlation between in vitro and in viv…, British journal of pharmaco… (2006) | [10.1038/sj.bjp.0706737](https://doi.org/10.1038/sj.bjp.0706737) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Huntjens_2010_PGE_2](drugs/drug_naproxen/pd_Huntjens_2010_PGE_2.md) | prostaglandin E2 ← naproxen · direct sigmoid Emax (Hill) effect | — | Huntjens DR et al., Impact of chronic inflammation on the p…, European journal of pain (L… (2010) | [10.1016/j.ejpain.2009.05.017](https://doi.org/10.1016/j.ejpain.2009.05.017) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Huntjens_2010_TXB_2](drugs/drug_naproxen/pd_Huntjens_2010_TXB_2.md) | thromboxane B2 ← naproxen · direct sigmoid Emax (Hill) effect | — | Huntjens DR et al., Impact of chronic inflammation on the p…, European journal of pain (L… (2010) | [10.1016/j.ejpain.2009.05.017](https://doi.org/10.1016/j.ejpain.2009.05.017) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Jeong_2023_PAGE_weight_bearing](drugs/drug_naproxen/pd_Jeong_2023_PAGE_weight_bearing.md) | weight bearing ← naproxen · direct sigmoid Emax (Hill) effect | — | Seongmee Jeong et al., Human effective dose prediction of anal…, PAGE (2023) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Kiani_2021_protection](drugs/drug_naproxen/pd_Kiani_2021_protection.md) | percent cell protection ← naproxen · direct sigmoid Emax (Hill) effect | — | Kiani P et al., In Vitro Assessment of the Antiviral Ac…, Viruses (2021) | [10.3390/v13040558](https://doi.org/10.3390/v13040558) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Kiani_2021_viral_yield](drugs/drug_naproxen/pd_Kiani_2021_viral_yield.md) | SARS-CoV-2 viral yield ← naproxen · direct sigmoid Emax (Hill) effect | — | Kiani P et al., In Vitro Assessment of the Antiviral Ac…, Viruses (2021) | [10.3390/v13040558](https://doi.org/10.3390/v13040558) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Blaser_2021_6_keto_PGF1](drugs/drug_naproxen/pd_Blaser_2021_6_keto_PGF1.md) | urinary 6-keto-PGF1α excretion ← naproxen · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Blaser LS et al., Comparative Effects of Metamizole (Dipy…, Frontiers in pharmacology (2021) | [10.3389/fphar.2021.620635](https://doi.org/10.3389/fphar.2021.620635) |
@@ -73,38 +76,24 @@ Naproxen is a nonsteroidal anti-inflammatory drug used to treat pain, fever, and
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 08:26 | 6:35 | 2/3/0 | 16/1/0 | 0/0/0 | 490,662/35,791 | einfracz / qwen3.8-27b | 24 | 10/4 | 12/2 | 0 |
+| 2026-12-07 09:12 | 1:11 | 2/4/0 | 17/1/0 | 0/0/0 | 23,146/9,833 | einfracz / qwen3.8-27b | 24 | 10/4 | 12/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 65 matched, 40 returned
-- **screened:** 7  ·  **relevant:** 6
-- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
+- **screened:** 8  ·  **relevant:** 7
+- **records:** 6  ·  extracted 0  ·  needs review 2  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Calvo_1979.pdf` | Calvo MV et al., Pharmacokinetics of naproxen in healthy…, International journal of cl… (1979) | popPK | 10 |  | [528094](https://pubmed.ncbi.nlm.nih.gov/528094) | The evidence explicitly reports quantitative two-compartment pharmacokinetic parameters (Ka, alpha, beta, K12, K21, K13) for naproxen in humans. |
-| `Li_2017.pdf` | Li X et al., Modeling Sex Differences in Pharmacokin…, Drug metabolism and disposi… (2017) | popPK | 10 | [10.1124/dmd.116.074526](https://doi.org/10.1124/dmd.116.074526) | [28246127](https://pubmed.ncbi.nlm.nih.gov/28246127) | The paper describes a PBPK model for naproxen in rats and reports qualitative findings (e.g., reduced clearances) but does not contain the specific numeric parameter values in the provided text. |
-| `Soma_1995.pdf` | Soma LR et al., Plasma and synovial fluid kinetics, dis…, American journal of veterin… (1995) | popPK | 10 |  | [8533980](https://pubmed.ncbi.nlm.nih.gov/8533980) | The paper reports quantitative pharmacokinetic parameters (clearance, volume of distribution, half-lives) for naproxen in horses directly in the abstract. |
-| `Välitalo_2012.pdf` | Välitalo P et al., Plasma and cerebrospinal fluid pharmaco…, Journal of clinical pharmac… (2012) | popPK | 10 | [10.1177/0091270011418658](https://doi.org/10.1177/0091270011418658) | [22067196](https://pubmed.ncbi.nlm.nih.gov/22067196) | The abstract explicitly provides quantitative values for CL/F and Vss/F from a population PK model of naproxen in children. |
-| `Balap_2017.pdf` | Balap A et al., Herb-drug interaction of Andrographis p…, Journal of ethnopharmacology (2017) | popPK | 9 | [10.1016/j.jep.2016.11.022](https://doi.org/10.1016/j.jep.2016.11.022) | [27847337](https://pubmed.ncbi.nlm.nih.gov/27847337) | The study is a pharmacokinetic study of naproxen in rats that reports parameters like CL and Vd, but the specific numeric values are not present in the provided evidence text. |
-| `Sahota_2014.pdf` | Sahota T et al., Model-based analysis of thromboxane B₂…, Toxicology and applied phar… (2014) | popPK | 9 | [10.1016/j.taap.2014.03.010](https://doi.org/10.1016/j.taap.2014.03.010) | [24667227](https://pubmed.ncbi.nlm.nih.gov/24667227) | The study is a population PK/PD analysis of naproxen in rats, but the specific numeric parameter values (CL, V, etc.) are described qualitatively (e.g., "one-compartmental model") without listing the actual estimates in the provided text. |
-| `Wells_1994.pdf` | Wells TG et al., Comparison of the pharmacokinetics of n…, Journal of clinical pharmac… (1994) | popPK | 9 | [10.1002/j.1552-4604.1994.tb03962.x](https://doi.org/10.1002/j.1552-4604.1994.tb03962.x) | [8132849](https://pubmed.ncbi.nlm.nih.gov/8132849) | The paper describes a pharmacokinetic study of naproxen in children and mentions specific parameters (AUC, CL/F, Vdss/F, Ka, tmax), but no numeric values are provided in the extracted evidence. |
-| `Yellepeddi_2018.pdf` | Yellepeddi VK et al., Penetration and pharmacokinetics of non…, The Prostate (2018) | popPK | 8 | [10.1002/pros.23447](https://doi.org/10.1002/pros.23447) | [29105796](https://pubmed.ncbi.nlm.nih.gov/29105796) | The study is a pharmacokinetic investigation in rats that includes naproxen, but the extracted evidence only provides specific AUC values for celecoxib and lacks the specific numeric PK parameters (CL, V, half-life) for naproxen. |
-| `Li_2017_2.pdf` | Li X et al., Effect of Disease-Related Changes in Pl…, Drug metabolism and disposi… (2017) | popPK | 7 | [10.1124/dmd.116.074500](https://doi.org/10.1124/dmd.116.074500) | [28246126](https://pubmed.ncbi.nlm.nih.gov/28246126) | The study describes a PK model for naproxen in rats, but no numeric parameter values are present in the provided text. |
-| `Satterwhite_1995.pdf` | Satterwhite JH et al., Effects of age on the pharmacodynamics…, Experimental gerontology (1995) | popPK | 7 | [10.1016/0531-5565(95)00012-6](https://doi.org/10.1016/0531-5565(95)00012-6) | [8557098](https://pubmed.ncbi.nlm.nih.gov/8557098) | The study reports pharmacokinetic parameters (clearance, volume of distribution) for naproxen in rats, but the specific numeric values are not present in the provided text. |
-| `Josa_2001.pdf` | Josa M et al., Pharmacokinetic/pharmacodynamic modelin…, The Journal of pharmacology… (2001) | popPK | 6 |  | [11259545](https://pubmed.ncbi.nlm.nih.gov/11259545) | The study focuses on PK/PD modeling for efficacy (antipyretic/anti-inflammatory) and reports IC50 values, but does not provide numeric values for standard disposition parameters like clearance, volume, or half-life in the provided text. |
-| `Marzo_1998.pdf` | Marzo A et al., Bioavailability, food effect and tolera…, Arzneimittel-Forschung (1998) | popPK | 6 |  | [9793622](https://pubmed.ncbi.nlm.nih.gov/9793622) | The study reports non-compartmental pharmacokinetic parameters (Cmax, Cmin, AUC) for naproxen in humans, but the specific numeric values are not present in the provided evidence text. |
-| `Huntjens_2010.pdf` | Huntjens DR et al., Impact of chronic inflammation on the p…, European journal of pain (L… (2010) | popPK | 5 | [10.1016/j.ejpain.2009.05.017](https://doi.org/10.1016/j.ejpain.2009.05.017) | [19679500](https://pubmed.ncbi.nlm.nih.gov/19679500) | The study models naproxen PK in rats, but the provided evidence only lists PD potency (IC50) values, lacking explicit numeric disposition parameters like clearance or volume. |
-| `Loisios-Konstantinidis_2020.pdf` | Loisios-Konstantinidis I et al., Establishing virtual bioequivalence and…, European journal of pharmac… (2020) | popPK | 5 | [10.1016/j.ejps.2019.105170](https://doi.org/10.1016/j.ejps.2019.105170) | [31783158](https://pubmed.ncbi.nlm.nih.gov/31783158) | The paper describes a physiologically-based population PK (popPBPK) modeling study for naproxen, but the specific quantitative parameter values (CL, V, etc.) are not explicitly listed in the provided abstract text, only implied within the model validation or simulation context. |
-| `Nielsen-Kudsk_1981.pdf` | Nielsen-Kudsk F, Pharmacokinetic analysis and calculatio…, International journal of bi… (1981) | popPK | 5 | [10.1016/0020-7101(81)90028-3](https://doi.org/10.1016/0020-7101(81)90028-3) | [7239706](https://pubmed.ncbi.nlm.nih.gov/7239706) | The paper describes a PK program using naproxen as a demonstration case, but no specific numeric parameter values are provided in the evidence. |
+| `Jeong_2023_PAGE.pdf` | Seongmee Jeong et al., Human effective dose prediction of anal…, PAGE (2023) | popPK | 10 |  |  | The paper explicitly reports quantitative population pharmacokinetic parameters (ka, Vc, CL, F) for naproxen in humans within the main text. |
 
-<sub>queue written 2026-10-07 08:21 UTC</sub>
+<sub>queue written 2026-12-07 09:11 UTC</sub>
 
 ## Screened and excluded
 
@@ -147,4 +136,4 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnaproxen%5D&amp;body=Drug%3A%20naproxen%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_naproxen%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 08:21 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 09:11 UTC</sub>

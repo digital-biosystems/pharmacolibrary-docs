@@ -30,11 +30,15 @@ BROWN CH, SAFFAN BD, HOWARD CM, PREEDY JR. THE RENAL CLEARANCE OF ENDOGENOUS EST
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_estriol cavg_estriol cl_estriol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | S.F.S. | equation variable | 1.9 |  |
 | Average | Cavg | 2.5 |  |
 | mean differences between clearance rates before and after probenecid were these: estrone | CL | -5.1 | ml/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_estriol/Estriol_BROWN1964_estradiol_17_after/Estriol_BROWN1964_estradiol_17_after_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -125,5 +129,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bestriol%5D%20Estriol_BROWN1964_estradiol_17_after&body=Drug%3A%20estriol%0ARecord%3A%20Estriol_BROWN1964_estradiol_17_after%0APaper%3A%20BROWN_1964%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_estriol/Estriol_BROWN1964_estradiol_17_after%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bestriol%5D%20Estriol_BROWN1964_estradiol_17_after&amp;body=Drug%3A%20estriol%0ARecord%3A%20Estriol_BROWN1964_estradiol_17_after%0APaper%3A%20BROWN_1964%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_estriol%2FEstriol_BROWN1964_estradiol_17_after%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-09 23:26 UTC</sub>

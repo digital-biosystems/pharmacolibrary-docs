@@ -16,7 +16,7 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--red">Rejected</span> | [VanDerFeltz_2026_PAGE_TTP](drugs/drug_btz_043/pd_VanDerFeltz_2026_PAGE_TTP.md) | bacterial load ← BTZ-043total AUC0-24h · direct linear effect | — | Isabella Van Der Feltz et al., Pharmacokinetic and pharmacodynamics of…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [VanDerFeltz_2026_PAGE_TTP](drugs/drug_btz_043/pd_VanDerFeltz_2026_PAGE_TTP.md) | bacterial load ← BTZ-043total AUC0-24h · direct linear effect | — | Isabella Van Der Feltz et al., Pharmacokinetic and pharmacodynamics of…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -30,7 +30,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 23:44 | 0:01 | 0/0/0 | 0/1/0 | 0/0/0 | 4,974/101 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 05:46 | 0:01 | 0/0/0 | 1/0/0 | 0/0/0 | 6,068/110 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -39,10 +39,21 @@ _not available_
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Koele_2024_PAGE.pdf` | Simon Koele et al., Population pharmacokinetics and exposur…, PAGE (2024) | popPK | 10 |  |  | The paper describes a population PK study for BTZ-043, but the specific numeric parameter values (CL, V, etc.) are not provided in the text, only qualitative model descriptions and some covariate effect ranges. |
+
+<sub>queue written 2026-12-07 05:46 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Koele_2024_PAGE | relevant | 10 | 0 | The paper describes a population PK study for BTZ-043, but the specific numeric parameter values (CL, V, etc.) are not provided in the text, only qualitative model descriptions and some covariate effect ranges. |
 | popPK | Lee_2026_PAGE | irrelevant | 1 | 0 | This is a translational modeling simulation study for TB regimens that utilizes existing population PK models rather than reporting new original quantitative PK parameters for BTZ-043. |
 | popPK | VanDerFeltz_2026_PAGE | relevant | 10 | 3 | The study reports a population PK model for BTZ-043 in humans, but specific parameter estimates (CL, V, Q) are not listed in the evidence provided, only derived exposure metrics (AUC) and qualitative model descriptions. |
 

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Nitrite&quot;,&quot;href&quot;:&quot;drugs/toxin_nitrite/&quot;},{&quot;label&quot;:&quot;Evangelopoulos_2021 \u00b7 PD peak expiratory flow&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nitrite_Feng2026_reference&quot;,&quot;label&quot;:&quot;Feng_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nitrite/Nitrite_Feng2026_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Evangelopoulos_2021_PEF&quot;,&quot;label&quot;:&quot;Evangelopoulos_2021 \u00b7 PEF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_nitrite/pd_Evangelopoulos_2021_PEF.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nitrite_Feng2026_reference&quot;,&quot;label&quot;:&quot;Feng_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nitrite/Nitrite_Feng2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Evangelopoulos_2021_PEF&quot;,&quot;label&quot;:&quot;Evangelopoulos_2021 \u00b7 PEF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_nitrite/pd_Evangelopoulos_2021_PEF.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # peak expiratory flow — PD  <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--neutral" title="gpt-oss-120b re-read this paper but extracted nothing for this record — no evidence for or against it. Primary extraction retained.">cross-check: no answer</span>
@@ -17,6 +17,10 @@
 **As extracted:** Nitrogen dioxide drives peak expiratory flow (in L·min−1): direct linear effect.
 
 **Model:** Model and browser simulation available in **Models** and **Simulation**.
+
+> The paper models the linear additive effect of nitrogen dioxide exposure (ppb) on peak expiratory flow (L·min⁻¹) using mixed-effects linear regression, reporting a change in PEF of 0.057, 0.347, or -0.058 per IQR increase in exposure. The paper does not specify a mechanistic pathway for the effect or provide kinetic parameters such as Imax, IC50, or ke0.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Evangelopoulos_2021`
 - **model family:** `linear`
@@ -101,6 +105,7 @@ _No second reader extracted anything for this PD record; it is not cross-checked
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_nitrite/Nitrite_Evangelopoulos2021_PD_pef/Nitrite_Evangelopoulos2021_PD_pef_sbml.zip" download>Nitrite_Evangelopoulos2021_PD_pef_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_nitrite/Nitrite_Evangelopoulos2021_PD_pef/Nitrite_Evangelopoulos2021_PD_pef_cellml.zip" download>Nitrite_Evangelopoulos2021_PD_pef_cellml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PD_LinearSweep.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

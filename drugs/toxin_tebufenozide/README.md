@@ -34,7 +34,7 @@ Tebufenozide is an insecticide that acts as a molting hormone. It is an agonist 
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Campiche_2006_reproduction_rates_of_F_candida](drugs/toxin_tebufenozide/pd_Campiche_2006_reproduction_rates_of_F_candida.md) | reproduction rates of F. candida ← tebufenozide · inhibition effect | — | Campiche S et al., Effects of insect growth regulators on…, Ecotoxicology and environme… (2006) | [10.1016/j.ecoenv.2005.07.004](https://doi.org/10.1016/j.ecoenv.2005.07.004) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Data from bacteria, fungi or plants, not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">other organism</span> | [Campiche_2006_reproduction_rates_of_F_candida](drugs/toxin_tebufenozide/pd_Campiche_2006_reproduction_rates_of_F_candida.md) | reproduction rates of F. candida ← tebufenozide · inhibition effect | — | Campiche S et al., Effects of insect growth regulators on…, Ecotoxicology and environme… (2006) | [10.1016/j.ecoenv.2005.07.004](https://doi.org/10.1016/j.ecoenv.2005.07.004) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

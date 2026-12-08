@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Methylmercuric chloride&quot;,&quot;href&quot;:&quot;drugs/toxin_methylmercuric_chloride/&quot;},{&quot;label&quot;:&quot;Nielsen_1992 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;MethylmercuricChloride_KomstaSzumska1983_reference&quot;,&quot;label&quot;:&quot;Komsta-Szumska_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methylmercuric_chloride/MethylmercuricChloride_KomstaSzumska1983_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;MethylmercuricChloride_Sundberg1998_reference&quot;,&quot;label&quot;:&quot;Sundberg_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methylmercuric_chloride/MethylmercuricChloride_Sundberg1998_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;MethylmercuricChloride_KomstaSzumska1983_reference&quot;,&quot;label&quot;:&quot;Komsta-Szumska_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methylmercuric_chloride/MethylmercuricChloride_KomstaSzumska1983_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;MethylmercuricChloride_Sundberg1998_reference&quot;,&quot;label&quot;:&quot;Sundberg_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methylmercuric_chloride/MethylmercuricChloride_Sundberg1998_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Rejected because the record from the methylmercuric chloride abstract contained only a 20 bioavailability value and lacked any pharmacokinetic rate or volume parameters.
 
 <div class="pk-model-meta" hidden drug="Methylmercuric chloride" model-id="MethylmercuricChloride_Nielsen1992_reference" status="rejected" stale="false" population="mice" measured-compound="Methylmercuric chloride" parameterization="mechanistic" topology="1C"></div>
 
@@ -51,9 +51,13 @@ Nielsen JB. Toxicokinetics of mercuric chloride and methylmercuric chloride in m
 
 ### Reviewer guidance
 
+**Rejected because the record from the methylmercuric chloride abstract contained only a 20 bioavailability value and lacked any pharmacokinetic rate or volume parameters.**
+
+The source text was abstract-only, so reported summary statistics stood in for a fitted model, resulting in a missing kinetic quantity. No half-life, rate constant, volume, or clearance was present to support the model structure. Consequently, the record was refused for lacking the necessary parameters to describe the drug's systemic disposition. Extracted — methylmercuric chloride: Fab 20.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has Methylmercuric chloride, the second reading mercury; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

@@ -52,6 +52,7 @@ It is given by mouth or as an injection into a vein. It is authorised in the Eur
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Rodvold_2019_MIC](drugs/drug_lefamulin/pd_Rodvold_2019_MIC.md) | Minimum inhibitory concentration (MIC) distribution of pathogens (S. pneumoniae, H. influenzae, M. catarrhalis, etc.) ← lefamulin · inhibition effect | — | Rodvold KA, Introduction: lefamulin and pharmacokin…, The Journal of antimicrobia… (2019) | [10.1093/jac/dkz084](https://doi.org/10.1093/jac/dkz084) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [VanOs_2023_PAGE_bacterial_count](drugs/drug_lefamulin/pd_VanOs_2023_PAGE_bacterial_count.md) | bacterial count ← lefamulin · direct sigmoid Emax (Hill) effect | — | Wisse van Os et al., Model-based comparison of antibiotic ac…, PAGE (2023) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,7 +66,7 @@ It is given by mouth or as an injection into a vein. It is authorised in the Eur
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 12:11 | 18:16 | 3/4/0 | 1/0/0 | 0/0/0 | 416,370/74,088 | einfracz / qwen3.8-27b | 8 | 1/7 | 8/0 | 0 |
+| 2026-12-07 10:34 | 0:02 | 3/4/0 | 2/0/0 | 0/0/0 | 4,480/96 | einfracz / qwen3.8-27b | 8 | 1/7 | 8/0 | 0 |
 
 ## Coverage
 
@@ -74,14 +75,27 @@ It is given by mouth or as an injection into a vein. It is authorised in the Eur
 - **records:** 7  ·  extracted 0  ·  needs review 3  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `VanOs_2022_PAGE.pdf` | Wisse van Os et al., Lefamulin exposure in soft tissues: pop…, PAGE (2022) | popPK | 10 |  |  | The paper describes a population PK model with quantitative parameters (3-compartment + tissue), but specific numeric values for CL, V, or Q are not reported in the text or tables provided. |
+
+<sub>queue written 2026-12-07 10:34 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Amiel_2024_PAGE | irrelevant | 3 | 0 | The paper is a PBPK modeling study focused on a drug-drug interaction with ivacaftor, and it does not report the specific quantitative PK parameters (CL, V, Q, ka) for lefamulin within the provided text; values are referenced as being from previous models or not listed. |
 | popPK | Bhavnani_2019 | irrelevant | 3 | 0 | This is a PK/PD target attainment simulation study that does not report the quantitative disposition parameters (CL, V, Q, ka, t1/2) of the population model, which are located in a separate referenced article. |
 | popPK | Bian_2024 | relevant | 7 | 1 | The paper reports a population PK model structure and validation metrics for lefamulin in humans, but the specific numeric parameter estimates (CL, V, Q, Ka) are explicitly stated to be in Supplementary Tables (S1, S2) which are not provided in the evidence. |
 | popPK | Huang_2024 | irrelevant | 0 | 0 | This is an editorial summarizing multiple studies; while it mentions a pharmacodynamic (PD) study of lefamulin using a hollow fiber model, it does not report quantitative pharmacokinetic (PK) disposition parameters (CL, V, ka, etc.) for lefamulin itself, nor does it provide numerical PK values. |
 | popPK | Rodvold_2019 | relevant | 10 | 0 | The text is a description of a supplement containing population pharmacokinetic models and parameters for lefamulin, but the specific numeric values are not present in the provided evidence. |
+| popPK | VanOs_2022_PAGE | relevant | 10 | 0 | The paper describes a population PK model with quantitative parameters (3-compartment + tissue), but specific numeric values for CL, V, or Q are not reported in the text or tables provided. |
+| popPK | VanOs_2023_PAGE | relevant | 5 | 0 | The paper reports the structure of a population PK model (3-compartment) for lefamulin but does not provide the numeric parameter values (CL, V, Q, etc.) in the text, stating only that they were developed from cited data. |
 | popPK | van_2024_2 | relevant | 4 | 1 | The paper is a PK/PD simulation study that utilizes a population PK model for lefamulin, but it does not report the numeric parameter values (CL, V, Q, etc.) in the provided text; these values are cited from a previous reference (van 2024_1 or similar) and are not extracted in this evidence block. |
 
 

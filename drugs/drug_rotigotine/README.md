@@ -37,7 +37,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 05:39 | 0:15 | 0/0/0 | 2/0/0 | 0/0/0 | 6,227/1,884 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 18:17 | 0:00 | 0/0/0 | 2/0/0 | 0/0/0 | 1,114/110 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
@@ -56,7 +56,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Elshoff_2014.pdf` | Elshoff JP et al., No influence of the CYP2C19-selective i…, Clinical pharmacology in dr… (2014) | pgx | 8 | [10.1002/cpdd.78](https://doi.org/10.1002/cpdd.78) | [27128608](https://www.ncbi.nlm.nih.gov/pubmed/27128608) | metadata signals extractable PGX data (CYP2C19, PK/PD-context) |
 | `Damasceno_2019.pdf` | Damasceno Dos Santos EU et al., Pharmacogenetic Profile and the Occurre…, Journal of clinical pharmac… (2019) | pgx | 5 | [10.1002/jcph.1394](https://doi.org/10.1002/jcph.1394) | [30794329](https://www.ncbi.nlm.nih.gov/pubmed/30794329) | metadata signals extractable PGX data (COMT) |
 
-<sub>queue written 2026-11-24 05:38 UTC</sub>
+<sub>queue written 2026-12-07 18:17 UTC</sub>
 
 ## Screened and excluded
 
@@ -73,6 +73,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Elshoff_2014 | not_relevant | 0 | 0 | The study evaluates the effect of a competitive inhibitor (omeprazole) rather than a genetic variant on rotigotine pharmacokinetics. |
 | popPK | Karroum_2008 | irrelevant | 0 | 0 | The text is a general review of Restless Legs Syndrome that mentions rotigotine only as a treatment option, with no pharmacokinetic data. |
 | PGx | Karroum_2008 | not_relevant | 0 | 0 | The text is a general review of Restless Legs Syndrome that mentions rotigotine as a treatment option but contains no information on pharmacogenomics, gene variants, or PK/PD parameters. |
+| popPK | Macheras_2017_PAGE | irrelevant | 2 | 1 | The paper discusses absorption rate *order* (zero-order vs. first-order) and qualitative kinetics for rotigotine, but it is a poster/abstract that does not report specific quantitative population-PK parameter estimates (CL, V, Q) or detailed individual PK values, merely referencing a dose (4.5 mg) and rate (2 mg/day) as a baseline comparison. |
 | popPK | Nugroho_2004 | irrelevant | 1 | 0 | This is an in-vitro mechanistic study of transdermal iontophoretic transport, not a pharmacokinetic study reporting disposition parameters for rotigotine. |
 | PGx | Nugroho_2004 | not_relevant | 0 | 0 | The study examines in vitro transdermal iontophoretic transport of rotigotine and reports no gene variants, genotypes, or phenotypes. |
 | popPK | Sun_2024 | relevant | 10 | 0 | The study is a population PK analysis of rotigotine, but the specific numeric parameter estimates (CL, V, KA, etc.) are not listed in the provided abstract evidence. |
@@ -86,5 +87,5 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brotigotine%5D&body=Drug%3A%20rotigotine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_rotigotine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brotigotine%5D&amp;body=Drug%3A%20rotigotine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rotigotine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

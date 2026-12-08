@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Dimethoate&quot;,&quot;href&quot;:&quot;drugs/toxin_dimethoate/&quot;},{&quot;label&quot;:&quot;Hoffmann_2006 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dimethoate_Hesketh2016_arsenic&quot;,&quot;label&quot;:&quot;Hesketh_2016_arsenic&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dimethoate/Dimethoate_Hesketh2016_arsenic.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dimethoate_Hesketh2016_cadmium&quot;,&quot;label&quot;:&quot;Hesketh_2016_cadmium&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dimethoate/Dimethoate_Hesketh2016_cadmium.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dimethoate_Hesketh2016_clothianidin&quot;,&quot;label&quot;:&quot;Hesketh_2016_clothianidin&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dimethoate/Dimethoate_Hesketh2016_clothianidin.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dimethoate_Hesketh2016_dimethoate&quot;,&quot;label&quot;:&quot;Hesketh_2016_dimethoate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dimethoate/Dimethoate_Hesketh2016_dimethoate.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dimethoate_Hesketh2016_propiconazole&quot;,&quot;label&quot;:&quot;Hesketh_2016_propiconazole&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dimethoate/Dimethoate_Hesketh2016_propiconazole.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dimethoate_Hesketh2025_reference&quot;,&quot;label&quot;:&quot;Hesketh_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dimethoate/Dimethoate_Hesketh2025_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dimethoate_Hesketh2016_arsenic&quot;,&quot;label&quot;:&quot;Hesketh_2016_arsenic&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dimethoate/Dimethoate_Hesketh2016_arsenic.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dimethoate_Hesketh2016_cadmium&quot;,&quot;label&quot;:&quot;Hesketh_2016_cadmium&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dimethoate/Dimethoate_Hesketh2016_cadmium.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dimethoate_Hesketh2016_clothianidin&quot;,&quot;label&quot;:&quot;Hesketh_2016_clothianidin&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dimethoate/Dimethoate_Hesketh2016_clothianidin.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dimethoate_Hesketh2016_dimethoate&quot;,&quot;label&quot;:&quot;Hesketh_2016_dimethoate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dimethoate/Dimethoate_Hesketh2016_dimethoate.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dimethoate_Hesketh2016_propiconazole&quot;,&quot;label&quot;:&quot;Hesketh_2016_propiconazole&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dimethoate/Dimethoate_Hesketh2016_propiconazole.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dimethoate_Hesketh2025_reference&quot;,&quot;label&quot;:&quot;Hesketh_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_dimethoate/Dimethoate_Hesketh2025_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The dimethoate retention model was held because the abstract lacked the amplitude coefficients A1 and A2 required for the two-compartment structure.
 
 <div class="pk-model-meta" hidden drug="Dimethoate" model-id="Dimethoate_Hoffmann2006_reference" status="needs_review" stale="false" population="poisoned patients" measured-compound="Dimethoate" parameterization="mechanistic" topology="retention"></div>
 
@@ -50,9 +50,13 @@ Hoffmann U, Papendorf T. Organophosphate poisonings with parathion and dimethoat
 
 ### Reviewer guidance
 
+**The dimethoate retention model was held because the abstract lacked the amplitude coefficients A1 and A2 required for the two-compartment structure.**
+
+The record contains only the half-lives (3.1 h and 17.9 h) derived from the abstract, which are insufficient to reconstruct the full retention function. Since the amplitudes for the distribution and elimination phases were missing, the model structure could not be completed. Consequently, the record was flagged as incomplete because the summary statistics stood in for a properly fitted model. Extracted — dimethoate: t1/2α 3.1 h, t1/2β 17.9 h.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 
@@ -132,6 +136,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

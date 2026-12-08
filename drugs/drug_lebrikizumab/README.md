@@ -20,11 +20,27 @@ Lebrikizumab is a humanized monoclonal antibody used to treat atopic dermatitis.
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.001</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">0.01</text><text x="184" y="34.0" font-size="11" text-anchor="end">Zhu_2017 · CL</text><circle cx="474.5" cy="30.0" r="4" fill="#78909c"><title>Zhu_2017 · CL: 0.0065 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Zhu_2017 · CL</text><circle cx="474.5" cy="46.0" r="4" fill="#78909c"><title>Zhu_2017 · CL: 0.0065 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Zhu_2017 · V</text><circle cx="404.5" cy="30.0" r="4" fill="#78909c"><title>Zhu_2017 · V: 4.1 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Zhu_2017 · V1</text><circle cx="404.5" cy="46.0" r="4" fill="#78909c"><title>Zhu_2017 · V1: 4.1 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Zhu_2017_reference](drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 | Zhu R et al., Model-based clinical pharmacology profi…, Pulmonary pharmacology & th… (2017) | [10.1016/j.pupt.2017.08.010](https://doi.org/10.1016/j.pupt.2017.08.010) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zhu_2017_nlmixr2lib](drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_nlmixr2lib.md) | — | 2-compartment (no model) | 6 | Zhu R et al., Model-based clinical pharmacology profi…, Pulmonary pharmacology & th… (2017) | [10.1016/j.pupt.2017.08.010](https://doi.org/10.1016/j.pupt.2017.08.010) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [↳ reference](drugs/drug_lebrikizumab/Lebrikizumab_Zhu2017_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=lebrikizumab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: IL13 (antibody).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -38,34 +54,25 @@ Lebrikizumab is a humanized monoclonal antibody used to treat atopic dermatitis.
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 08:34 | 0:18 | 1/0/0 | 0/0/0 | 0/0/0 | 15,281/924 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 22:17 | 0:01 | 2/0/0 | 0/0/0 | 0/0/0 | 4,239/117 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 3 matched, 3 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 2  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Zhu_2017.pdf` | Zhu R et al., Model-based clinical pharmacology profi…, Pulmonary pharmacology & th… (2017) | popPK | 10 | [10.1016/j.pupt.2017.08.010](https://doi.org/10.1016/j.pupt.2017.08.010) | [28843617](https://pubmed.ncbi.nlm.nih.gov/28843617) | The paper reports quantitative population PK parameters (CL, Vc, ka, half-life) for lebrikizumab in humans. |
-
-<sub>queue written 2026-10-07 08:34 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Chung_2015_ACoP | irrelevant | 2 | 0 | This is a systems pharmacology/mechanistic PD model paper that mentions lebrikizumab only as an example for dose prediction; it does not report original quantitative PK parameters (CL, V, ka) for lebrikizumab. |
 | popPK | Szefler_2024 | irrelevant | 0 | 0 | The paper reports pharmacodynamic biomarker changes (IgE, periostin, CCL13, CCL17) rather than quantitative pharmacokinetic parameters (CL, V, ka) for lebrikizumab. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blebrikizumab%5D&body=Drug%3A%20lebrikizumab%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_lebrikizumab/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blebrikizumab%5D&amp;body=Drug%3A%20lebrikizumab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lebrikizumab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 08:34 UTC</sub>

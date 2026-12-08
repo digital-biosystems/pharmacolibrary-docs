@@ -20,14 +20,34 @@ Erlotinib is a targeted inhibitor that blocks specific enzymes, indicated for pa
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| OSI-420 (erlotinib) | metabolite | 393.443 | C22H23N3O4 | PubChem | [176870](https://pubchem.ncbi.nlm.nih.gov/compound/176870) | Reddick_2019 |
+| OSI-420 (erlotinib) | metabolite | 393.443 | C22H23N3O4 | PubChem | [176870](https://pubchem.ncbi.nlm.nih.gov/compound/176870) | Cardoso_2018_PAGE, Eigenmann_2017, HernandezLozano_2019, Qin_2026, Reddick_2019, Saleh_2023, Takeda_2020, Wan_2025, Wanika_2024, Yin_2024 |
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="90" stroke="#ddd"/><text x="365.0" y="104" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Yin_2024 · CL</text><circle cx="297.2" cy="30.0" r="4" fill="#78909c"><title>Yin_2024 · CL: 4.1 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Takeda_2020 · CL/F</text><circle cx="275.7" cy="46.0" r="4" fill="#78909c"><title>Takeda_2020 · CL/F: 3.09 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Cardoso_2018_PAGE · CL/F</text><circle cx="291.5" cy="62.0" r="4" fill="#78909c"><title>Cardoso_2018_PAGE · CL/F: 3.8 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Reddick_2019 · CL/F</text><circle cx="377.3" cy="78.0" r="4" fill="#ef6c00"><title>Reddick_2019 · CL/F: 11.76 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Cardoso_2018_PAGE · V/F</text><circle cx="403.1" cy="30.0" r="4" fill="#78909c"><title>Cardoso_2018_PAGE · V/F: 165 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Yin_2024 · V1</text><circle cx="391.7" cy="46.0" r="4" fill="#78909c"><title>Yin_2024 · V1: 142 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Takeda_2020 · V1/F</text><circle cx="212.2" cy="62.0" r="4" fill="#78909c"><title>Takeda_2020 · V1/F: 13.4 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Cardoso_2018_PAGE_reference](drugs/drug_erlotinib/Erlotinib_Cardoso2018_reference.md) | — | 1-compartment (no model) | 4 | Evelina Cardoso et al., Population pharmacokinetic analysis of…, PAGE (2018) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Takeda_2020_nlmixr2lib](drugs/drug_erlotinib/Erlotinib_Takeda2020_nlmixr2lib.md) | — | 2-compartment (no model) | 5 | Takeda (2020) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Yin_2024_nlmixr2lib](drugs/drug_erlotinib/Erlotinib_Yin2024_nlmixr2lib.md) | — | 2-compartment (no model) | 7 | Yin (2024) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states shrink, growth</sub> | [↳ nlmixr2lib_tumor](drugs/drug_erlotinib/Erlotinib_Yin2024_nlmixr2lib_tumor.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states shrink, growth</sub> | [↳ nlmixr2lib_tumor_ctdna](drugs/drug_erlotinib/Erlotinib_Yin2024_nlmixr2lib_tumor_ctdna.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states cycling_cells, damaged_cells1, damaged…</sub> | [Eigenmann_2017_nlmixr2lib_gefitinib_mouse](drugs/drug_erlotinib/Erlotinib_Eigenmann2017_nlmixr2lib_gefitinib_mouse.md) | — | nonlinear / manual (no model) | 0 | Eigenmann MJ et al., PKPD modeling of acquired resistance to…, Journal of pharmacokinetics… (2017) | [10.1007/s10928-017-9553-x](https://doi.org/10.1007/s10928-017-9553-x) |
+| <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference](drugs/drug_erlotinib/Erlotinib_Eigenmann2017_reference.md) | — | 1-compartment (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states liver, gallbladder</sub> | [HernandezLozano_2019_nlmixr2lib_3c_aif](drugs/drug_erlotinib/Erlotinib_HernandezLozano2019_nlmixr2lib_3c_aif.md) | — | nonlinear / manual (no model) | 0 | HernandezLozano (2019) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states liver, gallbladder, pvconv1, pvconv2,…</sub> | [↳ nlmixr2lib_3c_dif](drugs/drug_erlotinib/Erlotinib_HernandezLozano2019_nlmixr2lib_3c_dif.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states liver, bile_transit, gallbladder</sub> | [↳ nlmixr2lib_4c_aif](drugs/drug_erlotinib/Erlotinib_HernandezLozano2019_nlmixr2lib_4c_aif.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states liver, bile_transit, gallbladder, pvco…</sub> | [↳ nlmixr2lib_4c_dif](drugs/drug_erlotinib/Erlotinib_HernandezLozano2019_nlmixr2lib_4c_dif.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: R solve failed: argument is of length zero</sub> | [Qin_2026_nlmixr2lib](drugs/drug_erlotinib/Erlotinib_Qin2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Qin (2026) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Reddick_2019_reference](drugs/drug_erlotinib/Erlotinib_Reddick2019_reference.md) | — | parent + metabolite (no model) | 2 | Reddick SJ et al., Pharmacokinetics and safety of erlotini…, Cancer chemotherapy and pha… (2019) | [10.1007/s00280-019-03921-3](https://doi.org/10.1007/s00280-019-03921-3) |
-| <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Eigenmann_2017_reference](drugs/drug_erlotinib/Erlotinib_Eigenmann2017_reference.md) | — | 1-compartment (no model) | 0 | Eigenmann MJ et al., PKPD modeling of acquired resistance to…, Journal of pharmacokinetics… (2017) | [10.1007/s10928-017-9553-x](https://doi.org/10.1007/s10928-017-9553-x) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states brain_vascular, brain_ecf, brain_cell_…</sub> | [Saleh_2023_nlmixr2lib_mouse_pbpk](drugs/drug_erlotinib/Erlotinib_Saleh2023_nlmixr2lib_mouse_pbpk.md) | — | nonlinear / manual (no model) | 0 | Saleh (2023) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states fnor, finj1, finj2, finj3, mmp, atp, a…</sub> | [Wan_2025_nlmixr2lib_qsp](drugs/drug_erlotinib/Erlotinib_Wan2025_nlmixr2lib_qsp.md) | — | nonlinear / manual (no model) | 0 | Wan (2025) | — |
+| <span class="pk-rf" hidden data-species="in vitro" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states medium, intracellular, viability</sub> | [Wanika_2024_nlmixr2lib](drugs/drug_erlotinib/Erlotinib_Wanika2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Wanika L et al., In vitro PK/PD modeling of tyrosine kin…, Clinical and translational… (2024) | [10.1111/cts.13714](https://doi.org/10.1111/cts.13714) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Guidi_2020_reference](drugs/drug_erlotinib/Erlotinib_Guidi2020_reference.md) | — | 1-compartment (no model) | 0 | Guidi M et al., Population Pharmacokinetics of Erlotini…, Clinical therapeutics (2020) | [10.1016/j.clinthera.2020.05.008](https://doi.org/10.1016/j.clinthera.2020.05.008) |
 
 ## Pharmacodynamics (PD)
@@ -35,11 +55,37 @@ Erlotinib is a targeted inhibitor that blocks specific enzymes, indicated for pa
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Benay_2015_CI](drugs/drug_erlotinib/pd_Benay_2015_CI.md) | cell index ← erlotinib · delayed effect through transit (transduction) compartments | — | Benay S et al., Model-based assessment of erlotinib eff…, Journal of pharmacokinetics… (2015) | [10.1007/s10928-015-9415-3](https://doi.org/10.1007/s10928-015-9415-3) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Eigenmann_2015_PAGE_TGI](drugs/drug_erlotinib/pd_Eigenmann_2015_PAGE_TGI.md) | Tumor volume ← Erlotinib · disease-progression model | — | Miro Eigenmann et al., Modeling of acquired resistance under T…, PAGE (2015) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Eigenmann_2017_TV](drugs/drug_erlotinib/pd_Eigenmann_2017_TV.md) | Tumor volume (TV) ← erlotinib · delayed effect through transit (transduction) compartments | — | Eigenmann MJ et al., PKPD modeling of acquired resistance to…, Journal of pharmacokinetics… (2017) | [10.1007/s10928-017-9553-x](https://doi.org/10.1007/s10928-017-9553-x) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Eigenmann_2017_TV_2](drugs/drug_erlotinib/pd_Eigenmann_2017_TV_2.md) | Tumor volume (TV) ← erlotinib · delayed effect through transit (transduction) compartments | — | Eigenmann MJ et al., PKPD modeling of acquired resistance to…, Journal of pharmacokinetics… (2017) | [10.1007/s10928-017-9553-x](https://doi.org/10.1007/s10928-017-9553-x) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Frances_2011_PAGE_tumor_volume](drugs/drug_erlotinib/pd_Frances_2011_PAGE_tumor_volume.md) | tumor volume ← erlotinib · disease-progression model | — | Nicolas Frances et al., Integrating distribution to tumor tissu…, PAGE (2011) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Wanika_2024_Tumor_cell_viability](drugs/drug_erlotinib/pd_Wanika_2024_Tumor_cell_viability.md) | Tumor cell viability ← erlotinib · indirect response — drug inhibits the production of Tumor cell viability | — | Wanika L et al., In vitro PK/PD modeling of tyrosine kin…, Clinical and translational… (2024) | [10.1111/cts.13714](https://doi.org/10.1111/cts.13714) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Rodier_2022_OS](drugs/drug_erlotinib/pd_Rodier_2022_OS.md) | overall survival ← erlotinib · time-to-event model | — | Rodier T et al., Exposure-Response Analysis of Osimertin…, Pharmaceutics (2022) | [10.3390/pharmaceutics14091844](https://doi.org/10.3390/pharmaceutics14091844) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Rodier_2022_PFS](drugs/drug_erlotinib/pd_Rodier_2022_PFS.md) | progression-free survival ← erlotinib · time-to-event model | — | Rodier T et al., Exposure-Response Analysis of Osimertin…, Pharmaceutics (2022) | [10.3390/pharmaceutics14091844](https://doi.org/10.3390/pharmaceutics14091844) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=erlotinib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor, `SLCO2B1` inhibitor | DrugBank actor |
+| distribution | blood | `ALB` substrate, `ORM1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor | DrugBank actor |
+| metabolism | brain | `CYP2D6` substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` substrate, `CYP2C8` inhibitor/substrate, `CYP2D6` substrate, `CYP3A4` inhibitor/substrate, `CYP3A5` substrate, `SLCO2B1` inhibitor, `UGT1A1` inhibitor | DrugBank actor |
+| metabolism | lung | `CYP1A1` substrate, `CYP1B1` substrate | DrugBank actor |
+| metabolism | skin | `CYP1B1` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP1A1` substrate, `CYP3A4` inhibitor/substrate, `CYP3A5` substrate, `UGT1A1` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: EGFR (inhibitor), EGFR (target), NR1I2 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,34 +99,29 @@ Erlotinib is a targeted inhibitor that blocks specific enzymes, indicated for pa
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:20 | 0:02 | 1/2/0 | 6/0/0 | 0/0/0 | 5,317/163 | einfracz / qwen3.8-27b | 9 | 1/8 | 9/0 | 0 |
+| 2026-12-08 03:26 | 0:02 | 15/2/0 | 8/0/0 | 0/0/0 | 2,199/144 | einfracz / qwen3.8-27b | 9 | 1/8 | 9/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 65 matched, 20 returned
-- **screened:** 5  ·  **relevant:** 5
-- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
+- **screened:** 6  ·  **relevant:** 6
+- **records:** 17  ·  extracted 3  ·  needs review 12  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Koh_2025_PAGE.pdf` | Kenneth Koh et al., Physiologically-based pharmacokinetic (…, PAGE (2025) | popPK | 8 |  |  | The paper constructs a PBPK model for erlotinib, which is a quantitative PK model, but the specific numeric parameter values (e.g., clearance, volume) are not explicitly listed in the text, only mentioned as being within 1.2-fold of observed clinical data. |
-
-<sub>queue written 2026-12-07 02:20 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Abduljalil_2019_PAGE | relevant | 8 | 3 | Study uses a PBPK model in mice for erlotinib and reports specific tumor kinetic parameters (PS, k2), but primary disposition parameters (CL, V) are cited from other sources rather than newly derived in this text. |
 | popPK | Bahce_2016 | irrelevant | 2 | 8 | The study uses [11C]erlotinib as a diagnostic PET tracer, though numeric tumor VT values and the compartment model are reported; detailed results are in supplementary tables. |
+| popPK | Baneyx_2013_PAGE | irrelevant | 2 | 2 | The study is an in vitro mechanistic model of drug penetration through cell layers, not a pharmacokinetic study reporting systemic disposition parameters (CL, V, t1/2) for erlotinib. |
 | popPK | Benay_2015 | irrelevant | 5 | 2 | The study is an in vitro pharmacodynamic modeling exercise using A431 cells, and while it mentions an erlotinib PK model with a "mono-exponential" decline, the evidence provided does not contain the specific quantitative numeric parameter values (CL, V, ka, t1/2) required for extraction. |
 | PGx | Benay_2015 | not_relevant | 0 | 0 | The paper describes in vitro pharmacokinetic-pharmacodynamic modeling of erlotinib but does not involve any genetic variants, genotypes, or pharmacogenomic analysis. |
+| PGx | Cardoso_2018_PAGE | not_relevant | 0 | 0 | The study analyzes covariates such as age, smoking, and drug interactions but does not investigate the impact of genetic variants or genotypes on erlotinib pharmacokinetics. |
+| popPK | Eigenmann_2015_PAGE | irrelevant | 1 | 0 | The study focuses on PK/PD modeling of tumor resistance in mice, and no specific quantitative PK parameters (e.g., CL, V) for erlotinib are reported in the provided text. |
 | popPK | Eigenmann_2016 | relevant | 8 | 0 | The study describes a translational PKPD model for erlotinib in xenograft mice and humans, but no specific numeric PK parameters (CL, V, etc.) are present in the provided evidence. |
 | PGx | Eigenmann_2016 | not_relevant | 0 | 0 | The paper compares the PK/PD properties of two different drugs (erlotinib and gefitinib) using translational modeling, but does not report pharmacogenomic effects (gene variants) on these parameters. |
+| popPK | Frances_2011_PAGE | relevant | 10 | 0 | The study develops a quantitative PK/PD model for erlotinib in mice and lists specific parameters (CL, Vc, ka, Q, Vt), but the actual numeric values are not provided in the extracted text or evidence. |
 | popPK | Haaland_2014 | irrelevant | 0 | 0 | The paper is a clinical meta-analysis comparing efficacy (PFS, OS, response rates) and safety of EGFR-TKIs, not a pharmacokinetic study. |
 | PGx | Haaland_2014 | not_relevant | 0 | 0 | The paper is a clinical meta-analysis comparing efficacy (PFS, ORR) of EGFR TKIs, not a pharmacogenomic study of PK/PD parameters. |
 | popPK | Janssen_2022 | irrelevant | 0 | 0 | The study focuses on pharmacodynamic modeling of ctDNA biomarkers, not the pharmacokinetic disposition parameters of erlotinib. |
@@ -92,16 +133,26 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Li_2013 | not_relevant | 0 | 0 | The paper investigates pharmacological interactions and dosing schedules in preclinical models without analyzing any genetic variants or pharmacogenomic factors. |
 | popPK | Li_2016 | irrelevant | 0 | 0 | The paper is a review of the pharmacokinetics and clinical uses of ketamine, not erlotinib, and contains no data for the subject drug. |
 | PGx | Li_2016 | not_relevant | 0 | 0 | The paper discusses the pharmacokinetics and pharmacodynamics of ketamine, not erlotinib, and does not report any pharmacogenomic effects. |
+| popPK | Meille_2013_PAGE | irrelevant | 0 | 0 | This is an in vitro mechanistic study measuring drug effect on cell growth, not a population pharmacokinetic study reporting disposition parameters for erlotinib in humans or animals. |
+| popPK | Meyer_2010_PAGE | irrelevant | 3 | 0 | This is a computer-based PBPK modeling study evaluating CYP1A1 induction scenarios, and the evidence provided contains only relative activity changes and model adjustments rather than the specific quantitative PK parameter values (CL, V, ka, t1/2) for erlotinib. |
+| PGx | Meyer_2010_PAGE | not_relevant | 4 | 8 | The paper reports an environmental factor (cigarette smoke) inducing CYP1A1, not a genetic variant or genotype affecting PK. |
 | popPK | Nakagawa_2022 | irrelevant | 2 | 1 | The study focuses on ramucirumab; erlotinib disposition parameters are not reported, and its exposure values are in supplementary material not provided. |
+| popPK | Nassar_2022_PAGE | relevant | 9 | 2 | The study develops a population PK model for erlotinib in humans, but specific numeric parameter values (CL, V) are not listed in the provided text, only the model structure and qualitative findings are described. |
+| popPK | ParraGuillen_2016_PAGE | relevant | 9 | 2 | The study models erlotinib PK in humans, but the abstract only states the model structure and fixed ka value; actual estimated CL/V values are likely in the full paper or supplementary material not provided here. |
+| popPK | PérezPitarch_2015_PAGE | irrelevant | 1 | 0 | This is a time-to-progression (survival) model, not a pharmacokinetic study; erlotinib concentrations were simulated using a previously published model and no PK parameter values are reported. |
+| popPK | Reddy_2017_ACoP | irrelevant | 2 | 0 | The paper focuses on a PBPK model for CNS distribution across multiple TKIs, and while erlotinib is mentioned, no specific quantitative systemic PK parameters (CL, V, etc.) for erlotinib are reported in the evidence. |
+| PGx | Reddy_2017_ACoP | not_relevant | 0 | 0 | The paper focuses on PBPK modeling of brain/CSF distribution and transporter effects (P-gp/BCRP) for several TKIs, including erlotinib, but does not report pharmacogenomic effects of human genetic variants on PK/PD parameters. |
 | popPK | Rodier_2022 | irrelevant | 2 | 0 | Erlotinib is used for an exposure–survival comparison; the displayed PK parameter values are for osimertinib, and erlotinib estimates are only referenced to a prior model. |
 | popPK | Shao_2017 | irrelevant | 0 | 0 | The study is a mechanistic pharmacology investigation of tumor inhibitory effects and molecular signaling pathways, with no pharmacokinetic parameter estimation or disposition data. |
 | PGx | Shao_2017 | not_relevant | 0 | 0 | The paper investigates the anti-tumor efficacy of erlotinib in retinoblastoma cells but does not report any pharmacogenomic effect of a gene variant on pharmacokinetic or pharmacodynamic parameters. |
+| popPK | Spilker_2014_ACoP | irrelevant | 2 | 0 | The paper is a simulation study using PK data from a separate reference (Wong et al. 2012) for back-translation methods, and no specific quantitative PK parameter values (CL, V, ka) for erlotinib are present in the provided text or table. |
 | popPK | Thomas_2009 | relevant | 10 | 0 | The study is a population PK analysis of erlotinib, but the specific numeric parameter values are not present in the provided abstract text. |
 | popPK | Wanika_2024 | irrelevant | 2 | 1 | This is an in-vitro PK/PD model, and erlotinib’s numeric parameter estimates are referenced in Table 2 but not present in the evidence. |
+| popPK | Yin_2022_PAGE | relevant | 9 | 1 | The paper describes a population PK model for erlotinib, but no specific numeric parameter values (CL, V, etc.) are present in the text, likely residing in figures or supplementary material not provided. |
 
 
 </details>
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Berlotinib%5D&amp;body=Drug%3A%20erlotinib%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_erlotinib%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-23 21:01 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 16:10 UTC</sub>

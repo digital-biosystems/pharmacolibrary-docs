@@ -1,0 +1,30 @@
+{
+ "dose_source": "WHO ATC DDD 4000 mg parenteral (J05AB01)",
+ "model_id": "Aciclovir_DAgate2019_reference",
+ "molar_masses": {
+  "central.C": 0.225208
+ },
+ "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 8.611111111111111e-08,
+  "F": 1.0,
+  "MM": 0.225208,
+  "VdPerKg": 4.3857142857142853e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.004,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.0000000662099
+ },
+ "reference_peaks": {
+  "central.C": 1.2920289745261
+ },
+ "stop_time": 126000.0,
+ "template": "PK_1C",
+ "template_fmu": "PK_1C.fmu"
+}

@@ -20,7 +20,7 @@ Armodafinil is a wakefulness-promoting agent used for narcolepsy, hypersomnia, a
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| armodafinil | parent | 273.35 | C15H15NO2S | DrugBank | [9690109](https://pubchem.ncbi.nlm.nih.gov/compound/9690109) | Willavize_2017 |
+| armodafinil | parent | 273.35 | C15H15NO2S | DrugBank | [9690109](https://pubchem.ncbi.nlm.nih.gov/compound/9690109) | Darwish_2012, Willavize_2017 |
 | modafinil sulfone | metabolite | 289.349 | C15H15NO3S | PubChem | [6460146](https://pubchem.ncbi.nlm.nih.gov/compound/6460146) | Willavize_2017 |
 | R-modafinil acid | metabolite | 274.334 | C15H14O3S | PubChem | [11300303](https://pubchem.ncbi.nlm.nih.gov/compound/11300303) | Willavize_2017 |
 
@@ -28,7 +28,20 @@ Armodafinil is a wakefulness-promoting agent used for narcolepsy, hypersomnia, a
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates TCLOCK</sub> | [Darwish_2012_nlmixr2lib](drugs/drug_armodafinil/Armodafinil_Darwish2012_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Darwish M et al., Armodafinil and modafinil in patients w…, Journal of clinical pharmac… (2012) | [10.1177/0091270011417825](https://doi.org/10.1177/0091270011417825) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_param_coverage</sub> | [Willavize_2017_reference](drugs/drug_armodafinil/Armodafinil_Willavize2017_reference.md) | model (no simulator) | 1-compartment general linear | 3 | Willavize S et al., Population Pharmacokinetic Modeling of…, Journal of clinical pharmac… (2017) | [10.1002/jcph.800](https://doi.org/10.1002/jcph.800) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=armodafinil).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | kidney | `CYP3A5` inducer | DrugBank actor |
+| metabolism | liver | `CYP1A2` inducer, `CYP2B6` inducer, `CYP2C19` inhibitor, `CYP2C9` inhibitor, `CYP3A4` inducer, `CYP3A5` inducer | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inducer, `CYP3A5` inducer | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADRA1D (target), SLC6A3 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -42,13 +55,13 @@ Armodafinil is a wakefulness-promoting agent used for narcolepsy, hypersomnia, a
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 18:43 | 3:13 | 1/0/0 | 0/0/0 | 0/0/0 | 19,949/15,002 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-11-23 18:43 | 3:13 | 2/0/0 | 0/0/0 | 0/0/0 | 19,949/15,002 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 21 matched, 21 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

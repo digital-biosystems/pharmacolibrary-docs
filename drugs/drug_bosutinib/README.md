@@ -82,12 +82,12 @@ Bosutinib is a protein kinase inhibitor used to treat chronic myelogenous leukem
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 01:57 | 0:28 | 3/0/0 | 22/0/0 | 0/0/0 | 28,915/4,455 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
+| 2026-12-07 17:38 | 0:02 | 3/0/0 | 22/0/0 | 0/0/0 | 3,747/290 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 13 matched, 13 returned
-- **screened:** 3  ·  **relevant:** 3
+- **screened:** 4  ·  **relevant:** 4
 - **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
@@ -97,9 +97,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Wu_2025_PAGE.pdf` | Jen-Hao Wu et al., Population modeling to exploit Phase I…, PAGE (2025) | popPK | 9 |  |  | The study is a population PK analysis for bosutinib in pediatric patients and reports specific numeric values for apparent clearance (CL) in the text. |
+| `Janssen_2017_PAGE.pdf` | Julie M. Janssen et al., Clinical trial simulations to optimize…, PAGE (2017) | popPK | 7 |  |  | The paper reports quantitative PK exposure parameters (AUC24,SS = 3442 h*ng/mL, adult target 3640 h*ng/mL) for bosutinib in the context of a trial simulation, although it does not explicitly list standard compartmental parameters like CL or V. |
 
-<sub>queue written 2026-12-07 01:57 UTC</sub>
+<sub>queue written 2026-12-07 17:38 UTC</sub>
 
 ## Screened and excluded
 

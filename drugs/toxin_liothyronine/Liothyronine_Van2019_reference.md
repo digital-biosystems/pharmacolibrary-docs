@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Animal toxins&quot;,&quot;href&quot;:&quot;toxins/ANIM.md&quot;},{&quot;label&quot;:&quot;Liothyronine&quot;,&quot;href&quot;:&quot;drugs/toxin_liothyronine/&quot;},{&quot;label&quot;:&quot;Van_2019 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Liothyronine_Gomaa2026_mnp_m_10_g_lt3&quot;,&quot;label&quot;:&quot;Gomaa_2026_mnp_m_10_g_lt3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_liothyronine/Liothyronine_Gomaa2026_mnp_m_10_g_lt3.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Liothyronine_Gomaa2026_mnp_n_100_g_lt3&quot;,&quot;label&quot;:&quot;Gomaa_2026_mnp_n_100_g_lt3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_liothyronine/Liothyronine_Gomaa2026_mnp_n_100_g_lt3.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Liothyronine_Gomaa2026_mnp_o_1000_g_lt3&quot;,&quot;label&quot;:&quot;Gomaa_2026_mnp_o_1000_g_lt3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_liothyronine/Liothyronine_Gomaa2026_mnp_o_1000_g_lt3.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Liothyronine_Van2019_reference&quot;,&quot;label&quot;:&quot;Van_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_liothyronine/Liothyronine_Van2019_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Liothyronine_Gomaa2026_mnp_m_10_g_lt3&quot;,&quot;label&quot;:&quot;Gomaa_2026_mnp_m_10_g_lt3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_liothyronine/Liothyronine_Gomaa2026_mnp_m_10_g_lt3.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Liothyronine_Gomaa2026_mnp_n_100_g_lt3&quot;,&quot;label&quot;:&quot;Gomaa_2026_mnp_n_100_g_lt3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_liothyronine/Liothyronine_Gomaa2026_mnp_n_100_g_lt3.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Liothyronine_Gomaa2026_mnp_o_1000_g_lt3&quot;,&quot;label&quot;:&quot;Gomaa_2026_mnp_o_1000_g_lt3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_liothyronine/Liothyronine_Gomaa2026_mnp_o_1000_g_lt3.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Liothyronine_Van2019_reference&quot;,&quot;label&quot;:&quot;Van_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_liothyronine/Liothyronine_Van2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Liothyronine — `Liothyronine_Van2019_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="Liothyronine" model-id="Liothyronine_Van2019_reference" status="not_simulated" stale="false" population="patients undergoing thyroid hormone withdrawal in preparation for nuclear medicine procedures for the evaluation and treatment of follicular-derived TC" measured-compound="L-triiodothyronine (LT3)" parameterization="mechanistic" topology="retention"></div>
+> Record was held back due to an abstract-only source and a disputed cross-check where the second reader contradicted the extracted L-triiodothyronine half-life value.
+
+<div class="pk-model-meta" hidden drug="Liothyronine" model-id="Liothyronine_Van2019_reference" status="needs_review" stale="false" population="patients undergoing thyroid hormone withdrawal in preparation for nuclear medicine procedures for the evaluation and treatment of follicular-derived TC" measured-compound="L-triiodothyronine (LT3)" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Van Tassell B, Wohlford GF, Linderman JD, Smith S, Yavuz S, Pucino F et al. Pharmacokinetics of L-Triiodothyronine in Patients Undergoing Thyroid Hormone Therapy Withdrawal. Thyroid : official journal of the American Thyroid Association 29(10):1371–1379 (2019).
@@ -27,7 +29,7 @@ Van Tassell B, Wohlford GF, Linderman JD, Smith S, Yavuz S, Pucino F et al. Phar
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
-> ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="tmax_l_triiodothyronine_lt3 t1_2z_l_triiodothyronine_lt3"></div>
 
@@ -40,7 +42,7 @@ Van Tassell B, Wohlford GF, Linderman JD, Smith S, Yavuz S, Pucino F et al. Phar
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.571). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.571). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,9 +52,9 @@ Van Tassell B, Wohlford GF, Linderman JD, Smith S, Yavuz S, Pucino F et al. Phar
 
 ### Reviewer guidance
 
-**The liothyronine record was not simulated because only abstract data were available, and a second reader disputed the extracted terminal half-life of 2.3 hours.**
+**Record was held back due to an abstract-only source and a disputed cross-check where the second reader contradicted the extracted L-triiodothyronine half-life value.**
 
-The record relies on summary statistics from the abstract, such as the terminal half-life of 2.3 hours, instead of a fitted model. A second reader disagreed with this half-life value, assigning it to a different parameter field and leaving the current field null. This lack of agreement prevented the record from being validated and simulated. Extracted — L-triiodothyronine (LT3): tmax 1.8 hours, t1/2z 2.3 hours.
+The record is abstract-only, meaning the reported summary statistics stand in for a fitted model rather than actual parameter estimates. A second reader disagreed on the primary analyte and the half-life field, marking the cross-check as disputed with an agreement ratio of 0.571. The extracted terminal half-life for L-triiodothyronine is 2.3 hours, but the second reader did not confirm this specific parameter value or the analyte designation. Extracted — L-triiodothyronine (LT3): tmax 1.8 hours, t1/2z 2.3 hours.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has L-triiodothyronine (LT3), the second reading Liothyronine; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -132,6 +134,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 |---|---|---|---|---|---|
 | T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | retainedFraction (measured=L-triiodothyronine (LT3)) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
@@ -157,6 +160,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_liothyronine/Liothyronine_Van2019_reference/Liothyronine_Van2019_reference_sbml.zip" download>Liothyronine_Van2019_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_liothyronine/Liothyronine_Van2019_reference/Liothyronine_Van2019_reference_cellml.zip" download>Liothyronine_Van2019_reference_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

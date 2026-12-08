@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J06B&quot;,&quot;href&quot;:&quot;atc/J06B.md&quot;},{&quot;label&quot;:&quot;sotrovimab&quot;,&quot;href&quot;:&quot;drugs/drug_sotrovimab/&quot;},{&quot;label&quot;:&quot;Sager_2023 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Sotrovimab_Sager2023_reference&quot;,&quot;label&quot;:&quot;Sager_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sotrovimab/Sotrovimab_Sager2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Sotrovimab_SnchezPearson2025_reference&quot;,&quot;label&quot;:&quot;S\u00e1nchez-Pearson_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sotrovimab/Sotrovimab_SnchezPearson2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Sotrovimab_SnchezPearson2025_reference&quot;,&quot;label&quot;:&quot;S\u00e1nchez-Pearson_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sotrovimab/Sotrovimab_SnchezPearson2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # sotrovimab — `Sotrovimab_Sager2023_reference`
 
-> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The covariate scenarios were not simulated; cross_check_disputed (+1 more).
+> C2 negative clearance/volume in a covariate scenario or base (implausible — base value or shift is wrong).
 
-<div class="pk-model-meta" hidden drug="sotrovimab" model-id="Sotrovimab_Sager2023_reference" status="needs_review" stale="false" population="patients with mild to moderate COVID-19" measured-compound="sotrovimab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="sotrovimab" model-id="Sotrovimab_Sager2023_reference" status="rejected" stale="false" population="patients with mild to moderate COVID-19" measured-compound="sotrovimab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Sager JE, El-Zailik A, Passarell J, Roepcke S, Li X, Aldinger M et al. Population pharmacokinetics and exposure-response analysis of a single dose of sotrovimab in the early treatment of patients with mild to moderate COVID-19. CPT: pharmacometrics & systems pharmacology 12(6):853–864 (2023).
@@ -19,44 +19,38 @@ Sager JE, El-Zailik A, Passarell J, Roepcke S, Li X, Aldinger M et al. Populatio
 
 **Population:** patients with mild to moderate COVID-19 · condition COVID-19 · age group adult.
 
-**Dosing:** 250, 500 mg, iv, im, single.
+**Dosing:** 250, 500 mg, iv, single.
 
 ## Model
 
-**Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
+**Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
 **Parameters:** 5 extracted, plus 5 covariate effects.  
-**Availability:** Model and browser simulation available in **Models** and **Simulation**.
-
-<figure class="pk-models-diagram"><img src="drugs/drug_sotrovimab/Sotrovimab_Sager2023_reference/Sotrovimab_Sager2023_reference.svg" alt="Sotrovimab_Sager2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
+**Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_sotrovimab v1_sotrovimab q_sotrovimab v2_sotrovimab power_of_bmi_effect_sotrovimab proportional_shift_in_female_participants_sotrovimab fab_sotrovimab theta_q319_body_weight_power_sotrovimab theta_q49_bmi_absorption_rate_in_male_participants_with_of_30_41_kg_m2_l_h_sotrovimab theta_q900_category_sotrovimab"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_sotrovimab v1_sotrovimab q_sotrovimab v2_sotrovimab proportional_shift_in_female_participants_sotrovimab fab_sotrovimab shift_in_female_participants_on_logit_scale_b_sotrovimab theta_q319_body_weight_power_sotrovimab theta_q49_bmi_absorption_rate_in_male_participants_with_of_30_41_kg_m2_l_h_sotrovimab theta_q319_bmi_power_sotrovimab"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| Elimination clearance in participants of 83.6 kg (L/day) | CL | 1.33 | L/day |
-| Central volume of distribution (L) | V1 | 2.20 | L |
-| Distribution clearance (L/day) | Q | 1.49 | L/day |
-| Peripheral volume of distribution in participants of 83.6 kg (L) | V2 | 1.32 | L |
-| power_of_bmi_effect | power_of_bmi_effect | 20.0 |  |
-| proportional_shift_in_female_participants | proportional_shift_in_female_participants | 11.9 |  |
-| i.m. bioavailability in male participants | Fab | 2.64 |  |
-| theta_q319_body_weight_power | theta_q319_body_weight_power | 6.08 |  |
-| theta_q49_bmi_absorption_rate_in_male_participants_with_of_30.41_kg_m2_l_h | theta_q49_bmi_absorption_rate_in_male_participants_with_of_30.41_kg_m2_l_h | 4.67 |  |
-| theta_q900_category | theta_q900_category | 16.4 |  |
+| Elimination clearance in participants of 83.6 kg (L/day) | CL | 0.0960 | L/day |
+| Central volume of distribution (L) | V1 | 3.33 | L |
+| Distribution clearance (L/day) | Q | 0.667 | L/day |
+| Peripheral volume of distribution in participants of 83.6 kg (L) | V2 | 4.51 | L |
+| proportional_shift_in_female_participants | proportional_shift_in_female_participants | -0.323 |  |
+| i.m. bioavailability in male participants | Fab | 0.582 |  |
+| shift_in_female_participants_on_logit_scale_b | shift_in_female_participants_on_logit_scale_b | -0.449 |  |
+| theta_q319_body_weight_power | theta_q319_body_weight_power | 0.757 |  |
+| theta_q49_bmi_absorption_rate_in_male_participants_with_of_30.41_kg_m2_l_h | theta_q49_bmi_absorption_rate_in_male_participants_with_of_30.41_kg_m2_l_h | 0.00643 |  |
+| theta_q319_bmi_power | theta_q319_bmi_power | -0.711 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sotrovimab/Sotrovimab_Sager2023_reference/Sotrovimab_Sager2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
-## Caveats
-
-- Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
-
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.722). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.722). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -66,9 +60,9 @@ Sager JE, El-Zailik A, Passarell J, Roepcke S, Li X, Aldinger M et al. Populatio
 
 ### Reviewer guidance
 
-**The covariate scenarios were not simulated; cross_check_disputed (+1 more).**
+**C2 negative clearance/volume in a covariate scenario or base (implausible — base value or shift is wrong).**
 
-The base model was simulated, not the covariate effects the record defines. Extracted — sotrovimab: CL 1.33 L/day, V1 2.2 L, Q 1.49 L/day, V2 1.32 L, Fab 2.64.
+Extracted — sotrovimab: CL 0.096 L/day, V1 3.33 L, Q 0.667 L/day, V2 4.51 L, Fab 0.582.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[elimination clearance in participants of 83.6 kg].covariate_forms`: this record has ['additive_shift', 'power'], the second reading ['additive_shift']; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -78,16 +72,16 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| Elimination clearance in participants of 83.6 kg (L/day) | `Q22` · CL | 1.33 | L/day | 1.539e-08 | m3/s | l/d | llm_confirmed (0.6) | psp412958-tbl-0001:row3:col1, psp412958-tbl-0001:row3:col2, psp412958-tbl-0001:row3:col4 |
-| Central volume of distribution (L) | `Q63` · V1 | 2.20 | L | 0.0022 | m3 | l | boundary_compartment (0.9) | psp412958-tbl-0001:row6:col1, psp412958-tbl-0001:row6:col2, psp412958-tbl-0001:row6:col4 |
-| Distribution clearance (L/day) | `Q30` · Q | 1.49 | L/day | 1.725e-08 | m3/s | l/d | exact (1) | psp412958-tbl-0001:row8:col1, psp412958-tbl-0001:row8:col2 |
-| Peripheral volume of distribution in participants of 83.6 kg (L) | `Q64` · V2 | 1.32 | L | 0.00132 | m3 | l | boundary_compartment (0.9) | psp412958-tbl-0001:row10:col1, psp412958-tbl-0001:row10:col2, psp412958-tbl-0001:row10:col4 |
-| power_of_bmi_effect | `Q900` · power_of_bmi_effect | 20.0 |  |  |  |  |  | psp412958-tbl-0001:row14:col1, psp412958-tbl-0001:row14:col2 |
-| proportional_shift_in_female_participants | `Q900` · proportional_shift_in_female_participants | 11.9 |  |  |  |  |  | psp412958-tbl-0001:row15:col1, psp412958-tbl-0001:row15:col2 |
-| i.m. bioavailability in male participants | `Q40` · Fab | 2.64 |  |  |  |  | llm_confirmed (0.6) | psp412958-tbl-0001:row17:col1, psp412958-tbl-0001:row17:col2, psp412958-tbl-0001:row17:col4 |
-| theta_q319_body_weight_power | `Q900` · theta_q319_body_weight_power | 6.08 |  |  |  |  |  | psp412958-tbl-0001:row4:col1, psp412958-tbl-0001:row4:col2, psp412958-tbl-0001:row11:col1, psp412958-tbl-0001:row11:col2 |
-| theta_q49_bmi_absorption_rate_in_male_participants_with_of_30.41_kg_m2_l_h | `Q900` · theta_q49_bmi_absorption_rate_in_male_participants_with_of_30.41_kg_m2_l_h | 4.67 |  |  |  |  |  | psp412958-tbl-0001:row13:col1, psp412958-tbl-0001:row13:col2, psp412958-tbl-0001:row13:col4 |
-| theta_q900_category | `Q900` · theta_q900_category | 16.4 |  |  |  |  |  | psp412958-tbl-0001:row18:col1, psp412958-tbl-0001:row18:col2 |
+| Elimination clearance in participants of 83.6 kg (L/day) | `Q22` · CL | 0.0960 | L/day | 1.111e-09 | m3/s | l/d | llm_confirmed (0.6) | psp412958-tbl-0001:row3:col1, psp412958-tbl-0001:row3:col2, psp412958-tbl-0001:row3:col4 |
+| Central volume of distribution (L) | `Q63` · V1 | 3.33 | L | 0.00333 | m3 | l | boundary_compartment (0.9) | psp412958-tbl-0001:row6:col1, psp412958-tbl-0001:row6:col2, psp412958-tbl-0001:row6:col4 |
+| Distribution clearance (L/day) | `Q30` · Q | 0.667 | L/day | 7.72e-09 | m3/s | l/d | exact (1) | psp412958-tbl-0001:row8:col1, psp412958-tbl-0001:row8:col2 |
+| Peripheral volume of distribution in participants of 83.6 kg (L) | `Q64` · V2 | 4.51 | L | 0.00451 | m3 | l | boundary_compartment (0.9) | psp412958-tbl-0001:row10:col1, psp412958-tbl-0001:row10:col2, psp412958-tbl-0001:row10:col4 |
+| proportional_shift_in_female_participants | `Q900` · proportional_shift_in_female_participants | -0.323 |  |  |  |  |  | psp412958-tbl-0001:row15:col1, psp412958-tbl-0001:row15:col2 |
+| i.m. bioavailability in male participants | `Q40` · Fab | 0.582 |  |  |  |  | llm_confirmed (0.6) | psp412958-tbl-0001:row17:col1, psp412958-tbl-0001:row17:col2, psp412958-tbl-0001:row17:col4 |
+| shift_in_female_participants_on_logit_scale_b | `Q900` · shift_in_female_participants_on_logit_scale_b | -0.449 |  |  |  |  |  | psp412958-tbl-0001:row18:col1, psp412958-tbl-0001:row18:col2 |
+| theta_q319_body_weight_power | `Q900` · theta_q319_body_weight_power | 0.757 |  |  |  |  |  | psp412958-tbl-0001:row4:col1, psp412958-tbl-0001:row4:col2, psp412958-tbl-0001:row11:col1, psp412958-tbl-0001:row11:col2 |
+| theta_q49_bmi_absorption_rate_in_male_participants_with_of_30.41_kg_m2_l_h | `Q900` · theta_q49_bmi_absorption_rate_in_male_participants_with_of_30.41_kg_m2_l_h | 0.00643 |  |  |  |  |  | psp412958-tbl-0001:row13:col1, psp412958-tbl-0001:row13:col2, psp412958-tbl-0001:row13:col4 |
+| theta_q319_bmi_power | `Q900` · theta_q319_bmi_power | -0.711 |  |  |  |  |  | psp412958-tbl-0001:row14:col1, psp412958-tbl-0001:row14:col2 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -97,13 +91,12 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 ## Departures & gaps
 
 **Interpretation flags:**
-- covariate level 'Power of BMI effect' → Q900:power_of_bmi_effect = 20.0 (power on Q22)
-- covariate level 'Proportional shift in female participants' → Q900:proportional_shift_in_female_participants = 11.9 (additive_shift on Q22)
+- covariate level 'Proportional shift in female participants' → Q900:proportional_shift_in_female_participants = -0.323 (additive_shift on Q22)
+- covariate level 'Shift in female participants, on logit scale b' → Q900:shift_in_female_participants_on_logit_scale_b = -0.449 (additive_shift on Q22)
 - dropped unlinked row (NIL): 'Rate of input (mg/h)' — extend the ontology if this is a real PK parameter (source ['psp412958-tbl-0001:row20:col1', 'psp412958-tbl-0001:row20:col2'])
 - dropped unlinked row (NIL): 'Minimum value of the objective function = 48,830.476' — extend the ontology if this is a real PK parameter (source ['psp412958-tbl-0001:row33:col1', 'psp412958-tbl-0001:row33:col2', 'psp412958-tbl-0001:row33:col3', 'psp412958-tbl-0001:row33:col4'])
 - covariate effect for Q319 has no base parameter row (kept as unattached equation-variable)
 - covariate effect for Q49 has no base parameter row (kept as unattached equation-variable)
-- covariate effect for Q900 has no base parameter row (kept as unattached equation-variable)
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=sotrovimab
 - molar mass: none found for 'sotrovimab' — its concentrations stay mass-only
 
@@ -151,28 +144,16 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 5 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C2_reference | pass |  |  |  |
+| C2_sign_Q22_category | fail | -0.227 |  | base 0.096 + shift -0.323 (category) |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['psp412958-tbl-0001:row3:col1', 'psp412958-tbl-0001:row3:col2', 'psp412958-tbl-0001:row3:col4'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['psp412958-tbl-0001:row8:col1', 'psp412958-tbl-0001:row8:col2'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['psp412958-tbl-0001:row6:col1', 'psp412958-tbl-0001:row6:col2', 'psp412958-tbl-0001:row6:col4'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['psp412958-tbl-0001:row10:col1', 'psp412958-tbl-0001:row10:col2', 'psp412958-tbl-0001:row10:col4'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 1.33 | ['psp412958-tbl-0001:row3:col1', 'psp412958-tbl-0001:row3:col2', 'psp412958-tbl-0001:row3:col4'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.096 | ['psp412958-tbl-0001:row3:col1', 'psp412958-tbl-0001:row3:col2', 'psp412958-tbl-0001:row3:col4'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.0554 L/h | ['psp412958-tbl-0001:row3:col1', 'psp412958-tbl-0001:row3:col2', 'psp412958-tbl-0001:row3:col4'] |
-| C9_phys_window_Q63 | pass | volume within physiological range | 2.2 L | ['psp412958-tbl-0001:row6:col1', 'psp412958-tbl-0001:row6:col2', 'psp412958-tbl-0001:row6:col4'] |
-| C9_phys_window_Q64 | pass | volume within physiological range | 1.32 L | ['psp412958-tbl-0001:row10:col1', 'psp412958-tbl-0001:row10:col2', 'psp412958-tbl-0001:row10:col4'] |
-
-**Reviewer per-scenario checks:**
-
-| check | scenario | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|---|
-| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_output_variable |  | pass | C_central (measured=sotrovimab) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.722 (13 of 18 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.722 | cross-check contradicted by a second reader: verdict disputed; agreement 0.722 (13 of 18 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.004 L/h | ['psp412958-tbl-0001:row3:col1', 'psp412958-tbl-0001:row3:col2', 'psp412958-tbl-0001:row3:col4'] |
+| C9_phys_window_Q63 | pass | volume within physiological range | 3.33 L | ['psp412958-tbl-0001:row6:col1', 'psp412958-tbl-0001:row6:col2', 'psp412958-tbl-0001:row6:col4'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 4.51 L | ['psp412958-tbl-0001:row10:col1', 'psp412958-tbl-0001:row10:col2', 'psp412958-tbl-0001:row10:col4'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -184,70 +165,13 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_sotrovimab/Sotrovimab_Sager2023_reference/Sotrovimab_Sager2023_reference_modelica.zip" download>Sotrovimab_Sager2023_reference_modelica.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_sotrovimab/Sotrovimab_Sager2023_reference/Sotrovimab_Sager2023_reference_fmi.zip" download>Sotrovimab_Sager2023_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_2C.fmu" download>PK_2C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_sotrovimab/Sotrovimab_Sager2023_reference/Sotrovimab_Sager2023_reference_matlab.zip" download>Sotrovimab_Sager2023_reference_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_sotrovimab/Sotrovimab_Sager2023_reference/Sotrovimab_Sager2023_reference_matlab_simbio.zip" download>Sotrovimab_Sager2023_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_sotrovimab/Sotrovimab_Sager2023_reference/Sotrovimab_Sager2023_reference_sbml.zip" download>Sotrovimab_Sager2023_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_sotrovimab/Sotrovimab_Sager2023_reference/Sotrovimab_Sager2023_reference_cellml.zip" download>Sotrovimab_Sager2023_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-</tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
-</div></div>
-
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | dosing | `F` | 1 | 1 |
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 0.00025 | kg |
-| input | model | `Cl` | 1.539e-08 | m3/s |
-| input | model | `VdPerKg` | 3.143e-05 | m3/kg |
-| input | model | `VdpPerKg` | 1.886e-05 | m3/kg |
-| input | model | `k12` | 1.725e-08 | m3/s |
-| input | model | `k21` | 1.725e-08 | m3/s |
-| input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
-
-## Tested with
-
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
-
-## How to cite
-
-**Source paper** (the parameters are its): Sager JE, El-Zailik A, Passarell J, Roepcke S, Li X, Aldinger M et al. Population pharmacokinetics and exposure-response analysis of a single dose of sotrovimab in the early treatment of patients with mild to moderate COVID-19. CPT: pharmacometrics & systems pharmacology 12(6):853–864 (2023). [doi:10.1002/psp4.12958](https://doi.org/10.1002/psp4.12958)
-
-**This record:** Pharmacolibrary, model `Sotrovimab_Sager2023_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_sotrovimab/Sotrovimab_Sager2023_reference>
-
-```bibtex
-@misc{pharmacolibrary_SotrovimabSager2023reference,
-  title  = {{Pharmacolibrary model Sotrovimab_Sager2023_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_sotrovimab/Sotrovimab_Sager2023_reference},
-  note   = {Parameters from doi:10.1002/psp4.12958},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: intravenous** — 250 mg infusion over 10 min, single dose. Doses in the paper: 250, 500 mg.
-
-<dbs-fmusim paramsurl="drugs/drug_sotrovimab/Sotrovimab_Sager2023_reference/Sotrovimab_Sager2023_reference_params.json" metaurl="assets/fmu/PK_2C.vr.json" wasmurl="assets/fmu/PK_2C.js" controlsurl="drugs/drug_sotrovimab/Sotrovimab_Sager2023_reference/Sotrovimab_Sager2023_reference_sim_controls.json"></dbs-fmusim>
-
-<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C` · parameters `Sotrovimab_Sager2023_reference_params.json` · controls `Sotrovimab_Sager2023_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
+_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
 
 <div class="pk-tab-end"></div>
 

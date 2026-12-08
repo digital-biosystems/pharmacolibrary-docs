@@ -5,11 +5,11 @@
 
 # miltefosine — `Miltefosine_MazariegosHerrera2026_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
 > The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="miltefosine" model-id="Miltefosine_MazariegosHerrera2026_reference" status="rejected" stale="false" population="adults with leishmaniasis (CL, VL, PKDL)" measured-compound="miltefosine" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="miltefosine" model-id="Miltefosine_MazariegosHerrera2026_reference" status="needs_review" stale="false" population="adults with leishmaniasis (CL, VL, PKDL)" measured-compound="miltefosine" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Andrés Mazariegos Herrera, Mats O. Karlsson, Elin M. Svensson, Thomas P.C. Dorlo. An individual patient data meta-analysis of miltefosine pharmacokinetics across clinical forms of leishmaniasis. PAGE 34 (2026) (2026).
@@ -26,14 +26,14 @@ Andrés Mazariegos Herrera, Mats O. Karlsson, Elin M. Svensson, Thomas P.C. Dorl
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="mtt_miltefosine t1_2_miltefosine fab_miltefosine frel_miltefosine auct_miltefosine"></div>
+<div class="pk-prov-rows" hidden data-keys="mtt_miltefosine t1_2z_miltefosine fab_miltefosine frel_miltefosine auct_miltefosine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean transit time | MTT | 3.97 | h |
-| initial half-life | t1/2α | 6.7 | days |
+| initial half-life | t1/2z | 6.7 | days |
 | bioavailability | Fab | 50 |  |
 | lower relative bioavailability than those from South Asia | Frel | 15.5 |  |
 | AUC₀–₂₈d | AUCt | 603 | μg·day/mL |
@@ -42,7 +42,7 @@ Andrés Mazariegos Herrera, Mats O. Karlsson, Elin M. Svensson, Thomas P.C. Dorl
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.538). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.538). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,7 +61,7 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | mean transit time | `Q81` · MTT | 3.97 | h | 1.429e+04 | s | h | exact (1) | MazariegosHerrera_2026_PAGE:abstract |
-| initial half-life | `Q59` · t1/2α | 6.7 | days | 5.789e+05 | s | d | llm (0.6) | MazariegosHerrera_2026_PAGE:abstract |
+| initial half-life | `Q57` · t1/2z | 6.7 | days | 5.789e+05 | s | d | llm (0.6) | MazariegosHerrera_2026_PAGE:abstract |
 | bioavailability | `Q40` · Fab | 50 |  |  |  |  | exact (1) | MazariegosHerrera_2026_PAGE:abstract |
 | lower relative bioavailability than those from South Asia | `Q87` · Frel | 15.5 |  |  |  |  | llm_confirmed (0.6) | MazariegosHerrera_2026_PAGE:abstract |
 | AUC₀–₂₈d | `Q19` · AUCt | 603 | μg·day/mL | 5.21e+04 | kg*s/m3 | (d·µg)/ml | llm (0.6) | MazariegosHerrera_2026_PAGE:abstract, MazariegosHerrera_2026_PAGE:abstract, MazariegosHerrera_2026_PAGE:abstract |
@@ -114,9 +114,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 5 |  |
-| C0b_disposition_core | fail |  |  |  |
+| C0b_disposition_core | pass |  |  |  |
+| C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q19 | pass | [mass] * [time] / [length] ** 3 |  | ['MazariegosHerrera_2026_PAGE:abstract', 'MazariegosHerrera_2026_PAGE:abstract', 'MazariegosHerrera_2026_PAGE:abstract'] |
-| C5_dimension_Q59 | pass | [time] |  | ['MazariegosHerrera_2026_PAGE:abstract'] |
+| C5_dimension_Q57 | pass | [time] |  | ['MazariegosHerrera_2026_PAGE:abstract'] |
 | C5_dimension_Q81 | pass | [time] |  | ['MazariegosHerrera_2026_PAGE:abstract'] |
 | C8_topology | pass |  |  |  |
 
@@ -130,9 +131,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

@@ -31,6 +31,8 @@ Shi K, Xia Y, Wang Q, Wu Y, Dong X, Chen C et al. The effect of lipid emulsion o
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_bupivacaine cl_bupivacaine t1_2_bupivacaine_2 k12_bupivacaine v_bupivacaine kabs_bupivacaine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2β of bupivacaine in the lipid group | t1/2β | 110 | minutes |
@@ -39,6 +41,8 @@ Shi K, Xia Y, Wang Q, Wu Y, Dong X, Chen C et al. The effect of lipid emulsion o
 | K12 in the lipid group | k12 | 0.13 | 1/h |
 | Volume of distribution V | V | 1.0 | L |
 | Absorption rate constants of bupivacaine in the lumbar plexus (Ka1 = K13 | kabs | 0.0046 | /min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_bupivacaine/Bupivacaine_Shi2013_reference/Bupivacaine_Shi2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -142,5 +146,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbupivacaine%5D%20Bupivacaine_Shi2013_reference&body=Drug%3A%20bupivacaine%0ARecord%3A%20Bupivacaine_Shi2013_reference%0APaper%3A%20Shi_2013%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_bupivacaine/Bupivacaine_Shi2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbupivacaine%5D%20Bupivacaine_Shi2013_reference&amp;body=Drug%3A%20bupivacaine%0ARecord%3A%20Bupivacaine_Shi2013_reference%0APaper%3A%20Shi_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_bupivacaine%2FBupivacaine_Shi2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 12:44 UTC</sub>

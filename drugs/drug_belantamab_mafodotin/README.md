@@ -20,7 +20,7 @@ Belantamab mafodotin is an antibody-drug conjugate used to treat relapsed or ref
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| cys-mcMMAF | metabolite | 1046.33 | C52H83N7O13S | PubChem | [86278355](https://pubchem.ncbi.nlm.nih.gov/compound/86278355) | Papathanasiou_2025, Rathi_2021 |
+| cys-mcMMAF | metabolite | 1046.33 | C52H83N7O13S | PubChem | [86278355](https://pubchem.ncbi.nlm.nih.gov/compound/86278355) | Papathanasiou_2023_PAGE, Papathanasiou_2025, Rathi_2021 |
 
 ## Start here
 
@@ -38,13 +38,16 @@ Belantamab mafodotin is an antibody-drug conjugate used to treat relapsed or ref
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states s_kva0, s_kva1, s_kva2, s_kva34</sub> | [Carreño_2026_nlmixr2lib_kva](drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Carreo2026_nlmixr2lib_kva.md) | — | nonlinear / manual (no model) | 0 | Carreño F et al., Simulation Framework to Investigate Eff…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70276](https://doi.org/10.1002/psp4.70276) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states mprotein</sub> | [↳ nlmixr2lib_mprotein_bpd](drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Carreo2026_nlmixr2lib_mprotein_bpd.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states mprotein</sub> | [↳ nlmixr2lib_mprotein_bvd](drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Carreo2026_nlmixr2lib_mprotein_bvd.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states effect, tumor</sub> | [Collins_2023_nlmixr2lib_mprotein](drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Collins2023_nlmixr2lib_mprotein.md) | — | nonlinear / manual (no model) | 0 | Collins J et al., Longitudinal efficacy and safety modeli…, CPT: pharmacometrics & syst… (2023) | [10.1002/psp4.13016](https://doi.org/10.1002/psp4.13016) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a descriptive PD paper's PK values, not a model…</sub> | [Ferron-Brady_2021_reference](drugs/drug_belantamab_mafodotin/BelantamabMafodotin_FerronBrady2021_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Ferron-Brady G et al., Exposure-Response Analyses for Therapeu…, Clinical pharmacology and t… (2021) | [10.1002/cpt.2409](https://doi.org/10.1002/cpt.2409) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: Cl left at base-class defaults</sub> | [Papathanasiou_2025_adc_changeb](drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Papathanasiou2025_adc_changeb.md) | held back | 1-compartment, IV | 1 (+1 cov.) | Papathanasiou T et al., Population Pharmacokinetics for Belanta…, Clinical pharmacokinetics (2025) | [10.1007/s40262-025-01508-1](https://doi.org/10.1007/s40262-025-01508-1) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: Cl left at base-class defaults</sub> | [↳ covariate_valuesa](drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Papathanasiou2025_covariate_valuesa.md) | held back | 1-compartment, IV | 1 |  |  |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: Cl left at base-class defaults</sub> | [↳ cys_mcmmaf_changeb](drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Papathanasiou2025_cys_mcmmaf_changeb.md) | held back | 1-compartment, IV | 1 (+2 cov.) |  |  |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl, Vd</sub> | [↳ final](drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Papathanasiou2025_final.md) | held back | 2-compartment, IV | 4 (+7 cov.) |  |  |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: Cl, Vd left at base-class defaults</sub> | [↳ final_cys_mcmmaf_final_model](drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Papathanasiou2025_final_cys_mcmmaf_final.md) | held back | 1-compartment, IV | 3 (+6 cov.) |  |  |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C1_half_life_beta failed (ratio 0.2354)</sub> | [Rathi_2021_reference](drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Rathi2021_reference.md) | — | parent + metabolite (no model) | 6 (+1 cov.) | Rathi C et al., Population pharmacokinetics of belantam…, CPT: pharmacometrics & syst… (2021) | [10.1002/psp4.12660](https://doi.org/10.1002/psp4.12660) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl, Vd; periph…</sub> | [Papathanasiou_2025_final](drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Papathanasiou2025_final.md) | held back | 2-compartment, IV | 3 (+2 cov.) | Papathanasiou T et al., Population Pharmacokinetics for Belanta…, Clinical pharmacokinetics (2025) | [10.1007/s40262-025-01508-1](https://doi.org/10.1007/s40262-025-01508-1) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: Cl, Vd left at base-class defaults</sub> | [↳ final_cys_mcmmaf_final_model](drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Papathanasiou2025_final_cys_mcmmaf_final.md) | held back | 1-compartment, IV | 3 (+3 cov.) |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl</sub> | [↳ reference](drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Papathanasiou2025_reference.md) | held back | 1-compartment, IV | 1 (+3 cov.) |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C1_half_life_beta failed (ratio 0.2354)</sub> | [Rathi_2021_reference](drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Rathi2021_reference.md) | — | parent + metabolite (no model) | 4 | Rathi C et al., Population pharmacokinetics of belantam…, CPT: pharmacometrics & syst… (2021) | [10.1002/psp4.12660](https://doi.org/10.1002/psp4.12660) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Papathanasiou_2023_PAGE_reference](drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Papathanasiou2023_reference.md) | — | parent + metabolite (no model) | 4 | Theodoros Papathanasiou et al., Population pharmacokinetics of belantam…, PAGE (2023) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -114,6 +117,25 @@ Belantamab mafodotin is an antibody-drug conjugate used to treat relapsed or ref
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Papathanasiou_2026_grade_3_ocular_AE_2](drugs/drug_belantamab_mafodotin/pd_Papathanasiou_2026_grade_3_ocular_AE_2.md) | time to first grade ≥3 ocular AE (CTCAE) ← belantamab mafodotin · time-to-event model | — | Papathanasiou T et al., Exposure-response analyses for belantam…, British journal of cancer (2026) | [10.1038/s41416-026-03437-7](https://doi.org/10.1038/s41416-026-03437-7) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Papathanasiou_2026_grade_3_thrombocytopenia](drugs/drug_belantamab_mafodotin/pd_Papathanasiou_2026_grade_3_thrombocytopenia.md) | probability of grade ≥3 thrombocytopenia ← belantamab mafodotin · categorical (graded) response model | — | Papathanasiou T et al., Exposure-response analyses for belantam…, British journal of cancer (2026) | [10.1038/s41416-026-03437-7](https://doi.org/10.1038/s41416-026-03437-7) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=belantamab_mafodotin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate, `ABCC2` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate, `ABCC1` substrate | DrugBank actor |
+| distribution | lung | `ABCC1` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate | DrugBank actor |
+| metabolism | liver | `SLCO1B1` substrate, `SLCO1B3` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate, `ABCC2` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate, `ABCB11` substrate, `ABCC2` substrate, `ABCC3` substrate | DrugBank actor |
+| excretion | small intestine | `ABCC3` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: TNFRSF17 (binder).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -126,13 +148,13 @@ Belantamab mafodotin is an antibody-drug conjugate used to treat relapsed or ref
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:07 | 16:10 | 7/0/0 | 63/0/0 | 0/0/0 | 295,918/81,696 | openai / gpt-6-luna | 7 | 0/7 | 7/0 | 0 |
+| 2026-12-07 08:02 | 0:52 | 9/1/0 | 63/0/0 | 0/0/0 | 23,893/7,391 | einfracz / qwen3.8-27b | 7 | 0/7 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 12 matched, 12 returned
-- **screened:** 3  ·  **relevant:** 3
-- **records:** 7  ·  extracted 0  ·  needs review 7  ·  rejected 0  ·  stale 0
+- **screened:** 4  ·  **relevant:** 4
+- **records:** 10  ·  extracted 0  ·  needs review 9  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -141,9 +163,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Chen_2026.pdf` | Chen X et al., Pharmacokinetics and Safety of Belantam…, Clinical lymphoma, myeloma… (2026) | popPK | 10 | [10.1016/j.clml.2026.05.009](https://doi.org/10.1016/j.clml.2026.05.009) | [42297668](https://pubmed.ncbi.nlm.nih.gov/42297668) | The study models belantamab mafodotin pharmacokinetics, but the evidence gives no numeric parameter values. |
+| `Papathanasiou_2023_PAGE.pdf` | Theodoros Papathanasiou et al., Population pharmacokinetics of belantam…, PAGE (2023) | popPK | 9 |  |  | The paper reports a population PK analysis of belantamab mafodotin in humans with specific exposure metrics (Cmax, AUC) and model details, though individual CL/Vd values are described qualitatively or via graphical exploration rather than explicit tabular parameter estimates. |
 
-<sub>queue written 2026-10-07 09:52 UTC</sub>
+<sub>queue written 2026-12-07 08:01 UTC</sub>
 
 ## Screened and excluded
 
@@ -160,4 +182,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbelantamab_mafodotin%5D&amp;body=Drug%3A%20belantamab_mafodotin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_belantamab_mafodotin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 09:53 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 08:01 UTC</sub>

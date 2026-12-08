@@ -1,0 +1,40 @@
+{
+ "dose_source": "paper",
+ "model_id": "Lasmiditan_Tsai2021_population_mean_see",
+ "molar_masses": {
+  "central.C": 0.377367
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  100.0,
+  200.0
+ ],
+ "parameters": {
+  "Cl": 2.9722222222222223e-05,
+  "F": 1.0,
+  "MM": 0.377367,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0018142857142857142,
+  "VdpPerKg": 0.0024571428571428574,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 5.888888888888889e-06,
+  "k21": 5.888888888888889e-06,
+  "ka": 8.194444444444444e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 6752.705410821643
+ },
+ "reference_peaks": {
+  "central.C": 0.0001399575308012306
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

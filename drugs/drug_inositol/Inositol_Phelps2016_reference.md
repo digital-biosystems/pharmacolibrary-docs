@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> cross_check_disputed; x1_cross_check.
+> The model does not reproduce the paper's terminal half-life (paper 5.22, model 5.22).
 
 <div class="pk-model-meta" hidden drug="inositol" model-id="Inositol_Phelps2016_reference" status="needs_review" stale="false" population="preterm infants" measured-compound="inositol" parameterization="mechanistic" topology="1C"></div>
 
@@ -19,13 +19,13 @@ Phelps DL, Ward RM, Williams RL, Nolen TL, Watterberg KL, Oh W et al. Safety and
 
 **Population:** preterm infants · condition RDS · age group neonate.
 
-**Dosing:** 10, 40, 80 mg/kg/day, intravenous converted to enteral, multiple, every 12 h.
+**Dosing:** 700, 2800, 5600 mg, oral, multiple, every 12 h.
 
 ## Model
 
 **Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 6 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_inositol/Inositol_Phelps2016_reference/Inositol_Phelps2016_reference.svg" alt="Inositol_Phelps2016_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -33,16 +33,16 @@ Phelps DL, Ward RM, Williams RL, Nolen TL, Watterberg KL, Oh W et al. Safety and
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v_inositol cl_inositol r1_inositol kel_inositol t1_2z_inositol equation_variable_inositol"></div>
+<div class="pk-prov-rows" hidden data-keys="v_inositol cl_inositol kel_inositol t1_2z_inositol e_inositol r1_inositol"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
-| V – volume | V | 0.5610 | L/kg | 0.0345 |
-| Cl – clearance | CL | 0.0616 | L/kg/hr | 0.0064 |
-| R – endogenous infusion rate | R1 | 2.449 | mg/kg/hr | 0.2762 |
-| k – elimination rate (=Cl/V) | kel | 0.1098 | 1/hr | 0.0154 |
-| t1/2 – half=life (=.693/k) | t1/2z | 6.31 | hr | 0.605 |
-| E – concentration due to endogenous infusion (=R/Cl) | equation variable | 40.71 | Standard Error | 1.655 |
+| V – volume | V | 0.5115 | L/kg | 0.0345 |
+| Cl – clearance | CL | 0.0679 | L/kg/hr | 0.0064 |
+| k – elimination rate (=Cl/V) | kel | 0.1327 | 1/h | 0.0154 |
+| t1/2 – half=life (=.693/k) | t1/2z | 5.22 | h | 0.605 |
+| E – concentration due to endogenous infusion (=R/Cl) | E | 39.26 | Standard Error | 1.655 |
+| Endogenous infusion rate (uR) | R1 | 0.4899 | mg/kg/hr |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_inositol/Inositol_Phelps2016_reference/Inositol_Phelps2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,24 +58,24 @@ Phelps DL, Ward RM, Williams RL, Nolen TL, Watterberg KL, Oh W et al. Safety and
 
 ### Reviewer guidance
 
-**cross_check_disputed; x1_cross_check.**
+**The model does not reproduce the paper's terminal half-life (paper 5.22, model 5.22).**
 
-A reported unit could not be converted (R1 and equation variable), so that value has no SI equivalent. Extracted — inositol: V 0.561 L/kg, CL 0.0616 L/kg/hr, R1 2.45 mg/kg/hr, kel 0.11 1/hr, t1/2z 6.31 hr.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (E and R1), so that value has no SI equivalent. Extracted — inositol: V 0.511 L/kg, CL 0.0679 L/kg/hr, kel 0.133 1/h, t1/2z 5.22 h, E 39.3 Standard Error, R1 0.49 mg/kg/hr.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has inositol, the second reading myo-Inositol; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source |
 |---|---|---|---|---|---|---|---|---|---|
-| V – volume | `Q61` · V | 0.5610 | L/kg | 0.03927 | m3 | L | 0.0345 | llm_confirmed (0.6) | T4:row3:col2, T4:row3:col3, T4:row3:col4 |
-| Cl – clearance | `Q22` · CL | 0.0616 | L/kg/hr | 1.198e-06 | m3/s | L/h | 0.0064 | llm_confirmed (0.6) | T4:row4:col2, T4:row4:col3, T4:row4:col4 |
-| R – endogenous infusion rate | `Q307` · R1 | 2.449 | mg/kg/hr |  |  | mg/kg/hr | 0.2762 | llm_confirmed (0.6) | T4:row5:col2, T4:row5:col3, T4:row5:col4 |
-| k – elimination rate (=Cl/V) | `Q47` · kel | 0.1098 | 1/hr | 3.05e-05 | 1/s | 1/h | 0.0154 | llm_confirmed (0.6) | T4:row8:col1, T4:row8:col2, T4:row8:col3, T4:row8:col4 |
-| t1/2 – half=life (=.693/k) | `Q57` · t1/2z | 6.31 | hr | 2.272e+04 | s | h | 0.605 | llm_confirmed (0.6) | T4:row9:col2, T4:row9:col3, T4:row9:col4 |
-| E – concentration due to endogenous infusion (=R/Cl) | `Q900` · equation variable | 40.71 | Standard Error |  |  | s·tandarderror | 1.655 | llm (0.6) | T4:row10:col2, T4:row10:col3, T4:row10:col4 |
+| V – volume | `Q61` · V | 0.5115 | L/kg | 0.03581 | m3 | L | 0.0345 | llm_confirmed (0.6) | T4:row3:col2, T4:row3:col3, T4:row3:col4 |
+| Cl – clearance | `Q22` · CL | 0.0679 | L/kg/hr | 1.32e-06 | m3/s | L/h | 0.0064 | llm_confirmed (0.6) | T4:row4:col2, T4:row4:col3, T4:row4:col4 |
+| k – elimination rate (=Cl/V) | `Q47` · kel | 0.1327 | 1/h | 3.686e-05 | 1/s | 1/h | 0.0154 | llm_confirmed (0.6) | T4:row8:col1, T4:row8:col2, T4:row8:col3, T4:row8:col4 |
+| t1/2 – half=life (=.693/k) | `Q57` · t1/2z | 5.22 | h | 1.879e+04 | s | h | 0.605 | llm_confirmed (0.6) | T4:row9:col2, T4:row9:col3, T4:row9:col4 |
+| E – concentration due to endogenous infusion (=R/Cl) | `Q38` · E | 39.26 | Standard Error |  |  | s·error·tandard | 1.655 | llm (0.6) | T4:row10:col2, T4:row10:col3, T4:row10:col4 |
+| Endogenous infusion rate (uR) | `Q307` · R1 | 0.4899 | mg/kg/hr |  |  | mg/kg/hr |  | llm_confirmed (0.6) | Phelps_2016_table_5:row2:col2, Phelps_2016_table_5:row2:col3 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -86,25 +86,22 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 **Interpretation flags:**
 - column 'units' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
-- column 'volume (uv)' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
-- column 'clearance (ucl)' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
-- column 'endogenous infusion rate (ur)' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - unit_dimension_unknown: 'Standard Error' (V)
 - unit_dimension_unknown: 'Standard Error' (CL)
-- unit_dimension_unknown: 'Standard Error' (R1)
+- dropped unlinked row (NIL): 'R – endogenous infusion rate' — extend the ontology if this is a real PK parameter (source ['T4:row5:col2', 'T4:row5:col3', 'T4:row5:col4'])
 - unit_dimension_unknown: 'Standard Error' (kel)
 - unit_dimension_unknown: 'Standard Error' (t1/2z)
-- unit_dimension_unknown: 'Standard Error' (equation variable)
+- unit_dimension_unknown: 'Standard Error' (E)
 - unit_dimension_unknown: 'uV' (V)
 - dropped duplicate Q61 ('Volume (uV)', value '0.1181') — already have one for this compound
 - unit_dimension_unknown: 'uCl' (CL)
 - dropped duplicate Q22 ('Clearance (uCl)', value '0.3508') — already have one for this compound
-- dropped PD-category row 'Endogenous infusion rate (uR)' → Q328 (kout, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Phelps_2016_table_5:row2:col2', 'Phelps_2016_table_5:row2:col3'])
-- implicit units: 'V – volume' → L/kg (from the paper text: 'The Results section explicitly states: "Analyses showed a mean volume of distribution 0.657 L/kg".')
-- implicit units: 'Cl – clearance' → L/kg/hr (from the paper text: 'The Results section explicitly states: "clearance 0.058 L/kg/hr".')
-- implicit units: 'R – endogenous infusion rate' → mg/kg/hr (from the popPK convention: 'The paper does not explicitly state the unit for the endogenous rate R in the table caption or text excerpts. However, t')
-- implicit units: 'k – elimination rate (=Cl/V)' → 1/hr (from the popPK convention: 'The parameter is the elimination rate constant k. The text states half-life is 7.90 hr (and other values in hrs), and k ')
-- implicit units: 't1/2 – half=life (=.693/k)' → hr (from the paper text: 'The Results section explicitly states: "half-life 7.90 hr". The text also mentions "half-life estimates range from the 5')
+- unit_dimension_unknown: 'uR' (R1)
+- implicit units: 'V – volume' → L/kg (from the paper text: "The paper explicitly states in the Results section: 'Analyses showed a mean volume of distribution 0.657 L/kg'.")
+- implicit units: 'Cl – clearance' → L/kg/hr (from the paper text: "The paper explicitly states in the Results section: 'clearance 0.058 L/kg/hr'.")
+- implicit units: 'k – elimination rate (=Cl/V)' → 1/h (from the popPK convention: 'The elimination rate constant k is calculated as Cl/V. Since Cl is L/kg/hr and V is L/kg, the units cancel to leave 1/h ')
+- implicit units: 't1/2 – half=life (=.693/k)' → h (from the paper text: "The paper explicitly states in the Results and Discussion sections: 'half-life 7.90 hr' and 'The half-life estimates ran")
+- implicit units: 'Endogenous infusion rate (uR)' → mg/kg/hr (from the popPK convention: 'The parameter is the zero-order endogenous infusion rate (R). The dose is given in mg/kg/day. The steady-state concentra')
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=inositol
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
@@ -145,19 +142,19 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | ratio | tol | source |
 |---|---|---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |  |  |
+| C0_has_structural_params | pass |  | 6 |  |  |  |
 | C0b_disposition_core | pass |  |  |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |  |  |
-| C1_half_life_beta | pass | 5.22 | 6.313 | 1.209 | 0.25 | reported t½β |
+| C1_half_life_beta | pass | 5.22 | 5.222 | 1 | 0.25 | reported t½β |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  |  |  | ['T4:row4:col2', 'T4:row4:col3', 'T4:row4:col4'] |
-| C5_dimension_Q307 | pass | [mass] / [time] |  |  |  | ['T4:row5:col2', 'T4:row5:col3', 'T4:row5:col4'] |
+| C5_dimension_Q307 | pass | [mass] / [time] |  |  |  | ['Phelps_2016_table_5:row2:col2', 'Phelps_2016_table_5:row2:col3'] |
 | C5_dimension_Q47 | pass | 1 / [time] |  |  |  | ['T4:row8:col1', 'T4:row8:col2', 'T4:row8:col3', 'T4:row8:col4'] |
 | C5_dimension_Q57 | pass | [time] |  |  |  | ['T4:row9:col2', 'T4:row9:col3', 'T4:row9:col4'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  |  |  | ['T4:row3:col2', 'T4:row3:col3', 'T4:row3:col4'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.0616 |  |  | ['T4:row4:col2', 'T4:row4:col3', 'T4:row4:col4'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.0679 |  |  | ['T4:row4:col2', 'T4:row4:col3', 'T4:row4:col4'] |
 | C8_topology | pass |  |  |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 4.31 L/h |  |  | ['T4:row4:col2', 'T4:row4:col3', 'T4:row4:col4'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 39.3 L |  |  | ['T4:row3:col2', 'T4:row3:col3', 'T4:row3:col4'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 4.75 L/h |  |  | ['T4:row4:col2', 'T4:row4:col3', 'T4:row4:col4'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 35.8 L |  |  | ['T4:row3:col2', 'T4:row3:col3', 'T4:row3:col4'] |
 
 **Reviewer per-scenario checks:**
 
@@ -169,10 +166,10 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.882 (15 of 17 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.882 | cross-check contradicted by a second reader: verdict disputed; agreement 0.882 (15 of 17 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_t_half_terminal | reference | pass | 5.22 | 6.313 | 1.209 | reported 5.22 hr→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 7.9 | 6.313 | 0.7991 | reported 7.9 hr→SI vs simulated h |
-| T1_t_half_terminal | reference | pass | 6.31 | 6.313 | 1 | reported 6.31 hr→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | pass | 5.22 | 5.221 | 1 | reported 5.22 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 7.9 | 5.221 | 0.6609 | reported 7.9 hr→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 6.31 | 5.221 | 0.8275 | reported 6.31 hr→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -188,16 +185,17 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_inositol/Inositol_Phelps2016_reference/Inositol_Phelps2016_reference_modelica.zip" download>Inositol_Phelps2016_reference_modelica.zip</a> <span class="pk-size">(4.7 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_inositol/Inositol_Phelps2016_reference/Inositol_Phelps2016_reference_modelica.zip" download>Inositol_Phelps2016_reference_modelica.zip</a> <span class="pk-size">(4.8 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_inositol/Inositol_Phelps2016_reference/Inositol_Phelps2016_reference_fmi.zip" download>Inositol_Phelps2016_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_inositol/Inositol_Phelps2016_reference/Inositol_Phelps2016_reference_matlab.zip" download>Inositol_Phelps2016_reference_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_inositol/Inositol_Phelps2016_reference/Inositol_Phelps2016_reference_matlab_simbio.zip" download>Inositol_Phelps2016_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_inositol/Inositol_Phelps2016_reference/Inositol_Phelps2016_reference_sbml.zip" download>Inositol_Phelps2016_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_inositol/Inositol_Phelps2016_reference/Inositol_Phelps2016_reference_cellml.zip" download>Inositol_Phelps2016_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_inositol/Inositol_Phelps2016_reference/Inositol_Phelps2016_reference_nlmixr2.zip" download>Inositol_Phelps2016_reference_nlmixr2.zip</a> <span class="pk-size">(2.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -210,9 +208,9 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `F` | 1 | 1 |
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 1e-05 | kg |
-| input | model | `Cl` | 1.198e-06 | m3/s |
-| input | model | `VdPerKg` | 0.000561 | m3/kg |
+| input | dosing | `adminMass` | 0.0007 | kg |
+| input | model | `Cl` | 1.32e-06 | m3/s |
+| input | model | `VdPerKg` | 0.0005115 | m3/kg |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -241,7 +239,7 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: intravenous** — 10 mg infusion over 10 min, single dose. _The paper's dose was not captured; the simulator's default is used._
+**Administration: intravenous** — 700 mg infusion over 10 min, single dose. Doses in the paper: 700, 2800, 5600 mg.
 
 <dbs-fmusim paramsurl="drugs/drug_inositol/Inositol_Phelps2016_reference/Inositol_Phelps2016_reference_params.json" metaurl="assets/fmu/PK_1C.vr.json" wasmurl="assets/fmu/PK_1C.js" controlsurl="drugs/drug_inositol/Inositol_Phelps2016_reference/Inositol_Phelps2016_reference_sim_controls.json"></dbs-fmusim>
 

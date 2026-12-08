@@ -118,7 +118,7 @@ Remdesivir is an antiviral drug used to treat severe cases of COVID-19. It is ad
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:46 | 0:02 | 8/4/0 | 8/0/0 | 6/0/19 | 3,886/35 | einfracz / qwen3.8-27b | 58 | 12/50 | 49/9 | 1 |
+| 2026-12-07 12:42 | 0:03 | 8/4/0 | 8/0/0 | 6/0/19 | 4,618/120 | einfracz / qwen3.8-27b | 58 | 12/50 | 49/9 | 1 |
 
 ## Coverage
 
@@ -126,16 +126,6 @@ Remdesivir is an antiviral drug used to treat severe cases of COVID-19. It is ad
 - **screened:** 34  ·  **relevant:** 12
 - **records:** 12  ·  extracted 0  ·  needs review 8  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Ahmed_2024.pdf` | Ahmed A et al., Remdesivir for COVID-19 in Hospitalized…, Pediatrics (2024) | popPK | 6 | [10.1542/peds.2023-063775](https://doi.org/10.1542/peds.2023-063775) | [38332740](https://pubmed.ncbi.nlm.nih.gov/38332740) | Although the study involves population-PK modeling of remdesivir, the specific quantitative parameters (CL, V, etc.) are not reported in the provided text, which only contains qualitative comparisons of exposure metrics. |
-
-<sub>queue written 2026-11-20 06:04 UTC</sub>
 
 ## Screened and excluded
 
@@ -223,6 +213,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Lv_2025 | irrelevant | 0 | 0 | The study focuses on novel 3,4-dihydropyrimidine derivatives for PEDV, using remdesivir only as a comparator for antiviral activity (EC50) and providing in vitro metabolic stability data for the new compound, not pharmacokinetic disposition parameters for remdesivir. |
 | popPK | Ma_2023 | irrelevant | 0 | 0 | The study focuses on the antiviral activity of Thesium chinense extracts with remdesivir used only as a positive control, reporting no pharmacokinetic parameters. |
 | PGx | Mackman_2023 | not_relevant | 0 | 0 | The paper describes the discovery of a new prodrug (Obeldesivir) and its efficacy in monkeys, without reporting any pharmacogenomic effects on remdesivir's PK/PD. |
+| popPK | Mapder_2021_PAGE | irrelevant | 2 | 0 | The paper describes an in silico tissue infection model using remdesivir as an input, and while it cites a source for PK parameters, the quantitative disposition parameters (CL, V, etc.) for remdesivir are not reported in the evidence provided. |
 | popPK | McCoy_2026 | irrelevant | 0 | 0 | The paper is a conceptual review on the role of pharmacology scientists in the age of AI and contains no pharmacokinetic data or parameters for remdesivir. |
 | PD | Morrisette_2020 | not_relevant | 0 | 0 | The paper is a review of hydroxychloroquine PK/PD and does not report any pharmacodynamic or exposure-response data for remdesivir. |
 | PGx | Muralitharan_2023 | not_relevant | 0 | 0 | The paper discusses in silico identification of plant bioactives for COVID-19 and does not report pharmacogenomic effects on the PK/PD parameters of remdesivir. |
@@ -237,6 +228,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Néant_2023 | irrelevant | 0 | 0 | This study models viral kinetics and clinical scores (NEWS-2) in response to remdesivir treatment but does not model or report pharmacokinetic parameters (CL, V, t1/2) for remdesivir itself. |
 | PGx | Onyango_2023 | not_relevant | 0 | 0 | The paper is a systematic review of in silico drug discovery methods for anti-COVID-19 drugs and does not report any pharmacogenomic data or gene-variant-specific effects on remdesivir pharmacokinetics or pharmacodynamics. |
 | popPK | Parang_2020 | irrelevant | 0 | 0 | The study reports in-vitro antiviral efficacy (EC50/TC50) rather than pharmacokinetic disposition parameters. |
+| popPK | Pham_2024_PAGE_2 | irrelevant | 0 | 0 | The paper uses remdesivir only as an illustrative example for a methodological simulation on eGFR equations, without reporting original population PK parameter estimates (CL, V, Q) for the drug. |
 | popPK | Pirzada_2021 | irrelevant | 0 | 0 | The paper is a mechanistic study involving molecular docking, simulations, and in vitro antiviral activity (EC50), containing no pharmacokinetic disposition parameters (CL, V, ka, etc.) for remdesivir. |
 | popPK | Pitts_2022 | irrelevant | 0 | 0 | The paper is an in-vitro antiviral susceptibility study assessing EC50 values, not a pharmacokinetic study reporting disposition parameters like clearance or volume. |
 | popPK | Pruijssers_2020 | irrelevant | 0 | 0 | The paper is an in vitro and in vivo antiviral efficacy study reporting EC50 values and viral loads, but it does not present a population pharmacokinetic model or quantitative disposition parameters (CL, V, Q, ka) for remdesivir. |
@@ -254,6 +246,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Sager_2023 | irrelevant | 0 | 0 | The paper reports population pharmacokinetic parameters for sotrovimab, not remdesivir. |
 | popPK | Saha_2023 | irrelevant | 1 | 0 | The study focuses on in vitro formulation development and aerosolization characterization, reporting no in vivo or population pharmacokinetic parameters (CL, V, T1/2) for remdesivir. |
 | popPK | Saha_2023_2 | irrelevant | 0 | 0 | The study is an in vitro formulation and aerosolization characterization of remdesivir dry powder, reporting no pharmacokinetic parameters (CL, V, etc.). |
+| popPK | Saleh_2022_PAGE | irrelevant | 5 | 1 | The paper is a PBPK simulation predicting CNS concentrations for remdesivir but does not report quantitative disposition parameters (CL, V, etc.) in the provided text, referencing them instead as inputs from other sources. |
 | popPK | Samrat_2022 | irrelevant | 0 | 0 | The paper focuses on the identification of allosteric inhibitors of SARS-CoV-2 3CLpro and reports IC50/EC50 values for these novel compounds, containing no pharmacokinetic parameters for remdesivir. |
 | PGx | Saraswat_2023 | not_relevant | 0 | 0 | The study reports on a drug-drug interaction (Cannabidiol inhibiting metabolism), not a pharmacogenomic effect driven by a specific gene variant or genotype. |
 | popPK | Schiffer_2026 | irrelevant | 0 | 0 | The paper is a methodological review on clinical trial simulation and does not report quantitative pharmacokinetic parameters for remdesivir. |

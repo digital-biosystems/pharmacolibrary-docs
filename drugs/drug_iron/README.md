@@ -27,6 +27,7 @@ Iron is a mineral supplement classified as an antianemic preparation used to tre
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q23, Q22 — no SI value to build from</sub> | [Phatruengdet_2022_reference](drugs/drug_iron/Iron_Phatruengdet2022_reference.md) | — | parent + metabolite (no model) | 2 | Phatruengdet T et al., Pharmacokinetic/Pharmacodynamic Determi…, Nanotheranostics (2022) | [10.7150/ntno.63310](https://doi.org/10.7150/ntno.63310) |
+| <span class="pk-rf" hidden data-species="human + animal" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Fan_2024_PAGE_reference](drugs/drug_iron/Iron_Fan2024_reference.md) | — | general linear (no model) | 0 | Xiaoqing Fan et al., A Whole-body Mechanistic Physiologicall…, PAGE (2024) | — |
 | <span class="pk-rf" hidden data-species="human + animal" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">human + animal</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Fan_2025_reference](drugs/drug_iron/Iron_Fan2025_reference.md) | — | nonlinear / manual (no model) | 0 | Fan X et al., A whole-body mechanistic physiologicall…, Drug delivery and translati… (2025) | [10.1007/s13346-024-01675-x](https://doi.org/10.1007/s13346-024-01675-x) |
 
 ## Pharmacodynamics (PD)
@@ -65,24 +66,22 @@ Iron is a mineral supplement classified as an antianemic preparation used to tre
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 16:30 | 5:50 | 1/1/0 | 3/0/0 | 1/0/3 | 558,074/16,035 | einfracz / qwen3.8-27b | 42 | 10/38 | 36/6 | 1 |
+| 2026-12-07 06:28 | 0:23 | 1/2/0 | 3/0/0 | 1/0/3 | 7,183/2,279 | einfracz / qwen3.8-27b | 42 | 10/38 | 36/6 | 1 |
 
 ## Coverage
 
 - **PubMed hits:** 5916 matched, 250 returned
-- **screened:** 4  ·  **relevant:** 3
-- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **screened:** 5  ·  **relevant:** 4
+- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_29 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_27 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `van_1977.pdf` | van Dijk JP, Iron metabolism and placental transfer…, European journal of obstetr… (1977) | popPK | 9 | [10.1016/0028-2243(77)90022-3](https://doi.org/10.1016/0028-2243(77)90022-3) | [264050](https://pubmed.ncbi.nlm.nih.gov/264050) | The abstract reports specific quantitative disposition parameters for iron, including a 5-compartmental model and daily transport rates (1.0 mumol/day/100g), within the evidence text. |
-| `Ding_2020.pdf` | Ding Y et al., Pharmacokinetic, Pharmacodynamic, and S…, Clinical therapeutics (2020) | popPK | 7 | [10.1016/j.clinthera.2019.12.010](https://doi.org/10.1016/j.clinthera.2019.12.010) | [31937462](https://pubmed.ncbi.nlm.nih.gov/31937462) | Reports terminal half-life and dose-dependent Cmax/AUC ratios for ferric carboxymaltose, but lacks explicit numerical values for clearance (CL) or volume of distribution (V). |
-| `McLaren_1991.pdf` | McLaren GD et al., Regulation of intestinal iron absorptio…, The Journal of laboratory a… (1991) | popPK | 6 |  | [2019794](https://pubmed.ncbi.nlm.nih.gov/2019794) | The paper uses a compartmental model to analyze iron absorption and systemic ferrokinetics, but specific numeric parameter values are not explicitly provided in the text evidence. |
+| `Fan_2024_PAGE.pdf` | Xiaoqing Fan et al., A Whole-body Mechanistic Physiologicall…, PAGE (2024) | popPK | 10 |  |  | The paper describes a PBPK model for iron with specific numeric values for iron production rates (0.3175, 0.2175, 0.03881 nmol/L/h) provided in the text. |
 | `Bateman_2018.pdf` | Bateman DN et al., Iron overdose epidemiology, clinical fe…, Clinical toxicology (Philad… (2018) | pd | 5 | [10.1080/15563650.2018.1455978](https://doi.org/10.1080/15563650.2018.1455978) | [29587543](https://www.ncbi.nlm.nih.gov/pubmed/29587543) | metadata signals extractable PD data (concentration-effect) |
 | `Cheng_2021.pdf` | Cheng R et al., Combined effect of nanoscale zero-valen…, Ecotoxicology (London, Engl… (2021) | pd | 5 | [10.1007/s10646-020-02294-1](https://doi.org/10.1007/s10646-020-02294-1) | [33131022](https://www.ncbi.nlm.nih.gov/pubmed/33131022) | metadata signals extractable PD data (IC50) |
 | `Cho_2022.pdf` | Cho YS et al., Population Pharmacokinetic and Pharmaco…, Clinical therapeutics (2022) | pd | 5 | [10.1016/j.clinthera.2021.11.008](https://doi.org/10.1016/j.clinthera.2021.11.008) | [34974943](https://www.ncbi.nlm.nih.gov/pubmed/34974943) | metadata signals extractable PD data (Pharmacodynamicmodel) |
@@ -110,7 +109,7 @@ _29 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Ohmori_2025.pdf` | Ohmori Y et al., Comprehensive functional characterizati…, Biochemical pharmacology (2025) | pgx | 5 | [10.1016/j.bcp.2025.117396](https://doi.org/10.1016/j.bcp.2025.117396) | [41047031](https://www.ncbi.nlm.nih.gov/pubmed/41047031) | metadata signals extractable PGX data (CYP2E1) |
 | `Xiang_2021.pdf` | Xiang GQ et al., [Gilbert's syndrome: hyperbilirubinemia…, Zhonghua gan zang bing za z… (2021) | pgx | 5 | [10.3760/cma.j.cn501113-20200212-00041](https://doi.org/10.3760/cma.j.cn501113-20200212-00041) | [34814402](https://www.ncbi.nlm.nih.gov/pubmed/34814402) | metadata signals extractable PGX data (UGT1A1) |
 
-<sub>queue written 2026-10-07 16:27 UTC</sub>
+<sub>queue written 2026-12-07 06:27 UTC</sub>
 
 ## Screened and excluded
 
@@ -373,4 +372,4 @@ _29 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Biron%5D&amp;body=Drug%3A%20iron%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_iron%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 16:27 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 06:27 UTC</sub>

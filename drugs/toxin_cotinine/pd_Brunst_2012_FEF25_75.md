@@ -88,6 +88,7 @@ Advisory:
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_cotinine/Cotinine_Brunst2012_PD_fef25_75/Cotinine_Brunst2012_PD_fef25_75_sbml.zip" download>Cotinine_Brunst2012_PD_fef25_75_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_cotinine/Cotinine_Brunst2012_PD_fef25_75/Cotinine_Brunst2012_PD_fef25_75_cellml.zip" download>Cotinine_Brunst2012_PD_fef25_75_cellml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -113,5 +114,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcotinine%5D%20pd_Brunst_2012_FEF25_75&body=Drug%3A%20cotinine%0ARecord%3A%20pd_Brunst_2012_FEF25_75%0APaper%3A%20Brunst_2012%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_cotinine/pd_Brunst_2012_FEF25_75%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcotinine%5D%20pd_Brunst_2012_FEF25_75&amp;body=Drug%3A%20cotinine%0ARecord%3A%20pd_Brunst_2012_FEF25_75%0APaper%3A%20Brunst_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_cotinine%2Fpd_Brunst_2012_FEF25_75%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Cotinine](drugs/toxin_cotinine/)</sub>

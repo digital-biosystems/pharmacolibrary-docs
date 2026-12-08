@@ -14,18 +14,44 @@ Roxithromycin is a macrolide antibiotic prescribed for infections of the respira
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q424037](https://www.wikidata.org/wiki/Q424037), [Wikipedia](https://en.wikipedia.org/wiki/Roxithromycin?oldid=1368050399) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| roxithromycin | parent | 837.047 | C41H76N2O15 | DrugBank | [6915744](https://pubchem.ncbi.nlm.nih.gov/compound/6915744) | Shin_2015_ACoP |
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Shin_2015_ACoP_reference](drugs/drug_roxithromycin/Roxithromycin_Shin2015_reference.md) | — | 1-compartment (no model) | 1 | Soyoung Shin et al., Enterohepatic Recirculation and Gender… (2015) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Del_1990_reference](drugs/drug_roxithromycin/Roxithromycin_Del1990_reference.md) | — | 1-compartment (no model) | 0 | Del Tacca M et al., Roxithromycin penetration into gingiva…, Chemotherapy (1990) | [10.1159/000238785](https://doi.org/10.1159/000238785) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span> | [Lim_2006_IL_6](drugs/drug_roxithromycin/pd_Lim_2006_IL_6.md) | interleukin-6 ← roxithromycin · indirect response — drug inhibits the production of interleukin-6 | — | Lim JH et al., Pharmacokinetic/pharmacodynamic modelli…, Journal of veterinary medic… (2006) | [10.1111/j.1439-0442.2006.00852.x](https://doi.org/10.1111/j.1439-0442.2006.00852.x) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span> | [Lim_2006_TNF_alpha](drugs/drug_roxithromycin/pd_Lim_2006_TNF_alpha.md) | tumour necrosis factor-alpha ← roxithromycin · indirect response — drug inhibits the production of tumour necrosis factor-alpha | — | Lim JH et al., Pharmacokinetic/pharmacodynamic modelli…, Journal of veterinary medic… (2006) | [10.1111/j.1439-0442.2006.00852.x](https://doi.org/10.1111/j.1439-0442.2006.00852.x) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span> | [Lim_2006_IL_6](drugs/drug_roxithromycin/pd_Lim_2006_IL_6.md) | interleukin-6 ← roxithromycin · indirect response — drug inhibits the production of interleukin-6 | — | Lim JH et al., Pharmacokinetic/pharmacodynamic modelli…, Journal of veterinary medic… (2006) | [10.1111/j.1439-0442.2006.00852.x](https://doi.org/10.1111/j.1439-0442.2006.00852.x) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=roxithromycin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` unknown | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` unknown | DrugBank actor |
+| distribution | placenta | `ABCB1` unknown | DrugBank actor |
+| distribution | testis | `ABCB1` unknown | DrugBank actor |
+| metabolism | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP2B6` inhibitor, `CYP3A4` inhibitor/substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate | DrugBank actor |
+| excretion | kidney | `ABCB1` unknown | DrugBank actor |
+| excretion | liver | `ABCB1` unknown | DrugBank actor |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -39,25 +65,22 @@ Roxithromycin is a macrolide antibiotic prescribed for infections of the respira
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 11:36 | 4:09 | 0/1/0 | 2/0/0 | 0/0/0 | 27,462/7,202 | ollama / qwen3.8:27b-mtp-q8_0 | 5 | 2/3 | 5/0 | 0 |
+| 2026-12-07 22:40 | 0:34 | 1/1/0 | 2/0/0 | 0/0/0 | 15,065/3,975 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 37 matched, 37 returned
-- **screened:** 8  ·  **relevant:** 3
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **screened:** 9  ·  **relevant:** 4
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Dolton_2017.pdf` | Dolton MJ et al., Population-based meta-analysis of roxit…, The Journal of antimicrobia… (2017) | popPK | 10 | [10.1093/jac/dkw553](https://doi.org/10.1093/jac/dkw553) | [28039274](https://pubmed.ncbi.nlm.nih.gov/28039274) | The paper describes a population pharmacokinetic model for roxithromycin but does not contain any numeric parameter values (CL, V, etc.) in the provided evidence. |
-| `Halstenson_1990.pdf` | Halstenson CE et al., Disposition of roxithromycin in patient…, Antimicrobial agents and ch… (1990) | popPK | 10 | [10.1128/AAC.34.3.385](https://doi.org/10.1128/AAC.34.3.385) | [2334149](https://pubmed.ncbi.nlm.nih.gov/2334149) | The abstract provides clear quantitative pharmacokinetic parameters including half-life and clearance for roxithromycin in human subjects. |
-| `Lim_2006.pdf` | Lim JH et al., Pharmacokinetic/pharmacodynamic modelli…, Journal of veterinary medic… (2006) | popPK | 10 | [10.1111/j.1439-0442.2006.00852.x](https://doi.org/10.1111/j.1439-0442.2006.00852.x) | [16970627](https://pubmed.ncbi.nlm.nih.gov/16970627) | The study reports quantitative two-compartment pharmacokinetic parameters (Vc, rate constants) for roxithromycin in dogs. |
-| `Del_1990.pdf` | Del Tacca M et al., Roxithromycin penetration into gingiva…, Chemotherapy (1990) | popPK | 9 | [10.1159/000238785](https://doi.org/10.1159/000238785) | [2119954](https://pubmed.ncbi.nlm.nih.gov/2119954) | The study reports quantitative PK parameters (Cmax, AUC, half-life) for roxithromycin in humans, though specific clearance and volume values are not explicitly listed in the provided text. |
+| `Shin_2015_ACoP.pdf` | Soyoung Shin et al., Enterohepatic Recirculation and Gender… (2015) | popPK | 10 |  |  | The study is a population PK study of roxithromycin in humans, but the abstract only provides relative differences (percentages) rather than absolute quantitative parameter values (like CL in L/h or V in L), which are likely in the full text or supplementary material not provided. |
 | `Liu_2023.pdf` | Liu K et al., Combined toxicity of erythromycin and r…, Ecotoxicology and environme… (2023) | pd | 5 | [10.1016/j.ecoenv.2023.114929](https://doi.org/10.1016/j.ecoenv.2023.114929) | [37084660](https://www.ncbi.nlm.nih.gov/pubmed/37084660) | metadata signals extractable PD data (EC50) |
 | `Zhang_2019.pdf` | Zhang P et al., Single and combined effects of micropla…, Environmental science and p… (2019) | pd | 5 | [10.1007/s11356-019-05031-2](https://doi.org/10.1007/s11356-019-05031-2) | [30972681](https://www.ncbi.nlm.nih.gov/pubmed/30972681) | metadata signals extractable PD data (EC50) |
 | `Kumar_2021.pdf` | Kumar VL et al., Effect of roxithromycin on contractile…, Journal of basic and clinic… (2021) | pd | 4 | [10.1515/jbcpp-2020-0051](https://doi.org/10.1515/jbcpp-2020-0051) | [33559463](https://www.ncbi.nlm.nih.gov/pubmed/33559463) | metadata signals extractable PD data (EC50) |
@@ -67,13 +90,14 @@ _12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Polasek_2006.pdf` | Polasek TM et al., Quantitative prediction of macrolide dr…, European journal of clinica… (2006) | pgx | 7 | [10.1007/s00228-005-0091-x](https://doi.org/10.1007/s00228-005-0091-x) | [16416302](https://www.ncbi.nlm.nih.gov/pubmed/16416302) | metadata signals extractable PGX data (CYP3A, PK/PD-context) |
 | `von_1995.pdf` | von Rosensteil NA et al., Macrolide antibacterials. Drug interact…, Drug safety (1995) | pgx | 7 | [10.2165/00002018-199513020-00005](https://doi.org/10.2165/00002018-199513020-00005) | [7576262](https://www.ncbi.nlm.nih.gov/pubmed/7576262) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-13 11:33 UTC</sub>
+<sub>queue written 2026-12-07 22:39 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | PGx | Beltinger_2006 | not_relevant | 0 | 0 | The paper reports a drug-drug interaction between roxithromycin and cyclophosphamide, not a pharmacogenomic effect on roxithromycin. |
+| popPK | Dolton_2014_ACoP | relevant | 10 | 4 | The paper describes a population PK model for roxithromycin with a two-compartment structure, but the specific numeric parameter values (CL, V, Q, ka) referenced in "Table 1" are not included in the provided text, only derived fAUC values. |
 | popPK | Dolton_2017 | relevant | 10 | 0 | The paper describes a population pharmacokinetic model for roxithromycin but does not contain any numeric parameter values (CL, V, etc.) in the provided evidence. |
 | PGx | Girard_2020 | not_relevant | 0 | 0 | The study is a pharmacovigilance analysis of drug-drug interactions between colchicine and roxithromycin, not a pharmacogenomic study reporting gene-based changes in PK or PD parameters. |
 | PGx | Kaufmann_2006 | not_relevant | 0 | 0 | The paper investigates a drug-drug interaction (roxiromycin inhibiting cyclophosphamide metabolism/toxicity) and does not report any pharmacogenomic effects on roxithromycin's own PK or PD parameters. |
@@ -101,5 +125,5 @@ _12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Broxithromycin%5D&body=Drug%3A%20roxithromycin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_roxithromycin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 11:21 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Broxithromycin%5D&amp;body=Drug%3A%20roxithromycin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_roxithromycin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 22:39 UTC</sub>

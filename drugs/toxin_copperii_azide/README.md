@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Industrial and workplace toxins&quot;,&quot;href&quot;:&quot;toxins/IND.md&quot;},{&quot;label&quot;:&quot;Copper(II) azide&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;CopperiiAzide_Bentur1988_reference&quot;,&quot;label&quot;:&quot;Bentur_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copperii_azide/CopperiiAzide_Bentur1988_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;CopperiiAzide_Bentur1988_reference&quot;,&quot;label&quot;:&quot;Bentur_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copperii_azide/CopperiiAzide_Bentur1988_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Copper(II) azide
 
@@ -35,7 +35,7 @@ Intermediate Oral: 0.01 mg/kg/day
 
 ## Start here
 
-> **Bentur_1988_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> adult, n = 1. [Run it in the simulator](drugs/toxin_copperii_azide/CopperiiAzide_Bentur1988_reference.md?tab=Simulation) · [record](drugs/toxin_copperii_azide/CopperiiAzide_Bentur1988_reference.md)
+> **Bentur_1988_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> adult, n = 1. [Run it in the simulator](drugs/toxin_copperii_azide/CopperiiAzide_Bentur1988_reference.md?tab=Simulation) · [record](drugs/toxin_copperii_azide/CopperiiAzide_Bentur1988_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -43,7 +43,7 @@ Intermediate Oral: 0.01 mg/kg/day
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Bentur_1988_reference](drugs/toxin_copperii_azide/CopperiiAzide_Bentur1988_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Bentur Y et al., An unusual skin exposure to copper; cli…, Journal of toxicology. Clin… (1988) | [10.1080/15563658809167101](https://doi.org/10.1080/15563658809167101) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Bentur_1988_reference](drugs/toxin_copperii_azide/CopperiiAzide_Bentur1988_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Bentur Y et al., An unusual skin exposure to copper; cli…, Journal of toxicology. Clin… (1988) | [10.1080/15563658809167101](https://doi.org/10.1080/15563658809167101) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,7 +63,7 @@ Intermediate Oral: 0.01 mg/kg/day
 
 - **PubMed hits:** 2 matched, 2 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

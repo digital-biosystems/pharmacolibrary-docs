@@ -31,6 +31,8 @@ Daher Abdi Z, Lavau-Denes S, Prémaud A, Urien S, Sauvage FL, Martin J et al. Ph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_5_fluorouracil kel_5_fluorouracil tlag_5_fluorouracil v_5_fluorouracil cl_5_fluorouracil kcomp_5_fluorouracil equation_variable_5_fluorouracil ct_5_fluorouracil fu_5_fluorouracil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ 1 | kabs | 1.94 | h -1 |
@@ -42,6 +44,8 @@ Daher Abdi Z, Lavau-Denes S, Prémaud A, Urien S, Sauvage FL, Martin J et al. Ph
 | Capecitabine(µM) | equation variable | 5.0 | µM |
 | 5' DFCR (µM) | Ct | 3.6 | µM |
 | 5 FU (µM) | fu | 0.7 | µM |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_fluorouracil/Fluorouracil_Daher2014_bootstrapresultssamples/Fluorouracil_Daher2014_bootstrapresultssamples_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -192,5 +196,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfluorouracil%5D%20Fluorouracil_Daher2014_bootstrapresultssamples&body=Drug%3A%20fluorouracil%0ARecord%3A%20Fluorouracil_Daher2014_bootstrapresultssamples%0APaper%3A%20Daher_2014%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_fluorouracil/Fluorouracil_Daher2014_bootstrapresultssamples%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluorouracil%5D%20Fluorouracil_Daher2014_bootstrapresultssamples&amp;body=Drug%3A%20fluorouracil%0ARecord%3A%20Fluorouracil_Daher2014_bootstrapresultssamples%0APaper%3A%20Daher_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_fluorouracil%2FFluorouracil_Daher2014_bootstrapresultssamples%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 07:05 UTC</sub>

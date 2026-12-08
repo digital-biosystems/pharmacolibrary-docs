@@ -21,7 +21,7 @@ Clindamycin is a lincosamide antibiotic used to treat various bacterial infectio
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| clindamycin | parent | 424.98 | C18H33ClN2O5S | DrugBank | [446598](https://pubchem.ncbi.nlm.nih.gov/compound/446598) | Goulenok_2023, Mimram_2022, Pfaffendorf_2026, Smith_2017, Solli_2023 |
+| clindamycin | parent | 424.98 | C18H33ClN2O5S | DrugBank | [446598](https://pubchem.ncbi.nlm.nih.gov/compound/446598) | Goulenok_2022_PAGE, Goulenok_2023, Magréault_2024_PAGE, Mimram_2022, Pfaffendorf_2026, Smith_2017, Solli_2023 |
 
 ## Start here
 
@@ -29,10 +29,18 @@ Clindamycin is a lincosamide antibiotic used to treat various bacterial infectio
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Magréault_2024_PAGE · CL</text><circle cx="273.5" cy="30.0" r="4" fill="#ef6c00"><title>Magréault_2024_PAGE · CL: 3 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Mimram_2022 · CL/F</text><circle cx="428.3" cy="46.0" r="4" fill="#ef6c00"><title>Mimram_2022 · CL/F: 23 L/h</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Goulenok_2022_PAGE_reference](drugs/drug_clindamycin/Clindamycin_Goulenok2022_reference.md) | — | 1-compartment (no model) | 1 | Tiphaine Goulenok et al., Rifampin co-administration with clindam…, PAGE (2022) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Magréault_2024_PAGE_reference](drugs/drug_clindamycin/Clindamycin_Magrault2024PAGE_reference.md) | — | 1-compartment (no model) | 2 | Magréault S et al., What clindamycin dose for which adminis…, PAGE (2024) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Mimram_2022_reference](drugs/drug_clindamycin/Clindamycin_Mimram2022_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Mimram L et al., Population Pharmacokinetics of Orally A…, Antibiotics (Basel, Switzer… (2022) | [10.3390/antibiotics11111462](https://doi.org/10.3390/antibiotics11111462) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: Cl, Vd, Tlag left at base-class defaults</sub> | [Pfaffendorf_2026_reference](drugs/drug_clindamycin/Clindamycin_Pfaffendorf2026_reference.md) | held back | 1-compartment, oral | 5 | Pfaffendorf C et al., Population pharmacokinetics of fosmidom…, Malaria journal (2026) | [10.1186/s12936-026-05872-6](https://doi.org/10.1186/s12936-026-05872-6) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Gonzalez_2016_reference](drugs/drug_clindamycin/Clindamycin_Gonzalez2016_reference.md) | — | 1-compartment (no model) | 0 | Gonzalez D et al., Clindamycin Pharmacokinetics and Safety…, Antimicrobial agents and ch… (2016) | [10.1128/AAC.03086-15](https://doi.org/10.1128/AAC.03086-15) |
@@ -46,6 +54,7 @@ Clindamycin is a lincosamide antibiotic used to treat various bacterial infectio
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Bahnasawy_2024_PAGE_bacterial_count](drugs/drug_clindamycin/pd_Bahnasawy_2024_PAGE_bacterial_count.md) | bacterial count ← clindamycin · direct Emax (saturable) effect | — | Salma M Bahnasawy et al., Applying PKPD modelling to evaluate the…, PAGE (2024) | — |
 | <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Lenhard_2019_CFU](drugs/drug_clindamycin/pd_Lenhard_2019_CFU.md) | CFU/mL reduction (bacterial killing) biomarker turnover ← clindamycin | — | Lenhard JR et al., Bacterial brothers in arms: cooperation…, The Journal of antimicrobia… (2019) | [10.1093/jac/dkz247](https://doi.org/10.1093/jac/dkz247) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span> | [Ramírez-Morales_2022_toxicity_to_the_aquatic_macrophyte_Lemna_minor](drugs/drug_clindamycin/pd_Ram_rez_Morales_2022_toxicity_to_the_aquatic_macrophyte_Lemn.md) | toxicity to the aquatic macrophyte Lemna minor ← clindamycin 2-phosphate · direct sigmoid Emax (Hill) effect | — | Ramírez-Morales D et al., Single and mixture toxicity of selected…, Ecotoxicology (London, Engl… (2022) | [10.1007/s10646-022-02537-3](https://doi.org/10.1007/s10646-022-02537-3) |
 
@@ -61,28 +70,24 @@ Clindamycin is a lincosamide antibiotic used to treat various bacterial infectio
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 07:36 | 2:34 | 2/6/0 | 2/0/0 | 0/0/0 | 158,608/10,189 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
+| 2026-12-07 19:24 | 0:01 | 4/6/0 | 3/0/0 | 0/0/0 | 2,799/33 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 53 matched, 20 returned
-- **screened:** 8  ·  **relevant:** 8
-- **records:** 8  ·  extracted 0  ·  needs review 2  ·  rejected 6  ·  stale 0
+- **screened:** 10  ·  **relevant:** 10
+- **records:** 10  ·  extracted 0  ·  needs review 4  ·  rejected 6  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Gonzalez_2016.pdf` | Gonzalez D et al., Clindamycin Pharmacokinetics and Safety…, Antimicrobial agents and ch… (2016) | popPK | 10 | [10.1128/AAC.03086-15](https://doi.org/10.1128/AAC.03086-15) | [26926644](https://pubmed.ncbi.nlm.nih.gov/26926644) | The study reports population PK parameters for clindamycin in infants, including specific values for PMA and clearance milestones, though full parameter estimates (CL, V values) are not explicitly listed in the abstract text. |
-| `Ritter_2022.pdf` | Ritter L et al., Is clindamycin a potential treatment fo…, APMIS : acta pathologica, m… (2022) | popPK | 10 | [10.1111/apm.13205](https://doi.org/10.1111/apm.13205) | [34978745](https://pubmed.ncbi.nlm.nih.gov/34978745) | The abstract reports a specific PK metric (prostate/plasma ratio of 1.02) and model type, but detailed compartmental parameters like CL, V, and ka are not explicitly listed in the provided text. |
-| `Smith_2017.pdf` | Smith MJ et al., Pharmacokinetics of Clindamycin in Obes…, Antimicrobial agents and ch… (2017) | popPK | 10 | [10.1128/AAC.02014-16](https://doi.org/10.1128/AAC.02014-16) | [28137820](https://pubmed.ncbi.nlm.nih.gov/28137820) | The abstract provides the specific numeric population PK model equations for clearance and volume of distribution for clindamycin. |
-| `Goulenok_2023.pdf` | Goulenok T et al., Pharmacokinetic interaction between rif…, International journal of an… (2023) | popPK | 9 | [10.1016/j.ijantimicag.2023.106885](https://doi.org/10.1016/j.ijantimicag.2023.106885) | [37302771](https://pubmed.ncbi.nlm.nih.gov/37302771) | Population PK model for clindamycin is reported, but specific numeric parameter estimates (CL, V, etc.) are not listed in the provided evidence, only the magnitude of change (factor of 16). |
-| `Magréault_2025.pdf` | Magréault S et al., Dosing and route of administration of c…, Clinical microbiology and i… (2025) | popPK | 9 | [10.1016/j.cmi.2025.01.005](https://doi.org/10.1016/j.cmi.2025.01.005) | [39827992](https://pubmed.ncbi.nlm.nih.gov/39827992) | Study reports a population PK model for clindamycin with quantitative effects (clearance factor, bioavailability percentages), though absolute parameter values (CL, V) are likely in the full text/tables not fully detailed here. |
+| `Goulenok_2022_PAGE.pdf` | Tiphaine Goulenok et al., Rifampin co-administration with clindam…, PAGE (2022) | popPK | 10 |  |  | The study presents a population PK model for clindamycin and provides specific relative effects of rifampin (e.g., CL increased by factor 15, Q by factor 3), but does not provide the absolute numeric values for CL, V, Q, or ka. |
 
-<sub>queue written 2026-10-07 07:33 UTC</sub>
+<sub>queue written 2026-12-07 10:12 UTC</sub>
 
 ## Screened and excluded
 
@@ -105,5 +110,5 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bclindamycin%5D&body=Drug%3A%20clindamycin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_clindamycin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 07:34 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bclindamycin%5D&amp;body=Drug%3A%20clindamycin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_clindamycin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 10:12 UTC</sub>

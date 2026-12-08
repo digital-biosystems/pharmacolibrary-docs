@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01F&quot;,&quot;href&quot;:&quot;atc/L01F.md&quot;},{&quot;label&quot;:&quot;bevacizumab&quot;,&quot;href&quot;:&quot;drugs/drug_bevacizumab/&quot;},{&quot;label&quot;:&quot;Han_2016 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bevacizumab_Turner2014_reference&quot;,&quot;label&quot;:&quot;Turner_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_bevacizumab/Bevacizumab_Turner2014_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bevacizumab_Caulet2016_estimate&quot;,&quot;label&quot;:&quot;Caulet_2016_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_bevacizumab/Bevacizumab_Caulet2016_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bevacizumab_Han2016_reference&quot;,&quot;label&quot;:&quot;Han_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_bevacizumab/Bevacizumab_Han2016_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Bevacizumab_Turner2014_reference&quot;,&quot;label&quot;:&quot;Turner_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_bevacizumab/Bevacizumab_Turner2014_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bevacizumab_Caulet2016_estimate&quot;,&quot;label&quot;:&quot;Caulet_2016_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_bevacizumab/Bevacizumab_Caulet2016_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # bevacizumab — `Bevacizumab_Han2016_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--green">Reproduces paper</span>
 
-> CLb has no unit.
-
-<div class="pk-model-meta" hidden drug="bevacizumab" model-id="Bevacizumab_Han2016_reference" status="needs_review" stale="false" population="adult cancer patients" measured-compound="bevacizumab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="bevacizumab" model-id="Bevacizumab_Han2016_reference" status="curated_candidate" stale="false" population="adult cancer patients" measured-compound="bevacizumab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Han K, Peyret T, Marchand M, Quartino A, Gosselin NH, Girish S et al. Population pharmacokinetics of bevacizumab in cancer patients with external validation. Cancer chemotherapy and pharmacology 78(2):341–351 (2016).
@@ -19,19 +17,19 @@ Han K, Peyret T, Marchand M, Quartino A, Gosselin NH, Girish S et al. Population
 
 **Population:** adult cancer patients · condition cancer (colon/colorectal, non-small cell lung, kidney, pancreatic, breast, prostate, and brain) · age group adult · n = 1792.
 
-**Dosing:** 70, 1400 mg, iv, multiple.
+**Dosing:** 70, 1400 mg, iv, multiple, every 24 h.
 
 ## Model
 
-**Structure:** 2-compartment; no model was built for this record.  
+**Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
-**Availability:** No model was generated from this record.
+**Parameters:** 4 extracted.  
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_bevacizumab/Bevacizumab_Han2016_reference/Bevacizumab_Han2016_reference.svg" alt="Bevacizumab_Han2016_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
-
-<div class="pk-prov-rows" hidden data-keys="cl_bevacizumab v1_bevacizumab q_bevacizumab v2_bevacizumab clb_bevacizumab"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_bevacizumab v1_bevacizumab q_bevacizumab v2_bevacizumab"></div>
 
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
@@ -39,13 +37,12 @@ Han K, Peyret T, Marchand M, Quartino A, Gosselin NH, Girish S et al. Population
 | V1 (mL) | V1 | 2678 | mL | 18.2 (None% RSE) |
 | Q (mL/h) | Q | 18.7 | mL/h |  |
 | V2 (mL) | V2 | 2417 | mL | 41.8 (None% RSE) |
-| Male on CLb | CLb | 1.15 |  |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bevacizumab/Bevacizumab_Han2016_reference/Bevacizumab_Han2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by qwen3.8-27b (partly confirmed, agreement 0.9). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--green">Reproduces paper</span> <span class="pk-badge pk-badge--orange" title="re-read by qwen3.8-27b (partly confirmed, agreement 0.9). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,9 +52,7 @@ Han K, Peyret T, Marchand M, Quartino A, Gosselin NH, Girish S et al. Population
 
 ### Reviewer guidance
 
-**CLb has no unit.**
-
-Without a unit the value cannot be converted, so the model cannot use it. Extracted — bevacizumab: CL 8.6 mL/h, V1 2.68e+03 mL, Q 18.7 mL/h, V2 2.42e+03 mL, CLb 1.15.
+**Reproduces paper: every check that could be run on this record passed.**
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of ifna on cla: this record has none, the second reading 0.843. That field does not shape the model.
 
@@ -71,7 +66,6 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 | V1 (mL) | `Q63` · V1 | 2678 | mL | 0.002678 | m3 | ml | exact (1) | Tab3:row3:col1, Tab3:row3:col3 | 18.2 (None% RSE) |
 | Q (mL/h) | `Q30` · Q | 18.7 | mL/h | 5.194e-09 | m3/s | ml/h | exact (1) | Tab3:row4:col1, Tab3:row4:col3 |  |
 | V2 (mL) | `Q64` · V2 | 2417 | mL | 0.002417 | m3 | ml | exact (1) | Tab3:row5:col1, Tab3:row5:col3 | 41.8 (None% RSE) |
-| Male on CLb | `Q23` · CLb | 1.15 |  |  |  |  | llm_confirmed (0.6) | Tab3:row7:col1, Tab3:row7:col3 |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -82,15 +76,14 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 
 **Interpretation flags:**
 - dropped unlinked row (NIL): 'BWT on CL and Qa' — extend the ontology if this is a real PK parameter (source ['Tab3:row6:col1', 'Tab3:row6:col3'])
+- dropped unlinked row (NIL): 'Male on CLb' — extend the ontology if this is a real PK parameter (source ['Tab3:row7:col1', 'Tab3:row7:col3'])
 - dropped unlinked row (NIL): 'ALBU on CLa' — extend the ontology if this is a real PK parameter (source ['Tab3:row8:col1', 'Tab3:row8:col3'])
 - dropped unlinked row (NIL): 'Missing ALBU on CL' — extend the ontology if this is a real PK parameter (source ['Tab3:row9:col1'])
-- dropped duplicate Q22 ('BALP on CLa', value '0.321') — already have one for this compound
-- dropped duplicate Q22 ('Missing BALP on CL', value None) — already have one for this compound
-- dropped duplicate Q22 ('IFNa on CLa', value '0.843') — already have one for this compound
-- dropped duplicate Q63 ('BWT on V1 and V2a', value '0.469') — already have one for this compound
-- dropped duplicate Q63 ('Male on V1b', value '1.18') — already have one for this compound
-- routed 'Prop. error (%)' → Q316 (prop_error) to residual_error — variability estimate, not a structural parameter
-- routed 'Add. error (μg/mL)' → Q317 (add_error) to residual_error — variability estimate, not a structural parameter
+- dropped unlinked row (NIL): 'BALP on CLa' — extend the ontology if this is a real PK parameter (source ['Tab3:row10:col1', 'Tab3:row10:col3'])
+- dropped unlinked row (NIL): 'Missing BALP on CL' — extend the ontology if this is a real PK parameter (source ['Tab3:row11:col1'])
+- dropped unlinked row (NIL): 'IFNa on CLa' — extend the ontology if this is a real PK parameter (source ['Tab3:row12:col1', 'Tab3:row12:col3'])
+- dropped unlinked row (NIL): 'BWT on V1 and V2a' — extend the ontology if this is a real PK parameter (source ['Tab3:row13:col1', 'Tab3:row13:col3'])
+- dropped unlinked row (NIL): 'Male on V1b' — extend the ontology if this is a real PK parameter (source ['Tab3:row14:col1', 'Tab3:row14:col3'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=bevacizumab
 - molar mass: none found for 'bevacizumab' — its concentrations stay mass-only
 
@@ -140,19 +133,31 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |
+| C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Tab3:row2:col1', 'Tab3:row2:col3'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Tab3:row4:col1', 'Tab3:row4:col3'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Tab3:row3:col1', 'Tab3:row3:col3'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Tab3:row5:col1', 'Tab3:row5:col3'] |
-| C5_unit_missing_Q23 | fail | [length] ** 3 / [time] |  | ['Tab3:row7:col1', 'Tab3:row7:col3'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 1.15 | ['Tab3:row7:col1', 'Tab3:row7:col3'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 8.6 | ['Tab3:row2:col1', 'Tab3:row2:col3'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 0.0086 L/h | ['Tab3:row2:col1', 'Tab3:row2:col3'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 2.68 L | ['Tab3:row3:col1', 'Tab3:row3:col3'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 2.42 L | ['Tab3:row5:col1', 'Tab3:row5:col3'] |
+
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | C_central (measured=bevacizumab) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_beta | reference | pass | 470.4 | 458 | 0.9737 | reported 19.6 days→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -167,20 +172,68 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_bevacizumab/Bevacizumab_Han2016_reference/Bevacizumab_Han2016_reference_modelica.zip" download>Bevacizumab_Han2016_reference_modelica.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_bevacizumab/Bevacizumab_Han2016_reference/Bevacizumab_Han2016_reference_fmi.zip" download>Bevacizumab_Han2016_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_2C.fmu" download>PK_2C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_bevacizumab/Bevacizumab_Han2016_reference/Bevacizumab_Han2016_reference_matlab.zip" download>Bevacizumab_Han2016_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_bevacizumab/Bevacizumab_Han2016_reference/Bevacizumab_Han2016_reference_matlab_simbio.zip" download>Bevacizumab_Han2016_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_bevacizumab/Bevacizumab_Han2016_reference/Bevacizumab_Han2016_reference_sbml.zip" download>Bevacizumab_Han2016_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_bevacizumab/Bevacizumab_Han2016_reference/Bevacizumab_Han2016_reference_cellml.zip" download>Bevacizumab_Han2016_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_bevacizumab/Bevacizumab_Han2016_reference/Bevacizumab_Han2016_reference_nlmixr2.zip" download>Bevacizumab_Han2016_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
-<p>No model archives available.</p>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | dosing | `F` | 1 | 1 |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 7e-05 | kg |
+| input | model | `Cl` | 2.389e-09 | m3/s |
+| input | model | `VdPerKg` | 3.826e-05 | m3/kg |
+| input | model | `VdpPerKg` | 3.453e-05 | m3/kg |
+| input | model | `k12` | 5.194e-09 | m3/s |
+| input | model | `k21` | 5.194e-09 | m3/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `C_central` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Han K, Peyret T, Marchand M, Quartino A, Gosselin NH, Girish S et al. Population pharmacokinetics of bevacizumab in cancer patients with external validation. Cancer chemotherapy and pharmacology 78(2):341–351 (2016). [doi:10.1007/s00280-016-3079-6](https://doi.org/10.1007/s00280-016-3079-6)
+
+**This record:** Pharmacolibrary, model `Bevacizumab_Han2016_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_bevacizumab/Bevacizumab_Han2016_reference>
+
+```bibtex
+@misc{pharmacolibrary_BevacizumabHan2016reference,
+  title  = {{Pharmacolibrary model Bevacizumab_Han2016_reference}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_bevacizumab/Bevacizumab_Han2016_reference},
+  note   = {Parameters from doi:10.1007/s00280-016-3079-6},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: intravenous** — 70 mg infusion over 10 min, single dose. Doses in the paper: 70–1400 mg.
+
+<dbs-fmusim paramsurl="drugs/drug_bevacizumab/Bevacizumab_Han2016_reference/Bevacizumab_Han2016_reference_params.json" metaurl="assets/fmu/PK_2C.vr.json" wasmurl="assets/fmu/PK_2C.js" controlsurl="drugs/drug_bevacizumab/Bevacizumab_Han2016_reference/Bevacizumab_Han2016_reference_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C` · parameters `Bevacizumab_Han2016_reference_params.json` · controls `Bevacizumab_Han2016_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

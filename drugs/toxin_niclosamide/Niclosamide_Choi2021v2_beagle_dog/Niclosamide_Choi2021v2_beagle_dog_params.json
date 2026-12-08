@@ -16,6 +16,38 @@
   210.0,
   7000.0
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Choi_2021_2:other_prose",
+    "value_si": 0.001035
+   },
+   {
+    "source": "Choi_2021_2:other_prose",
+    "value_si": 0.003088
+   },
+   {
+    "source": "Choi_2021_2:other_prose",
+    "value_si": 0.01192
+   },
+   {
+    "source": "Choi_2021_2:other_prose",
+    "value_si": 2.2420000000000002e-05
+   },
+   {
+    "source": "Choi_2021_2:other_prose",
+    "value_si": 0.001566
+   },
+   {
+    "source": "Choi_2021_2:other_prose",
+    "value_si": 0.0025429999999999997
+   },
+   {
+    "source": "Choi_2021_2:other_prose",
+    "value_si": 0.0001092
+   }
+  ]
+ },
  "parameters": {
   "A[1]": 1.0,
   "MM": 0.327117,

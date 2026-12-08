@@ -19,9 +19,9 @@
 
 **Model:** No model was generated from this record.
 
-> The provided record indicates that roxarsone stimulates CYP1A2 activity, but the specific pharmacodynamic mechanism and model family are not resolved. No quantitative parameters, such as IC50, EC50, or rate constants, are available in the record or excerpts to describe this effect.
+> The record indicates roxarsone stimulates CYP1A2 activity, but the paper excerpt is unavailable, so no mechanism or specific potency values (such as EC50 or Emax) are provided to describe the model.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Li_2018`
 - **model family:** `unknown`
@@ -50,5 +50,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Broxarsone%5D%20pd_Li_2018_CYP1A2&body=Drug%3A%20roxarsone%0ARecord%3A%20pd_Li_2018_CYP1A2%0APaper%3A%20Li_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_roxarsone/pd_Li_2018_CYP1A2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Broxarsone%5D%20pd_Li_2018_CYP1A2&amp;body=Drug%3A%20roxarsone%0ARecord%3A%20pd_Li_2018_CYP1A2%0APaper%3A%20Li_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_roxarsone%2Fpd_Li_2018_CYP1A2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Roxarsone](drugs/toxin_roxarsone/)</sub>

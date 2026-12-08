@@ -31,6 +31,8 @@ Gengenbacher M, Zimmerman MD, Sarathy JP, Kaya F, Wang H, Mina M et al. Tissue D
 <figure class="pk-models-diagram"><img src="drugs/toxin_doxycycline/Doxycycline_Gengenbacher2020_oral_gavage/Doxycycline_Gengenbacher2020_oral_gavage.svg" alt="Doxycycline_Gengenbacher2020_oral_gavage diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cavg_doxycycline fab_doxycycline v_doxycycline cl_doxycycline kabs_doxycycline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cave (ng/ml) | Cavg | 85 | ng/ml |
@@ -38,6 +40,8 @@ Gengenbacher M, Zimmerman MD, Sarathy JP, Kaya F, Wang H, Mina M et al. Tissue D
 | volume of distribution at steady state | V | 1 | liter/kg |
 | clearance | CL | 26 | ml/min |
 | and absorption (Ka, | kabs | 10.3 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_doxycycline/Doxycycline_Gengenbacher2020_oral_gavage/Doxycycline_Gengenbacher2020_oral_gavage_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -143,6 +147,7 @@ A reported unit could not be converted (Fab), so that value has no SI equivalent
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_doxycycline/Doxycycline_Gengenbacher2020_oral_gavage/Doxycycline_Gengenbacher2020_oral_gavage_matlab_simbio.zip" download>Doxycycline_Gengenbacher2020_oral_gavage_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_doxycycline/Doxycycline_Gengenbacher2020_oral_gavage/Doxycycline_Gengenbacher2020_oral_gavage_sbml.zip" download>Doxycycline_Gengenbacher2020_oral_gavage_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_doxycycline/Doxycycline_Gengenbacher2020_oral_gavage/Doxycycline_Gengenbacher2020_oral_gavage_cellml.zip" download>Doxycycline_Gengenbacher2020_oral_gavage_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -200,5 +205,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdoxycycline%5D%20Doxycycline_Gengenbacher2020_oral_gavage&body=Drug%3A%20doxycycline%0ARecord%3A%20Doxycycline_Gengenbacher2020_oral_gavage%0APaper%3A%20Gengenbacher_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_doxycycline/Doxycycline_Gengenbacher2020_oral_gavage%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdoxycycline%5D%20Doxycycline_Gengenbacher2020_oral_gavage&amp;body=Drug%3A%20doxycycline%0ARecord%3A%20Doxycycline_Gengenbacher2020_oral_gavage%0APaper%3A%20Gengenbacher_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_doxycycline%2FDoxycycline_Gengenbacher2020_oral_gavage%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 09:05 UTC</sub>

@@ -1,0 +1,45 @@
+{
+ "dose_source": "paper",
+ "model_id": "Ribavirin_Wade2006_reference",
+ "molar_masses": {
+  "C_central": 0.2442047
+ },
+ "note": "Values for the shared PK_3C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  600.0,
+  800.0,
+  1000.0,
+  1200.0
+ ],
+ "parameters": {
+  "Cl": 5.500000000000001e-06,
+  "F": 0.9,
+  "MM": 0.2442047,
+  "Tlag": 0.0,
+  "VdPerKg": 0.006742857142857143,
+  "Vdp2PerKg": 0.012442857142857143,
+  "VdpPerKg": 0.07014285714285715,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0006,
+  "k12": 9.555555555555555e-06,
+  "k13": 2.713888888888889e-05,
+  "k21": 9.555555555555555e-06,
+  "k31": 2.713888888888889e-05,
+  "ka": 0.0004027777777777778,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 5329.568766702043
+ },
+ "reference_peaks": {
+  "C_central": 0.000752440320841276
+ },
+ "stop_time": 345600.0,
+ "template": "PK_3C_enteral",
+ "template_fmu": "PK_3C_enteral.fmu"
+}

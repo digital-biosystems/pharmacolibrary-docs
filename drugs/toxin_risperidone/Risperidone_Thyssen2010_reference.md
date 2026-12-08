@@ -29,12 +29,16 @@ Thyssen A, Vermeulen A, Fuseau E, Fabre MA, Mannaert E. Population pharmacokinet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clr_risperidone cl_risperidone cl_f_risperidone kabs_risperidone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent renal clearance of the active antipsychotic fraction | CLR | 0.96 | L/h |
 | apparent metabolic clearance | CL | 4.26 | L/h |
 | apparent total oral clearance values | CL/F | 4.35 | L/h |
 | KaSC-RIS | kabs | 2.84 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_risperidone/Risperidone_Thyssen2010_reference/Risperidone_Thyssen2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -138,6 +142,7 @@ A model needs both clearance and volume; without the volume it could only be bui
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -149,5 +154,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brisperidone%5D%20Risperidone_Thyssen2010_reference&body=Drug%3A%20risperidone%0ARecord%3A%20Risperidone_Thyssen2010_reference%0APaper%3A%20Thyssen_2010%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_risperidone/Risperidone_Thyssen2010_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brisperidone%5D%20Risperidone_Thyssen2010_reference&amp;body=Drug%3A%20risperidone%0ARecord%3A%20Risperidone_Thyssen2010_reference%0APaper%3A%20Thyssen_2010%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_risperidone%2FRisperidone_Thyssen2010_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 01:52 UTC</sub>

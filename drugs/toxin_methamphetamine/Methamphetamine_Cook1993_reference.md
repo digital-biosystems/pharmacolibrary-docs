@@ -28,12 +28,16 @@ Cook CE, Jeffcoat AR, Hill JM, Pugh DE, Patetta PK, Sadler BM et al. Pharmacokin
 <figure class="pk-models-diagram"><img src="drugs/toxin_methamphetamine/Methamphetamine_Cook1993_reference/Methamphetamine_Cook1993_reference.svg" alt="Methamphetamine_Cook1993_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_methamphetamine v_methamphetamine v_methamphetamine_2 cl_methamphetamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The geometric mean plasma half-life was | t1/2z | 11.1 | hr |
 | The volume of distribution in the elimination phase was | V | 3.24 | liter/kg |
 | for the intravenous dose. | V | 3.73 | liter/kg |
 | Metabolic clearance represented | CL | 58 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_methamphetamine/Methamphetamine_Cook1993_reference/Methamphetamine_Cook1993_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -148,6 +152,7 @@ Only the abstract was available, so reported summary statistics stand in for a f
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_methamphetamine/Methamphetamine_Cook1993_reference/Methamphetamine_Cook1993_reference_matlab_simbio.zip" download>Methamphetamine_Cook1993_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_methamphetamine/Methamphetamine_Cook1993_reference/Methamphetamine_Cook1993_reference_sbml.zip" download>Methamphetamine_Cook1993_reference_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_methamphetamine/Methamphetamine_Cook1993_reference/Methamphetamine_Cook1993_reference_cellml.zip" download>Methamphetamine_Cook1993_reference_cellml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -202,5 +207,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmethamphetamine%5D%20Methamphetamine_Cook1993_reference&body=Drug%3A%20methamphetamine%0ARecord%3A%20Methamphetamine_Cook1993_reference%0APaper%3A%20Cook_1993%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_methamphetamine/Methamphetamine_Cook1993_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmethamphetamine%5D%20Methamphetamine_Cook1993_reference&amp;body=Drug%3A%20methamphetamine%0ARecord%3A%20Methamphetamine_Cook1993_reference%0APaper%3A%20Cook_1993%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_methamphetamine%2FMethamphetamine_Cook1993_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 03:14 UTC</sub>

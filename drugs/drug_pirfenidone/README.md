@@ -49,7 +49,7 @@ Pirfenidone is an immunosuppressant medication used to treat idiopathic pulmonar
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 00:11 | 2:09 | 1/2/0 | 0/0/0 | 0/0/0 | 126,708/8,911 | einfracz / qwen3.8-27b | 7 | 3/4 | 6/1 | 0 |
+| 2026-12-07 09:20 | 0:00 | 1/2/0 | 0/0/0 | 0/0/0 | 1,715/88 | einfracz / qwen3.8-27b | 7 | 3/4 | 6/1 | 0 |
 
 ## Coverage
 
@@ -60,15 +60,13 @@ Pirfenidone is an immunosuppressant medication used to treat idiopathic pulmonar
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Braim_2008.pdf` | Braim AE et al., Pharmacokinetics and clinical effects o…, American journal of veterin… (2008) | popPK | 10 | [10.2460/ajvr.69.7.952](https://doi.org/10.2460/ajvr.69.7.952) | [18593250](https://pubmed.ncbi.nlm.nih.gov/18593250) | The paper reports quantitative pharmacokinetic parameters (clearance, volume, half-life) for pirfenidone in horses directly in the abstract. |
-| `Park_2026.pdf` | Park S et al., Evidence-Based Exploration of Exposure-…, Clinical therapeutics (2026) | popPK | 10 | [10.1016/j.clinthera.2026.05.013](https://doi.org/10.1016/j.clinthera.2026.05.013) | [42303552](https://pubmed.ncbi.nlm.nih.gov/42303552) | The study describes a population PK model for pirfenidone but the specific numeric parameter values (CL, V, etc.) are not explicitly listed in the provided abstract text. |
-| `Mirkovic_2002.pdf` | Mirkovic S et al., Attenuation of cardiac fibrosis by pirf…, British journal of pharmaco… (2002) | popPK | 8 | [10.1038/sj.bjp.0704539](https://doi.org/10.1038/sj.bjp.0704539) | [11861324](https://pubmed.ncbi.nlm.nih.gov/11861324) | The study reports specific pharmacokinetic parameters (half-life and bioavailability) for pirfenidone in rats, though it is a preclinical study focused on fibrosis with PK data as secondary. |
+| `Park_2023_PAGE_2.pdf` | Seongwon Park et al., Evidence-based evaluation for race diff…, PAGE (2023) | popPK | 8 |  |  | The paper develops a population PK model for pirfenidone and reports relative exposure differences (Cmax/AUC ratios) but lacks the specific absolute numeric parameter values (CL, V, Q, ka) which are likely detailed in the full text or supplementary materials not provided. |
 
-<sub>queue written 2026-10-07 00:10 UTC</sub>
+<sub>queue written 2026-12-07 09:20 UTC</sub>
 
 ## Screened and excluded
 
@@ -78,6 +76,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Khanna_2025 | irrelevant | 0 | 0 | The paper is a clinical efficacy trial (Scleroderma Lung Study III) assessing lung function outcomes (FVC-%) and does not report any pharmacokinetic parameters (CL, V, t1/2, etc.) for pirfenidone. |
 | popPK | Kim_2024 | irrelevant | 0 | 0 | The study reports clinical efficacy outcomes (FVC decline) rather than pharmacokinetic disposition parameters. |
 | popPK | Lalla_2025 | irrelevant | 0 | 0 | This is a clinical efficacy and tolerability cohort study comparing nintedanib and pirfenidone in IPF patients, containing no pharmacokinetic parameters or models. |
+| popPK | Park_2023_PAGE_2 | relevant | 8 | 3 | The paper develops a population PK model for pirfenidone and reports relative exposure differences (Cmax/AUC ratios) but lacks the specific absolute numeric parameter values (CL, V, Q, ka) which are likely detailed in the full text or supplementary materials not provided. |
 | popPK | Park_2026 | relevant | 10 | 3 | The study describes a population PK model for pirfenidone but the specific numeric parameter values (CL, V, etc.) are not explicitly listed in the provided abstract text. |
 | popPK | Ramos-Mondragón_2012 | irrelevant | 0 | 0 | The study investigates electrophysiological effects on cardiac ion channels (mechanistic) and does not report pharmacokinetic parameters. |
 | popPK | Wang_2023 | relevant | 9 | 0 | The paper describes a population pharmacokinetic model for pirfenidone with specific structural details (1-compartment, lag time, food effect) and OFV values, but does not provide the final numeric parameter estimates (CL, V, ka, etc.) in the provided evidence, which likely reside in the main text tables or figures not included here. |

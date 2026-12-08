@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> The record identifies ifosfamide, administered as a dose (mg kg-1), as acting to inhibit specific growth delay (SGD) through an unspecified mechanism. No quantitative potency or rate parameters are provided in the record, and no paper excerpts are available to clarify the pharmacodynamic model.
+> The record indicates that ifosfamide dose (mg kg-1) is associated with the inhibition of specific growth delay (SGD), but the model family, effect form, and mechanism are listed as unknown. No full text is available to specify the exact pharmacodynamic mechanism or provide any numerical potency or rate parameters.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Budach_1994`
 - **model family:** `unknown`
@@ -50,6 +50,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -61,5 +62,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bifosfamide%5D%20pd_Budach_1994_SGD&body=Drug%3A%20ifosfamide%0ARecord%3A%20pd_Budach_1994_SGD%0APaper%3A%20Budach_1994%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ifosfamide/pd_Budach_1994_SGD%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bifosfamide%5D%20pd_Budach_1994_SGD&amp;body=Drug%3A%20ifosfamide%0ARecord%3A%20pd_Budach_1994_SGD%0APaper%3A%20Budach_1994%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ifosfamide%2Fpd_Budach_1994_SGD%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Ifosfamide](drugs/toxin_ifosfamide/)</sub>

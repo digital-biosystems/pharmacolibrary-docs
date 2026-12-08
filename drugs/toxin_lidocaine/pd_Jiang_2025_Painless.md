@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The study characterizes the time required for topical application of EMLA cream or tetracaine hydrochloride gel to achieve painless non-coring needle insertion, rather than analyzing lidocaine concentrations or a pharmacodynamic inhibition mechanism. The median effective times (ET50) were 55.882 minutes for EMLA and 39.092 minutes for tetracaine, with 95% effective times (ET95) of 63.587 and 43.388 minutes, respectively.
+> The paper analyzes the duration of topical application of EMLA cream or tetracaine hydrochloride gel required to achieve a binary response of painless non-coring needle insertion (NRS=0) using probit regression. It reports an ET50 of 55.882 minutes and ET95 of 63.587 minutes for EMLA, and an ET50 of 39.092 minutes and ET95 of 43.388 minutes for tetracaine, without describing a specific pharmacodynamic mechanism or kinetic rate constants.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Jiang_2025`
 - **model family:** `unknown`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blidocaine%5D%20pd_Jiang_2025_Painless&body=Drug%3A%20lidocaine%0ARecord%3A%20pd_Jiang_2025_Painless%0APaper%3A%20Jiang_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_lidocaine/pd_Jiang_2025_Painless%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blidocaine%5D%20pd_Jiang_2025_Painless&amp;body=Drug%3A%20lidocaine%0ARecord%3A%20pd_Jiang_2025_Painless%0APaper%3A%20Jiang_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_lidocaine%2Fpd_Jiang_2025_Painless%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Lidocaine](drugs/toxin_lidocaine/)</sub>

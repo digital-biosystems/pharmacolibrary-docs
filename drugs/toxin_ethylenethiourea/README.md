@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Ethylenethiourea&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ethylenethiourea_Martin2026_reference&quot;,&quot;label&quot;:&quot;Martin_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ethylenethiourea/Ethylenethiourea_Martin2026_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ethylenethiourea_Ekman2013_reference&quot;,&quot;label&quot;:&quot;Ekman_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ethylenethiourea/Ethylenethiourea_Ekman2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ethylenethiourea_Ekman2013_reference&quot;,&quot;label&quot;:&quot;Ekman_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ethylenethiourea/Ethylenethiourea_Ekman2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ethylenethiourea_Martin2026_reference&quot;,&quot;label&quot;:&quot;Martin_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ethylenethiourea/Ethylenethiourea_Martin2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Ethylenethiourea
 
@@ -28,7 +28,7 @@ Ethylenethiourea is an organosulfur compound. It is an example of an N-substitut
 
 ## Start here
 
-> **Martin_2026_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> Garlic farmers in northern Thailand. [Run it in the simulator](drugs/toxin_ethylenethiourea/Ethylenethiourea_Martin2026_reference.md?tab=Simulation) · [record](drugs/toxin_ethylenethiourea/Ethylenethiourea_Martin2026_reference.md)
+> **Ekman_2013_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> two individuals, n = 2. [Run it in the simulator](drugs/toxin_ethylenethiourea/Ethylenethiourea_Ekman2013_reference.md?tab=Simulation) · [record](drugs/toxin_ethylenethiourea/Ethylenethiourea_Ekman2013_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -36,14 +36,14 @@ Ethylenethiourea is an organosulfur compound. It is an example of an N-substitut
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Martin_2026_reference](drugs/toxin_ethylenethiourea/Ethylenethiourea_Martin2026_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Martin N et al., Estimating the half-life of Ethylenethi…, International journal of hy… (2026) | [10.1016/j.ijheh.2025.114696](https://doi.org/10.1016/j.ijheh.2025.114696) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: a value printed only as a range — the record carries its midpoint</sub> | [Ekman_2013_reference](drugs/toxin_ethylenethiourea/Ethylenethiourea_Ekman2013_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Ekman E et al., High-throughput method for the analysis…, Journal of chromatography.… (2013) | [10.1016/j.jchromb.2013.06.035](https://doi.org/10.1016/j.jchromb.2013.06.035) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Martin_2026_reference](drugs/toxin_ethylenethiourea/Ethylenethiourea_Martin2026_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Martin N et al., Estimating the half-life of Ethylenethi…, International journal of hy… (2026) | [10.1016/j.ijheh.2025.114696](https://doi.org/10.1016/j.ijheh.2025.114696) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from keyword rules on the title and abstract — no LLM answer yet).">human + animal</span> | [Pastorelli_1995_ETU_Hb_adducts](drugs/toxin_ethylenethiourea/pd_Pastorelli_1995_ETU_Hb_adducts.md) | ETU-Hb adducts ← ethylenethiourea · direct linear effect | — | Pastorelli R et al., Gas chromatography-mass spectrometry de…, Archives of toxicology (1995) | [10.1007/s002040050175](https://doi.org/10.1007/s002040050175) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 0.30).">human + animal</span> | [Pastorelli_1995_ETU_Hb_adducts](drugs/toxin_ethylenethiourea/pd_Pastorelli_1995_ETU_Hb_adducts.md) | ETU-Hb adducts ← ethylenethiourea · direct linear effect | — | Pastorelli R et al., Gas chromatography-mass spectrometry de…, Archives of toxicology (1995) | [10.1007/s002040050175](https://doi.org/10.1007/s002040050175) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,7 +63,7 @@ Ethylenethiourea is an organosulfur compound. It is an example of an N-substitut
 
 - **PubMed hits:** 31 matched, 31 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

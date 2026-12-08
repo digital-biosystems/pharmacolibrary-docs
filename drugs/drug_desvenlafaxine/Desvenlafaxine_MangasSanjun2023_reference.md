@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N06A&quot;,&quot;href&quot;:&quot;atc/N06A.md&quot;},{&quot;label&quot;:&quot;desvenlafaxine&quot;,&quot;href&quot;:&quot;drugs/drug_desvenlafaxine/&quot;},{&quot;label&quot;:&quot;Mangas-Sanju\u00e1n_2023 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Desvenlafaxine_MangasSanjun2023_reference&quot;,&quot;label&quot;:&quot;Mangas-Sanju\u00e1n_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_desvenlafaxine/Desvenlafaxine_MangasSanjun2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Desvenlafaxine_MangasSanjun2023_reference&quot;,&quot;label&quot;:&quot;Mangas-Sanju\u00e1n_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_desvenlafaxine/Desvenlafaxine_MangasSanjun2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Desvenlafaxine_Wang2022_reference&quot;,&quot;label&quot;:&quot;Wang_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_desvenlafaxine/Desvenlafaxine_Wang2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> F use library defaults, not estimates from this paper; t6_deviations (+1 more).
+> F use library defaults, not estimates from this paper; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="desvenlafaxine" model-id="Desvenlafaxine_MangasSanjun2023_reference" status="needs_review" stale="false" population="healthy adults" measured-compound="desvenlafaxine" parameterization="mechanistic" topology="1C"></div>
 
@@ -19,7 +19,7 @@ Mangas-Sanjuán V, Simón M, González-Rojano E, Ochoa D, Abad-Santos F, Román 
 
 **Population:** healthy adults · condition healthy · age group adult · n = 32.
 
-**Dosing:** 100 mg, oral, multiple, every 24 h.
+**Dosing:** 100 mg, oral, single.
 
 ## Model
 
@@ -33,15 +33,15 @@ Mangas-Sanjuán V, Simón M, González-Rojano E, Ochoa D, Abad-Santos F, Román 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_desvenlafaxine ktr_desvenlafaxine cl_desvenlafaxine v_desvenlafaxine auc_ext_desvenlafaxine"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_desvenlafaxine ktr_desvenlafaxine cl_desvenlafaxine v_desvenlafaxine fu_desvenlafaxine"></div>
 
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | ka (h–1) | kabs | 21 | h–1 | 15 (None% RSE) |
-| ktr (h–1) | ktr | 31 | h–1 | 39 (None% RSE) |
-| CL (L/h) | CL | 12 | L/h | 17 (None% RSE) |
-| V1 (L) | V | 19 | L | 43 (None% RSE) |
-| Plasma (%) | AUC%ext | 8 |  |  |
+| ktr (h–1) | ktr | 18.50 | h–1 | 39 (None% RSE) |
+| CL (L/h) | CL | 18.65 | L/h | 17 (None% RSE) |
+| V1 (L) | V | 83.31 | L | 43 (None% RSE) |
+| Plasma (%) | fu | 18 | % |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_desvenlafaxine/Desvenlafaxine_MangasSanjun2023_reference/Desvenlafaxine_MangasSanjun2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -57,9 +57,9 @@ Mangas-Sanjuán V, Simón M, González-Rojano E, Ochoa D, Abad-Santos F, Román 
 
 ### Reviewer guidance
 
-**F use library defaults, not estimates from this paper; t6_deviations (+1 more).**
+**F use library defaults, not estimates from this paper; t6_deviations.**
 
-These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — desvenlafaxine: kabs 21 h–1, ktr 31 h–1, CL 12 L/h, V 19 L, AUC%ext 8.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — desvenlafaxine: kabs 21 h–1, ktr 18.5 h–1, CL 18.6 L/h, V 83.3 L, fu 18 %.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[plasma].parameter_id`: this record has Q84, the second reading Q46. That field shapes the model, so the record is marked disputed.
 
@@ -70,10 +70,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source | IIV |
 |---|---|---|---|---|---|---|---|---|---|
 | ka (h–1) | `Q49` · kabs | 21 | h–1 | 0.005833 | 1/s | 1/h | exact (1) | pharmaceutics-15-00409-t003:row2:col2, pharmaceutics-15-00409-t003:row2:col5 | 15 (None% RSE) |
-| ktr (h–1) | `Q306` · ktr | 31 | h–1 | 0.008611 | 1/s | 1/h | exact (1) | pharmaceutics-15-00409-t003:row3:col1, pharmaceutics-15-00409-t003:row3:col2, pharmaceutics-15-00409-t003:row3:col4, pharmaceutics-15-00409-t003:row3:col5, pharmaceutics-15-00409-t003:row3:col6 | 39 (None% RSE) |
-| CL (L/h) | `Q22` · CL | 12 | L/h | 3.333e-06 | m3/s | l/h | exact (1) | pharmaceutics-15-00409-t003:row4:col1, pharmaceutics-15-00409-t003:row4:col2, pharmaceutics-15-00409-t003:row4:col4, pharmaceutics-15-00409-t003:row4:col5, pharmaceutics-15-00409-t003:row4:col6 | 17 (None% RSE) |
-| V1 (L) | `Q61` · V | 19 | L | 0.019 | m3 | l | exact (1) | pharmaceutics-15-00409-t003:row5:col1, pharmaceutics-15-00409-t003:row5:col2, pharmaceutics-15-00409-t003:row5:col4, pharmaceutics-15-00409-t003:row5:col5, pharmaceutics-15-00409-t003:row5:col6 | 43 (None% RSE) |
-| Plasma (%) | `Q84` · AUC%ext | 8 |  |  |  |  | llm (0.6) | pharmaceutics-15-00409-t003:row16:col1, pharmaceutics-15-00409-t003:row16:col2, pharmaceutics-15-00409-t003:row16:col3, pharmaceutics-15-00409-t003:row16:col4, pharmaceutics-15-00409-t003:row16:col5, pharmaceutics-15-00409-t003:row16:col6 |  |
+| ktr (h–1) | `Q306` · ktr | 18.50 | h–1 | 0.005139 | 1/s | 1/h | exact (1) | pharmaceutics-15-00409-t003:row3:col1, pharmaceutics-15-00409-t003:row3:col2, pharmaceutics-15-00409-t003:row3:col4, pharmaceutics-15-00409-t003:row3:col5, pharmaceutics-15-00409-t003:row3:col6 | 39 (None% RSE) |
+| CL (L/h) | `Q22` · CL | 18.65 | L/h | 5.181e-06 | m3/s | l/h | exact (1) | pharmaceutics-15-00409-t003:row4:col1, pharmaceutics-15-00409-t003:row4:col2, pharmaceutics-15-00409-t003:row4:col4, pharmaceutics-15-00409-t003:row4:col5, pharmaceutics-15-00409-t003:row4:col6 | 17 (None% RSE) |
+| V1 (L) | `Q61` · V | 83.31 | L | 0.08331 | m3 | l | exact (1) | pharmaceutics-15-00409-t003:row5:col1, pharmaceutics-15-00409-t003:row5:col2, pharmaceutics-15-00409-t003:row5:col4, pharmaceutics-15-00409-t003:row5:col5, pharmaceutics-15-00409-t003:row5:col6 | 43 (None% RSE) |
+| Plasma (%) | `Q46` · fu | 18 | % | 0.18 |  | % | llm (0.6) | pharmaceutics-15-00409-t003:row16:col1, pharmaceutics-15-00409-t003:row16:col2, pharmaceutics-15-00409-t003:row16:col3, pharmaceutics-15-00409-t003:row16:col4, pharmaceutics-15-00409-t003:row16:col5, pharmaceutics-15-00409-t003:row16:col6 |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -93,6 +93,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - table section iov: 'ka (%)' routed out of structural estimates ('Inter-occasion variability')
 - table section iov: 'ktr (%)' routed out of structural estimates ('Inter-occasion variability')
 - table section iov: 'CL (%)' routed out of structural estimates ('Inter-occasion variability')
+- column 'population pk model estimates' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- column 'bootstrap results' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - apparent-by-design (ADVISORY, codes unchanged): extravascular dosing with no identifiable F, so these reported disposition parameters are likely apparent unless the model puts first-pass in its structure — Q22 (CL (L/h)); Q63 (V1 (L))
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=desvenlafaxine
 - 1C volume normalization: Q63→Q61 (single-compartment model has no central/peripheral split; 'V1 (L)' is the general volume)
@@ -140,26 +142,26 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C5_dimension_Q306 | pass | 1 / [time] |  | ['pharmaceutics-15-00409-t003:row3:col1', 'pharmaceutics-15-00409-t003:row3:col2', 'pharmaceutics-15-00409-t003:row3:col4', 'pharmaceutics-15-00409-t003:row3:col5', 'pharmaceutics-15-00409-t003:row3:col6'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['pharmaceutics-15-00409-t003:row2:col2', 'pharmaceutics-15-00409-t003:row2:col5'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['pharmaceutics-15-00409-t003:row5:col1', 'pharmaceutics-15-00409-t003:row5:col2', 'pharmaceutics-15-00409-t003:row5:col4', 'pharmaceutics-15-00409-t003:row5:col5', 'pharmaceutics-15-00409-t003:row5:col6'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 12 | ['pharmaceutics-15-00409-t003:row4:col1', 'pharmaceutics-15-00409-t003:row4:col2', 'pharmaceutics-15-00409-t003:row4:col4', 'pharmaceutics-15-00409-t003:row4:col5', 'pharmaceutics-15-00409-t003:row4:col6'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 18.65 | ['pharmaceutics-15-00409-t003:row4:col1', 'pharmaceutics-15-00409-t003:row4:col2', 'pharmaceutics-15-00409-t003:row4:col4', 'pharmaceutics-15-00409-t003:row4:col5', 'pharmaceutics-15-00409-t003:row4:col6'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 12 L/h | ['pharmaceutics-15-00409-t003:row4:col1', 'pharmaceutics-15-00409-t003:row4:col2', 'pharmaceutics-15-00409-t003:row4:col4', 'pharmaceutics-15-00409-t003:row4:col5', 'pharmaceutics-15-00409-t003:row4:col6'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 19 L | ['pharmaceutics-15-00409-t003:row5:col1', 'pharmaceutics-15-00409-t003:row5:col2', 'pharmaceutics-15-00409-t003:row5:col4', 'pharmaceutics-15-00409-t003:row5:col5', 'pharmaceutics-15-00409-t003:row5:col6'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 18.6 L/h | ['pharmaceutics-15-00409-t003:row4:col1', 'pharmaceutics-15-00409-t003:row4:col2', 'pharmaceutics-15-00409-t003:row4:col4', 'pharmaceutics-15-00409-t003:row4:col5', 'pharmaceutics-15-00409-t003:row4:col6'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 83.3 L | ['pharmaceutics-15-00409-t003:row5:col1', 'pharmaceutics-15-00409-t003:row5:col2', 'pharmaceutics-15-00409-t003:row5:col4', 'pharmaceutics-15-00409-t003:row5:col5', 'pharmaceutics-15-00409-t003:row5:col6'] |
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|---|
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
-| T3_output_variable |  | pass | C_central (measured=desvenlafaxine) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.9 (9 of 10 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.9 | cross-check contradicted by a second reader: verdict disputed; agreement 0.9 (9 of 10 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_cmax | reference | skipped |  | 0.00419 |  | the transcribed record carries no number for this value |
-| T1_cmax | reference | skipped |  | 0.00419 |  | the transcribed record carries no number for this value |
-| T1_cmax | reference | skipped | 19.21 | 0.00419 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
-| T1_cmax | reference | skipped |  | 0.00419 |  | the transcribed record carries no number for this value |
+| check | scenario | status | expected | obtained | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | C_central (measured=desvenlafaxine) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
+| T1_cmax | reference | skipped |  | 0.001024 | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.001024 | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped | 19.21 | 0.001024 | unresolved concentration unit (exp '%', sim 'kg/m3') |
+| T1_cmax | reference | skipped |  | 0.001024 | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -175,16 +177,17 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_desvenlafaxine/Desvenlafaxine_MangasSanjun2023_reference/Desvenlafaxine_MangasSanjun2023_reference_modelica.zip" download>Desvenlafaxine_MangasSanjun2023_reference_modelica.zip</a> <span class="pk-size">(4.5 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_desvenlafaxine/Desvenlafaxine_MangasSanjun2023_reference/Desvenlafaxine_MangasSanjun2023_reference_modelica.zip" download>Desvenlafaxine_MangasSanjun2023_reference_modelica.zip</a> <span class="pk-size">(4.6 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_desvenlafaxine/Desvenlafaxine_MangasSanjun2023_reference/Desvenlafaxine_MangasSanjun2023_reference_fmi.zip" download>Desvenlafaxine_MangasSanjun2023_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_desvenlafaxine/Desvenlafaxine_MangasSanjun2023_reference/Desvenlafaxine_MangasSanjun2023_reference_matlab.zip" download>Desvenlafaxine_MangasSanjun2023_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_desvenlafaxine/Desvenlafaxine_MangasSanjun2023_reference/Desvenlafaxine_MangasSanjun2023_reference_matlab_simbio.zip" download>Desvenlafaxine_MangasSanjun2023_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_desvenlafaxine/Desvenlafaxine_MangasSanjun2023_reference/Desvenlafaxine_MangasSanjun2023_reference_matlab_simbio.zip" download>Desvenlafaxine_MangasSanjun2023_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_desvenlafaxine/Desvenlafaxine_MangasSanjun2023_reference/Desvenlafaxine_MangasSanjun2023_reference_sbml.zip" download>Desvenlafaxine_MangasSanjun2023_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_desvenlafaxine/Desvenlafaxine_MangasSanjun2023_reference/Desvenlafaxine_MangasSanjun2023_reference_cellml.zip" download>Desvenlafaxine_MangasSanjun2023_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_desvenlafaxine/Desvenlafaxine_MangasSanjun2023_reference/Desvenlafaxine_MangasSanjun2023_reference_nlmixr2.zip" download>Desvenlafaxine_MangasSanjun2023_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -199,8 +202,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 0.0001 | kg |
-| input | model | `Cl` | 3.333e-06 | m3/s |
-| input | model | `VdPerKg` | 0.0002714 | m3/kg |
+| input | model | `Cl` | 5.181e-06 | m3/s |
+| input | model | `VdPerKg` | 0.00119 | m3/kg |
 | input | model | `ka` | 0.005833 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |

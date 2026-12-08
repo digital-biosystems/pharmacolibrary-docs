@@ -17,9 +17,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> Pyridoxine concentrations drive FEV1 via a linear, additive stimulatory mechanism with a slope of 25.98 mL/mg.
+> The paper does not specify the mechanism by which pyridoxine concentrations (mg) affect FEV1 (mL), but the cited record describes a linear stimulation with an additive effect form. The key parameter value reported is a slope of 25.98 mL/mg.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Huang_2023`
 - **model family:** `linear`
@@ -87,6 +87,7 @@ Advisory:
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_pyridoxine/Pyridoxine_Huang2023_PD_fev1/Pyridoxine_Huang2023_PD_fev1_sbml.zip" download>Pyridoxine_Huang2023_PD_fev1_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_pyridoxine/Pyridoxine_Huang2023_PD_fev1/Pyridoxine_Huang2023_PD_fev1_cellml.zip" download>Pyridoxine_Huang2023_PD_fev1_cellml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -112,5 +113,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpyridoxine%5D%20pd_Huang_2023_FEV1&body=Drug%3A%20pyridoxine%0ARecord%3A%20pd_Huang_2023_FEV1%0APaper%3A%20Huang_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_pyridoxine/pd_Huang_2023_FEV1%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpyridoxine%5D%20pd_Huang_2023_FEV1&amp;body=Drug%3A%20pyridoxine%0ARecord%3A%20pd_Huang_2023_FEV1%0APaper%3A%20Huang_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_pyridoxine%2Fpd_Huang_2023_FEV1%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Pyridoxine](drugs/toxin_pyridoxine/)</sub>

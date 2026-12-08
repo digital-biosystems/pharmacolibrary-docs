@@ -14,9 +14,25 @@
 
 <p><small>Source: <a href="https://go.drugbank.com/drugs/DB13077">DrugBank DB13077</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| delpazolid | parent | 308.313 | C14H17FN4O3 | DrugBank | [44205191](https://pubchem.ncbi.nlm.nih.gov/compound/44205191) | VanderFeltz_2024_PAGE |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [VanderFeltz_2024_PAGE_reference](drugs/drug_delpazolid/Delpazolid_VanderFeltz2024_reference.md) | — | 1-compartment (no model) | 3 | Isabella van der Feltz et al., Delpazolid population pharmacokinetics…, PAGE (2024) | — |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [VanderFeltz_2024_PAGE_TTP](drugs/drug_delpazolid/pd_VanderFeltz_2024_PAGE_TTP.md) | time to positivity ← delpazolid · direct linear effect | — | Isabella van der Feltz et al., Delpazolid population pharmacokinetics…, PAGE (2024) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -30,18 +46,28 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| not captured | not captured | 0/0/0 | 0/0/0 | 0/0/0 | not captured | not captured | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 05:59 | 0:41 | 1/0/0 | 1/0/0 | 0/0/0 | 28,246/7,264 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 5 matched, 5 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 1  ·  **relevant:** 1
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `VanderFeltz_2024_PAGE.pdf` | Isabella van der Feltz et al., Delpazolid population pharmacokinetics…, PAGE (2024) | popPK | 10 |  |  | The text reports quantitative population PK parameters including clearance (38.1 L/h) and AUC values for delpazolid in human patients. |
+
+<sub>queue written 2026-12-07 05:59 UTC</sub>
 
 
 </details>
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdelpazolid%5D&amp;body=Drug%3A%20delpazolid%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_delpazolid%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 05:59 UTC</sub>

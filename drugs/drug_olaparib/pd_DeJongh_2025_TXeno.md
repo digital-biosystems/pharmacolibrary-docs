@@ -53,14 +53,15 @@ DeJongh J et al., Defining preclinical efficacy with the…, Journal of pharmaco
 | parameter | value (paper units) | SI |
 |---|---|---|
 | E0 | 0 | — |
-| slope | 0.0154 uM−1 | 1.54e+04 1 / meter |
+| slope | 0.0154 uM−1 | 15.4 (1)/(mol/m3) |
 
-Closed-form check points (response, SI): `at_0` = 0, `per_exposure_unit` = 1.54e+04
+Closed-form check points (response, SI): `at_0` = 0, `per_exposure_unit` = 15.4
 
 Deviations:
 
 - `defaulted_parameters` — E0
 - `pd_binding_family_inferred` — the record's model family is effect_compartment; read from the parameters: a slope and no Emax — linear
+- `pd_binding_slope_unit_assumed` — slope unit 'uM−1' read as response per uM
 
 ## Review
 
@@ -111,12 +112,13 @@ Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_olaparib/Olaparib_DeJongh2025_PD_txeno/Olaparib_DeJongh2025_PD_txeno_modelica.zip" download>Olaparib_DeJongh2025_PD_txeno_modelica.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_olaparib/Olaparib_DeJongh2025_PD_txeno/Olaparib_DeJongh2025_PD_txeno_modelica.zip" download>Olaparib_DeJongh2025_PD_txeno_modelica.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_olaparib/Olaparib_DeJongh2025_PD_txeno/Olaparib_DeJongh2025_PD_txeno_fmi.zip" download>Olaparib_DeJongh2025_PD_txeno_fmi.zip</a> <span class="pk-size">(4.5 kB)</span><br><a href="models/fmu/PD_LinearSweep.fmu" download>PD_LinearSweep.fmu</a> <span class="pk-size">(1.2 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_olaparib/Olaparib_DeJongh2025_PD_txeno/Olaparib_DeJongh2025_PD_txeno_matlab.zip" download>Olaparib_DeJongh2025_PD_txeno_matlab.zip</a> <span class="pk-size">(3.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_olaparib/Olaparib_DeJongh2025_PD_txeno/Olaparib_DeJongh2025_PD_txeno_matlab.zip" download>Olaparib_DeJongh2025_PD_txeno_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_olaparib/Olaparib_DeJongh2025_PD_txeno/Olaparib_DeJongh2025_PD_txeno_sbml.zip" download>Olaparib_DeJongh2025_PD_txeno_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_olaparib/Olaparib_DeJongh2025_PD_txeno/Olaparib_DeJongh2025_PD_txeno_cellml.zip" download>Olaparib_DeJongh2025_PD_txeno_cellml.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_olaparib/Olaparib_DeJongh2025_PD_txeno/Olaparib_DeJongh2025_PD_txeno_cellml.zip" download>Olaparib_DeJongh2025_PD_txeno_cellml.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PD_LinearSweep.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -130,8 +132,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | direction | role | name | value | unit (SI) |
 |---|---|---|---|---|
 | input | model | `E0` | 0 |  |
-| input | model | `exposure_per_s` | 1 |  |
-| input | model | `slope` | 1.54e+04 |  |
+| input | model | `exposure_per_s` | 0.001 |  |
+| input | model | `slope` | 15.4 |  |
 | output | concentration | `response` |  | kg/m3 |
 
 ## Tested with

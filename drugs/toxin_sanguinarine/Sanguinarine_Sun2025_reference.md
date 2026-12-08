@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Sanguinarine&quot;,&quot;href&quot;:&quot;drugs/toxin_sanguinarine/&quot;},{&quot;label&quot;:&quot;Sun_2025 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Sanguinarine_Ling2016_reference&quot;,&quot;label&quot;:&quot;Ling_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sanguinarine/Sanguinarine_Ling2016_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sanguinarine_Sun2025_reference&quot;,&quot;label&quot;:&quot;Sun_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sanguinarine/Sanguinarine_Sun2025_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Sanguinarine_Wu2020_reference&quot;,&quot;label&quot;:&quot;Wu_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sanguinarine/Sanguinarine_Wu2020_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sanguinarine_Yin2026_male_wistar_rats&quot;,&quot;label&quot;:&quot;Yin_2026_male_wistar_rats&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sanguinarine/Sanguinarine_Yin2026_male_wistar_rats.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sanguinarine_Yin2026_six_week_old_yellow_feathered_broiler_c&quot;,&quot;label&quot;:&quot;Yin_2026_six_week_old_yellow_feathered_broiler_chickens&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sanguinarine/Sanguinarine_Yin2026_six_week_old_yellow_feathered_broiler_c.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sanguinarine_Yin2026_broiler_chickens&quot;,&quot;label&quot;:&quot;Yin_2026_broiler_chickens&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sanguinarine/Sanguinarine_Yin2026_broiler_chickens.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sanguinarine_Yin2026_female_pigs_7_8_weeks_old&quot;,&quot;label&quot;:&quot;Yin_2026_female_pigs_7_8_weeks_old&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sanguinarine/Sanguinarine_Yin2026_female_pigs_7_8_weeks_old.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Sanguinarine_Ling2016_reference&quot;,&quot;label&quot;:&quot;Ling_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sanguinarine/Sanguinarine_Ling2016_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sanguinarine_Wu2020_reference&quot;,&quot;label&quot;:&quot;Wu_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sanguinarine/Sanguinarine_Wu2020_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sanguinarine_Sun2025_reference&quot;,&quot;label&quot;:&quot;Sun_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sanguinarine/Sanguinarine_Sun2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Sanguinarine_Yin2026_broiler_chickens&quot;,&quot;label&quot;:&quot;Yin_2026_broiler_chickens&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sanguinarine/Sanguinarine_Yin2026_broiler_chickens.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sanguinarine_Yin2026_female_pigs_7_8_weeks_old&quot;,&quot;label&quot;:&quot;Yin_2026_female_pigs_7_8_weeks_old&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sanguinarine/Sanguinarine_Yin2026_female_pigs_7_8_weeks_old.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sanguinarine_Yin2026_male_wistar_rats&quot;,&quot;label&quot;:&quot;Yin_2026_male_wistar_rats&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sanguinarine/Sanguinarine_Yin2026_male_wistar_rats.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sanguinarine_Yin2026_six_week_old_yellow_feathered_broiler_c&quot;,&quot;label&quot;:&quot;Yin_2026_six_week_old_yellow_feathered_broiler_chickens&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sanguinarine/Sanguinarine_Yin2026_six_week_old_yellow_feathered_broiler_c.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Sanguinarine — `Sanguinarine_Sun2025_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> Ka use library defaults, not estimates from this paper; t6_deviations.
 
-<div class="pk-model-meta" hidden drug="Sanguinarine" model-id="Sanguinarine_Sun2025_reference" status="extracted" stale="false" population="rats" measured-compound="Sanguinarine" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Sanguinarine" model-id="Sanguinarine_Sun2025_reference" status="needs_review" stale="false" population="rats" measured-compound="Sanguinarine" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Sun W, Xu Y, Liu Z, Liu W, Wang H, Chang G et al. Studies on pharmacokinetic properties and intestinal absorption mechanism of sanguinarine chloride: in vivo and in situ. Toxicology mechanisms and methods 35(1):43–52 (2025).
@@ -33,6 +33,8 @@ Sun W, Xu Y, Liu Z, Liu W, Wang H, Chang G et al. Studies on pharmacokinetic pro
 <figure class="pk-models-diagram"><img src="drugs/toxin_sanguinarine/Sanguinarine_Sun2025_reference/Sanguinarine_Sun2025_reference.svg" alt="Sanguinarine_Sun2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="tmax_sanguinarine v_f_sanguinarine cl_sanguinarine"></div>
 
 | label | parameter | value | unit |
@@ -45,7 +47,7 @@ Sun W, Xu Y, Liu Z, Liu W, Wang H, Chang G et al. Studies on pharmacokinetic pro
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,9 +57,13 @@ Sun W, Xu Y, Liu Z, Liu W, Wang H, Chang G et al. Studies on pharmacokinetic pro
 
 ### Reviewer guidance
 
+**Ka use library defaults, not estimates from this paper; t6_deviations.**
+
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — sanguinarine: tmax 0.5 h, V/F 134 L/kg, CL 30 L/h/kg.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -124,6 +130,19 @@ _All readers agree on the compared fields of this record._
 | C9_phys_window_Q22 | pass | clearance within physiological range | 2.1e+03 L/h | ['Sun_2025:abstract'] |
 | C9_phys_window_Q76 | pass | volume within physiological range | 9.38e+03 L | ['Sun_2025:abstract'] |
 
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable | pass | C_central (measured=Sanguinarine) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | pass |  | verdict confirmed; agreement 1.0 (7 of 7 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -144,6 +163,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_sanguinarine/Sanguinarine_Sun2025_reference/Sanguinarine_Sun2025_reference_matlab_simbio.zip" download>Sanguinarine_Sun2025_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_sanguinarine/Sanguinarine_Sun2025_reference/Sanguinarine_Sun2025_reference_sbml.zip" download>Sanguinarine_Sun2025_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_sanguinarine/Sanguinarine_Sun2025_reference/Sanguinarine_Sun2025_reference_cellml.zip" download>Sanguinarine_Sun2025_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

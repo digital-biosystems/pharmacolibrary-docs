@@ -11,6 +11,22 @@
   1750.0,
   3500.0
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Buntenkötter_2017:other_prose",
+    "value_si": 0.01975
+   },
+   {
+    "source": "Buntenkötter_2017:other_prose",
+    "value_si": 0.03006
+   },
+   {
+    "source": "Buntenkötter_2017:other_prose",
+    "value_si": 0.05166
+   }
+  ]
+ },
  "parameters": {
   "A[1]": 1.0,
   "Tb[1]": 17209.17137941933,

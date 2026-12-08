@@ -33,11 +33,15 @@ Pereira P, Dias E, Franca S, Pereira E, Carolino M, Vasconcelos V. Accumulation 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_saxitoxin kint_saxitoxin kel_saxitoxin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean | equation variable | 1.4 | cells1(-1) |
 | cells clearance | kint | 65.3 |  |
 | depuration efficiencies (starved) | kel | 6.9 | % day(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_saxitoxin/Saxitoxin_Pereira2004_reference/Saxitoxin_Pereira2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -159,6 +163,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_saxitoxin/Saxitoxin_Pereira2004_reference/Saxitoxin_Pereira2004_reference_sbml.zip" download>Saxitoxin_Pereira2004_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_saxitoxin/Saxitoxin_Pereira2004_reference/Saxitoxin_Pereira2004_reference_cellml.zip" download>Saxitoxin_Pereira2004_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -187,5 +192,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsaxitoxin%5D%20Saxitoxin_Pereira2004_reference&body=Drug%3A%20saxitoxin%0ARecord%3A%20Saxitoxin_Pereira2004_reference%0APaper%3A%20Pereira_2004%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_saxitoxin/Saxitoxin_Pereira2004_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsaxitoxin%5D%20Saxitoxin_Pereira2004_reference&amp;body=Drug%3A%20saxitoxin%0ARecord%3A%20Saxitoxin_Pereira2004_reference%0APaper%3A%20Pereira_2004%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_saxitoxin%2FSaxitoxin_Pereira2004_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-11 16:12 UTC</sub>

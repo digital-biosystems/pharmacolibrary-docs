@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;trans-Chlordane&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;TransChlordane_Lu2011_reference&quot;,&quot;label&quot;:&quot;Lu_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trans_chlordane/TransChlordane_Lu2011_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;TransChlordane_Lu2011_reference&quot;,&quot;label&quot;:&quot;Lu_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trans_chlordane/TransChlordane_Lu2011_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # trans-Chlordane
 
@@ -43,7 +43,7 @@ LC50: 100 mg/m3 over 4 hours (Inhalation, Cat)
 
 ## Start here
 
-> **Lu_2011_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> cockerels (Gallus gallus). [Run it in the simulator](drugs/toxin_trans_chlordane/TransChlordane_Lu2011_reference.md?tab=Simulation) · [record](drugs/toxin_trans_chlordane/TransChlordane_Lu2011_reference.md)
+> **Lu_2011_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> cockerels (Gallus gallus). [Run it in the simulator](drugs/toxin_trans_chlordane/TransChlordane_Lu2011_reference.md?tab=Simulation) · [record](drugs/toxin_trans_chlordane/TransChlordane_Lu2011_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -51,7 +51,7 @@ LC50: 100 mg/m3 over 4 hours (Inhalation, Cat)
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="bird" data-age="unknown" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span> | [Lu_2011_reference](drugs/toxin_trans_chlordane/TransChlordane_Lu2011_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Lu Z et al., Accumulation dynamics of chlordanes and…, Environmental science & tec… (2011) | [10.1021/es201629p](https://doi.org/10.1021/es201629p) |
+| <span class="pk-rf" hidden data-species="bird" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span> | [Lu_2011_reference](drugs/toxin_trans_chlordane/TransChlordane_Lu2011_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Lu Z et al., Accumulation dynamics of chlordanes and…, Environmental science & tec… (2011) | [10.1021/es201629p](https://doi.org/10.1021/es201629p) |
 
 ## Pharmacodynamics (PD)
 

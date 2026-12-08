@@ -31,6 +31,8 @@ Oggianu L, Ke AB, Chetty M, Picollo R, Petrucci V, Calisti F et al. Estimation o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_trazodone_atomoxetine_as_a_co_modeled_perpetrator_no_metabolite_of_atomoxetine_measured equation_variable_trazodone_atomoxetine_as_a_co_modeled_perpetrator_no_metabolite_of_atomoxetine_measured fu_trazodone_atomoxetine_as_a_co_modeled_perpetrator_no_metabolite_of_atomoxetine_measured vss_trazodone_atomoxetine_as_a_co_modeled_perpetrator_no_metabolite_of_atomoxetine_measured fab_trazodone_atomoxetine_as_a_co_modeled_perpetrator_no_metabolite_of_atomoxetine_measured kabs_trazodone_atomoxetine_as_a_co_modeled_perpetrator_no_metabolite_of_atomoxetine_measured clint_trazodone_atomoxetine_as_a_co_modeled_perpetrator_no_metabolite_of_atomoxetine_measured theta_clint_cyp3a4_trazodone_atomoxetine_as_a_co_modeled_perpetrator_no_metabolite_of_atomoxetine_measured"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | MW (g/mol) | MW | 408.32 | g/mol |
@@ -41,6 +43,8 @@ Oggianu L, Ke AB, Chetty M, Picollo R, Petrucci V, Calisti F et al. Estimation o
 | K a (hour−1) | kabs | 0.926 | hour−1 |
 | Additional HLM CLint (µL/min/mg) | CLint | 25.7 | µL/min/mg |
 | theta_clint_cyp3a4 | theta_clint_cyp3a4 | 0.438 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_atomoxetine/Atomoxetine_Oggianu2020_reference/Atomoxetine_Oggianu2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -134,6 +138,7 @@ A model needs both clearance and volume; without the clearance it could only be 
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -145,5 +150,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Batomoxetine%5D%20Atomoxetine_Oggianu2020_reference&body=Drug%3A%20atomoxetine%0ARecord%3A%20Atomoxetine_Oggianu2020_reference%0APaper%3A%20Oggianu_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_atomoxetine/Atomoxetine_Oggianu2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Batomoxetine%5D%20Atomoxetine_Oggianu2020_reference&amp;body=Drug%3A%20atomoxetine%0ARecord%3A%20Atomoxetine_Oggianu2020_reference%0APaper%3A%20Oggianu_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_atomoxetine%2FAtomoxetine_Oggianu2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-12 23:23 UTC</sub>

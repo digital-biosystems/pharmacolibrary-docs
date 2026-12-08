@@ -31,6 +31,8 @@ Fimbo AM, Mlugu EM, Kitabi EN, Kulwa GS, Iwodyah MA, Mnkugwe RH et al. Populatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_2223_dihydroavermectin_b1b v1_2223_dihydroavermectin_b1b v2_2223_dihydroavermectin_b1b q_2223_dihydroavermectin_b1b kabs_2223_dihydroavermectin_b1b"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 7.698 | L/h |
@@ -38,6 +40,8 @@ Fimbo AM, Mlugu EM, Kitabi EN, Kulwa GS, Iwodyah MA, Mnkugwe RH et al. Populatio
 | Vp (L) | V2 | 207.1 | L |
 | Q (L/h) | Q | 20.42 | L/h |
 | Ka (/h) | kabs | 0.7082 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Fimbo2023_reference/D_2223DihydroavermectinB1b_Fimbo2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -155,6 +159,7 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Fimbo2023_reference/D_2223DihydroavermectinB1b_Fimbo2023_reference_matlab_simbio.zip" download>D_2223DihydroavermectinB1b_Fimbo2023_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Fimbo2023_reference/D_2223DihydroavermectinB1b_Fimbo2023_reference_sbml.zip" download>D_2223DihydroavermectinB1b_Fimbo2023_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Fimbo2023_reference/D_2223DihydroavermectinB1b_Fimbo2023_reference_cellml.zip" download>D_2223DihydroavermectinB1b_Fimbo2023_reference_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -174,8 +179,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 1.2e-05 | kg |
 | input | model | `Cl` | 2.138e-06 | m3/s |
 | input | model | `VdPerKg` | 0.002087 | m3/kg |
-| input | model | `k12` | 3.882e-05 | 1/s |
-| input | model | `k21` | 2.739e-05 | 1/s |
+| input | model | `k12` | 3.882e-05 | m3/s |
+| input | model | `k21` | 2.739e-05 | m3/s |
 | input | model | `ka` | 0.0001967 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
@@ -214,5 +219,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5B2223_dihydroavermectin_b1b%5D%20D_2223DihydroavermectinB1b_Fimbo2023_reference&body=Drug%3A%202223_dihydroavermectin_b1b%0ARecord%3A%20D_2223DihydroavermectinB1b_Fimbo2023_reference%0APaper%3A%20Fimbo_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Fimbo2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5B2223_dihydroavermectin_b1b%5D%20D_2223DihydroavermectinB1b_Fimbo2023_reference&amp;body=Drug%3A%202223_dihydroavermectin_b1b%0ARecord%3A%20D_2223DihydroavermectinB1b_Fimbo2023_reference%0APaper%3A%20Fimbo_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_2223_dihydroavermectin_b1b%2FD_2223DihydroavermectinB1b_Fimbo2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-11 17:06 UTC</sub>

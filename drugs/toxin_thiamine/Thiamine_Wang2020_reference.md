@@ -33,6 +33,8 @@ Wang C, Zhang S, Zou Y, Ma H, Jiang D, Sheng L et al. A novel PET tracer 18F-deo
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v2_18f_deoxy_thiamine q_18f_deoxy_thiamine t1_2_18f_deoxy_thiamine t1_2_18f_deoxy_thiamine_2 auct_18f_deoxy_thiamine auc_18f_deoxy_thiamine kel_18f_deoxy_thiamine k12_18f_deoxy_thiamine k21_18f_deoxy_thiamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | VD2 (g) | V2 | 19.308 | g |
@@ -44,6 +46,8 @@ Wang C, Zhang S, Zou Y, Ma H, Jiang D, Sheng L et al. A novel PET tracer 18F-deo
 | k10 (min−1)b | kel | 0.874 | min−1 |
 | k12 (min−1)b | k12 | 6.593 | min−1 |
 | k21 (min−1)b | k21 | 1.044 | min−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_thiamine/Thiamine_Wang2020_reference/Thiamine_Wang2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -151,5 +155,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bthiamine%5D%20Thiamine_Wang2020_reference&body=Drug%3A%20thiamine%0ARecord%3A%20Thiamine_Wang2020_reference%0APaper%3A%20Wang_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_thiamine/Thiamine_Wang2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bthiamine%5D%20Thiamine_Wang2020_reference&amp;body=Drug%3A%20thiamine%0ARecord%3A%20Thiamine_Wang2020_reference%0APaper%3A%20Wang_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_thiamine%2FThiamine_Wang2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 08:32 UTC</sub>

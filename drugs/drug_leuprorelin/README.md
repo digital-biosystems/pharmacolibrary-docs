@@ -15,13 +15,28 @@ Leuprorelin is a gonadotropin-releasing hormone analogue used to treat condition
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2, RT, TT, PSA</sub> | [Snelder_2019_nlmixr2lib](drugs/drug_leuprorelin/Leuprorelin_Snelder2019_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Snelder N et al., Population pharmacokinetic-pharmacodyna…, British journal of clinical… (2019) | [10.1111/bcp.13891](https://doi.org/10.1111/bcp.13891) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2</sub> | [↳ nlmixr2lib_1m](drugs/drug_leuprorelin/Leuprorelin_Snelder2019_nlmixr2lib_1m.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2, depot3</sub> | [↳ nlmixr2lib_4m](drugs/drug_leuprorelin/Leuprorelin_Snelder2019_nlmixr2lib_4m.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states growth, shrink</sub> | [Zou_2020_nlmixr2lib](drugs/drug_leuprorelin/Leuprorelin_Zou2020_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Zou Y et al., Using medical claims database to develo…, PloS one (2020) | [10.1371/journal.pone.0230571](https://doi.org/10.1371/journal.pone.0230571) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Snelder_2019_T](drugs/drug_leuprorelin/pd_Snelder_2019_T.md) | testosterone ← leuprorelin · inhibition effect | — | Snelder N et al., Population pharmacokinetic-pharmacodyna…, British journal of clinical… (2019) | [10.1111/bcp.13891](https://doi.org/10.1111/bcp.13891) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=leuprorelin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: GNRH1 (activator), GNRHR (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -35,25 +50,14 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 22:07 | 0:17 | 0/0/0 | 1/0/0 | 0/0/0 | 19,600/732 | einfracz / qwen3.8-27b | 2 | 2/0 | 2/0 | 0 |
+| 2026-12-07 21:08 | 0:01 | 4/0/0 | 1/0/0 | 0/0/0 | 3,690/108 | einfracz / qwen3.8-27b | 2 | 2/0 | 2/0 | 1 |
 
 ## Coverage
 
 - **PubMed hits:** 5 matched, 5 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 4  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Kogame_2020.pdf` | Kogame A et al., Pharmacokinetic and pharmacodynamic mod…, Biopharmaceutics & drug dis… (2020) | popPK | 5 | [10.1002/bdd.2245](https://doi.org/10.1002/bdd.2245) | [32562504](https://pubmed.ncbi.nlm.nih.gov/32562504) | The study is a PK/PD modeling study in rats that includes leuprorelin acetate (TAP-144) as a comparator drug and states that PK/PD models were developed for it, implying quantitative parameters (like CL, V) were estimated, but the specific numeric values for leuprorelin are not present in the provided text (likely in figures or supplementary material). |
-| `Snelder_2019.pdf` | Snelder N et al., Population pharmacokinetic-pharmacodyna…, British journal of clinical… (2019) | popPK | 5 | [10.1111/bcp.13891](https://doi.org/10.1111/bcp.13891) | [30731514](https://pubmed.ncbi.nlm.nih.gov/30731514) | The study models the pharmacodynamic relationship between testosterone and PSA, not the pharmacokinetic disposition parameters (CL, V) of leuprorelin itself, and no numeric values are present. |
-
-<sub>queue written 2026-10-06 22:07 UTC</sub>
 
 ## Screened and excluded
 
@@ -61,6 +65,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 |---|---|---|---|---|---|
 | popPK | Kogame_2020 | relevant | 5 | 0 | The study is a PK/PD modeling study in rats that includes leuprorelin acetate (TAP-144) as a comparator drug and states that PK/PD models were developed for it, implying quantitative parameters (like CL, V) were estimated, but the specific numeric values for leuprorelin are not present in the provided text (likely in figures or supplementary material). |
 | popPK | Ohashi_2018 | irrelevant | 0 | 0 | The paper is a clinical trial evaluating quality of life and treatment duration, reporting no pharmacokinetic parameters for leuprorelin. |
+| popPK | Snelder_2015_PAGE | irrelevant | 1 | 0 | The study models the pharmacodynamic relationship between leuprorelin-induced testosterone suppression and PSA, not the pharmacokinetic disposition parameters (CL, V, Q, ka) of leuprorelin itself. |
 | popPK | Snelder_2019 | irrelevant | 5 | 0 | The study models the pharmacodynamic relationship between testosterone and PSA, not the pharmacokinetic disposition parameters (CL, V) of leuprorelin itself, and no numeric values are present. |
 | popPK | Zou_2020 | irrelevant | 0 | 0 | The paper models PSA (biomarker) disease progression kinetics, not the pharmacokinetics (disposition) of the drug leuprorelin. |
 
@@ -68,5 +73,5 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bleuprorelin%5D&body=Drug%3A%20leuprorelin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_leuprorelin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bleuprorelin%5D&amp;body=Drug%3A%20leuprorelin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_leuprorelin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-10-06 22:07 UTC</sub>

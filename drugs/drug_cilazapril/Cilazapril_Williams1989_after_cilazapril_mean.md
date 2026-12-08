@@ -50,7 +50,7 @@ Williams PE, Brown AN, Rajaguru S, Francis RJ, Walters GE, McEwen J et al. The p
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.316). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.273). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -64,7 +64,7 @@ Williams PE, Brown AN, Rajaguru S, Francis RJ, Walters GE, McEwen J et al. The p
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Massarella_1989, Song_2002) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (Cmax, AUC, Ae  and fe), so that value has no SI equivalent. Extracted — cilazapril: Cmax 36.2 ng/mL, tmax 1.67 h, CL 12.3 1 h-1, V 8.7 L, tlag -1.6 h; cilazaprilat: t1/2z 1.79 h, AUC 151 ng*h/mL, Ae 33.2 0-4 h, fe 49.6 0-24 h, Fab 57.1.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has cilazapril, the second reading unknown; it also differs on 12 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of auc: this record has none, the second reading 151; it also differs on 15 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -123,20 +123,23 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.316 (6/19 fields) | 13 |
+| `gpt-oss-120b` | partly confirmed | 0.273 (6/22 fields) | 16 |
 
-<details><summary>13 field discrepancies</summary>
+<details><summary>16 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[apparent distribution volume]` |  | 251 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[auc]` |  | 151 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[auc]` | 151 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[bioavailability by area]` |  | 77.5 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[bioavailability by urinary recoveries]` | 57.1 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ego-onset]` | -1.6 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[inhibition at 24 h]` |  | 65.6 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[peak concentration]` | 36.2 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[peak concentration]` |  | 36.2 | only_one_extracted |
@@ -144,9 +147,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | `gpt-oss-120b` | `parameters[plasma clearance]` |  | 12.3 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[time to peak]` | 1.67 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[time to peak]` |  | 1.67 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[urinary recovery].parameter_id` | Q91 | Q44 | mismatch |
-| `gpt-oss-120b` | `screen.dose_compound` | cilazapril | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | cilazapril | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[urinary recovery]` |  | 33.2 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[urinary recovery]` | 33.2 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vd]` | 8.7 |  | only_one_extracted |
 
 </details>
 

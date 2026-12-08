@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N05C&quot;,&quot;href&quot;:&quot;atc/N05C.md&quot;},{&quot;label&quot;:&quot;dexmedetomidine&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/&quot;},{&quot;label&quot;:&quot;Ashraf_2020 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dexmedetomidine_Ber2020_reference&quot;,&quot;label&quot;:&quot;Ber_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_Ber2020_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexmedetomidine_James2022_reference&quot;,&quot;label&quot;:&quot;James_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_James2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexmedetomidine_Li2022_reference&quot;,&quot;label&quot;:&quot;Li_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_Li2022_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexmedetomidine_Huang2025_reference&quot;,&quot;label&quot;:&quot;Huang_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_Huang2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexmedetomidine_Levionnois2022_reference&quot;,&quot;label&quot;:&quot;Levionnois_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_Levionnois2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_GTP_S_2A&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 GTP\u03b3S \u03b12A&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_GTP_S_2A.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_GTP_S_2B&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 GTP\u03b3S \u03b12B&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_GTP_S_2B.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_GTP_S_2C&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 GTP\u03b3S \u03b12C&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_GTP_S_2C.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_arrestin_2A&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 \u03b2-arrestin \u03b12A&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_arrestin_2A.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_arrestin_2B&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 \u03b2-arrestin \u03b12B&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_arrestin_2B.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_arrestin_2C&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 \u03b2-arrestin \u03b12C&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_arrestin_2C.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dexmedetomidine_Ber2020_reference&quot;,&quot;label&quot;:&quot;Ber_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_Ber2020_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexmedetomidine_Bienert2018_reference&quot;,&quot;label&quot;:&quot;Bienert_2018_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_Bienert2018_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexmedetomidine_James2022_reference&quot;,&quot;label&quot;:&quot;James_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_James2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexmedetomidine_Li2022_reference&quot;,&quot;label&quot;:&quot;Li_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_Li2022_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexmedetomidine_Ashraf2020_reference&quot;,&quot;label&quot;:&quot;Ashraf_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_Ashraf2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Dexmedetomidine_Huang2025_reference&quot;,&quot;label&quot;:&quot;Huang_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_Huang2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexmedetomidine_Levionnois2022_reference&quot;,&quot;label&quot;:&quot;Levionnois_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_Levionnois2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_GTP_S_2A&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 GTP\u03b3S \u03b12A&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_GTP_S_2A.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_GTP_S_2B&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 GTP\u03b3S \u03b12B&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_GTP_S_2B.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_GTP_S_2C&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 GTP\u03b3S \u03b12C&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_GTP_S_2C.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_arrestin_2A&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 \u03b2-arrestin \u03b12A&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_arrestin_2A.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_arrestin_2B&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 \u03b2-arrestin \u03b12B&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_arrestin_2B.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_arrestin_2C&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 \u03b2-arrestin \u03b12C&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_arrestin_2C.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # dexmedetomidine — `Dexmedetomidine_Ashraf2020_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> C8 unreachable/orphan compartment or unlinked metabolite.
+> F use library defaults, not estimates from this paper; t6_deviations.
 
-<div class="pk-model-meta" hidden drug="dexmedetomidine" model-id="Dexmedetomidine_Ashraf2020_reference" status="rejected" stale="false" population="healthy adults" measured-compound="dexmedetomidine" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="dexmedetomidine" model-id="Dexmedetomidine_Ashraf2020_reference" status="needs_review" stale="false" population="healthy adults" measured-compound="dexmedetomidine" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Ashraf MW, Uusalo P, Scheinin M, Saari TI. Population Modelling of Dexmedetomidine Pharmacokinetics and Haemodynamic Effects After Intravenous and Subcutaneous Administration. Clinical pharmacokinetics 59(11):1467–1482 (2020).
@@ -19,37 +19,37 @@ Ashraf MW, Uusalo P, Scheinin M, Saari TI. Population Modelling of Dexmedetomidi
 
 **Population:** healthy adults · condition healthy · age group adult · n = 10.
 
-**Dosing:** 0.07 mg, iv, sc, single.
+**Dosing:** 0.07 mg, iv and sc, single.
 
 ## Model
 
-**Structure:** 2-compartment; no model was built for this record.  
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 8 extracted.  
-**Availability:** No model was generated from this record.
+**Parameters:** 6 extracted.  
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_dexmedetomidine/Dexmedetomidine_Ashraf2020_reference/Dexmedetomidine_Ashraf2020_reference.svg" alt="Dexmedetomidine_Ashraf2020_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_dexmedetomidine v1_dexmedetomidine v2_dexmedetomidine kabs_dexmedetomidine kcomp_dexmedetomidine fab_dexmedetomidine c0_dexmedetomidine equation_variable_dexmedetomidine kout_peripheral_dexmedetomidine"></div>
+<div class="pk-prov-rows" hidden data-keys="equation_variable_dexmedetomidine v1_dexmedetomidine q2_dexmedetomidine v2_dexmedetomidine kabs_dexmedetomidine cl_dexmedetomidine q_dexmedetomidine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${\text{Cl}}_{1}$$\end{document}Cl1 | CL | 8.74 | L/h |
-| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${V}_{1}$$\end{document}V1 | V1 | 64.2 | L |
-| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${V}_{2}$$\end{document}V2 | V2 | 13.0 | L |
-| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${k}_{\text{a}, \text{FAST}}$$\end{document}ka,FAST | kabs | 36.5 | 1/h |
-| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${k}_{\text{FAT}}$$\end{document}kFAT | kcomp | 39.8 | 1/h |
-| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${F}_{\text{D}\text{E}\text{P}\text{O}\text{T}}$$\end{document}FDEPOT | Fab | 15.2 |  |
-| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${C}_{\text{E}\text{0}}$$\end{document}CE | C0 | 20.5 |  |
-| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${f}_{\text{S}\text{P}\text{I}\text{L}\text{L}}$$\end{document}fSPILL | equation variable | 0.15 |  |
-| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${k}_{\text{O}\text{U}\text{T}, \text{P}}$$\end{document}kOUT,P | kout_peripheral | 7.53 | 1/h |
+| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${\text{Cl}}_{1}$$\end{document}Cl1 | equation variable | 31.1 |  |
+| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${V}_{1}$$\end{document}V1 | V1 | 15.0 | L |
+| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${\text{Cl}}_{2}$$\end{document}Cl2 | Q2 | 82.4 | L/h |
+| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${V}_{2}$$\end{document}V2 | V2 | 58.6 | L |
+| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${k}_{\text{a}, \text{FAST}}$$\end{document}ka,FAST | kabs | 0.983 | 1/h |
+| Cl1 | CL | 31.1 | L/h |
+| Cl2 | Q | 82.4 | L/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dexmedetomidine/Dexmedetomidine_Ashraf2020_reference/Dexmedetomidine_Ashraf2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.786). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.786). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,9 +59,9 @@ Ashraf MW, Uusalo P, Scheinin M, Saari TI. Population Modelling of Dexmedetomidi
 
 ### Reviewer guidance
 
-**C8 unreachable/orphan compartment or unlinked metabolite.**
+**F use library defaults, not estimates from this paper; t6_deviations.**
 
-Extracted — dexmedetomidine: CL 8.74 L/h, V1 64.2 L, V2 13 L, kabs 36.5 1/h, kcomp 39.8 1/h, Fab 15.2, C0 20.5, kout_peripheral 7.53 1/h.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — dexmedetomidine: V1 15 L, Q2 82.4 L/h, V2 58.6 L, kabs 0.983 1/h, CL 31.1 L/h, Q 82.4 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${c}_{\text{e}\text{0}}$$\end{document}ce: this record has 20.5, the second reading none; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -71,15 +71,13 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${\text{Cl}}_{1}$$\end{document}Cl1 | `Q22` · CL | 8.74 | L/h | 2.428e-06 | m3/s | L/h | llm_confirmed (0.6) | Tab2:row3:col2, Tab2:row3:col3, Tab2:row3:col4, Tab2:row3:col5 |
-| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${V}_{1}$$\end{document}V1 | `Q63` · V1 | 64.2 | L | 0.0642 | m3 | L | llm_confirmed (0.6) | Tab2:row4:col2, Tab2:row4:col3, Tab2:row4:col4, Tab2:row4:col5 |
-| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${V}_{2}$$\end{document}V2 | `Q64` · V2 | 13.0 | L | 0.013 | m3 | L | llm_confirmed (0.6) | Tab2:row6:col2, Tab2:row6:col3, Tab2:row6:col4, Tab2:row6:col5 |
-| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${k}_{\text{a}, \text{FAST}}$$\end{document}ka,FAST | `Q49` · kabs | 36.5 | 1/h | 0.01014 | 1/s | 1/h | llm_confirmed (0.6) | Tab2:row7:col2, Tab2:row7:col3, Tab2:row7:col4, Tab2:row7:col5 |
-| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${k}_{\text{FAT}}$$\end{document}kFAT | `Q48` · kcomp | 39.8 | 1/h | 0.01106 | 1/s | 1/h | llm (0.6) | Tab2:row9:col2, Tab2:row9:col3, Tab2:row9:col4, Tab2:row9:col5 |
-| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${F}_{\text{D}\text{E}\text{P}\text{O}\text{T}}$$\end{document}FDEPOT | `Q40` · Fab | 15.2 |  |  |  |  | llm (0.6) | Tab2:row10:col2, Tab2:row10:col3, Tab2:row10:col4, Tab2:row10:col5 |
-| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${C}_{\text{E}\text{0}}$$\end{document}CE | `Q86` · C0 | 20.5 |  |  |  |  | llm (0.6) | Tab2:row21:col2, Tab2:row21:col3, Tab2:row21:col4, Tab2:row21:col5 |
-| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${f}_{\text{S}\text{P}\text{I}\text{L}\text{L}}$$\end{document}fSPILL | `Q900` · equation variable | 0.15 |  |  |  |  | llm (0.6) | Tab2:row23:col2 |
-| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${k}_{\text{O}\text{U}\text{T}, \text{P}}$$\end{document}kOUT,P | `Q346` · kout_peripheral | 7.53 | 1/h | 0.002092 | 1/s | 1/h | llm_corrected (0.6) | Tab2:row24:col2, Tab2:row24:col3, Tab2:row24:col4, Tab2:row24:col5 |
+| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${\text{Cl}}_{1}$$\end{document}Cl1 | `Q900` · equation variable | 31.1 |  | 31.1 |  |  | llm_corrected (0.6) | Tab2:row3:col2, Tab2:row3:col3, Tab2:row3:col4, Tab2:row3:col5 |
+| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${V}_{1}$$\end{document}V1 | `Q63` · V1 | 15.0 | L | 0.015 | m3 | L | llm_confirmed (0.6) | Tab2:row4:col2, Tab2:row4:col3, Tab2:row4:col4, Tab2:row4:col5 |
+| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${\text{Cl}}_{2}$$\end{document}Cl2 | `Q99` · Q2 | 82.4 | L/h | 2.289e-05 | m3/s | L/h | llm_corrected (0.6) | Tab2:row5:col2, Tab2:row5:col3, Tab2:row5:col4, Tab2:row5:col5 |
+| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${V}_{2}$$\end{document}V2 | `Q64` · V2 | 58.6 | L | 0.0586 | m3 | L | llm_confirmed (0.6) | Tab2:row6:col2, Tab2:row6:col3, Tab2:row6:col4, Tab2:row6:col5 |
+| \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${k}_{\text{a}, \text{FAST}}$$\end{document}ka,FAST | `Q49` · kabs | 0.983 | 1/h | 0.0002731 | 1/s | 1/h | llm_confirmed (0.6) | Tab2:row7:col2, Tab2:row7:col3, Tab2:row7:col4, Tab2:row7:col5 |
+| Cl1 | `Q22` · CL | 31.1 | L/h | 8.639e-06 | m3/s | L/h | review_gapfill (0.7) | Ashraf_2020:review |
+| Cl2 | `Q30` · Q | 82.4 | L/h | 2.289e-05 | m3/s | L/h | review_gapfill (0.7) | Ashraf_2020:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -88,34 +86,40 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Departures & gaps
 
+**Deviations:**
+- `defaulted_parameters`: ['F', 'Tlag']
+
 **Interpretation flags:**
 - column 'sir results' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
-- dropped duplicate Q22 ('\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\text{Cl}}_{2}$$\\end{document}Cl2', value '8.49') — already have one for this compound
-- dropped duplicate Q49 ('\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${k}_{\\text{a}, \\text{SLOW}}$$\\end{document}ka,SLOW', value '41.6') — already have one for this compound
-- dropped unlinked row (NIL): '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${F}_{\\text{F}\\text{A}\\text{T}}$$\\end{document}FFAT' — extend the ontology if this is a real PK parameter (source ['Tab2:row11:col2', 'Tab2:row11:col3', 'Tab2:row11:col4', 'Tab2:row11:col5'])
-- routed '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\eta }_{1, \\text{C}\\text{L}1}$$\\end{document}η1,CL1' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
-- routed '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\eta }_{2, \\text{V}1}$$\\end{document}η2,V1' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
-- routed '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\eta }_{3,\\text{F},\\text{D}\\text{E}\\text{P}\\text{O}\\text{T}}$$\\end{document}η3,F,DEPOT' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
-- routed '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\eta }_{4,\\text{F},\\text{F}\\text{A}\\text{T}}$$\\end{document}η4,F,FAT' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
-- routed '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\sigma }_{\\text{P}\\text{R}\\text{O}\\text{P}, \\text{I}\\text{V}}$$\\end{document}σPROP,IV' → Q316 (prop_error) to residual_error — variability estimate, not a structural parameter
-- routed '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\sigma }_{\\text{P}\\text{R}\\text{O}\\text{P}, \\text{S}\\text{C}}$$\\end{document}σPROP,SC' → Q316 (prop_error) to residual_error — variability estimate, not a structural parameter
+- dropped duplicate Q49 ('\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${k}_{\\text{a}, \\text{SLOW}}$$\\end{document}ka,SLOW', value '0.151') — already have one for this compound
+- dropped unlinked row (NIL): '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${k}_{\\text{FAT}}$$\\end{document}kFAT' — extend the ontology if this is a real PK parameter (source ['Tab2:row9:col2', 'Tab2:row9:col3', 'Tab2:row9:col4', 'Tab2:row9:col5'])
+- dropped duplicate Q900 ('\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${F}_{\\text{D}\\text{E}\\text{P}\\text{O}\\text{T}}$$\\end{document}FDEPOT', value '0.788') — already have one for this compound
+- dropped duplicate Q900 ('\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${F}_{\\text{F}\\text{A}\\text{T}}$$\\end{document}FFAT', value '0.552') — already have one for this compound
+- routed '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\eta }_{1, \\text{C}\\text{L}1}$$\\end{document}η1,CL1' → Q314 (omega_cov) to covariance — variability estimate, not a structural parameter
+- dropped unlinked row (NIL): '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\eta }_{2, \\text{V}1}$$\\end{document}η2,V1' — extend the ontology if this is a real PK parameter (source ['Tab2:row13:col2', 'Tab2:row13:col3', 'Tab2:row13:col4', 'Tab2:row13:col5'])
+- dropped duplicate Q900 ('\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\eta }_{3,\\text{F},\\text{D}\\text{E}\\text{P}\\text{O}\\text{T}}$$\\end{document}η3,F,DEPOT', value '0.131') — already have one for this compound
+- dropped unlinked row (NIL): '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\eta }_{4,\\text{F},\\text{F}\\text{A}\\text{T}}$$\\end{document}η4,F,FAT' — extend the ontology if this is a real PK parameter (source ['Tab2:row15:col2', 'Tab2:row15:col3', 'Tab2:row15:col4', 'Tab2:row15:col5'])
+- routed '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\sigma }_{\\text{P}\\text{R}\\text{O}\\text{P}, \\text{I}\\text{V}}$$\\end{document}σPROP,IV' → Q315 (sigma) to residual_error — variability estimate, not a structural parameter
+- routed '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\sigma }_{\\text{P}\\text{R}\\text{O}\\text{P}, \\text{S}\\text{C}}$$\\end{document}σPROP,SC' → Q315 (sigma) to residual_error — variability estimate, not a structural parameter
 - dropped PD-category row '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${E}_{\\text{M}\\text{A}\\text{X}}$$\\end{document}EMAX' → Q320 (Emax, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Tab2:row19:col2'])
 - dropped PD-category row '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\text{E}\\text{C}}_{50, \\text{N}\\text{E}}$$\\end{document}EC50,NE' → Q321 (EC50, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Tab2:row20:col2', 'Tab2:row20:col3', 'Tab2:row20:col4', 'Tab2:row20:col5'])
+- dropped duplicate Q900 ('\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${C}_{\\text{E}\\text{0}}$$\\end{document}CE', value '0.814') — already have one for this compound
 - dropped PD-category row '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${k}_{\\text{O}\\text{U}\\text{T}, \\text{R}}$$\\end{document}kOUT,R' → Q328 (kout, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Tab2:row22:col2', 'Tab2:row22:col3', 'Tab2:row22:col4', 'Tab2:row22:col5'])
-- routed '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\eta }_{1, \\text{C}\\text{E}0}$$\\end{document}η1,CE0' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
-- routed '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\eta }_{2, \\text{k}\\text{O}\\text{U}\\text{T},\\text{R}}$$\\end{document}η2,kOUT,R' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
+- dropped duplicate Q900 ('\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${f}_{\\text{S}\\text{P}\\text{I}\\text{L}\\text{L}}$$\\end{document}fSPILL', value '0.15') — already have one for this compound
+- dropped unlinked row (NIL): '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${k}_{\\text{O}\\text{U}\\text{T}, \\text{P}}$$\\end{document}kOUT,P' — extend the ontology if this is a real PK parameter (source ['Tab2:row24:col2', 'Tab2:row24:col3', 'Tab2:row24:col4', 'Tab2:row24:col5'])
+- dropped unlinked row (NIL): '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\eta }_{1, \\text{C}\\text{E}0}$$\\end{document}η1,CE0' — extend the ontology if this is a real PK parameter (source ['Tab2:row25:col2', 'Tab2:row25:col3', 'Tab2:row25:col4', 'Tab2:row25:col5'])
+- dropped PD-category row '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\eta }_{2, \\text{k}\\text{O}\\text{U}\\text{T},\\text{R}}$$\\end{document}η2,kOUT,R' → Q328 (kout, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Tab2:row26:col2', 'Tab2:row26:col3', 'Tab2:row26:col4', 'Tab2:row26:col5'])
 - routed '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\sigma }_{\\text{A}\\text{D}\\text{D}, \\text{N}\\text{E},\\text{I}\\text{V}}$$\\end{document}σADD,NE,IV' → Q315 (sigma) to residual_error — variability estimate, not a structural parameter
 - routed '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\sigma }_{\\text{A}\\text{D}\\text{D},\\text{N}\\text{E},\\text{S}\\text{C}}$$\\end{document}σADD,NE,SC' → Q315 (sigma) to residual_error — variability estimate, not a structural parameter
 - dropped value-less row: 'Table 2. Parameter estimates from the final pharmacokinetic model for dexmedetomidine (DEX) and norepinephrine (NE) with median and 95% confidence intervals (CIs) from the sampling importance resampling (SIR) procedure with 40,000 final samples and 2000 resamples'
-- implicit units: '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\text{Cl}}_{1}$$\\end{document}Cl1' → L/h (from the popPK convention: 'No unit stated in text or footnotes; total clearance conventionally in L/h, consistent with AUC = DOSE×F/CL and value 8.')
-- implicit units: '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${V}_{1}$$\\end{document}V1' → L (from the popPK convention: 'No unit stated; central volume of distribution conventionally in L, consistent with value 64.2.')
-- implicit units: '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${V}_{2}$$\\end{document}V2' → L (from the popPK convention: 'No unit stated; peripheral volume of distribution conventionally in L, consistent with value 13.0.')
-- implicit units: '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${k}_{\\text{a}, \\text{FAST}}$$\\end{document}ka,FAST' → 1/h (from the popPK convention: 'No unit stated; first-order absorption rate constant conventionally in 1/h, consistent with value 36.5.')
-- implicit units: '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${k}_{\\text{FAT}}$$\\end{document}kFAT' → 1/h (from the popPK convention: 'No unit stated; micro rate constant for distribution conventionally in 1/h, consistent with value 39.8.')
-- implicit units: '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${C}_{\\text{E}\\text{0}}$$\\end{document}CE' — the LLM proposed 'ng/mL', whose dimension does not fit Q86; left unset
-- implicit units: '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${k}_{\\text{O}\\text{U}\\text{T}, \\text{P}}$$\\end{document}kOUT,P' → 1/h (from the popPK convention: 'No unit stated; first-order elimination rate constant conventionally in 1/h, consistent with value 7.53.')
+- implicit units: '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${V}_{1}$$\\end{document}V1' → L (from the popPK convention: 'V1 is the volume of distribution of the central compartment. In population pharmacokinetic modeling, volumes of distribu')
+- implicit units: '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\text{Cl}}_{2}$$\\end{document}Cl2' → L/h (from the popPK convention: 'Cl2 (referred to as Q2 in the description) is an intercompartmental clearance. In population pharmacokinetic modeling, i')
+- implicit units: '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${V}_{2}$$\\end{document}V2' → L (from the popPK convention: 'V2 is the volume of distribution of the peripheral compartment. In population pharmacokinetic modeling, volumes of distr')
+- implicit units: '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${k}_{\\text{a}, \\text{FAST}}$$\\end{document}ka,FAST' → 1/h (from the popPK convention: 'ka,FAST is an absorption rate constant. In population pharmacokinetic modeling, first-order rate constants (including ab')
+- apparent-by-design (ADVISORY, codes unchanged): extravascular dosing with no identifiable F, so these reported disposition parameters are likely apparent unless the model puts first-pass in its structure — Q63 (\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${V}_{1}$$\end{document}V1); Q99 (\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${\text{Cl}}_{2}$$\end{document}Cl2); Q64 (\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${V}_{2}$$\end{document}V2)
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=dexmedetomidine
-- skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
+- gap-filled Q22 (CL) from Ashraf_2020's review values (primary lacked it)
+- gap-filled Q30 (Q) from Ashraf_2020's review values (primary lacked it)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
@@ -160,21 +164,32 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 8 |  |
+| C0_has_structural_params | pass |  | 6 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Tab2:row3:col2', 'Tab2:row3:col3', 'Tab2:row3:col4', 'Tab2:row3:col5'] |
-| C5_dimension_Q346 | pass | 1 / [time] |  | ['Tab2:row24:col2', 'Tab2:row24:col3', 'Tab2:row24:col4', 'Tab2:row24:col5'] |
-| C5_dimension_Q48 | pass | 1 / [time] |  | ['Tab2:row9:col2', 'Tab2:row9:col3', 'Tab2:row9:col4', 'Tab2:row9:col5'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Ashraf_2020:review'] |
+| C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Ashraf_2020:review'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Tab2:row7:col2', 'Tab2:row7:col3', 'Tab2:row7:col4', 'Tab2:row7:col5'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Tab2:row4:col2', 'Tab2:row4:col3', 'Tab2:row4:col4', 'Tab2:row4:col5'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Tab2:row6:col2', 'Tab2:row6:col3', 'Tab2:row6:col4', 'Tab2:row6:col5'] |
-| C5_unit_missing_Q86 | fail | [mass] * [time] / [length] ** 3 |  | ['Tab2:row21:col2', 'Tab2:row21:col3', 'Tab2:row21:col4', 'Tab2:row21:col5'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 8.74 | ['Tab2:row3:col2', 'Tab2:row3:col3', 'Tab2:row3:col4', 'Tab2:row3:col5'] |
-| C8_topology | fail |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 8.74 L/h | ['Tab2:row3:col2', 'Tab2:row3:col3', 'Tab2:row3:col4', 'Tab2:row3:col5'] |
-| C9_phys_window_Q63 | pass | volume within physiological range | 64.2 L | ['Tab2:row4:col2', 'Tab2:row4:col3', 'Tab2:row4:col4', 'Tab2:row4:col5'] |
-| C9_phys_window_Q64 | pass | volume within physiological range | 13 L | ['Tab2:row6:col2', 'Tab2:row6:col3', 'Tab2:row6:col4', 'Tab2:row6:col5'] |
+| C5_dimension_Q99 | pass | [length] ** 3 / [time] |  | ['Tab2:row5:col2', 'Tab2:row5:col3', 'Tab2:row5:col4', 'Tab2:row5:col5'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 31.1 | ['Ashraf_2020:review'] |
+| C8_topology | pass |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 31.1 L/h | ['Ashraf_2020:review'] |
+| C9_phys_window_Q63 | pass | volume within physiological range | 15 L | ['Tab2:row4:col2', 'Tab2:row4:col3', 'Tab2:row4:col4', 'Tab2:row4:col5'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 58.6 L | ['Tab2:row6:col2', 'Tab2:row6:col3', 'Tab2:row6:col4', 'Tab2:row6:col5'] |
+
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=dexmedetomidine) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 6 scholar param(s) emitted or defaulted | 6 covered | all structural parameters accounted for |
+| T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -186,13 +201,74 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_dexmedetomidine/Dexmedetomidine_Ashraf2020_reference/Dexmedetomidine_Ashraf2020_reference_modelica.zip" download>Dexmedetomidine_Ashraf2020_reference_modelica.zip</a> <span class="pk-size">(5.8 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_dexmedetomidine/Dexmedetomidine_Ashraf2020_reference/Dexmedetomidine_Ashraf2020_reference_fmi.zip" download>Dexmedetomidine_Ashraf2020_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_dexmedetomidine/Dexmedetomidine_Ashraf2020_reference/Dexmedetomidine_Ashraf2020_reference_matlab.zip" download>Dexmedetomidine_Ashraf2020_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_dexmedetomidine/Dexmedetomidine_Ashraf2020_reference/Dexmedetomidine_Ashraf2020_reference_matlab_simbio.zip" download>Dexmedetomidine_Ashraf2020_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_dexmedetomidine/Dexmedetomidine_Ashraf2020_reference/Dexmedetomidine_Ashraf2020_reference_sbml.zip" download>Dexmedetomidine_Ashraf2020_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_dexmedetomidine/Dexmedetomidine_Ashraf2020_reference/Dexmedetomidine_Ashraf2020_reference_cellml.zip" download>Dexmedetomidine_Ashraf2020_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_dexmedetomidine/Dexmedetomidine_Ashraf2020_reference/Dexmedetomidine_Ashraf2020_reference_nlmixr2.zip" download>Dexmedetomidine_Ashraf2020_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+</tbody></table>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
+</div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | compound | `MM` | 0.2003 | kg/mol |
+| input | dosing | `F` | 0.9 | 1 |
+| input | dosing | `Tlag` | 0 | s |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 7e-08 | kg |
+| input | model | `Cl` | 8.639e-06 | m3/s |
+| input | model | `VdPerKg` | 0.0002143 | m3/kg |
+| input | model | `VdpPerKg` | 0.0008371 | m3/kg |
+| input | model | `k12` | 2.289e-05 | m3/s |
+| input | model | `k21` | 2.289e-05 | m3/s |
+| input | model | `ka` | 0.0002731 | 1/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `central.C` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Ashraf MW, Uusalo P, Scheinin M, Saari TI. Population Modelling of Dexmedetomidine Pharmacokinetics and Haemodynamic Effects After Intravenous and Subcutaneous Administration. Clinical pharmacokinetics 59(11):1467–1482 (2020). [doi:10.1007/s40262-020-00900-3](https://doi.org/10.1007/s40262-020-00900-3)
+
+**This record:** Pharmacolibrary, model `Dexmedetomidine_Ashraf2020_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_dexmedetomidine/Dexmedetomidine_Ashraf2020_reference>
+
+```bibtex
+@misc{pharmacolibrary_DexmedetomidineAshraf2020reference,
+  title  = {{Pharmacolibrary model Dexmedetomidine_Ashraf2020_reference}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_dexmedetomidine/Dexmedetomidine_Ashraf2020_reference},
+  note   = {Parameters from doi:10.1007/s40262-020-00900-3},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 0.07 mg, single dose, first-order absorption (ka 0.983 /h, F 0.9). Dose in the paper: 0.07 mg.
+
+<dbs-fmusim paramsurl="drugs/drug_dexmedetomidine/Dexmedetomidine_Ashraf2020_reference/Dexmedetomidine_Ashraf2020_reference_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_dexmedetomidine/Dexmedetomidine_Ashraf2020_reference/Dexmedetomidine_Ashraf2020_reference_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `Dexmedetomidine_Ashraf2020_reference_params.json` · controls `Dexmedetomidine_Ashraf2020_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

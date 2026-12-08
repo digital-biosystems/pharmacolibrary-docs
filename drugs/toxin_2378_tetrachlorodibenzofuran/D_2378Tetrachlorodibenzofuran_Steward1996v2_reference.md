@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;2,3,7,8-Tetrachlorodibenzofuran&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/&quot;},{&quot;label&quot;:&quot;Steward_1996_2 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_DeVito1995_reference&quot;,&quot;label&quot;:&quot;DeVito_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_DeVito1995_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_Ioannou1983_reference&quot;,&quot;label&quot;:&quot;Ioannou_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Ioannou1983_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_Steward1996_reference&quot;,&quot;label&quot;:&quot;Steward_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Steward1996_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_Muir1992_reference&quot;,&quot;label&quot;:&quot;Muir_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Muir1992_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_Ioannou1983_reference&quot;,&quot;label&quot;:&quot;Ioannou_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Ioannou1983_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_DeVito1995_reference&quot;,&quot;label&quot;:&quot;DeVito_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_DeVito1995_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_Muir1992_reference&quot;,&quot;label&quot;:&quot;Muir_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Muir1992_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_Steward1996_reference&quot;,&quot;label&quot;:&quot;Steward_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Steward1996_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The assimilated body burden parameter carries a time unit that contradicts its mass-based definition, causing a dimensional rejection.
 
 <div class="pk-model-meta" hidden drug="2,3,7,8-Tetrachlorodibenzofuran" model-id="D_2378Tetrachlorodibenzofuran_Steward1996v2_reference" status="rejected" stale="false" population="rainbow trout (Oncorhynchus mykiss)" measured-compound="2" parameterization="mechanistic" topology="retention"></div>
 
@@ -55,9 +55,13 @@ Steward AR, Maslanka R, Pangrekar J, Kumar S, Sikka HC. Disposition and metaboli
 
 ### Reviewer guidance
 
+**The assimilated body burden parameter carries a time unit that contradicts its mass-based definition, causing a dimensional rejection.**
+
+The record lists the assimilated body burden as 14.8 days, yet defines it as the amount of substance retained in the body. This creates a conflict between the time unit and the required mass dimension. The second reader also disagreed on several parameters, noting that some values were present in the record while others were missing. Extracted — 2: body_burden 14.8 days, Ct 0.37 ng/g liver, t1/2z 14.2 days.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of concentration of tcdf equivalents in liver: this record has none, the second reading 0.37; it also differs on 5 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 2000 mg parenteral (J01XA01)",
+ "model_id": "Vancomycin_Hughes2021_nlmixr2lib_m2_350",
+ "molar_masses": {
+  "C_central": 1.4492539999999998
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 9.364277777777777e-07,
+  "F": 1.0,
+  "MM": 1.4492539999999998,
+  "VdPerKg": 0.0009357142857142857,
+  "VdpPerKg": 0.0015571428571428572,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.002,
+  "k12": 3.4166666666666664e-07,
+  "k21": 3.4166666666666664e-07,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662058
+ },
+ "reference_peaks": {
+  "C_central": 0.03035633235351872
+ },
+ "stop_time": 259200.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

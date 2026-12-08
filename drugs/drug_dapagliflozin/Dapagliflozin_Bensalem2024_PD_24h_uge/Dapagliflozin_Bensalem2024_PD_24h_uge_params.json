@@ -1,0 +1,57 @@
+{
+ "model_id": "Dapagliflozin_Bensalem2024_PD_24h_uge",
+ "note": "Values for the shared PD_SigmoidEmaxSweep.fmu. A sweep is a static map: simulated time is the exposure (exposure = exposure_per_s * time), so plot `response` against `exposure`, not time. reference_points are the record's own algebra at exposure 0, EC50 and the end of the sweep.",
+ "observables": [
+  "response"
+ ],
+ "parameters": {
+  "E0": 0.0,
+  "EC50": 759.0,
+  "Emax": 3.37615740741e-07,
+  "exposure_per_s": 1.0,
+  "gamma": 1.0
+ },
+ "reference_peaks": {},
+ "reference_points": {
+  "0": 0.0,
+  "759.0": 1.688078703703704e-07
+ },
+ "stop_time": 7600.0,
+ "subtitle": "24h urinary glucose excretion (24h-UGE) against dose",
+ "template": "PD_SigmoidEmaxSweep",
+ "template_fmu": "PD_SigmoidEmaxSweep.fmu",
+ "title": "Dose–response simulated by the PD model",
+ "units": {
+  "EC50": {
+   "display_only": true,
+   "display_unit": "ng.h.mL-1",
+   "factor": 1.0,
+   "si_unit": "1"
+  },
+  "Emax": {
+   "display_only": false,
+   "display_unit": "g.day-1",
+   "factor": 1.1574074074074074e-08,
+   "si_unit": "kg/s"
+  },
+  "exposure": {
+   "display_only": true,
+   "display_unit": "ng.h.mL-1",
+   "factor": 1.0,
+   "si_unit": "1"
+  },
+  "response_unit": "g.day-1"
+ },
+ "x_axis": {
+  "display_unit": "ng.h.mL-1",
+  "factor": 1.0,
+  "label": "dose",
+  "per_s": 1.0,
+  "variable": "exposure"
+ },
+ "y_axis": {
+  "display_unit": "g.day-1",
+  "factor": 1.1574074074074074e-08,
+  "label": "24h urinary glucose excretion (24h-UGE)"
+ }
+}

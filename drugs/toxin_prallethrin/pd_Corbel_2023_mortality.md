@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper reports a dose-dependent relationship between prallethrin concentration (measured in µg/bottle) and mosquito mortality, but it does not explicitly state the underlying pharmacodynamic mechanism (such as specific production/elimination rates or Emax parameters) beyond the general concentration-response trend. No specific potency (e.g., LC50) or rate values for prallethrin alone are provided in the excerpts, although the text notes that pyrethroids generally have lower LC estimates compared to other tested insecticides.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Corbel_2023`
 - **model family:** `sigmoid_emax`
 - **driver:** `not_resolved`

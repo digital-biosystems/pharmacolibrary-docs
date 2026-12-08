@@ -13,6 +13,26 @@
   140.0,
   1400.0
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Yu_2019:other_prose",
+    "value_si": 5.5599999999999996e-05
+   },
+   {
+    "source": "Yu_2019:other_prose",
+    "value_si": 2.15
+   },
+   {
+    "source": "Yu_2019:other_prose",
+    "value_si": 1.12
+   },
+   {
+    "source": "Yu_2019:other_prose",
+    "value_si": 2.19
+   }
+  ]
+ },
  "parameters": {
   "Cl": 3.879166666666667e-05,
   "F": 1.0,

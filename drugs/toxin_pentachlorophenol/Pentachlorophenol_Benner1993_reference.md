@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Pentachlorophenol&quot;,&quot;href&quot;:&quot;drugs/toxin_pentachlorophenol/&quot;},{&quot;label&quot;:&quot;Benner_1993 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pentachlorophenol_Benner1993_reference&quot;,&quot;label&quot;:&quot;Benner_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_pentachlorophenol/Pentachlorophenol_Benner1993_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Pentachlorophenol_Nuutinen2003_reference&quot;,&quot;label&quot;:&quot;Nuutinen_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_pentachlorophenol/Pentachlorophenol_Nuutinen2003_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pentachlorophenol_Reigner1991_reference&quot;,&quot;label&quot;:&quot;Reigner_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_pentachlorophenol/Pentachlorophenol_Reigner1991_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pentachlorophenol_Reigner1992v2_reference&quot;,&quot;label&quot;:&quot;Reigner_1992_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_pentachlorophenol/Pentachlorophenol_Reigner1992v2_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pentachlorophenol_Nuutinen2003_reference&quot;,&quot;label&quot;:&quot;Nuutinen_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_pentachlorophenol/Pentachlorophenol_Nuutinen2003_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pentachlorophenol_Reigner1992v2_reference&quot;,&quot;label&quot;:&quot;Reigner_1992_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_pentachlorophenol/Pentachlorophenol_Reigner1992v2_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pentachlorophenol_Benner1993_reference&quot;,&quot;label&quot;:&quot;Benner_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_pentachlorophenol/Pentachlorophenol_Benner1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Pentachlorophenol_Reigner1991_reference&quot;,&quot;label&quot;:&quot;Reigner_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_pentachlorophenol/Pentachlorophenol_Reigner1991_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Pentachlorophenol — `Pentachlorophenol_Benner1993_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> Pentachlorophenol parameters were extracted from the abstract alone, preventing independent verification of the values.
 
-<div class="pk-model-meta" hidden drug="Pentachlorophenol" model-id="Pentachlorophenol_Benner1993_reference" status="extracted" stale="false" population="topsmelt (Atherinops affinis)" measured-compound="pentachlorophenol" parameterization="mechanistic" topology="retention"></div>
+<div class="pk-model-meta" hidden drug="Pentachlorophenol" model-id="Pentachlorophenol_Benner1993_reference" status="needs_review" stale="false" population="topsmelt (Atherinops affinis)" measured-compound="pentachlorophenol" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Benner DB, Tjeerdema RS. Toxicokinetics and biotransformation of pentachlorophenol in the topsmelt (Atherinops affinis). Journal of biochemical toxicology 8(3):111–117 (1993).
@@ -29,6 +29,8 @@ Benner DB, Tjeerdema RS. Toxicokinetics and biotransformation of pentachlorophen
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="kabs_pentachlorophenol kel_pentachlorophenol t1_2z_pentachlorophenol"></div>
 
 | label | parameter | value | unit |
@@ -41,7 +43,7 @@ Benner DB, Tjeerdema RS. Toxicokinetics and biotransformation of pentachlorophen
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.385). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.385). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,9 +53,13 @@ Benner DB, Tjeerdema RS. Toxicokinetics and biotransformation of pentachlorophen
 
 ### Reviewer guidance
 
+**Pentachlorophenol parameters were extracted from the abstract alone, preventing independent verification of the values.**
+
+The record was built from the paper's abstract, so summary statistics stand in for a fitted model. This caused a second reader to disagree on eight fields, including the absorption and elimination rate constants. The resulting cross-check agreement was 0.385, which is below the required threshold of 0.5. Extracted — pentachlorophenol: kabs 0.012 /h, kel 0.014 /h, t1/2z 52.7 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of excreted unchanged: this record has none, the second reading 64.9; it also differs on 7 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 
@@ -142,6 +148,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q57 | pass | [time] |  | ['Benner_1993:abstract'] |
 | C8_topology | pass |  |  |  |
 
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | retainedFraction (measured=pentachlorophenol) | retainedFraction |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict partial; agreement 0.385 (5 of 13 compared fields agree, 8 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.385 | cross-check agreement 0.385 is below 0.5: verdict partial; agreement 0.385 (5 of 13 compared fields agree, 8 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -162,6 +180,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_pentachlorophenol/Pentachlorophenol_Benner1993_reference/Pentachlorophenol_Benner1993_reference_sbml.zip" download>Pentachlorophenol_Benner1993_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_pentachlorophenol/Pentachlorophenol_Benner1993_reference/Pentachlorophenol_Benner1993_reference_cellml.zip" download>Pentachlorophenol_Benner1993_reference_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

@@ -59,7 +59,7 @@ Quinidine is a class IA antiarrhythmic medication indicated for atrial fibrillat
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:09 | 0:02 | 6/1/0 | 1/0/0 | 0/0/0 | 3,174/157 | einfracz / qwen3.8-27b | 23 | 21/4 | 6/4 | 0 |
+| 2026-12-07 19:40 | 0:01 | 6/1/0 | 1/0/0 | 0/0/0 | 1,470/83 | einfracz / qwen3.8-27b | 23 | 21/4 | 6/4 | 0 |
 
 ## Coverage
 
@@ -67,6 +67,16 @@ Quinidine is a class IA antiarrhythmic medication indicated for atrial fibrillat
 - **screened:** 20  ·  **relevant:** 7
 - **records:** 7  ·  extracted 0  ·  needs review 6  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Yamamoto_2016_PAGE.pdf` | Y Yamamoto et al., Development of a generic model for brai…, PAGE (2016) | popPK | 6 |  |  | The study reports population PK parameters (CLPL_ECF, QDIFF) for quinidine in rats, but the specific numeric values for quinidine are not explicitly listed in the provided text, only the generic model description and a mean for QDIFF. |
+
+<sub>queue written 2026-12-07 19:40 UTC</sub>
 
 ## Screened and excluded
 
@@ -76,6 +86,9 @@ Quinidine is a class IA antiarrhythmic medication indicated for atrial fibrillat
 | popPK | Kharasch_2004 | irrelevant | 0 | 0 | Quinidine is used as a P-gp inhibitor probe to study methadone pharmacokinetics, not as the subject drug for PK parameter estimation. |
 | popPK | Kilford_2025_PAGE | irrelevant | 2 | 0 | Quinidine is mentioned only as a P-gp inhibitor within a network of multiple drugs, not as the subject drug for PK parameter extraction, and no specific numeric PK values for quinidine are provided in the evidence. |
 | PGx | Kilford_2025_PAGE | not_relevant | 0 | 0 | The paper develops PBPK models for drug-drug interactions and only lists quinidine as a P-gp inhibitor modulator, not as the index drug, and does not report pharmacogenomic effects on quinidine's PK/PD. |
+| popPK | Liu_2017_PAGE | irrelevant | 3 | 1 | The paper reports only qualitative rankings of parameter influence from a global sensitivity analysis of a PBPK model, with no numeric PK parameter values provided for quinidine. |
+| popPK | Loer_2024_PAGE | irrelevant | 2 | 0 | Quinidine is listed only as a perpetrator drug in a CYP2D6 drug-drug-gene interaction network, not as the subject drug for which disposition parameters are reported. |
+| PGx | Loer_2024_PAGE | not_relevant | 0 | 0 | The paper uses quinidine as a perpetrator drug to inhibit CYP2D6 and affect other substrates, not as a victim drug where its own PK/PD is altered by a gene variant. |
 | popPK | Luo_2017 | irrelevant | 0 | 0 | The study is a computational simulation of cardiac electrophysiology (action potentials and re-entry) using quinidine as a channel blocker, and does not report pharmacokinetic parameters such as clearance, volume, or half-life. |
 | popPK | Nishimura_1990 | irrelevant | 0 | 0 | The study is an electrophysiological investigation of quinidine's mechanism of action on ion channels in rabbit tissue, not a pharmacokinetic study reporting disposition parameters. |
 | popPK | Nyberg_2016 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics and exposure-response of edoxaban, with quinidine mentioned only as a concomitant P-gp inhibitor for dose adjustment. |
@@ -84,10 +97,12 @@ Quinidine is a class IA antiarrhythmic medication indicated for atrial fibrillat
 | PD | Ohtani_1996 | not_relevant | 0 | 0 | The provided text is metadata for the GROBID software and does not contain any scientific content regarding quinidine or pharmacodynamics. |
 | popPK | Persoons_2021 | irrelevant | 0 | 0 | The study is an in-vitro antiviral efficacy assessment of quinoline analogues (including quinidine) against coronaviruses, reporting EC50 values rather than pharmacokinetic disposition parameters. |
 | popPK | Schlachter_2026 | irrelevant | 0 | 0 | The study reports population pharmacokinetic parameters for atogepant, with quinidine mentioned only as a co-administered drug affecting atogepant clearance. |
+| popPK | VanValkengoed_2024_PAGE | irrelevant | 1 | 0 | The study focuses on mechanistic CNS-PBPK modeling and in vitro data reliability, and does not report systemic population PK parameters (CL, V, etc.) for quinidine; it is a preclinical (rat) modeling study. |
 | popPK | Vazzana_2007 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological investigation of novel antiarrhythmic compounds using quinidine only as a comparator, with no pharmacokinetic parameters reported. |
 | PD | Vazzana_2007 | not_relevant | 4 | 2 | The text mentions dose-dependent effects and compares potency to quinidine but does not provide specific numeric PD parameters (EC50, Emax) or extractable concentration-effect curves for quinidine. |
 | popPK | Williams_1992 | irrelevant | 1 | 0 | The study models the pharmacokinetics of digoxin, using quinidine only as a covariate to explain changes in digoxin clearance, rather than reporting PK parameters for quinidine itself. |
 | popPK | Winkle_1975 | irrelevant | 0 | 0 | The paper is a general review of pharmacologic therapy for arrhythmias and does not report specific quantitative pharmacokinetic parameters for quinidine. |
+| popPK | Yamamoto_2016_PAGE | relevant | 6 | 2 | The study reports population PK parameters (CLPL_ECF, QDIFF) for quinidine in rats, but the specific numeric values for quinidine are not explicitly listed in the provided text, only the generic model description and a mean for QDIFF. |
 | popPK | Yin_2014 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of edoxaban, with quinidine serving only as a co-administered P-gp inhibitor to assess drug-drug interactions, not as the subject drug. |
 | PD | Yin_2014 | not_relevant | 0 | 0 | The paper analyzes the pharmacokinetics of edoxaban and its interaction with quinidine (as a P-gp inhibitor), but does not report a pharmacodynamic or exposure-response relationship for quinidine itself. |
 

@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01F&quot;,&quot;href&quot;:&quot;atc/L01F.md&quot;},{&quot;label&quot;:&quot;durvalumab&quot;,&quot;href&quot;:&quot;drugs/drug_durvalumab/&quot;},{&quot;label&quot;:&quot;Ogasawara_2020 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Durvalumab_Abegesah2025_reference&quot;,&quot;label&quot;:&quot;Abegesah_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_durvalumab/Durvalumab_Abegesah2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Durvalumab_Zhao2026_reference&quot;,&quot;label&quot;:&quot;Zhao_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_durvalumab/Durvalumab_Zhao2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Durvalumab_Ogasawara2020_reference&quot;,&quot;label&quot;:&quot;Ogasawara_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_durvalumab/Durvalumab_Ogasawara2020_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Durvalumab_Abegesah2025_reference&quot;,&quot;label&quot;:&quot;Abegesah_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_durvalumab/Durvalumab_Abegesah2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Durvalumab_Zhao2026_reference&quot;,&quot;label&quot;:&quot;Zhao_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_durvalumab/Durvalumab_Zhao2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # durvalumab — `Durvalumab_Ogasawara2020_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-> C2 negative clearance/volume in a covariate scenario or base (implausible — base value or shift is wrong).
-
-<div class="pk-model-meta" hidden drug="durvalumab" model-id="Durvalumab_Ogasawara2020_reference" status="rejected" stale="false" population="patients with hematologic malignancies" measured-compound="durvalumab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="durvalumab" model-id="Durvalumab_Ogasawara2020_reference" status="simulated" stale="false" population="patients with hematologic malignancies" measured-compound="durvalumab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Ogasawara K, Newhall K, Maxwell SE, Dell'Aringa J, Komashko V, Kilavuz N et al. Population Pharmacokinetics of an Anti-PD-L1 Antibody, Durvalumab in Patients with Hematologic Malignancies. Clinical pharmacokinetics 59(2):217–227 (2020).
@@ -19,19 +17,19 @@ Ogasawara K, Newhall K, Maxwell SE, Dell'Aringa J, Komashko V, Kilavuz N et al. 
 
 **Population:** patients with hematologic malignancies · condition hematologic malignancies · age group adult · n = 267.
 
-**Dosing:** 1500 mg, iv, multiple, every 672 h.
+**Dosing:** 1500 mg, iv, multiple, every 240 h.
 
 ## Model
 
-**Structure:** 2-compartment; no model was built for this record.  
+**Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted, plus 4 covariate effects.  
-**Availability:** No model was generated from this record.
+**Parameters:** 4 extracted, plus 4 covariate effects.  
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_durvalumab/Durvalumab_Ogasawara2020_reference/Durvalumab_Ogasawara2020_reference.svg" alt="Durvalumab_Ogasawara2020_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
-
-<div class="pk-prov-rows" hidden data-keys="cl_durvalumab v1_durvalumab q_durvalumab v2_durvalumab clb_durvalumab theta_q319_wt_durvalumab theta_clb_sex_durvalumab theta_q319_wt_durvalumab_2 theta_v1_sex_durvalumab"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_durvalumab v1_durvalumab q_durvalumab v2_durvalumab wt_on_clb_durvalumab sex_on_clb_durvalumab wt_on_vcc_durvalumab sex_on_vcc_durvalumab"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
@@ -39,17 +37,20 @@ Ogasawara K, Newhall K, Maxwell SE, Dell'Aringa J, Komashko V, Kilavuz N et al. 
 | TVVc, L | V1 | 4.63 | L | 2.1 |
 | TVQ, L/h | Q | 0.0376 | L/h | 11.6 |
 | TVVp, L | V2 | 2.68 | L | 6.3 |
-| ALB on CLb | CLb | -1.58 |  | 7.1 |
-| theta_q319_wt | theta_q319_wt | 0.581 |  | 15.5 |
-| theta_clb_sex | theta_clb_sex | 0.791 |  | 4.2 |
-| theta_q319_wt | theta_q319_wt | 0.451 |  | 18.9 |
-| theta_v1_sex | theta_v1_sex | 0.790 |  | 4.2 |
+| wt_on_clb | wt_on_clb | 0.581 |  | 15.5 |
+| sex_on_clb | sex_on_clb | 0.791 |  | 4.2 |
+| wt_on_vcc | wt_on_vcc | 0.451 |  | 18.9 |
+| sex_on_vcc | sex_on_vcc | 0.790 |  | 4.2 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_durvalumab/Durvalumab_Ogasawara2020_reference/Durvalumab_Ogasawara2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by qwen3.8-27b (not confirmed, agreement 0.522). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by qwen3.8-27b (not confirmed, agreement 0.522). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,13 +60,13 @@ Ogasawara K, Newhall K, Maxwell SE, Dell'Aringa J, Komashko V, Kilavuz N et al. 
 
 ### Reviewer guidance
 
-**C2 negative clearance/volume in a covariate scenario or base (implausible — base value or shift is wrong).**
+**Simulated; the covariate scenarios were not simulated (advisory).**
 
-Extracted — durvalumab: CL 0.0107 L/h, V1 4.63 L, Q 0.0376 L/h, V2 2.68 L, CLb -1.58.
+The base model was simulated, not the covariate effects the record defines.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of alb on clb: this record has -1.58, the second reading none; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -75,11 +76,10 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 | TVVc, L | `Q63` · V1 | 4.63 | L | 0.00463 | m3 | l | 2.1 | tv_prefix (0.95) | Tab3:row3:col1 |
 | TVQ, L/h | `Q30` · Q | 0.0376 | L/h | 1.044e-08 | m3/s | l/h | 11.6 | tv_prefix (0.95) | Tab3:row4:col1 |
 | TVVp, L | `Q64` · V2 | 2.68 | L | 0.00268 | m3 | l | 6.3 | tv_prefix (0.95) | Tab3:row5:col1 |
-| ALB on CLb | `Q23` · CLb | -1.58 |  |  |  |  | 7.1 | llm_confirmed (0.6) | Tab3:row6:col1 |
-| theta_q319_wt | `Q900` · theta_q319_wt | 0.581 |  |  |  |  | 15.5 |  | Tab3:row10:col1 |
-| theta_clb_sex | `Q900` · theta_clb_sex | 0.791 |  |  |  |  | 4.2 |  | Tab3:row11:col1 |
-| theta_q319_wt | `Q900` · theta_q319_wt | 0.451 |  |  |  |  | 18.9 |  | Tab3:row14:col1 |
-| theta_v1_sex | `Q900` · theta_v1_sex | 0.790 |  |  |  |  | 4.2 |  | Tab3:row15:col1 |
+| wt_on_clb | `Q900` · wt_on_clb | 0.581 |  |  |  |  | 15.5 |  | Tab3:row10:col1 |
+| sex_on_clb | `Q900` · sex_on_clb | 0.791 |  |  |  |  | 4.2 |  | Tab3:row11:col1 |
+| wt_on_vcc | `Q900` · wt_on_vcc | 0.451 |  |  |  |  | 18.9 |  | Tab3:row14:col1 |
+| sex_on_vcc | `Q900` · sex_on_vcc | 0.790 |  |  |  |  | 4.2 |  | Tab3:row15:col1 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -92,22 +92,26 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 - table section iiv: 'CL, CV%' routed out of structural estimates ('Inter-individual variability')
 - table section iiv: 'Vc, CV%' routed out of structural estimates ('Inter-individual variability')
 - table section residual_error: 'Log additive error' routed out of structural estimates ('Residual variability')
-- dropped duplicate Q23 ('IgG on CLb', value '0.258') — already have one for this compound
-- dropped duplicate Q23 ('sPD-L1 on CLb', value '0.0617') — already have one for this compound
-- dropped duplicate Q23 ('LDH on CLb', value '0.115') — already have one for this compound
-- dropped duplicate Q23 ('MDS/AML on CLb', value '1.26') — already have one for this compound
-- dropped duplicate Q63 ('ALB on Vcc', value '-0.566') — already have one for this compound
-- dropped duplicate Q63 ('MM on Vcc', value '0.820') — already have one for this compound
-- NIL: refused to back-fill base 'equation variable' from footnote/prose loose number -1.58 (source ['Tab3:footnote', 'Tab3:footnote']); the table cell was unparseable — needs review
+- column 'parameter estimates (%rse)' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- dropped unlinked row (NIL): 'ALB on CLb' — extend the ontology if this is a real PK parameter (source ['Tab3:row6:col1'])
+- dropped unlinked row (NIL): 'IgG on CLb' — extend the ontology if this is a real PK parameter (source ['Tab3:row7:col1'])
+- dropped unlinked row (NIL): 'sPD-L1 on CLb' — extend the ontology if this is a real PK parameter (source ['Tab3:row8:col1'])
+- dropped unlinked row (NIL): 'LDH on CLb' — extend the ontology if this is a real PK parameter (source ['Tab3:row9:col1'])
+- covariate level 'WT on CLb' → Q900:wt_on_clb = 0.581 (linear_fractional on Q22)
+- covariate level 'Sex on CLb' → Q900:sex_on_clb = 0.791 (linear_fractional on Q22)
+- dropped unlinked row (NIL): 'MDS/AML on CLb' — extend the ontology if this is a real PK parameter (source ['Tab3:row12:col1'])
+- dropped unlinked row (NIL): 'ALB on Vcc' — extend the ontology if this is a real PK parameter (source ['Tab3:row13:col1'])
+- covariate level 'WT on Vcc' → Q900:wt_on_vcc = 0.451 (linear_fractional on Q22)
+- covariate level 'Sex on Vcc' → Q900:sex_on_vcc = 0.790 (linear_fractional on Q22)
+- dropped unlinked row (NIL): 'MM on Vcc' — extend the ontology if this is a real PK parameter (source ['Tab3:row16:col1'])
+- NIL: refused to back-fill base 'NIL' from footnote/prose loose number -1.58 (source ['Tab3:footnote', 'Tab3:footnote']); the table cell was unparseable — needs review
 - NIL: refused to back-fill base 'NIL' from footnote/prose loose number 0.258 (source ['Tab3:footnote']); the table cell was unparseable — needs review
-- NIL: refused to back-fill base 'equation variable' from footnote/prose loose number 0.0617 (source ['Tab3:footnote']); the table cell was unparseable — needs review
+- NIL: refused to back-fill base 'NIL' from footnote/prose loose number 0.0617 (source ['Tab3:footnote']); the table cell was unparseable — needs review
 - NIL: refused to back-fill base 'NIL' from footnote/prose loose number 0.115 (source ['Tab3:footnote']); the table cell was unparseable — needs review
-- NIL: refused to back-fill base 'equation variable' from footnote/prose loose number 0.581 (source ['Tab3:footnote', 'Tab3:footnote']); the table cell was unparseable — needs review
+- NIL: refused to back-fill base 'NIL' from footnote/prose loose number 0.581 (source ['Tab3:footnote', 'Tab3:footnote']); the table cell was unparseable — needs review
 - NIL: refused to back-fill base 'NIL' from footnote/prose loose number 0.791 (source ['Tab3:footnote', 'Tab3:footnote']); the table cell was unparseable — needs review
 - NIL: refused to back-fill base 'NIL' from footnote/prose loose number 1.26 (source ['Tab3:footnote']); the table cell was unparseable — needs review
 - NIL: refused to back-fill base 'NIL' from footnote/prose loose number 0.82 (source ['Tab3:footnote']); the table cell was unparseable — needs review
-- covariate effect for Q319 has no base parameter row (kept as unattached equation-variable)
-- implicit units: 'ALB on CLb' — the LLM proposed 'unitless', whose dimension does not fit Q23; left unset
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=durvalumab
 - molar mass: none found for 'durvalumab' — its concentrations stay mass-only
 
@@ -169,20 +173,31 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |
+| C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C2_base_sign_Q23 | fail |  | -1.58 |  |
+| C2_reference | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Tab3:row2:col1'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Tab3:row4:col1'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Tab3:row3:col1'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Tab3:row5:col1'] |
-| C5_unit_missing_Q23 | fail | [length] ** 3 / [time] |  | ['Tab3:row6:col1'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | -1.58 | ['Tab3:row6:col1'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.0107 | ['Tab3:row2:col1'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 0.0107 L/h | ['Tab3:row2:col1'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 4.63 L | ['Tab3:row3:col1'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 2.68 L | ['Tab3:row5:col1'] |
+
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | note |
+|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_output_variable |  | pass | C_central (measured=durvalumab) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered | all structural parameters accounted for |
+| T3_topology_template |  | pass | 2C → PK_2C* | PK_2C | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  |  | no engineer deviations to adjudicate |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -194,13 +209,71 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_durvalumab/Durvalumab_Ogasawara2020_reference/Durvalumab_Ogasawara2020_reference_modelica.zip" download>Durvalumab_Ogasawara2020_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_durvalumab/Durvalumab_Ogasawara2020_reference/Durvalumab_Ogasawara2020_reference_fmi.zip" download>Durvalumab_Ogasawara2020_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_2C.fmu" download>PK_2C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_durvalumab/Durvalumab_Ogasawara2020_reference/Durvalumab_Ogasawara2020_reference_matlab.zip" download>Durvalumab_Ogasawara2020_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_durvalumab/Durvalumab_Ogasawara2020_reference/Durvalumab_Ogasawara2020_reference_matlab_simbio.zip" download>Durvalumab_Ogasawara2020_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_durvalumab/Durvalumab_Ogasawara2020_reference/Durvalumab_Ogasawara2020_reference_sbml.zip" download>Durvalumab_Ogasawara2020_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_durvalumab/Durvalumab_Ogasawara2020_reference/Durvalumab_Ogasawara2020_reference_cellml.zip" download>Durvalumab_Ogasawara2020_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_durvalumab/Durvalumab_Ogasawara2020_reference/Durvalumab_Ogasawara2020_reference_nlmixr2.zip" download>Durvalumab_Ogasawara2020_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+</tbody></table>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
+</div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | dosing | `F` | 1 | 1 |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 0.0015 | kg |
+| input | model | `Cl` | 2.972e-09 | m3/s |
+| input | model | `VdPerKg` | 6.614e-05 | m3/kg |
+| input | model | `VdpPerKg` | 3.829e-05 | m3/kg |
+| input | model | `k12` | 1.044e-08 | m3/s |
+| input | model | `k21` | 1.044e-08 | m3/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `central.C` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Ogasawara K, Newhall K, Maxwell SE, Dell'Aringa J, Komashko V, Kilavuz N et al. Population Pharmacokinetics of an Anti-PD-L1 Antibody, Durvalumab in Patients with Hematologic Malignancies. Clinical pharmacokinetics 59(2):217–227 (2020). [doi:10.1007/s40262-019-00804-x](https://doi.org/10.1007/s40262-019-00804-x)
+
+**This record:** Pharmacolibrary, model `Durvalumab_Ogasawara2020_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_durvalumab/Durvalumab_Ogasawara2020_reference>
+
+```bibtex
+@misc{pharmacolibrary_DurvalumabOgasawara2020reference,
+  title  = {{Pharmacolibrary model Durvalumab_Ogasawara2020_reference}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_durvalumab/Durvalumab_Ogasawara2020_reference},
+  note   = {Parameters from doi:10.1007/s40262-019-00804-x},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: intravenous** — 1500 mg infusion over 10 min, single dose. Dose in the paper: 1500 mg.
+
+<dbs-fmusim paramsurl="drugs/drug_durvalumab/Durvalumab_Ogasawara2020_reference/Durvalumab_Ogasawara2020_reference_params.json" metaurl="assets/fmu/PK_2C.vr.json" wasmurl="assets/fmu/PK_2C.js" controlsurl="drugs/drug_durvalumab/Durvalumab_Ogasawara2020_reference/Durvalumab_Ogasawara2020_reference_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C` · parameters `Durvalumab_Ogasawara2020_reference_params.json` · controls `Durvalumab_Ogasawara2020_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

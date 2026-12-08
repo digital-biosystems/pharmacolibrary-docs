@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper discusses linezolid's pharmacokinetic properties, such as tissue penetration and concentration ranges (3.54–16.2 µg/mL), but does not describe a specific pharmacodynamic model linking these concentrations to the Mycobacterium tuberculosis kill rate. Consequently, no mechanism, potency (e.g., IC50, EC50), or rate values (e.g., kin, kout) for this relationship are provided in the excerpt.
+> The provided text does not contain a pharmacodynamic model for linezolid; it only discusses the drug's tissue distribution properties, such as its concentration in macrophages and its cerebrospinal fluid-to-plasma ratio.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Deshpande_2016`
 - **model family:** `unknown`
@@ -50,6 +50,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -61,5 +62,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blinezolid%5D%20pd_Deshpande_2016_Mycobacterium_tuberculosis_kill_rate&body=Drug%3A%20linezolid%0ARecord%3A%20pd_Deshpande_2016_Mycobacterium_tuberculosis_kill_rate%0APaper%3A%20Deshpande_2016%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_linezolid/pd_Deshpande_2016_Mycobacterium_tuberculosis_kill_rate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blinezolid%5D%20pd_Deshpande_2016_Mycobacterium_tuberculosis_kill_rate&amp;body=Drug%3A%20linezolid%0ARecord%3A%20pd_Deshpande_2016_Mycobacterium_tuberculosis_kill_rate%0APaper%3A%20Deshpande_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_linezolid%2Fpd_Deshpande_2016_Mycobacterium_tuberculosis_kill_rate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Linezolid](drugs/toxin_linezolid/)</sub>

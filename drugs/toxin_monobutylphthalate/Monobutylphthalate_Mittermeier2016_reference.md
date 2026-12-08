@@ -25,9 +25,13 @@ Mittermeier A, Völkel W, Fromme H. Kinetics of the phthalate metabolites mono-2
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_monobutylphthalate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean elimination half-life of D4-MEHP | t1/2z | 3.5 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_monobutylphthalate/Monobutylphthalate_Mittermeier2016_reference/Monobutylphthalate_Mittermeier2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 
@@ -129,6 +133,7 @@ The base model was simulated, not the covariate effects the record defines. Only
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_monobutylphthalate/Monobutylphthalate_Mittermeier2016_reference/Monobutylphthalate_Mittermeier2016_reference_sbml.zip" download>Monobutylphthalate_Mittermeier2016_reference_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_monobutylphthalate/Monobutylphthalate_Mittermeier2016_reference/Monobutylphthalate_Mittermeier2016_reference_cellml.zip" download>Monobutylphthalate_Mittermeier2016_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -180,5 +185,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmonobutylphthalate%5D%20Monobutylphthalate_Mittermeier2016_reference&body=Drug%3A%20monobutylphthalate%0ARecord%3A%20Monobutylphthalate_Mittermeier2016_reference%0APaper%3A%20Mittermeier_2016%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_monobutylphthalate/Monobutylphthalate_Mittermeier2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmonobutylphthalate%5D%20Monobutylphthalate_Mittermeier2016_reference&amp;body=Drug%3A%20monobutylphthalate%0ARecord%3A%20Monobutylphthalate_Mittermeier2016_reference%0APaper%3A%20Mittermeier_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_monobutylphthalate%2FMonobutylphthalate_Mittermeier2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 20:21 UTC</sub>

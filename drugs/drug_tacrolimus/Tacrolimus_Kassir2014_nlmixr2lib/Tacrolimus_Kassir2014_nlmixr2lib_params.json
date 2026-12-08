@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 5 mg oral (L04AD02)",
+ "model_id": "Tacrolimus_Kassir2014_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.8040182
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.361111111111111e-06,
+  "F": 1.0,
+  "MM": 0.8040182,
+  "Tlag": 1558.8,
+  "VdPerKg": 0.00044714285714285716,
+  "VdpPerKg": 0.004142857142857143,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 5e-06,
+  "k12": 8.527777777777779e-06,
+  "k21": 8.527777777777779e-06,
+  "ka": 9.5e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 7272.144288577154
+ },
+ "reference_peaks": {
+  "C_central": 2.609246438789684e-05
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

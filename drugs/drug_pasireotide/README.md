@@ -20,12 +20,13 @@ Pasireotide is a somatostatin analogue that treats Cushing’s disease and acrom
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| pasireotide | parent | 1047.21 | C58H66N10O9 | DrugBank | [9941444](https://pubchem.ncbi.nlm.nih.gov/compound/9941444) | Nedelman_2018 |
+| pasireotide | parent | 1047.21 | C58H66N10O9 | DrugBank | [9941444](https://pubchem.ncbi.nlm.nih.gov/compound/9941444) | Nedelman_2013_ACoP, Nedelman_2018 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Nedelman_2013_ACoP_reference](drugs/drug_pasireotide/Pasireotide_Nedelman2013_reference.md) | — | 1-compartment (no model) | 3 | Jerry R. Nedelman et al., The Population Pharmacokinetics of Subc… (2013) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Nedelman_2018_reference](drugs/drug_pasireotide/Pasireotide_Nedelman2018_reference.md) | — | 1-compartment (no model) | 0 | Nedelman J et al., Population Pharmacokinetics of Subcutan…, Clinical pharmacokinetics (2018) | [10.1007/s40262-017-0600-y](https://doi.org/10.1007/s40262-017-0600-y) |
 
 ## Pharmacodynamics (PD)
@@ -47,13 +48,13 @@ Pasireotide is a somatostatin analogue that treats Cushing’s disease and acrom
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 09:50 | 1:11 | 0/1/0 | 2/0/0 | 0/0/0 | 126,539/7,621 | einfracz / qwen3.8-27b | 3 | 1/2 | 3/0 | 0 |
+| 2026-12-07 17:13 | 0:01 | 1/1/0 | 2/0/0 | 0/0/0 | 3,311/28 | einfracz / qwen3.8-27b | 3 | 1/2 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 5 matched, 5 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -62,9 +63,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Nedelman_2018.pdf` | Nedelman J et al., Population Pharmacokinetics of Subcutan…, Clinical pharmacokinetics (2018) | popPK | 10 | [10.1007/s40262-017-0600-y](https://doi.org/10.1007/s40262-017-0600-y) | [29032486](https://pubmed.ncbi.nlm.nih.gov/29032486) | The paper reports quantitative population pharmacokinetic parameters (CL/F, V) for pasireotide with specific numeric values in the text. |
+| `Nedelman_2013_ACoP.pdf` | Jerry R. Nedelman et al., The Population Pharmacokinetics of Subc… (2013) | popPK | 10 |  |  | The paper presents a population pharmacokinetic analysis of pasireotide with specific numeric values for volume (V2/F, V4/F), intercompartmental clearance (Q4/F), and elimination rate constants (k24, k42) provided in the evidence table, though primary clearance (CL/F) and absorption (ka) values are described qualitatively or by ratio rather than as absolute numeric estimates. |
 
-<sub>queue written 2026-10-07 09:49 UTC</sub>
+<sub>queue written 2026-12-07 17:12 UTC</sub>
 
 ## Screened and excluded
 
@@ -80,4 +81,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpasireotide%5D&amp;body=Drug%3A%20pasireotide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pasireotide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 09:49 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 17:12 UTC</sub>

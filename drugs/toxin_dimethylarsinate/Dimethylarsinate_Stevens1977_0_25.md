@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The volume of distribution for dimethylarsinate was rejected due to unit mg/kg conflicting with the required volume dimension.
 
 <div class="pk-model-meta" hidden drug="Dimethylarsinate" model-id="Dimethylarsinate_Stevens1977_0_25" status="rejected" stale="false" population="Male Sherman rats" measured-compound="Cacodylic acid" parameterization="mechanistic" topology="1C"></div>
 
@@ -53,9 +53,13 @@ Stevens JT, Hall LL, Farmer JD, DiPasquale LC, Chernoff N, Durham WF. Dispositio
 
 ### Reviewer guidance
 
+**The volume of distribution for dimethylarsinate was rejected due to unit mg/kg conflicting with the required volume dimension.**
+
+The extracted volume of distribution for dimethylarsinate is 0.22 with units of mg/kg. This mass-based unit dimension conflicts with the required volume dimension for the parameter. Additionally, the value 0.25 was incorrectly identified as a separate study population rather than a table statistic. Extracted — dimethylarsinate: V 0.22 mg/kg.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Cacodylic acid, the second reading Dimethylarsinate; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

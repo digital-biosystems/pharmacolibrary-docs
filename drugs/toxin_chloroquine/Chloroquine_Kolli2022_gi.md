@@ -33,6 +33,8 @@ Kolli AR, Semren TZ, Bovard D, Majeed S, van der Toorn M, Scheuner S et al. Pulm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_chloroquine qb_chloroquine kp_chloroquine cl_chloroquine kabs_chloroquine tlag_chloroquine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tissue volume (%V) | V | 13.1 | %V |
@@ -41,6 +43,8 @@ Kolli AR, Semren TZ, Bovard D, Majeed S, van der Toorn M, Scheuner S et al. Pulm
 | Q1CQF | CL | 47.2 | L/h |
 | ka | kabs | 0.943 | hour−1 |
 | Artemisinin Lag phase [h] DVA(experimental) | tlag | 0.0 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_chloroquine/Chloroquine_Kolli2022_gi/Chloroquine_Kolli2022_gi_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -172,6 +176,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -183,5 +188,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bchloroquine%5D%20Chloroquine_Kolli2022_gi&body=Drug%3A%20chloroquine%0ARecord%3A%20Chloroquine_Kolli2022_gi%0APaper%3A%20Kolli_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_chloroquine/Chloroquine_Kolli2022_gi%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bchloroquine%5D%20Chloroquine_Kolli2022_gi&amp;body=Drug%3A%20chloroquine%0ARecord%3A%20Chloroquine_Kolli2022_gi%0APaper%3A%20Kolli_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_chloroquine%2FChloroquine_Kolli2022_gi%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 05:11 UTC</sub>

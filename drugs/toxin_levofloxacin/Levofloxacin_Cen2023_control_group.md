@@ -29,6 +29,8 @@ Cen Y, Shan Y, Zhao J, Xu X, Nie Z, Zhang J. Multiple drug transporters contribu
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cmax_levofloxacin tmax_levofloxacin auclast_levofloxacin auc_levofloxacin t1_2z_levofloxacin mrt_levofloxacin kp_levofloxacin cl_levofloxacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C max | Cmax | 10.21 | μg/ml |
@@ -39,6 +41,8 @@ Cen Y, Shan Y, Zhao J, Xu X, Nie Z, Zhang J. Multiple drug transporters contribu
 | MRT | MRT | 73.34 | min |
 | K p,uu,CSF | Kp | 41.2 |  |
 | levofloxacin clearance | CL | 0.04 | L/hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_levofloxacin/Levofloxacin_Cen2023_control_group/Levofloxacin_Cen2023_control_group_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -156,6 +160,7 @@ Cen Y, Shan Y, Zhao J, Xu X, Nie Z, Zhang J. Multiple drug transporters contribu
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_levofloxacin/Levofloxacin_Cen2023_control_group/Levofloxacin_Cen2023_control_group_sbml.zip" download>Levofloxacin_Cen2023_control_group_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_levofloxacin/Levofloxacin_Cen2023_control_group/Levofloxacin_Cen2023_control_group_cellml.zip" download>Levofloxacin_Cen2023_control_group_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -207,5 +212,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevofloxacin%5D%20Levofloxacin_Cen2023_control_group&body=Drug%3A%20levofloxacin%0ARecord%3A%20Levofloxacin_Cen2023_control_group%0APaper%3A%20Cen_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_levofloxacin/Levofloxacin_Cen2023_control_group%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevofloxacin%5D%20Levofloxacin_Cen2023_control_group&amp;body=Drug%3A%20levofloxacin%0ARecord%3A%20Levofloxacin_Cen2023_control_group%0APaper%3A%20Cen_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_levofloxacin%2FLevofloxacin_Cen2023_control_group%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-19 08:51 UTC</sub>

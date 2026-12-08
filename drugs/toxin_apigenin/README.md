@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Apigenin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Apigenin_Dai2026_reference&quot;,&quot;label&quot;:&quot;Dai_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_apigenin/Apigenin_Dai2026_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Apigenin_Wu2024v2_apnps_lut_metabolite&quot;,&quot;label&quot;:&quot;Wu_2024_2_apnps_lut_metabolite&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_apigenin/Apigenin_Wu2024v2_apnps_lut_metabolite.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Apigenin_Wu2024v2_lutps&quot;,&quot;label&quot;:&quot;Wu_2024_2_lutps&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_apigenin/Apigenin_Wu2024v2_lutps.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Apigenin_Dai2026_reference&quot;,&quot;label&quot;:&quot;Dai_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_apigenin/Apigenin_Dai2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Apigenin_Wu2024v2_apnps_lut_metabolite&quot;,&quot;label&quot;:&quot;Wu_2024_2_apnps_lut_metabolite&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_apigenin/Apigenin_Wu2024v2_apnps_lut_metabolite.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Apigenin_Wu2024v2_lutps&quot;,&quot;label&quot;:&quot;Wu_2024_2_lutps&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_apigenin/Apigenin_Wu2024v2_lutps.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Apigenin
 
@@ -33,7 +33,7 @@ Apigenin is a plant-derived flavonoid that has significant promise as a skin can
 
 ## Start here
 
-> **Dai_2026_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> mice. [Run it in the simulator](drugs/toxin_apigenin/Apigenin_Dai2026_reference.md?tab=Simulation) · [record](drugs/toxin_apigenin/Apigenin_Dai2026_reference.md)
+> **Dai_2026_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> mice. [Run it in the simulator](drugs/toxin_apigenin/Apigenin_Dai2026_reference.md?tab=Simulation) · [record](drugs/toxin_apigenin/Apigenin_Dai2026_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -41,9 +41,9 @@ Apigenin is a plant-derived flavonoid that has significant promise as a skin can
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Dai_2026_reference](drugs/toxin_apigenin/Apigenin_Dai2026_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Dai R et al., Apigenin ameliorates postoperative infl…, Frontiers in immunology (2026) | [10.3389/fimmu.2026.1726917](https://doi.org/10.3389/fimmu.2026.1726917) |
-| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Wu_2024_2_apnps_lut_metabolite](drugs/toxin_apigenin/Apigenin_Wu2024v2_apnps_lut_metabolite.md) | ▶ model + simulator | retention, 1 pool | 1 | Wu S et al., Monophosphate Derivatives of Luteolin a…, Antioxidants (Basel, Switze… (2024) | [10.3390/antiox13121530](https://doi.org/10.3390/antiox13121530) |
-| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [↳ lutps](drugs/toxin_apigenin/Apigenin_Wu2024v2_lutps.md) | ▶ model + simulator | retention, 1 pool | 1 |  |  |
+| <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: T1_tmax</sub> | [Dai_2026_reference](drugs/toxin_apigenin/Apigenin_Dai2026_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Dai R et al., Apigenin ameliorates postoperative infl…, Frontiers in immunology (2026) | [10.3389/fimmu.2026.1726917](https://doi.org/10.3389/fimmu.2026.1726917) |
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: T1_tmax</sub> | [Wu_2024_2_apnps_lut_metabolite](drugs/toxin_apigenin/Apigenin_Wu2024v2_apnps_lut_metabolite.md) | ▶ model + simulator | retention, 1 pool | 1 | Wu S et al., Monophosphate Derivatives of Luteolin a…, Antioxidants (Basel, Switze… (2024) | [10.3390/antiox13121530](https://doi.org/10.3390/antiox13121530) |
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: T1_tmax</sub> | [↳ lutps](drugs/toxin_apigenin/Apigenin_Wu2024v2_lutps.md) | ▶ model + simulator | retention, 1 pool | 1 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C2 negative clearance/volume in a covariate scenario or base (implausible — bas…</sub> | [↳ apn](drugs/toxin_apigenin/Apigenin_Wu2024v2_apn.md) | — | retention function (no model) | 5 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C2 negative clearance/volume in a covariate scenario or base (implausible — bas…</sub> | [↳ apn7g_apn](drugs/toxin_apigenin/Apigenin_Wu2024v2_apn7g_apn.md) | — | retention function (no model) | 5 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C2 negative clearance/volume in a covariate scenario or base (implausible — bas…</sub> | [↳ apn7g_lut_metabolite](drugs/toxin_apigenin/Apigenin_Wu2024v2_apn7g_lut_metabolite.md) | — | retention function (no model) | 5 |  |  |
@@ -61,11 +61,26 @@ Apigenin is a plant-derived flavonoid that has significant promise as a skin can
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lin_2002_xanthine_oxidase_inhibition](drugs/toxin_apigenin/pd_Lin_2002_xanthine_oxidase_inhibition.md) | xanthine oxidase inhibition ← apigenin · inhibition effect | — | Lin CM et al., Prevention of cellular ROS damage by is…, Planta medica (2002) | [10.1055/s-2002-26753](https://doi.org/10.1055/s-2002-26753) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Lin_2002_xanthine_oxidase_inhibition](drugs/toxin_apigenin/pd_Lin_2002_xanthine_oxidase_inhibition.md) | xanthine oxidase inhibition ← apigenin · inhibition effect | — | Lin CM et al., Prevention of cellular ROS damage by is…, Planta medica (2002) | [10.1055/s-2002-26753](https://doi.org/10.1055/s-2002-26753) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Li_2009_CK_2](drugs/toxin_apigenin/pd_Li_2009_CK_2.md) | recombinant CK 2 holoenzyme activity ← apigenin · categorical (graded) response model | — | Li C et al., Structure-activity relationship of 7 fl…, Zhong nan da xue xue bao. Y… (2009) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Wang_2025_PhenoAgeAccel](drugs/toxin_apigenin/pd_Wang_2025_PhenoAgeAccel.md) | PhenoAgeAccel ← apigenin · categorical (graded) response model | — | Wang X et al., Associations of dietary flavones, parti…, Medicine (2025) | [10.1097/MD.0000000000046520](https://doi.org/10.1097/MD.0000000000046520) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Zhang_2026_KDM](drugs/toxin_apigenin/pd_Zhang_2026_KDM.md) | accelerated aging defined by KDM ← apigenin · categorical (graded) response model | — | Zhang B et al., Interpretable machine learning with SHA…, Experimental gerontology (2026) | [10.1016/j.exger.2026.113168](https://doi.org/10.1016/j.exger.2026.113168) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Zhang_2026_PhenoAge](drugs/toxin_apigenin/pd_Zhang_2026_PhenoAge.md) | accelerated aging defined by Phenotypic Age (PhenoAge) ← apigenin · categorical (graded) response model | — | Zhang B et al., Interpretable machine learning with SHA…, Experimental gerontology (2026) | [10.1016/j.exger.2026.113168](https://doi.org/10.1016/j.exger.2026.113168) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=apigenin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | lung | `CYP1B1` inhibitor | DrugBank actor |
+| metabolism | skin | `CYP1B1` inhibitor | DrugBank actor |
+| — | adipose tissue | `CYP19A1` inhibitor | DrugBank actor |
+| — | ovary | `CYP19A1` inhibitor | DrugBank actor |
+| — | prostate gland | `AR` inhibitor | DrugBank actor |
+| — | testis | `CYP19A1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: AKR1B1 (inhibitor), CDK6 (inhibitor), CSNK2A1 (inhibitor), HSD17B1 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -85,7 +100,7 @@ Apigenin is a plant-derived flavonoid that has significant promise as a skin can
 
 - **PubMed hits:** 396 matched, 195 returned
 - **screened:** 7  ·  **relevant:** 7
-- **records:** 15  ·  extracted 3  ·  needs review 0  ·  rejected 12  ·  stale 0
+- **records:** 15  ·  extracted 0  ·  needs review 3  ·  rejected 12  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

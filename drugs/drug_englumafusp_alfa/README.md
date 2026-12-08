@@ -17,7 +17,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Krishnan_2025_PAGE_2_reference](drugs/drug_englumafusp_alfa/EnglumafuspAlfa_Krishnan2025_reference.md) | — | 2-compartment (no model) | 5 | Sreenath Krishnan et al., An Integrative Pharmacometric Approach…, PAGE (2025) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints pa…</sub><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'Vm' 0.781 L/day…</sub> | [Krishnan_2025_PAGE_2_reference](drugs/drug_englumafusp_alfa/EnglumafuspAlfa_Krishnan2025_reference.md) | — | 2-compartment (no model) | 3 | Sreenath Krishnan et al., An Integrative Pharmacometric Approach…, PAGE (2025) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -31,13 +31,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:20 | 0:39 | 0/1/0 | 0/0/0 | 0/0/0 | 23,782/7,488 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 02:20 | 0:39 | 1/0/0 | 0/0/0 | 0/0/0 | 23,782/7,488 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

@@ -1,0 +1,83 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Metformin_and_evogliptin_independent",
+ "combination": "drug_metformin_and_evogliptin",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 15,
+   "dose_mg": 1000.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_metformin",
+   "drugbank_id": "DB00331",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Metformin_Nikolaidis2026_base",
+   "molar_mass_kg_per_mol": 0.1291636,
+   "name": "metformin",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_metformin/Metformin_Nikolaidis2026_base",
+   "paramsurl": "drugs/drug_metformin_and_evogliptin/combination/Metformin_Nikolaidis2026_base_params.json",
+   "population": "healthy men",
+   "record_key": "Nikolaidis_2026::base",
+   "review_status": "simulated",
+   "route": "oral",
+   "runner_up": "Metformin_Nikolaidis2026_final",
+   "selection_reason": "ranked first: simulated, healthy men, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  },
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 5.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_evogliptin",
+   "drugbank_id": "DB12625",
+   "metaurl": "assets/fmu/PK_2C_enteral.vr.json",
+   "model_id": "Evogliptin_Kim2025_reference",
+   "molar_mass_kg_per_mol": 0.40143,
+   "name": "evogliptin",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_evogliptin/Evogliptin_Kim2025_reference",
+   "paramsurl": "drugs/drug_metformin_and_evogliptin/combination/Evogliptin_Kim2025_reference_params.json",
+   "population": "patients with varying degrees of renal disease and healthy subjects",
+   "record_key": "Kim_2025::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, patients with varying degrees of renal disease and healthy subjects, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 518400.0,
+   "template": "PK_2C_enteral",
+   "template_fmu": "PK_2C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_2C_enteral.js"
+  }
+ ],
+ "generic_name": "metformin and evogliptin",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "none_recorded"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 518400.0,
+ "warnings": [
+  "population differs: healthy men vs patients with varying degrees of renal disease and healthy subjects",
+  "doses not from the product label: metformin paper, evogliptin paper",
+  "needs review: evogliptin"
+ ],
+ "weight_kg": 70.0
+}

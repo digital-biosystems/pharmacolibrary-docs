@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01E&quot;,&quot;href&quot;:&quot;atc/L01E.md&quot;},{&quot;label&quot;:&quot;lorlatinib&quot;,&quot;href&quot;:&quot;drugs/drug_lorlatinib/&quot;},{&quot;label&quot;:&quot;Chen_2021 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lorlatinib_Hibma2022_reference&quot;,&quot;label&quot;:&quot;Hibma_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lorlatinib/Lorlatinib_Hibma2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Chen_2021_2_TEAE&quot;,&quot;label&quot;:&quot;Chen_2021_2 \u00b7 TEAE&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lorlatinib/pd_Chen_2021_2_TEAE.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Chen_2021_2_hypercholesterolemia_grade_3&quot;,&quot;label&quot;:&quot;Chen_2021_2 \u00b7 hypercholesterolemia grade \u2265 3&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lorlatinib/pd_Chen_2021_2_hypercholesterolemia_grade_3.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lorlatinib_Chen2021_reference&quot;,&quot;label&quot;:&quot;Chen_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lorlatinib/Lorlatinib_Chen2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Lorlatinib_Hibma2022_reference&quot;,&quot;label&quot;:&quot;Hibma_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lorlatinib/Lorlatinib_Hibma2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Chen_2021_2_TEAE&quot;,&quot;label&quot;:&quot;Chen_2021_2 \u00b7 TEAE&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lorlatinib/pd_Chen_2021_2_TEAE.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Chen_2021_2_hypercholesterolemia_grade_3&quot;,&quot;label&quot;:&quot;Chen_2021_2 \u00b7 hypercholesterolemia grade \u2265 3&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lorlatinib/pd_Chen_2021_2_hypercholesterolemia_grade_3.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # lorlatinib — `Lorlatinib_Chen2021_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q22 unit mg ([mass]) vs [length] ** 3 / [time].
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000606, model 6.21e-05); f use library defaults, not estimates from this paper (+3 more).
 
-<div class="pk-model-meta" hidden drug="lorlatinib" model-id="Lorlatinib_Chen2021_reference" status="rejected" stale="false" population="patients with non-small cell lung cancer and healthy participants" measured-compound="lorlatinib" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="lorlatinib" model-id="Lorlatinib_Chen2021_reference" status="needs_review" stale="false" population="patients with non-small cell lung cancer and healthy participants" measured-compound="lorlatinib" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Chen J, Houk B, Pithavala YK, Ruiz-Garcia A. Population pharmacokinetic model with time-varying clearance for lorlatinib using pooled data from patients with non-small cell lung cancer and healthy participants. CPT: pharmacometrics & systems pharmacology 10(2):148–160 (2021).
@@ -19,19 +19,21 @@ Chen J, Houk B, Pithavala YK, Ruiz-Garcia A. Population pharmacokinetic model wi
 
 **Population:** patients with non-small cell lung cancer and healthy participants · condition non-small cell lung cancer · age group adult.
 
-**Dosing:** 10, 100, 200 mg, oral, multiple, every 24 h.
+**Dosing:** 10, 100, 150, 200 mg, oral, multiple, every 24 h.
 
 ## Model
 
-**Structure:** 1-compartment; no model was built for this record.  
-**Parameterization:** CL/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 7 extracted, plus 1 covariate effect.  
-**Availability:** No model was generated from this record.
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
+**Parameterization:** mechanistic.  
+**Parameters:** 7 extracted, plus 2 covariate effects.  
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_lorlatinib/Lorlatinib_Chen2021_reference/Lorlatinib_Chen2021_reference.svg" alt="Lorlatinib_Chen2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="q_lorlatinib v2_lorlatinib kabs_lorlatinib v3_lorlatinib d1_lorlatinib cl_f_lorlatinib cl_lorlatinib theta_q900_category_lorlatinib ind_lorlatinib f_lorlatinib"></div>
+<div class="pk-prov-rows" hidden data-keys="q_lorlatinib v2_lorlatinib kabs_lorlatinib v3_lorlatinib d1_lorlatinib fab_lorlatinib cl_lorlatinib theta_q317_category_lorlatinib theta_q900_category_lorlatinib ind_lorlatinib"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -40,17 +42,21 @@ Chen J, Houk B, Pithavala YK, Ruiz-Garcia A. Population pharmacokinetic model wi
 | θ ka (h−1) | kabs | 3.113 | h−1 |
 | θ V3 (L) | V3 | 154.905 | L |
 | θ D1 (h) | D1 | 1.148 | h |
-| θCLMX (L/h) | CL/F | 14.472 | L/h |
-| θ TDOSE on CL | CL | 0.001 | mg |
-| theta_q900_category | theta_q900_category | 0.115 |  |
+| θ F | Fab | 0.759 | mg |
+| θCLMX (L/h) | CL | 14.472 | L/h |
+| theta_q317_category | theta_q317_category | 0.115 |  |
+| theta_q900_category | theta_q900_category | 0.438 |  |
 | θ IND | θ IND | 0.02 |  |
-| θ F | θ F | 0.759 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lorlatinib/Lorlatinib_Chen2021_reference/Lorlatinib_Chen2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5), qwen3.8-27b (not confirmed, agreement 0.632). Primary extraction retained.">cross-check: disputed 0/2</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5), qwen3.8-27b (not confirmed, agreement 0.632). Primary extraction retained.">cross-check: disputed 0/2</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,9 +66,9 @@ Chen J, Houk B, Pithavala YK, Ruiz-Garcia A. Population pharmacokinetic model wi
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q22 unit mg ([mass]) vs [length] ** 3 / [time].**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000606, model 6.21e-05); f use library defaults, not estimates from this paper (+3 more).**
 
-A reported unit could not be converted (CL), so that value has no SI equivalent. Extracted — lorlatinib: Q 9.04 L/h, V2 121 L, kabs 3.11 h−1, V3 155 L, D1 1.15 h, CL/F 14.5 L/h, CL 0.001 mg.
+Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. The base model was simulated, not the covariate effects the record defines. A reported unit could not be converted (Fab), so that value has no SI equivalent. Extracted — lorlatinib: Q 9.04 L/h, V2 121 L, kabs 3.11 h−1, V3 155 L, D1 1.15 h, Fab 0.759 mg, CL 14.5 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has apparent, the second reading mechanistic; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -73,15 +79,15 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | θ CLI (L/h) | `Q30` · Q | 9.035 | L/h | 2.51e-06 | m3/s | l/h | llm (0.6) | psp412585-tbl-0004:row2:col1 |
-| θ V2 (L) | `Q64` · V2 | 120.511 | L | 0.1205 | m3 | l | llm_confirmed (0.6) | psp412585-tbl-0004:row3:col1 |
-| θ ka (h−1) | `Q49` · kabs | 3.113 | h−1 | 0.0008647 | 1/s | 1/h | llm_confirmed (0.6) | psp412585-tbl-0004:row4:col1 |
-| θ V3 (L) | `Q77` · V3 | 154.905 | L | 0.1549 | m3 | l | llm_confirmed (0.6) | psp412585-tbl-0004:row6:col1 |
-| θ D1 (h) | `Q310` · D1 | 1.148 | h | 4133 | s | h | llm_confirmed (0.6) | psp412585-tbl-0004:row8:col1 |
-| θCLMX (L/h) | `Q27` · CL/F | 14.472 | L/h | 4.02e-06 | m3/s | l/h | llm (0.6) | psp412585-tbl-0004:row10:col1 |
-| θ TDOSE on CL | `Q22` · CL | 0.001 | mg |  |  | mg | llm_confirmed (0.6) | psp412585-tbl-0004:row14:col1 |
-| theta_q900_category | `Q900` · theta_q900_category | 0.115 |  |  |  |  |  | psp412585-tbl-0004:row11:col1 |
+| θ V2 (L) | `Q64` · V2 | 120.511 | L | 0.1205 | m3 | l | theta_prefix (0.95) | psp412585-tbl-0004:row3:col1 |
+| θ ka (h−1) | `Q49` · kabs | 3.113 | h−1 | 0.0008647 | 1/s | 1/h | theta_prefix (0.95) | psp412585-tbl-0004:row4:col1 |
+| θ V3 (L) | `Q77` · V3 | 154.905 | L | 0.1549 | m3 | l | theta_prefix (0.95) | psp412585-tbl-0004:row6:col1 |
+| θ D1 (h) | `Q310` · D1 | 1.148 | h | 4133 | s | h | theta_prefix (0.95) | psp412585-tbl-0004:row8:col1 |
+| θ F | `Q40` · Fab | 0.759 | mg |  |  | mg | theta_prefix (0.95) | psp412585-tbl-0004:row9:col1 |
+| θCLMX (L/h) | `Q22` · CL | 14.472 | L/h | 4.02e-06 | m3/s | l/h | llm (0.6) | psp412585-tbl-0004:row10:col1 |
+| theta_q317_category | `Q900` · theta_q317_category | 0.115 |  |  |  |  |  | psp412585-tbl-0004:row11:col1 |
+| theta_q900_category | `Q900` · theta_q900_category | 0.438 |  |  |  |  |  | psp412585-tbl-0004:row12:col1 |
 | θ IND | `Q900` · θ IND | 0.02 |  |  |  |  |  |  |
-| θ F | `Q900` · θ F | 0.759 |  |  |  |  |  |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -89,6 +95,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 </details>
 
 ## Departures & gaps
+
+**Deviations:**
+- `defaulted_parameters`: ['F', 'Tlag']
+- `topology_from_parameters`: topology 1C but the record's peripheral parameters describe 2 compartment(s) — built as 2C
 
 **Interpretation flags:**
 - table section iiv: 'ω2 CL' routed out of structural estimates ('IIV parameter')
@@ -100,19 +110,16 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 - table section iiv: 'ω2 ka' routed out of structural estimates ('IIV parameter')
 - dropped duplicate Q30 ('θ Q (L/h)', value '22.002') — already have one for this compound
 - kept covariate coefficient θ IND=0.020 (covariate IND) — not an ontology parameter
-- kept covariate coefficient θ F=0.759 (covariate F) — not an ontology parameter
-- dropped unlinked row (NIL): 'θ Res Error for PO' — extend the ontology if this is a real PK parameter (source ['psp412585-tbl-0004:row12:col1'])
-- routed 'θ BALB on CL' → Q314 (omega_cov) to covariance — variability estimate, not a structural parameter
-- unit_dimension_mismatch: 'θ TDOSE on CL' → Q22 (unit '[mass]' vs ontology '[length] ** 3 / [time]') — route to review
-- unit_dimension_mismatch: 'θ WNCL on CL' → Q22 (unit '[mass]' vs ontology '[length] ** 3 / [time]') — route to review
-- dropped duplicate Q22 ('θ WNCL on CL', value '0.235') — already have one for this compound
-- dropped 'θ PPI on ka' → Q49 = -0.675: a rate of -0.675 is not a parameter value (source ['psp412585-tbl-0004:row16:col1'])
+- dropped unlinked row (NIL): 'θ BALB on CL' — extend the ontology if this is a real PK parameter (source ['psp412585-tbl-0004:row13:col1'])
+- dropped unlinked row (NIL): 'θ TDOSE on CL' — extend the ontology if this is a real PK parameter (source ['psp412585-tbl-0004:row14:col1'])
+- dropped unlinked row (NIL): 'θ WNCL on CL' — extend the ontology if this is a real PK parameter (source ['psp412585-tbl-0004:row15:col1'])
+- dropped unlinked row (NIL): 'θ PPI on ka' — extend the ontology if this is a real PK parameter (source ['psp412585-tbl-0004:row16:col1'])
+- covariate effect for Q317 has no base parameter row (kept as unattached equation-variable)
 - covariate effect for Q900 has no base parameter row (kept as unattached equation-variable)
-- apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=lorlatinib
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
+- apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=lorlatinib
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
-- status held at "Needs review" — not promoted
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
+- nonmem_v2_central: 'θ V2 (L)' read as the central volume and 'θ V3 (L)' as the peripheral one (ADVAN4 numbering, no V1/Vc reported)
 
 **Extraction notes:**
 - LLM selected parameter table(s) 4
@@ -163,17 +170,29 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 7 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q22 | fail | [length] ** 3 / [time] | mg ([mass]) | ['psp412585-tbl-0004:row14:col1'] |
-| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['psp412585-tbl-0004:row10:col1'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['psp412585-tbl-0004:row10:col1'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['psp412585-tbl-0004:row2:col1'] |
 | C5_dimension_Q310 | pass | [time] |  | ['psp412585-tbl-0004:row8:col1'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['psp412585-tbl-0004:row4:col1'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['psp412585-tbl-0004:row3:col1'] |
 | C5_dimension_Q77 | pass | [length] ** 3 |  | ['psp412585-tbl-0004:row6:col1'] |
-| C7_apparent_coherence | pass |  |  |  |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 14.47 | ['psp412585-tbl-0004:row10:col1'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 14.5 L/h | ['psp412585-tbl-0004:row10:col1'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 14.5 L/h | ['psp412585-tbl-0004:row10:col1'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 121 L | ['psp412585-tbl-0004:row3:col1'] |
+
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_output_variable |  | pass | C_central (measured=lorlatinib) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | fail | 1C → PK_1C* | PK_2C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 0.000606 | 6.209e-05 | 0.1025 | reported 606.0 ng/mL→SI vs simulated kg/m3 |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -185,13 +204,74 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_lorlatinib/Lorlatinib_Chen2021_reference/Lorlatinib_Chen2021_reference_modelica.zip" download>Lorlatinib_Chen2021_reference_modelica.zip</a> <span class="pk-size">(4.9 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_lorlatinib/Lorlatinib_Chen2021_reference/Lorlatinib_Chen2021_reference_fmi.zip" download>Lorlatinib_Chen2021_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_lorlatinib/Lorlatinib_Chen2021_reference/Lorlatinib_Chen2021_reference_matlab.zip" download>Lorlatinib_Chen2021_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_lorlatinib/Lorlatinib_Chen2021_reference/Lorlatinib_Chen2021_reference_matlab_simbio.zip" download>Lorlatinib_Chen2021_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_lorlatinib/Lorlatinib_Chen2021_reference/Lorlatinib_Chen2021_reference_sbml.zip" download>Lorlatinib_Chen2021_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_lorlatinib/Lorlatinib_Chen2021_reference/Lorlatinib_Chen2021_reference_cellml.zip" download>Lorlatinib_Chen2021_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_lorlatinib/Lorlatinib_Chen2021_reference/Lorlatinib_Chen2021_reference_nlmixr2.zip" download>Lorlatinib_Chen2021_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+</tbody></table>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
+</div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | compound | `MM` | 0.4064 | kg/mol |
+| input | dosing | `F` | 0.9 | 1 |
+| input | dosing | `Tlag` | 0 | s |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 1e-05 | kg |
+| input | model | `Cl` | 4.02e-06 | m3/s |
+| input | model | `VdPerKg` | 0.001722 | m3/kg |
+| input | model | `VdpPerKg` | 0.002213 | m3/kg |
+| input | model | `k12` | 2.51e-06 | m3/s |
+| input | model | `k21` | 2.51e-06 | m3/s |
+| input | model | `ka` | 0.0008647 | 1/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `central.C` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Chen J, Houk B, Pithavala YK, Ruiz-Garcia A. Population pharmacokinetic model with time-varying clearance for lorlatinib using pooled data from patients with non-small cell lung cancer and healthy participants. CPT: pharmacometrics & systems pharmacology 10(2):148–160 (2021). [doi:10.1002/psp4.12585](https://doi.org/10.1002/psp4.12585)
+
+**This record:** Pharmacolibrary, model `Lorlatinib_Chen2021_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_lorlatinib/Lorlatinib_Chen2021_reference>
+
+```bibtex
+@misc{pharmacolibrary_LorlatinibChen2021reference,
+  title  = {{Pharmacolibrary model Lorlatinib_Chen2021_reference}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_lorlatinib/Lorlatinib_Chen2021_reference},
+  note   = {Parameters from doi:10.1002/psp4.12585},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 10 mg, single dose, first-order absorption (ka 3.11 /h, F 0.9). Doses in the paper: 10, 100, 150, 200 mg.
+
+<dbs-fmusim paramsurl="drugs/drug_lorlatinib/Lorlatinib_Chen2021_reference/Lorlatinib_Chen2021_reference_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_lorlatinib/Lorlatinib_Chen2021_reference/Lorlatinib_Chen2021_reference_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `Lorlatinib_Chen2021_reference_params.json` · controls `Lorlatinib_Chen2021_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

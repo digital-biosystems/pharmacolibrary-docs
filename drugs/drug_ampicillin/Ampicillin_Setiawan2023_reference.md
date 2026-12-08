@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01C&quot;,&quot;href&quot;:&quot;atc/J01C.md&quot;},{&quot;label&quot;:&quot;ampicillin&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/&quot;},{&quot;label&quot;:&quot;Setiawan_2023 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ampicillin_Judy2024_reference&quot;,&quot;label&quot;:&quot;Judy_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/Ampicillin_Judy2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ampicillin_Bardhi2026_reference&quot;,&quot;label&quot;:&quot;Bardhi_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/Ampicillin_Bardhi2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ampicillin_Gastine2022_reference&quot;,&quot;label&quot;:&quot;Gastine_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/Ampicillin_Gastine2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_25_vs_E_faecalis_ATCC_29212&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (25) vs E. faecalis ATCC 29212&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_25_vs_E_faecalis_ATCC_29212.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Abbott_2026_hS&quot;,&quot;label&quot;:&quot;Abbott_2026 \u00b7 hS&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Abbott_2026_hS.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Abbott_2026_hT&quot;,&quot;label&quot;:&quot;Abbott_2026 \u00b7 hT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Abbott_2026_hT.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Abbott_2026_rS_T&quot;,&quot;label&quot;:&quot;Abbott_2026 \u00b7 rS\u2192T&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Abbott_2026_rS_T.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_100_vs_E_faecalis_ATCC_51299&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (100) vs E. faecalis ATCC 51299&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_100_vs_E_faecalis_ATCC_51299.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_12_vs_E_faecalis_ATCC_29212&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (12) vs E. faecalis ATCC 29212&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_12_vs_E_faecalis_ATCC_29212.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_200_vs_E_faecalis_ATCC_29212&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (200) vs E. faecalis ATCC 29212&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_200_vs_E_faecalis_ATCC_29212.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_200_vs_E_faecium_ATCC_19434&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (200) vs E. faecium ATCC 19434&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_200_vs_E_faecium_ATCC_19434.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_25_vs_E_faecalis_ATCC_51299&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (25) vs E. faecalis ATCC 51299&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_25_vs_E_faecalis_ATCC_51299.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_37_5_vs_E_faecalis_ATCC_29212&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (37.5) vs E. faecalis ATCC 29212&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_37_5_vs_E_faecalis_ATCC_29212.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_3_12_vs_E_faecalis_ATCC_29212&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (3.12) vs E. faecalis ATCC 29212&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_3_12_vs_E_faecalis_ATCC_29212.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ampicillin_Judy2024_reference&quot;,&quot;label&quot;:&quot;Judy_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/Ampicillin_Judy2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ampicillin_Troisi2022_reference&quot;,&quot;label&quot;:&quot;Troisi_2022_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/Ampicillin_Troisi2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ampicillin_Bardhi2026_reference&quot;,&quot;label&quot;:&quot;Bardhi_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/Ampicillin_Bardhi2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ampicillin_Gastine2022_reference&quot;,&quot;label&quot;:&quot;Gastine_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/Ampicillin_Gastine2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ampicillin_Setiawan2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Setiawan_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/Ampicillin_Setiawan2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ampicillin_Tremoulet2014_nlmixr2lib&quot;,&quot;label&quot;:&quot;Tremoulet_2014_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/Ampicillin_Tremoulet2014_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_25_vs_E_faecalis_ATCC_29212&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (25) vs E. faecalis ATCC 29212&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_25_vs_E_faecalis_ATCC_29212.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Abbott_2026_hS&quot;,&quot;label&quot;:&quot;Abbott_2026 \u00b7 hS&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Abbott_2026_hS.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Abbott_2026_hT&quot;,&quot;label&quot;:&quot;Abbott_2026 \u00b7 hT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Abbott_2026_hT.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Abbott_2026_rS_T&quot;,&quot;label&quot;:&quot;Abbott_2026 \u00b7 rS\u2192T&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Abbott_2026_rS_T.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_100_vs_E_faecalis_ATCC_51299&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (100) vs E. faecalis ATCC 51299&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_100_vs_E_faecalis_ATCC_51299.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_12_vs_E_faecalis_ATCC_29212&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (12) vs E. faecalis ATCC 29212&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_12_vs_E_faecalis_ATCC_29212.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_200_vs_E_faecalis_ATCC_29212&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (200) vs E. faecalis ATCC 29212&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_200_vs_E_faecalis_ATCC_29212.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_200_vs_E_faecium_ATCC_19434&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (200) vs E. faecium ATCC 19434&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_200_vs_E_faecium_ATCC_19434.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_25_vs_E_faecalis_ATCC_51299&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (25) vs E. faecalis ATCC 51299&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_25_vs_E_faecalis_ATCC_51299.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_37_5_vs_E_faecalis_ATCC_29212&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (37.5) vs E. faecalis ATCC 29212&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_37_5_vs_E_faecalis_ATCC_29212.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_3_12_vs_E_faecalis_ATCC_29212&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (3.12) vs E. faecalis ATCC 29212&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_3_12_vs_E_faecalis_ATCC_29212.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # ampicillin — `Ampicillin_Setiawan2023_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q301 unit L/h ([length] ** 3 / [time]) vs 1 / [time]; Q302 unit L/h ([length] ** 3 / [time]) vs 1 / [time].
+> parameter(s) whose unit cannot belong to their code left out: 'KCP (L/h)' 0.90 L/h ≠ Q301; 'KPC (L/h)' 0.17 L/h ≠ Q302.
 
-<div class="pk-model-meta" hidden drug="ampicillin" model-id="Ampicillin_Setiawan2023_reference" status="rejected" stale="false" population="hospitalised adult patients" measured-compound="ampicillin" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="ampicillin" model-id="Ampicillin_Setiawan2023_reference" status="needs_review" stale="false" population="hospitalised adult patients" measured-compound="ampicillin" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Setiawan E, Cotta MO, Abdul-Aziz MH, Widjanarko D, Sosilya H, Lukas DL et al. Population Pharmacokinetics and Dosing Simulations of Ampicillin and Sulbactam in Hospitalised Adult Patients. Clinical pharmacokinetics 62(4):573–586 (2023).
@@ -25,26 +25,24 @@ Setiawan E, Cotta MO, Abdul-Aziz MH, Widjanarko D, Sosilya H, Lukas DL et al. Po
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_ampicillin v_ampicillin k12_ampicillin k21_ampicillin"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_ampicillin v_ampicillin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| CL (L/h) | CL | 3.15 | L/h |
-| V (L) | V | 2.85 | L |
-| KCP (L/h) | k12 | 14.0 | L/h |
-| KPC (L/h) | k21 | 5.55 | L/h |
+| CL (L/h) | CL | 5.58 | L/h |
+| V (L) | V | 12.6 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ampicillin/Ampicillin_Setiawan2023_reference/Ampicillin_Setiawan2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,9 +52,9 @@ Setiawan E, Cotta MO, Abdul-Aziz MH, Widjanarko D, Sosilya H, Lukas DL et al. Po
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q301 unit L/h ([length] ** 3 / [time]) vs 1 / [time]; Q302 unit L/h ([length] ** 3 / [time]) vs 1 / [time].**
+**parameter(s) whose unit cannot belong to their code left out: 'KCP (L/h)' 0.90 L/h ≠ Q301; 'KPC (L/h)' 0.17 L/h ≠ Q302.**
 
-A reported unit could not be converted (k12 and k21), so that value has no SI equivalent. Extracted — ampicillin: CL 3.15 L/h, V 2.85 L, k12 14 L/h, k21 5.55 L/h.
+Extracted — ampicillin: CL 5.58 L/h, V 12.6 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ampicillin-sulbactam, the second reading unknown; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -66,10 +64,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| CL (L/h) | `Q22` · CL | 3.15 | L/h | 8.75e-07 | m3/s | l/h | exact (1) | Tab2:row3:col1, Tab2:row3:col2, Tab2:row3:col3, Tab2:row3:col4, Tab2:row3:col5, Tab2:row3:col6, Tab2:row3:col7, Tab2:row3:col8, Tab2:row3:col9, Tab2:row3:col10 |
-| V (L) | `Q61` · V | 2.85 | L | 0.00285 | m3 | l | exact (1) | Tab2:row4:col1, Tab2:row4:col2, Tab2:row4:col3, Tab2:row4:col4, Tab2:row4:col5, Tab2:row4:col6, Tab2:row4:col7, Tab2:row4:col8, Tab2:row4:col9, Tab2:row4:col10 |
-| KCP (L/h) | `Q301` · k12 | 14.0 | L/h |  |  | l/h | exact (1) | Tab2:row5:col1, Tab2:row5:col2, Tab2:row5:col3, Tab2:row5:col4, Tab2:row5:col5, Tab2:row5:col6, Tab2:row5:col7, Tab2:row5:col8, Tab2:row5:col9, Tab2:row5:col10 |
-| KPC (L/h) | `Q302` · k21 | 5.55 | L/h |  |  | l/h | exact (1) | Tab2:row6:col1, Tab2:row6:col2, Tab2:row6:col3, Tab2:row6:col4, Tab2:row6:col5, Tab2:row6:col6, Tab2:row6:col7, Tab2:row6:col8, Tab2:row6:col9, Tab2:row6:col10 |
+| CL (L/h) | `Q22` · CL | 5.58 | L/h | 1.55e-06 | m3/s | l/h | exact (1) | Tab2:row3:col1, Tab2:row3:col2, Tab2:row3:col3, Tab2:row3:col4, Tab2:row3:col5, Tab2:row3:col6, Tab2:row3:col7, Tab2:row3:col8, Tab2:row3:col9, Tab2:row3:col10 |
+| V (L) | `Q61` · V | 12.6 | L | 0.0126 | m3 | l | exact (1) | Tab2:row4:col1, Tab2:row4:col2, Tab2:row4:col3, Tab2:row4:col4, Tab2:row4:col5, Tab2:row4:col6, Tab2:row4:col7, Tab2:row4:col8, Tab2:row4:col9, Tab2:row4:col10 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -80,13 +76,12 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 **Interpretation flags:**
 - unit_dimension_mismatch: 'KCP (L/h)' → Q301 (unit '[length] ** 3 / [time]' vs ontology '1 / [time]') — route to review
+- 'KCP (L/h)' left out of the parameters: its unit 'L/h' cannot be Q301 (k12) — see dimension_conflicts
 - unit_dimension_mismatch: 'KPC (L/h)' → Q302 (unit '[length] ** 3 / [time]' vs ontology '1 / [time]') — route to review
+- 'KPC (L/h)' left out of the parameters: its unit 'L/h' cannot be Q302 (k21) — see dimension_conflicts
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=ampicillin
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- structure disagreement: deterministic 1C vs LLM 2C — review compartment count
-- status held at "Needs review" — not promoted
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
-- skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
 **Extraction notes:**
 - LLM selected parameter table(s) 2
@@ -120,17 +115,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 4 |  |
+| C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Tab2:row3:col1', 'Tab2:row3:col2', 'Tab2:row3:col3', 'Tab2:row3:col4', 'Tab2:row3:col5', 'Tab2:row3:col6', 'Tab2:row3:col7', 'Tab2:row3:col8', 'Tab2:row3:col9', 'Tab2:row3:col10'] |
-| C5_dimension_Q301 | fail | 1 / [time] | L/h ([length] ** 3 / [time]) | ['Tab2:row5:col1', 'Tab2:row5:col2', 'Tab2:row5:col3', 'Tab2:row5:col4', 'Tab2:row5:col5', 'Tab2:row5:col6', 'Tab2:row5:col7', 'Tab2:row5:col8', 'Tab2:row5:col9', 'Tab2:row5:col10'] |
-| C5_dimension_Q302 | fail | 1 / [time] | L/h ([length] ** 3 / [time]) | ['Tab2:row6:col1', 'Tab2:row6:col2', 'Tab2:row6:col3', 'Tab2:row6:col4', 'Tab2:row6:col5', 'Tab2:row6:col6', 'Tab2:row6:col7', 'Tab2:row6:col8', 'Tab2:row6:col9', 'Tab2:row6:col10'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Tab2:row4:col1', 'Tab2:row4:col2', 'Tab2:row4:col3', 'Tab2:row4:col4', 'Tab2:row4:col5', 'Tab2:row4:col6', 'Tab2:row4:col7', 'Tab2:row4:col8', 'Tab2:row4:col9', 'Tab2:row4:col10'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 3.15 | ['Tab2:row3:col1', 'Tab2:row3:col2', 'Tab2:row3:col3', 'Tab2:row3:col4', 'Tab2:row3:col5', 'Tab2:row3:col6', 'Tab2:row3:col7', 'Tab2:row3:col8', 'Tab2:row3:col9', 'Tab2:row3:col10'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 5.58 | ['Tab2:row3:col1', 'Tab2:row3:col2', 'Tab2:row3:col3', 'Tab2:row3:col4', 'Tab2:row3:col5', 'Tab2:row3:col6', 'Tab2:row3:col7', 'Tab2:row3:col8', 'Tab2:row3:col9', 'Tab2:row3:col10'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 3.15 L/h | ['Tab2:row3:col1', 'Tab2:row3:col2', 'Tab2:row3:col3', 'Tab2:row3:col4', 'Tab2:row3:col5', 'Tab2:row3:col6', 'Tab2:row3:col7', 'Tab2:row3:col8', 'Tab2:row3:col9', 'Tab2:row3:col10'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 2.85 L | ['Tab2:row4:col1', 'Tab2:row4:col2', 'Tab2:row4:col3', 'Tab2:row4:col4', 'Tab2:row4:col5', 'Tab2:row4:col6', 'Tab2:row4:col7', 'Tab2:row4:col8', 'Tab2:row4:col9', 'Tab2:row4:col10'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 5.58 L/h | ['Tab2:row3:col1', 'Tab2:row3:col2', 'Tab2:row3:col3', 'Tab2:row3:col4', 'Tab2:row3:col5', 'Tab2:row3:col6', 'Tab2:row3:col7', 'Tab2:row3:col8', 'Tab2:row3:col9', 'Tab2:row3:col10'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 12.6 L | ['Tab2:row4:col1', 'Tab2:row4:col2', 'Tab2:row4:col3', 'Tab2:row4:col4', 'Tab2:row4:col5', 'Tab2:row4:col6', 'Tab2:row4:col7', 'Tab2:row4:col8', 'Tab2:row4:col9', 'Tab2:row4:col10'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -142,9 +135,20 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

@@ -41,7 +41,7 @@ Abebe BT, Weiss M, Modess C, Tadken T, Wegner D, Meyer MJ et al. Pharmacokinetic
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss:120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,7 +55,7 @@ Abebe BT, Weiss M, Modess C, Tadken T, Wegner D, Meyer MJ et al. Pharmacokinetic
 
 The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. Only the abstract was available, so reported summary statistics stand in for a fitted model.
 
-A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which compound was dosed: this record has trospium chloride, the second reading unknown; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has trospium, the second reading trospium chloride; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -88,16 +88,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss:120b` | not confirmed | 0.333 (2/6 fields) | 4 |
+| `gpt-oss-120b` | not confirmed | 0.5 (3/6 fields) | 3 |
 
-<details><summary>4 field discrepancies</summary>
+<details><summary>3 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss:120b` | `parameters[renal clearance]` | 530 |  | only_one_extracted |
-| `gpt-oss:120b` | `parameters[renal clearance]` |  | 530 | only_one_extracted |
-| `gpt-oss:120b` | `screen.dose_compound` | trospium chloride | unknown | mismatch |
-| `gpt-oss:120b` | `screen.primary_analyte` | trospium | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[renal clearance]` | 530 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[renal clearance]` |  | 530 | only_one_extracted |
+| `gpt-oss-120b` | `screen.primary_analyte` | trospium | trospium chloride | mismatch |
 
 </details>
 

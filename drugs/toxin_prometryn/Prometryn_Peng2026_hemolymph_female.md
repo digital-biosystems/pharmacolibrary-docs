@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Prometryn pharmacokinetic parameters were rejected because reported concentration and area units lacked necessary volume dimensions for conversion to SI.
 
 <div class="pk-model-meta" hidden drug="Prometryn" model-id="Prometryn_Peng2026_hemolymph_female" status="rejected" stale="false" population="red swamp crayfish (Procambarus clarkii)" measured-compound="Prometryn" parameterization="apparent" topology="1C"></div>
 
@@ -59,9 +59,13 @@ Peng J, Wan Y, Yu Y, Mao T, Zhou J, Zhang L et al. Comprehensive assessment of p
 
 ### Reviewer guidance
 
+**Prometryn pharmacokinetic parameters were rejected because reported concentration and area units lacked necessary volume dimensions for conversion to SI.**
+
+The model's Cmax (186.00 µg/kg) and AUC values (4542.90 h·μg/kg and 4547.06 h·μg/kg) used mass and time units that lacked the volume dimension required for valid pharmacokinetic scaling. Consequently, these units could not be converted to SI, leaving the structural parameters with dimensionally inconsistent values. This dimensional mismatch prevented the model from being validated, leading to its rejection. Extracted — prometryn: kel 0.216 1/h, t1/2z 3.2 h, tmax 6 h, Cmax 186 µg/kg, AUCt 4.54e+03 h·μg/kg, AUC∞ 4.55e+03 h·μg/kg, AUC/dose 474 h·μg·kg/L/mg, AUC%ext 0.0914, … (+2).
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

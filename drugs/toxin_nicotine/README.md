@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Nicotine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nicotine_Kovar2020_reference&quot;,&quot;label&quot;:&quot;Kovar_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nicotine/Nicotine_Kovar2020_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kovar_2020_HR&quot;,&quot;label&quot;:&quot;Kovar_2020 \u00b7 HR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_nicotine/pd_Kovar_2020_HR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Rostami_2022_2_HR&quot;,&quot;label&quot;:&quot;Rostami_2022_2 \u00b7 HR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_nicotine/pd_Rostami_2022_2_HR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nicotine_Kovar2020_reference&quot;,&quot;label&quot;:&quot;Kovar_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nicotine/Nicotine_Kovar2020_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kovar_2020_HR&quot;,&quot;label&quot;:&quot;Kovar_2020 \u00b7 HR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_nicotine/pd_Kovar_2020_HR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Rostami_2022_2_HR&quot;,&quot;label&quot;:&quot;Rostami_2022_2 \u00b7 HR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_nicotine/pd_Rostami_2022_2_HR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Nicotine
 
@@ -42,7 +42,7 @@ LD50: 24 mg/kg (Oral, Mouse)
 
 ## Start here
 
-> **Kovar_2020_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> smoking and non-smoking adults, n = 891. [Run it in the simulator](drugs/toxin_nicotine/Nicotine_Kovar2020_reference.md?tab=Simulation) · [record](drugs/toxin_nicotine/Nicotine_Kovar2020_reference.md)
+> **Kovar_2020_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> smoking and non-smoking adults, n = 891. [Run it in the simulator](drugs/toxin_nicotine/Nicotine_Kovar2020_reference.md?tab=Simulation) · [record](drugs/toxin_nicotine/Nicotine_Kovar2020_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -50,7 +50,7 @@ LD50: 24 mg/kg (Oral, Mouse)
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kovar_2020_reference](drugs/toxin_nicotine/Nicotine_Kovar2020_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Kovar L et al., Comprehensive Parent-Metabolite PBPK/PD…, Clinical pharmacokinetics (2020) | [10.1007/s40262-020-00880-4](https://doi.org/10.1007/s40262-020-00880-4) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Kovar_2020_reference](drugs/toxin_nicotine/Nicotine_Kovar2020_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Kovar L et al., Comprehensive Parent-Metabolite PBPK/PD…, Clinical pharmacokinetics (2020) | [10.1007/s40262-020-00880-4](https://doi.org/10.1007/s40262-020-00880-4) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Amice_2021_parameter_for_men_curvall_et_al_a](drugs/toxin_nicotine/Nicotine_Amice2021_parameter_for_men_curvall_et_al_a.md) | — | parent + metabolite (no model) | 7 | Amice B et al., Physiologically Based Pharmacokinetic M…, Frontiers in pharmacology (2021) | [10.3389/fphar.2021.688597](https://doi.org/10.3389/fphar.2021.688597) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [↳ parameters_for_pregnant_women_estimated_from_dempsey_et_al](drugs/toxin_nicotine/Nicotine_Amice2021_parameters_for_pregnant_women_estimated_f.md) | — | parent + metabolite (no model) | 7 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [↳ parameters_for_women_dempsey_et_al_b](drugs/toxin_nicotine/Nicotine_Amice2021_parameters_for_women_dempsey_et_al_b.md) | — | parent + metabolite (no model) | 7 |  |  |
@@ -91,7 +91,7 @@ LD50: 24 mg/kg (Oral, Mouse)
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2A6** | `Q22` · CL | metabolism | [López-Flores_2017](drugs/toxin_nicotine/pgx_L_pez_Flores_2017_CYP2A6_Q22.md) | López-Flores LA et al., Distribution of polymorphic variants of…, EXCLI journal (2017) | [10.17179/excli2016-847](https://doi.org/10.17179/excli2016-847) |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2A6** | `Q22` · CL | metabolism | [Murphy_2021](drugs/toxin_nicotine/pgx_Murphy_2021_CYP2A6_Q22.md) | Murphy SE, Biochemistry of nicotine metabolism and…, The Journal of biological c… (2021) | [10.1016/j.jbc.2021.100722](https://doi.org/10.1016/j.jbc.2021.100722) |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **UGT2B10** | `Q22` · CL | metabolism | [Murphy_2021](drugs/toxin_nicotine/pgx_Murphy_2021_UGT2B10_Q22.md) | Murphy SE, Biochemistry of nicotine metabolism and…, The Journal of biological c… (2021) | [10.1016/j.jbc.2021.100722](https://doi.org/10.1016/j.jbc.2021.100722) |
-| <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2C19** | `Q100` — no parameter target — an association/risk finding, not a parameter shift | metabolism | [Perez-Paramo_2023](drugs/toxin_nicotine/pgx_Perez_Paramo_2023_CYP2C19_Q100.md) | Perez-Paramo YX et al., CYP2C19 Plays a Major Role in the Hepat…, Drug metabolism and disposi… (2023) | [10.1124/dmd.121.000624](https://doi.org/10.1124/dmd.121.000624) |
+| <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 0.95).">in vitro</span> | **CYP2C19** | `Q100` — no parameter target — an association/risk finding, not a parameter shift | metabolism | [Perez-Paramo_2023](drugs/toxin_nicotine/pgx_Perez_Paramo_2023_CYP2C19_Q100.md) | Perez-Paramo YX et al., CYP2C19 Plays a Major Role in the Hepat…, Drug metabolism and disposi… (2023) | [10.1124/dmd.121.000624](https://doi.org/10.1124/dmd.121.000624) |
 
 <details class="pk-legend"><summary>PGx evidence and model availability</summary><table><tbody><tr><td><span class="pk-badge pk-badge--green">quantitative</span></td><td>Phenotype/genotype-specific effect on a named model parameter (θ).</td></tr><tr><td><span class="pk-badge pk-badge--neutral">qualitative</span></td><td>Gene–drug association without a quantitative parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">guideline estimate</span></td><td>CPIC/DPWG-derived estimate, not a primary-paper estimate.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">safety allele</span></td><td>Adverse-reaction risk allele; no quantitative PK/PD parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--orange">needs review</span></td><td>the extraction is incomplete or inconsistent.</td></tr><tr><td><span class="pk-badge pk-badge--red">rejected</span></td><td>not accepted.</td></tr><tr><td><span class="pk-badge pk-badge--green">▶ simulatable</span></td><td>Phenotype-specific browser simulation and downloadable PGx model available.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">model only</span></td><td>PGx model available; browser simulation unavailable.</td></tr></tbody></table></details>
 
@@ -99,6 +99,29 @@ LD50: 24 mg/kg (Oral, Mouse)
 <summary>PGx field definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=nicotine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `SLC22A4` inhibitor, `SLC22A5` inhibitor | DrugBank actor |
+| distribution | liver | `SLC22A3` inhibitor | DrugBank actor |
+| distribution | placenta | `SLC22A3` inhibitor | DrugBank actor |
+| distribution | skeletal muscle | `SLC22A3` inhibitor, `SLC22A5` inhibitor | DrugBank actor |
+| metabolism | brain | `CYP2D6` substrate, `MAOA` inhibitor, `MAOB` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP1A2` inducer/substrate, `CYP2A6` inhibitor/metabolism/substrate, `CYP2B6` substrate, `CYP2C19` metabolism/substrate, `CYP2C8` substrate, `CYP2C9` substrate, `CYP2D6` substrate, `CYP2E1` inducer/inhibitor/substrate, `CYP3A4` substrate, `MAOA` inhibitor, `SLC22A1` inhibitor | DrugBank actor |
+| metabolism | lung | `CYP1A1` inducer/substrate | DrugBank actor |
+| metabolism | platelet | `MAOB` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP1A1` inducer/substrate, `CYP3A4` substrate, `MAOA` inhibitor | DrugBank actor |
+| excretion | kidney | `SLC22A2` inhibitor, `SLC22A4` inhibitor, `SLC22A5` inhibitor | DrugBank actor |
+| — | adipose tissue | `CYP19A1` inhibitor | DrugBank actor |
+| — | ovary | `CYP19A1` inhibitor | DrugBank actor |
+| — | testis | `CYP19A1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: CHAT (inhibitor), CHRNA10 (target), CHRNA2 (target), CHRNA3 (target), CHRNA4 (target), CHRNA5 (target), CHRNA6 (target), CHRNA7 (target), CHRNA9 (target), CHRNB2 (target), CHRNB3 (target), CHRNB4 (target), CYP2A13 (substrate), UGT2B10 (metabolism).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

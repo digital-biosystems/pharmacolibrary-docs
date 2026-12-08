@@ -59,7 +59,7 @@ Pacifici GM, Cuoci L, Placidi GF. Disposition, distribution, plasma protein bind
 
 Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — pinazepam: V 1.32e+03 ml, CL 7.23 ml/min, fu 89.2 percent.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of administered: this record has none, the second reading 5; it also differs on 2 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of plasma protein binding: this record has none, the second reading 89.17; it also differs on 2 more fields. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -106,7 +106,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[administered]` |  | 5 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[plasma protein binding of pinazepam]` | 89.17 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[plasma proteins bound]` |  | 89.17 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[plasma protein binding]` |  | 89.17 | only_one_extracted |
 
 </details>
 
@@ -132,15 +132,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | fail | Metabolite_C (measured=pinazepam) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
-| T3_topology_template | fail | parent_metabolite → PK_3M_9C* | PK_1C | engineer template must match the scholar topology |
-| T6_deviations | pass |  |  | no engineer deviations to adjudicate |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | fail | Metabolite_C (measured=pinazepam) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template | fail | parent_metabolite → PK_3M_9C* | PK_1C |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check | pass |  | verdict partial; agreement 0.667 (6 of 9 compared fields agree, 3 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.667 | a second reader did not contradict the extraction |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -167,5 +167,5 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpinazepam%5D%20Pinazepam_Pacifici1983v2_reference&body=Drug%3A%20pinazepam%0ARecord%3A%20Pinazepam_Pacifici1983v2_reference%0APaper%3A%20Pacifici_1983_2%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_pinazepam/Pinazepam_Pacifici1983v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpinazepam%5D%20Pinazepam_Pacifici1983v2_reference&amp;body=Drug%3A%20pinazepam%0ARecord%3A%20Pinazepam_Pacifici1983v2_reference%0APaper%3A%20Pacifici_1983_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pinazepam%2FPinazepam_Pacifici1983v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 04:37 UTC</sub>

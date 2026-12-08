@@ -35,6 +35,8 @@ Valtola A, Morse JD, Florkiewicz P, Hautajärvi H, Lahtinen P, Musialowicz T et 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_oxycodone v2_oxycodone cl_oxycodone q_oxycodone frel_oxycodone tlag_oxycodone fab_oxycodone kabs_oxycodone"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | V1 (L/70 kg) | V1 | 134 | L/70 kg | 176 (None% RSE) |
@@ -45,6 +47,8 @@ Valtola A, Morse JD, Florkiewicz P, Hautajärvi H, Lahtinen P, Musialowicz T et 
 | tlag (hours) | tlag | 0.27 | hours |  |
 | Fabs | Fab | 3.91 |  |  |
 | Ka (hour−1) | kabs | 1.08 | hour−1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_oxycodone/Oxycodone_Valtola2020_reference/Oxycodone_Valtola2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -188,16 +192,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_oxycodone/Oxycodone_Valtola2020_reference/Oxycodone_Valtola2020_reference_modelica.zip" download>Oxycodone_Valtola2020_reference_modelica.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_oxycodone/Oxycodone_Valtola2020_reference/Oxycodone_Valtola2020_reference_fmi.zip" download>Oxycodone_Valtola2020_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_oxycodone/Oxycodone_Valtola2020_reference/Oxycodone_Valtola2020_reference_matlab.zip" download>Oxycodone_Valtola2020_reference_matlab.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_oxycodone/Oxycodone_Valtola2020_reference/Oxycodone_Valtola2020_reference_matlab_simbio.zip" download>Oxycodone_Valtola2020_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_oxycodone/Oxycodone_Valtola2020_reference/Oxycodone_Valtola2020_reference_sbml.zip" download>Oxycodone_Valtola2020_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_oxycodone/Oxycodone_Valtola2020_reference/Oxycodone_Valtola2020_reference_cellml.zip" download>Oxycodone_Valtola2020_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_oxycodone/Oxycodone_Valtola2020_reference/Oxycodone_Valtola2020_reference_modelica.zip" download>Oxycodone_Valtola2020_reference_modelica.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_oxycodone/Oxycodone_Valtola2020_reference/Oxycodone_Valtola2020_reference_fmi.zip" download>Oxycodone_Valtola2020_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_oxycodone/Oxycodone_Valtola2020_reference/Oxycodone_Valtola2020_reference_matlab.zip" download>Oxycodone_Valtola2020_reference_matlab.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-fail" title="Cmax and AUC against the .mo run in OpenModelica, tolerance 2 %">FAIL</span> <span class="pk-check-why">Cmax −15 %</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_oxycodone/Oxycodone_Valtola2020_reference/Oxycodone_Valtola2020_reference_matlab_simbio.zip" download>Oxycodone_Valtola2020_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_oxycodone/Oxycodone_Valtola2020_reference/Oxycodone_Valtola2020_reference_sbml.zip" download>Oxycodone_Valtola2020_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-fail" title="Cmax and AUC against the .mo run in OpenModelica, tolerance 2 %">FAIL</span> <span class="pk-check-why">Cmax −15 %</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_oxycodone/Oxycodone_Valtola2020_reference/Oxycodone_Valtola2020_reference_cellml.zip" download>Oxycodone_Valtola2020_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-check pk-check-fail" title="Cmax and AUC against the .mo run in OpenModelica, tolerance 2 %; CellML: AttributeError: &#x27;Generator&#x27; object has no attribute &#x27;setProfile&#x27;">FAIL</span> <span class="pk-check-why">run failed</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
 </div></div>
 
 ## Model interface
@@ -214,8 +220,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 1e-05 | kg |
 | input | model | `Cl` | 1.203e-05 | m3/s |
 | input | model | `VdPerKg` | 0.001914 | m3/kg |
-| input | model | `k12` | 0.0003213 | 1/s |
-| input | model | `k21` | 0.0005257 | 1/s |
+| input | model | `k12` | 0.0003213 | m3/s |
+| input | model | `k21` | 0.0005257 | m3/s |
 | input | model | `ka` | 0.0003 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
@@ -254,5 +260,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Boxycodone%5D%20Oxycodone_Valtola2020_reference&body=Drug%3A%20oxycodone%0ARecord%3A%20Oxycodone_Valtola2020_reference%0APaper%3A%20Valtola_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_oxycodone/Oxycodone_Valtola2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Boxycodone%5D%20Oxycodone_Valtola2020_reference&amp;body=Drug%3A%20oxycodone%0ARecord%3A%20Oxycodone_Valtola2020_reference%0APaper%3A%20Valtola_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_oxycodone%2FOxycodone_Valtola2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 12:58 UTC</sub>

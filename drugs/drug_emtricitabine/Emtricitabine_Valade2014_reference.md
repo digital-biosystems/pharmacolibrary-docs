@@ -1,5 +1,5 @@
-<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;emtricitabine&quot;,&quot;href&quot;:&quot;drugs/drug_emtricitabine/&quot;},{&quot;label&quot;:&quot;Valade_2014 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Emtricitabine_Valade2014_reference&quot;,&quot;label&quot;:&quot;Valade_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;emtricitabine&quot;,&quot;href&quot;:&quot;drugs/drug_emtricitabine/&quot;},{&quot;label&quot;:&quot;Valade_2014_PAGE \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Emtricitabine_Valade2014_reference&quot;,&quot;label&quot;:&quot;Valade_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Emtricitabine_Valade2014_reference&quot;,&quot;label&quot;:&quot;Valade_2014_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -9,21 +9,20 @@
 
 > cross_check_disputed; x1_cross_check.
 
-<div class="pk-model-meta" hidden drug="emtricitabine" model-id="Emtricitabine_Valade2014_reference" status="needs_review" stale="false" population="HIV-1-infected adult patients" measured-compound="emtricitabine" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="emtricitabine" model-id="Emtricitabine_Valade2014_reference" status="needs_review" stale="false" population="HIV-1-infected pregnant women, women at labor and non-pregnant women" measured-compound="emtricitabine" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
-Valade E, Tréluyer JM, Bouazza N, Ghosn J, Foissac F, Benaboud S et al. Population pharmacokinetics of emtricitabine in HIV-1-infected adult patients. Antimicrobial agents and chemotherapy 58(4):2256–2261 (2014).
-  ·  DOI: [10.1128/AAC.02058-13](https://doi.org/10.1128/AAC.02058-13)
+Elodie Valade, Saïk Urien, Floris Fauchet, Déborah Hirt, Jean-Marc Tréluyer. Modified renal function in pregnancy: impact on emtricitabine pharmacokinetics. PAGE 23 (2014) (2014).
 
 ## Population and dosing
 
-**Population:** HIV-1-infected adult patients · age group adult.
+**Population:** HIV-1-infected pregnant women, women at labor and non-pregnant women · age group adult.
 
 ## Model
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
-**Parameterization:** CL/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameterization:** mechanistic.  
+**Parameters:** 4 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference/Emtricitabine_Valade2014_reference.svg" alt="Emtricitabine_Valade2014_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -31,21 +30,20 @@ Valade E, Tréluyer JM, Bouazza N, Ghosn J, Foissac F, Benaboud S et al. Populat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_emtricitabine v_emtricitabine auct_emtricitabine kabs_emtricitabine tlag_emtricitabine"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_emtricitabine cl_emtricitabine v_emtricitabine auct_emtricitabine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| apparent elimination and intercompartmental clearances | CL/F | 15.1 | liters/h |
-| apparent central and peripheral volumes of distribution | V | 42.3 | liters |
-| median area under the concentration-time curve over 24 h (AUC0-24) | AUCt | 12.5 | mg·h/liter |
-| ka | kabs | 3.1 | 1/h |
-| ALAG | tlag | 0.522 | h |
+| absorption rate constant | kabs | 0.616 | h-1 |
+| apparent elimination and intercompartmental clearances | CL | 22.3 | L/h |
+| apparent central and peripheral volumes of distribution | V | 100 | L |
+| AUC0-24 in pregnant women | AUCt | 8.30 | mg.h/L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference/Emtricitabine_Valade2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.25). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.286). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,9 +55,9 @@ Valade E, Tréluyer JM, Bouazza N, Ghosn J, Foissac F, Benaboud S et al. Populat
 
 **cross_check_disputed; x1_cross_check.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — emtricitabine: CL/F 15.1 liters/h, V 42.3 liters, AUCt 12.5 mg·h/liter, kabs 3.1 1/h, tlag 0.522 h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — emtricitabine: kabs 0.616 h-1, CL 22.3 L/h, V 100 L, AUCt 8.3 mg.h/L.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of alag: this record has 0.522, the second reading none; it also differs on 11 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has mechanistic, the second reading apparent; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -67,11 +65,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| apparent elimination and intercompartmental clearances | `Q27` · CL/F | 15.1 | liters/h | 4.194e-06 | m3/s | l/h | llm (0.6) | Valade_2014:abstract, Valade_2014:abstract |
-| apparent central and peripheral volumes of distribution | `Q61` · V | 42.3 | liters | 0.0423 | m3 | l | llm (0.6) | Valade_2014:abstract, Valade_2014:abstract |
-| median area under the concentration-time curve over 24 h (AUC0-24) | `Q19` · AUCt | 12.5 | mg·h/liter |  |  | (h·mg)/l | llm (0.6) | Valade_2014:abstract, Valade_2014:abstract, Valade_2014:abstract |
-| ka | `Q49` · kabs | 3.1 | 1/h | 0.0008611 | 1/s | 1/h | review_gapfill (0.7) | Tanaudommongkon_2022:review |
-| ALAG | `Q83` · tlag | 0.522 | h | 1879 | s | h | review_gapfill (0.7) | Tanaudommongkon_2022:review |
+| absorption rate constant | `Q49` · kabs | 0.616 | h-1 | 0.0001711 | 1/s | 1/h | exact (1) | Valade_2014_PAGE:abstract |
+| apparent elimination and intercompartmental clearances | `Q22` · CL | 22.3 | L/h | 6.194e-06 | m3/s | l/h | llm (0.6) | Valade_2014_PAGE:abstract, Valade_2014_PAGE:abstract |
+| apparent central and peripheral volumes of distribution | `Q61` · V | 100 | L | 0.1 | m3 | l | llm (0.6) | Valade_2014_PAGE:abstract, Valade_2014_PAGE:abstract |
+| AUC0-24 in pregnant women | `Q19` · AUCt | 8.30 | mg.h/L | 29.88 | kg*s/m3 | (h·mg)/l | llm (0.6) | Valade_2014_PAGE:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -84,42 +81,43 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
 
 **Interpretation flags:**
+- dropped duplicate Q19 ('AUC0-24 in non-pregnant women', value '9.77') — already have one for this compound
+- apparent-by-design (ADVISORY, codes unchanged): extravascular dosing with no identifiable F, so these reported disposition parameters are likely apparent unless the model puts first-pass in its structure — Q22 (apparent elimination and intercompartmental clearances); Q61 (apparent central and peripheral volumes of distribution)
+- apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=emtricitabine
+- abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - dropped duplicate Q19 ('median AUC0-48', value 17.2) — already have one for this compound
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=emtricitabine
-- abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 - gap-filled Q49 (kabs) from Tanaudommongkon_2022's review values (primary lacked it)
 - gap-filled Q83 (tlag) from Tanaudommongkon_2022's review values (primary lacked it)
 
 **Extraction notes:**
-- no GROBID TEI available — transcribed from abstract in Valade_2014_metadata.yaml (9 record(s)); values are summary statistics, not a fitted model
+- no GROBID TEI available — transcribed from abstract in Valade_2014_PAGE_metadata.yaml (7 record(s)); values are summary statistics, not a fitted model
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.25 (4/16 fields) | 12 |
+| `gpt-oss-120b` | not confirmed | 0.286 (4/14 fields) | 10 |
 
-<details><summary>12 field discrepancies</summary>
+<details><summary>10 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[alag]` | 0.522 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[apparent central and peripheral volumes of distribution]` | 42.3 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[apparent central volume of distribution]` |  | 42.3 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[apparent elimination and intercompartmental clearances]` | 15.1 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[apparent elimination clearance]` |  | 15.1 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[apparent peripheral volume of distribution]` |  | 55.4 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[emtricitabine oral solution administered volume]` |  | 18 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[intercompartmental clearance]` |  | 5.75 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` | 3.1 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[median area under the concentration-time curve over 24 h (auc0-24) - normal renal function]` |  | 12.5 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[median area under the concentration-time curve over 24 h]` | 12.5 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[median auc0-48 - moderate renal impairment]` |  | 17.2 | only_one_extracted |
+| `gpt-oss-120b` | `model.parameterization` | mechanistic | apparent | mismatch |
+| `gpt-oss-120b` | `parameters[apparent central and peripheral volumes of distribution]` | 100 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[apparent central volume of distribution]` |  | 100 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[apparent elimination and intercompartmental clearances]` | 22.3 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[apparent elimination clearance]` |  | 22.3 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[apparent peripheral volume of distribution]` |  | 76.1 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[auc0-24 in pregnant women]` | 8.30 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ftc exposure decrease during pregnancy]` |  | 15 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[intercompartmental clearance]` |  | 5.89 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[median auc0-24 in pregnant women]` |  | 8.3 | only_one_extracted |
 
 </details>
 
@@ -133,18 +131,17 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 3 |  |
+| C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q19 | pass | [mass] * [time] / [length] ** 3 |  | ['Valade_2014:abstract', 'Valade_2014:abstract', 'Valade_2014:abstract'] |
-| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Valade_2014:abstract', 'Valade_2014:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Tanaudommongkon_2022:review'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Valade_2014:abstract', 'Valade_2014:abstract'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Tanaudommongkon_2022:review'] |
-| C7_apparent_coherence | pass |  |  |  |
+| C5_dimension_Q19 | pass | [mass] * [time] / [length] ** 3 |  | ['Valade_2014_PAGE:abstract'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Valade_2014_PAGE:abstract', 'Valade_2014_PAGE:abstract'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Valade_2014_PAGE:abstract'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Valade_2014_PAGE:abstract', 'Valade_2014_PAGE:abstract'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 22.3 | ['Valade_2014_PAGE:abstract', 'Valade_2014_PAGE:abstract'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 15.1 L/h | ['Valade_2014:abstract', 'Valade_2014:abstract'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 42.3 L | ['Valade_2014:abstract', 'Valade_2014:abstract'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 22.3 L/h | ['Valade_2014_PAGE:abstract', 'Valade_2014_PAGE:abstract'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 100 L | ['Valade_2014_PAGE:abstract', 'Valade_2014_PAGE:abstract'] |
 
 **Reviewer per-scenario checks:**
 
@@ -152,12 +149,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 |---|---|---|---|---|---|
 | T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
 | T3_output_variable | pass | C_central (measured=emtricitabine) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check | fail | no second reader contradicts | verdict partial; agreement 0.25 (4 of 16 compared fields agree, 12 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.25 | cross-check agreement 0.25 is below 0.5: verdict partial; agreement 0.25 (4 of 16 compared fields agree, 12 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.286 (4 of 14 compared fields agree, 9 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.286 | cross-check contradicted by a second reader: verdict disputed; agreement 0.286 (4 of 14 compared fields agree, 9 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -175,14 +171,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference/Emtricitabine_Valade2014_reference_modelica.zip" download>Emtricitabine_Valade2014_reference_modelica.zip</a> <span class="pk-size">(4.3 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference/Emtricitabine_Valade2014_reference_fmi.zip" download>Emtricitabine_Valade2014_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference/Emtricitabine_Valade2014_reference_matlab.zip" download>Emtricitabine_Valade2014_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference/Emtricitabine_Valade2014_reference_matlab.zip" download>Emtricitabine_Valade2014_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference/Emtricitabine_Valade2014_reference_matlab_simbio.zip" download>Emtricitabine_Valade2014_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference/Emtricitabine_Valade2014_reference_sbml.zip" download>Emtricitabine_Valade2014_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference/Emtricitabine_Valade2014_reference_sbml.zip" download>Emtricitabine_Valade2014_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference/Emtricitabine_Valade2014_reference_cellml.zip" download>Emtricitabine_Valade2014_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference/Emtricitabine_Valade2014_reference_nlmixr2.zip" download>Emtricitabine_Valade2014_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -211,7 +208,7 @@ The parameters this record sets on the template, in the template's SI units, and
 
 ## How to cite
 
-**Source paper** (the parameters are its): Valade E, Tréluyer JM, Bouazza N, Ghosn J, Foissac F, Benaboud S et al. Population pharmacokinetics of emtricitabine in HIV-1-infected adult patients. Antimicrobial agents and chemotherapy 58(4):2256–2261 (2014). [doi:10.1128/AAC.02058-13](https://doi.org/10.1128/AAC.02058-13)
+**Source paper** (the parameters are its): Elodie Valade, Saïk Urien, Floris Fauchet, Déborah Hirt, Jean-Marc Tréluyer. Modified renal function in pregnancy: impact on emtricitabine pharmacokinetics. PAGE 23 (2014) (2014).
 
 **This record:** Pharmacolibrary, model `Emtricitabine_Valade2014_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference>
 
@@ -220,7 +217,6 @@ The parameters this record sets on the template, in the template's SI units, and
   title  = {{Pharmacolibrary model Emtricitabine_Valade2014_reference}},
   author = {{Pharmacolibrary}},
   url    = {https://pharmacolibrary.github.io/#/drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference},
-  note   = {Parameters from doi:10.1128/AAC.02058-13},
 }
 ```
 
@@ -237,5 +233,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bemtricitabine%5D%20Emtricitabine_Valade2014_reference&amp;body=Drug%3A%20emtricitabine%0ARecord%3A%20Emtricitabine_Valade2014_reference%0APaper%3A%20Valade_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_emtricitabine%2FEmtricitabine_Valade2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 12:59 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bemtricitabine%5D%20Emtricitabine_Valade2014_reference&amp;body=Drug%3A%20emtricitabine%0ARecord%3A%20Emtricitabine_Valade2014_reference%0APaper%3A%20Valade_2014_PAGE%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_emtricitabine%2FEmtricitabine_Valade2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · extracted 2026-12-07 22:12 UTC</sub>

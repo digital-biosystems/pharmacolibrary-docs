@@ -61,7 +61,7 @@ Chaturvedula A, Sale ME, Lee H. Genetic algorithm guided population pharmacokine
 
 Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (Q), so that value has no SI equivalent. Extracted — simvastatin: kabs 1.41 1/h, Q 0.14 Q 2, kel 0.09 1/h, V1 4.47e+03 L; simvastatin acid: kel 0.33 1/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has simvastatin acid, the second reading simvastatin; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has mechanistic, the second reading apparent; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -133,17 +133,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[height_on_v]` |  | 0.772 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k12].parameter_id` | Q49 | Q301 | mismatch |
+| `gpt-oss-120b` | `model.parameterization` | mechanistic | apparent | mismatch |
+| `gpt-oss-120b` | `parameters[k12].parameter_id` | Q49 | Q30 | mismatch |
 | `gpt-oss-120b` | `parameters[k20].covariate_forms` | [] | ['linear_fractional', 'linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[k23].parameter_id` | Q30 | Q48 | mismatch |
+| `gpt-oss-120b` | `parameters[k23].parameter_id` | Q30 | Q99 | mismatch |
 | `gpt-oss-120b` | `parameters[k30].covariate_forms` | [] | ['linear_fractional', 'linear_fractional'] | mismatch |
 | `gpt-oss-120b` | `parameters[k40]` |  | 0.989 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[ka]` |  | 0.242 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[theta_kel_age]` |  | 0.153 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[theta_kel_sex]` |  | 0.236 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[theta_v_height]` |  | 0.772 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[tlag]` |  | 0.660 | only_one_extracted |
-| `gpt-oss-120b` | `screen.primary_analyte` | simvastatin acid | simvastatin | mismatch |
 
 </details>
 

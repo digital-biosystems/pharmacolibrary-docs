@@ -61,8 +61,11 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 - topology: 5 first-order transfer(s) across 10 compounds → general_linear
 - template fit: none — other model — not a compartmental parent–metabolite model
 - row roles (LLM): model_class=other; 2/2 row label(s) assigned, 0 linked by role
+- molar mass: none of 1 PubChem candidate(s) is '1,7-dimethylxanthine' (LLM) — left in mass units
+- molar mass: none of 1 PubChem candidate(s) is '4-hydroxydiclofenac' (LLM) — left in mass units
+- molar mass: none of 1 PubChem candidate(s) is '5-hydroxydiclofenac' (LLM) — left in mass units
+- molar mass: none of 1 PubChem candidate(s) is 'carbamazepine-10,11-epoxide' (LLM) — left in mass units
 - molar mass: none found for 'di_2_ethylhexyl_phthalate' — its concentrations stay mass-only
-- molar mass: none found for 'mono_2_ethylhexyl_phthalate' — its concentrations stay mass-only
 - molar mass: none found for '1,7-dimethylxanthine' — its concentrations stay mass-only
 - molar mass: none found for '4-hydroxydiclofenac' — its concentrations stay mass-only
 - molar mass: none found for '5-hydroxydiclofenac' — its concentrations stay mass-only

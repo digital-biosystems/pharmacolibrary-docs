@@ -1,0 +1,33 @@
+{
+ "dose_source": "library default",
+ "model_id": "Dacomitinib_Giri2015_reference",
+ "molar_masses": {
+  "C_central": 0.469939
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 6.583333333333333e-06,
+  "F": 1.0,
+  "MM": 0.469939,
+  "VdPerKg": 0.004042857142857143,
+  "VdpPerKg": 0.023285714285714288,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 2.8055555555555557e-05,
+  "k21": 2.8055555555555557e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662088
+ },
+ "reference_peaks": {
+  "C_central": 3.40734299352988e-05
+ },
+ "stop_time": 151200.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

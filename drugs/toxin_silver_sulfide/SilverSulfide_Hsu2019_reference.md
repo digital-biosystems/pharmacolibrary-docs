@@ -33,11 +33,15 @@ Hsu JC, Cruz ED, Lau KC, Bouché M, Kim J, Maidment ADA et al. Renally Excretabl
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ae_silver_sulfide cl_silver_sulfide v_silver_sulfide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Excretion within 24 hours of intravenous injection | Ae | 85 | ID |
 | CL (mL/h) Free Qds | CL | 3.9 | mL/h |
 | ~1 L | V | 1.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_silver_sulfide/SilverSulfide_Hsu2019_reference/SilverSulfide_Hsu2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -127,6 +131,7 @@ A volume and a clearance/elimination estimate from this paper are needed to buil
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_silver_sulfide/SilverSulfide_Hsu2019_reference/SilverSulfide_Hsu2019_reference_matlab_simbio.zip" download>SilverSulfide_Hsu2019_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_silver_sulfide/SilverSulfide_Hsu2019_reference/SilverSulfide_Hsu2019_reference_sbml.zip" download>SilverSulfide_Hsu2019_reference_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_silver_sulfide/SilverSulfide_Hsu2019_reference/SilverSulfide_Hsu2019_reference_cellml.zip" download>SilverSulfide_Hsu2019_reference_cellml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -184,5 +189,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsilver_sulfide%5D%20SilverSulfide_Hsu2019_reference&body=Drug%3A%20silver_sulfide%0ARecord%3A%20SilverSulfide_Hsu2019_reference%0APaper%3A%20Hsu_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_silver_sulfide/SilverSulfide_Hsu2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsilver_sulfide%5D%20SilverSulfide_Hsu2019_reference&amp;body=Drug%3A%20silver_sulfide%0ARecord%3A%20SilverSulfide_Hsu2019_reference%0APaper%3A%20Hsu_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_silver_sulfide%2FSilverSulfide_Hsu2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-19 14:20 UTC</sub>

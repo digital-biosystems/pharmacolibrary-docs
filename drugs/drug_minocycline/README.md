@@ -74,7 +74,7 @@ Minocycline is a tetracycline antibiotic used for various bacterial infections, 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 02:27 | 16:34 | 3/0/0 | 14/0/0 | 0/0/0 | 289,692/48,716 | ollama / qwen3.8:27b-mtp-q8_0 | 16 | 6/11 | 16/0 | 0 |
+| 2026-12-07 16:40 | 0:04 | 3/0/0 | 14/0/0 | 0/0/0 | 4,582/100 | einfracz / qwen3.8-27b | 16 | 6/11 | 16/0 | 0 |
 
 ## Coverage
 
@@ -85,21 +85,17 @@ Minocycline is a tetracycline antibiotic used for various bacterial infections, 
 
 ## Full-text requests
 
-_9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Lodise_2021.pdf` | Lodise TP et al., Pharmacokinetic and Pharmacodynamic Pro…, Antimicrobial agents and ch… (2021) | popPK | 10 | [10.1128/AAC.01809-20](https://doi.org/10.1128/AAC.01809-20) | [33168615](https://pubmed.ncbi.nlm.nih.gov/33168615) | The study describes a population PK model for minocycline in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence text. |
-| `Pardos_2024.pdf` | Pardos SL et al., Population pharmacokinetics/pharmacodyn…, The Journal of antimicrobia… (2024) | popPK | 10 | [10.1093/jac/dkae363](https://doi.org/10.1093/jac/dkae363) | [39412246](https://pubmed.ncbi.nlm.nih.gov/39412246) | The paper reports a population PK model for minocycline in humans with explicit numeric values for clearance and volume of distribution in the abstract. |
-| `Tynan_2016.pdf` | Tynan BE et al., Pharmacokinetics of minocycline in dome…, Journal of feline medicine… (2016) | popPK | 10 | [10.1177/1098612X15579114](https://doi.org/10.1177/1098612X15579114) | [25851119](https://pubmed.ncbi.nlm.nih.gov/25851119) | The study reports quantitative pharmacokinetic parameters (clearance, volume, half-life, bioavailability) for minocycline in cats with all numeric values present in the abstract. |
-| `Yamamoto_1999.pdf` | Yamamoto T et al., Pharmacokinetic characteristics of mino…, American journal of therape… (1999) | popPK | 10 | [10.1097/00045391-199905000-00006](https://doi.org/10.1097/00045391-199905000-00006) | [10423658](https://pubmed.ncbi.nlm.nih.gov/10423658) | The study reports quantitative pharmacokinetic parameters (half-life, volume of distribution, and clearance) for minocycline in humans, with all numeric values explicitly provided in the text. |
-| `Nicolau_1993.pdf` | Nicolau DP et al., Pharmacokinetics of minocycline and van…, Laboratory animal science (1993) | popPK | 9 |  | [8355481](https://pubmed.ncbi.nlm.nih.gov/8355481) | The study reports a two-compartment PK model for minocycline in rabbits, but the specific numeric parameter values (CL, V, t1/2) are not listed in the provided abstract text. |
+| `Zhao_2018_PAGE.pdf` | Chenyan Zhao et al., Quantification and prediction of the co…, PAGE (2018) | popPK | 5 |  |  | This is an in vitro PKPD study where minocycline population PK parameters are referenced from an external publication rather than estimated or reported in this paper. |
 | `Bowker_2008.pdf` | Bowker KE et al., Pharmacodynamics of minocycline against…, Antimicrobial agents and ch… (2008) | pd | 5 | [10.1128/AAC.00922-07](https://doi.org/10.1128/AAC.00922-07) | [18519719](https://www.ncbi.nlm.nih.gov/pubmed/18519719) | metadata signals extractable PD data (sigmoid) |
 | `Ahmad_2021.pdf` | Ahmad KA et al., Microglial IL-10 and β-endorphin expres…, Brain, behavior, and immuni… (2021) | pd | 4 | [10.1016/j.bbi.2021.04.007](https://doi.org/10.1016/j.bbi.2021.04.007) | [33862171](https://www.ncbi.nlm.nih.gov/pubmed/33862171) | metadata signals extractable PD data (Emax) |
 | `Wehring_2018.pdf` | Wehring HJ et al., Adjunctive Minocycline in Clozapine-Tre…, The Psychiatric quarterly (2018) | pgx | 7 | [10.1007/s11126-017-9515-x](https://doi.org/10.1007/s11126-017-9515-x) | [28466366](https://www.ncbi.nlm.nih.gov/pubmed/28466366) | metadata signals extractable PGX data (CYP1A2, PK/PD-context) |
 | `Furuta_2000.pdf` | Furuta T et al., Cure of refractory duodenal ulcer and i…, Clinical pharmacology and t… (2000) | pgx | 5 | [10.1067/mcp.2000.106826](https://doi.org/10.1067/mcp.2000.106826) | [10872651](https://www.ncbi.nlm.nih.gov/pubmed/10872651) | metadata signals extractable PGX data (CYP2C19) |
 
-<sub>queue written 2026-10-04 02:11 UTC</sub>
+<sub>queue written 2026-12-07 16:40 UTC</sub>
 
 ## Screened and excluded
 
@@ -108,6 +104,7 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Ahmad_2021 | irrelevant | 0 | 0 | no_text gate: only 88 chars of text extracted (&lt; 400) |
 | PD | Ahmad_2021 | not_relevant | 0 | 0 | The paper focuses on gabapentinoids and microglial mechanisms, not minocycline, and does not report any pharmacodynamic or exposure-response data for minocycline. |
 | popPK | Aranzana-Climent_2020 | irrelevant | 0 | 0 | The study reports pharmacodynamic parameters (bacterial kill rates, resistance development) for minocycline in an in vitro system, not pharmacokinetic disposition parameters (CL, V, ka). |
+| popPK | AranzanaCliment_2019_PAGE | irrelevant | 0 | 0 | This is an in-vitro mechanistic PK-PD study of bacterial killing (time-kill experiments) without measurement or reporting of minocycline's quantitative disposition parameters (CL, V, ka, etc.). |
 | popPK | Arnett_2023 | irrelevant | 0 | 0 | The study is a clinical trial evaluating the antimicrobial and clinical efficacy of minocycline microspheres in periodontitis, not a pharmacokinetic study, and reports no PK parameters. |
 | popPK | Barrasa_2024 | irrelevant | 2 | 1 | The study is a PK/PD simulation using literature-sourced parameters for multiple drugs, not a primary pharmacokinetic study reporting original quantitative disposition parameters (CL, V, etc.) for minocycline. |
 | PGx | Bartos_2020 | not_relevant | 0 | 0 | The paper is a systematic review of treatment regimens for histoid leprosy and does not report any pharmacogenomic effects on minocycline PK or PD parameters. |
@@ -145,6 +142,7 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Yukawa_2025 | not_relevant | 0 | 0 | The paper focuses on bacterial resistance and nosocomial transmission of Corynebacterium striatum, not human pharmacogenomics. |
 | popPK | Zhanel_2020 | irrelevant | 0 | 0 | The paper describes the pharmacokinetics of omadacycline, a derivative of minocycline, not minocycline itself. |
 | PGx | Zhang_2015 | not_relevant | 0 | 0 | The paper compares clinical eradication rates of two treatment regimens and does not report pharmacokinetic or pharmacodynamic parameters influenced by gene variants for minocycline. |
+| popPK | Zhao_2018_PAGE | irrelevant | 5 | 0 | This is an in vitro PKPD study where minocycline population PK parameters are referenced from an external publication rather than estimated or reported in this paper. |
 | PGx | de_2017 | not_relevant | 0 | 0 | The paper investigates the autoimmune features of drug-induced liver injury and HLA allele frequencies, but does not report pharmacokinetic or pharmacodynamic parameters of minocycline. |
 
 

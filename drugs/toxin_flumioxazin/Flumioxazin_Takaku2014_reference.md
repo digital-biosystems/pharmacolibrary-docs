@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record lacks kinetic parameters, reporting only flumioxazin Cmax (0.86 μg/mL) and Km (202.4 μg/mL) from the abstract.
 
 <div class="pk-model-meta" hidden drug="Flumioxazin" model-id="Flumioxazin_Takaku2014_reference" status="rejected" stale="false" population="pregnant humans" measured-compound="Flumioxazin" parameterization="mechanistic" topology="1C"></div>
 
@@ -52,9 +52,13 @@ Takaku T, Nagahori H, Sogame Y. Metabolism and physiologically based pharmacokin
 
 ### Reviewer guidance
 
+**The record lacks kinetic parameters, reporting only flumioxazin Cmax (0.86 μg/mL) and Km (202.4 μg/mL) from the abstract.**
+
+No half-life, rate constant, volume, or clearance values were extracted to define the pharmacokinetic structure. The second reader disagreed on the dose value, recording 1000 mg/kg instead of 30 mg/kg. Extracted — flumioxazin: Cmax 0.86 μg/mL, Km 202 μg/mL.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[dose].parameter_id`: this record has Q900, the second reading Q30; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

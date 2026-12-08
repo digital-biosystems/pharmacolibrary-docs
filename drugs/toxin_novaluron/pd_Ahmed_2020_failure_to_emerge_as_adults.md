@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Novaluron concentration directly inhibits the response of failure to emerge as adults in *Culex quinquefasciatus*, with an EC50 of 2.36 ng/ml and a Hill slope of 4.0. The paper does not specify the kinetic mechanism or underlying pharmacodynamic model structure beyond the dose-response relationship.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Ahmed_2020`
 - **model family:** `unknown`
 - **driver:** `conc_no_pk`
@@ -68,6 +72,7 @@ _No second reader extracted anything for this PD record; it is not cross-checked
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -15,11 +15,28 @@
 
 <p><small>Source: <a href="https://go.drugbank.com/drugs/DB08917">DrugBank DB08917</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| serum_iron | metabolite | — (mass units only) | — | — | — | — |
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 0.80).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [CAO_2025_PAGE_reference](drugs/drug_ferric_carboxymaltose/FerricCarboxymaltose_CAO2025_reference.md) | — | general linear (no model) | 0 | Kangna CAO et al., Predicting tissue iron distribution fol…, PAGE (2025) | — |
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Cao_2024_PAGE_2_reference](drugs/drug_ferric_carboxymaltose/FerricCarboxymaltose_Cao2024_reference.md) | — | general linear (no model) | 0 | Kangna Cao et al., A mechanism-based pharmacokinetic/pharm…, PAGE (2024) | — |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Cao_2024_PAGE_2_HGB](drugs/drug_ferric_carboxymaltose/pd_Cao_2024_PAGE_2_HGB.md) | hemoglobin (HGB) ← serum iron · disease-progression model | — | Kangna Cao et al., A mechanism-based pharmacokinetic/pharm…, PAGE (2024) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Cao_2024_PAGE_2_PLT](drugs/drug_ferric_carboxymaltose/pd_Cao_2024_PAGE_2_PLT.md) | platelet count (PLT) ← serum iron · disease-progression model | — | Kangna Cao et al., A mechanism-based pharmacokinetic/pharm…, PAGE (2024) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Cao_2024_PAGE_2_RBC](drugs/drug_ferric_carboxymaltose/pd_Cao_2024_PAGE_2_RBC.md) | red blood cell count (RBC) ← serum iron · disease-progression model | — | Kangna Cao et al., A mechanism-based pharmacokinetic/pharm…, PAGE (2024) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -33,13 +50,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:22 | 0:37 | 0/1/0 | 0/0/0 | 0/0/0 | 30,099/7,158 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 06:10 | 0:00 | 0/2/0 | 3/0/0 | 0/0/0 | 1,618/95 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -48,13 +65,19 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `CAO_2025_PAGE.pdf` | Kangna CAO et al., Predicting tissue iron distribution fol…, PAGE (2025) | popPK | 6 |  |  | The study reports a PBPK model for ferric carboxymaltose with specific numeric partition coefficients (Kp) and PS values derived from rat data, though standard compartmental parameters (CL, V) are not explicitly listed. |
+| `Fan_2024_PAGE.pdf` | Xiaoqing Fan et al., A Whole-body Mechanistic Physiologicall…, PAGE (2024) | popPK | 7 |  |  | The paper describes a PBPK model for ferric carboxymaltose (FCM) and reports one specific parameter value (daily loss rate for mice), but the primary disposition parameters (CL, V, Q) for FCM in humans or rats are not explicitly listed as numeric values in the text. |
 
-<sub>queue written 2026-12-07 02:21 UTC</sub>
+<sub>queue written 2026-12-07 06:10 UTC</sub>
+
+## Screened and excluded
+
+| domain | paper | verdict | relevance | extractability | reason |
+|---|---|---|---|---|---|
+| popPK | Fan_2024_PAGE | relevant | 7 | 1 | The paper describes a PBPK model for ferric carboxymaltose (FCM) and reports one specific parameter value (daily loss rate for mice), but the primary disposition parameters (CL, V, Q) for FCM in humans or rats are not explicitly listed as numeric values in the text. |
 
 
 </details>
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bferric_carboxymaltose%5D&amp;body=Drug%3A%20ferric_carboxymaltose%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ferric_carboxymaltose%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-07 02:21 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 06:09 UTC</sub>

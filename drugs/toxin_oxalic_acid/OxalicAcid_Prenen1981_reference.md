@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Oxalic acid&quot;,&quot;href&quot;:&quot;drugs/toxin_oxalic_acid/&quot;},{&quot;label&quot;:&quot;Prenen_1981 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;OxalicAcid_Carstens2003_reference&quot;,&quot;label&quot;:&quot;Carstens_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_oxalic_acid/OxalicAcid_Carstens2003_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;OxalicAcid_Carstens2003_reference&quot;,&quot;label&quot;:&quot;Carstens_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_oxalic_acid/OxalicAcid_Carstens2003_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q75 unit mumol/l ([substance] / [length] ** 3) vs [mass] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Oxalic acid" model-id="OxalicAcid_Prenen1981_reference" status="rejected" stale="false" population="family with two children with primary hyperoxaluria and normo-oxaluric family members" measured-compound="oxalate" parameterization="mechanistic" topology="retention"></div>
 
@@ -52,9 +52,13 @@ Prenen JA, Boer P, Dorhout Mees EJ, Endeman HJ, Yoe OH. Determination of oxalic 
 
 ### Reviewer guidance
 
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q75 unit mumol/l ([substance] / [length] ** 3) vs [mass] / [length] ** 3.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — oxalic acid: Ct 5.3 mumol/l, t1/2z 2.7 hours.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has 14C-oxalate, the second reading oxalic acid; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

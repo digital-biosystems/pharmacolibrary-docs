@@ -31,12 +31,16 @@ Jans HS, Stypinski D, Kumar P, Mercer JR, McQuarrie SA, McEwan AJB et al. Radiat
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vh_iodine_131_as_131i_iaza css_ratio_iodine_131_as_131i_iaza body_burden_iodine_131_as_131i_iaza kabs_iodine_131_as_131i_iaza"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Liver | VH | 0.537 | RT |
 | SI Contents * | Css_ratio | 0.423 | RT |
 | Rem. Body | body_burden | 6.26 | RT |
 | Ka | kabs | 3.39 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_iodine_131/Iodine131_Jans2022_physical_decay_only_case_a/Iodine131_Jans2022_physical_decay_only_case_a_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -127,5 +131,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Biodine_131%5D%20Iodine131_Jans2022_physical_decay_only_case_a&body=Drug%3A%20iodine_131%0ARecord%3A%20Iodine131_Jans2022_physical_decay_only_case_a%0APaper%3A%20Jans_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_iodine_131/Iodine131_Jans2022_physical_decay_only_case_a%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Biodine_131%5D%20Iodine131_Jans2022_physical_decay_only_case_a&amp;body=Drug%3A%20iodine_131%0ARecord%3A%20Iodine131_Jans2022_physical_decay_only_case_a%0APaper%3A%20Jans_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_iodine_131%2FIodine131_Jans2022_physical_decay_only_case_a%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-09 14:47 UTC</sub>

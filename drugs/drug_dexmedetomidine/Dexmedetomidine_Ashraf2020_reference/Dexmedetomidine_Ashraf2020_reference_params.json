@@ -1,0 +1,39 @@
+{
+ "dose_source": "paper",
+ "model_id": "Dexmedetomidine_Ashraf2020_reference",
+ "molar_masses": {
+  "central.C": 0.2002795
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  0.07
+ ],
+ "parameters": {
+  "Cl": 8.638888888888889e-06,
+  "F": 0.9,
+  "MM": 0.2002795,
+  "Tlag": 0.0,
+  "VdPerKg": 0.00021428571428571427,
+  "VdpPerKg": 0.0008371428571428572,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 7e-08,
+  "k12": 2.2888888888888888e-05,
+  "k21": 2.2888888888888888e-05,
+  "ka": 0.0002730555555555556,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 2250.901803607214
+ },
+ "reference_peaks": {
+  "central.C": 4.739240118918847e-07
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

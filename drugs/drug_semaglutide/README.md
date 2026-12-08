@@ -57,6 +57,8 @@ Semaglutide is a GLP-1 receptor agonist used to treat type 2 diabetes and obesit
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Guo_2025_Weight](drugs/drug_semaglutide/pd_Guo_2025_Weight.md) | change in weight relative to baseline (ΔΔWeight) ← Semaglutide_injection · direct Emax (saturable) effect | — | Guo H et al., Comparative efficacy and safety of GLP-…, Obesity pillars (2025) | [10.1016/j.obpill.2025.100162](https://doi.org/10.1016/j.obpill.2025.100162) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kamau_2026_PAGE_energy_intake](drugs/drug_semaglutide/pd_Kamau_2026_PAGE_energy_intake.md) | energy intake ← semaglutide · inhibition effect | — | Kamau Pierre et al., TOWARDS AN INTEGRATED METABOLISM QUANTI…, PAGE (2026) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Ollagnier_2026_PAGE_BW](drugs/drug_semaglutide/pd_Ollagnier_2026_PAGE_BW.md) | body weight ← semaglutide · indirect response — drug inhibits the production of body weight | — | Catherine Ollagnier et al., TRANSLATIONAL MODELING PLATFORM TO CONN…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Overgaard_2023_PAGE_HbA1c](drugs/drug_semaglutide/pd_Overgaard_2023_PAGE_HbA1c.md) | HbA1c ← semaglutide · direct Emax (saturable) effect | — | RV Overgaard et al., Similar efficacy and gastrointestinal t…, PAGE (2023) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Overgaard_2023_PAGE_body_weight_change_from_baseline](drugs/drug_semaglutide/pd_Overgaard_2023_PAGE_body_weight_change_from_baseline.md) | body weight change from baseline ← semaglutide · direct Emax (saturable) effect | — | RV Overgaard et al., Similar efficacy and gastrointestinal t…, PAGE (2023) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Petri_2018_BW](drugs/drug_semaglutide/pd_Petri_2018_BW.md) | Body weight change from baseline ← semaglutide · direct linear effect | — | Petri KCC et al., Exposure-response analysis for evaluati…, Diabetes, obesity & metabol… (2018) | [10.1111/dom.13358](https://doi.org/10.1111/dom.13358) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Petri_2018_HbA1c](drugs/drug_semaglutide/pd_Petri_2018_HbA1c.md) | HbA1c change from baseline ← semaglutide · direct Emax (saturable) effect | — | Petri KCC et al., Exposure-response analysis for evaluati…, Diabetes, obesity & metabol… (2018) | [10.1111/dom.13358](https://doi.org/10.1111/dom.13358) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Strathe_2023_BW](drugs/drug_semaglutide/pd_Strathe_2023_BW.md) | body weight ← semaglutide · indirect response — drug inhibits the production of body weight | — | Strathe A et al., A model-based approach to predict indiv…, Diabetes, obesity & metabol… (2023) | [10.1111/dom.15211](https://doi.org/10.1111/dom.15211) |
@@ -65,6 +67,8 @@ Semaglutide is a GLP-1 receptor agonist used to treat type 2 diabetes and obesit
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Strathe_2026_nausea](drugs/drug_semaglutide/pd_Strathe_2026_nausea.md) | nausea ← semaglutide · stimulation effect | — | Strathe A et al., Efficacy, Safety and Pharmacokinetics o…, Diabetes, obesity & metabol… (2026) | [10.1111/dom.70678](https://doi.org/10.1111/dom.70678) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Strathe_2026_vomiting](drugs/drug_semaglutide/pd_Strathe_2026_vomiting.md) | vomiting ← semaglutide · stimulation effect | — | Strathe A et al., Efficacy, Safety and Pharmacokinetics o…, Diabetes, obesity & metabol… (2026) | [10.1111/dom.70678](https://doi.org/10.1111/dom.70678) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zhang_2024_HbA1c](drugs/drug_semaglutide/pd_Zhang_2024_HbA1c.md) | glycated hemoglobin ← semaglutide · direct Emax (saturable) effect | — | Zhang K et al., Time-Efficacy Relationship of Semagluti…, Clinical pharmacokinetics (2024) | [10.1007/s40262-024-01449-1](https://doi.org/10.1007/s40262-024-01449-1) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Overgaard_2023_PAGE_nausea](drugs/drug_semaglutide/pd_Overgaard_2023_PAGE_nausea.md) | nausea ← semaglutide · categorical (graded) response model | — | RV Overgaard et al., Similar efficacy and gastrointestinal t…, PAGE (2023) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Overgaard_2023_PAGE_vomiting](drugs/drug_semaglutide/pd_Overgaard_2023_PAGE_vomiting.md) | vomiting ← semaglutide · categorical (graded) response model | — | RV Overgaard et al., Similar efficacy and gastrointestinal t…, PAGE (2023) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Petri_2018_Constipation](drugs/drug_semaglutide/pd_Petri_2018_Constipation.md) | Constipation ← semaglutide · categorical (graded) response model | — | Petri KCC et al., Exposure-response analysis for evaluati…, Diabetes, obesity & metabol… (2018) | [10.1111/dom.13358](https://doi.org/10.1111/dom.13358) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Petri_2018_Diarrhoea](drugs/drug_semaglutide/pd_Petri_2018_Diarrhoea.md) | Diarrhoea ← semaglutide · categorical (graded) response model | — | Petri KCC et al., Exposure-response analysis for evaluati…, Diabetes, obesity & metabol… (2018) | [10.1111/dom.13358](https://doi.org/10.1111/dom.13358) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Petri_2018_Nausea](drugs/drug_semaglutide/pd_Petri_2018_Nausea.md) | Nausea ← semaglutide · categorical (graded) response model | — | Petri KCC et al., Exposure-response analysis for evaluati…, Diabetes, obesity & metabol… (2018) | [10.1111/dom.13358](https://doi.org/10.1111/dom.13358) |
@@ -100,7 +104,7 @@ Semaglutide is a GLP-1 receptor agonist used to treat type 2 diabetes and obesit
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:20 | 0:11 | 7/4/0 | 16/0/0 | 0/0/5 | 2,662/31 | einfracz / qwen3.8-27b | 70 | 12/57 | 63/7 | 0 |
+| 2026-12-07 09:30 | 0:21 | 7/4/0 | 20/0/0 | 0/0/5 | 7,044/2,375 | einfracz / qwen3.8-27b | 70 | 12/57 | 63/7 | 0 |
 
 ## Coverage
 
@@ -111,14 +115,15 @@ Semaglutide is a GLP-1 receptor agonist used to treat type 2 diabetes and obesit
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Overgaard_2023_PAGE.pdf` | RV Overgaard et al., Similar efficacy and gastrointestinal t…, PAGE (2023) | popPK | 6 |  |  | This is a population pharmacokinetic study of semaglutide, but the provided abstract only qualitatively describes the models (dose-proportional, body weight influence) without listing specific numeric parameter values like CL or V, which are likely in the full presentation or referenced publications. |
 | `Yu_2025.pdf` | Yu H et al., Pharmacokinetic-pharmacodynamic (PK/PD)…, British journal of clinical… (2025) | pd | 5 | [10.1002/bcp.70093](https://doi.org/10.1002/bcp.70093) | [40344607](https://www.ncbi.nlm.nih.gov/pubmed/40344607) | metadata signals extractable PD data (PK/PD) |
 | `Tourtourikov_2026.pdf` | Tourtourikov I et al., GLP1R and OCT1 variants modulate semagl…, Pharmacogenetics and genomi… (2026) | pgx | 5 | [10.1097/FPC.0000000000000577](https://doi.org/10.1097/FPC.0000000000000577) | [40996853](https://www.ncbi.nlm.nih.gov/pubmed/40996853) | metadata signals extractable PGX data (SLC22A1) |
 
-<sub>queue written 2026-12-07 03:20 UTC</sub>
+<sub>queue written 2026-12-07 09:29 UTC</sub>
 
 ## Screened and excluded
 
@@ -210,6 +215,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Ollagnier_2026_PAGE | relevant | 4 | 0 | The study uses semaglutide's population PK in a PKPD model but relies on literature parameters (not listed) and only reports PD parameters (IC50) in the evidence. |
 | popPK | Overgaard_2019_2 | irrelevant | 2 | 0 | The study utilizes a pre-existing population PK model for semaglutide (citing reference 21) to simulate exposure for exposure-response analysis, but it does not report original quantitative PK parameter values (CL, V, etc.) in the provided text. |
 | PD | Overgaard_2021 | not_relevant | 0 | 0 | The paper reports a population pharmacokinetic (PK) model for oral semaglutide, focusing on absorption, distribution, and elimination parameters, but does not include a pharmacodynamic (PD) model or exposure-response analysis. |
+| popPK | Overgaard_2023_PAGE | relevant | 6 | 2 | This is a population pharmacokinetic study of semaglutide, but the provided abstract only qualitatively describes the models (dose-proportional, body weight influence) without listing specific numeric parameter values like CL or V, which are likely in the full presentation or referenced publications. |
 | popPK | Overgaard_2026 | relevant | 7 | 2 | The study describes a population PK analysis for semaglutide, but specific quantitative model parameters (CL, V, ka) are not present in the text; only exposure metrics (Cavg) and a qualitative mention of half-life are provided, with detailed model parameters relegated to Supporting Information. |
 | popPK | Patnaikuni_2026_PAGE | irrelevant | 3 | 0 | The paper describes a QSP/PD model for weight loss and nausea, explicitly stating that PK parameters were taken from published POPPK models (references 2,3) and does not report the specific numeric PK values (CL, V, ka) in the text provided. |
 | popPK | Petri_2018 | irrelevant | 4 | 0 | This is an exposure-response analysis of efficacy and safety, not a population pharmacokinetic study reporting quantitative PK parameters (CL, V, ka, etc.) for semaglutide, and no such numeric values are present in the evidence. |

@@ -29,6 +29,7 @@ _not available_
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span> | [Hoerbelt_2015_DA_evoked_currents](drugs/drug_dopamine/pd_Hoerbelt_2015_DA_evoked_currents.md) | DA-evoked currents ← dopamine · direct sigmoid Emax (Hill) effect | — | Hoerbelt P et al., Dopamine directly modulates GABAA recep…, The Journal of neuroscience… (2015) | [10.1523/JNEUROSCI.4390-14.2015](https://doi.org/10.1523/JNEUROSCI.4390-14.2015) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span> | [Hoerbelt_2015_GABA_evoked_currents](drugs/drug_dopamine/pd_Hoerbelt_2015_GABA_evoked_currents.md) | GABA-evoked currents ← dopamine · direct sigmoid Emax (Hill) effect | — | Hoerbelt P et al., Dopamine directly modulates GABAA recep…, The Journal of neuroscience… (2015) | [10.1523/JNEUROSCI.4390-14.2015](https://doi.org/10.1523/JNEUROSCI.4390-14.2015) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Mitchell_2025_current_amplitude](drugs/drug_dopamine/pd_Mitchell_2025_current_amplitude.md) | current amplitude ← dopamine · direct sigmoid Emax (Hill) effect | — | Mitchell EL et al., Characterisation of an unusual nicotini…, Communications biology (2025) | [10.1038/s42003-025-09143-z](https://doi.org/10.1038/s42003-025-09143-z) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Wang_2016_PAGE_CSCs](drugs/drug_dopamine/pd_Wang_2016_PAGE_CSCs.md) | CSCs ← dopamine · disease-progression model | — | Siyuan Wang et al., An integrated PK/PD model to link the f…, PAGE (2016) | — |
 
 ## Pharmacogenomics (PGx)
 
@@ -60,7 +61,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 04:54 | 18:16 | 0/0/0 | 7/0/0 | 1/0/5 | 639,984/21,872 | ollama / qwen3.8:27b-mtp-q8_0 | 59 | 16/50 | 54/5 | 0 |
+| 2026-12-07 18:51 | 0:14 | 0/0/0 | 8/0/0 | 1/0/5 | 6,300/1,921 | einfracz / qwen3.8-27b | 59 | 16/50 | 54/5 | 0 |
 
 ## Coverage
 
@@ -71,12 +72,10 @@ _not available_
 
 ## Full-text requests
 
-_45 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_43 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Murata_1990.pdf` | Murata K et al., Pharmacokinetic analysis of absorption…, Biopharmaceutics & drug dis… (1990) | popPK | 9 | [10.1002/bdd.2510110207](https://doi.org/10.1002/bdd.2510110207) | [2328300](https://pubmed.ncbi.nlm.nih.gov/2328300) | The study reports a pharmacokinetic compartment model for dopamine in dogs, but the specific numeric parameter values are not present in the provided text evidence. |
-| `Gundert-Remy_1984.pdf` | Gundert-Remy U et al., Correlation between the pharmacokinetic…, European journal of clinica… (1984) | popPK | 8 | [10.1007/BF00630281](https://doi.org/10.1007/BF00630281) | [6723754](https://pubmed.ncbi.nlm.nih.gov/6723754) | The abstract reports specific total clearance values (5.81, 5.51, 3.91 L/min) and steady-state concentrations for dopamine in healthy subjects. |
 | `Hao_2017.pdf` | Hao F et al., Pharmacokinetic-Pharmacodynamic Modelin…, Pharmaceutical research (2017) | pd | 5 | [10.1007/s11095-016-2071-5](https://doi.org/10.1007/s11095-016-2071-5) | [27975187](https://www.ncbi.nlm.nih.gov/pubmed/27975187) | metadata signals extractable PD data (PharmacodynamicModel) |
 | `Johnson_2014.pdf` | Johnson M et al., Dopamine D2 receptor occupancy as a pre…, Pharmaceutical research (2014) | pd | 5 | [10.1007/s11095-014-1358-7](https://doi.org/10.1007/s11095-014-1358-7) | [24792824](https://www.ncbi.nlm.nih.gov/pubmed/24792824) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Olsen_2008.pdf` | Olsen CK et al., Using pharmacokinetic-pharmacodynamic m…, European journal of pharmac… (2008) | pd | 5 | [10.1016/j.ejphar.2008.02.005](https://doi.org/10.1016/j.ejphar.2008.02.005) | [18325493](https://www.ncbi.nlm.nih.gov/pubmed/18325493) | metadata signals extractable PD data (pharmacodynamicmodel) |
@@ -121,7 +120,7 @@ _45 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Sprague_2021.pdf` | Sprague BN et al., Catechol-O-methyltransferase (COMT) pol…, Journal of the American Ger… (2021) | pgx | 5 | [10.1111/jgs.17351](https://doi.org/10.1111/jgs.17351) | [34231207](https://www.ncbi.nlm.nih.gov/pubmed/34231207) | metadata signals extractable PGX data (COMT) |
 | `Zakharyan_2020.pdf` | Zakharyan R et al., Association of Genetic Variants of Dopa…, Archives of medical research (2020) | pgx | 5 | [10.1016/j.arcmed.2019.12.011](https://doi.org/10.1016/j.arcmed.2019.12.011) | [32086104](https://www.ncbi.nlm.nih.gov/pubmed/32086104) | metadata signals extractable PGX data (CYP2D6) |
 
-<sub>queue written 2026-10-06 04:42 UTC</sub>
+<sub>queue written 2026-12-07 18:51 UTC</sub>
 
 ## Screened and excluded
 
@@ -182,6 +181,7 @@ _45 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Fu_2023 | not_relevant | 2 | 0 | The paper is a review of atomoxetine pharmacokinetics and pharmacogenomics, not a study reporting a specific pharmacogenomic effect on dopamine PK/PD parameters. |
 | PGx | Funae_2003 | not_relevant | 0 | 0 | The paper describes the expression and metabolic activity of CYP2D isoforms in the brain but does not report a pharmacogenomic effect of a specific gene variant on a PK or PD parameter of dopamine. |
 | PGx | Geers_2020 | not_relevant | 0 | 0 | The study investigates the association between ABCB1 polymorphisms and the adverse effect of hyperprolactinaemia, not the pharmacokinetic or pharmacodynamic parameters of dopamine itself. |
+| popPK | Guzy_2017_PAGE | irrelevant | 1 | 0 | The study models the pharmacokinetics of L-DOPA, treating dopamine as a metabolite generated via extravascular formation, rather than performing a population PK study of dopamine administered as the subject drug. |
 | popPK | Hai_2016 | irrelevant | 0 | 0 | The study focuses on serotonin transport via molecular fMRI, and dopamine is only mentioned as a comparator for a transporter blocker, with no PK parameters reported. |
 | popPK | Han_2024 | irrelevant | 0 | 0 | no_text gate: only 101 chars of text extracted (&lt; 400) |
 | PGx | Han_2024 | not_relevant | 0 | 0 | The paper reviews the pharmacokinetics and pharmacodynamics of quetiapine, not dopamine, and does not report pharmacogenomic effects on dopamine parameters. |
@@ -313,6 +313,7 @@ _45 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Ventura_2001 | not_relevant | 0 | 0 | The paper studies endogenous dopamine responses to stress in inbred mouse strains, not the pharmacokinetics or pharmacodynamics of an exogenous drug. |
 | popPK | Vogt_2026 | irrelevant | 0 | 0 | The study focuses on the pharmacodynamics and metabolic stability of cariprazine analogues, not the pharmacokinetics of dopamine. |
 | PD | Vogt_2026 | not_relevant | 1 | 2 | The paper reports in vitro receptor binding affinity (Ki) and intrinsic activity (Emax) for a new drug candidate, but does not report a pharmacokinetic-pharmacodynamic (PK/PD) model or exposure-response relationship in vivo. |
+| popPK | Wang_2016_PAGE | irrelevant | 2 | 0 | Dopamine is used as a pharmacological agent in a xenograft study, but no quantitative PK parameters (CL, V, etc.) are reported for it in the evidence. |
 | popPK | Wang_2023 | irrelevant | 0 | 0 | The paper focuses on the synthesis and fungicidal activity of dopamine derivatives, not the pharmacokinetics of dopamine itself. |
 | popPK | Wang_2023_2 | irrelevant | 0 | 0 | The study is a mechanistic pharmacology investigation of allosteric modulators on the dopamine D1 receptor, not a pharmacokinetic study of dopamine disposition. |
 | popPK | Wang_2025 | irrelevant | 0 | 0 | The study investigates striatal dopamine transporter (DAT) binding in Parkinson's disease using SPECT imaging, not the pharmacokinetic disposition parameters (CL, V, etc.) of the drug dopamine. |
@@ -343,5 +344,5 @@ _45 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdopamine%5D&body=Drug%3A%20dopamine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_dopamine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdopamine%5D&amp;body=Drug%3A%20dopamine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dopamine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

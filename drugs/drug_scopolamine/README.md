@@ -15,6 +15,14 @@ Scopolamine, a muscarinic antagonist, treats motion sickness and postoperative n
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q337188](https://www.wikidata.org/wiki/Q337188), [Wikipedia](https://en.wikipedia.org/wiki/Scopolamine?oldid=1383272833) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| scopolamine | parent | 303.353 | C17H21NO4 | DrugBank | [3000322](https://pubchem.ncbi.nlm.nih.gov/compound/3000322) | Alvarez-Jimenez_2016, Liem-Moolenaar_2011 |
+
 ## Start here
 
 > **Alvarez-Jimenez_2016_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy subjects. [Run it in the simulator](drugs/drug_scopolamine/Scopolamine_AlvarezJimenez2016_reference.md?tab=Simulation) · [record](drugs/drug_scopolamine/Scopolamine_AlvarezJimenez2016_reference.md)
@@ -31,14 +39,19 @@ Scopolamine, a muscarinic antagonist, treats motion sickness and postoperative n
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Alvarez-Jimenez_2016_reference](drugs/drug_scopolamine/Scopolamine_AlvarezJimenez2016_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Alvarez-Jimenez R et al., Model-based exposure-response analysis…, British journal of clinical… (2016) | [10.1111/bcp.13031](https://doi.org/10.1111/bcp.13031) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states nbRT, sacInacc, sacPV, adTrack, eegAfc…</sub> | [Alvarez-Jimenez_2016_nlmixr2lib](drugs/drug_scopolamine/Scopolamine_AlvarezJimenez2016_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Alvarez-Jimenez R et al., Model-based exposure-response analysis…, British journal of clinical… (2016) | [10.1111/bcp.13031](https://doi.org/10.1111/bcp.13031) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [↳ reference](drugs/drug_scopolamine/Scopolamine_AlvarezJimenez2016_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Ebert_2001_reference](drugs/drug_scopolamine/Scopolamine_Ebert2001_reference.md) | — | 1-compartment (no model) | 5 | Ebert U et al., Pharmacokinetic-pharmacodynamic modelin…, Journal of clinical pharmac… (2001) | [10.1177/00912700122009836](https://doi.org/10.1177/00912700122009836) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22, Q30 — no SI value to build from</sub> | [Liem-Moolenaar_2011_reference](drugs/drug_scopolamine/Scopolamine_LiemMoolenaar2011_reference.md) | — | 1-compartment (no model) | 4 | Liem-Moolenaar M et al., Pharmacokinetic-pharmacodynamic relatio…, British journal of clinical… (2011) | [10.1111/j.1365-2125.2011.03936.x](https://doi.org/10.1111/j.1365-2125.2011.03936.x) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states effect1, effect2, effect3, effect4, ef…</sub> | [Liem-Moolenaar_2011_nlmixr2lib](drugs/drug_scopolamine/Scopolamine_LiemMoolenaar2011_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Liem-Moolenaar M et al., Pharmacokinetic-pharmacodynamic relatio…, British journal of clinical… (2011) | [10.1111/j.1365-2125.2011.03936.x](https://doi.org/10.1111/j.1365-2125.2011.03936.x) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22, Q30 — no SI value to build from</sub> | [↳ reference](drugs/drug_scopolamine/Scopolamine_LiemMoolenaar2011_reference.md) | — | 1-compartment (no model) | 4 |  |  |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Bellanti_2016_ACoP_CPAL](drugs/drug_scopolamine/pd_Bellanti_2016_ACoP_CPAL.md) | Continuous Paired Associate Learning (CPAL) ← scopolamine · indirect response — drug inhibits the production of Continuous Paired Associate Learning (CPAL) | — | Francesco Bellanti et al., Development of a PK/PD framework for Sc… (2016) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Bellanti_2016_ACoP_DET](drugs/drug_scopolamine/pd_Bellanti_2016_ACoP_DET.md) | Detection time (DET) ← scopolamine · indirect response — drug inhibits the production of Detection time (DET) | — | Francesco Bellanti et al., Development of a PK/PD framework for Sc… (2016) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Bellanti_2016_ACoP_GML](drugs/drug_scopolamine/pd_Bellanti_2016_ACoP_GML.md) | Groton Maze Learning (GML) ← scopolamine · indirect response — drug inhibits the production of Groton Maze Learning (GML) | — | Francesco Bellanti et al., Development of a PK/PD framework for Sc… (2016) | — |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Ebert_2001_EEG_alpha_power](drugs/drug_scopolamine/pd_Ebert_2001_EEG_alpha_power.md) | total power in alpha frequency band ← scopolamine · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Ebert U et al., Pharmacokinetic-pharmacodynamic modelin…, Journal of clinical pharmac… (2001) | [10.1177/00912700122009836](https://doi.org/10.1177/00912700122009836) |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Liem-Moolenaar_2011_Adaptive_tracking](drugs/drug_scopolamine/pd_Liem_Moolenaar_2011_Adaptive_tracking.md) | Adaptive tracking ← scopolamine · delayed effect through an effect compartment | ▶ model + simulator | Liem-Moolenaar M et al., Pharmacokinetic-pharmacodynamic relatio…, British journal of clinical… (2011) | [10.1111/j.1365-2125.2011.03936.x](https://doi.org/10.1111/j.1365-2125.2011.03936.x) |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Liem-Moolenaar_2011_Body_sway](drugs/drug_scopolamine/pd_Liem_Moolenaar_2011_Body_sway.md) | Body sway ← scopolamine · delayed effect through an effect compartment | ▶ model + simulator | Liem-Moolenaar M et al., Pharmacokinetic-pharmacodynamic relatio…, British journal of clinical… (2011) | [10.1111/j.1365-2125.2011.03936.x](https://doi.org/10.1111/j.1365-2125.2011.03936.x) |
@@ -50,6 +63,22 @@ Scopolamine, a muscarinic antagonist, treats motion sickness and postoperative n
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Liem-Moolenaar_2011_VAS_external_perception](drugs/drug_scopolamine/pd_Liem_Moolenaar_2011_VAS_external_perception.md) | VAS external perception ← scopolamine · delayed effect through an effect compartment | ▶ model + simulator | Liem-Moolenaar M et al., Pharmacokinetic-pharmacodynamic relatio…, British journal of clinical… (2011) | [10.1111/j.1365-2125.2011.03936.x](https://doi.org/10.1111/j.1365-2125.2011.03936.x) |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Liem-Moolenaar_2011_VAS_feeling_high](drugs/drug_scopolamine/pd_Liem_Moolenaar_2011_VAS_feeling_high.md) | VAS feeling high ← scopolamine · delayed effect through an effect compartment | ▶ model + simulator | Liem-Moolenaar M et al., Pharmacokinetic-pharmacodynamic relatio…, British journal of clinical… (2011) | [10.1111/j.1365-2125.2011.03936.x](https://doi.org/10.1111/j.1365-2125.2011.03936.x) |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Liem-Moolenaar_2011_VAS_internal_perception](drugs/drug_scopolamine/pd_Liem_Moolenaar_2011_VAS_internal_perception.md) | VAS internal perception ← scopolamine · delayed effect through an effect compartment | ▶ model + simulator | Liem-Moolenaar M et al., Pharmacokinetic-pharmacodynamic relatio…, British journal of clinical… (2011) | [10.1111/j.1365-2125.2011.03936.x](https://doi.org/10.1111/j.1365-2125.2011.03936.x) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=scopolamine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | skeletal muscle | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | skin | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | skin | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: CHRM1 (target), CHRM2 (target), CHRM3 (target), CHRM4 (target), CHRM5 (target), CHRNA4 (inducer), CHRNA4 (inhibitor), CHRNB2 (inducer), CHRNB2 (inhibitor), SI (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,34 +92,35 @@ Scopolamine, a muscarinic antagonist, treats motion sickness and postoperative n
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 14:48 | 3:46 | 3/0/0 | 11/0/0 | 0/0/0 | 87,247/7,597 | ollama / qwen3.8:27b-mtp-q8_0 | 6 | 1/4 | 6/0 | 0 |
+| 2026-12-08 01:14 | 0:19 | 5/0/0 | 14/0/0 | 0/0/0 | 6,742/1,951 | einfracz / qwen3.8-27b | 6 | 1/4 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 118 matched, 30 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
+- **records:** 5  ·  extracted 0  ·  needs review 5  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Alvarez-Jimenez_2016.pdf` | Alvarez-Jimenez R et al., Model-based exposure-response analysis…, British journal of clinical… (2016) | popPK | 10 | [10.1111/bcp.13031](https://doi.org/10.1111/bcp.13031) | [27273555](https://pubmed.ncbi.nlm.nih.gov/27273555) | The abstract explicitly reports quantitative population PK parameters (V1, V2, CL) for scopolamine in a two-compartment model. |
-| `Ebert_2001.pdf` | Ebert U et al., Pharmacokinetic-pharmacodynamic modelin…, Journal of clinical pharmac… (2001) | popPK | 10 | [10.1177/00912700122009836](https://doi.org/10.1177/00912700122009836) | [11144994](https://pubmed.ncbi.nlm.nih.gov/11144994) | The study reports quantitative pharmacokinetic parameters (CL, Vd, half-lives) for scopolamine in humans. |
+| `Bellanti_2016_ACoP.pdf` | Francesco Bellanti et al., Development of a PK/PD framework for Sc… (2016) | popPK | 9 |  |  | The paper describes a population PK model for scopolamine but the specific numeric parameter values (CL, V, etc.) are not provided in the text, likely residing in supplementary material or tables not included. |
 | `Chen_2025.pdf` | Chen JCC et al., Scopolamine's Anticholinergic Effects o…, Human psychopharmacology (2025) | pd | 5 | [10.1002/hup.70022](https://doi.org/10.1002/hup.70022) | [41122044](https://www.ncbi.nlm.nih.gov/pubmed/41122044) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Marquart_2019.pdf` | Marquart K et al., Human small bowel as model for poisonin…, Toxicology in vitro : an in… (2019) | pd | 5 | [10.1016/j.tiv.2019.02.010](https://doi.org/10.1016/j.tiv.2019.02.010) | [30763608](https://www.ncbi.nlm.nih.gov/pubmed/30763608) | metadata signals extractable PD data (EC50) |
 | `Long_2014.pdf` | Long Z et al., Amide alkaloids from Scopolia tangutica, Planta medica (2014) | pd | 4 | [10.1055/s-0034-1382961](https://doi.org/10.1055/s-0034-1382961) | [25127021](https://www.ncbi.nlm.nih.gov/pubmed/25127021) | metadata signals extractable PD data (EC50) |
 | `Guay_2003.pdf` | Guay DR, Clinical pharmacokinetics of drugs used…, Clinical pharmacokinetics (2003) | pgx | 8 | [10.2165/00003088-200342140-00004](https://doi.org/10.2165/00003088-200342140-00004) | [14606931](https://www.ncbi.nlm.nih.gov/pubmed/14606931) | metadata signals extractable PGX data (CYP2D6, PK/PD-context) |
 
-<sub>queue written 2026-10-04 14:45 UTC</sub>
+<sub>queue written 2026-12-08 01:13 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | AlvarezJimenez_2014_PAGE | relevant | 10 | 0 | The study reports a population PK-PD model for scopolamine with a two-compartment model and covariates, but no numeric parameter values are provided in the text. |
+| popPK | Bellanti_2016_ACoP | relevant | 9 | 0 | The paper describes a population PK model for scopolamine but the specific numeric parameter values (CL, V, etc.) are not provided in the text, likely residing in supplementary material or tables not included. |
 | popPK | Calder_2025 | irrelevant | 0 | 0 | The paper is a systematic review and meta-analysis of BDNF levels, not a pharmacokinetic study, and contains no PK parameters for scopolamine. |
 | popPK | Chen_2025 | irrelevant | 0 | 0 | no_text gate: only 117 chars of text extracted (&lt; 400) |
 | PD | Chen_2025 | not_relevant | 0 | 0 | The paper analyzes EEG and HRV effects of scopolamine but does not report a quantitative exposure-response or dose-response relationship with numeric PD parameters (e.g., EC50, Emax) or a concentration-effect curve. |

@@ -1,0 +1,83 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Indacaterol_and_glycopyrronium_bromide_independent",
+ "combination": "drug_indacaterol_and_glycopyrronium_bromide",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 100.0,
+   "dose_note": "library default",
+   "dose_source": "library_default",
+   "drug_dir": "drug_indacaterol",
+   "drugbank_id": "DB05039",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Indacaterol_Jiang2015_reference",
+   "molar_mass_kg_per_mol": 0.3924907,
+   "name": "indacaterol",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_indacaterol/Indacaterol_Jiang2015_reference",
+   "paramsurl": "drugs/drug_indacaterol_and_glycopyrronium_bromide/combination/Indacaterol_Jiang2015_reference_params.json",
+   "population": "review reference",
+   "record_key": "Jiang_2015::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, review reference, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 2419200.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  },
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 120.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_glycopyrronium_bromide",
+   "drugbank_id": null,
+   "metaurl": "assets/fmu/PK_2C_enteral.vr.json",
+   "model_id": "GlycopyrroniumBromide_Bartels2013_population_mean_cv",
+   "molar_mass_kg_per_mol": 0.318437,
+   "name": "glycopyrronium bromide",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_glycopyrronium_bromide/GlycopyrroniumBromide_Bartels2013_population_mean_cv",
+   "paramsurl": "drugs/drug_indacaterol_and_glycopyrronium_bromide/combination/GlycopyrroniumBromide_Bartels2013_population_mean_cv_params.json",
+   "population": "healthy volunteers",
+   "record_key": "Bartels_2013::population_mean_cv",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, healthy volunteers, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 1209600.0,
+   "template": "PK_2C_enteral",
+   "template_fmu": "PK_2C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_2C_enteral.js"
+  }
+ ],
+ "generic_name": "indacaterol and glycopyrronium bromide",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "none_recorded"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 604800.0,
+ "warnings": [
+  "population differs: healthy volunteers vs review reference",
+  "doses not from the product label: indacaterol library_default, glycopyrronium bromide paper",
+  "needs review: indacaterol, glycopyrronium bromide"
+ ],
+ "weight_kg": 70.0
+}

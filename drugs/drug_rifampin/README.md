@@ -32,7 +32,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:13 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 3,183/139 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 19:41 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 1,305/67 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -41,12 +41,28 @@ _not available_
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Hanke_2016_PAGE.pdf` | Nina Hanke et al., Physiologically-based Pharmacokinetic M…, PAGE (2016) | popPK | 9 |  |  | The study builds a PBPK model for rifampin but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract or evidence. |
+
+<sub>queue written 2026-12-07 19:41 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Gewitz_2016_PAGE | relevant | 5 | 0 | Study develops PK/PD models for rifampin in human TB patients, but specific numeric PK parameter values (CL, V, etc.) are not reported in the provided text. |
+| popPK | Goulenok_2022_PAGE | irrelevant | 2 | 0 | The study models the pharmacokinetics of clindamycin (the subject drug), while rifampin is only a co-administered inducer whose own PK parameters are not reported (only its effect on clindamycin). |
+| popPK | Guiastrennec_2018_PAGE | relevant | 10 | 4 | The paper presents a population PK model for rifampin in children and provides qualitative quantitative insights (percent changes in clearance and bioavailability) and exposure ranges, but lacks a table of specific numeric parameter estimates (e.g., base CL in L/h). |
+| PGx | Guiastrennec_2018_PAGE | not_relevant | 1 | 2 | The paper does not assess genetic variants of the target drug (rifampin) and only mentions INH metabolizer status (which does not affect RIF PK). |
+| popPK | Hanke_2016_PAGE | relevant | 9 | 0 | The study builds a PBPK model for rifampin but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract or evidence. |
 | popPK | Kilford_2025_PAGE | irrelevant | 2 | 0 | Rifampin is used as a co-administered modulator/inducer in DDI network models rather than as the subject drug for PK parameter estimation, and no specific quantitative PK values for rifampin are provided in the text. |
 | PGx | Kilford_2025_PAGE | not_relevant | 0 | 0 | The paper focuses on PBPK modeling of drug-drug interactions and does not report pharmacogenomic effects (genotype variants) on PK/PD parameters. |
+| popPK | Mastrostefano_2024_PAGE | irrelevant | 1 | 0 | The study is an in silico agent-based simulation using generic plasma concentrations for TB treatment, not a pharmacokinetic study reporting quantitative disposition parameters (CL, V, ka) for rifampin. |
 
 
 </details>

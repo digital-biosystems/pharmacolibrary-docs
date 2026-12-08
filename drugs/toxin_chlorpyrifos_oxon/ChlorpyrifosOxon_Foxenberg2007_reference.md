@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The elimination rate constant for chlorpyrifos oxon is reported in micromolar units instead of inverse time, causing a dimensional mismatch.
 
 <div class="pk-model-meta" hidden drug="Chlorpyrifos oxon" model-id="ChlorpyrifosOxon_Foxenberg2007_reference" status="rejected" stale="false" population="human liver microsomes" measured-compound="Chlorpyrifos-oxon" parameterization="apparent" topology="retention"></div>
 
@@ -53,9 +53,13 @@ Foxenberg RJ, McGarrigle BP, Knaak JB, Kostyniak PJ, Olson JR. Human hepatic cyt
 
 ### Reviewer guidance
 
+**The elimination rate constant for chlorpyrifos oxon is reported in micromolar units instead of inverse time, causing a dimensional mismatch.**
+
+The record lists the elimination rate constant for chlorpyrifos oxon as 0.61 microM, which is a unit of concentration rather than frequency. This conflicts with the parameter's definition as a terminal phase elimination constant. The record was rejected because this unit dimension prevents valid calculation of the model's elimination kinetics. Extracted — chlorpyrifos oxon: kel 0.61 microM, Vm/F 4.83e+03 pmol/min/nmol P450.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has Chlorpyrifos-oxon, the second reading chlorpyrifos oxon. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

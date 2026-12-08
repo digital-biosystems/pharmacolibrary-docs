@@ -38,7 +38,7 @@ Malik MZ, Ahmad M, Muahammad S, Aamir MN. Pharmacokinetic evaluation of anticanc
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.818). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,7 +52,7 @@ Malik MZ, Ahmad M, Muahammad S, Aamir MN. Pharmacokinetic evaluation of anticanc
 
 The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — dacarbazine: CL 347 ml/h, V 16.8 L/Kg.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q17: this record has 118.3, the second reading none; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q352: this record has 11.31, the second reading none; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -77,20 +77,18 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.667 (8/12 fields) | 4 |
+| `gpt-oss-120b` | not confirmed | 0.818 (9/11 fields) | 2 |
 
-<details><summary>4 field discrepancies</summary>
+<details><summary>2 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `values[Q17]` | 118.3 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q352]` | 11.31 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q61]` | 16.77 | 11.31 | mismatch |
-| `gpt-oss-120b` | `values[Q88]` |  | 118.3 | only_one_extracted |
 
 </details>
 

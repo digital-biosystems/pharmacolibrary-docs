@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;2,3,6,7-Tetrachlorodibenzofuran&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_2367Tetrachlorodibenzofuran_Ioannou1983_reference&quot;,&quot;label&quot;:&quot;Ioannou_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2367_tetrachlorodibenzofuran/D_2367Tetrachlorodibenzofuran_Ioannou1983_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_2367Tetrachlorodibenzofuran_Ioannou1983_reference&quot;,&quot;label&quot;:&quot;Ioannou_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2367_tetrachlorodibenzofuran/D_2367Tetrachlorodibenzofuran_Ioannou1983_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # 2,3,6,7-Tetrachlorodibenzofuran
 
@@ -29,17 +29,11 @@ Chlorinated dibenzofurans (CDFs) are a family of chemical that contain one to ei
 |---|---|---|---|---|---|---|
 | 2367_tetrachlorodibenzofuran | metabolite | 306 | C12H4Cl4O | PubChem | [42136](https://pubchem.ncbi.nlm.nih.gov/compound/42136) | Ioannou_1983 |
 
-## Start here
-
-> **Ioannou_1983_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> male Hartley guinea pigs. [Run it in the simulator](drugs/toxin_2367_tetrachlorodibenzofuran/D_2367Tetrachlorodibenzofuran_Ioannou1983_reference.md?tab=Simulation) · [record](drugs/toxin_2367_tetrachlorodibenzofuran/D_2367Tetrachlorodibenzofuran_Ioannou1983_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="pig" data-age="mixed" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span> | [Ioannou_1983_reference](drugs/toxin_2367_tetrachlorodibenzofuran/D_2367Tetrachlorodibenzofuran_Ioannou1983_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Ioannou YM et al., Toxicity and distribution of 2,3,7,8-te…, Journal of toxicology and e… (1983) | [10.1080/15287398309530448](https://doi.org/10.1080/15287398309530448) |
+| <span class="pk-rf" hidden data-species="pig" data-age="mixed" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Ioannou_1983_reference](drugs/toxin_2367_tetrachlorodibenzofuran/D_2367Tetrachlorodibenzofuran_Ioannou1983_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Ioannou YM et al., Toxicity and distribution of 2,3,7,8-te…, Journal of toxicology and e… (1983) | [10.1080/15287398309530448](https://doi.org/10.1080/15287398309530448) |
 | <span class="pk-rf" hidden data-species="human + animal" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Olson_1994_reference](drugs/toxin_2367_tetrachlorodibenzofuran/D_2367Tetrachlorodibenzofuran_Olson1994_reference.md) | — | 1-compartment (no model) | 0 | Olson JR et al., Hepatic uptake and metabolism of 2,3,7,…, Fundamental and applied tox… (1994) | [10.1006/faat.1994.1069](https://doi.org/10.1006/faat.1994.1069) |
 
 <details class="legend">
@@ -54,13 +48,13 @@ Chlorinated dibenzofurans (CDFs) are a family of chemical that contain one to ei
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 00:51 | 2:10 | 1/1/0 | 0/0/0 | 0/0/0 | 42,946/10,463 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-06 00:51 | 2:10 | 0/2/0 | 0/0/0 | 0/0/0 | 42,946/10,463 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 6 matched, 6 returned
 - **screened:** 5  ·  **relevant:** 5
-- **records:** 2  ·  extracted 1  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

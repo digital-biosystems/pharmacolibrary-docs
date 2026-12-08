@@ -15,15 +15,17 @@
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Smania_2024_PAGE_reference](drugs/drug_survodutide/Survodutide_Smania2024_reference.md) | — | 1-compartment (no model) | 0 | Giovanni Smania et al., Population Pharmacokinetics of Survodut…, PAGE (2024) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Vasyutin_2026_PAGE_ELF](drugs/drug_survodutide/pd_Vasyutin_2026_PAGE_ELF.md) | enhanced liver fibrosis ← survodutide · inhibition effect | — | Igor Vasyutin et al., The Decision-Equivalence Metric (DEM) M…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Vasyutin_2026_PAGE_PRO_C3](drugs/drug_survodutide/pd_Vasyutin_2026_PAGE_PRO_C3.md) | propeptide of type III collagen ← survodutide · inhibition effect | — | Igor Vasyutin et al., The Decision-Equivalence Metric (DEM) M…, PAGE (2026) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Vasyutin_2026_PAGE_histological_improvement](drugs/drug_survodutide/pd_Vasyutin_2026_PAGE_histological_improvement.md) | improvement in liver histological findings defined as (i) decrease of at least two points in nonalcoholic fatty liver disease activity score (NAS), with at least one point decrease in NAS sub-score for lobular inflammation or ballooning and (ii) no worsening of fibrosis, defined as an absence of any increase in the fibrosis stage ← survodutide · categorical (graded) response model | — | Igor Vasyutin et al., The Decision-Equivalence Metric (DEM) M…, PAGE (2026) | — |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Vasyutin_2026_PAGE_ELF](drugs/drug_survodutide/pd_Vasyutin_2026_PAGE_ELF.md) | enhanced liver fibrosis ← survodutide · inhibition effect | — | Igor Vasyutin et al., The Decision-Equivalence Metric (DEM) M…, PAGE (2026) | — |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Vasyutin_2026_PAGE_PRO_C3](drugs/drug_survodutide/pd_Vasyutin_2026_PAGE_PRO_C3.md) | propeptide of type III collagen ← survodutide · inhibition effect | — | Igor Vasyutin et al., The Decision-Equivalence Metric (DEM) M…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -37,14 +39,24 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:52 | 0:04 | 0/0/0 | 1/2/0 | 0/0/0 | 6,981/944 | einfracz / qwen3.8-27b | 6 | 2/5 | 5/1 | 0 |
+| 2026-12-07 07:25 | 0:15 | 0/1/0 | 3/0/0 | 0/0/0 | 7,683/2,537 | einfracz / qwen3.8-27b | 6 | 2/5 | 5/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 9 matched, 9 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 1  ·  **relevant:** 1
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Smania_2024_PAGE.pdf` | Giovanni Smania et al., Population Pharmacokinetics of Survodut…, PAGE (2024) | popPK | 10 |  |  | The paper reports a population PK model for survodutide with qualitative covariate effects (e.g., 35% AUC decrease, 14% lower CL/F) but lacks absolute typical parameter values for CL/F and Vc/F. |
+
+<sub>queue written 2026-12-07 07:24 UTC</sub>
 
 ## Screened and excluded
 
@@ -66,4 +78,4 @@ _not available_
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsurvodutide%5D&amp;body=Drug%3A%20survodutide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_survodutide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 07:25 UTC</sub>

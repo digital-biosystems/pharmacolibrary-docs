@@ -17,6 +17,7 @@ Elranatamab is a bispecific monoclonal antibody that engages T-cells to treat mu
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Hibma_2023_PAGE_reference](drugs/drug_elranatamab/Elranatamab_Hibma2023_reference.md) | — | 1-compartment (no model) | 4 | Jennifer E. Hibma et al., Population Pharmacokinetic Analysis of…, PAGE (2023) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Hibma_2026_reference](drugs/drug_elranatamab/Elranatamab_Hibma2026_reference.md) | — | 2-compartment (no model) | 7 (+2 cov.) | Hibma JE et al., Elranatamab Population Pharmacokinetics…, Clinical pharmacokinetics (2026) | [10.1007/s40262-026-01663-z](https://doi.org/10.1007/s40262-026-01663-z) |
 
 ## Pharmacodynamics (PD)
@@ -44,14 +45,24 @@ Elranatamab is a bispecific monoclonal antibody that engages T-cells to treat mu
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:17 | 0:14 | 0/1/0 | 8/0/0 | 0/0/0 | 6,949/2,195 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 08:40 | 0:51 | 1/1/0 | 8/0/0 | 0/0/0 | 40,141/8,150 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 3 matched, 3 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Hibma_2023_PAGE.pdf` | Jennifer E. Hibma et al., Population Pharmacokinetic Analysis of…, PAGE (2023) | popPK | 10 |  |  | The evidence contains explicit quantitative population PK parameters (CL, Vc, ka, bioavailability) for elranatamab in humans. |
+
+<sub>queue written 2026-12-07 08:39 UTC</sub>
 
 ## Screened and excluded
 
@@ -64,4 +75,4 @@ Elranatamab is a bispecific monoclonal antibody that engages T-cells to treat mu
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Belranatamab%5D&amp;body=Drug%3A%20elranatamab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_elranatamab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 12:33 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 08:39 UTC</sub>

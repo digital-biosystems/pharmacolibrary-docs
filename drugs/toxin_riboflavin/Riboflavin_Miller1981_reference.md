@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Riboflavin&quot;,&quot;href&quot;:&quot;drugs/toxin_riboflavin/&quot;},{&quot;label&quot;:&quot;Miller_1981 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Riboflavin_Zempleni1996v2_reference&quot;,&quot;label&quot;:&quot;Zempleni_1996_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_riboflavin/Riboflavin_Zempleni1996v2_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Riboflavin_Miller1981_reference&quot;,&quot;label&quot;:&quot;Miller_1981_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_riboflavin/Riboflavin_Miller1981_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Riboflavin_Zempleni1996v2_reference&quot;,&quot;label&quot;:&quot;Zempleni_1996_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_riboflavin/Riboflavin_Zempleni1996v2_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Riboflavin_Miller1981_reference&quot;,&quot;label&quot;:&quot;Miller_1981_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_riboflavin/Riboflavin_Miller1981_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Ktr has no unit.
 
 <div class="pk-model-meta" hidden drug="Riboflavin" model-id="Riboflavin_Miller1981_reference" status="needs_review" stale="false" population="laying hens (chickens)" measured-compound="riboflavin-binding protein (125I-labeled yolk RBP)" parameterization="mechanistic" topology="retention"></div>
 
@@ -54,9 +54,13 @@ Miller MS, Buss EG, Clagett CO. The role of oligosaccharide in transport of egg 
 
 ### Reviewer guidance
 
+**Ktr has no unit.**
+
+Without a unit the value cannot be converted, so the model cannot use it. Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is riboflavin's own; they describe riboflavin-binding protein (125I-labeled yolk RBP). Extracted — riboflavin-binding protein (125I-labeled yolk RBP): t1/2z 62 min, ktr 99.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has riboflavin-binding protein (yolk RBP, 125I-labeled), the second reading yolk riboflavin-binding protein; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -150,6 +154,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_riboflavin/Riboflavin_Miller1981_reference/Riboflavin_Miller1981_reference_sbml.zip" download>Riboflavin_Miller1981_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_riboflavin/Riboflavin_Miller1981_reference/Riboflavin_Miller1981_reference_cellml.zip" download>Riboflavin_Miller1981_reference_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

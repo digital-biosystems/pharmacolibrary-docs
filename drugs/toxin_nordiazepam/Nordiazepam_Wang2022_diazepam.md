@@ -33,6 +33,8 @@ Wang LL, Ren XX, He Y, Cui GF, Liu JJ, Jia J et al. Pharmacokinetics of Diazepam
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_diazepam t1_2z_diazepam tmax_diazepam cmax_diazepam cl_f_diazepam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUCt (µg/L*h) | AUCt | 77.86 | µg/L*h |
@@ -40,6 +42,8 @@ Wang LL, Ren XX, He Y, Cui GF, Liu JJ, Jia J et al. Pharmacokinetics of Diazepam
 | Tmax (h) | tmax | 1.93 | h |
 | Cmax (µg/L) | Cmax | 2.38 | µg/L |
 | CLz/F (L/h) | CL/F | 65.77 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_nordiazepam/Nordiazepam_Wang2022_diazepam/Nordiazepam_Wang2022_diazepam_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -157,5 +161,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnordiazepam%5D%20Nordiazepam_Wang2022_diazepam&body=Drug%3A%20nordiazepam%0ARecord%3A%20Nordiazepam_Wang2022_diazepam%0APaper%3A%20Wang_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_nordiazepam/Nordiazepam_Wang2022_diazepam%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnordiazepam%5D%20Nordiazepam_Wang2022_diazepam&amp;body=Drug%3A%20nordiazepam%0ARecord%3A%20Nordiazepam_Wang2022_diazepam%0APaper%3A%20Wang_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_nordiazepam%2FNordiazepam_Wang2022_diazepam%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 08:45 UTC</sub>

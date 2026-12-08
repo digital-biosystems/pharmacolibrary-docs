@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Bromadiolone&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/&quot;},{&quot;label&quot;:&quot;Chetot_2020 \u00b7 warfarin_liver&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bromadiolone_Chetot2020_bromadiolone_liver&quot;,&quot;label&quot;:&quot;Chetot_2020_bromadiolone_liver&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Chetot2020_bromadiolone_liver.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Chetot2020_warfarin_liver&quot;,&quot;label&quot;:&quot;Chetot_2020_warfarin_liver&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Chetot2020_warfarin_liver.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Bromadiolone_Jiang2020_reference&quot;,&quot;label&quot;:&quot;Jiang_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Jiang2020_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Liao2026_reference&quot;,&quot;label&quot;:&quot;Liao_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Liao2026_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Lo2008_reference&quot;,&quot;label&quot;:&quot;Lo_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Lo2008_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Seljetun2020_reference&quot;,&quot;label&quot;:&quot;Seljetun_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Seljetun2020_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Vandenbroucke2008_reference&quot;,&quot;label&quot;:&quot;Vandenbroucke_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Vandenbroucke2008_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Chetot2020_bromadiolone_plasma&quot;,&quot;label&quot;:&quot;Chetot_2020_bromadiolone_plasma&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Chetot2020_bromadiolone_plasma.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bromadiolone_Chetot2020_bromadiolone_liver&quot;,&quot;label&quot;:&quot;Chetot_2020_bromadiolone_liver&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Chetot2020_bromadiolone_liver.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Jiang2020_reference&quot;,&quot;label&quot;:&quot;Jiang_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Jiang2020_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Liao2026_reference&quot;,&quot;label&quot;:&quot;Liao_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Liao2026_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Vandenbroucke2008_reference&quot;,&quot;label&quot;:&quot;Vandenbroucke_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Vandenbroucke2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Chetot2020_bromadiolone_plasma&quot;,&quot;label&quot;:&quot;Chetot_2020_bromadiolone_plasma&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Chetot2020_bromadiolone_plasma.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Chetot2020_warfarin_liver&quot;,&quot;label&quot;:&quot;Chetot_2020_warfarin_liver&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Chetot2020_warfarin_liver.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Bromadiolone_Lo2008_reference&quot;,&quot;label&quot;:&quot;Lo_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Lo2008_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bromadiolone_Seljetun2020_reference&quot;,&quot;label&quot;:&quot;Seljetun_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bromadiolone/Bromadiolone_Seljetun2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Bromadiolone — `Bromadiolone_Chetot2020_warfarin_liver`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> Warfarin concentration parameters conflict with a second reader, and a reported unit could not be converted to SI units.
 
-<div class="pk-model-meta" hidden drug="Bromadiolone" model-id="Bromadiolone_Chetot2020_warfarin_liver" status="extracted" stale="false" population="rat" measured-compound="Bromadiolone" parameterization="mechanistic" topology="retention"></div>
+<div class="pk-model-meta" hidden drug="Bromadiolone" model-id="Bromadiolone_Chetot2020_warfarin_liver" status="needs_review" stale="false" population="rat" measured-compound="Bromadiolone" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Chetot T, Mouette-Bonnet M, Taufana S, Fourel I, Lefebvre S, Benoit E et al. Differences in teratogenicity of some vitamin K antagonist substances used as human therapeutic or rodenticide are due to major differences in their fate after an oral administration. Toxicology letters 333:71–79 (2020).
@@ -31,6 +31,8 @@ Chetot T, Mouette-Bonnet M, Taufana S, Fourel I, Lefebvre S, Benoit E et al. Dif
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="cmax_warfarin t1_2z_warfarin auc_warfarin mrt_warfarin v_bromadiolone"></div>
 
 | label | parameter | value | unit |
@@ -45,7 +47,7 @@ Chetot T, Mouette-Bonnet M, Taufana S, Fourel I, Lefebvre S, Benoit E et al. Dif
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.444). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.444). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,9 +57,13 @@ Chetot T, Mouette-Bonnet M, Taufana S, Fourel I, Lefebvre S, Benoit E et al. Dif
 
 ### Reviewer guidance
 
+**Warfarin concentration parameters conflict with a second reader, and a reported unit could not be converted to SI units.**
+
+The second reader identified significant value discrepancies for warfarin, including an AUC of 2410 versus 251 and a terminal half-life of 460 hours versus 32.8 hours. Additionally, a reported unit could not be converted to standard SI units, preventing the parameter from receiving a standardized value. These data integrity issues resulted in the record being held back for review. Extracted — Warfarin: Cmax 8.1 μg/mL, t1/2z 32.8 h, AUC∞ 251 h·μg/mL, MRT 44.9 h; bromadiolone: V 140 mL/kg.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of mrt 0-last time: this record has none, the second reading 202; it also differs on 4 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 
@@ -138,6 +144,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q61 | pass | volume within physiological range | 9.8 L | ['Chetot_2020:review'] |
 
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | retainedFraction (measured=Bromadiolone) | retainedFraction |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.444 (4 of 9 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.444 | cross-check contradicted by a second reader: verdict disputed; agreement 0.444 (4 of 9 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_t_half_terminal | reference | skipped |  | 32.8 |  | the transcribed record carries no number for this value |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -158,6 +177,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_bromadiolone/Bromadiolone_Chetot2020_warfarin_liver/Bromadiolone_Chetot2020_warfarin_liver_sbml.zip" download>Bromadiolone_Chetot2020_warfarin_liver_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_bromadiolone/Bromadiolone_Chetot2020_warfarin_liver/Bromadiolone_Chetot2020_warfarin_liver_cellml.zip" download>Bromadiolone_Chetot2020_warfarin_liver_cellml.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

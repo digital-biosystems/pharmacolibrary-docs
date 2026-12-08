@@ -29,9 +29,13 @@ Sánchez-Salinas MA, Varela-González-Aller J, Iacoboni G, Navarro V, Troconiz I
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clr_fludarabine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Estimated GFR, median (IQR), mL/min | CLR | 101.5 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_fludarabine/Fludarabine_SnchezSalinas2026_nonoptimal/Fludarabine_SnchezSalinas2026_nonoptimal_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -154,5 +158,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfludarabine%5D%20Fludarabine_SnchezSalinas2026_nonoptimal&body=Drug%3A%20fludarabine%0ARecord%3A%20Fludarabine_SnchezSalinas2026_nonoptimal%0APaper%3A%20S%C3%A1nchez-Salinas_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_fludarabine/Fludarabine_SnchezSalinas2026_nonoptimal%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfludarabine%5D%20Fludarabine_SnchezSalinas2026_nonoptimal&amp;body=Drug%3A%20fludarabine%0ARecord%3A%20Fludarabine_SnchezSalinas2026_nonoptimal%0APaper%3A%20S%C3%A1nchez-Salinas_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_fludarabine%2FFludarabine_SnchezSalinas2026_nonoptimal%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 05:11 UTC</sub>

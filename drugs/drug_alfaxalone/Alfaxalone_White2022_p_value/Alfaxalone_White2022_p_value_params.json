@@ -2,11 +2,11 @@
  "dose_source": "paper",
  "model_id": "Alfaxalone_White2022_p_value",
  "molar_masses": {
-  "central.C": 0.332484
+  "C_central": 0.332484
  },
  "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "paper_doses_kind": "discrete",
  "paper_doses_mg": [
@@ -25,10 +25,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662073
+  "C_central": 660.0000000662073
  },
  "reference_peaks": {
-  "central.C": 0.01818086462531064
+  "C_central": 0.01818086462531064
  },
  "stop_time": 86400.0,
  "template": "PK_1C",

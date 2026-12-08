@@ -27,6 +27,8 @@ van Rhee KP, de Vroom SL, van Hest RM, van der Linden PD, Tonino SH, Molendijk E
 <figure class="pk-models-diagram"><img src="drugs/toxin_ciprofloxacin/Ciprofloxacin_van2022v2_reference/Ciprofloxacin_van2022v2_reference.svg" alt="Ciprofloxacin_van2022v2_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_ciprofloxacin v1_ciprofloxacin v2_ciprofloxacin q_ciprofloxacin fab_ciprofloxacin kabs_ciprofloxacin mtt_ciprofloxacin n_transit_ciprofloxacin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (L/h) | CL | 33.2 | L/h | 6.9 | 28.1 (12.8% RSE) |
@@ -37,6 +39,8 @@ van Rhee KP, de Vroom SL, van Hest RM, van der Linden PD, Tonino SH, Molendijk E
 | Ka (h−1) | kabs | 1.35 | h−1 | 14.5 |  |
 | MTT Control group (h) | MTT | 0.317 | h | 13.1 |  |
 | NN (n) | n_transit | 10.9 | n | 40.2 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_ciprofloxacin/Ciprofloxacin_van2022v2_reference/Ciprofloxacin_van2022v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 
@@ -164,16 +168,18 @@ _All readers agree on the compared fields of this record._
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_ciprofloxacin/Ciprofloxacin_van2022v2_reference/Ciprofloxacin_van2022v2_reference_modelica.zip" download>Ciprofloxacin_van2022v2_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_ciprofloxacin/Ciprofloxacin_van2022v2_reference/Ciprofloxacin_van2022v2_reference_fmi.zip" download>Ciprofloxacin_van2022v2_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_ciprofloxacin/Ciprofloxacin_van2022v2_reference/Ciprofloxacin_van2022v2_reference_matlab.zip" download>Ciprofloxacin_van2022v2_reference_matlab.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_ciprofloxacin/Ciprofloxacin_van2022v2_reference/Ciprofloxacin_van2022v2_reference_matlab_simbio.zip" download>Ciprofloxacin_van2022v2_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_ciprofloxacin/Ciprofloxacin_van2022v2_reference/Ciprofloxacin_van2022v2_reference_sbml.zip" download>Ciprofloxacin_van2022v2_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_ciprofloxacin/Ciprofloxacin_van2022v2_reference/Ciprofloxacin_van2022v2_reference_cellml.zip" download>Ciprofloxacin_van2022v2_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_ciprofloxacin/Ciprofloxacin_van2022v2_reference/Ciprofloxacin_van2022v2_reference_modelica.zip" download>Ciprofloxacin_van2022v2_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_ciprofloxacin/Ciprofloxacin_van2022v2_reference/Ciprofloxacin_van2022v2_reference_fmi.zip" download>Ciprofloxacin_van2022v2_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_ciprofloxacin/Ciprofloxacin_van2022v2_reference/Ciprofloxacin_van2022v2_reference_matlab.zip" download>Ciprofloxacin_van2022v2_reference_matlab.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-fail" title="Cmax and AUC against the .mo run in OpenModelica, tolerance 2 %">FAIL</span> <span class="pk-check-why">Cmax +42.2 %</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_ciprofloxacin/Ciprofloxacin_van2022v2_reference/Ciprofloxacin_van2022v2_reference_matlab_simbio.zip" download>Ciprofloxacin_van2022v2_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_ciprofloxacin/Ciprofloxacin_van2022v2_reference/Ciprofloxacin_van2022v2_reference_sbml.zip" download>Ciprofloxacin_van2022v2_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-fail" title="Cmax and AUC against the .mo run in OpenModelica, tolerance 2 %">FAIL</span> <span class="pk-check-why">Cmax +42.1 %</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_ciprofloxacin/Ciprofloxacin_van2022v2_reference/Ciprofloxacin_van2022v2_reference_cellml.zip" download>Ciprofloxacin_van2022v2_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-check pk-check-fail" title="Cmax and AUC against the .mo run in OpenModelica, tolerance 2 %; CellML: AttributeError: &#x27;Generator&#x27; object has no attribute &#x27;setProfile&#x27;">FAIL</span> <span class="pk-check-why">run failed</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
 </div></div>
 
 ## Model interface
@@ -190,8 +196,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 0.001 | kg |
 | input | model | `Cl` | 9.222e-06 | m3/s |
 | input | model | `VdPerKg` | 0.0009857 | m3/kg |
-| input | model | `k12` | 0.0002874 | 1/s |
-| input | model | `k21` | 0.0001417 | 1/s |
+| input | model | `k12` | 0.0002874 | m3/s |
+| input | model | `k21` | 0.0001417 | m3/s |
 | input | model | `ka` | 0.000375 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
@@ -230,5 +236,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bciprofloxacin%5D%20Ciprofloxacin_van2022v2_reference&body=Drug%3A%20ciprofloxacin%0ARecord%3A%20Ciprofloxacin_van2022v2_reference%0APaper%3A%20van_2022_2%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ciprofloxacin/Ciprofloxacin_van2022v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bciprofloxacin%5D%20Ciprofloxacin_van2022v2_reference&amp;body=Drug%3A%20ciprofloxacin%0ARecord%3A%20Ciprofloxacin_van2022v2_reference%0APaper%3A%20van_2022_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ciprofloxacin%2FCiprofloxacin_van2022v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 07:57 UTC</sub>

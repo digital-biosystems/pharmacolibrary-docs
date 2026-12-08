@@ -1,0 +1,31 @@
+{
+ "dose_source": "library default",
+ "model_id": "Belimumab_Wu2025_nlmixr2lib",
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.5810194444444446e-09,
+  "F": 0.802184,
+  "Tlag": 14688.0,
+  "VdPerKg": 3.560557142857143e-05,
+  "VdpPerKg": 3.3714285714285716e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 5.717583333333334e-09,
+  "k21": 5.717583333333334e-09,
+  "ka": 2.6157416666666665e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 484809.619238477
+ },
+ "reference_peaks": {
+  "C_central": 0.01201809745189763
+ },
+ "stop_time": 4838400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

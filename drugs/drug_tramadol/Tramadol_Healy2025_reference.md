@@ -51,7 +51,7 @@ Healy P, Allegaert K, Della Pasqua O. Evaluation of the effect of CYP2D6 and OCT
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.379). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.4). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,7 +65,7 @@ Healy P, Allegaert K, Della Pasqua O. Evaluation of the effect of CYP2D6 and OCT
 
 A reported unit could not be converted (CLnorm), so that value has no SI equivalent. Extracted — tramadol: CL/F 25.6 L/h/70 kg, Q 111 L/h/70 kg, V1 0.211 L/70 kg, V2 102 L/70 kg; O-desmethyltramadol: CL 78.7 L/h/70 kg, Q 1.98 L/h/70 kg, V1 1.45 L/70 kg, V2 101 L/70 kg, CLnorm 39.8 PMA.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has tramadol → o-desmethyltramadol (metabolism), the second reading none; it also differs on 17 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has tramadol → o-desmethyltramadol (metabolism), the second reading none; it also differs on 14 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -159,13 +159,13 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.379 (11/29 fields) | 18 |
+| `gpt-oss-120b` | not confirmed | 0.4 (10/25 fields) | 15 |
 
-<details><summary>18 field discrepancies</summary>
+<details><summary>15 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
@@ -173,14 +173,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | `gpt-oss-120b` | `parameters[clmo]` |  | 57.7 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[clmo]` | 78.7 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[clpm]` |  | 0.628 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[f]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` | 0.65 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[qm]` | 1.98 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[theta_cl_cyp2d6]` |  | 28.7 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[theta_clfm_cyp2d6]` |  | 5.08 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[theta_q22_cyp2d6]` | 36.3 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[theta_q370_cyp2d6]` | 11.4 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[tm50 clpm]` |  | 39.8 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[tm50 clpm]` | 39.8 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[vm1]` |  | 1.45 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[vm1]` | 1.45 |  | only_one_extracted |

@@ -31,6 +31,8 @@ Weisskopf E, Guidi M, Fischer CJ, Bickle Graz M, Beaufils E, Nguyen KA et al. A 
 ## Parameters
 > ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_escitalopram_s_citalopram cyp2c19_escitalopram_s_citalopram v_escitalopram_s_citalopram kabs_escitalopram_s_citalopram kel_desmethylcitalopram_sdcit vmr_for_cyp2c19_im_em_desmethylcitalopram_sdcit cyp2d6_desmethylcitalopram_sdcit"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL SCIT (L/h) | CL | 32.3 | L/h | 8 | 31.2 (12% RSE) |
@@ -40,6 +42,8 @@ Weisskopf E, Guidi M, Fischer CJ, Bickle Graz M, Beaufils E, Nguyen KA et al. A 
 | k 30 (h -1 ) | kel | 0.67 | h -1 | 53 |  |
 | vmr_for_cyp2c19_im_em | vmr_for_cyp2c19_im_em | 2.4 |  | 7 |  |
 | cyp2d6 | cyp2d6 | 1.04 |  | 11 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_citalopram/Citalopram_Weisskopf2020_reference/Citalopram_Weisskopf2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 
@@ -167,6 +171,7 @@ The record specifies an absorption rate constant of 0.87 h⁻¹ for Escitalopram
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_citalopram/Citalopram_Weisskopf2020_reference/Citalopram_Weisskopf2020_reference_matlab_simbio.zip" download>Citalopram_Weisskopf2020_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_citalopram/Citalopram_Weisskopf2020_reference/Citalopram_Weisskopf2020_reference_sbml.zip" download>Citalopram_Weisskopf2020_reference_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_citalopram/Citalopram_Weisskopf2020_reference/Citalopram_Weisskopf2020_reference_cellml.zip" download>Citalopram_Weisskopf2020_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -195,5 +200,5 @@ _Browser simulation unavailable: no shared WebAssembly template. The **Models** 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcitalopram%5D%20Citalopram_Weisskopf2020_reference&body=Drug%3A%20citalopram%0ARecord%3A%20Citalopram_Weisskopf2020_reference%0APaper%3A%20Weisskopf_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_citalopram/Citalopram_Weisskopf2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcitalopram%5D%20Citalopram_Weisskopf2020_reference&amp;body=Drug%3A%20citalopram%0ARecord%3A%20Citalopram_Weisskopf2020_reference%0APaper%3A%20Weisskopf_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_citalopram%2FCitalopram_Weisskopf2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-17 14:48 UTC</sub>

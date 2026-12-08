@@ -7,9 +7,9 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: k13, k31; t3_topology_template (+1 more).
+> Cmin has no unit.
 
-<div class="pk-model-meta" hidden drug="oprelvekin" model-id="Oprelvekin_Kheifetz2014_3_comp_pe_model" status="model_quarantined" stale="false" population="healthy males" measured-compound="oprelvekin" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="oprelvekin" model-id="Oprelvekin_Kheifetz2014_3_comp_pe_model" status="needs_review" stale="false" population="healthy males" measured-compound="oprelvekin" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Kheifetz Y, Elishmereni M, Agur Z. Complex pattern of interleukin-11-induced inflammation revealed by mathematically modeling the dynamics of C-reactive protein. Journal of pharmacokinetics and pharmacodynamics 41(5):479–491 (2014).
@@ -23,15 +23,15 @@ Kheifetz Y, Elishmereni M, Agur Z. Complex pattern of interleukin-11-induced inf
 
 ## Model
 
-**Structure:** 3-compartment, IV mammillary model — template `PK_3C`.  
+**Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
-**Availability:** Model withheld: a core parameter is unspecified.
+**Parameters:** 6 extracted.  
+**Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_oprelvekin v1_oprelvekin q_oprelvekin v2_oprelvekin v3_oprelvekin equation_variable_oprelvekin"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_oprelvekin v1_oprelvekin q_oprelvekin v2_oprelvekin v3_oprelvekin cmin_oprelvekin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -40,7 +40,7 @@ Kheifetz Y, Elishmereni M, Agur Z. Complex pattern of interleukin-11-induced inf
 | Q, l·h⁻¹ | Q | 0.465 | l·h⁻¹ |
 | V₂, l | V2 | 11.5 | l |
 | V₃, l | V3 | 4e080 | l |
-| b | equation variable | 0.025 |  |
+| b | Cmin | 0.025 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_3_comp_pe_model/Oprelvekin_Kheifetz2014_3_comp_pe_model_provenance.json" list="off"></dbs-provenance></details>
 
@@ -56,13 +56,13 @@ Kheifetz Y, Elishmereni M, Agur Z. Complex pattern of interleukin-11-induced inf
 
 ### Reviewer guidance
 
-**model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: k13, k31; t3_topology_template (+1 more).**
+**Cmin has no unit.**
 
-Extracted — oprelvekin: CL 14.6 l·h⁻¹, V1 4.91 l, Q 0.465 l·h⁻¹, V2 11.5 l, V3 4e+80 l.
+Without a unit the value cannot be converted, so the model cannot use it. Extracted — oprelvekin: CL 14.6 l·h⁻¹, V1 4.91 l, Q 0.465 l·h⁻¹, V2 11.5 l, V3 4e+80 l, Cmin 0.025.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of b: this record has 0.025, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -73,7 +73,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | Q, l·h⁻¹ | `Q30` · Q | 0.465 | l·h⁻¹ | 1.292e-07 | m3/s | l/h | exact (1) | Kheifetz_2014_table_p3_1:row4:col13, Kheifetz_2014_table_p3_1:row4:col14 |
 | V₂, l | `Q64` · V2 | 11.5 | l | 0.0115 | m3 | l | exact (1) | Kheifetz_2014_table_p3_1:row5:col13, Kheifetz_2014_table_p3_1:row5:col14 |
 | V₃, l | `Q77` · V3 | 4e080 | l | 4e+77 | m3 | l | exact (1) | Kheifetz_2014_table_p3_1:row7:col13 |
-| b | `Q900` · equation variable | 0.025 |  |  |  |  | llm (0.6) | Kheifetz_2014_table_p3_1:row9:col13, Kheifetz_2014_table_p3_1:row9:col14 |
+| b | `Q36` · Cmin | 0.025 |  |  |  |  | llm (0.6) | Kheifetz_2014_table_p3_1:row9:col13, Kheifetz_2014_table_p3_1:row9:col14 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -123,7 +123,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |
+| C0_has_structural_params | pass |  | 6 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Kheifetz_2014_table_p3_1:row2:col13', 'Kheifetz_2014_table_p3_1:row2:col14'] |
@@ -131,24 +131,12 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Kheifetz_2014_table_p3_1:row3:col13', 'Kheifetz_2014_table_p3_1:row3:col14'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Kheifetz_2014_table_p3_1:row5:col13', 'Kheifetz_2014_table_p3_1:row5:col14'] |
 | C5_dimension_Q77 | pass | [length] ** 3 |  | ['Kheifetz_2014_table_p3_1:row7:col13'] |
+| C5_unit_missing_Q36 | fail | [mass] / [length] ** 3 |  | ['Kheifetz_2014_table_p3_1:row9:col13', 'Kheifetz_2014_table_p3_1:row9:col14'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 14.6 | ['Kheifetz_2014_table_p3_1:row2:col13', 'Kheifetz_2014_table_p3_1:row2:col14'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 14.6 L/h | ['Kheifetz_2014_table_p3_1:row2:col13', 'Kheifetz_2014_table_p3_1:row2:col14'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 4.91 L | ['Kheifetz_2014_table_p3_1:row3:col13', 'Kheifetz_2014_table_p3_1:row3:col14'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 11.5 L | ['Kheifetz_2014_table_p3_1:row5:col13', 'Kheifetz_2014_table_p3_1:row5:col14'] |
-
-**Reviewer per-scenario checks:**
-
-| check | scenario | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|---|
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
-| T3_output_variable |  | pass | C_central (measured=oprelvekin) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | fail | 2C → PK_2C* | PK_3C |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | pass |  | verdict partial; agreement 0.818 (9 of 11 compared fields agree, 2 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.818 | a second reader did not contradict the extraction |
-| T1_t_half_terminal | reference | skipped |  | 4.557 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -170,6 +158,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

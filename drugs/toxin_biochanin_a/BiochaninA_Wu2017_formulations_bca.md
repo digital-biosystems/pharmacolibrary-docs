@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Biochanin A&quot;,&quot;href&quot;:&quot;drugs/toxin_biochanin_a/&quot;},{&quot;label&quot;:&quot;Wu_2017 \u00b7 formulations_bca&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;BiochaninA_Wu2017_formulations_bca&quot;,&quot;label&quot;:&quot;Wu_2017_formulations_bca&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_biochanin_a/BiochaninA_Wu2017_formulations_bca.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;BiochaninA_Wu2017_formulations_bca_fs&quot;,&quot;label&quot;:&quot;Wu_2017_formulations_bca_fs&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_biochanin_a/BiochaninA_Wu2017_formulations_bca_fs.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BiochaninA_He2023_bca_cse&quot;,&quot;label&quot;:&quot;He_2023_bca_cse&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_biochanin_a/BiochaninA_He2023_bca_cse.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BiochaninA_He2023_bca_inclusion_complex&quot;,&quot;label&quot;:&quot;He_2023_bca_inclusion_complex&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_biochanin_a/BiochaninA_He2023_bca_inclusion_complex.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;BiochaninA_He2023_bca_cse&quot;,&quot;label&quot;:&quot;He_2023_bca_cse&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_biochanin_a/BiochaninA_He2023_bca_cse.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BiochaninA_He2023_bca_inclusion_complex&quot;,&quot;label&quot;:&quot;He_2023_bca_inclusion_complex&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_biochanin_a/BiochaninA_He2023_bca_inclusion_complex.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BiochaninA_Wu2017_formulations_bca&quot;,&quot;label&quot;:&quot;Wu_2017_formulations_bca&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_biochanin_a/BiochaninA_Wu2017_formulations_bca.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;BiochaninA_Wu2017_formulations_bca_fs&quot;,&quot;label&quot;:&quot;Wu_2017_formulations_bca_fs&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_biochanin_a/BiochaninA_Wu2017_formulations_bca_fs.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Biochanin A — `BiochaninA_Wu2017_formulations_bca`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000171, model 0.989); the model does not reproduce the paper's time of the peak (tmax) (paper 0.458, model 0.0481) (+1 more).
 
-<div class="pk-model-meta" hidden drug="Biochanin A" model-id="BiochaninA_Wu2017_formulations_bca" status="extracted" stale="false" population="rats" measured-compound="Biochanin A" parameterization="mechanistic" topology="retention"></div>
+<div class="pk-model-meta" hidden drug="Biochanin A" model-id="BiochaninA_Wu2017_formulations_bca" status="needs_review" stale="false" population="rats" measured-compound="Biochanin A" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Wu X, Ge W, Shao T, Wu W, Hou J, Cui L et al. Enhancing the oral bioavailability of biochanin A by encapsulation in mixed micelles containing Pluronic F127 and Plasdone S630. International journal of nanomedicine 12:1475–1483 (2017).
@@ -31,6 +31,8 @@ Wu X, Ge W, Shao T, Wu W, Hou J, Cui L et al. Enhancing the oral bioavailability
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="auct_biochanin_a mrt_biochanin_a t1_2z_biochanin_a cmax_biochanin_a tmax_biochanin_a"></div>
 
 | label | parameter | value | unit |
@@ -45,7 +47,7 @@ Wu X, Ge W, Shao T, Wu W, Hou J, Cui L et al. Enhancing the oral bioavailability
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,7 +55,13 @@ Wu X, Ge W, Shao T, Wu W, Hou J, Cui L et al. Enhancing the oral bioavailability
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000171, model 0.989); the model does not reproduce the paper's time of the peak (tmax) (paper 0.458, model 0.0481) (+1 more).**
+
+Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — biochanin a: AUCt 0.524 mg/L×h, MRT 4.11 h, t1/2z 0.987 h, Cmax 0.171 mg/L, tmax 2.4 h.
+
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -103,6 +111,24 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 | C5_dimension_Q57 | pass | [time] |  | ['t2-ijn-12-1475:row4:col1'] |
 | C8_topology | pass |  |  |  |
 
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | retainedFraction (measured=Biochanin A) | retainedFraction |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 0.000171 | 0.989 | 5784 | reported 0.171 mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000785 | 0.989 | 1260 | reported 0.785 mg/L→SI vs simulated kg/m3 |
+| T1_t_half_terminal | reference | fail | 0.987 | 1.272 | 1.288 | reported 0.987 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 1.078 | 1.272 | 1.18 | reported 1.078 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.458 | 0.0481 | 0.105 | reported 0.458 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2.4 | 0.0481 | 0.02 | reported 2.4 h→SI vs simulated h |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -123,6 +149,7 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_biochanin_a/BiochaninA_Wu2017_formulations_bca/BiochaninA_Wu2017_formulations_bca_sbml.zip" download>BiochaninA_Wu2017_formulations_bca_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_biochanin_a/BiochaninA_Wu2017_formulations_bca/BiochaninA_Wu2017_formulations_bca_cellml.zip" download>BiochaninA_Wu2017_formulations_bca_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

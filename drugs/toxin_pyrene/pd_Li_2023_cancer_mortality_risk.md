@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper does not provide a mechanistic pharmacodynamic model, as it describes an epidemiological association where cancer mortality risk increases by 3.21% per ln-unit increase in total benzo[a]pyrene equivalents. No specific PK/PD parameters such as IC50, Imax, or rate constants are defined in the provided record.
+> The paper does not specify the mechanism by which total benzo[a]pyrene equivalents or other PAHs influence cancer mortality risk, only providing percent risk increase values of 3.21% per ln-unit for ∑BaPeq, 3.48% per ln-unit for ∑PAH7c, and 2.64% per ln-unit for ∑PAHs. The effect is described as a stimulation without further kinetic or functional parameters such as Emax or EC50.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Li_2023`
 - **model family:** `unknown`
@@ -58,5 +58,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpyrene%5D%20pd_Li_2023_cancer_mortality_risk&body=Drug%3A%20pyrene%0ARecord%3A%20pd_Li_2023_cancer_mortality_risk%0APaper%3A%20Li_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_pyrene/pd_Li_2023_cancer_mortality_risk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpyrene%5D%20pd_Li_2023_cancer_mortality_risk&amp;body=Drug%3A%20pyrene%0ARecord%3A%20pd_Li_2023_cancer_mortality_risk%0APaper%3A%20Li_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_pyrene%2Fpd_Li_2023_cancer_mortality_risk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Pyrene](drugs/toxin_pyrene/)</sub>

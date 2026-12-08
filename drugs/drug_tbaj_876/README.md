@@ -21,7 +21,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [CalderinMiranda_2025_PAGE_reference](drugs/drug_tbaj_876/Tbaj876_CalderinMiranda2025_reference.md) | — | parent + metabolite (no model) | 3 | Jose Miguel Calderin Miranda et al., Semi-mechanistic population pharmacokin…, PAGE (2025) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'absorption rate…</sub><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [CalderinMiranda_2025_PAGE_reference](drugs/drug_tbaj_876/Tbaj876_CalderinMiranda2025_reference.md) | — | parent + metabolite (no model) | 2 | Jose Miguel Calderin Miranda et al., Semi-mechanistic population pharmacokin…, PAGE (2025) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -35,24 +35,20 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:23 | 1:03 | 0/1/0 | 0/0/0 | 0/0/0 | 29,529/10,578 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 07:28 | 0:01 | 1/0/0 | 0/0/0 | 0/0/0 | 5,267/119 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
+## Screened and excluded
 
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `CalderinMiranda_2025_PAGE.pdf` | Jose Miguel Calderin Miranda et al., Semi-mechanistic population pharmacokin…, PAGE (2025) | popPK | 10 |  |  | The paper is a population PK study of TBAJ-876 in humans that explicitly reports quantitative values for clearance (5.10 L/h), absorption rate constant (0.140 h^-1), and transit time in the text. |
-
-<sub>queue written 2026-12-07 03:22 UTC</sub>
+| domain | paper | verdict | relevance | extractability | reason |
+|---|---|---|---|---|---|
+| popPK | Yang_2024_PAGE | irrelevant | 3 | 0 | This is a translational modeling study focused on TBAJ-587 where TBAJ-876 serves only as a comparator for efficacy predictions, and no specific PK parameter values for TBAJ-876 are reported in the evidence. |
 
 
 </details>

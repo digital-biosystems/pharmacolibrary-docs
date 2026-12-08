@@ -49,7 +49,7 @@ Pleconaril is an investigational antiviral drug being developed to prevent asthm
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 03:23 | 0:04 | 2/1/0 | 0/0/0 | 0/0/0 | 4,014/178 | einfracz / qwen3.8-27b | 5 | 4/1 | 5/0 | 0 |
+| 2026-12-07 16:51 | 0:04 | 2/1/0 | 0/0/0 | 0/0/0 | 5,188/177 | einfracz / qwen3.8-27b | 5 | 4/1 | 5/0 | 0 |
 
 ## Coverage
 
@@ -97,6 +97,8 @@ Pleconaril is an investigational antiviral drug being developed to prevent asthm
 | PGx | Ma_2017 | not_relevant | 0 | 0 | The paper reports viral genotype mutations conferring resistance to a new compound, not human pharmacogenomic variants affecting the PK/PD of pleconaril. |
 | popPK | Makarov_2015 | irrelevant | 0 | 0 | The study characterizes a novel compound (OBR-5-340) in mice, and pleconaril is used only as a reference drug for antiviral activity and resistance, with no pharmacokinetic parameters reported for pleconaril. |
 | PGx | Makarov_2015 | not_relevant | 0 | 0 | The paper reports the discovery and characterization of a novel antiviral compound (OBR-5-340) and compares its activity against viruses resistant to pleconaril, but it does not report pharmacogenomic effects (human gene variants influencing drug response) on PK or PD parameters for pleconaril. |
+| popPK | Mao_2018_PAGE | irrelevant | 1 | 0 | Pleconaril is used as a moderate CYP3A inducer to predict drug-drug interactions, not as the subject drug for PK parameter extraction, and no specific PK numeric values for pleconaril are reported in the text. |
+| PGx | Mao_2018_PAGE | not_relevant | 0 | 0 | The paper focuses on PBPK modeling of drug-drug interactions (CYP3A induction) and does not report pharmacogenomic effects (gene variants) on PK or PD. |
 | popPK | Repellin_2026 | irrelevant | 0 | 0 | The paper focuses on the antiviral efficacy of 27-hydroxycholesterol in cell models and pleconaril is mentioned only as a comparator with no PK data provided. |
 | PGx | Repellin_2026 | not_relevant | 0 | 0 | The paper focuses on the delivery and antiviral efficacy of 27-hydroxycholesterol, mentioning pleconaril only as a comparative agent for resistance, with no pharmacogenomic data reported. |
 | popPK | Schmidtke_2005 | irrelevant | 0 | 0 | The study is an in-vitro antiviral susceptibility analysis of Coxsackievirus B3 to pleconaril and does not report any pharmacokinetic parameters. |

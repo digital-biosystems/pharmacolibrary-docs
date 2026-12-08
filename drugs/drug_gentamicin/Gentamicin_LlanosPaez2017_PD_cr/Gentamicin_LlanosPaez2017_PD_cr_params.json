@@ -1,0 +1,63 @@
+{
+ "model_id": "Gentamicin_LlanosPaez2017_PD_cr",
+ "note": "Values for the shared PD_SigmoidEmaxSweep.fmu. A sweep is a static map: simulated time is the exposure (exposure = exposure_per_s * time), so plot `response` against `exposure`, not time. reference_points are the record's own algebra at exposure 0, EC50 and the end of the sweep.",
+ "observables": [
+  "response"
+ ],
+ "parameters": {
+  "E0": 0.0,
+  "EC50": 5.54e-05,
+  "Emax": 190.0,
+  "exposure_per_s": 1e-06,
+  "gamma": 2.5
+ },
+ "reference_peaks": {},
+ "reference_points": {
+  "0": 0.0,
+  "5.54e-05": 94.99999999999999
+ },
+ "stop_time": 560.0,
+ "subtitle": "Gentamicin accumulation in the renal cortex (CR) against Gentamicin concentration",
+ "template": "PD_SigmoidEmaxSweep",
+ "template_fmu": "PD_SigmoidEmaxSweep.fmu",
+ "title": "Exposure–response simulated by the PD model",
+ "units": {
+  "EC50": {
+   "display_only": false,
+   "display_unit": "mg",
+   "factor": 1e-06,
+   "si_unit": "kg"
+  },
+  "Emax": {
+   "display_only": false,
+   "display_unit": "mM",
+   "factor": 0.9999999999999999,
+   "si_unit": "mol/m3"
+  },
+  "exposure": {
+   "display_only": false,
+   "display_unit": "mg",
+   "factor": 1e-06,
+   "si_unit": "kg"
+  },
+  "gamma": {
+   "display_only": true,
+   "display_unit": "",
+   "factor": 1.0,
+   "si_unit": "1"
+  },
+  "response_unit": "mg/kg kidney weight"
+ },
+ "x_axis": {
+  "display_unit": "mg",
+  "factor": 1e-06,
+  "label": "Gentamicin concentration",
+  "per_s": 1e-06,
+  "variable": "exposure"
+ },
+ "y_axis": {
+  "display_unit": "mM",
+  "factor": 0.9999999999999999,
+  "label": "Gentamicin accumulation in the renal cortex (CR)"
+ }
+}

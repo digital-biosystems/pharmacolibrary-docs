@@ -31,11 +31,15 @@ Choi SJ, Choy JH. Biokinetics of zinc oxide nanoparticles: toxicokinetics, biolo
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_zinc_oxide_nanoparticles cl_zinc_oxide_nanoparticles v_zinc_oxide_nanoparticles"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Oral absorption (2,000 mg/kg, female, %) | Fab | 32 |  |
 | L15 total clearance | CL | 1.057 | ml.min−1 kg−1 |
 | L10 VD | V | 0.067 | L kg-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_zinc/Zinc_Choi2014_20_nm/Zinc_Choi2014_20_nm_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -158,5 +162,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bzinc%5D%20Zinc_Choi2014_20_nm&body=Drug%3A%20zinc%0ARecord%3A%20Zinc_Choi2014_20_nm%0APaper%3A%20Choi_2014%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_zinc/Zinc_Choi2014_20_nm%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bzinc%5D%20Zinc_Choi2014_20_nm&amp;body=Drug%3A%20zinc%0ARecord%3A%20Zinc_Choi2014_20_nm%0APaper%3A%20Choi_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_zinc%2FZinc_Choi2014_20_nm%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 23:29 UTC</sub>

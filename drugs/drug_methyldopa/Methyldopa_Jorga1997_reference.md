@@ -43,7 +43,7 @@ Jorga KM, Sedek G, Fotteler B, Zürcher G, Nielsen T, Aitken JW. Optimizing levo
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.273). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,7 +57,7 @@ Jorga KM, Sedek G, Fotteler B, Zürcher G, Nielsen T, Aitken JW. Optimizing levo
 
 A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. A reported unit could not be converted (Cmax and AUC), so that value has no SI equivalent. Extracted — methyldopa: Cmax 1.3 μg · ml⁻¹, tmax 0.6 hr, AUC 2.2 hr · μg · ml⁻¹, t1/2z 1.7 hr.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has tolcapone, the second reading levodopa; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has tolcapone, the second reading levodopa; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -96,19 +96,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.273 (3/11 fields) | 8 |
+| `gpt-oss-120b` | not confirmed | 0.25 (2/8 fields) | 6 |
 
-<details><summary>8 field discrepancies</summary>
+<details><summary>6 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[auc].value` | 2.2 | 12.7 | mismatch |
+| `gpt-oss-120b` | `model.links` | [['levodopa', '3-o-methyldopa', 'metabolism']] | [] | mismatch |
+| `gpt-oss-120b` | `parameters[auc]` | 2.2 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[c_max]` | 1.3 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cmax]` |  | 2.8 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[t1/2]` |  | 2.2 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[t_1/2]` | 1.7 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[t_max]` | 0.6 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[tmax]` |  | 1.6 | only_one_extracted |
 | `gpt-oss-120b` | `screen.primary_analyte` | tolcapone | levodopa | mismatch |
 
 </details>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Colchicine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Colchicine_Rochdi1992_reference&quot;,&quot;label&quot;:&quot;Rochdi_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_colchicine/Colchicine_Rochdi1992_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Colchicine_Rochdi1992_reference&quot;,&quot;label&quot;:&quot;Rochdi_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_colchicine/Colchicine_Rochdi1992_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Colchicine
 
@@ -30,7 +30,7 @@ Colchicine is only found in individuals that have used or taken this drug. It is
 
 ## Start here
 
-> **Rochdi_1992_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> Patients with acute human poisoning, n = 10. [Run it in the simulator](drugs/toxin_colchicine/Colchicine_Rochdi1992_reference.md?tab=Simulation) · [record](drugs/toxin_colchicine/Colchicine_Rochdi1992_reference.md)
+> **Rochdi_1992_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> Patients with acute human poisoning, n = 10. [Run it in the simulator](drugs/toxin_colchicine/Colchicine_Rochdi1992_reference.md?tab=Simulation) · [record](drugs/toxin_colchicine/Colchicine_Rochdi1992_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -38,7 +38,7 @@ Colchicine is only found in individuals that have used or taken this drug. It is
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Rochdi_1992_reference](drugs/toxin_colchicine/Colchicine_Rochdi1992_reference.md) | ▶ model + simulator | 1-compartment, oral | 6 | Rochdi M et al., Toxicokinetics of colchicine in humans:…, Human & experimental toxico… (1992) | [10.1177/096032719201100612](https://doi.org/10.1177/096032719201100612) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Rochdi_1992_reference](drugs/toxin_colchicine/Colchicine_Rochdi1992_reference.md) | ▶ model + simulator | 1-compartment, oral | 6 | Rochdi M et al., Toxicokinetics of colchicine in humans:…, Human & experimental toxico… (1992) | [10.1177/096032719201100612](https://doi.org/10.1177/096032719201100612) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22 — no SI value to build from</sub> | [Maciel_2026_0_5_mg_iv](drugs/toxin_colchicine/Colchicine_Maciel2026_0_5_mg_iv.md) | held back | 1-compartment, oral | 6 | Maciel TR et al., A clinical drug-drug interaction assess…, Brazilian journal of medica… (2026) | [10.1590/1414-431X2026e15326](https://doi.org/10.1590/1414-431X2026e15326) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22 — no SI value to build from</sub> | [↳ 0_5_mg_oral_solution](drugs/toxin_colchicine/Colchicine_Maciel2026_0_5_mg_oral_solution.md) | held back | 1-compartment, oral | 6 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22 — no SI value to build from</sub> | [↳ 0_6_mg_oral_solution](drugs/toxin_colchicine/Colchicine_Maciel2026_0_6_mg_oral_solution.md) | held back | 1-compartment, oral | 6 (+1 cov.) |  |  |
@@ -63,9 +63,9 @@ Colchicine is only found in individuals that have used or taken this drug. It is
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Thienpont_2025_gene_expression](drugs/toxin_colchicine/pd_Thienpont_2025_gene_expression.md) | gene expression ← colchicine (COL) · model not identified | — | Thienpont A et al., In vitro to in vivo extrapolation model…, Toxicology (2025) | [10.1016/j.tox.2025.154165](https://doi.org/10.1016/j.tox.2025.154165) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [de-Carvalho_2022_embryolethality](drugs/toxin_colchicine/pd_de_Carvalho_2022_embryolethality.md) | embryolethality ← colchicine · model not identified | — | de-Carvalho RR et al., Evaluation of the developmental toxicit…, Journal of toxicology and e… (2022) | [10.1080/15287394.2022.2089413](https://doi.org/10.1080/15287394.2022.2089413) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [de-Carvalho_2022_hatching_retardation](drugs/toxin_colchicine/pd_de_Carvalho_2022_hatching_retardation.md) | hatching retardation ← colchicine · model not identified | — | de-Carvalho RR et al., Evaluation of the developmental toxicit…, Journal of toxicology and e… (2022) | [10.1080/15287394.2022.2089413](https://doi.org/10.1080/15287394.2022.2089413) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [de-Carvalho_2022_teratogenicity](drugs/toxin_colchicine/pd_de_Carvalho_2022_teratogenicity.md) | teratogenicity ← colchicine · model not identified | — | de-Carvalho RR et al., Evaluation of the developmental toxicit…, Journal of toxicology and e… (2022) | [10.1080/15287394.2022.2089413](https://doi.org/10.1080/15287394.2022.2089413) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">other animal</span> | [de-Carvalho_2022_embryolethality](drugs/toxin_colchicine/pd_de_Carvalho_2022_embryolethality.md) | embryolethality ← colchicine · model not identified | — | de-Carvalho RR et al., Evaluation of the developmental toxicit…, Journal of toxicology and e… (2022) | [10.1080/15287394.2022.2089413](https://doi.org/10.1080/15287394.2022.2089413) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">other animal</span> | [de-Carvalho_2022_hatching_retardation](drugs/toxin_colchicine/pd_de_Carvalho_2022_hatching_retardation.md) | hatching retardation ← colchicine · model not identified | — | de-Carvalho RR et al., Evaluation of the developmental toxicit…, Journal of toxicology and e… (2022) | [10.1080/15287394.2022.2089413](https://doi.org/10.1080/15287394.2022.2089413) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">other animal</span> | [de-Carvalho_2022_teratogenicity](drugs/toxin_colchicine/pd_de_Carvalho_2022_teratogenicity.md) | teratogenicity ← colchicine · model not identified | — | de-Carvalho RR et al., Evaluation of the developmental toxicit…, Journal of toxicology and e… (2022) | [10.1080/15287394.2022.2089413](https://doi.org/10.1080/15287394.2022.2089413) |
 
 ## Pharmacogenomics (PGx)
 
@@ -79,6 +79,25 @@ Colchicine is only found in individuals that have used or taken this drug. It is
 <summary>PGx field definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=colchicine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inducer/substrate/transport | DrugBank actor |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inducer/substrate/transport | DrugBank actor |
+| distribution | placenta | `ABCB1` inducer/substrate/transport | DrugBank actor |
+| distribution | testis | `ABCB1` inducer/substrate/transport | DrugBank actor |
+| metabolism | liver | `CYP2B6` inhibitor, `CYP2C8` inhibitor, `CYP2E1` inducer, `CYP3A4` inhibitor/substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inducer/substrate/transport | DrugBank actor |
+| excretion | liver | `ABCB1` inducer/substrate/transport | DrugBank actor |
+
+<sub>Actors without a tissue in the table: TUBB (binder), TUBB (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

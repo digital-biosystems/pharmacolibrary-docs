@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;2,4,5-Trichlorophenoxyacetic acid&quot;,&quot;href&quot;:&quot;drugs/toxin_245_trichlorophenoxyacetic_acid/&quot;},{&quot;label&quot;:&quot;Young_1981 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_245TrichlorophenoxyaceticAcid_Young1981_reference&quot;,&quot;label&quot;:&quot;Young_1981_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_245_trichlorophenoxyacetic_acid/D_245TrichlorophenoxyaceticAcid_Young1981_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_245TrichlorophenoxyaceticAcid_Young1981_reference&quot;,&quot;label&quot;:&quot;Young_1981_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_245_trichlorophenoxyacetic_acid/D_245TrichlorophenoxyaceticAcid_Young1981_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # 2,4,5-Trichlorophenoxyacetic acid — `D_245TrichlorophenoxyaceticAcid_Young1981_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> Record for 2,4,5-trichlorophenoxyacetic acid was refused due to conflicting terminal half-life values of 24 and 31 hours.
 
-<div class="pk-model-meta" hidden drug="2,4,5-Trichlorophenoxyacetic acid" model-id="D_245TrichlorophenoxyaceticAcid_Young1981_reference" status="extracted" stale="false" population="rats" measured-compound="2" parameterization="mechanistic" topology="retention"></div>
+<div class="pk-model-meta" hidden drug="2,4,5-Trichlorophenoxyacetic acid" model-id="D_245TrichlorophenoxyaceticAcid_Young1981_reference" status="needs_review" stale="false" population="rats" measured-compound="2" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Young JD, Ramsey JC, Braun WH. Pharmacokinetics of 2,4,5-T PGBE ester applied dermally to rats. Journal of toxicology and environmental health 8(3):401–408 (1981).
@@ -31,6 +31,8 @@ Young JD, Ramsey JC, Braun WH. Pharmacokinetics of 2,4,5-T PGBE ester applied de
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_2 t1_2z_2_4_5_trichlorophenoxyacetic_acid"></div>
 
 | label | parameter | value | unit |
@@ -42,7 +44,7 @@ Young JD, Ramsey JC, Braun WH. Pharmacokinetics of 2,4,5-T PGBE ester applied de
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.667). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.667). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,9 +54,13 @@ Young JD, Ramsey JC, Braun WH. Pharmacokinetics of 2,4,5-T PGBE ester applied de
 
 ### Reviewer guidance
 
+**Record for 2,4,5-trichlorophenoxyacetic acid was refused due to conflicting terminal half-life values of 24 and 31 hours.**
+
+The record lists two terminal half-life values, 24 hours and 25 hours, but a second reader identified a value of 31 hours instead. Consequently, the second reader could not validate the second half-life value of 25 hours. These disagreements resulted in a low agreement ratio of 0.667, leading to the record being held back for review. Extracted — 245 trichlorophenoxyacetic acid: t1/2z 24 h; 2,4,5-Trichlorophenoxyacetic acid: t1/2z 25 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[half-life].value`: this record has 24, the second reading 31; it also differs on 1 more field. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 
@@ -125,6 +131,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q57 | pass | [time] |  | ['Young_1981:abstract'] |
 | C8_topology | pass |  |  |  |
 
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | retainedFraction (measured=2) | retainedFraction |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.667 (4 of 6 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.667 | cross-check contradicted by a second reader: verdict disputed; agreement 0.667 (4 of 6 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -145,6 +163,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_245_trichlorophenoxyacetic_acid/D_245TrichlorophenoxyaceticAcid_Young1981_reference/D_245TrichlorophenoxyaceticAcid_Young1981_reference_sbml.zip" download>D_245TrichlorophenoxyaceticAcid_Young1981_reference_sbml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_245_trichlorophenoxyacetic_acid/D_245TrichlorophenoxyaceticAcid_Young1981_reference/D_245TrichlorophenoxyaceticAcid_Young1981_reference_cellml.zip" download>D_245TrichlorophenoxyaceticAcid_Young1981_reference_cellml.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

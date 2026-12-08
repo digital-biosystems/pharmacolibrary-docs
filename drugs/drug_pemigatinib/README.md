@@ -49,7 +49,10 @@ Pemigatinib is a protein kinase inhibitor used to treat cholangiocarcinoma. It i
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Gong_2023_serum_phosphate_concentration_change_from_baseline](drugs/drug_pemigatinib/pd_Gong_2023_serum_phosphate_concentration_change_from_baseline.md) | serum phosphate concentration change from baseline ← pemigatinib · direct sigmoid Emax (Hill) effect | — | Gong X et al., Population pharmacokinetic and exposure…, CPT: pharmacometrics & syst… (2023) | [10.1002/psp4.13064](https://doi.org/10.1002/psp4.13064) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Gong_2023_PAGE_phosphate](drugs/drug_pemigatinib/pd_Gong_2023_PAGE_phosphate.md) | serum phosphate ← pemigatinib · direct sigmoid Emax (Hill) effect | — | Xiaohua Gong et al., Pharmacometric Analysis in Support of D…, PAGE (2023) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Gong_2023_serum_creatinine_concentration_percentage_change_from_baseline](drugs/drug_pemigatinib/pd_Gong_2023_serum_creatinine_concentration_percentage_change_f.md) | serum creatinine concentration percentage change from baseline ← pemigatinib · direct sigmoid Emax (Hill) effect | — | Gong X et al., Population pharmacokinetic and exposure…, CPT: pharmacometrics & syst… (2023) | [10.1002/psp4.13064](https://doi.org/10.1002/psp4.13064) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Gong_2023_PAGE_ORR](drugs/drug_pemigatinib/pd_Gong_2023_PAGE_ORR.md) | overall response rate ← pemigatinib · categorical (graded) response model | — | Xiaohua Gong et al., Pharmacometric Analysis in Support of D…, PAGE (2023) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Gong_2023_PAGE_hyperphosphatemia](drugs/drug_pemigatinib/pd_Gong_2023_PAGE_hyperphosphatemia.md) | hyperphosphatemia ← pemigatinib · categorical (graded) response model | — | Xiaohua Gong et al., Pharmacometric Analysis in Support of D…, PAGE (2023) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,7 +66,7 @@ Pemigatinib is a protein kinase inhibitor used to treat cholangiocarcinoma. It i
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 04:32 | 0:09 | 3/1/0 | 2/0/0 | 0/0/0 | 6,285/585 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 09:19 | 0:15 | 3/1/0 | 5/0/0 | 0/0/0 | 7,727/2,622 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
@@ -78,15 +81,16 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Ji_2021.pdf` | Ji T et al., Evaluation of drug-drug interactions of…, European journal of clinica… (2021) | popPK | 8 | [10.1007/s00228-021-03184-z](https://doi.org/10.1007/s00228-021-03184-z) | [34282472](https://pubmed.ncbi.nlm.nih.gov/34282472) | The study reports quantitative changes in AUC and Cmax for pemigatinib, but specific derived parameters like clearance (CL) or half-life (t1/2) are likely not explicitly listed in the provided abstract text. |
+| `Gong_2023_PAGE.pdf` | Xiaohua Gong et al., Pharmacometric Analysis in Support of D…, PAGE (2023) | popPK | 9 |  |  | The paper describes a relevant population PK model for pemigatinib in humans, but the specific numeric parameter estimates (CL, V, etc.) are not provided in the extracted evidence text. |
 
-<sub>queue written 2026-11-24 04:32 UTC</sub>
+<sub>queue written 2026-12-07 09:19 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | PGx | Gong_2023 | not_relevant | 0 | 0 | The paper reports non-genetic covariates (sex, weight, concomitant meds) and general clinical PK/PD analyses for pemigatinib, but contains no data on genetic variants, genotypes, or pharmacogenomic effects. |
+| popPK | Gong_2023_PAGE | relevant | 9 | 2 | The paper describes a relevant population PK model for pemigatinib in humans, but the specific numeric parameter estimates (CL, V, etc.) are not provided in the extracted evidence text. |
 | popPK | Gong_2026 | irrelevant | 2 | 0 | The paper focuses on exposure-response (efficacy/safety) modeling rather than reporting quantitative population-pharmacokinetic parameters (CL, V, etc.) for pemigatinib. |
 | PGx | Gong_2026 | not_relevant | 0 | 0 | The paper analyzes exposure-response relationships for efficacy and safety but does not report how specific gene variants or genotypes influence the pharmacokinetic or pharmacodynamic parameters of pemigatinib. |
 | PGx | Ji_2021 | not_relevant | 0 | 0 | The paper reports drug-drug interactions (PPIs, CYP3A modulators) but does not investigate or report effects of genetic variants/genotypes on pharmacokinetic or pharmacodynamic parameters. |

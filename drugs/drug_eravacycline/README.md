@@ -21,7 +21,7 @@ Eravacycline is a synthetic halogenated tetracycline antibiotic used for complic
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| eravacycline | parent | 558.563 | C27H31FN4O8 | DrugBank | [54726192](https://pubchem.ncbi.nlm.nih.gov/compound/54726192) | Ji_2025, Singh_2026, Zhanel_2016 |
+| eravacycline | parent | 558.563 | C27H31FN4O8 | DrugBank | [54726192](https://pubchem.ncbi.nlm.nih.gov/compound/54726192) | Ji_2023_PAGE, Ji_2025, Singh_2026, Zhanel_2016 |
 
 ## Start here
 
@@ -31,7 +31,7 @@ Eravacycline is a synthetic halogenated tetracycline antibiotic used for complic
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Zhanel_2016 · CL</text><circle cx="235.6" cy="30.0" r="4" fill="#ef6c00"><title>Zhanel_2016 · CL: 13.5 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Ji_2025 · CL</text><circle cx="264.3" cy="46.0" r="4" fill="#ef6c00"><title>Ji_2025 · CL: 16.3 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Singh_2026 · CL</text><circle cx="264.3" cy="62.0" r="4" fill="#ef6c00"><title>Singh_2026 · CL: 16.3 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">0.1</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Zhanel_2016 · V</text><circle cx="323.6" cy="30.0" r="4" fill="#ef6c00"><title>Zhanel_2016 · V: 0.58 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Ji_2025 · V1</text><circle cx="468.0" cy="46.0" r="4" fill="#ef6c00"><title>Ji_2025 · V1: 3.88 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Singh_2026 · V1</text><circle cx="468.0" cy="62.0" r="4" fill="#ef6c00"><title>Singh_2026 · V1: 3.88 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Zhanel_2016 · CL</text><circle cx="235.6" cy="30.0" r="4" fill="#ef6c00"><title>Zhanel_2016 · CL: 13.5 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Ji_2023_PAGE · CL</text><circle cx="264.3" cy="46.0" r="4" fill="#78909c"><title>Ji_2023_PAGE · CL: 16.3 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Ji_2025 · CL</text><circle cx="264.3" cy="62.0" r="4" fill="#ef6c00"><title>Ji_2025 · CL: 16.3 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Singh_2026 · CL</text><circle cx="264.3" cy="78.0" r="4" fill="#ef6c00"><title>Singh_2026 · CL: 16.3 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">0.1</text><line x1="365.0" y1="18" x2="365.0" y2="90" stroke="#ddd"/><text x="365.0" y="104" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Zhanel_2016 · V</text><circle cx="323.6" cy="30.0" r="4" fill="#ef6c00"><title>Zhanel_2016 · V: 0.58 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Ji_2023_PAGE · V1</text><circle cx="468.0" cy="46.0" r="4" fill="#78909c"><title>Ji_2023_PAGE · V1: 3.88 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Ji_2025 · V1</text><circle cx="468.0" cy="62.0" r="4" fill="#ef6c00"><title>Ji_2025 · V1: 3.88 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Singh_2026 · V1</text><circle cx="468.0" cy="78.0" r="4" fill="#ef6c00"><title>Singh_2026 · V1: 3.88 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -39,6 +39,7 @@ Eravacycline is a synthetic halogenated tetracycline antibiotic used for complic
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ji_2023_PAGE_reference](drugs/drug_eravacycline/Eravacycline_Ji2023_reference.md) | — | 2-compartment (no model) | 6 | Xiwei Ji et al., Population pharmacokinetics and pharmac…, PAGE (2023) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Ji_2025_reference](drugs/drug_eravacycline/Eravacycline_Ji2025_reference.md) | ▶ model + simulator | 2-compartment, IV | 5 | Ji X-w et al., Population pharmacokinetics and pulmona…, Antimicrobial agents and ch… (2025) | [10.1128/aac.01065-24](https://doi.org/10.1128/aac.01065-24) |
 | <span class="pk-rf" hidden data-species="in vitro" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span><br><sub>blocking: T1_t_half_terminal</sub> | [Singh_2026_reference](drugs/drug_eravacycline/Eravacycline_Singh2026_reference.md) | ▶ model + simulator | 2-compartment, IV | 5 | Singh S et al., Eravacycline pharmacokinetics/pharmacod…, Microbiology spectrum (2026) | [10.1128/spectrum.03432-25](https://doi.org/10.1128/spectrum.03432-25) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Zhanel_2016_reference](drugs/drug_eravacycline/Eravacycline_Zhanel2016_reference.md) | ▶ model + simulator | 1-compartment, IV | 6 | Zhanel GG et al., Review of Eravacycline, a Novel Fluoroc…, Drugs (2016) | [10.1007/s40265-016-0545-8](https://doi.org/10.1007/s40265-016-0545-8) |
@@ -70,29 +71,24 @@ Eravacycline is a synthetic halogenated tetracycline antibiotic used for complic
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 09:59 | 4:34 | 3/1/0 | 9/0/0 | 0/0/0 | 204,008/17,738 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
+| 2026-12-07 08:45 | 0:26 | 4/1/0 | 9/0/0 | 0/0/0 | 14,712/3,869 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 14 matched, 14 returned
-- **screened:** 4  ·  **relevant:** 4
-- **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
+- **screened:** 5  ·  **relevant:** 5
+- **records:** 5  ·  extracted 1  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Chen_2025.pdf` | Chen Y et al., Population pharmacokinetics/pharmacodyn…, International journal of an… (2025) | popPK | 10 | [10.1016/j.ijantimicag.2025.107603](https://doi.org/10.1016/j.ijantimicag.2025.107603) | [40902913](https://pubmed.ncbi.nlm.nih.gov/40902913) | The paper describes a population PK study for eravacycline in humans, but the abstract and evidence provided do not contain specific numeric parameter values (CL, V, Q, etc.). |
-| `Lou_2026.pdf` | Lou L et al., Population pharmacokinetic analysis and…, The Journal of antimicrobia… (2026) | popPK | 10 | [10.1093/jac/dkag178](https://doi.org/10.1093/jac/dkag178) | [42163540](https://pubmed.ncbi.nlm.nih.gov/42163540) | The paper is a population pharmacokinetic study for eravacycline that explicitly reports quantitative values for CL (14.4 L/h), V1 (177.6 L), and V2 (383.2 L). |
-| `Hou_2026.pdf` | Hou Y et al., Efficacy, safety, and population pharma…, International journal of an… (2026) | popPK | 9 | [10.1016/j.ijantimicag.2026.107795](https://doi.org/10.1016/j.ijantimicag.2026.107795) | [41921670](https://pubmed.ncbi.nlm.nih.gov/41921670) | The study reports a population PK model for eravacycline with covariate effects (e.g., % changes in clearance/volume), but specific base parameter estimates (CL, V values) are not explicitly listed in the provided abstract text. |
-| `Thabit_2018.pdf` | Thabit AK et al., Assessment of in vivo efficacy of erava…, International journal of an… (2018) | popPK | 5 | [10.1016/j.ijantimicag.2018.01.001](https://doi.org/10.1016/j.ijantimicag.2018.01.001) | [29325762](https://pubmed.ncbi.nlm.nih.gov/29325762) | The study describes eravacycline PK in a murine model but the extracted evidence only contains PD indices (fAUC/MIC) and doses, with no explicit PK parameter values (CL, V, t1/2) present in the text. |
-| `Yang_2026.pdf` | Yang XJ et al., Evaluating eravacycline dosing regimens…, Journal of chemotherapy (Fl… (2026) | popPK | 5 | [10.1080/1120009X.2026.2675083](https://doi.org/10.1080/1120009X.2026.2675083) | [42157598](https://pubmed.ncbi.nlm.nih.gov/42157598) | The paper describes a Monte Carlo simulation using PK data for eravacycline, but no specific quantitative PK parameter values (CL, V, etc.) are present in the provided text. |
-| `Zhanel_2016.pdf` | Zhanel GG et al., Review of Eravacycline, a Novel Fluoroc…, Drugs (2016) | popPK | 5 | [10.1007/s40265-016-0545-8](https://doi.org/10.1007/s40265-016-0545-8) | [26863149](https://pubmed.ncbi.nlm.nih.gov/26863149) | The paper is a review that reports specific population PK parameter values (Vss, t1/2, CL, bioavailability) for eravacycline in humans, but it lacks other key parameters like ka or Q. |
+| `Ji_2023_PAGE.pdf` | Xiwei Ji et al., Population pharmacokinetics and pharmac…, PAGE (2023) | popPK | 10 |  |  | The paper explicitly reports quantitative population PK parameters (CL, Vc, Vp, Q, ELF ratio) for eravacycline in humans in the text. |
 
-<sub>queue written 2026-10-07 09:55 UTC</sub>
+<sub>queue written 2026-12-07 08:44 UTC</sub>
 
 ## Screened and excluded
 
@@ -112,5 +108,5 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Beravacycline%5D&body=Drug%3A%20eravacycline%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_eravacycline/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 09:55 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Beravacycline%5D&amp;body=Drug%3A%20eravacycline%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_eravacycline%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 08:44 UTC</sub>

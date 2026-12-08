@@ -130,12 +130,12 @@ Carbamazepine is an anticonvulsant used to treat epilepsy, trigeminal neuralgia,
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:05 | 0:01 | 9/2/0 | 4/0/0 | 23/0/23 | 4,426/70 | einfracz / qwen3.8-27b | 60 | 45/18 | 24/36 | 0 |
+| 2026-12-07 18:48 | 0:01 | 9/2/0 | 4/0/0 | 23/0/23 | 1,264/71 | einfracz / qwen3.8-27b | 60 | 45/18 | 24/36 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1541 matched, 81 returned
-- **screened:** 60  ·  **relevant:** 4
+- **screened:** 61  ·  **relevant:** 5
 - **records:** 11  ·  extracted 2  ·  needs review 7  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
@@ -143,6 +143,7 @@ Carbamazepine is an anticonvulsant used to treat epilepsy, trigeminal neuralgia,
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Alimpertis_2024_PAGE | irrelevant | 1 | 3 | The paper is a methodological overview and does not report population PK parameters (CL, V, Q, ka, t1/2) for carbamazepine, only mentioning bioavailability (F) estimates in a context of method comparison. |
 | popPK | Alimpertis_2025_PAGE | irrelevant | 1 | 0 | The paper describes software validation using carbamazepine as one of several test cases, but does not report specific quantitative PK parameter values for carbamazepine. |
 | popPK | Alimpertis_2025_PAGE_2 | irrelevant | 1 | 0 | Carbamazepine is mentioned only as a subject of a bioequivalence assessment strategy in a methodological poster, with no quantitative pharmacokinetic parameter values reported in the provided text. |
 | popPK | Alimpertis_2026_PAGE_2 | irrelevant | 1 | 0 | The paper is a software methodology study that uses carbamazepine only as a case study for absorption profiling (number of stages, duration) rather than reporting standard quantitative disposition parameters like clearance or volume of distribution. |
@@ -155,6 +156,7 @@ Carbamazepine is an anticonvulsant used to treat epilepsy, trigeminal neuralgia,
 | PD | Baumann_1996 | not_relevant | 0 | 0 | The paper is a review of analytical methods and pharmacokinetics of SSRIs; it explicitly states that no clear plasma concentration-clinical effectiveness relationship has been shown for SSRIs and does not provide any numeric PD parameters or exposure-response curves for carbamazepine. |
 | PD | Berbis_1991 | not_relevant | 0 | 0 | The paper is a review of retinoid drug interactions and does not contain any pharmacodynamic or exposure-response data for carbamazepine. |
 | popPK | Bettio_2025 | irrelevant | 1 | 0 | The study reports pharmacodynamic parameters (ED50, EC50, B/P ratio) for carbamazepine in rodents, but does not provide quantitative pharmacokinetic disposition parameters (CL, V, ka, t1/2) or a compartmental PK model. |
+| popPK | Bondareva_2016_PAGE | irrelevant | 2 | 0 | The paper evaluates the prediction accuracy of existing models using validation data (prediction errors) but does not report the underlying quantitative PK parameter values (CL, V, etc.) in the provided evidence. |
 | PD | Brodie_1996 | not_relevant | 1 | 0 | The paper is a general review of lamotrigine that only qualitatively mentions a pharmacodynamic interaction with carbamazepine without providing any numeric PD parameters or exposure-response data. |
 | popPK | Chan_2023 | irrelevant | 0 | 0 | The study characterizes the population pharmacokinetics of nirmatrelvir, using carbamazepine only as a comparator drug in a drug-drug interaction assessment (covariate). |
 | PGx | Chávez-Castillo_2020 | not_relevant | 0 | 0 | The paper analyzes the pharmacokinetics of Lamotrigine, not Carbamazepine, although Carbamazepine was considered as a concomitant therapy covariate. |
@@ -162,10 +164,12 @@ Carbamazepine is an anticonvulsant used to treat epilepsy, trigeminal neuralgia,
 | PD | Dresser_2000 | not_relevant | 1 | 0 | The paper is a general review of CYP3A4 drug interactions and mentions carbamazepine only as a substrate with potential for ataxia, without providing any specific concentration-effect data, dose-response curves, or numeric PD parameters for carbamazepine. |
 | PD | Díaz_2008 | not_relevant | 1 | 0 | The paper is a qualitative review of antiepileptic drug interactions and does not report specific numeric pharmacodynamic parameters or exposure-response models for carbamazepine. |
 | PGx | Fricke-Galindo_2018 | not_relevant | 5 | 3 | The paper is a general review of carbamazepine adverse drug reactions and mentions pharmacogenetics, but it does not report specific quantitative pharmacogenomic effects on PK or PD parameters in the provided text. |
+| popPK | Fuhr_2022_PAGE | irrelevant | 0 | 0 | The study focuses on grapefruit PBPK modeling and carbamazepine is only listed as one of several victim drugs for interaction prediction, with no specific quantitative PK parameters for carbamazepine reported. |
 | popPK | Gao_2025 | irrelevant | 0 | 0 | The paper describes the discovery of a novel antiepileptic compound, and carbamazepine is used only as a comparator drug in efficacy models, with no pharmacokinetic parameters reported for it. |
 | PD | Gao_2025 | not_relevant | 0 | 0 | The paper reports PD parameters (EC50, Emax) for a novel compound (compound 10), not for carbamazepine; carbamazepine is only mentioned as a qualitative comparator in animal models. |
 | popPK | Gidal_2018 | irrelevant |  |  | Carbamazepine is only discussed as a concomitant medication interacting with eslicarbazepine, with no population PK model or quantitative parameters reported for it. |
 | PGx | Hamilton_2015 | not_relevant | 2 | 0 | The paper is a general review of psychiatric pharmacogenomics; it mentions carbamazepine only in the context of dermatologic side effects (HLA loci) without reporting PK or PD parameters. |
+| popPK | Jelliffe_2017_PAGE | irrelevant | 0 | 0 | The paper is a software demonstration describing Pmetrics/BestDose capabilities and mentions carbamazepine as a drug for which models are available, but it does not report original quantitative PK parameter values (CL, V, etc.) for carbamazepine. |
 | PGx | Kiang_2005 | not_relevant | 2 | 0 | The paper focuses on UGT-mediated drug-drug interactions and general genetic polymorphisms, but provides no specific data linking a gene variant to a pharmacokinetic or pharmacodynamic parameter of carbamazepine. |
 | PGx | Kudo_1999 | not_relevant | 0 | 0 | The paper focuses on the pharmacokinetics of haloperidol, not carbamazepine. |
 | popPK | Li_2021 | irrelevant | 0 | 0 | The paper is a review of pharmacokinetic studies for levetiracetam, not carbamazepine; carbamazepine is only mentioned as a co-administered enzyme inducer affecting levetiracetam clearance. |
@@ -184,6 +188,7 @@ Carbamazepine is an anticonvulsant used to treat epilepsy, trigeminal neuralgia,
 | PGx | Ragia_2016 | not_relevant | 0 | 0 | The text is a review discussing the general role of CYP3A5 and states that available evidence is sparse without reporting specific PK parameter changes for carbamazepine. |
 | PD | Rambeck_1993 | not_relevant | 0 | 0 | The paper is a pharmacokinetic review of lamotrigine and does not report any pharmacodynamic or exposure-response relationship for carbamazepine. |
 | PD | Roberti_2021 | not_relevant | 1 | 0 | The paper is a general pharmacology review of cenobamate that mentions carbamazepine only in the context of drug-drug interactions and does not report any PD or exposure-response data for carbamazepine. |
+| popPK | RodriguezFernandez_2024_PAGE | irrelevant | 0 | 0 | The paper is a PBPK modeling study focusing on food effects and solubility, using carbamazepine only as one of several example compounds to validate a method, without reporting specific PK parameter estimates for carbamazepine. |
 | PGx | Saruwatari_2010 | not_relevant | 2 | 2 | The paper is a review that only mentions a possible association between EPHX1 and carbamazepine PK without providing specific data, effect sizes, or primary analysis for carbamazepine. |
 | PGx | Saruwatari_2014 | not_relevant | 0 | 0 | The study focuses on the pharmacogenomics of Clobazam, not Carbamazepine; carbamazepine is only mentioned as a coadministered drug. |
 | popPK | Schoemaker_2016 | irrelevant | 0 | 0 | The study reports the population pharmacokinetic parameters for brivaracetam, with carbamazepine serving only as a background medication covariate. |
@@ -198,6 +203,7 @@ Carbamazepine is an anticonvulsant used to treat epilepsy, trigeminal neuralgia,
 | PGx | Vaiman_2022 | not_relevant | 2 | 0 | The paper is a review discussing general pharmacogenetic predictors and safety of carbamazepine in the context of Long COVID, without reporting specific quantitative changes in PK/PD parameters due to variants. |
 | PGx | Vermeulen_2007 | not_relevant | 2 | 3 | The study investigates the population pharmacokinetics of risperidone, not carbamazepine; carbamazepine is only mentioned as a comedication covariate affecting risperidone levels. |
 | PGx | Xu_2018 | not_relevant | 0 | 0 | The study focuses on the pharmacogenomics of valproic acid (VPA), not carbamazepine. |
+| popPK | Yang_2021_PAGE | irrelevant | 3 | 0 | The study focuses on predicting DDI for rivaroxaban using carbamazepine as an inducer; no quantitative population-PK parameter estimates (CL, V, etc.) for carbamazepine are reported in the text. |
 | popPK | Yu_2025 | irrelevant | 0 | 0 | The study reports a population pharmacokinetic model for perampanel, where carbamazepine is included only as a covariate (drug-drug interaction), not as the subject drug. |
 | PD | Zaccara_2014 | not_relevant | 1 | 0 | The paper is a qualitative review of drug-drug interactions and does not report any numeric pharmacodynamic parameters or concentration-effect curves for carbamazepine. |
 | PGx | Zhu_2022 | not_relevant | 3 | 5 | The study focuses on valproic acid, not carbamazepine; carbamazepine is only included as a covariate for drug-drug interactions. |

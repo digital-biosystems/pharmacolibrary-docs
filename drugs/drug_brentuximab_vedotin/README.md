@@ -55,7 +55,7 @@ Brentuximab vedotin is an antibody-drug conjugate used to treat certain types of
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 12:49 | 12:33 | 3/2/0 | 3/1/0 | 0/0/0 | 132,418/67,549 | einfracz / qwen3.8-27b | 7 | 0/7 | 7/0 | 0 |
+| 2026-12-07 19:22 | 0:00 | 3/2/0 | 3/1/0 | 0/0/0 | 1,304/74 | einfracz / qwen3.8-27b | 7 | 0/7 | 7/0 | 0 |
 
 ## Coverage
 
@@ -66,16 +66,13 @@ Brentuximab vedotin is an antibody-drug conjugate used to treat certain types of
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Flerlage_2016.pdf` | Flerlage JE et al., Pharmacokinetics, immunogenicity, and s…, Cancer chemotherapy and pha… (2016) | popPK | 10 | [10.1007/s00280-016-3180-x](https://doi.org/10.1007/s00280-016-3180-x) | [27837256](https://pubmed.ncbi.nlm.nih.gov/27837256) | A compartmental model reports brentuximab vedotin clearance and volume relationships, but their numeric values are not provided. |
-| `Zhang_2024.pdf` | Zhang D et al., Time-varying brentuximab vedotin pharma…, British journal of clinical… (2024) | popPK | 10 | [10.1111/bcp.16128](https://doi.org/10.1111/bcp.16128) | [38866401](https://pubmed.ncbi.nlm.nih.gov/38866401) | Human population-PK modeling is reported, but numeric disposition parameter values are not present in the evidence. |
-| `Shah_2012.pdf` | Shah DK et al., Bench to bedside translation of antibod…, Journal of pharmacokinetics… (2012) | popPK | 9 | [10.1007/s10928-012-9276-y](https://doi.org/10.1007/s10928-012-9276-y) | [23151991](https://pubmed.ncbi.nlm.nih.gov/23151991) | The study models brentuximab vedotin disposition, but no numeric parameter values are present in the provided evidence. |
-| `Ait-Oudhia_2017.pdf` | Ait-Oudhia S et al., A Mechanism-Based PK/PD Model for Hemat…, The AAPS journal (2017) | popPK | 8 | [10.1208/s12248-017-0113-5](https://doi.org/10.1208/s12248-017-0113-5) | [28646408](https://pubmed.ncbi.nlm.nih.gov/28646408) | The two-compartment PK model reports SGN-35’s numeric release rate (0.12 h⁻¹), but not numeric CL, V, or Q values. |
+| `Samineni_2014_ACoP.pdf` | Divya Samineni et al., Use of Physiologically-Based Pharmacoki… (2014) | popPK | 5 |  |  | The paper reports a PBPK model and includes observed MMAE (metabolite) Cmax/AUC values for brentuximab vedotin, but lacks specific disposition parameters like clearance or volume. |
 
-<sub>queue written 2026-10-13 12:36 UTC</sub>
+<sub>queue written 2026-12-07 19:22 UTC</sub>
 
 ## Screened and excluded
 
@@ -86,8 +83,11 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Lhospice_2015 | irrelevant | 2 | 0 | ADCETRIS is a comparator and the evidence reports biodistribution, not quantitative disposition parameters; no such parameter values are provided. |
 | popPK | Liao_2024 | irrelevant | 0 | 0 | This review focuses on polatuzumab vedotin and uses brentuximab vedotin only as a comparator; no numeric brentuximab PK values are provided. |
 | popPK | Liu-Kreyche_2019 | irrelevant | 0 | 0 | The study reports in-vitro cytotoxicity and transporter results, not quantitative pharmacokinetic disposition parameters. |
+| popPK | Samineni_2014_ACoP | relevant | 5 | 3 | The paper reports a PBPK model and includes observed MMAE (metabolite) Cmax/AUC values for brentuximab vedotin, but lacks specific disposition parameters like clearance or volume. |
 | popPK | Sapra_2013 | irrelevant | 2 | 0 | This review mentions PK/PD models but provides no readable quantitative brentuximab vedotin disposition parameters. |
 | popPK | Shah_2012 | relevant | 9 | 0 | The study models brentuximab vedotin disposition, but no numeric parameter values are present in the provided evidence. |
+| popPK | Stader_2024_PAGE | relevant | 9 | 2 | The paper presents a PBPK model for brentuximab vedotin and reports predicted exposure ratios for the released payload MMAE in various impairment states, but does not list absolute numeric PK parameter values (e.g., CL, V). |
+| popPK | Suri_2017_PAGE | relevant | 10 | 0 | The paper describes a population PK model for brentuximab vedotin but the extracted text contains only qualitative descriptions of the model structure and covariates, with no specific numeric parameter values (e.g., median CL, V) provided in the evidence. |
 | popPK | Wang_2021 | irrelevant | 0 | 0 | This systematic review reports survival outcomes, not quantitative pharmacokinetic disposition parameters. |
 | popPK | Zhang_2024 | relevant | 10 | 1 | Human population-PK modeling is reported, but numeric disposition parameter values are not present in the evidence. |
 | popPK | Zhang_2024_2 | relevant | 9 | 3 | Human pediatric PK data and a population-PK model are reported, but numeric disposition parameters are unclear or referenced in supplementary material not provided. |
@@ -97,5 +97,5 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbrentuximab_vedotin%5D&body=Drug%3A%20brentuximab_vedotin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_brentuximab_vedotin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbrentuximab_vedotin%5D&amp;body=Drug%3A%20brentuximab_vedotin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_brentuximab_vedotin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 10:34 UTC</sub>

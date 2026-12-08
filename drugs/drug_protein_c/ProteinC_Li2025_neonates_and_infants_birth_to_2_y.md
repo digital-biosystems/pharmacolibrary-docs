@@ -42,7 +42,7 @@ Li Z, Sorribes IC, Schneider J, Taylor A. Evaluation of pharmacokinetics of intr
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.3). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,7 +56,7 @@ Li Z, Sorribes IC, Schneider J, Taylor A. Evaluation of pharmacokinetics of intr
 
 A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — protein c: CL 0.555 L/kg/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has protein C, the second reading protein C concentrate; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has protein C, the second reading protein C concentrate; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -117,15 +117,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.333 (3/9 fields) | 6 |
+| `gpt-oss-120b` | not confirmed | 0.3 (3/10 fields) | 7 |
 
-<details><summary>6 field discrepancies</summary>
+<details><summary>7 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[cl]` | 0.555 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[cl]` |  | 7.14 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[effect_of_age_on_endo]` |  | 0.589 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[endo]` |  | 203 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[theta_v_age]` |  | -0.112 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[vd]` |  | 60.7 | only_one_extracted |
 | `gpt-oss-120b` | `screen.primary_analyte` | protein C | protein C concentrate | mismatch |

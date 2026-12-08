@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Record rejected because the terminal half-life of 4.06 hours for chloroacetaldehyde is a structural parameter with mismatched unit dimensions.
 
 <div class="pk-model-meta" hidden drug="Chloroacetaldehyde" model-id="Chloroacetaldehyde_Kurowski1993_reference" status="rejected" stale="false" population="patients with bronchogenic carcinoma" measured-compound="chloroacetaldehyde" parameterization="mechanistic" topology="retention"></div>
 
@@ -50,7 +50,13 @@ Kurowski V, Wagner T. Comparative pharmacokinetics of ifosfamide, 4-hydroxyifosf
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**Record rejected because the terminal half-life of 4.06 hours for chloroacetaldehyde is a structural parameter with mismatched unit dimensions.**
+
+The record contains terminal half-life, AUC, and Cmax values for chloroacetaldehyde derived from the abstract. The dimension check failed because the units nmol h ml-1 and nmol ml-1 do not match the required mass-based dimensions for these parameters. Extracted — chloroacetaldehyde: t1/2z 4.06 h, AUC 1.2e+03 nmol h ml-1, Cmax 181 nmol ml-1.
+
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

@@ -21,8 +21,8 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Vendel_2025_PAGE_CUCL](drugs/drug_trientine/pd_Vendel_2025_PAGE_CUCL.md) | urinary exchangeable copper clearance ← trientine · direct linear effect | — | Esmee Vendel et al., Integrated PK-PD model relating serum c…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Cho_2009_copper_excretion](drugs/drug_trientine/pd_Cho_2009_copper_excretion.md) | copper excretion ← trientine · direct linear effect | — | Cho HY et al., Pharmacokinetic and pharmacodynamic mod…, Journal of clinical pharmac… (2009) | [10.1177/0091270009337939](https://doi.org/10.1177/0091270009337939) |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Vendel_2025_PAGE_CUCL](drugs/drug_trientine/pd_Vendel_2025_PAGE_CUCL.md) | urinary exchangeable copper clearance ← trientine · direct linear effect | — | Esmee Vendel et al., Integrated PK-PD model relating serum c…, PAGE (2025) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -36,7 +36,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:26 | 0:11 | 0/0/0 | 0/2/0 | 0/0/0 | 10,008/1,884 | einfracz / qwen3.8-27b | 5 | 3/13 | 4/1 | 0 |
+| 2026-12-07 03:26 | 0:11 | 0/0/0 | 1/1/0 | 0/0/0 | 10,008/1,884 | einfracz / qwen3.8-27b | 5 | 3/13 | 4/1 | 0 |
 
 ## Coverage
 

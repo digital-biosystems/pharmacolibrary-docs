@@ -18,6 +18,14 @@ Tovorafenib is a BRAF inhibitor used to treat glioma. It is given orally. It is 
 
 _not available_
 
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--red">Rejected</span> | [Hui_2022_PAGE_AST](drugs/drug_tovorafenib/pd_Hui_2022_PAGE_AST.md) | aspartate transaminase [AST] ← tovorafenib · stimulation effect | — | Katrina Hui et al., Utilizing model informed drug developme…, PAGE (2022) | — |
+| <span class="pk-badge pk-badge--red">Rejected</span> | [Hui_2022_PAGE_CPK](drugs/drug_tovorafenib/pd_Hui_2022_PAGE_CPK.md) | creatine phosphokinase [CPK] ← tovorafenib · delayed effect through an effect compartment | — | Katrina Hui et al., Utilizing model informed drug developme…, PAGE (2022) | — |
+| <span class="pk-badge pk-badge--red">Rejected</span> | [Hui_2022_PAGE_HGB](drugs/drug_tovorafenib/pd_Hui_2022_PAGE_HGB.md) | haemoglobin ← tovorafenib · inhibition effect | — | Katrina Hui et al., Utilizing model informed drug developme…, PAGE (2022) | — |
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -30,7 +38,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:26 | 0:00 | 0/0/0 | 0/0/0 | 0/0/0 | 1,711/89 | einfracz / qwen3.8-27b | 3 | 3/0 | 3/0 | 0 |
+| 2026-12-07 11:18 | 0:16 | 0/0/0 | 0/3/0 | 0/0/0 | 11,189/3,006 | einfracz / qwen3.8-27b | 3 | 3/0 | 3/0 | 0 |
 
 ## Coverage
 
@@ -45,9 +53,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Tran_2025_PAGE.pdf` | Loan Tran et al., Population pharmacokinetic (PPK) modeli…, PAGE (2025) | popPK | 10 |  |  | The paper describes a population PK model for tovorafenib in humans and reports specific covariate effects (e.g., 21.5% higher CL/F in males) but does not provide the central numeric estimates for CL, V, or ka in the text. |
+| `Hui_2022_PAGE.pdf` | Katrina Hui et al., Utilizing model informed drug developme…, PAGE (2022) | popPK | 8 |  |  | Although the paper describes a population PK model for tovorafenib, no quantitative numeric parameter values (e.g., CL, V, Q, ka) are present in the provided text, which focuses on PK-safety modeling conclusions. |
 
-<sub>queue written 2026-12-07 03:26 UTC</sub>
+<sub>queue written 2026-12-07 11:18 UTC</sub>
 
 ## Screened and excluded
 
@@ -55,6 +63,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 |---|---|---|---|---|---|
 | popPK | Goud_2025 | irrelevant | 0 | 0 | The paper describes the development and validation of an analytical method (RP-UPLC) for tovorafenib quantification and contains no pharmacokinetic data. |
 | PGx | Goud_2025 | not_relevant | 0 | 0 | The paper describes the development and validation of an analytical UPLC method for Tovorafenib, not a pharmacogenomic study. |
+| popPK | Hui_2022_PAGE | irrelevant | 8 | 0 | Although the paper describes a population PK model for tovorafenib, no quantitative numeric parameter values (e.g., CL, V, Q, ka) are present in the provided text, which focuses on PK-safety modeling conclusions. |
+| PGx | Maringwa_2022_PAGE | not_relevant | 0 | 0 | The paper discusses the association between *BRAF* mutation status (a disease driver) and treatment response/efficacy (PD), but does not report a pharmacogenomic effect on the PK/PD parameters of tovorafenib itself (i.e., it does not show how a gene variant alters tovorafenib's PK/PD profile). |
 | popPK | Tran_2025_PAGE | relevant | 10 | 4 | The paper describes a population PK model for tovorafenib in humans and reports specific covariate effects (e.g., 21.5% higher CL/F in males) but does not provide the central numeric estimates for CL, V, or ka in the text. |
 | popPK | Zhang_2025 | irrelevant | 2 | 2 | This human formulation study reports exposure metrics, but no quantitative disposition or population-PK parameters; the cited half-life is background information. |
 | popPK | unknown_2024 | irrelevant | 0 | 0 | The provided text consists solely of general drug interaction tables for CYP and transporter enzymes and contains no specific pharmacokinetic data or values for tovorafenib. |

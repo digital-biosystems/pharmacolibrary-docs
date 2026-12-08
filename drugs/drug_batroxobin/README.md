@@ -15,7 +15,15 @@ Batroxobin is a snake venom enzyme and systemic hemostatic used in medical studi
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'kon' 3.81 /h ≠ Q…</sub> | [Cha_2023_PAGE_reference](drugs/drug_batroxobin/Batroxobin_Cha2023_reference.md) | — | 1-compartment (no model) | 4 | Jun Seok Cha et al., A Pharmacokinetic/Pharmacodynamic Model…, PAGE (2023) | — |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Cha_2023_PAGE_FIB](drugs/drug_batroxobin/pd_Cha_2023_PAGE_FIB.md) | fibrinogen ← batroxobin · target-mediated drug disposition | — | Jun Seok Cha et al., A Pharmacokinetic/Pharmacodynamic Model…, PAGE (2023) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -29,13 +37,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 12:21 | 0:48 | 0/0/0 | 0/0/0 | 0/0/0 | 21,943/1,241 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
+| 2026-12-07 08:01 | 0:36 | 1/0/0 | 1/0/0 | 0/0/0 | 23,558/6,173 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 10 matched, 7 returned
-- **screened:** 4  ·  **relevant:** 1
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 5  ·  **relevant:** 2
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -44,9 +52,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Zheng_2013.pdf` | Zheng ZH et al., [Pharmacodynamics and pharmacokinetics…, Yao xue xue bao = Acta phar… (2013) | popPK | 9 |  | [24187841](https://pubmed.ncbi.nlm.nih.gov/24187841) | The study reports quantitative pharmacokinetic parameters (t1/2, Cmax, AUC) for batroxobin in Beagle dogs, with values explicitly listed in the text. |
+| `Cha_2023_PAGE.pdf` | Jun Seok Cha et al., A Pharmacokinetic/Pharmacodynamic Model…, PAGE (2023) | popPK | 10 |  |  | The paper reports a population PK/PD model for batroxobin with explicit quantitative values for clearance, volume of distribution, and half-life in the results section. |
 
-<sub>queue written 2026-10-13 12:21 UTC</sub>
+<sub>queue written 2026-12-07 08:00 UTC</sub>
 
 ## Screened and excluded
 
@@ -69,5 +77,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbatroxobin%5D&body=Drug%3A%20batroxobin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_batroxobin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbatroxobin%5D&amp;body=Drug%3A%20batroxobin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_batroxobin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 08:00 UTC</sub>

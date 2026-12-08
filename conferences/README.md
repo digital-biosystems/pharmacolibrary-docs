@@ -7,7 +7,21 @@ PK, PD and PGx models read from conference abstracts — books of abstracts and 
 | meeting | source | abstracts | with a model | filed | drugs (new) | popPK | PD | PGx |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | [WCoP 2022](/conferences/WCoP_2022) | book | 57 | 44 | 36 | 31 (2) | 11 | 7 | 0 |
-| [PAGE 2026 — Dubrovnik - Croatia](/conferences/PAGE_2026) | web | 467 | 408 | 315 | 321 (47) | 80 | 91 | 7 |
-| [PAGE 2025 — Thessaloniki - Greece](/conferences/PAGE_2025) | web | 485 | 433 | 310 | 334 (42) | 81 | 102 | 5 |
-| [PAGE 2024 — Rome - Italy](/conferences/PAGE_2024) | web | 487 | 432 | 317 | 373 (49) | 89 | 103 | 13 |
-| [PAGE 2023 — A Coruña - Spain](/conferences/PAGE_2023) | web | 126 | 0 | 0 | 0 (0) | 0 | 0 | 0 |
+| [PAGE 2026 — Dubrovnik - Croatia](/conferences/PAGE_2026) | web | 467 | 408 | 315 | 322 (47) | 80 | 92 | 6 |
+| [PAGE 2025 — Thessaloniki - Greece](/conferences/PAGE_2025) | web | 485 | 433 | 310 | 334 (42) | 81 | 102 | 4 |
+| [PAGE 2024 — Rome - Italy](/conferences/PAGE_2024) | web | 487 | 432 | 317 | 375 (49) | 89 | 103 | 13 |
+| [PAGE 2023 — A Coruña - Spain](/conferences/PAGE_2023) | web | 422 | 388 | 285 | 304 (26) | 97 | 98 | 10 |
+| [PAGE 2022 — Ljubljana - Slovenia](/conferences/PAGE_2022) | web | 284 | 255 | 198 | 228 (12) | 66 | 58 | 6 |
+| [PAGE 2021 — Online - In the cloud](/conferences/PAGE_2021) | web | 290 | 257 | 199 | 227 (19) | 51 | 62 | 10 |
+| [PAGE 2019 — Stockholm - Sweden](/conferences/PAGE_2019) | web | 384 | 355 | 255 | 262 (25) | 80 | 79 | 18 |
+| [PAGE 2018 — Montreux - Switzerland](/conferences/PAGE_2018) | web | 340 | 298 | 221 | 236 (21) | 65 | 72 | 12 |
+| [PAGE 2017](/conferences/PAGE_2017) | web | 304 | 272 | 189 | 176 (15) | 38 | 56 | 12 |
+| [PAGE 2016](/conferences/PAGE_2016) | web | 339 | 292 | 195 | 193 (22) | 59 | 70 | 9 |
+| [PAGE 2015](/conferences/PAGE_2015) | web | 332 | 293 | 199 | 202 (13) | 45 | 78 | 5 |
+| [PAGE 2014](/conferences/PAGE_2014) | web | 262 | 228 | 160 | 159 (9) | 43 | 56 | 10 |
+| [PAGE 2013](/conferences/PAGE_2013) | web | 285 | 245 | 165 | 159 (11) | 38 | 47 | 6 |
+| [PAGE 2011](/conferences/PAGE_2011) | web | 288 | 258 | 160 | 164 (11) | 41 | 45 | 7 |
+| [PAGE 2010](/conferences/PAGE_2010) | web | 242 | 206 | 130 | 134 (6) | 31 | 33 | 7 |
+| [ACoP 2016](/conferences/ACoP_2016) | book | 244 | 212 | 139 | 155 (13) | 32 | 58 | 1 |
+| [ACoP 2015](/conferences/ACoP_2015) | book | 208 | 186 | 111 | 121 (12) | 26 | 46 | 4 |
+| [ACoP 2013](/conferences/ACoP_2013) | book | 157 | 143 | 103 | 124 (6) | 37 | 48 | 1 |

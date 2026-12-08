@@ -23,7 +23,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 23:46 | 0:00 | 0/0/0 | 0/0/0 | 0/0/0 | 1,513/80 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 15:57 | 0:00 | 0/0/0 | 0/0/0 | 0/0/0 | 1,697/90 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -32,11 +32,22 @@ _not available_
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Jolling_2018_PAGE.pdf` | Koen Jolling et al., Population pharmacokinetic modelling of…, PAGE (2018) | popPK | 10 |  |  | This is a population PK study of CHF6001 in humans reporting a two-compartment model with specific absorption fractions and rate differences, but the explicit numeric values for clearance, volume, and half-life are not listed in the text (only relative changes and fractions are provided). |
+
+<sub>queue written 2026-12-07 15:57 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Grandoni_2026_PAGE | relevant | 4 | 0 | The paper describes a PBPK model for chf6001 but the actual numeric parameter values (clearance, volume, etc.) are not provided in the evidence, only a qualitative success criterion (within 2-fold error). |
+| popPK | Jolling_2018_PAGE | relevant | 10 | 4 | This is a population PK study of CHF6001 in humans reporting a two-compartment model with specific absorption fractions and rate differences, but the explicit numeric values for clearance, volume, and half-life are not listed in the text (only relative changes and fractions are provided). |
 
 
 </details>

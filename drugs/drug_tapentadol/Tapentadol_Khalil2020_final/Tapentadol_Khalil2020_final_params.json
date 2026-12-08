@@ -11,6 +11,7 @@
  "paper_doses_kind": "discrete",
  "paper_doses_mg": [
   21.0,
+  28.0,
   35.0,
   42.0,
   52.5,
@@ -18,22 +19,22 @@
   87.5
  ],
  "parameters": {
-  "Cl": 1.2749999999999998e-05,
-  "F": 0.195,
+  "Cl": 1.7972222222222225e-05,
+  "F": 0.265,
   "MM": 0.22133850000000002,
-  "Tlag": 925.2,
-  "VdPerKg": 0.0026857142857142856,
+  "Tlag": 957.6,
+  "VdPerKg": 0.0038571428571428576,
   "adminCount": 1.0,
   "adminDuration": 600.0,
   "adminMass": 2.1e-05,
-  "ka": 0.0004555555555555555,
+  "ka": 0.0006000000000000001,
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 6233.266533066132
+  "central.C": 5367.53507014028
  },
  "reference_peaks": {
-  "central.C": 1.560301131885531e-05
+  "central.C": 1.565436131989809e-05
  },
  "stop_time": 86400.0,
  "template": "PK_1C_enteral",

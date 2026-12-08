@@ -21,7 +21,7 @@ Duloxetine is a serotonin–norepinephrine reuptake inhibitor used to treat majo
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| duloxetine | parent | 297.415 | C18H19NOS | DrugBank | [60835](https://pubchem.ncbi.nlm.nih.gov/compound/60835) | Lobo_2014, Ngo_2020, Sharma_2000, Shibata_2023, Skinner_2004, Tianmei_2007 |
+| duloxetine | parent | 297.415 | C18H19NOS | DrugBank | [60835](https://pubchem.ncbi.nlm.nih.gov/compound/60835) | Grandoni_2023_PAGE_2, Lobo_2014, Ngo_2020, Sharma_2000, Shibata_2023, Skinner_2004, Tianmei_2007 |
 | 4-hydroxy duloxetine | metabolite | 313.415 | C18H19NO2S | PubChem | [29981497](https://pubchem.ncbi.nlm.nih.gov/compound/29981497) | Ngo_2020 |
 
 ## Start here
@@ -45,6 +45,7 @@ Duloxetine is a serotonin–norepinephrine reuptake inhibitor used to treat majo
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Shibata_2023_reference](drugs/drug_duloxetine/Duloxetine_Shibata2023_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Shibata RY et al., Population pharmacokinetics of duloxeti…, Drug metabolism and pharmac… (2023) | [10.1016/j.dmpk.2023.100496](https://doi.org/10.1016/j.dmpk.2023.100496) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Skinner_2004_reference](drugs/drug_duloxetine/Duloxetine_Skinner2004_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Skinner MH et al., Effect of age on the pharmacokinetics o…, British journal of clinical… (2004) | [10.1046/j.1365-2125.2003.01963.x](https://doi.org/10.1046/j.1365-2125.2003.01963.x) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Tianmei_2007_reference](drugs/drug_duloxetine/Duloxetine_Tianmei2007_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Tianmei S et al., Pharmacokinetics and tolerability of du…, Clinical pharmacokinetics (2007) | [10.2165/00003088-200746090-00004](https://doi.org/10.2165/00003088-200746090-00004) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'children in the…</sub> | [Grandoni_2023_PAGE_2_reference](drugs/drug_duloxetine/Duloxetine_Grandoni2023_reference.md) | — | 1-compartment (no model) | 1 | Silvia Grandoni et al., Efficacy extrapolation and dose rationa…, PAGE (2023) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Lobo_2009_reference](drugs/drug_duloxetine/Duloxetine_Lobo2009_reference.md) | — | 1-compartment (no model) | 0 | Lobo ED et al., Population pharmacokinetics of orally a…, Clinical pharmacokinetics (2009) | [10.2165/00003088-200948030-00005](https://doi.org/10.2165/00003088-200948030-00005) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 0.99).">rat</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Ngo_2020_estimates](drugs/drug_duloxetine/Duloxetine_Ngo2020_estimates.md) | — | parent + metabolite (no model) | 8 | Ngo TL et al., Application of an Inter-Species Extrapo…, International journal of mo… (2020) | [10.3390/ijms21051862](https://doi.org/10.3390/ijms21051862) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 0.99).">rat</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ predicted_value](drugs/drug_duloxetine/Duloxetine_Ngo2020_predicted_value.md) | — | parent + metabolite (no model) | 6 |  |  |
@@ -55,6 +56,7 @@ Duloxetine is a serotonin–norepinephrine reuptake inhibitor used to treat majo
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [De_2019_AR_month_1](drugs/drug_duloxetine/pd_De_2019_AR_month_1.md) | Antidepressant response (AR) at month 1 ← serum concentration of duloxetine (SCD) · stimulation effect | — | DomenicoDe Donatis Department of Biomedical and Neuromotor Science University of Bologna Bologna Italy et al., Duloxetine plasma level and antidepress… (2019) | [10.1016/j.pnpbp.2019.01.001](https://doi.org/10.1016/j.pnpbp.2019.01.001) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [De_2019_AR_month_3](drugs/drug_duloxetine/pd_De_2019_AR_month_3.md) | Antidepressant response (AR) at month 3 ← serum concentration of duloxetine (SCD) · stimulation effect | — | DomenicoDe Donatis Department of Biomedical and Neuromotor Science University of Bologna Bologna Italy et al., Duloxetine plasma level and antidepress… (2019) | [10.1016/j.pnpbp.2019.01.001](https://doi.org/10.1016/j.pnpbp.2019.01.001) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lobo_2013_ACoP_pain_score](drugs/drug_duloxetine/pd_Lobo_2013_ACoP_pain_score.md) | pain score ← duloxetine · direct Emax (saturable) effect | — | Evelyn D. Lobo et al., Comparative Dose Response Modeling of E… (2013) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Yuen_2013_pain_score](drugs/drug_duloxetine/pd_Yuen_2013_pain_score.md) | 24-h pain scores ← duloxetine · inhibition effect | — | Yuen E et al., Population pharmacokinetic/pharmacodyna…, European journal of pain (L… (2013) | [10.1002/j.1532-2149.2012.00209.x](https://doi.org/10.1002/j.1532-2149.2012.00209.x) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Yuen_2013_pain_relief](drugs/drug_duloxetine/pd_Yuen_2013_pain_relief.md) | proportion of patients achieving pain relief ← duloxetine · categorical (graded) response model | — | Yuen E et al., Population pharmacokinetic/pharmacodyna…, European journal of pain (L… (2013) | [10.1002/j.1532-2149.2012.00209.x](https://doi.org/10.1002/j.1532-2149.2012.00209.x) |
 
@@ -70,14 +72,24 @@ Duloxetine is a serotonin–norepinephrine reuptake inhibitor used to treat majo
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 21:42 | 0:09 | 5/3/0 | 4/0/0 | 0/0/0 | 3,588/153 | einfracz / qwen3.8-27b | 14 | 11/3 | 5/1 | 0 |
+| 2026-12-07 19:26 | 0:02 | 5/4/0 | 5/0/0 | 0/0/0 | 2,661/36 | einfracz / qwen3.8-27b | 14 | 11/3 | 5/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 47 matched, 35 returned
-- **screened:** 16  ·  **relevant:** 9
-- **records:** 8  ·  extracted 0  ·  needs review 5  ·  rejected 3  ·  stale 0
+- **screened:** 17  ·  **relevant:** 10
+- **records:** 9  ·  extracted 0  ·  needs review 5  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** True
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Grandoni_2023_PAGE_2.pdf` | Silvia Grandoni et al., Efficacy extrapolation and dose rationa…, PAGE (2023) | popPK | 10 |  |  | The paper describes a population PK model for duloxetine and provides specific quantitative values for the target exposure (AUCss) and dose rationale derived from that model. |
+
+<sub>queue written 2026-12-07 08:31 UTC</sub>
 
 ## Screened and excluded
 
@@ -134,4 +146,4 @@ Duloxetine is a serotonin–norepinephrine reuptake inhibitor used to treat majo
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bduloxetine%5D&amp;body=Drug%3A%20duloxetine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_duloxetine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-23 21:38 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 08:31 UTC</sub>

@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> S-ketamine concentrations drive an increase in cardiac output via a proportional stimulation model with an effect compartment, characterized by an effect-site equilibration half-life (t½ke0) of 2.28 min. The S-ketamine concentration causing a 25% increase in cardiac output (C25) is 1.68 nmol ml−1, with a Hill coefficient (γ) of 1 and a baseline cardiac output of 6.8 L min−1.
+> The paper models cardiac output (L min−1) using an effect-compartment model where S-ketamine concentration drives a linear increase, defined as a 25% change from baseline (effect-form coefficient 0.25) rather than a standard Emax mechanism. Key parameters include a baseline cardiac output of 6.8 L min−1, a C25 (concentration causing 25% increase) for S-ketamine of 1.68 nmol ml−1, a Hill coefficient (γ) of 1, and an effect-site equilibration half-life (t1/2ke0) of 2.28 min.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Kamp_2021`
 - **model family:** `effect_compartment`
@@ -58,6 +58,7 @@ Kamp J et al., Stereoselective ketamine effect on card…, British journal of an
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -69,5 +70,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bketamine%5D%20pd_Kamp_2021_CO&body=Drug%3A%20ketamine%0ARecord%3A%20pd_Kamp_2021_CO%0APaper%3A%20Kamp_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ketamine/pd_Kamp_2021_CO%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bketamine%5D%20pd_Kamp_2021_CO&amp;body=Drug%3A%20ketamine%0ARecord%3A%20pd_Kamp_2021_CO%0APaper%3A%20Kamp_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ketamine%2Fpd_Kamp_2021_CO%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Ketamine](drugs/toxin_ketamine/)</sub>

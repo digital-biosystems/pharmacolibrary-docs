@@ -29,6 +29,8 @@ Chotsiri P, Tarning J, Hoglund RM, Watson JA, White NJ. Pharmacometric and Elect
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_azithromycin kabs_azithromycin cl_f_azithromycin v1_f_azithromycin q_f_azithromycin v3_f_azithromycin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | F (%) | Fab | 100 | % |  |
@@ -37,6 +39,8 @@ Chotsiri P, Tarning J, Hoglund RM, Watson JA, White NJ. Pharmacometric and Elect
 | VC/F (L) | V1/F | 451 | L | 8.57 |
 | Q1/F (L∙hr−1) | Q/F | 80.6 | L∙hr−1 | 5.01 |
 | VP2/F (L) | V3/F | 824 | L | 5.46 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_chloroquine/Chloroquine_Chotsiri2022_azithromycin_pharmacokinetics_typic/Chloroquine_Chotsiri2022_azithromycin_pharmacokinetics_typic_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -174,5 +178,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bchloroquine%5D%20Chloroquine_Chotsiri2022_azithromycin_pharmacokinetics_typic&body=Drug%3A%20chloroquine%0ARecord%3A%20Chloroquine_Chotsiri2022_azithromycin_pharmacokinetics_typic%0APaper%3A%20Chotsiri_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_chloroquine/Chloroquine_Chotsiri2022_azithromycin_pharmacokinetics_typic%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bchloroquine%5D%20Chloroquine_Chotsiri2022_azithromycin_pharmacokinetics_typic&amp;body=Drug%3A%20chloroquine%0ARecord%3A%20Chloroquine_Chotsiri2022_azithromycin_pharmacokinetics_typic%0APaper%3A%20Chotsiri_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_chloroquine%2FChloroquine_Chotsiri2022_azithromycin_pharmacokinetics_typic%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 05:11 UTC</sub>

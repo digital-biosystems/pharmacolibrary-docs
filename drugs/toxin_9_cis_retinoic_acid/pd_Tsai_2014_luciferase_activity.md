@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper does not state the pharmacodynamic mechanism for 9-cis-retinoic acid acting on PPRE-driven luciferase activity. No potency or rate parameters (such as EC50, Emax, or kinetic constants) are provided in the available records.
+> The paper is not available, so the mechanism, effect form, and specific potency or rate values (e.g., EC50, Emax, ke0) for 9-cis-retinoic acid's stimulation of PPRE-driven luciferase activity are not described in the provided excerpts. The record indicates the drug concentrations were taken from a cited PK study, but no model parameters are defined in the source material.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Tsai_2014`
 - **model family:** `unknown`
@@ -50,6 +50,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -61,5 +62,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5B9_cis_retinoic_acid%5D%20pd_Tsai_2014_luciferase_activity&body=Drug%3A%209_cis_retinoic_acid%0ARecord%3A%20pd_Tsai_2014_luciferase_activity%0APaper%3A%20Tsai_2014%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_9_cis_retinoic_acid/pd_Tsai_2014_luciferase_activity%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5B9_cis_retinoic_acid%5D%20pd_Tsai_2014_luciferase_activity&amp;body=Drug%3A%209_cis_retinoic_acid%0ARecord%3A%20pd_Tsai_2014_luciferase_activity%0APaper%3A%20Tsai_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_9_cis_retinoic_acid%2Fpd_Tsai_2014_luciferase_activity%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [9-cis-Retinoic acid](drugs/toxin_9_cis_retinoic_acid/)</sub>

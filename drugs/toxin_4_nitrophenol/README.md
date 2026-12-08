@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;4-Nitrophenol&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_4Nitrophenol_AbuQare2000_reference&quot;,&quot;label&quot;:&quot;Abu-Qare_2000_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_nitrophenol/D_4Nitrophenol_AbuQare2000_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Nitrophenol_TenBrook2003_reference&quot;,&quot;label&quot;:&quot;TenBrook_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_nitrophenol/D_4Nitrophenol_TenBrook2003_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Nitrophenol_TenBrook2006_reference&quot;,&quot;label&quot;:&quot;TenBrook_2006_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_nitrophenol/D_4Nitrophenol_TenBrook2006_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_4Nitrophenol_TenBrook2003_reference&quot;,&quot;label&quot;:&quot;TenBrook_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_nitrophenol/D_4Nitrophenol_TenBrook2003_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Nitrophenol_TenBrook2006_reference&quot;,&quot;label&quot;:&quot;TenBrook_2006_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_nitrophenol/D_4Nitrophenol_TenBrook2006_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Nitrophenol_AbuQare2000_reference&quot;,&quot;label&quot;:&quot;Abu-Qare_2000_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_nitrophenol/D_4Nitrophenol_AbuQare2000_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # 4-Nitrophenol
 
@@ -37,7 +37,7 @@ LD50: 75 mg/kg (Intraperitoneal, Mouse)
 
 ## Start here
 
-> **Abu-Qare_2000_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> pregnant Sprague-Dawley rats, n = 3. [Run it in the simulator](drugs/toxin_4_nitrophenol/D_4Nitrophenol_AbuQare2000_reference.md?tab=Simulation) · [record](drugs/toxin_4_nitrophenol/D_4Nitrophenol_AbuQare2000_reference.md)
+> **TenBrook_2003_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> red abalone. [Run it in the simulator](drugs/toxin_4_nitrophenol/D_4Nitrophenol_TenBrook2003_reference.md?tab=Simulation) · [record](drugs/toxin_4_nitrophenol/D_4Nitrophenol_TenBrook2003_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -45,10 +45,21 @@ LD50: 75 mg/kg (Intraperitoneal, Mouse)
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Abu-Qare_2000_reference](drugs/toxin_4_nitrophenol/D_4Nitrophenol_AbuQare2000_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Abu-Qare AW et al., Placental transfer and pharmacokinetics…, Archives of toxicology (2000) | [10.1007/s002040000133](https://doi.org/10.1007/s002040000133) |
-| <span class="pk-rf" hidden data-species="other animal" data-age="unknown" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span> | [TenBrook_2003_reference](drugs/toxin_4_nitrophenol/D_4Nitrophenol_TenBrook2003_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | TenBrook PL et al., Toxicokinetics and biotransformation of…, Aquatic toxicology (Amsterd… (2003) | [10.1016/s0166-445x(02)00103-0](https://doi.org/10.1016/s0166-445x(02)00103-0) |
-| <span class="pk-rf" hidden data-species="other animal" data-age="unknown" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span> | [TenBrook_2006_reference](drugs/toxin_4_nitrophenol/D_4Nitrophenol_TenBrook2006_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | TenBrook PL et al., Toxicokinetics and biotransformation of…, Ecotoxicology and environme… (2006) | [10.1016/j.ecoenv.2005.04.006](https://doi.org/10.1016/j.ecoenv.2005.04.006) |
+| <span class="pk-rf" hidden data-species="other animal" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span> | [TenBrook_2003_reference](drugs/toxin_4_nitrophenol/D_4Nitrophenol_TenBrook2003_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | TenBrook PL et al., Toxicokinetics and biotransformation of…, Aquatic toxicology (Amsterd… (2003) | [10.1016/s0166-445x(02)00103-0](https://doi.org/10.1016/s0166-445x(02)00103-0) |
+| <span class="pk-rf" hidden data-species="other animal" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span> | [TenBrook_2006_reference](drugs/toxin_4_nitrophenol/D_4Nitrophenol_TenBrook2006_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | TenBrook PL et al., Toxicokinetics and biotransformation of…, Ecotoxicology and environme… (2006) | [10.1016/j.ecoenv.2005.04.006](https://doi.org/10.1016/j.ecoenv.2005.04.006) |
+| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: cross_check_disputed</sub> | [Abu-Qare_2000_reference](drugs/toxin_4_nitrophenol/D_4Nitrophenol_AbuQare2000_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Abu-Qare AW et al., Placental transfer and pharmacokinetics…, Archives of toxicology (2000) | [10.1007/s002040000133](https://doi.org/10.1007/s002040000133) |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: no kinetic quantity — no half-life, rate constant, volume or clearance (exposur…</sub> | [Ng_2000_reference](drugs/toxin_4_nitrophenol/D_4Nitrophenol_Ng2000_reference.md) | — | parent + metabolite (no model) | 2 | Ng CY et al., Right heart failure impairs hepatic eli…, The Journal of pharmacology… (2000) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=4_nitrophenol).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | `SULT1A1` unknown | DrugBank actor |
+| metabolism | small intestine | `SULT1A1` unknown | DrugBank actor |
+
+<sub>Actors without a tissue in the table: AMY2B (unknown).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -68,7 +79,7 @@ LD50: 75 mg/kg (Intraperitoneal, Mouse)
 
 - **PubMed hits:** 199 matched, 165 returned
 - **screened:** 6  ·  **relevant:** 6
-- **records:** 4  ·  extracted 3  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 4  ·  extracted 2  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

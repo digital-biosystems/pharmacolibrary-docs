@@ -59,7 +59,7 @@ Chrysene is one of over 100 different polycyclic aromatic hydrocarbons (PAHs). P
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-17 14:09 | 31:34 | 0/2/0 | 5/0/0 | 0/0/0 | 635,983/42,960 | einfracz / qwen3.8-flash-next | 15 | 3/9 | 15/0 | 0 |
+| 2026-11-17 14:09 | 31:34 | 0/2/0 | 5/0/0 | 0/0/0 | 635,983/42,960 | einfracz / qwen3.8-flash-next | 16 | 3/9 | 16/0 | 0 |
 
 ## Coverage
 
@@ -200,5 +200,5 @@ _12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bchrysene%5D&body=Drug%3A%20chrysene%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_chrysene/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bchrysene%5D&amp;body=Drug%3A%20chrysene%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_chrysene%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-17 13:58 UTC</sub>

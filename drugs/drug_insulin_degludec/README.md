@@ -15,17 +15,33 @@ Insulin degludec is an ultralong-acting insulin analogue used to treat diabetes.
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Fancourt_2016_ACoP_reference](drugs/drug_insulin_degludec/InsulinDegludec_Fancourt2016_reference.md) | — | 1-compartment (no model) | 0 | Craig Fancourt et al., A PKPD Model-Based Meta-Analysis of Sub… (2016) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Fancourt_2016_ACoP_GIR](drugs/drug_insulin_degludec/pd_Fancourt_2016_ACoP_GIR.md) | glucose infusion rate ← insulin_degludec · direct sigmoid Emax (Hill) effect | — | Craig Fancourt et al., A PKPD Model-Based Meta-Analysis of Sub… (2016) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Nosek_2014_GIR](drugs/drug_insulin_degludec/pd_Nosek_2014_GIR.md) | glucose infusion rate ← insulin degludec · delayed effect through an effect compartment | — | Nosek L et al., Glucose-lowering effect of insulin degl…, Clinical drug investigation (2014) | [10.1007/s40261-014-0218-x](https://doi.org/10.1007/s40261-014-0218-x) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Haahr_2016_GIR](drugs/drug_insulin_degludec/pd_Haahr_2016_GIR.md) | glucose infusion rate ← insulin degludec · delayed effect through an effect compartment | — | Haahr H et al., Insulin degludec/insulin aspart in Japa…, Journal of diabetes investi… (2016) | [10.1111/jdi.12461](https://doi.org/10.1111/jdi.12461) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Haahr_2016_GIR_2](drugs/drug_insulin_degludec/pd_Haahr_2016_GIR_2.md) | glucose infusion rate ← insulin aspart · delayed effect through an effect compartment | — | Haahr H et al., Insulin degludec/insulin aspart in Japa…, Journal of diabetes investi… (2016) | [10.1111/jdi.12461](https://doi.org/10.1111/jdi.12461) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Heise_2014_GIR](drugs/drug_insulin_degludec/pd_Heise_2014_GIR.md) | glucose infusion rate ← insulin degludec · delayed effect through an effect compartment | — | Heise T et al., Distinct Prandial and Basal Glucose-Low…, Diabetes therapy : research… (2014) | [10.1007/s13300-014-0070-2](https://doi.org/10.1007/s13300-014-0070-2) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Heise_2014_GIR_2](drugs/drug_insulin_degludec/pd_Heise_2014_GIR_2.md) | glucose infusion rate ← insulin aspart · delayed effect through an effect compartment | — | Heise T et al., Distinct Prandial and Basal Glucose-Low…, Diabetes therapy : research… (2014) | [10.1007/s13300-014-0070-2](https://doi.org/10.1007/s13300-014-0070-2) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=insulin_degludec).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| distribution | blood | `ALB` binder | DrugBank actor |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP1A2` inducer | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: IDE (substrate), IGF1R (activator), INS (modulator), INSR (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -39,25 +55,26 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 21:55 | 2:28 | 0/0/0 | 1/4/0 | 0/0/0 | 112,263/2,285 | ollama / qwen3.8:27b-mtp-q8_0 | 8 | 0/7 | 8/0 | 0 |
+| 2026-12-08 00:51 | 1:30 | 0/1/0 | 2/4/0 | 0/0/0 | 41,694/10,598 | einfracz / qwen3.8-27b | 8 | 0/7 | 8/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 113 matched, 47 returned
-- **screened:** 2  ·  **relevant:** 2
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 3  ·  **relevant:** 3
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Fancourt_2016_ACoP.pdf` | Craig Fancourt et al., A PKPD Model-Based Meta-Analysis of Sub… (2016) | popPK | 9 |  |  | The paper presents a PKPD model for insulin degludec with reported absorption half-life and PD parameters (EC50), but the specific CL and V values are not explicitly listed in the text provided (though bioavailability and rate parameters are derived). |
 | `Liu_2023.pdf` | Liu H et al., A phase-I randomized euglycemic clamp s…, Expert opinion on investiga… (2023) | pd | 5 | [10.1080/13543784.2023.2254690](https://doi.org/10.1080/13543784.2023.2254690) | [37665683](https://www.ncbi.nlm.nih.gov/pubmed/37665683) | metadata signals extractable PD data (PK/PD) |
 | `Zhu_2026.pdf` | Zhu D et al., Pharmacokinetics and pharmacodynamics s…, Journal of pharmaceutical s… (2026) | pd | 5 | [10.1016/j.xphs.2026.104424](https://doi.org/10.1016/j.xphs.2026.104424) | [42457027](https://www.ncbi.nlm.nih.gov/pubmed/42457027) | metadata signals extractable PD data (Sigmoid) |
 
-<sub>queue written 2026-10-04 21:54 UTC</sub>
+<sub>queue written 2026-12-08 00:50 UTC</sub>
 
 ## Screened and excluded
 
@@ -130,5 +147,5 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Binsulin_degludec%5D&body=Drug%3A%20insulin_degludec%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_insulin_degludec/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Binsulin_degludec%5D&amp;body=Drug%3A%20insulin_degludec%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_insulin_degludec%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-08 00:50 UTC</sub>

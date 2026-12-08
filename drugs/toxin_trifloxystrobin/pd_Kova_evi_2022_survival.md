@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Trifloxystrobin concentration in soil acts on binary survival, with an LC50 of 72.98 mga.i.kgsoil-1; the mechanism is not specified in the available paper excerpts.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Kovačević_2022`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

@@ -25,22 +25,22 @@
   ]
  },
  "parameters": {
-  "Cl": 2.4444444444444447e-06,
+  "Cl": 8.38888888888889e-06,
   "F": 1.0,
   "MM": 0.3744706,
   "Tlag": 0.0,
-  "VdPerKg": 0.00013714285714285713,
+  "VdPerKg": 0.0006557142857142856,
   "adminCount": 1.0,
   "adminDuration": 600.0,
   "adminMass": 1.2e-05,
-  "ka": 0.00020833333333333332,
+  "ka": 0.00019166666666666665,
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 4705.986379338161
+  "central.C": 5713.827655310622
  },
  "reference_peaks": {
-  "central.C": 0.0004142268416125842
+  "central.C": 9.842166275982545e-05
  },
  "stop_time": 86400.0,
  "template": "PK_1C_enteral",

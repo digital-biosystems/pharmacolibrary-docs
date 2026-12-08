@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;cis-1,3-Dichloropropene&quot;,&quot;href&quot;:&quot;drugs/toxin_cis_13_dichloropropene/&quot;},{&quot;label&quot;:&quot;Bartels_2004 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cis13Dichloropropene_Fisher1989_reference&quot;,&quot;label&quot;:&quot;Fisher_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Fisher1989_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cis13Dichloropropene_Bartels2004_reference&quot;,&quot;label&quot;:&quot;Bartels_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Bartels2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cis13Dichloropropene_Bartels2004_reference&quot;,&quot;label&quot;:&quot;Bartels_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Bartels2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Cis13Dichloropropene_Fisher1989_reference&quot;,&quot;label&quot;:&quot;Fisher_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Fisher1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The elimination half-life of 14C-1 is a midpoint of a printed range, and the abstract-only source means no fitted model exists.
 
 <div class="pk-model-meta" hidden drug="cis-1,3-Dichloropropene" model-id="Cis13Dichloropropene_Bartels2004_reference" status="needs_review" stale="false" population="male F344 rat and B6C3F1 mouse" measured-compound="14C-1" parameterization="mechanistic" topology="retention"></div>
 
@@ -53,9 +53,13 @@ Bartels MJ, Hansen SC, Thornton CM, Brzak KA, Mendrala AL, Dietz FK et al. Pharm
 
 ### Reviewer guidance
 
+**The elimination half-life of 14C-1 is a midpoint of a printed range, and the abstract-only source means no fitted model exists.**
+
+The elimination half-life for 14C-1 is listed as 5.5 h, but the source text presents it only as a range, so the record uses an arbitrary midpoint. Because the record was built from the abstract alone, summary statistics stand in for a fitted model, precluding true parameter estimation. A second reader disagreed on the primary analyte, preferring cis-1 over the isotope-labeled 14C-1, and did not accept the 5.5 h value. Extracted — 14C-1: t1/2z 5.5 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has 14C-1, the second reading cis-1; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 
@@ -149,6 +153,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Bartels2004_reference/Cis13Dichloropropene_Bartels2004_reference_sbml.zip" download>Cis13Dichloropropene_Bartels2004_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Bartels2004_reference/Cis13Dichloropropene_Bartels2004_reference_cellml.zip" download>Cis13Dichloropropene_Bartels2004_reference_cellml.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

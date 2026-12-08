@@ -21,7 +21,7 @@ Crizotinib is a protein kinase inhibitor used to treat non-small-cell lung carci
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| crizotinib | parent | 450.337 | C21H22Cl2FN5O | DrugBank | [11626560](https://pubchem.ncbi.nlm.nih.gov/compound/11626560) | Gibson_2021 |
+| crizotinib | parent | 450.337 | C21H22Cl2FN5O | DrugBank | [11626560](https://pubchem.ncbi.nlm.nih.gov/compound/11626560) | Gibson_2021, Wan_2025, Wanika_2024, Yamazaki_2008, Yang_2021 |
 
 ## Start here
 
@@ -34,6 +34,10 @@ Crizotinib is a protein kinase inhibitor used to treat non-small-cell lung carci
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Gibson_2021_reference](drugs/drug_crizotinib/Crizotinib_Gibson2021_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Gibson EG et al., Population pharmacokinetic analysis of…, Cancer chemotherapy and pha… (2021) | [10.1007/s00280-021-04357-4](https://doi.org/10.1007/s00280-021-04357-4) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states fnor, finj1, finj2, finj3, mmp, atp, a…</sub> | [Wan_2025_nlmixr2lib_qsp](drugs/drug_crizotinib/Crizotinib_Wan2025_nlmixr2lib_qsp.md) | — | nonlinear / manual (no model) | 0 | Wan (2025) | — |
+| <span class="pk-rf" hidden data-species="in vitro" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states medium, intracellular, viability</sub> | [Wanika_2024_nlmixr2lib](drugs/drug_crizotinib/Crizotinib_Wanika2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Wanika L et al., In vitro PK/PD modeling of tyrosine kin…, Clinical and translational… (2024) | [10.1111/cts.13714](https://doi.org/10.1111/cts.13714) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states effect, tumor_vol</sub> | [Yamazaki_2008_nlmixr2lib_mouse](drugs/drug_crizotinib/Crizotinib_Yamazaki2008_nlmixr2lib_mouse.md) | — | nonlinear / manual (no model) | 0 | Yamazaki (2008) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_crizotinib, peripheral1_crizot…</sub> | [Yang_2021_nlmixr2lib_unecritinib](drugs/drug_crizotinib/Crizotinib_Yang2021_nlmixr2lib_unecritinib.md) | — | nonlinear / manual (no model) | 0 | Yang F et al., Population Pharmacokinetic Modeling and…, Frontiers in pharmacology (2021) | [10.3389/fphar.2021.782518](https://doi.org/10.3389/fphar.2021.782518) |
 
 ## Pharmacodynamics (PD)
 
@@ -43,6 +47,28 @@ Crizotinib is a protein kinase inhibitor used to treat non-small-cell lung carci
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Yamazaki_2012_ALK_phosphorylation](drugs/drug_crizotinib/pd_Yamazaki_2012_ALK_phosphorylation.md) | inhibition of ALK phosphorylation in tumors ← crizotinib · direct Emax (saturable) effect | — | Yamazaki S et al., Pharmacokinetic/pharmacodynamic modelin…, The Journal of pharmacology… (2012) | [10.1124/jpet.111.188870](https://doi.org/10.1124/jpet.111.188870) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Yamazaki_2012_tumor_growth](drugs/drug_crizotinib/pd_Yamazaki_2012_tumor_growth.md) | tumor growth ← crizotinib · disease-progression model | — | Yamazaki S et al., Pharmacokinetic/pharmacodynamic modelin…, The Journal of pharmacology… (2012) | [10.1124/jpet.111.188870](https://doi.org/10.1124/jpet.111.188870) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Groenland_2021_PFS](drugs/drug_crizotinib/pd_Groenland_2021_PFS.md) | progression-free survival ← crizotinib · time-to-event model | — | Groenland SL et al., Exposure-Response Analyses of Anaplasti…, Clinical pharmacology and t… (2021) | [10.1002/cpt.1989](https://doi.org/10.1002/cpt.1989) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=crizotinib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | lung | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | blood | `ALB` binder, `ORM1` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate | DrugBank actor |
+| metabolism | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | kidney | `CYP3A5` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP2B6` inhibitor, `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ALK (inhibitor), MET (inhibitor), MST1R (inhibitor), ROS1 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,13 +82,13 @@ Crizotinib is a protein kinase inhibitor used to treat non-small-cell lung carci
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 18:35 | 0:06 | 1/0/0 | 4/0/0 | 0/0/0 | 4,747/192 | einfracz / qwen3.8-27b | 10 | 0/10 | 10/0 | 0 |
+| 2026-12-08 02:44 | 0:01 | 5/0/0 | 4/0/0 | 0/0/0 | 2,020/139 | einfracz / qwen3.8-27b | 10 | 0/10 | 10/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 30 matched, 20 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 5  ·  extracted 0  ·  needs review 5  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -76,11 +102,14 @@ Crizotinib is a protein kinase inhibitor used to treat non-small-cell lung carci
 | popPK | Gupta_2021_2 | irrelevant | 0 | 0 | The study reports quantitative pharmacokinetics for brigatinib, not crizotinib. |
 | popPK | Gupta_2022 | irrelevant | 0 | 0 | Crizotinib is only a comparator; the reported PK model and numeric parameters are for brigatinib. |
 | popPK | Gupta_2023 | irrelevant | 0 | 0 | This review reports brigatinib pharmacokinetics; crizotinib is only discussed as a comparator, with no crizotinib disposition parameters. |
+| popPK | Jamei_2024_PAGE | irrelevant | 2 | 1 | The paper is a PBPK simulation study on Virtual Bioequivalence (VBE) methodology; it reports simulated exposure metrics (Cmax, AUC, Tmax) for a representative subject but does not derive or report population PK parameters (CL, V, ka, Q) for crizotinib. |
 | popPK | Jerry_2024 | relevant | 10 | 2 | This is a population pharmacokinetic study of crizotinib in humans, but the specific numeric parameter values (CL, V, etc.) are not provided in the abstract text, typically residing in the full tables or results section not included here. |
 | PGx | Jerry_2024 | not_relevant | 0 | 0 | The paper reports population PK and exposure-response analyses based on clinical covariates (age, BSA) but does not investigate the effect of specific gene variants or genotypes on crizotinib PK or PD. |
 | popPK | Mao_2013 | irrelevant | 1 | 0 | The study is a mechanistic in vitro simulation focused on enzyme inhibition parameters (Ki, kinact) and DDI prediction, not a population pharmacokinetic study reporting standard disposition parameters (CL, V, ka) for crizotinib. |
 | PGx | Mao_2013 | not_relevant | 0 | 0 | The paper investigates drug-drug interactions and CYP3A kinetics but does not report effects of genetic variants or genotypes on crizotinib PK/PD parameters. |
 | popPK | Morcos_2018 | irrelevant | 0 | 0 | This is an alectinib exposure–response study; crizotinib is only prior treatment, with no crizotinib PK parameters reported. |
+| popPK | Reddy_2017_ACoP | irrelevant | 3 | 0 | The study uses crizotinib as one of eight comparator TKIs to validate a PBPK model, without reporting specific quantitative disposition parameters (CL, V, etc.) for crizotinib. |
+| PGx | Reddy_2017_ACoP | not_relevant | 0 | 0 | The paper describes PBPK modeling for brain/CSF distribution of TKIs including crizotinib, but does not report pharmacogenomic effects (gene variants) on PK/PD parameters. |
 | popPK | Sato_2018 | irrelevant | 0 | 0 | The study focuses on in-vitro transporter interactions (OATP uptake/IC50) and does not report in-vivo pharmacokinetic parameters (CL, V, t1/2, etc.) for crizotinib. |
 | PGx | Sato_2018 | not_relevant | 0 | 0 | The study describes drug-drug interactions (OATP-mediated inhibition/uptake of crizotinib and gefitinib) in in vitro systems, not genetic variants affecting the drug's PK or PD. |
 | popPK | Wanika_2024 | irrelevant | 2 | 3 | This is an in vitro cell-line model, and only a few parameter values are readable while the full estimates are in an unprovided table. |

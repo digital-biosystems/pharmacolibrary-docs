@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> V1/F and CL/F have no unit.
+> Only volume was extracted — no clearance.
 
 <div class="pk-model-meta" hidden drug="mobocertinib" model-id="Mobocertinib_Gupta2022_reference" status="needs_review" stale="false" population="healthy volunteers and patients with mNSCLC" measured-compound="mobocertinib" parameterization="apparent" topology="general_linear"></div>
 
@@ -18,26 +18,24 @@ Gupta N, Pierrillas PB, Hanley MJ, Zhang S, Diderichsen PM. Population pharmacok
 
 **Population:** healthy volunteers and patients with mNSCLC · condition healthy or mNSCLC · age group adult · n = 427.
 
-**Dosing:** 5, 10, 20, 40, 60, 80, 120, 160, 180 mg, oral, multiple.
+**Dosing:** 5, 10, 20, 40, 60, 80, 120, 160, 180 mg, oral, multiple, every 24 h.
 
 ## Model
 
 **Structure:** general linear; no model was built for this record.  
-**Parameterization:** CL/F, CLm/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 4 extracted.  
+**Parameterization:** CL/F, CLm/F, Q/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v2_f_mobocertinib v2_f_ap32960 v1_f_mobocertinib cl_f_mobocertinib"></div>
+<div class="pk-prov-rows" hidden data-keys="v2_f_mobocertinib v2_f_ap32960"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Vp_mobo/F | V2/F | 7.01 | L | 1.68 |
 | Vp_AP32960/F | V2/F | 6.99 | L | 1.12 |
-| HV on Vc_mobo/F | V1/F | 0.787 |  | 12.7 |
-| HV on CL_mobo/F | CL/F | 0.900 |  | 15.0 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mobocertinib/Mobocertinib_Gupta2022_reference/Mobocertinib_Gupta2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -53,9 +51,9 @@ Gupta N, Pierrillas PB, Hanley MJ, Zhang S, Diderichsen PM. Population pharmacok
 
 ### Reviewer guidance
 
-**V1/F and CL/F have no unit.**
+**Only volume was extracted — no clearance.**
 
-Without a unit the value cannot be converted, so the model cannot use it. Extracted — mobocertinib: V2/F 7.01 L, V1/F 0.787, CL/F 0.9; AP32960: V2/F 6.99 L.
+A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Extracted — mobocertinib: V2/F 7.01 L; AP32960: V2/F 6.99 L.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on `parameters[cl_mobo/f].parameter_id`: this record has Q351, the second reading Q27; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -65,10 +63,8 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on `paramet
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source |
 |---|---|---|---|---|---|---|---|---|---|
-| Vp_mobo/F | `Q82` · V2/F | 7.01 | L | 0.00701 | m3 | L | 1.68 | llm (0.6) | Gupta_2022_table_p8_1:row5:col1, Gupta_2022_table_p8_1:row5:col2, Gupta_2022_table_p8_1:row5:col5 |
+| Vp_mobo/F | `Q82` · V2/F | 7.01 | L | 0.00701 | m3 | L | 1.68 | exact (1) | Gupta_2022_table_p8_1:row5:col1, Gupta_2022_table_p8_1:row5:col2, Gupta_2022_table_p8_1:row5:col5 |
 | Vp_AP32960/F | `Q82` · V2/F | 6.99 | L | 0.00699 | m3 | L | 1.12 | exact (1) | Gupta_2022_table_p8_1:row9:col1, Gupta_2022_table_p8_1:row9:col2, Gupta_2022_table_p8_1:row9:col5 |
-| HV on Vc_mobo/F | `Q290` · V1/F | 0.787 |  |  |  |  | 12.7 | llm (0.6) | Gupta_2022_table_p8_1:row12:col1, Gupta_2022_table_p8_1:row12:col2, Gupta_2022_table_p8_1:row12:col4, Gupta_2022_table_p8_1:row12:col5 |
-| HV on CL_mobo/F | `Q27` · CL/F | 0.900 |  |  |  |  | 15.0 | llm (0.6) | Gupta_2022_table_p8_1:row13:col1, Gupta_2022_table_p8_1:row13:col2, Gupta_2022_table_p8_1:row13:col4, Gupta_2022_table_p8_1:row13:col5 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -80,7 +76,7 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on `paramet
 | label (paper) | Q-code | link |
 |---|---|---|
 | CL_mobo/F | Q351 | llm |
-| Q_mobo/F | Q69 | llm |
+| Q_mobo/F | Q30 | llm |
 | CL_AP32960/F | Q27 | exact |
 | Q_AP32960/F | Q69 | exact |
 | CL_AP32914/F | Q27 | exact |
@@ -106,21 +102,24 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on `paramet
 - column 'untransformed parameter' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - dropped value-less row: 'Kₐ'
 - dropped value-less row: 'Vc_mobo/F'
+- linked 'Vp_mobo/F' as 'Vp/F' → Q82 (V2/F) for  — compound marker removed
 - dropped value-less row: 'Vc_AP32960/F'
 - dropped value-less row: 'Vc_AP32914/F'
-- dropped duplicate Q27 ('HV on CL_AP32960/F', value '0.738') — already have one for this compound
-- dropped duplicate Q27 ('HV on CL_AP32914/F', value '0.909') — already have one for this compound
+- dropped unlinked row (NIL): 'HV on Vc_mobo/F' — extend the ontology if this is a real PK parameter (source ['Gupta_2022_table_p8_1:row12:col1', 'Gupta_2022_table_p8_1:row12:col2', 'Gupta_2022_table_p8_1:row12:col4', 'Gupta_2022_table_p8_1:row12:col5'])
+- dropped unlinked row (NIL): 'HV on CL_mobo/F' — extend the ontology if this is a real PK parameter (source ['Gupta_2022_table_p8_1:row13:col1', 'Gupta_2022_table_p8_1:row13:col2', 'Gupta_2022_table_p8_1:row13:col4', 'Gupta_2022_table_p8_1:row13:col5'])
+- dropped unlinked row (NIL): 'HV on CL_AP32960/F' — extend the ontology if this is a real PK parameter (source ['Gupta_2022_table_p8_1:row14:col1', 'Gupta_2022_table_p8_1:row14:col2', 'Gupta_2022_table_p8_1:row14:col4', 'Gupta_2022_table_p8_1:row14:col5'])
+- dropped unlinked row (NIL): 'HV on CL_AP32914/F' — extend the ontology if this is a real PK parameter (source ['Gupta_2022_table_p8_1:row15:col1', 'Gupta_2022_table_p8_1:row15:col2', 'Gupta_2022_table_p8_1:row15:col4', 'Gupta_2022_table_p8_1:row15:col5'])
 - dropped value-less row: 'Kₑₙ𝑧'
 - dropped value-less row: 'EC₅₀'
 - dropped PD-category row 'Eₘₐₓ' → Q320 (Emax, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Gupta_2022_table_p8_1:row18:col1', 'Gupta_2022_table_p8_1:row18:col2', 'Gupta_2022_table_p8_1:row18:col4', 'Gupta_2022_table_p8_1:row18:col5'])
-- implicit units: 'Vp_mobo/F' → L (from the paper text: 'Table 3 lists Vp mobo/F with the untransformed parameter unit “L.”')
-- implicit units: 'Vp_AP32960/F' → L (from the paper text: 'Table 3 lists Vp AP32960/F with the untransformed parameter unit “L.”')
+- implicit units: 'Vp_mobo/F' → L (from the paper text: "Table 3 lists the parameter 'Vp mobo /F' with a corresponding unit 'L' in the row data (estimate 7.01, untransformed 111")
+- implicit units: 'Vp_AP32960/F' → L (from the paper text: "Table 3 lists the parameter 'Vp AP32960 /F' with a corresponding unit 'L' in the row data (estimate 6.99, untransformed ")
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=mobocertinib
 - topology: 2 first-order transfer(s) across 3 compounds → general_linear
-- template fit: PK_3M_9C — formed from central; parent 2, metabolites [1, 0]
+- template fit: PK_3M_9C — formed from central; parent 1, metabolites [1, 0]
 - row roles (LLM): model_class=compartmental; 33/33 row label(s) assigned, 29 linked by role; re-tagged parent→AP32960 ×23, parent→AP32914 ×17
-- molar mass: no plausible PubChem entry for 'AP32960' ('mobocertinib active metabolite AP32960') — left in mass units
-- molar mass: no plausible PubChem entry for 'AP32914' ('mobocertinib active metabolite AP32914') — left in mass units
+- molar mass: no plausible PubChem entry for 'AP32960' ('AP32960') — left in mass units
+- molar mass: no plausible PubChem entry for 'AP32914' ('AP32914') — left in mass units
 - molar mass: none found for 'AP32960' — its concentrations stay mass-only
 - molar mass: none found for 'AP32914' — its concentrations stay mass-only
 
@@ -184,13 +183,11 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 4 |  |
+| C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | pass |  |  |  |
+| C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q82 | pass | [length] ** 3 |  | ['Gupta_2022_table_p8_1:row5:col1', 'Gupta_2022_table_p8_1:row5:col2', 'Gupta_2022_table_p8_1:row5:col5'] |
 | C5_dimension_Q82 | pass | [length] ** 3 |  | ['Gupta_2022_table_p8_1:row9:col1', 'Gupta_2022_table_p8_1:row9:col2', 'Gupta_2022_table_p8_1:row9:col5'] |
-| C5_unit_missing_Q27 | fail | [length] ** 3 / [time] |  | ['Gupta_2022_table_p8_1:row13:col1', 'Gupta_2022_table_p8_1:row13:col2', 'Gupta_2022_table_p8_1:row13:col4', 'Gupta_2022_table_p8_1:row13:col5'] |
-| C5_unit_missing_Q290 | fail | [length] ** 3 |  | ['Gupta_2022_table_p8_1:row12:col1', 'Gupta_2022_table_p8_1:row12:col2', 'Gupta_2022_table_p8_1:row12:col4', 'Gupta_2022_table_p8_1:row12:col5'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q82 | pass | volume within physiological range | 7.01 L | ['Gupta_2022_table_p8_1:row5:col1', 'Gupta_2022_table_p8_1:row5:col2', 'Gupta_2022_table_p8_1:row5:col5'] |
@@ -216,6 +213,7 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

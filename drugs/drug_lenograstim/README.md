@@ -37,7 +37,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 23:15 | 3:47 | 0/0/0 | 3/0/0 | 0/0/0 | 142,450/2,536 | einfracz / qwen3.8-27b | 5 | 4/0 | 5/0 | 0 |
+| 2026-12-07 14:45 | 0:01 | 0/0/0 | 3/0/0 | 0/0/0 | 4,785/112 | einfracz / qwen3.8-27b | 5 | 4/0 | 5/0 | 0 |
 
 ## Coverage
 
@@ -52,9 +52,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Hayashi_1999.pdf` | Hayashi N et al., Pharmacokinetic and pharmacodynamic ana…, Journal of clinical pharmac… (1999) | popPK | 9 | [10.1177/00912709922008191](https://doi.org/10.1177/00912709922008191) | [10354962](https://pubmed.ncbi.nlm.nih.gov/10354962) | The study reports a two-compartment PK model for lenograstim in humans, but the specific numeric parameter values (CL, V, Q, ka, ke) are not present in the provided text, only the model description. |
+| `Jost_2019_PAGE.pdf` | Felix Jost et al., Application of a feedback optimal contr…, PAGE (2019) | popPK | 8 |  |  | The paper reports a population PK/PD model for lenograstim in humans, but the specific quantitative parameter values (CL, V, etc.) are not listed in the evidence, likely residing in supplementary material or being fixed values from cited references. |
 
-<sub>queue written 2026-10-06 23:14 UTC</sub>
+<sub>queue written 2026-12-07 14:45 UTC</sub>
 
 ## Screened and excluded
 
@@ -64,6 +64,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Fukuda_2001 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of rhG-CSF (filgrastim/mogamizumab etc.), not lenograstim. |
 | popPK | Hayashi_1999 | relevant | 9 | 2 | The study reports a two-compartment PK model for lenograstim in humans, but the specific numeric parameter values (CL, V, Q, ka, ke) are not present in the provided text, only the model description. |
 | PGx | Iwamoto_2011 | not_relevant | 0 | 0 | The paper reports a drug-drug interaction involving tacrolimus and does not report pharmacogenomic effects on lenograstim. |
+| popPK | Jost_2019_PAGE | relevant | 8 | 2 | The paper reports a population PK/PD model for lenograstim in humans, but the specific quantitative parameter values (CL, V, etc.) are not listed in the evidence, likely residing in supplementary material or being fixed values from cited references. |
 | popPK | Macaire_2020 | irrelevant | 0 | 0 | The study focuses on the PK/PD of FOLFIRINOX chemotherapy and the effect of G-CSF on neutrophil counts, with no specific mention of lenograstim or its PK parameters. |
 | popPK | Park_2022 | irrelevant | 0 | 0 | The study models the pharmacodynamics of neutrophil counts (ANC) after chemotherapy and G-CSF administration, treating lenograstim as a binary treatment effect without estimating any pharmacokinetic parameters (CL, V, etc.) for lenograstim itself. |
 | PGx | Phelip_2016 | not_relevant | 0 | 0 | The paper focuses on pharmacogenomic dose adaptation for irinotecan (UGT1A1), whereas lenograstim is only mentioned as a supportive care agent without any analysis of its PK/PD parameters. |
@@ -74,5 +75,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blenograstim%5D&body=Drug%3A%20lenograstim%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_lenograstim/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blenograstim%5D&amp;body=Drug%3A%20lenograstim%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lenograstim%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

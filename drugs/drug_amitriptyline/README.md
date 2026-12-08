@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N06A&quot;,&quot;href&quot;:&quot;atc/N06A.md&quot;},{&quot;label&quot;:&quot;amitriptyline&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Amitriptyline_Jovanovi2015PAGE_reference&quot;,&quot;label&quot;:&quot;Jovanovi\u0107_2015_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amitriptyline/Amitriptyline_Jovanovi2015PAGE_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Mayer_2016_inhibition_of_3H_QNB_binding&quot;,&quot;label&quot;:&quot;Mayer_2016 \u00b7 % inhibition of 3H-QNB binding&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_amitriptyline/pd_Mayer_2016_inhibition_of_3H_QNB_binding.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # amitriptyline
 
@@ -20,13 +21,24 @@ Amitriptyline is a tricyclic antidepressant prescribed for major depressive diso
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| amitriptyline | parent | 277.403 | C20H23N | DrugBank | [2160](https://pubchem.ncbi.nlm.nih.gov/compound/2160) | Koh_2019, Nielsen-Kudsk_1980, Ratajczak-Enselme_2015 |
+| amitriptyline | parent | 277.403 | C20H23N | DrugBank | [2160](https://pubchem.ncbi.nlm.nih.gov/compound/2160) | Jovanović_2015_PAGE, Koh_2019, Nielsen-Kudsk_1980, Ratajczak-Enselme_2015, SanchezDengra_2021, Tylutki_2018 |
 | nortriptyline | metabolite | 263.384 | C19H21N | PubChem | [4543](https://pubchem.ncbi.nlm.nih.gov/compound/4543) | Koh_2019 |
+
+## Start here
+
+> **Jovanović_2015_PAGE_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> patients with depression. [Run it in the simulator](drugs/drug_amitriptyline/Amitriptyline_Jovanovi2015PAGE_reference.md?tab=Simulation) · [record](drugs/drug_amitriptyline/Amitriptyline_Jovanovi2015PAGE_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Jovanović_2015_PAGE_reference](drugs/drug_amitriptyline/Amitriptyline_Jovanovi2015PAGE_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Jovanović M et al., Nonlinear mixed effects modelling appro…, PAGE (2015) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states brain, csf</sub> | [SanchezDengra_2021_nlmixr2lib_rat_pbpk_hcmec](drugs/drug_amitriptyline/Amitriptyline_SanchezDengra2021_nlmixr2lib_rat_pbpk_hcmec.md) | — | nonlinear / manual (no model) | 0 | SanchezDengra (2021) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states brain, csf</sub> | [↳ nlmixr2lib_rat_pbpk_mdck](drugs/drug_amitriptyline/Amitriptyline_SanchezDengra2021_nlmixr2lib_rat_pbpk_mdck.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states brain, csf</sub> | [↳ nlmixr2lib_rat_pbpk_mdckmdr1](drugs/drug_amitriptyline/Amitriptyline_SanchezDengra2021_nlmixr2lib_rat_pbpk_mdckmdr1.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [Tylutki_2018_nlmixr2lib_rr](drugs/drug_amitriptyline/Amitriptyline_Tylutki2018_nlmixr2lib_rr.md) | — | nonlinear / manual (no model) | 0 | ZofiaTylutki zofia.tylutki@doctoral.uj.edu.pl Department of Social Pharmacy Faculty of Pharmacy Unit of Pharmacoepidemiology and Pharmacoeconomics Jagiellonian University Medical College Medyczna 9 Str. 30-688 Krakow Poland et al., Physiologically based pharmacokinetic-q… (2018) | [10.1007/s10928-018-9597-6](https://doi.org/10.1007/s10928-018-9597-6) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Koh_2019_reference](drugs/drug_amitriptyline/Amitriptyline_Koh2019_reference.md) | — | parent + metabolite (no model) | 12 | Koh A et al., Quantitative Modeling Analysis Demonstr…, Journal of clinical pharmac… (2019) | [10.1002/jcph.1344](https://doi.org/10.1002/jcph.1344) |
 | <span class="pk-rf" hidden data-species="rabbit" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Nielsen-Kudsk_1980_reference](drugs/drug_amitriptyline/Amitriptyline_NielsenKudsk1980_reference.md) | — | 1-compartment (no model) | 3 | Nielsen-Kudsk F et al., Myocardial pharmacokinetics of amitript…, Acta pharmacologica et toxi… (1980) | [10.1111/j.1600-0773.1980.tb02445.x](https://doi.org/10.1111/j.1600-0773.1980.tb02445.x) |
 | <span class="pk-rf" hidden data-species="sheep" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">sheep</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Ratajczak-Enselme_2015_epidural_50_mg](drugs/drug_amitriptyline/Amitriptyline_RatajczakEnselme2015_epidural_50_mg.md) | — | 1-compartment (no model) | 3 | Ratajczak-Enselme M et al., Population Pharmacokinetics of Amitript…, Regional anesthesia and pai… (2015) | [10.1097/AAP.0000000000000322](https://doi.org/10.1097/AAP.0000000000000322) |
@@ -36,10 +48,10 @@ Amitriptyline is a tricyclic antidepressant prescribed for major depressive diso
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Mayer_2016_inhibition_of_3H_QNB_binding](drugs/drug_amitriptyline/pd_Mayer_2016_inhibition_of_3H_QNB_binding.md) | % inhibition of 3H-QNB binding ← amitriptyline · direct sigmoid Emax (Hill) effect | — | Mayer T et al., Limitations of the Anticholinergic Acti…, The American journal of ger… (2016) | [10.1016/j.jagp.2016.07.024](https://doi.org/10.1016/j.jagp.2016.07.024) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Milne_1991_serotonin_5_HT_uptake](drugs/drug_amitriptyline/pd_Milne_1991_serotonin_5_HT_uptake.md) | serotonin (5-HT) uptake ← amitriptyline · inhibition effect | — | RichardJMilne Adis Drug Information Services Auckland New Zealand Adis Drug Information Services Auckland New Zealand et al., A Review of its Pharmacodynamic and Pha… (1991) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Pancrazio_1998_INa](drugs/drug_amitriptyline/pd_Pancrazio_1998_INa.md) | voltage-gated Na+ current ← amitriptyline · direct sigmoid Emax (Hill) effect | — | Pancrazio JJ et al., Inhibition of neuronal Na+ channels by…, The Journal of pharmacology… (1998) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Tylutki_2018_RR](drugs/drug_amitriptyline/pd_Tylutki_2018_RR.md) | RR interval length ← amitriptyline · direct Emax (saturable) effect | — | ZofiaTylutki zofia.tylutki@doctoral.uj.edu.pl Department of Social Pharmacy Faculty of Pharmacy Unit of Pharmacoepidemiology and Pharmacoeconomics Jagiellonian University Medical College Medyczna 9 Str. 30-688 Krakow Poland et al., Physiologically based pharmacokinetic-q… (2018) | [10.1007/s10928-018-9597-6](https://doi.org/10.1007/s10928-018-9597-6) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Mayer_2016_inhibition_of_3H_QNB_binding](drugs/drug_amitriptyline/pd_Mayer_2016_inhibition_of_3H_QNB_binding.md) | % inhibition of 3H-QNB binding ← amitriptyline · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Mayer T et al., Limitations of the Anticholinergic Acti…, The American journal of ger… (2016) | [10.1016/j.jagp.2016.07.024](https://doi.org/10.1016/j.jagp.2016.07.024) |
 
 ## Pharmacogenomics (PGx)
 
@@ -122,6 +134,31 @@ Amitriptyline is a tricyclic antidepressant prescribed for major depressive diso
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=amitriptyline).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | skeletal muscle | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` substrate/transport, `ABCC2` transport | DrugBank actor |
+| distribution | blood | `ALB` binder, `ORM1` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate/transport | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate/transport | DrugBank actor |
+| distribution | testis | `ABCB1` substrate/transport | DrugBank actor |
+| metabolism | brain | `CYP2D6` metabolism/substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` substrate, `UGT2B7` metabolism | DrugBank actor |
+| metabolism | liver | `CYP1A2` metabolism/substrate, `CYP2B6` substrate, `CYP2C19` formation/inhibitor/substrate, `CYP2C8` inhibitor/metabolism/substrate, `CYP2C9` safety_allele/substrate, `CYP2D6` metabolism/substrate, `CYP3A4` substrate, `CYP3A5` substrate, `SLCO1B1` transport, `UGT1A4` substrate, `UGT2B7` metabolism | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate, `UGT2B7` metabolism | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate/transport, `ABCC2` transport | DrugBank actor |
+| excretion | liver | `ABCB1` substrate/transport, `ABCC2` transport | DrugBank actor |
+| — | brain | `SLC6A4` inhibitor/target | DrugBank actor |
+| — | platelet | `SLC6A4` inhibitor/target | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADRA1A (inhibitor), ADRA1A (target), ADRA1B (target), ADRA1D (target), ADRA2A (target), BDNF (target), CHRM1 (target), CHST2 (unknown), FKBP5 (unknown), GNB3 (unknown), GSTA1 (inhibitor), HRH1 (target), HRH2 (blocker), HRH4 (binder), HTR1A (inducer), HTR1A (inhibitor), HTR1B (binder), HTR1B (target), HTR1D (binder), HTR2A (target), HTR2C (target), HTR6 (target), HTR7 (target), KCNA1 (inhibitor), KCNH2 (blocker), KCNQ2 (inhibitor), KCNQ3 (inhibitor), NTRK1 (activator), NTRK1 (target), NTRK2 (target), OPRD1 (target), OPRK1 (target), OPRM1 (binder), SIGMAR1 (target), SLC6A2 (inhibitor), TPH2 (unknown), UGT2B10 (inhibitor), UGT2B10 (substrate).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -134,14 +171,24 @@ Amitriptyline is a tricyclic antidepressant prescribed for major depressive diso
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 18:52 | 0:05 | 0/4/0 | 4/0/0 | 2/0/67 | 4,944/164 | einfracz / qwen3.8-27b | 24 | 39/0 | 7/17 | 0 |
+| 2026-12-07 20:30 | 0:46 | 5/4/0 | 4/0/0 | 2/0/67 | 6,843/3,292 | einfracz / qwen3.8-27b | 24 | 39/0 | 7/17 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 553 matched, 55 returned
-- **screened:** 4  ·  **relevant:** 4
-- **records:** 4  ·  extracted 0  ·  needs review 0  ·  rejected 4  ·  stale 0
+- **screened:** 5  ·  **relevant:** 5
+- **records:** 9  ·  extracted 1  ·  needs review 4  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Jovanović_2015_PAGE.pdf` | Jovanović M et al., Nonlinear mixed effects modelling appro…, PAGE (2015) | popPK | 10 |  |  | The paper provides explicit numeric values for CL/F, V/F, and ka from a population pharmacokinetic model of amitriptyline in humans. |
+
+<sub>queue written 2026-12-07 20:30 UTC</sub>
 
 ## Screened and excluded
 
@@ -174,6 +221,7 @@ Amitriptyline is a tricyclic antidepressant prescribed for major depressive diso
 | popPK | Dorian_1983 | irrelevant | 4 | 2 | The study reports only percentage changes in AUC and plasma concentrations relative to baseline/juice, not absolute quantitative pharmacokinetic parameters (such as clearance, volume of distribution, or half-life) for amitriptyline. |
 | PD | Dorian_1983 | not_relevant | 2 | 1 | The paper reports a descriptive pharmacokinetic/pharmacodynamic interaction study in five subjects using statistical comparisons and simple correlations, but does not develop or estimate parameters for a population pharmacodynamic model (e.g., Emax, indirect response). |
 | PGx | Dorian_1983 | not_relevant | 0 | 0 | The paper reports a drug-drug interaction between amitriptyline and ethanol, not a pharmacogenomic effect (gene variant) on PK/PD parameters. |
+| popPK | Fuhr_2024_PAGE | relevant | 8 | 2 | The paper describes a PBPK model for amitriptyline (human), which is relevant, but the specific quantitative disposition parameter values (CL, V, etc.) are not explicitly listed in the provided evidence, only model performance metrics (MRD, GMFE). |
 | PGx | Gorbenko_2026 | not_relevant | 0 | 0 | This is a drug-drug interaction study (CBD-amitriptyline), not a pharmacogenomic effect of a gene variant on PK/PD parameters. |
 | popPK | Haufroid_2015 | irrelevant | 1 | 0 | The paper is a review of CYP2D6 polymorphisms in toxicology that uses amitriptyline as an example substrate but does not provide original quantitative population pharmacokinetic parameters (CL, V, ka, etc.). |
 | PGx | Haufroid_2015 | not_relevant | 2 | 0 | This is a review article discussing toxicology and adverse effects, and it does not provide specific quantitative pharmacokinetic or pharmacodynamic parameters or fitted effect sizes for amitriptyline. |
@@ -227,6 +275,7 @@ Amitriptyline is a tricyclic antidepressant prescribed for major depressive diso
 | popPK | Subhan_2000 | irrelevant | 0 | 0 | The study is a behavioral pharmacology experiment measuring conditioned place preference, not a pharmacokinetic study reporting disposition parameters. |
 | popPK | Swen_2011 | irrelevant | 0 | 0 | This is a review of pharmacogenetic guidelines, not a pharmacokinetic study, and does not report quantitative PK parameters for amitriptyline. |
 | PGx | Swen_2011 | not_relevant | 0 | 0 | The paper is a review of guidelines and does not report specific PK/PD data or quantitative effect sizes for amitriptyline. |
+| popPK | Tylutki_2017_PAGE | relevant | 8 | 2 | This is a PBPK simulation study for amitriptyline in humans, but it does not report specific numeric PK parameter values (CL, V, Q) in the text, only derived physiological endpoints (QTcB). |
 | popPK | Visser_2015 | relevant | 10 | 2 | The study reports population PK parameters for amitriptyline, but the specific numeric values are located in Table 3, which is referenced but not included in the provided evidence. |
 | popPK | Yao_2025 | irrelevant | 0 | 0 | The paper is a review of insulin resistance mechanisms and does not contain any pharmacokinetic data or quantitative disposition parameters for amitriptyline. |
 | PGx | Yao_2025 | not_relevant | 0 | 0 | The paper discusses the metabolic side effects of amitriptyline (insulin resistance) but does not report a pharmacogenomic effect (gene variant impact) on its pharmacokinetics or pharmacodynamics. |
@@ -240,4 +289,4 @@ Amitriptyline is a tricyclic antidepressant prescribed for major depressive diso
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bamitriptyline%5D&amp;body=Drug%3A%20amitriptyline%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_amitriptyline%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-23 10:43 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 20:30 UTC</sub>

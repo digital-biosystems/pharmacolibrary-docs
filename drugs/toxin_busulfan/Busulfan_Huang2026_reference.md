@@ -31,12 +31,16 @@ Huang C, Du X, Xue L, Song L, Liu X, Chen Z et al. Association of Busulfan Expos
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clnorm_busulfan vnorm_busulfan cl_busulfan v_busulfan"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL_STD (L/h) | CLnorm | 10.9 | L/h | 2.1 |
 | V_STD (L) | Vnorm | 46.3 | L | 1.6 |
 | CL and V values for Bu | CL | 10.8 | L/h |  |
 | V | V | 16.1 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_busulfan/Busulfan_Huang2026_reference/Busulfan_Huang2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -131,6 +135,7 @@ A volume and a clearance/elimination estimate from this paper are needed to buil
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_busulfan/Busulfan_Huang2026_reference/Busulfan_Huang2026_reference_matlab_simbio.zip" download>Busulfan_Huang2026_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_busulfan/Busulfan_Huang2026_reference/Busulfan_Huang2026_reference_sbml.zip" download>Busulfan_Huang2026_reference_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_busulfan/Busulfan_Huang2026_reference/Busulfan_Huang2026_reference_cellml.zip" download>Busulfan_Huang2026_reference_cellml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -188,5 +193,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbusulfan%5D%20Busulfan_Huang2026_reference&body=Drug%3A%20busulfan%0ARecord%3A%20Busulfan_Huang2026_reference%0APaper%3A%20Huang_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_busulfan/Busulfan_Huang2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbusulfan%5D%20Busulfan_Huang2026_reference&amp;body=Drug%3A%20busulfan%0ARecord%3A%20Busulfan_Huang2026_reference%0APaper%3A%20Huang_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_busulfan%2FBusulfan_Huang2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 15:00 UTC</sub>

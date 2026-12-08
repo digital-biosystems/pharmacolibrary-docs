@@ -42,7 +42,7 @@ Gross V, Treher E, Haag K, Neis W, Wiegand U, Schölmerich J. Angiotensin-conver
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.1). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,7 +56,7 @@ Gross V, Treher E, Haag K, Neis W, Wiegand U, Schölmerich J. Angiotensin-conver
 
 Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — cilazapril: CL 7.8 l/h, t1/2α 2.5 h, V 8.7 L, tlag -1.6 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has cilazapril → cilazaprilat (hydrolysis), the second reading none; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has cilazapril, the second reading unknown; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -97,21 +97,21 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.25 (3/12 fields) | 9 |
+| `gpt-oss-120b` | not confirmed | 0.1 (1/10 fields) | 9 |
 
 <details><summary>9 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `model.links` | [['cilazapril', 'cilazaprilat', 'hydrolysis']] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[/max]` |  | 94.6 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[1st phase: 2.5 +/- 0.8 h vs.]` | 2.5 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[7.8 +/- 6.0 l/h vs.]` | 7.8 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[auc24]` |  | 65.7 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cm=-]` |  | 10.2 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[i.,4]` |  | 53.2 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` | 0.319 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[lag]` | 2.0 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cm=-]` |  | 25.5 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ego-onset]` | -1.6 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vd]` | 8.7 |  | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | cilazapril | unknown | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | cilazaprilat | unknown | mismatch |
 
 </details>
 

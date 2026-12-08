@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Parathion&quot;,&quot;href&quot;:&quot;drugs/toxin_parathion/&quot;},{&quot;label&quot;:&quot;Gosselin_2004 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Parathion_Abbas1996_reference&quot;,&quot;label&quot;:&quot;Abbas_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_parathion/Parathion_Abbas1996_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Parathion_Abbas1996_reference&quot;,&quot;label&quot;:&quot;Abbas_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_parathion/Parathion_Abbas1996_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Parathion record rejected as abstract-only, lacking kinetic parameters and containing unreachable metabolite compartments.
 
 <div class="pk-model-meta" hidden drug="Parathion" model-id="Parathion_Gosselin2004_reference" status="rejected" stale="false" population="humans" measured-compound="Parathion" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -50,9 +50,13 @@ Gosselin NH, Bouchard M, Brunet RC, Dumoulin MJ, Carrier G. Toxicokinetic modeli
 
 ### Reviewer guidance
 
+**Parathion record rejected as abstract-only, lacking kinetic parameters and containing unreachable metabolite compartments.**
+
+The record was built solely from the abstract, causing reported summary statistics to stand in for a fitted model. The metabolite compartments for p-nitrophenol and alkyl phosphates were identified as unreachable or orphan nodes. Second reader disagreements highlighted conflicting primary analyte identification and parameter extraction discrepancies. Extracted — parathion: kabs 0.085 h(-1); alkyl phosphates: MRT 30 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has Parathion, the second reading p-nitrophenol (p-NP); it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

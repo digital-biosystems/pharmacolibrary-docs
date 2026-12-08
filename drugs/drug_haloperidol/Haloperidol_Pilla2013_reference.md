@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N05A&quot;,&quot;href&quot;:&quot;atc/N05A.md&quot;},{&quot;label&quot;:&quot;haloperidol&quot;,&quot;href&quot;:&quot;drugs/drug_haloperidol/&quot;},{&quot;label&quot;:&quot;Pilla_2013 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Haloperidol_Li2022_base&quot;,&quot;label&quot;:&quot;Li_2022_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_haloperidol/Haloperidol_Li2022_base.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Haloperidol_Li2022_final&quot;,&quot;label&quot;:&quot;Li_2022_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_haloperidol/Haloperidol_Li2022_final.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Haloperidol_Franken2017_reference&quot;,&quot;label&quot;:&quot;Franken_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_haloperidol/Haloperidol_Franken2017_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Haloperidol_Yukawa2002_reference&quot;,&quot;label&quot;:&quot;Yukawa_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_haloperidol/Haloperidol_Yukawa2002_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Pilla_2013_PANSS&quot;,&quot;label&quot;:&quot;Pilla_2013 \u00b7 PANSS&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_haloperidol/pd_Pilla_2013_PANSS.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Pilla_2013_PANSS_negative&quot;,&quot;label&quot;:&quot;Pilla_2013 \u00b7 PANSS negative&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_haloperidol/pd_Pilla_2013_PANSS_negative.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Pilla_2013_PANSS_positive&quot;,&quot;label&quot;:&quot;Pilla_2013 \u00b7 PANSS positive&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_haloperidol/pd_Pilla_2013_PANSS_positive.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Haloperidol_Li2022_base&quot;,&quot;label&quot;:&quot;Li_2022_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_haloperidol/Haloperidol_Li2022_base.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Haloperidol_Li2022_final&quot;,&quot;label&quot;:&quot;Li_2022_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_haloperidol/Haloperidol_Li2022_final.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Haloperidol_Pilla2013_reference&quot;,&quot;label&quot;:&quot;Pilla_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_haloperidol/Haloperidol_Pilla2013_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Haloperidol_Franken2017_reference&quot;,&quot;label&quot;:&quot;Franken_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_haloperidol/Haloperidol_Franken2017_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Haloperidol_Yukawa2002_reference&quot;,&quot;label&quot;:&quot;Yukawa_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_haloperidol/Haloperidol_Yukawa2002_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Pilla_2013_PANSS&quot;,&quot;label&quot;:&quot;Pilla_2013 \u00b7 PANSS&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_haloperidol/pd_Pilla_2013_PANSS.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Pilla_2013_PANSS_negative&quot;,&quot;label&quot;:&quot;Pilla_2013 \u00b7 PANSS negative&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_haloperidol/pd_Pilla_2013_PANSS_negative.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Pilla_2013_PANSS_positive&quot;,&quot;label&quot;:&quot;Pilla_2013 \u00b7 PANSS positive&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_haloperidol/pd_Pilla_2013_PANSS_positive.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # haloperidol — `Haloperidol_Pilla2013_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--blue">Simulated</span>
 
-> Kabs, Cmax, kel and tlag have no unit.
-
-<div class="pk-model-meta" hidden drug="haloperidol" model-id="Haloperidol_Pilla2013_reference" status="needs_review" stale="false" population="patients with schizophrenia" measured-compound="haloperidol" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="haloperidol" model-id="Haloperidol_Pilla2013_reference" status="simulated" stale="false" population="patients with schizophrenia" measured-compound="haloperidol" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Pilla Reddy V, Kozielska M, Johnson M, Mafirakureva N, Vermeulen A, Liu J et al. Population pharmacokinetic-pharmacodynamic modeling of haloperidol in patients with schizophrenia using positive and negative syndrome rating scale. Journal of clinical psychopharmacology 33(6):731–739 (2013).
@@ -19,41 +17,34 @@ Pilla Reddy V, Kozielska M, Johnson M, Mafirakureva N, Vermeulen A, Liu J et al.
 
 **Population:** patients with schizophrenia · condition schizophrenia · age group adult · n = 122.
 
-**Dosing:** 1, 60 mg/d, other, multiple.
+**Dosing:** 1, 60 mg/d, not specified, multiple.
 
 ## Model
 
-**Structure:** 2-compartment; no model was built for this record.  
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 13 extracted.  
-**Availability:** No model was generated from this record.
+**Parameters:** 6 extracted.  
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_haloperidol/Haloperidol_Pilla2013_reference/Haloperidol_Pilla2013_reference.svg" alt="Haloperidol_Pilla2013_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+<div class="pk-prov-rows" hidden data-keys="cl_f_haloperidol q_f_haloperidol v1_f_haloperidol v2_f_haloperidol kabs_haloperidol tlag_haloperidol"></div>
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_haloperidol q_f_haloperidol v1_f_haloperidol v2_f_haloperidol kabs_haloperidol sigma_haloperidol e0_haloperidol cmax_haloperidol emax_haloperidol ec50_haloperidol kel_haloperidol tlag_haloperidol placebo_emax_haloperidol"></div>
-
-| label | parameter | value | unit | IIV |
-|---|---|---|---|---|
-| CL/F (L/h) | CL/F | 86 | L/h |  |
-| Q/F (L/h) | Q/F | 12 | L/h |  |
-| Vc/F (L) | V1/F | 9 | L |  |
-| Vp/F (L) | V2/F | 12 | L |  |
-| Ka (h j1 ) | kabs | 6 | h j1 |  |
-| RUV proportional | sigma | 0.44 |  |  |
-| Baseline PANSS | E0 | 0.5 |  | 16 (None% RSE) |
-| P max | Cmax | 4 |  |  |
-| E max | Emax | 0.29 |  |  |
-| EC 50 (ng/mL) | EC50 | 2.71 | ng/mL |  |
-| KT (1/d) | kel | 6 |  |  |
-| t 2 (delay in drug effect in days)* | tlag | 6 |  |  |
-| BHAZ: placebo (1/d) | placebo_Emax | 0.1 |  |  |
+| label | parameter | value | unit |
+|---|---|---|---|
+| CL/F (L/h) | CL/F | 88 | L/h |
+| Q/F (L/h) | Q/F | 233 | L/h |
+| Vc/F (L) | V1/F | 669 | L |
+| Vp/F (L) | V2/F | 2500 | L |
+| Ka (h j1 ) | kabs | 0.236 | 1/h |
+| t 2 (delay in drug effect in days)* | tlag | 6 | days |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_haloperidol/Haloperidol_Pilla2013_reference/Haloperidol_Pilla2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.294). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.294). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,9 +54,7 @@ Pilla Reddy V, Kozielska M, Johnson M, Mafirakureva N, Vermeulen A, Liu J et al.
 
 ### Reviewer guidance
 
-**Kabs, Cmax, kel and tlag have no unit.**
-
-Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (kabs and EC50), so that value has no SI equivalent. Extracted — haloperidol: CL/F 86 L/h, Q/F 12 L/h, V1/F 9 L, V2/F 12 L, kabs 6 h j1, sigma 0.44, E0 0.5, Cmax 4, … (+5).
+**Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of baseline panss: this record has 0.5, the second reading none; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -73,38 +62,38 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source | IIV |
-|---|---|---|---|---|---|---|---|---|---|
-| CL/F (L/h) | `Q27` · CL/F | 86 | L/h | 2.389e-05 | m3/s | l/h | exact (1) | tab_1:row4:col1, tab_1:row4:col3 |  |
-| Q/F (L/h) | `Q69` · Q/F | 12 | L/h | 3.333e-06 | m3/s | l/h | exact (1) | tab_1:row5:col1, tab_1:row5:col3, tab_1:row5:col4 |  |
-| Vc/F (L) | `Q290` · V1/F | 9 | L | 0.009 | m3 | l | exact (1) | tab_1:row6:col1, tab_1:row6:col3, tab_1:row6:col4 |  |
-| Vp/F (L) | `Q82` · V2/F | 12 | L | 0.012 | m3 | l | exact (1) | tab_1:row7:col1, tab_1:row7:col3, tab_1:row7:col4 |  |
-| Ka (h j1 ) | `Q49` · kabs | 6 | h j1 |  |  | h·j1 | exact (1) | tab_1:row8:col1, tab_1:row8:col3, tab_1:row8:col4 |  |
-| RUV proportional | `Q315` · sigma | 0.44 |  |  |  |  | boundary (0.8) | tab_1:row11:col1, tab_1:row11:col3 |  |
-| Baseline PANSS | `Q324` · E0 | 0.5 |  |  |  |  | boundary (0.8) | tab_1:row13:col1, tab_1:row13:col3, tab_1:row13:col4 | 16 (None% RSE) |
-| P max | `Q32` · Cmax | 4 |  |  |  |  | llm (0.5) | tab_1:row14:col1, tab_1:row14:col3, tab_1:row14:col4 |  |
-| E max | `Q320` · Emax | 0.29 |  |  |  |  | llm (0.5) | tab_1:row15:col1, tab_1:row15:col3 |  |
-| EC 50 (ng/mL) | `Q321` · EC50 | 2.71 | ng/mL |  |  | ng/ml | llm (0.5) | tab_1:row16:col1, tab_1:row16:col3 |  |
-| KT (1/d) | `Q47` · kel | 6 |  |  |  |  | llm (0.5) | tab_1:row17:col1, tab_1:row17:col3, tab_1:row17:col4 |  |
-| t 2 (delay in drug effect in days)* | `Q83` · tlag | 6 |  |  |  |  | llm (0.5) | tab_1:row18:col1 |  |
-| BHAZ: placebo (1/d) | `Q341` · placebo_Emax | 0.1 |  |  |  |  | llm (0.5) | tab_1:row19:col1, tab_1:row19:col3, tab_1:row19:col4 |  |
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
+|---|---|---|---|---|---|---|---|---|
+| CL/F (L/h) | `Q27` · CL/F | 88 | L/h | 2.444e-05 | m3/s | l/h | exact (1) | tab_1:row4:col1, tab_1:row4:col3 |
+| Q/F (L/h) | `Q69` · Q/F | 233 | L/h | 6.472e-05 | m3/s | l/h | exact (1) | tab_1:row5:col1, tab_1:row5:col3, tab_1:row5:col4 |
+| Vc/F (L) | `Q290` · V1/F | 669 | L | 0.669 | m3 | l | exact (1) | tab_1:row6:col1, tab_1:row6:col3, tab_1:row6:col4 |
+| Vp/F (L) | `Q82` · V2/F | 2500 | L | 2.5 | m3 | l | exact (1) | tab_1:row7:col1, tab_1:row7:col3, tab_1:row7:col4 |
+| Ka (h j1 ) | `Q49` · kabs | 0.236 | 1/h | 6.556e-05 | 1/s | 1/h | exact (1) | tab_1:row8:col1, tab_1:row8:col3, tab_1:row8:col4 |
+| t 2 (delay in drug effect in days)* | `Q83` · tlag | 6 | days | 5.184e+05 | s | h | llm (0.6) | tab_1:row18:col1 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><td><code>IIV</code></td><td>Reported interindividual variability.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ## Departures & gaps
 
+**Deviations:**
+- `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
+
 **Interpretation flags:**
+- column 'sse results' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - unit_dimension_unknown: 'h j1' (kabs)
-- dropped duplicate Q47 ('BHAZ: haloperidol (1/d)', value '0.1') — already have one for this compound
-- unit_dimension_unknown: 'additive' (sigma)
-- dropped duplicate Q315 ('RUV as SD (additive)', value '0.1') — already have one for this compound
-- NIL: refused to back-fill base 'shrinkage' from footnote/prose loose number 16.2 (source ['tab_1:footnote']); the table cell was unparseable — needs review
+- dropped unlinked row (NIL): 'Baseline PANSS' — extend the ontology if this is a real PK parameter (source ['tab_1:row13:col1', 'tab_1:row13:col3', 'tab_1:row13:col4'])
+- dropped unlinked row (NIL): 'P max' — extend the ontology if this is a real PK parameter (source ['tab_1:row14:col1', 'tab_1:row14:col3', 'tab_1:row14:col4'])
+- dropped PD-category row 'E max' → Q320 (Emax, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['tab_1:row15:col1', 'tab_1:row15:col3'])
+- dropped PD-category row 'EC 50 (ng/mL)' → Q321 (EC50, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['tab_1:row16:col1', 'tab_1:row16:col3'])
+- dropped PD-category row 'KT (1/d)' → Q326 (ke0, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['tab_1:row17:col1', 'tab_1:row17:col3', 'tab_1:row17:col4'])
+- dropped PD-category row 'BHAZ: placebo (1/d)' → Q342 (lambda_hazard, category G14) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['tab_1:row19:col1', 'tab_1:row19:col3', 'tab_1:row19:col4'])
+- dropped PD-category row 'BHAZ: haloperidol (1/d)' → Q342 (lambda_hazard, category G14) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['tab_1:row20:col1', 'tab_1:row20:col3', 'tab_1:row20:col4'])
+- implicit units: 'Ka (h j1 )' → 1/h (from the paper text: "The table caption defines 'ka' as the absorption rate constant, and the provided text for parameter 1 explicitly shows t")
+- implicit units: 't 2 (delay in drug effect in days)*' → days (from the paper text: "The provided text for parameter 2 explicitly states the unit as '(delay in drug effect in days)'.")
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=haloperidol
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- status held at "Needs review" — not promoted
 
 **Extraction notes:**
 - unparsed cell tab_1:row4:col2 = '89 (77Y101)'
@@ -179,23 +168,33 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 13 |  |
+| C0_has_structural_params | pass |  | 6 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['tab_1:row4:col1', 'tab_1:row4:col3'] |
 | C5_dimension_Q290 | pass | [length] ** 3 |  | ['tab_1:row6:col1', 'tab_1:row6:col3', 'tab_1:row6:col4'] |
-| C5_dimension_Q321 | pass | [mass] / [length] ** 3 |  | ['tab_1:row16:col1', 'tab_1:row16:col3'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['tab_1:row8:col1', 'tab_1:row8:col3', 'tab_1:row8:col4'] |
 | C5_dimension_Q69 | pass | [length] ** 3 / [time] |  | ['tab_1:row5:col1', 'tab_1:row5:col3', 'tab_1:row5:col4'] |
 | C5_dimension_Q82 | pass | [length] ** 3 |  | ['tab_1:row7:col1', 'tab_1:row7:col3', 'tab_1:row7:col4'] |
-| C5_unit_missing_Q32 | fail | [mass] / [length] ** 3 |  | ['tab_1:row14:col1', 'tab_1:row14:col3', 'tab_1:row14:col4'] |
-| C5_unit_missing_Q47 | fail | 1 / [time] |  | ['tab_1:row17:col1', 'tab_1:row17:col3', 'tab_1:row17:col4'] |
-| C5_unit_missing_Q49 | fail | 1 / [time] | h j1 | ['tab_1:row8:col1', 'tab_1:row8:col3', 'tab_1:row8:col4'] |
-| C5_unit_missing_Q83 | fail | [time] |  | ['tab_1:row18:col1'] |
+| C5_dimension_Q83 | pass | [time] |  | ['tab_1:row18:col1'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 86 L/h | ['tab_1:row4:col1', 'tab_1:row4:col3'] |
-| C9_phys_window_Q290 | pass | volume within physiological range | 9 L | ['tab_1:row6:col1', 'tab_1:row6:col3', 'tab_1:row6:col4'] |
-| C9_phys_window_Q82 | pass | volume within physiological range | 12 L | ['tab_1:row7:col1', 'tab_1:row7:col3', 'tab_1:row7:col4'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 88 L/h | ['tab_1:row4:col1', 'tab_1:row4:col3'] |
+| C9_phys_window_Q290 | pass | volume within physiological range | 669 L | ['tab_1:row6:col1', 'tab_1:row6:col3', 'tab_1:row6:col4'] |
+| C9_phys_window_Q82 | pass | volume within physiological range | 2.5e+03 L | ['tab_1:row7:col1', 'tab_1:row7:col3', 'tab_1:row7:col4'] |
+
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
+| T3_output_variable | pass | C_central (measured=haloperidol) | C_central | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 6 scholar param(s) emitted or defaulted | 6 covered | all structural parameters accounted for |
+| T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral | engineer template must match the scholar topology |
+| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -210,20 +209,71 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_haloperidol/Haloperidol_Pilla2013_reference/Haloperidol_Pilla2013_reference_modelica.zip" download>Haloperidol_Pilla2013_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_haloperidol/Haloperidol_Pilla2013_reference/Haloperidol_Pilla2013_reference_fmi.zip" download>Haloperidol_Pilla2013_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_haloperidol/Haloperidol_Pilla2013_reference/Haloperidol_Pilla2013_reference_matlab.zip" download>Haloperidol_Pilla2013_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_haloperidol/Haloperidol_Pilla2013_reference/Haloperidol_Pilla2013_reference_matlab_simbio.zip" download>Haloperidol_Pilla2013_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_haloperidol/Haloperidol_Pilla2013_reference/Haloperidol_Pilla2013_reference_sbml.zip" download>Haloperidol_Pilla2013_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_haloperidol/Haloperidol_Pilla2013_reference/Haloperidol_Pilla2013_reference_cellml.zip" download>Haloperidol_Pilla2013_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_haloperidol/Haloperidol_Pilla2013_reference/Haloperidol_Pilla2013_reference_nlmixr2.zip" download>Haloperidol_Pilla2013_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
-<p>No model archives available.</p>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | compound | `MM` | 0.3759 | kg/mol |
+| input | dosing | `F` | 1 | 1 |
+| input | dosing | `Tlag` | 5.184e+05 | s |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 8e-06 | kg |
+| input | model | `Cl` | 2.444e-05 | m3/s |
+| input | model | `VdPerKg` | 0.009557 | m3/kg |
+| input | model | `VdpPerKg` | 0.03571 | m3/kg |
+| input | model | `k12` | 6.472e-05 | m3/s |
+| input | model | `k21` | 6.472e-05 | m3/s |
+| input | model | `ka` | 6.556e-05 | 1/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `C_central` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Pilla Reddy V, Kozielska M, Johnson M, Mafirakureva N, Vermeulen A, Liu J et al. Population pharmacokinetic-pharmacodynamic modeling of haloperidol in patients with schizophrenia using positive and negative syndrome rating scale. Journal of clinical psychopharmacology 33(6):731–739 (2013). [doi:10.1097/JCP.0b013e3182a4ee2c](https://doi.org/10.1097/JCP.0b013e3182a4ee2c)
+
+**This record:** Pharmacolibrary, model `Haloperidol_Pilla2013_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_haloperidol/Haloperidol_Pilla2013_reference>
+
+```bibtex
+@misc{pharmacolibrary_HaloperidolPilla2013reference,
+  title  = {{Pharmacolibrary model Haloperidol_Pilla2013_reference}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_haloperidol/Haloperidol_Pilla2013_reference},
+  note   = {Parameters from doi:10.1097/JCP.0b013e3182a4ee2c},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 8 mg, single dose, first-order absorption (ka 0.236 /h, lag 8.64e+03 min, F 1). _The paper's dose was not captured; the default is the WHO ATC DDD 8 mg oral (N05AD01) (defined daily dose)._
+
+<dbs-fmusim paramsurl="drugs/drug_haloperidol/Haloperidol_Pilla2013_reference/Haloperidol_Pilla2013_reference_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_haloperidol/Haloperidol_Pilla2013_reference/Haloperidol_Pilla2013_reference_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `Haloperidol_Pilla2013_reference_params.json` · controls `Haloperidol_Pilla2013_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

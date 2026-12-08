@@ -30,10 +30,14 @@ Xia X, Rabearisoa AH, Jiang X, Dai Z. Bioaccumulation of perfluoroalkyl substanc
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="body_burden_perfluoroundecanoic_acid ct_perfluoroundecanoic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | decreasing ratios of the PFAS body burden (soy peptone) in Daphnia magna | body_burden | 22.0 |  |
 | protein concentration (soy peptone, low concentration) | Ct | 1 | mg L(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_perfluoroundecanoic_acid/PerfluoroundecanoicAcid_Xia2013_reference/PerfluoroundecanoicAcid_Xia2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -145,5 +149,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bperfluoroundecanoic_acid%5D%20PerfluoroundecanoicAcid_Xia2013_reference&body=Drug%3A%20perfluoroundecanoic_acid%0ARecord%3A%20PerfluoroundecanoicAcid_Xia2013_reference%0APaper%3A%20Xia_2013%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_perfluoroundecanoic_acid/PerfluoroundecanoicAcid_Xia2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bperfluoroundecanoic_acid%5D%20PerfluoroundecanoicAcid_Xia2013_reference&amp;body=Drug%3A%20perfluoroundecanoic_acid%0ARecord%3A%20PerfluoroundecanoicAcid_Xia2013_reference%0APaper%3A%20Xia_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_perfluoroundecanoic_acid%2FPerfluoroundecanoicAcid_Xia2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 13:09 UTC</sub>

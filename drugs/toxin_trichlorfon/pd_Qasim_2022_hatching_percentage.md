@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Trichlorfon&quot;,&quot;href&quot;:&quot;drugs/toxin_trichlorfon/&quot;},{&quot;label&quot;:&quot;Qasim_2022 \u00b7 PD hatching percentage&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Trichlorfon_Unni1994_reference&quot;,&quot;label&quot;:&quot;Unni_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trichlorfon/Trichlorfon_Unni1994_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trichlorfon_Woo2021_reference&quot;,&quot;label&quot;:&quot;Woo_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trichlorfon/Trichlorfon_Woo2021_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Trichlorfon_Unni1994_reference&quot;,&quot;label&quot;:&quot;Unni_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trichlorfon/Trichlorfon_Unni1994_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trichlorfon_Woo2021_reference&quot;,&quot;label&quot;:&quot;Woo_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trichlorfon/Trichlorfon_Woo2021_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # hatching percentage — PD  <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span>
@@ -19,6 +19,10 @@
 **As extracted:** Trichlorfon (concentrations from the PK model of Lu_2018::liver_0_5_mg_kg) drives hatching percentage (in %): categorical (graded) response model.
 
 **Model:** No model was generated from this record.
+
+> Trichlorfon concentrations (ppm) were applied to tick eggs and assessed against hatching percentage; the paper does not specify a pharmacodynamic mechanism. The probit-analysis LC95 values were 2.187 ppm in zone 1 and 0.599 ppm in zone 2, with hatchability slopes of −0.748±0.311 and −0.641±0.205, respectively.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
 
 - **paper:** `Qasim_2022`
 - **model family:** `categorical`
@@ -58,6 +62,7 @@ Qasim M et al., Acaricide resistance in Boophilus micro…, Brazilian journal of
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

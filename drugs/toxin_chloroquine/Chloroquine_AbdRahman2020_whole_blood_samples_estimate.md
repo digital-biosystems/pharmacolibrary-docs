@@ -33,6 +33,8 @@ Abd-Rahman AN, Marquart L, Gobeau N, Kümmel A, Simpson JA, Chalon S et al. Popu
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_chloroquine frel_chloroquine cl_f_chloroquine v1_f_chloroquine q_chloroquine clm_f_chloroquine q_f_chloroquine v2_f_chloroquine cmax_chloroquine tmax_chloroquine auc_chloroquine t1_2z_chloroquine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | ka, hour−1 | kabs | 0.574 | hour−1 | 18 |
@@ -47,6 +49,8 @@ Abd-Rahman AN, Marquart L, Gobeau N, Kümmel A, Simpson JA, Chalon S et al. Popu
 | CQ tmax, hour | tmax | 4.0 | hour | 4.0 |
 | CQ AUC0-inf, µmol∙h/L | AUC∞ | 509 | b | 509 |
 | CQ t12, hour | t1/2z | 156 | hour | 156 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_chloroquine/Chloroquine_AbdRahman2020_whole_blood_samples_estimate/Chloroquine_AbdRahman2020_whole_blood_samples_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -198,5 +202,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bchloroquine%5D%20Chloroquine_AbdRahman2020_whole_blood_samples_estimate&body=Drug%3A%20chloroquine%0ARecord%3A%20Chloroquine_AbdRahman2020_whole_blood_samples_estimate%0APaper%3A%20Abd-Rahman_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_chloroquine/Chloroquine_AbdRahman2020_whole_blood_samples_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bchloroquine%5D%20Chloroquine_AbdRahman2020_whole_blood_samples_estimate&amp;body=Drug%3A%20chloroquine%0ARecord%3A%20Chloroquine_AbdRahman2020_whole_blood_samples_estimate%0APaper%3A%20Abd-Rahman_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_chloroquine%2FChloroquine_AbdRahman2020_whole_blood_samples_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 05:11 UTC</sub>

@@ -96,5 +96,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbioallethrin%5D%20pd_Garc_a_2017_growth_inhibition&body=Drug%3A%20bioallethrin%0ARecord%3A%20pd_Garc_a_2017_growth_inhibition%0APaper%3A%20Garc%C3%ADa_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_bioallethrin/pd_Garc_a_2017_growth_inhibition%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbioallethrin%5D%20pd_Garc_a_2017_growth_inhibition&amp;body=Drug%3A%20bioallethrin%0ARecord%3A%20pd_Garc_a_2017_growth_inhibition%0APaper%3A%20Garc%C3%ADa_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bioallethrin%2Fpd_Garc_a_2017_growth_inhibition%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [bioallethrin](drugs/drug_bioallethrin/)</sub>

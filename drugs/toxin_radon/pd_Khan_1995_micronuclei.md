@@ -83,6 +83,7 @@ Verdict <span class="pk-badge pk-badge--blue">Simulated</span>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_radon/Radon_Khan1995_PD_micronuclei/Radon_Khan1995_PD_micronuclei_sbml.zip" download>Radon_Khan1995_PD_micronuclei_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_radon/Radon_Khan1995_PD_micronuclei/Radon_Khan1995_PD_micronuclei_cellml.zip" download>Radon_Khan1995_PD_micronuclei_cellml.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -108,5 +109,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bradon%5D%20pd_Khan_1995_micronuclei&body=Drug%3A%20radon%0ARecord%3A%20pd_Khan_1995_micronuclei%0APaper%3A%20Khan_1995%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_radon/pd_Khan_1995_micronuclei%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bradon%5D%20pd_Khan_1995_micronuclei&amp;body=Drug%3A%20radon%0ARecord%3A%20pd_Khan_1995_micronuclei%0APaper%3A%20Khan_1995%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_radon%2Fpd_Khan_1995_micronuclei%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Radon](drugs/toxin_radon/)</sub>

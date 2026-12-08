@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Maneb concentrations were related to tadpole survival over 120 hours using probit analysis to calculate lethal concentrations, with an LC50 of 1.966 mg L-1 for B. bufo. The paper does not specify a mechanistic pharmacodynamic model or rate parameters beyond this static concentration-response analysis.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Gürkan_2015`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

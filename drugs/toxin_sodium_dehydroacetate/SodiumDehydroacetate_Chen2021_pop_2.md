@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Sodium dehydroacetate&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_dehydroacetate/&quot;},{&quot;label&quot;:&quot;Chen_2021 \u00b7 pop_2&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SodiumDehydroacetate_Chen2021_pop&quot;,&quot;label&quot;:&quot;Chen_2021_pop&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_dehydroacetate/SodiumDehydroacetate_Chen2021_pop.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumDehydroacetate_Chen2021_pop_2&quot;,&quot;label&quot;:&quot;Chen_2021_pop_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_dehydroacetate/SodiumDehydroacetate_Chen2021_pop_2.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;SodiumDehydroacetate_Liu2018_reference&quot;,&quot;label&quot;:&quot;Liu_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_dehydroacetate/SodiumDehydroacetate_Liu2018_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumDehydroacetate_Zhang2024_reference&quot;,&quot;label&quot;:&quot;Zhang_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_dehydroacetate/SodiumDehydroacetate_Zhang2024_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SodiumDehydroacetate_Liu2018_reference&quot;,&quot;label&quot;:&quot;Liu_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_dehydroacetate/SodiumDehydroacetate_Liu2018_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumDehydroacetate_Chen2021_pop&quot;,&quot;label&quot;:&quot;Chen_2021_pop&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_dehydroacetate/SodiumDehydroacetate_Chen2021_pop.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SodiumDehydroacetate_Chen2021_pop_2&quot;,&quot;label&quot;:&quot;Chen_2021_pop_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_dehydroacetate/SodiumDehydroacetate_Chen2021_pop_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;SodiumDehydroacetate_Zhang2024_reference&quot;,&quot;label&quot;:&quot;Zhang_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_sodium_dehydroacetate/SodiumDehydroacetate_Zhang2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Sodium dehydroacetate — `SodiumDehydroacetate_Chen2021_pop_2`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM popPK screen).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM popPK screen).">rat</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> The model does not reproduce the paper's terminal half-life (paper 60, model 17.7); the model does not reproduce the paper's time of the peak (tmax) (paper 60, model 0.183).
 
-<div class="pk-model-meta" hidden drug="Sodium dehydroacetate" model-id="SodiumDehydroacetate_Chen2021_pop_2" status="extracted" stale="false" population="male and female Wistar rats" measured-compound="Sodium dehydroacetate" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Sodium dehydroacetate" model-id="SodiumDehydroacetate_Chen2021_pop_2" status="needs_review" stale="false" population="male and female Wistar rats" measured-compound="Sodium dehydroacetate" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Chen X, Hao F, Zhang M, Xiao J, Zhao W, Zhao Z et al. Sex Metabolic Differences and Effects on Blood Coagulation Among Rats Exposed to Sodium Dehydroacetate. Frontiers in pharmacology 12:727084 (2021).
@@ -33,6 +33,8 @@ Chen X, Hao F, Zhang M, Xiao J, Zhao W, Zhao Z et al. Sex Metabolic Differences 
 <figure class="pk-models-diagram"><img src="drugs/toxin_sodium_dehydroacetate/SodiumDehydroacetate_Chen2021_pop_2/SodiumDehydroacetate_Chen2021_pop_2.svg" alt="SodiumDehydroacetate_Chen2021_pop_2 diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_sodium_dehydroacetate tmax_sodium_dehydroacetate cmax_sodium_dehydroacetate auc_sodium_dehydroacetate v_sodium_dehydroacetate cl_sodium_dehydroacetate mrt_sodium_dehydroacetate"></div>
 
 | label | parameter | value | unit |
@@ -49,7 +51,7 @@ Chen X, Hao F, Zhang M, Xiao J, Zhao W, Zhao Z et al. Sex Metabolic Differences 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM popPK screen).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM popPK screen).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,9 +61,13 @@ Chen X, Hao F, Zhang M, Xiao J, Zhao W, Zhao Z et al. Sex Metabolic Differences 
 
 ### Reviewer guidance
 
+**The model does not reproduce the paper's terminal half-life (paper 60, model 17.7); the model does not reproduce the paper's time of the peak (tmax) (paper 60, model 0.183).**
+
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — sodium dehydroacetate: t1/2z 18.9 h, tmax 0.85 h, Cmax 322 mg/L, AUC 7.56e+03 mg/L*h, V 0.51 L/kg, CL 0.02 L/h/kg, MRT 25.6 h.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -135,6 +141,23 @@ _All readers agree on the compared fields of this record._
 | C9_phys_window_Q22 | pass | clearance within physiological range | 1.4 L/h | ['T2:row1:col6', 'Chen_2021_table_4:row1:col7', 'Chen_2021_table_4:row3:col7', 'Chen_2021_table_4:row5:col7', 'Chen_2021_table_4:row7:col7'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 35.7 L | ['T2:row1:col5', 'Chen_2021_table_4:row1:col6', 'Chen_2021_table_4:row3:col6', 'Chen_2021_table_4:row5:col6', 'Chen_2021_table_4:row7:col6'] |
 
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | C_central (measured=Sodium dehydroacetate) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (11 of 11 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
+| T1_cmax | reference | skipped | 50 | 0.3909 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 54 | 0.3909 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_t_half_terminal | reference | fail | 60 | 17.67 | 0.2946 | reported 60.0 →SI vs simulated h |
+| T1_tmax | reference | fail | 60 | 0.1833 | 0.0031 | reported 60.0 →SI vs simulated h |
+| T1_tmax | reference | fail | 67 | 0.1833 | 0.0027 | reported 67.0 →SI vs simulated h |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -155,6 +178,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_sodium_dehydroacetate/SodiumDehydroacetate_Chen2021_pop_2/SodiumDehydroacetate_Chen2021_pop_2_matlab_simbio.zip" download>SodiumDehydroacetate_Chen2021_pop_2_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_sodium_dehydroacetate/SodiumDehydroacetate_Chen2021_pop_2/SodiumDehydroacetate_Chen2021_pop_2_sbml.zip" download>SodiumDehydroacetate_Chen2021_pop_2_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_sodium_dehydroacetate/SodiumDehydroacetate_Chen2021_pop_2/SodiumDehydroacetate_Chen2021_pop_2_cellml.zip" download>SodiumDehydroacetate_Chen2021_pop_2_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

@@ -31,12 +31,16 @@ Du L, Wenning LA, Carvalho B, Duley L, Brookfield KF, Witjes H et al. Alternativ
 <figure class="pk-models-diagram"><img src="drugs/toxin_magnesium_sulfate/MagnesiumSulfate_Du2019_reference/MagnesiumSulfate_Du2019_reference.svg" alt="MagnesiumSulfate_Du2019_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="d1_magnesium theta_q341_im_magnesium cl_magnesium v_magnesium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 12 g in 120 min 3 g/h × 12 h | D1 | 0.17 | h |
 | theta_q341_im | theta_q341_im | 1.2 |  |
 | Model estimated clearance | CL | 3.72 | L/h |
 | distribution volume | V | 32.4 | L/85 kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_magnesium_sulfate/MagnesiumSulfate_Du2019_reference/MagnesiumSulfate_Du2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 
@@ -151,6 +155,7 @@ The base model was simulated, not the covariate effects the record defines.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_magnesium_sulfate/MagnesiumSulfate_Du2019_reference/MagnesiumSulfate_Du2019_reference_matlab_simbio.zip" download>MagnesiumSulfate_Du2019_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_magnesium_sulfate/MagnesiumSulfate_Du2019_reference/MagnesiumSulfate_Du2019_reference_sbml.zip" download>MagnesiumSulfate_Du2019_reference_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_magnesium_sulfate/MagnesiumSulfate_Du2019_reference/MagnesiumSulfate_Du2019_reference_cellml.zip" download>MagnesiumSulfate_Du2019_reference_cellml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -206,5 +211,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmagnesium_sulfate%5D%20MagnesiumSulfate_Du2019_reference&body=Drug%3A%20magnesium_sulfate%0ARecord%3A%20MagnesiumSulfate_Du2019_reference%0APaper%3A%20Du_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_magnesium_sulfate/MagnesiumSulfate_Du2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmagnesium_sulfate%5D%20MagnesiumSulfate_Du2019_reference&amp;body=Drug%3A%20magnesium_sulfate%0ARecord%3A%20MagnesiumSulfate_Du2019_reference%0APaper%3A%20Du_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_magnesium_sulfate%2FMagnesiumSulfate_Du2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-19 12:17 UTC</sub>

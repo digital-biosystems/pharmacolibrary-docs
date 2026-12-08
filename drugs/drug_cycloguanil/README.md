@@ -67,7 +67,7 @@ Cycloguanil is a biguanide antimalarial used to treat malaria.
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 20:35 | 0:07 | 1/3/0 | 0/0/0 | 2/0/9 | 4,007/188 | einfracz / qwen3.8-27b | 21 | 1/18 | 21/0 | 1 |
+| 2026-12-07 05:57 | 0:01 | 1/3/0 | 0/0/0 | 2/0/9 | 1,623/72 | einfracz / qwen3.8-27b | 21 | 1/18 | 21/0 | 1 |
 
 ## Coverage
 
@@ -97,7 +97,7 @@ _14 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Kaneko_1999.pdf` | Kaneko A et al., Intrinsic efficacy of proguanil against…, The Journal of infectious d… (1999) | pgx | 5 | [10.1086/314683](https://doi.org/10.1086/314683) | [10068594](https://www.ncbi.nlm.nih.gov/pubmed/10068594) | metadata signals extractable PGX data (CYP2C19) |
 | `Partovian_1995.pdf` | Partovian C et al., Comparison of chloroguanide and mepheny…, Clinical pharmacology and t… (1995) | pgx | 5 | [10.1016/0009-9236(95)90241-4](https://doi.org/10.1016/0009-9236(95)90241-4) | [7554698](https://www.ncbi.nlm.nih.gov/pubmed/7554698) | metadata signals extractable PGX data (CYP2C19) |
 
-<sub>queue written 2026-11-23 20:35 UTC</sub>
+<sub>queue written 2026-12-07 05:57 UTC</sub>
 
 ## Screened and excluded
 
@@ -129,6 +129,7 @@ _14 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Brosen_2015 | not_relevant | 5 | 2 | The paper reports that CYP2C19 poor metabolizers have impaired bioactivation of proguanil to cycloguanil, but does not provide quantitative PK/PD parameter data for cycloguanil itself in a dedicated study. |
 | popPK | Brøsen_1991 | irrelevant | 0 | 0 | The paper is a review of cytochrome P450 polymorphisms and only mentions cycloguanil as a metabolite of proguanil in the context of metabolic phenotype, without providing any quantitative pharmacokinetic parameters. |
 | PGx | Brøsen_1991 | not_relevant | 6 | 3 | The paper mentions that proguanil conversion to cycloguanil is reduced in mephenytoin poor metabolizers, but it does not provide specific quantitative PK/PD parameter data or fitted effect sizes. |
+| popPK | Butler_2024_PAGE_2 | irrelevant | 0 | 0 | This is a predictive model of drug partitioning into breast milk (M/P ratio), not a pharmacokinetic study reporting disposition parameters (CL, V, ka) for cycloguanil. |
 | popPK | Canevarolo_2026 | irrelevant | 0 | 0 | The paper is a genomic and epigenomic analysis of multiple myeloma and does not contain any pharmacokinetic data for cycloguanil. |
 | PGx | Canevarolo_2026 | not_relevant | 0 | 0 | The paper discusses multidrug resistance mechanisms in multiple myeloma but does not mention cycloguanil or its specific pharmacokinetic/pharmacodynamic parameters. |
 | popPK | Chotsiri_2021 | irrelevant | 0 | 0 | This is a population PK study of piperaquine in pregnant women; cycloguanil is only mentioned as a comparator drug with no PK parameters for it. |

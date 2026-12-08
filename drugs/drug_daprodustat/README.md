@@ -40,6 +40,7 @@ It is given by mouth as a tablet. It is authorized in the European Union, Japan,
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Bailey_2019_Hgb](drugs/drug_daprodustat/pd_Bailey_2019_Hgb.md) | hemoglobin ← daprodustat · direct Emax (saturable) effect | — | Bailey CK et al., A randomized, 29-day, dose-ranging, eff…, BMC nephrology (2019) | [10.1186/s12882-019-1547-z](https://doi.org/10.1186/s12882-019-1547-z) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [VanNoort_2023_PAGE_2_Hgb](drugs/drug_daprodustat/pd_VanNoort_2023_PAGE_2_Hgb.md) | Hemoglobin (Hgb) ← daprodustat · indirect response — drug stimulates the production of Hemoglobin (Hgb) | — | Martijn van Noort et al., Population dose-Hgb modelling of Jesduv…, PAGE (2023) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,7 +54,7 @@ It is given by mouth as a tablet. It is authorized in the European Union, Japan,
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 20:53 | 2:58 | 1/0/0 | 1/0/0 | 0/0/0 | 56,199/5,522 | ollama / qwen3.8:27b-mtp-q8_0 | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 08:25 | 0:00 | 1/0/0 | 2/0/0 | 0/0/0 | 2,875/30 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
@@ -68,16 +69,17 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Mahar_2024.pdf` | Mahar KM et al., Integrated Population Pharmacokinetics…, Clinical pharmacokinetics (2024) | popPK | 10 | [10.1007/s40262-024-01417-9](https://doi.org/10.1007/s40262-024-01417-9) | [39259485](https://pubmed.ncbi.nlm.nih.gov/39259485) | The paper reports a population pharmacokinetic model for daprodustat with specific numeric values for oral clearance (24.6 L/h) and volume of distribution (26.9 L) provided in the abstract. |
+| `Goulooze_2023_PAGE_2.pdf` | Sebastiaan C. Goulooze et al., Population pharmacokinetics of Jesduvro…, PAGE (2023) | popPK | 10 |  |  | The paper describes a population PK model for daprodustat and reports specific covariate effects (clearance reduction % and absorption rate differences), but the primary numeric parameter values (CL, V, Q, ka) are likely in the full text or supplementary material not fully displayed here. |
 | `Janssens_2021.pdf` | Janssens LK et al., Sensing an Oxygen Sensor: Development a…, Analytical chemistry (2021) | pd | 4 | [10.1021/acs.analchem.1c02923](https://doi.org/10.1021/acs.analchem.1c02923) | [34677954](https://www.ncbi.nlm.nih.gov/pubmed/34677954) | metadata signals extractable PD data (EC50) |
 
-<sub>queue written 2026-10-05 20:51 UTC</sub>
+<sub>queue written 2026-12-07 08:25 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Bailey_2019 | relevant | 4 | 5 | The paper reports standard non-compartmental PK parameters (Cmax, AUC, t1/2) for daprodustat in Table S5, but lacks compartmental model parameters (CL, V, Q) required for population PK extraction. |
+| popPK | Goulooze_2023_PAGE_2 | relevant | 10 | 4 | The paper describes a population PK model for daprodustat and reports specific covariate effects (clearance reduction % and absorption rate differences), but the primary numeric parameter values (CL, V, Q, ka) are likely in the full text or supplementary material not fully displayed here. |
 | popPK | Janssens_2021 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic assay measuring HIF heterodimerization and potency (EC50), not pharmacokinetic disposition parameters. |
 | popPK | Mahar_2026 | relevant | 8 | 2 | The paper describes a population PK model for daprodustat and reports specific covariate effects (e.g., 42% reduction in clearance with clopidogrel, 46% higher ka in non-dialysis patients), but the primary numeric parameter estimates (CL, V, Q, ka values) are not explicitly listed in the provided text. |
 
@@ -85,5 +87,5 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdaprodustat%5D&body=Drug%3A%20daprodustat%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_daprodustat/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdaprodustat%5D&amp;body=Drug%3A%20daprodustat%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_daprodustat%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-05 20:51 UTC</sub>

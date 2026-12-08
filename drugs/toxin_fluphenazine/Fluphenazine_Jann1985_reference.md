@@ -27,11 +27,15 @@ Jann MW, Ereshefsky L, Saklad SR. Clinical pharmacokinetics of the depot antipsy
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_fluphenazine cl_ratio_fluphenazine v_fluphenazine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean apparent half-life after multiple injections of fluphenazine decanoate | t1/2z | 14.3 | days |
 | Cigarette smoking | CL_ratio | 2.33 | -fold increase in the clearance |
 | Larger values of Vd (e.g.) | V | 3.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_fluphenazine/Fluphenazine_Jann1985_reference/Fluphenazine_Jann1985_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -165,6 +169,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_fluphenazine/Fluphenazine_Jann1985_reference/Fluphenazine_Jann1985_reference_sbml.zip" download>Fluphenazine_Jann1985_reference_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_fluphenazine/Fluphenazine_Jann1985_reference/Fluphenazine_Jann1985_reference_cellml.zip" download>Fluphenazine_Jann1985_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -216,5 +221,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfluphenazine%5D%20Fluphenazine_Jann1985_reference&body=Drug%3A%20fluphenazine%0ARecord%3A%20Fluphenazine_Jann1985_reference%0APaper%3A%20Jann_1985%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_fluphenazine/Fluphenazine_Jann1985_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluphenazine%5D%20Fluphenazine_Jann1985_reference&amp;body=Drug%3A%20fluphenazine%0ARecord%3A%20Fluphenazine_Jann1985_reference%0APaper%3A%20Jann_1985%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_fluphenazine%2FFluphenazine_Jann1985_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 09:17 UTC</sub>

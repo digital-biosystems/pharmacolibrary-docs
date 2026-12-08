@@ -48,6 +48,7 @@ Cabozantinib is a protein kinase inhibitor used to treat kidney cancer, medullar
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: cross_check_disputed</sub> | [Tan_2024_estimates_in_the_registration_file](drugs/drug_cabozantinib/Cabozantinib_Tan2024_estimates_in_the_registration_file.md) | ▶ model + simulator | 2-compartment, oral | 7 (+1 cov.) | Tan Z et al., Population Pharmacokinetics of Cabozant…, Clinical pharmacokinetics (2024) | [10.1007/s40262-024-01379-y](https://doi.org/10.1007/s40262-024-01379-y) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q27 — no SI value to build from</sub> | [↳ estimates_of_the_final_poppk_model_rse](drugs/drug_cabozantinib/Cabozantinib_Tan2024_estimates_of_the_final_poppk_model_rse.md) | — | 2-compartment (no model) | 7 (+1 cov.) |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Tran_2023_reference](drugs/drug_cabozantinib/Cabozantinib_Tran2023_reference.md) | — | 1-compartment (no model) | 2 | Tran BD et al., Cabozantinib exposure-response analysis…, Cancer chemotherapy and pha… (2023) | [10.1007/s00280-022-04500-9](https://doi.org/10.1007/s00280-022-04500-9) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Tan_2022_PAGE_reference](drugs/drug_cabozantinib/Cabozantinib_Tan2022_reference.md) | — | 1-compartment (no model) | 0 | Zhiyuan Tan et al., Population Pharmacokinetics of cabozant…, PAGE (2022) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -55,6 +56,7 @@ Cabozantinib is a protein kinase inhibitor used to treat kidney cancer, medullar
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Castellano_2020_AEs](drugs/drug_cabozantinib/pd_Castellano_2020_AEs.md) | adverse events ← cabozantinib · stimulation effect | — | Castellano D et al., Exposure-response modeling of cabozanti…, Cancer treatment reviews (2020) | [10.1016/j.ctrv.2020.102062](https://doi.org/10.1016/j.ctrv.2020.102062) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Castellano_2020_dose_reduction](drugs/drug_cabozantinib/pd_Castellano_2020_dose_reduction.md) | dose reduction ← cabozantinib · stimulation effect | — | Castellano D et al., Exposure-response modeling of cabozanti…, Cancer treatment reviews (2020) | [10.1016/j.ctrv.2020.102062](https://doi.org/10.1016/j.ctrv.2020.102062) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Chen_2018_PAGE_antitumor_activity](drugs/drug_cabozantinib/pd_Chen_2018_PAGE_antitumor_activity.md) | antitumor activity ← cabozantinib · disease-progression model | — | Wenjun Chen et al., Modeling the antitumor efficacy and pha…, PAGE (2018) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lacy_2018_2_Dose_modifications](drugs/drug_cabozantinib/pd_Lacy_2018_2_Dose_modifications.md) | Dose modifications ← cabozantinib · direct log-linear effect | — | Lacy S et al., Population exposure-response analysis o…, Cancer chemotherapy and pha… (2018) | [10.1007/s00280-018-3579-7](https://doi.org/10.1007/s00280-018-3579-7) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lacy_2018_2_SOD](drugs/drug_cabozantinib/pd_Lacy_2018_2_SOD.md) | Sum of tumor diameter ← cabozantinib · disease-progression model | — | Lacy S et al., Population exposure-response analysis o…, Cancer chemotherapy and pha… (2018) | [10.1007/s00280-018-3579-7](https://doi.org/10.1007/s00280-018-3579-7) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Miles_2016_target_lesion_tumor_size](drugs/drug_cabozantinib/pd_Miles_2016_target_lesion_tumor_size.md) | target lesion tumor size ← cabozantinib · direct Emax (saturable) effect | — | Miles DR et al., Population pharmacokinetic/pharmacodyna…, Anti-cancer drugs (2016) | [10.1097/CAD.0000000000000330](https://doi.org/10.1097/CAD.0000000000000330) |
@@ -97,24 +99,14 @@ Cabozantinib is a protein kinase inhibitor used to treat kidney cancer, medullar
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 23:45 | 0:42 | 9/0/0 | 31/0/0 | 0/0/0 | 38,100/6,620 | einfracz / qwen3.8-27b | 10 | 2/8 | 9/1 | 0 |
+| 2026-12-07 15:54 | 0:13 | 9/1/0 | 32/0/0 | 0/0/0 | 7,213/1,479 | einfracz / qwen3.8-27b | 10 | 2/8 | 9/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 25 matched, 20 returned
-- **screened:** 9  ·  **relevant:** 9
-- **records:** 9  ·  extracted 2  ·  needs review 7  ·  rejected 0  ·  stale 0
+- **screened:** 10  ·  **relevant:** 10
+- **records:** 10  ·  extracted 2  ·  needs review 7  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Tahtsidou_2026_PAGE.pdf` | Chrisoula Tahtsidou et al., FROM CAPILLARY TO CLINIC: MODEL-BASED T…, PAGE (2026) | popPK | 10 |  |  | The paper reports a population pharmacokinetic model for cabozantinib with a specific estimate for apparent clearance (CL/F) of 3.44 L/h. |
-
-<sub>queue written 2026-12-06 23:44 UTC</sub>
 
 ## Screened and excluded
 
@@ -125,6 +117,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Castellano_2020 | irrelevant | 2 | 0 | This review discusses exposure-response analyses but reports no numeric cabozantinib disposition parameters in the provided evidence. |
 | popPK | Chen_2018 | relevant | 8 | 2 | The paper reports quantitative PK parameters (clearance) for cabozantinib in mouse xenograft models, but the specific numeric values are not present in the provided abstract/evidence text. |
 | PGx | Chen_2018 | not_relevant | 0 | 0 | The paper describes PK/PD modeling of a drug interaction between docetaxel and cabozantinib in mice, but does not investigate the effect of gene variants, genotypes, or phenotypes on these parameters. |
+| popPK | Chen_2018_PAGE | relevant | 4 | 0 | Study reports a one-compartment PK model for cabozantinib in mice, but no numeric parameter values are provided in the evidence. |
 | popPK | DAngelo_2020 | irrelevant | 2 | 9 | This is a review, not an original PK study, though readable cabozantinib disposition values are present in the text. |
 | popPK | Haas_2026_PAGE | irrelevant | 4 | 1 | The study focuses on patient-reported symptom burden models using post-hoc PK estimates as covariates, but no quantitative PK parameter values (CL, V, etc.) for cabozantinib are reported in the text. |
 | popPK | Hamuro_2022 | irrelevant | 0 | 0 | The study is an exposure-response analysis of nivolumab efficacy and safety, with cabozantinib serving only as a co-administered drug without reporting its own PK parameters. |
@@ -145,4 +138,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcabozantinib%5D&amp;body=Drug%3A%20cabozantinib%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cabozantinib%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-06 23:44 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 10:06 UTC</sub>

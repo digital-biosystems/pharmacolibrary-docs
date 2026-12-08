@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Chlorpyrifos oxon's Km parameter value 16.1 has a unit microM that conflicts with its required dimension for a structural parameter.
 
 <div class="pk-model-meta" hidden drug="Chlorpyrifos oxon" model-id="ChlorpyrifosOxon_Sultatos1984_reference" status="rejected" stale="false" population="Mice" measured-compound="Chlorpyrifos oxon" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -53,9 +53,13 @@ Sultatos LG, Shao M, Murphy SD. The role of hepatic biotransformation in mediati
 
 ### Reviewer guidance
 
+**Chlorpyrifos oxon's Km parameter value 16.1 has a unit microM that conflicts with its required dimension for a structural parameter.**
+
+The Km value of 16.1 microM for chlorpyrifos oxon was rejected because microM is a concentration unit, while the structural parameter requires a mass/volume dimension. This dimensional mismatch makes the parameter incompatible with the model structure. Additionally, the record was constructed from the abstract alone, meaning the reported summary statistics for Km and Vmax stood in for fitted model parameters. Extracted — chlorpyrifos oxon: Km 16.1 microM, Vmax 263 nmol/liver/min.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has chlorpyrifos → chlorpyrifos oxon (oxidative activation); chlorpyrifos → 3,5,6-trichloro-2-pyridinol (oxidative detoxification); chlorpyrifos oxon → 3,5,6-trichloro-2-pyridinol (hydrolysis), the second reading chlorpyrifos → chlorpyrifos oxon (oxidative activation); chlorpyrifos oxon → 3,5,6-trichloro-2-pyridinol (hydrolysis); chlorpyrifos → 3,5,6-trichloro-2-pyridinol (oxidative detoxification); it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

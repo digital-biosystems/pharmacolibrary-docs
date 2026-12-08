@@ -54,6 +54,7 @@ Nifedipine is a dihydropyridine calcium channel blocker used to treat angina, hy
 | <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Kiriyama_2024_BP](drugs/drug_nifedipine/pd_Kiriyama_2024_BP.md) | blood pressure ← nifedipine · indirect response — drug inhibits the production of blood pressure | ▶ model + simulator | Kiriyama A et al., Exploring the multiple effects of nifed…, Pharmacology research & per… (2024) | [10.1002/prp2.1249](https://doi.org/10.1002/prp2.1249) |
 | <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Kiriyama_2024_HR](drugs/drug_nifedipine/pd_Kiriyama_2024_HR.md) | heart rate ← nifedipine · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Kiriyama A et al., Exploring the multiple effects of nifed…, Pharmacology research & per… (2024) | [10.1002/prp2.1249](https://doi.org/10.1002/prp2.1249) |
 | <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Kiriyama_2024_QT](drugs/drug_nifedipine/pd_Kiriyama_2024_QT.md) | QT interval ← nifedipine · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Kiriyama A et al., Exploring the multiple effects of nifed…, Pharmacology research & per… (2024) | [10.1002/prp2.1249](https://doi.org/10.1002/prp2.1249) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Vasyutin_2022_PAGE_TPR](drugs/drug_nifedipine/pd_Vasyutin_2022_PAGE_TPR.md) | total peripheral resistance ← nifedipine · direct Emax (saturable) effect | — | Igor Vasyutin et al., Deciphering the mechanisms of drug effe…, PAGE (2022) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Liu_2022_SBP](drugs/drug_nifedipine/pd_Liu_2022_SBP.md) | systolic blood pressure ← nifedipine · direct Emax (saturable) effect | ▶ model + simulator | Liu H et al., Application of physiologically-based ph…, Frontiers in pharmacology (2022) | [10.3389/fphar.2022.970539](https://doi.org/10.3389/fphar.2022.970539) |
 
 <details class="legend">
@@ -68,7 +69,7 @@ Nifedipine is a dihydropyridine calcium channel blocker used to treat angina, hy
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:35 | 0:00 | 3/4/0 | 4/0/0 | 0/0/0 | 2,212/86 | einfracz / qwen3.8-27b | 5 | 2/3 | 4/1 | 0 |
+| 2026-12-07 16:43 | 0:01 | 3/4/0 | 5/0/0 | 0/0/0 | 3,993/105 | einfracz / qwen3.8-27b | 5 | 2/3 | 4/1 | 0 |
 
 ## Coverage
 
@@ -82,12 +83,14 @@ Nifedipine is a dihydropyridine calcium channel blocker used to treat angina, hy
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Fattinger_1991 | irrelevant | 0 | 0 | The study reports population pharmacokinetic parameters for quinidine, with nifedipine only mentioned as a co-administered drug that did not significantly affect quinidine's kinetics. |
+| popPK | Feng_2018_PAGE_2 | irrelevant | 1 | 0 | The paper describes a methodology for IVIVC modeling using nifedipine data but does not report specific quantitative PK parameter values (CL, V, etc.) in the provided evidence. |
 | popPK | Guerciolini_1997 | irrelevant | 0 | 0 | The paper discusses the mechanism of action of orlistat and only mentions that it does not affect the pharmacokinetics of nifedipine, without providing any quantitative PK parameters for nifedipine. |
 | popPK | Horgan_1991 | irrelevant | 0 | 0 | The study investigates the mechanism of endothelin-1-induced vasoconstriction in guinea pig lungs, using nifedipine only as a pharmacological tool to block the second phase of the response, rather than measuring nifedipine's pharmacokinetic parameters. |
 | popPK | Lemmer_1997 | irrelevant | 1 | 0 | The text is a review discussing general chronopharmacological concepts and mentions nifedipine only as an example of a drug with daily kinetic variations, without providing any specific quantitative PK parameter values. |
 | popPK | Mohammed_2020 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological investigation of magnesium sulfate's effects on chicken ductus arteriosus, using nifedipine only as a tool compound (L-type calcium channel blocker) and reporting no pharmacokinetic parameters for nifedipine. |
 | popPK | Niu_2021 | relevant | 8 | 2 | The study develops a PBPK model for nifedipine, but specific quantitative disposition parameters (CL, V, Q) are not explicitly listed in the provided text, only predicted exposure changes (Cmax/AUC folds). |
 | popPK | Smith_2024 | irrelevant | 0 | 0 | The study is a clinical efficacy trial comparing blood pressure outcomes, not a pharmacokinetic study reporting disposition parameters. |
+| popPK | Vasyutin_2022_PAGE | irrelevant | 2 | 0 | The study focuses on pharmacodynamic modeling of cardiovascular telemetry (HR, MAP) in rats, and while PK data for nifedipine was used as input, no quantitative PK parameter values (CL, V, etc.) are reported in the evidence. |
 | popPK | Vu_2026_PAGE | irrelevant | 2 | 0 | The study is a methodological PBPK modeling paper using nifedipine only as a validation case for an enzyme kinetics framework, reporting prediction metrics (RMSE, AFE) rather than explicit population PK parameter estimates (CL, V, Q, ka). |
 | popPK | Wasilewicz_2024 | irrelevant | 0 | 0 | The study investigates the postsynaptic effects of a Drosophila neuropeptide, using nifedipine only as a pharmacological tool to block L-type channels, not as the subject of pharmacokinetic analysis. |
 | popPK | Yukawa_2001 | irrelevant | 0 | 0 | The study reports population pharmacokinetic parameters for digoxin, not nifedipine (nifedipine is only mentioned as a co-administered drug affecting digoxin clearance). |

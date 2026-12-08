@@ -34,6 +34,8 @@ Clarithromycin is a macrolide antibiotic used to treat infections such as pneumo
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Singh_2025_RLU](drugs/drug_clarithromycin/pd_Singh_2025_RLU.md) | relative light units ← clarithromycin · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Singh S et al., Repurposing drugs to advance the treatm…, Antimicrobial agents and ch… (2025) | [10.1128/aac.00029-25](https://doi.org/10.1128/aac.00029-25) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Villani_2023_PAGE_bacterial_growth](drugs/drug_clarithromycin/pd_Villani_2023_PAGE_bacterial_growth.md) | bacterial growth ← clarithromycin · disease-progression model | — | Umberto Villani et al., Model-based rationale for the in vitro…, PAGE (2023) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Villani_2023_PAGE_bacterial_killing](drugs/drug_clarithromycin/pd_Villani_2023_PAGE_bacterial_killing.md) | bacterial killing ← clarithromycin · direct sigmoid Emax (Hill) effect | — | Umberto Villani et al., Model-based rationale for the in vitro…, PAGE (2023) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Zhang_2023_rGr](drugs/drug_clarithromycin/pd_Zhang_2023_rGr.md) | cell growth rate ← clarithromycin · direct sigmoid Emax (Hill) effect | — | Zhang Q et al., The influence of pH and dissolved organ…, The Science of the total en… (2023) | [10.1016/j.scitotenv.2023.166781](https://doi.org/10.1016/j.scitotenv.2023.166781) |
 
 <details class="legend">
@@ -48,7 +50,7 @@ Clarithromycin is a macrolide antibiotic used to treat infections such as pneumo
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 10:47 | 12:34 | 1/0/0 | 2/0/0 | 0/0/0 | 293,730/27,088 | ollama / qwen3.8:27b-mtp-q8_0 | 20 | 4/16 | 19/1 | 0 |
+| 2026-12-07 17:40 | 0:00 | 1/0/0 | 4/0/0 | 0/0/0 | 1,163/67 | einfracz / qwen3.8-27b | 20 | 4/16 | 19/1 | 0 |
 
 ## Coverage
 
@@ -59,12 +61,10 @@ Clarithromycin is a macrolide antibiotic used to treat infections such as pneumo
 
 ## Full-text requests
 
-_23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_21 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Poapolathep_2022.pdf` | Poapolathep S et al., Pharmacokinetic profiles of clarithromy…, Journal of veterinary pharm… (2022) | popPK | 10 | [10.1111/jvp.13034](https://doi.org/10.1111/jvp.13034) | [34845734](https://pubmed.ncbi.nlm.nih.gov/34845734) | The study reports quantitative PK parameters (t1/2, F%, protein binding) for clarithromycin in crocodiles, but specific values for clearance (CL) and volume (V) are not explicitly listed in the provided text. |
-| `Methaneethorn_2014.pdf` | Methaneethorn J et al., A pharmacokinetic drug-drug interaction…, Annual International Confer… (2014) | popPK | 8 | [10.1109/EMBC.2014.6944922](https://doi.org/10.1109/EMBC.2014.6944922) | [25571290](https://pubmed.ncbi.nlm.nih.gov/25571290) | The paper describes a compartmental PK model for clarithromycin (parent-metabolite) in humans, but no numeric parameter values are provided in the evidence. |
 | `Del_2009.pdf` | Del Bortolo Ruenis AP et al., A PK/PD approach on the effects of clar…, International journal of cl… (2009) | pd | 5 | [10.5414/cpp47096](https://doi.org/10.5414/cpp47096) | [19203565](https://www.ncbi.nlm.nih.gov/pubmed/19203565) | metadata signals extractable PD data (PK/PD) |
 | `Sanders_2026.pdf` | Sanders M et al., Effect of concomitant rifampin and clar…, Expert opinion on drug meta… (2026) | pd | 5 | [10.1080/17425255.2026.2689048](https://doi.org/10.1080/17425255.2026.2689048) | [42287332](https://www.ncbi.nlm.nih.gov/pubmed/42287332) | metadata signals extractable PD data (EC50) |
 | `Srivastava_2022.pdf` | Srivastava S et al., An overview of drugs for the treatment…, Journal of global antimicro… (2022) | pd | 4 | [10.1016/j.jgar.2021.12.010](https://doi.org/10.1016/j.jgar.2021.12.010) | [34933140](https://www.ncbi.nlm.nih.gov/pubmed/34933140) | metadata signals extractable PD data (sigmoid) |
@@ -87,7 +87,7 @@ _23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `von_1995.pdf` | von Rosensteil NA et al., Macrolide antibacterials. Drug interact…, Drug safety (1995) | pgx | 7 | [10.2165/00002018-199513020-00005](https://doi.org/10.2165/00002018-199513020-00005) | [7576262](https://www.ncbi.nlm.nih.gov/pubmed/7576262) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Zambon_2007.pdf` | Zambon CF et al., Clarithromycin resistance, tumor necros…, Journal of gastrointestinal… (2007) | pgx | 5 | [10.1007/s11605-007-0246-4](https://doi.org/10.1007/s11605-007-0246-4) | [17846855](https://www.ncbi.nlm.nih.gov/pubmed/17846855) | metadata signals extractable PGX data (CYP2C19) |
 
-<sub>queue written 2026-10-04 10:36 UTC</sub>
+<sub>queue written 2026-12-07 17:40 UTC</sub>
 
 ## Screened and excluded
 
@@ -115,6 +115,7 @@ _23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Hirai_2024 | irrelevant | 2 | 0 | The study focuses on the pharmacokinetics of tacrolimus and the drug-drug interaction with clarithromycin, but no quantitative PK parameter values (CL, V, etc.) for clarithromycin are provided in the evidence. |
 | PGx | Hirai_2024 | not_relevant | 0 | 0 | The paper models the drug-drug interaction between tacrolimus and clarithromycin (via CYP3A4 inhibition) but does not report any pharmacogenomic effects (gene variants/genotypes) on PK/PD parameters. |
 | popPK | Ho_2022 | irrelevant | 0 | 0 | The paper is a systematic review of antibiotic resistance rates in H. pylori, not a pharmacokinetic study of clarithromycin. |
+| popPK | Howgate_2017_PAGE | irrelevant | 0 | 0 | The study focuses on P-gp inhibition dynamics for digoxin where clarithromycin serves only as a perpetrator agent, not as the subject of PK parameter extraction. |
 | popPK | Jayasagar_2000 | irrelevant | 1 | 0 | The study focuses on the pharmacokinetics of tolbutamide, with clarithromycin serving only as a co-administered drug to assess interaction effects, and no PK parameters for clarithromycin are reported. |
 | popPK | Jeong_2019 | irrelevant | 0 | 0 | The study is a retrospective cohort analysis of clinical outcomes (hospitalization, AKI) following macrolide co-prescription, not a pharmacokinetic study reporting disposition parameters for clarithromycin. |
 | PGx | Jurima-Romet_1994 | not_relevant | 0 | 0 | The paper investigates the in vitro inhibition of terfenadine metabolism by clarithromycin, not the effect of a gene variant on clarithromycin's PK or PD. |
@@ -127,6 +128,7 @@ _23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Kurata_2021 | not_relevant | 0 | 0 | The study focuses on the pharmacokinetics of theophylline and the impact of heart failure, not on the pharmacogenomics of clarithromycin. |
 | popPK | Kurosawa_2021 | irrelevant | 2 | 3 | The study focuses on the pharmacokinetics of bedaquiline, with clarithromycin serving only as a co-administered CYP3A inhibitor; while non-compartmental parameters (Cmax, AUC) for clarithromycin are reported, no compartmental or population PK model parameters (CL, V, Q, ka) for clarithromycin are provided. |
 | PGx | Laberge_1997 | not_relevant | 0 | 0 | The paper reports a drug-drug interaction (clarithromycin affecting digoxin PK) but does not report a pharmacogenomic effect (gene variant/genotype) on clarithromycin's PK or PD parameters. |
+| popPK | Lang_2021_PAGE | irrelevant | 0 | 0 | The study focuses on a PBPK model for dabigatran etexilate/dabigatran; clarithromycin is only mentioned as a P-gp inhibitor used for verification/prediction of drug-drug interactions, not as the subject drug. |
 | PGx | Levy_1995 | not_relevant | 0 | 0 | The paper discusses drug-drug interactions involving clarithromycin but does not report pharmacogenomic effects (gene variants) on its PK/PD parameters. |
 | PGx | Maev_2017 | not_relevant | 0 | 0 | The paper discusses host genetic variants (CYP2C19, MDR1) affecting the pharmacokinetics of proton pump inhibitors, not clarithromycin. |
 | PGx | Makihara_2017 | not_relevant | 0 | 0 | The study investigates a drug-drug interaction (clarithromycin and irinotecan) and does not report any pharmacogenomic effects (gene variants) on pharmacokinetic or pharmacodynamic parameters. |
@@ -136,9 +138,14 @@ _23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Miyamoto_2016 | not_relevant | 0 | 0 | The paper analyzes H. pylori genotypes associated with clarithromycin resistance, not human pharmacogenomic variants affecting drug PK/PD. |
 | PGx | Nakade_2008 | not_relevant | 0 | 0 | The study examines a drug-drug interaction (clarithromycin inhibiting pranlukast metabolism) in a general population, not a pharmacogenomic effect of a gene variant on clarithromycin's PK/PD. |
 | PGx | Ngeyvijit_2023 | not_relevant | 0 | 0 | The paper describes a drug-drug interaction (clarithromycin inhibiting colchicine metabolism) rather than a pharmacogenomic effect of a gene variant on clarithromycin's PK/PD. |
+| popPK | Ngo_2022_PAGE | irrelevant | 0 | 0 | The study focuses on the PBPK model for tegoprazan, with clarithromycin used only as a co-administered CYP3A4 inhibitor to predict drug-drug interactions, not as the subject drug for PK parameter estimation. |
+| popPK | Ngo_2023_PAGE | irrelevant | 0 | 0 | The study focuses on a PBPK model for Ritonavir, using clarithromycin only as a probe substrate for drug-drug interaction validation, not as the primary subject drug for PK parameter estimation. |
+| PGx | Ngo_2023_PAGE | not_relevant | 0 | 0 | The paper develops a PBPK model for Ritonavir and its drug-drug interactions, not a pharmacogenomic effect on Clarithromycin PK/PD. |
 | PGx | Saito_2005 | not_relevant | 0 | 0 | The study investigates the effect of clarithromycin on lansoprazole pharmacokinetics, not the effect of a gene variant on clarithromycin pharmacokinetics or pharmacodynamics. |
 | popPK | Sanders_2026 | irrelevant | 0 | 0 | no_text gate: only 156 chars of text extracted (&lt; 400) |
 | PD | Sanders_2026 | not_relevant | 0 | 0 | The paper focuses on PBPK modeling of drug-drug interactions (PK only) and does not report any pharmacodynamic or exposure-response relationships for clarithromycin. |
+| popPK | Schräpel_2021_PAGE | irrelevant | 0 | 0 | The study models the pharmacokinetics of clomiphene and its metabolites, using clarithromycin only as a reference model for a CYP3A4 inhibitor in drug-drug interaction simulations. |
+| PGx | Schräpel_2021_PAGE | not_relevant | 0 | 0 | The paper reports pharmacogenomic effects on enclomiphene, not clarithromycin (which is used as a DDI inhibitor). |
 | popPK | Singh_2025 | irrelevant | 0 | 0 | The study is an in-vitro pharmacodynamic assessment of drug efficacy (MIC, EC50) against Mycobacterium ulcerans, not a pharmacokinetic study reporting disposition parameters for clarithromycin. |
 | popPK | Srivastava_2022 | irrelevant | 0 | 0 | no_text gate: only 82 chars of text extracted (&lt; 400) |
 | PD | Srivastava_2022 | not_relevant | 1 | 0 | The paper is a general overview/review of drugs for Mycobacterium kansasii and does not report specific pharmacokinetic or pharmacodynamic modeling or numeric exposure-response parameters for clarithromycin. |

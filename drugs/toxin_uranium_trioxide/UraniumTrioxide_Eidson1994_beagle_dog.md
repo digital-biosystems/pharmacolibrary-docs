@@ -33,10 +33,14 @@ Eidson AF. The effect of solubility on inhaled uranium compound clearance: a rev
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_uranium cl_uranium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance half time (d) | t1/2z | 180 | d |
 | Clearance | CL | 2.7 | d |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_uranium_trioxide/UraniumTrioxide_Eidson1994_beagle_dog/UraniumTrioxide_Eidson1994_beagle_dog_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -127,5 +131,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Buranium_trioxide%5D%20UraniumTrioxide_Eidson1994_beagle_dog&body=Drug%3A%20uranium_trioxide%0ARecord%3A%20UraniumTrioxide_Eidson1994_beagle_dog%0APaper%3A%20Eidson_1994%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_uranium_trioxide/UraniumTrioxide_Eidson1994_beagle_dog%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Buranium_trioxide%5D%20UraniumTrioxide_Eidson1994_beagle_dog&amp;body=Drug%3A%20uranium_trioxide%0ARecord%3A%20UraniumTrioxide_Eidson1994_beagle_dog%0APaper%3A%20Eidson_1994%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_uranium_trioxide%2FUraniumTrioxide_Eidson1994_beagle_dog%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-09 07:18 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Thiamethoxam&quot;,&quot;href&quot;:&quot;drugs/toxin_thiamethoxam/&quot;},{&quot;label&quot;:&quot;Yi_2023 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Thiamethoxam_Bednarska2013_reference&quot;,&quot;label&quot;:&quot;Bednarska_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiamethoxam/Thiamethoxam_Bednarska2013_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Thiamethoxam_Bednarska2013_reference&quot;,&quot;label&quot;:&quot;Bednarska_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiamethoxam/Thiamethoxam_Bednarska2013_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Thiamethoxam was refused because the abstract-only record assigns a liver-compartment volume, VH, of 0.96 L, while the finding says no kinetic quantity was reported.
 
 <div class="pk-model-meta" hidden drug="Thiamethoxam" model-id="Thiamethoxam_Yi2023_reference" status="rejected" stale="false" population="6-week-old female Sprague-Dawley rats" measured-compound="Thiamethoxam" parameterization="mechanistic" topology="1C"></div>
 
@@ -50,7 +50,13 @@ Yi L, Zhang S, Chen X, Wang T, Yi X, Yeerkenbieke G et al. Evaluation of the ris
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**Thiamethoxam was refused because the abstract-only record assigns a liver-compartment volume, VH, of 0.96 L, while the finding says no kinetic quantity was reported.**
+
+Only the abstract was read, so reported summary statistics stand in for a fitted model. The record lists VH as a liver-compartment volume of 0.96 L and Kp as a tissue-to-plasma partition coefficient of 0.47, which conflicts with the finding that no volume or other kinetic quantity was reported. Extracted — thiamethoxam: VH 0.96 L, Kp 0.47.
+
+<sub>reviewed by gpt-6-luna</sub>
 
 ### All parameter columns
 

@@ -47,7 +47,7 @@ Aprepitant is a neurokinin-1 receptor antagonist used to prevent nausea and vomi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 01:53 | 0:00 | 1/1/0 | 0/0/0 | 0/0/0 | 3,513/78 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
+| 2026-12-07 17:35 | 0:00 | 1/1/0 | 0/0/0 | 0/0/0 | 1,189/73 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
@@ -56,11 +56,22 @@ Aprepitant is a neurokinin-1 receptor antagonist used to prevent nausea and vomi
 - **records:** 2  ·  extracted 1  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Chain_2017_PAGE.pdf` | Anne Chain et al., An Extrapolation Approach to Aprepitant…, PAGE (2017) | popPK | 9 |  |  | The study reports a population PK model for aprepitant/fosaprepitant, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract or evidence. |
+
+<sub>queue written 2026-12-07 17:35 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Alimpertis_2026_PAGE | irrelevant | 2 | 0 | The paper is a methodological poster applying a specific modeling approach to literature data, and while it mentions aprepitant, it provides no quantitative PK parameters (CL, V, ka, etc.) in the text. |
+| popPK | Chain_2017_PAGE | relevant | 9 | 0 | The study reports a population PK model for aprepitant/fosaprepitant, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract or evidence. |
 | popPK | Chain_2020 | relevant | 10 | 0 | The paper describes a population PK model for aprepitant in pediatric patients, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence text. |
 | popPK | Imbs_2016 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of pazopanib and cisplatin, with aprepitant mentioned only as a co-administered antiemetic agent potentially causing interaction, not as the subject of PK parameter estimation. |
 | popPK | Nijstad_2022 | irrelevant | 2 | 0 | The study focuses on the pharmacokinetics of dexamethasone and the effect of aprepitant on it, rather than reporting quantitative disposition parameters for aprepitant itself. |

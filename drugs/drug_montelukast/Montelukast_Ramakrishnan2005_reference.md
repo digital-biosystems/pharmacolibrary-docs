@@ -129,7 +129,7 @@ _All readers agree on the compared fields of this record._
 | T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (6 of 6 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
 | T1_t_half_beta | reference | fail | 0.9 | 2.201 | 2.446 | reported 0.9 h→SI vs simulated h |
 | T1_t_half_beta | reference | fail | 0.8 | 2.201 | 2.752 | reported 0.8 h→SI vs simulated h |
 
@@ -153,6 +153,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_montelukast/Montelukast_Ramakrishnan2005_reference/Montelukast_Ramakrishnan2005_reference_matlab_simbio.zip" download>Montelukast_Ramakrishnan2005_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_montelukast/Montelukast_Ramakrishnan2005_reference/Montelukast_Ramakrishnan2005_reference_sbml.zip" download>Montelukast_Ramakrishnan2005_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_montelukast/Montelukast_Ramakrishnan2005_reference/Montelukast_Ramakrishnan2005_reference_cellml.zip" download>Montelukast_Ramakrishnan2005_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_montelukast/Montelukast_Ramakrishnan2005_reference/Montelukast_Ramakrishnan2005_reference_nlmixr2.zip" download>Montelukast_Ramakrishnan2005_reference_nlmixr2.zip</a> <span class="pk-size">(2.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

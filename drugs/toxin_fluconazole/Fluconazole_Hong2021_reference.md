@@ -31,10 +31,14 @@ Hong Y, Ishizuka T, Watanabe A, Tachibana M, Lee M, Ishizuka H et al. Model-base
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_fluconazole v_f_fluconazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance (CL/F) | CL/F | 6.8 | L/h |
 | geometric mean of apparent volume of distribution (Vz /F) | V/F | 200.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_fluconazole/Fluconazole_Hong2021_reference/Fluconazole_Hong2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -126,6 +130,7 @@ The source text describes only two apparent parameters, clearance and volume of 
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_fluconazole/Fluconazole_Hong2021_reference/Fluconazole_Hong2021_reference_matlab_simbio.zip" download>Fluconazole_Hong2021_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_fluconazole/Fluconazole_Hong2021_reference/Fluconazole_Hong2021_reference_sbml.zip" download>Fluconazole_Hong2021_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_fluconazole/Fluconazole_Hong2021_reference/Fluconazole_Hong2021_reference_cellml.zip" download>Fluconazole_Hong2021_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -183,5 +188,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfluconazole%5D%20Fluconazole_Hong2021_reference&body=Drug%3A%20fluconazole%0ARecord%3A%20Fluconazole_Hong2021_reference%0APaper%3A%20Hong_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_fluconazole/Fluconazole_Hong2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluconazole%5D%20Fluconazole_Hong2021_reference&amp;body=Drug%3A%20fluconazole%0ARecord%3A%20Fluconazole_Hong2021_reference%0APaper%3A%20Hong_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_fluconazole%2FFluconazole_Hong2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 21:01 UTC</sub>

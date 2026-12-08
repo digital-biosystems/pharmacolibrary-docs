@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record was rejected due to a dimension mismatch on Km parameters and an unreachable metabolite compartment.
 
 <div class="pk-model-meta" hidden drug="6-Deisopropylatrazine" model-id="D_6Deisopropylatrazine_Campbell2016_human" status="rejected" stale="false" population="female Sprague-Dawley rats and humans" measured-compound="6-Deisopropylatrazine" parameterization="apparent" topology="general_linear"></div>
 
@@ -71,9 +71,13 @@ Campbell JL, Andersen ME, Hinderliter PM, Yi KD, Pastoor TP, Breckenridge CB et 
 
 ### Reviewer guidance
 
+**The record was rejected due to a dimension mismatch on Km parameters and an unreachable metabolite compartment.**
+
+The Km parameters for Atrazine, 6-Deisopropylatrazine, and Deethylatrazine were recorded with units of µmol/L, which conflicted with the required mass concentration dimension. Additionally, the model structure included an orphan compartment or unlinked metabolite, making the dose path incomplete. The second reader also disagreed on the primary analyte, identifying Atrazine instead of 6-Deisopropylatrazine. Extracted — 6 deisopropylatrazine: kabs 0.09 1/h, CLm/F 1.05 L/h, kel 0.8 1/h, kel 41 1/h, Vmax 188 µmol/h/BW0.75, Km 30 µmol/L, QH 48.4 L/h, Vmax 25.1 µmol/h/BW0.75, … (+2); Deethylatrazine: kel 0.6 1/h, QH 7.07 L/h, Vmax 25.1 µmol/h/BW0.75, Km 13 µmol/L, CL 0.2 L/h; Diaminochlorotriazine: kel 0.6 1/h, QH 20.6 L/h, CL 0.069 L/h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has 6-Deisopropylatrazine, the second reading Atrazine; it also differs on 20 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

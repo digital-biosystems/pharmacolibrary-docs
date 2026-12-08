@@ -21,7 +21,7 @@ Rilpivirine belongs to the non-nucleoside reverse transcriptase inhibitor class 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| rilpivirine | parent | 366.418 | C22H18N6 | DrugBank | [6451164](https://pubchem.ncbi.nlm.nih.gov/compound/6451164) | Aouri_2017, Thoueille_2024 |
+| rilpivirine | parent | 366.418 | C22H18N6 | DrugBank | [6451164](https://pubchem.ncbi.nlm.nih.gov/compound/6451164) | Aouri_2017, Néant_2018_PAGE, Thoueille_2024 |
 
 ## Start here
 
@@ -31,7 +31,7 @@ Rilpivirine belongs to the non-nucleoside reverse transcriptase inhibitor class 
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Thoueille_2024 · CL</text><circle cx="335.0" cy="30.0" r="4" fill="#ef6c00"><title>Thoueille_2024 · CL: 6.74 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Aouri_2017 · CL</text><circle cx="376.9" cy="46.0" r="4" fill="#ef6c00"><title>Aouri_2017 · CL: 11.7 L/h</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Thoueille_2024 · CL</text><circle cx="335.0" cy="30.0" r="4" fill="#ef6c00"><title>Thoueille_2024 · CL: 6.74 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Aouri_2017 · CL</text><circle cx="376.9" cy="46.0" r="4" fill="#ef6c00"><title>Aouri_2017 · CL: 11.7 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Néant_2018_PAGE · CL/F</text><circle cx="357.0" cy="62.0" r="4" fill="#78909c"><title>Néant_2018_PAGE · CL/F: 9 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Néant_2018_PAGE · V</text><circle cx="367.3" cy="30.0" r="4" fill="#78909c"><title>Néant_2018_PAGE · V: 321 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Aouri_2017 · V</text><circle cx="401.1" cy="46.0" r="4" fill="#ef6c00"><title>Aouri_2017 · V: 401 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -39,6 +39,7 @@ Rilpivirine belongs to the non-nucleoside reverse transcriptase inhibitor class 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Néant_2018_PAGE_reference](drugs/drug_rilpivirine/Rilpivirine_Nant2018PAGE_reference.md) | — | 1-compartment (no model) | 3 | Nadège Néant et al., Pharmacokinetic-Pharmacodynamic (PKPD)…, PAGE (2018) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Aouri_2017_reference](drugs/drug_rilpivirine/Rilpivirine_Aouri2017_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Aouri M et al., Population Pharmacokinetics and Pharmac…, Antimicrobial agents and ch… (2017) | [10.1128/AAC.00899-16](https://doi.org/10.1128/AAC.00899-16) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Vd</sub> | [Thoueille_2024_reference](drugs/drug_rilpivirine/Rilpivirine_Thoueille2024_reference.md) | held back | 2-compartment, oral | 6 | Thoueille P et al., Population pharmacokinetics of rilpivir…, Frontiers in pharmacology (2024) | [10.3389/fphar.2024.1437400](https://doi.org/10.3389/fphar.2024.1437400) |
 
@@ -46,6 +47,9 @@ Rilpivirine belongs to the non-nucleoside reverse transcriptase inhibitor class 
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Duwal_2018_PAGE_PE](drugs/drug_rilpivirine/pd_Duwal_2018_PAGE_PE.md) | prophylactic efficacy ← rilpivirine · direct Emax (saturable) effect | — | Sulav Duwal et al., A multiscale systems pharmacology frame…, PAGE (2018) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Néant_2018_PAGE_CD4](drugs/drug_rilpivirine/pd_N_ant_2018_PAGE_CD4.md) | CD4 cells counts ← rilpivirine · disease-progression model | — | Nadège Néant et al., Pharmacokinetic-Pharmacodynamic (PKPD)…, PAGE (2018) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Néant_2018_PAGE_VL](drugs/drug_rilpivirine/pd_N_ant_2018_PAGE_VL.md) | Viral Load ← rilpivirine · disease-progression model | — | Nadège Néant et al., Pharmacokinetic-Pharmacodynamic (PKPD)…, PAGE (2018) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Néant_2019_HIV_1_RNA](drugs/drug_rilpivirine/pd_N_ant_2019_HIV_1_RNA.md) | HIV-1 viral load ← rilpivirine · disease-progression model | — | Néant N et al., Concentration-response model of rilpivi…, The Journal of antimicrobia… (2019) | [10.1093/jac/dkz141](https://doi.org/10.1093/jac/dkz141) |
 
 <details class="legend">
@@ -60,13 +64,13 @@ Rilpivirine belongs to the non-nucleoside reverse transcriptase inhibitor class 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:47 | 0:00 | 2/0/0 | 1/0/0 | 0/0/0 | 1,408/83 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
+| 2026-12-07 17:00 | 0:47 | 3/0/0 | 4/0/0 | 0/0/0 | 18,873/5,112 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 56 matched, 20 returned
-- **screened:** 4  ·  **relevant:** 3
-- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
+- **screened:** 5  ·  **relevant:** 4
+- **records:** 3  ·  extracted 1  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -75,9 +79,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `TRAN_2026_PAGE.pdf` | THI THANH TRAN et al., Physiologically Based Pharmacokinetic M…, PAGE (2026) | popPK | 5 |  |  | The study is a PBPK simulation/modeling paper that references literature data but does not report original quantitative disposition parameters (CL, V, etc.) in the provided evidence, nor does it explicitly list the specific numeric inputs derived from the digitized profiles. |
+| `Néant_2018_PAGE.pdf` | Nadège Néant et al., Pharmacokinetic-Pharmacodynamic (PKPD)…, PAGE (2018) | popPK | 10 |  |  | The paper reports a population PK model for rilpivirine in humans with explicit numeric values for clearance (9 L/h), volume (321 L), and half-life (25.2 h) present in the text. |
 
-<sub>queue written 2026-12-07 00:47 UTC</sub>
+<sub>queue written 2026-12-07 16:59 UTC</sub>
 
 ## Screened and excluded
 
@@ -86,12 +90,16 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Aouri_2017 | not_relevant | 0 | 0 | The study explicitly states that none of the genetic covariates showed any influence on rilpivirine pharmacokinetics. |
 | popPK | Benaboud_2023 | irrelevant | 0 | 0 | no_text gate: only 156 chars of text extracted (&lt; 400) |
 | PGx | Benaboud_2023 | not_relevant | 0 | 0 | The paper describes population pharmacokinetics of rilpivirine without reporting any pharmacogenomic effects or gene variant associations. |
+| popPK | Berton_2023_PAGE | relevant | 8 | 3 | The paper describes a PBPK model for rilpivirine in humans and reports summary statistics (Cmax, AUC, Ctau) and validation ratios, but does not explicitly list the underlying quantitative compartmental parameters (CL, V, Q) or ka in the text. |
+| popPK | Bettonte_2023_PAGE | irrelevant | 1 | 0 | This is a PBPK modeling study focusing on dolutegravir where rilpivirine is used only as a secondary validation case without reporting specific quantitative PK parameters (CL, V, etc.) for rilpivirine. |
 | popPK | Di_2026 | irrelevant | 1 | 0 | The paper is a review focusing on BIC/FTC/TAF pharmacokinetics, with rilpivirine appearing only as a comparator in a general table without specific disposition parameter values (CL, V, Q, ka) in the provided text. |
 | PGx | Di_2026 | not_relevant | 0 | 0 | The paper describes general pharmacokinetics of BIC/FTC/TAF and its advantages, and mentions Rilpivirine (RPV) in keywords, but does not report any pharmacogenomic (gene variant/genotype) effect on a PK/PD parameter of Rilpivirine. |
+| popPK | Duwal_2018_PAGE | irrelevant | 1 | 0 | The paper is a theoretical systems pharmacology modeling framework that does not report original quantitative PK parameter values (CL, V, etc.) for rilpivirine, only using it as a candidate in simulations. |
 | popPK | Fernández-González_2025 | irrelevant | 3 | 2 | Observational trough-concentration study of LA cabotegravir+rilpivirine in humans; no population-PK model or disposition parameters (CL/V/ka/half-life) reported, and detailed values largely in supplementary figures/tables not provided. |
 | popPK | Ford_2025 | relevant | 7 | 4 | Human population PK study of rilpivirine LA (PPK modeling and simulations), but detailed numeric RPV parameter values (Table 2, Figures 3–6, PPK model details) are in tables/figures/supplementary material not fully provided; only benchmark concentrations (17.3 ng/mL) and half-life (~200 days) appear in text. |
 | popPK | Fromage_2024 | relevant | 6 | 0 | This is an in silico study using a population PK model for rilpivirine, reporting simulated exposure outcomes rather than direct PK parameter estimates (CL, V, etc.). |
 | PGx | Fromage_2024 | not_relevant | 0 | 0 | The study performs in silico PK simulations to evaluate drug concentration after treatment interruptions but does not investigate the impact of any gene variant, genotype, or phenotype on pharmacokinetic or pharmacodynamic parameters. |
+| popPK | GrañanaCastillo_2022_PAGE | irrelevant | 3 | 0 | The study is an in silico PBPK modeling simulation of drug-drug interactions and does not report original quantitative disposition parameters (CL, V, Q, ka) or a specific population-PK model structure for rilpivirine. |
 | popPK | Han_2024 | irrelevant | 2 | 2 | This is a population PK study of cabotegravir; rilpivirine is only mentioned as a co-administered comparator drug, with no rilpivirine PK parameters reported. |
 | popPK | Han_2025 | irrelevant | 1 | 1 | This is a cabotegravir population PK study; rilpivirine is only mentioned as co-administered drug, with no rilpivirine PK parameters reported. |
 | popPK | Huang_2024 | irrelevant | 0 | 0 | The study is an in vitro pharmacological evaluation of novel NNRTI derivatives, with rilpivirine serving only as a comparator for cytotoxicity and selectivity, and no pharmacokinetic parameters are reported. |
@@ -120,4 +128,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brilpivirine%5D&amp;body=Drug%3A%20rilpivirine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rilpivirine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-24 03:56 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 16:59 UTC</sub>

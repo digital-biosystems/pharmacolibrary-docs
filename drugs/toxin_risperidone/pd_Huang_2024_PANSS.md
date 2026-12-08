@@ -18,9 +18,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> Risperidone dose acts on PANSS total scores via a proportionally parameterized sigmoid Emax model describing a time-dependent reduction (inhibition) from baseline. Key parameters include a baseline score (E0) of 90.1, maximum reduction fraction (Emax) of 0.661, time to 50% of maximum effect (ET50) of 5.37 mg/day, and Hill coefficient (gamma) of 1.31.
+> Risperidone dose (mg/day) acts on PANSS total scores via a proportional sigmoid Emax model, where the maximum effect (Emax) of 0.661 represents the proportion of baseline score (E0 = 90.1) reduced, with a Hill coefficient (γ) of 1.31 and an ET50 of 5.37 mg/day. The paper explicitly states that plasma risperidone concentrations were not measured, confirming the model is driven by administered dose rather than exposure.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Huang_2024`
 - **model family:** `sigmoid_emax`
@@ -90,6 +90,7 @@ Verdict <span class="pk-badge pk-badge--blue">Simulated</span>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_risperidone/Risperidone_Huang2024_PD_panss/Risperidone_Huang2024_PD_panss_sbml.zip" download>Risperidone_Huang2024_PD_panss_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_risperidone/Risperidone_Huang2024_PD_panss/Risperidone_Huang2024_PD_panss_cellml.zip" download>Risperidone_Huang2024_PD_panss_cellml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -115,5 +116,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brisperidone%5D%20pd_Huang_2024_PANSS&body=Drug%3A%20risperidone%0ARecord%3A%20pd_Huang_2024_PANSS%0APaper%3A%20Huang_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_risperidone/pd_Huang_2024_PANSS%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brisperidone%5D%20pd_Huang_2024_PANSS&amp;body=Drug%3A%20risperidone%0ARecord%3A%20pd_Huang_2024_PANSS%0APaper%3A%20Huang_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_risperidone%2Fpd_Huang_2024_PANSS%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Risperidone](drugs/toxin_risperidone/)</sub>

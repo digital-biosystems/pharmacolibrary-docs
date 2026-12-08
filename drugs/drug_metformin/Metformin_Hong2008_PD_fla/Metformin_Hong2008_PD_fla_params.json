@@ -7,12 +7,12 @@
  "parameters": {
   "E0": 1.3,
   "exposure_per_s": 1e-06,
-  "slope": 0.5
+  "slope": 5e-10
  },
  "reference_peaks": {},
  "reference_points": {
-  "0": 1.3,
-  "1e-06": 1.3000005000000001
+  "0": 1.2999999999999998,
+  "1e-06": 1.3000000000000003
  },
  "stop_time": 1000.0,
  "subtitle": "fasting lactic acid (FLA) against metformin concentration",
@@ -21,10 +21,10 @@
  "title": "Exposure–response simulated by the PD model",
  "units": {
   "E0": {
-   "display_only": true,
+   "display_only": false,
    "display_unit": "mM",
-   "factor": 1.0,
-   "si_unit": "1"
+   "factor": 0.9999999999999999,
+   "si_unit": "mol/m3"
   },
   "exposure": {
    "display_only": false,
@@ -36,8 +36,8 @@
   "slope": {
    "display_only": false,
    "display_unit": "mM·mL·ng -1",
-   "factor": 1000.0,
-   "si_unit": "meter ** 4 / kilogram"
+   "factor": 9.999999999999997e-07,
+   "si_unit": "kilogram * mole / meter ** 6"
   }
  },
  "x_axis": {
@@ -49,7 +49,7 @@
  },
  "y_axis": {
   "display_unit": "mM",
-  "factor": 1.0,
+  "factor": 0.9999999999999999,
   "label": "fasting lactic acid (FLA)"
  }
 }

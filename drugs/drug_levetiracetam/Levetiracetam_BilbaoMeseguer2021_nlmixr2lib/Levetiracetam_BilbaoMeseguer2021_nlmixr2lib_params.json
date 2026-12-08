@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 1500 mg parenteral (N03AX14)",
+ "model_id": "Levetiracetam_BilbaoMeseguer2021_nlmixr2lib",
+ "molar_masses": {
+  "central.C": 0.170212
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 1.25e-06,
+  "F": 1.0,
+  "MM": 0.170212,
+  "VdPerKg": 0.0002957142857142857,
+  "VdpPerKg": 0.0004785714285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0015,
+  "k12": 8.861111111111111e-06,
+  "k21": 8.861111111111111e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.0000000662039
+ },
+ "reference_peaks": {
+  "central.C": 0.06322076647615062
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

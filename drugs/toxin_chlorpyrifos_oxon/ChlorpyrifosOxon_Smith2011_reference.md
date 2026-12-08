@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Record refused because Vmax for chlorpyrifos oxon metabolism lacks a unit and no volume was extracted.
 
 <div class="pk-model-meta" hidden drug="Chlorpyrifos oxon" model-id="ChlorpyrifosOxon_Smith2011_reference" status="needs_review" stale="false" population="human hepatic microsomes and plasma" measured-compound="Chlorpyrifos oxon" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -50,9 +50,13 @@ Smith JN, Timchalk C, Bartels MJ, Poet TS. In vitro age-dependent enzymatic meta
 
 ### Reviewer guidance
 
+**Record refused because Vmax for chlorpyrifos oxon metabolism lacks a unit and no volume was extracted.**
+
+The parameter Vmax for chlorpyrifos oxon formation has a value of 0.35 but no unit, preventing conversion to SI standards. The model structure is incomplete as it contains only clearance information without a corresponding volume. Consequently, the record relies on abstract-only summary statistics rather than a fully fitted model with all necessary pharmacokinetic parameters. Extracted — chlorpyrifos oxon: Vmax 0.35 nmol · min(-1) · mg microsomal protein (-1).
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Chlorpyrifos oxon, the second reading chlorpyrifos-oxon; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 
@@ -150,6 +154,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

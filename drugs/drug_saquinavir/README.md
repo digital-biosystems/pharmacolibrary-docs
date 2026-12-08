@@ -36,13 +36,14 @@ Saquinavir is a protease inhibitor antiretroviral medication used to treat HIV i
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Lavielle_2007_reference](drugs/drug_saquinavir/Saquinavir_Lavielle2007_reference.md) | — | 1-compartment (no model) | 1 | Lavielle M et al., Estimation of population pharmacokineti…, Journal of pharmacokinetics… (2007) | [10.1007/s10928-006-9043-z](https://doi.org/10.1007/s10928-006-9043-z) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Hsu_1998_reference](drugs/drug_saquinavir/Saquinavir_Hsu1998_reference.md) | — | 1-compartment (no model) | 0 | Hsu A et al., Pharmacokinetic interactions between tw…, Clinical pharmacology and t… (1998) | [10.1016/S0009-9236(98)90041-8](https://doi.org/10.1016/S0009-9236(98)90041-8) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Trout_2004_reference](drugs/drug_saquinavir/Saquinavir_Trout2004_reference.md) | — | 1-compartment (no model) | 0 | Trout H et al., Enhanced saquinavir exposure in human i…, Antimicrobial agents and ch… (2004) | [10.1128/AAC.48.2.538-545.2004](https://doi.org/10.1128/AAC.48.2.538-545.2004) |
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Usansky_2014_ACoP_reference](drugs/drug_saquinavir/Saquinavir_Usansky2014_reference.md) | — | 1-compartment (no model) | 0 | Helen H. Usansky et al., Experimental Veriﬁcation of an Absorpti… (2014) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Gieschke_1999_HIV_RNA](drugs/drug_saquinavir/pd_Gieschke_1999_HIV_RNA.md) | plasma HIV RNA ← saquinavir Cmin · direct Emax (saturable) effect | — | Gieschke R et al., Relationships between exposure to saqui…, Clinical pharmacokinetics (1999) | [10.2165/00003088-199937010-00005](https://doi.org/10.2165/00003088-199937010-00005) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by glm-5.3-flash, p(non-human) 0.90).">in vitro</span> | [Sato_2017_OATP4C1_mediated_triiodothyronine_transport](drugs/drug_saquinavir/pd_Sato_2017_OATP4C1_mediated_triiodothyronine_transport.md) | OATP4C1-mediated triiodothyronine transport ← saquinavir · inhibition effect | — | Sato T et al., Potential Drug Interactions Mediated by…, The Journal of pharmacology… (2017) | [10.1124/jpet.117.241703](https://doi.org/10.1124/jpet.117.241703) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Gieschke_1999_HIV_RNA](drugs/drug_saquinavir/pd_Gieschke_1999_HIV_RNA.md) | plasma HIV RNA ← saquinavir Cmin · direct Emax (saturable) effect | — | Gieschke R et al., Relationships between exposure to saqui…, Clinical pharmacokinetics (1999) | [10.2165/00003088-199937010-00005](https://doi.org/10.2165/00003088-199937010-00005) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,14 +57,24 @@ Saquinavir is a protease inhibitor antiretroviral medication used to treat HIV i
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:18 | 0:01 | 2/2/0 | 2/0/0 | 0/0/0 | 2,979/95 | einfracz / qwen3.8-27b | 21 | 1/20 | 20/1 | 0 |
+| 2026-12-07 20:03 | 0:38 | 2/3/0 | 2/0/0 | 0/0/0 | 10,492/3,867 | einfracz / qwen3.8-27b | 21 | 1/20 | 20/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 477 matched, 174 returned
-- **screened:** 7  ·  **relevant:** 4
-- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
+- **screened:** 8  ·  **relevant:** 5
+- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Usansky_2014_ACoP.pdf` | Helen H. Usansky et al., Experimental Veriﬁcation of an Absorpti… (2014) | popPK | 5 |  |  | The paper reports an in situ rat pharmacokinetic study for saquinavir providing quantitative permeability and absorption rate constants, though it lacks systemic clearance or volume of distribution. |
+
+<sub>queue written 2026-12-07 20:02 UTC</sub>
 
 ## Screened and excluded
 
@@ -165,6 +176,7 @@ Saquinavir is a protease inhibitor antiretroviral medication used to treat HIV i
 | popPK | Hu_2018 | irrelevant | 0 | 0 | This is a machine-learning study of digoxin dosing; saquinavir is not mentioned and no PK parameters for it appear. |
 | popPK | Hunt_2011 | irrelevant | 0 | 0 | This is a review of QT interval prolongation and does not report quantitative population pharmacokinetic parameters (CL, V, etc.) for saquinavir. |
 | PGx | Hunt_2011 | not_relevant | 0 | 0 | The paper discusses QT interval prolongation associated with protease inhibitors in general and does not investigate specific gene variants or genotypes that alter the pharmacokinetics or pharmacodynamics of saquinavir. |
+| popPK | Kably_2019_PAGE | irrelevant | 1 | 0 | The paper is a DDI modeling study where saquinavir is used as a case study for prediction accuracy, not a PK parameter estimation study, and no specific PK values (CL, V, etc.) are reported in the text. |
 | popPK | King_2004 | irrelevant | 2 | 0 | The text is a review discussing the rationale for combination therapy and cites general percentage increases in AUC, but it does not report original quantitative disposition parameters (CL, V, ka, etc.) or a specific PK model for saquinavir. |
 | PGx | King_2004 | not_relevant | 0 | 0 | The paper discusses pharmacokinetic enhancement via drug-drug interactions (ritonavir boosting) and does not report any genetic variant or pharmacogenomic effect on saquinavir parameters. |
 | popPK | Kitchen_1995 | irrelevant | 2 | 0 | The paper is a clinical efficacy/safety study (antiviral activity) that does not report quantitative pharmacokinetic parameters (CL, V, etc.) in the provided evidence. |
@@ -317,4 +329,4 @@ Saquinavir is a protease inhibitor antiretroviral medication used to treat HIV i
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsaquinavir%5D&amp;body=Drug%3A%20saquinavir%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_saquinavir%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-24 04:40 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 20:02 UTC</sub>

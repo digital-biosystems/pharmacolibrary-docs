@@ -31,6 +31,8 @@ Geldof M, Freijer J, van Beijsterveldt L, Danhof M. Pharmacokinetic modeling of 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fluvoxamine v1_fluvoxamine v2_fluvoxamine q2_fluvoxamine v3_fluvoxamine q3_fluvoxamine kabs_fluvoxamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | PK Parameter (unit) / CL (ml.min−1) | CL | 31.6 | ml.min−1 |
@@ -40,6 +42,8 @@ Geldof M, Freijer J, van Beijsterveldt L, Danhof M. Pharmacokinetic modeling of 
 | PK Parameter (unit) / V3 (ml) | V3 | 136 | ml |
 | PK Parameter (unit) / Q3 (ml.min−1) | Q3 | 1.0 | ml.min−1 |
 | Ka | kabs | 1.46 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_fluvoxamine/Fluvoxamine_Geldof2008_reference/Fluvoxamine_Geldof2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -148,5 +152,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfluvoxamine%5D%20Fluvoxamine_Geldof2008_reference&body=Drug%3A%20fluvoxamine%0ARecord%3A%20Fluvoxamine_Geldof2008_reference%0APaper%3A%20Geldof_2008%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_fluvoxamine/Fluvoxamine_Geldof2008_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluvoxamine%5D%20Fluvoxamine_Geldof2008_reference&amp;body=Drug%3A%20fluvoxamine%0ARecord%3A%20Fluvoxamine_Geldof2008_reference%0APaper%3A%20Geldof_2008%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_fluvoxamine%2FFluvoxamine_Geldof2008_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 13:17 UTC</sub>

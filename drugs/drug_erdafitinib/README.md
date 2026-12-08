@@ -34,6 +34,7 @@ Erdafitinib is an oral protein kinase inhibitor indicated for transitional cell 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Tosca_2022_TGI](drugs/drug_erdafitinib/pd_Tosca_2022_TGI.md) | tumor growth ← erdafitinib · disease-progression model | — | Tosca EM et al., A translational model-based approach to…, Cancer chemotherapy and pha… (2022) | [10.1007/s00280-021-04370-7](https://doi.org/10.1007/s00280-021-04370-7) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Dosne_2018_PAGE_phosphate](drugs/drug_erdafitinib/pd_Dosne_2018_PAGE_phosphate.md) | serum phosphate levels biomarker turnover ← erdafitinib unbound | — | Anne-Gaelle Dosne et al., Optimizing Biomarker-Based Dosing Algor…, PAGE (2018) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Dosne_2022_PO4](drugs/drug_erdafitinib/pd_Dosne_2022_PO4.md) | serum phosphate ← free erdafitinib · direct linear effect | — | Dosne AG et al., Erdafitinib's effect on serum phosphate…, CPT: pharmacometrics & syst… (2022) | [10.1002/psp4.12727](https://doi.org/10.1002/psp4.12727) |
 
 <details class="legend">
@@ -48,7 +49,7 @@ Erdafitinib is an oral protein kinase inhibitor indicated for transitional cell 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:20 | 0:00 | 2/0/0 | 1/1/0 | 0/0/0 | 2,821/31 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 16:10 | 0:10 | 2/0/0 | 2/1/0 | 0/0/0 | 6,930/1,156 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
@@ -57,12 +58,23 @@ Erdafitinib is an oral protein kinase inhibitor indicated for transitional cell 
 - **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Dosne_2018_PAGE.pdf` | Anne-Gaelle Dosne et al., Optimizing Biomarker-Based Dosing Algor…, PAGE (2018) | popPK | 10 |  |  | The paper describes a population PK model for erdafitinib in humans, but the abstract does not report specific numeric parameter estimates (CL, V, etc.), which are likely in the supplementary material or figures not provided. |
+
+<sub>queue written 2026-12-07 16:10 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | De_2024 | irrelevant | 1 | 0 | The paper describes a simulation-based reinforcement learning framework using a literature PopPK model but does not report original quantitative PK parameter values for erdafitinib. |
 | PGx | De_2024 | not_relevant | 0 | 0 | The paper focuses on reinforcement learning and PK-PD modeling for dosing optimization in a simulated population and does not report any pharmacogenomic effects or genetic variants influencing PK/PD parameters. |
+| popPK | Dosne_2018_PAGE | relevant | 10 | 0 | The paper describes a population PK model for erdafitinib in humans, but the abstract does not report specific numeric parameter estimates (CL, V, etc.), which are likely in the supplementary material or figures not provided. |
 | PGx | Dosne_2020 | not_relevant | 0 | 0 | The study identifies clinical covariates (sex, renal function, weight) but does not report any pharmacogenomic effects or gene variant associations on erdafitinib PK/PD. |
 | popPK | Dosne_2022 | relevant | 9 | 3 | The paper describes a population PK-PD model for erdafitinib and reports apparent oral clearance and half-life in the text, but the full compartmental parameter estimates (V, Q, etc.) are not present in the provided evidence. |
 | PGx | Dosne_2022 | not_relevant | 0 | 0 | The paper focuses on demographic and physiological covariates (e.g., sex, weight, renal function) and drug concentrations, but does not investigate or report any gene variants or genotypes. |

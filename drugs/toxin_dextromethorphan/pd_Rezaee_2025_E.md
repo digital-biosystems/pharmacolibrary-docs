@@ -18,9 +18,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> The model describes the inhibition of cough number by dextromethorphan and dextrorphan concentrations via an effect compartment mechanism, with the metabolite dextrorphan being 26% as potent as the parent drug. Key parameters include an IC50 of 0.3 ng/mL, a maximum inhibition (Imax) of 23%, an inhibitory effect rate constant (k) of 0.2 h⁻¹, and effect compartment equilibration rates (ke0) of 0.08 h⁻¹ for dextromethorphan and 0.02 h⁻¹ for dextrorphan.
+> Plasma concentrations of dextromethorphan and dextrorphan inhibit the number of coughs via an effect compartment model with proportional inhibition, using ke0 values of 0.08 h⁻¹ for dextromethorphan and 0.02 h⁻¹ for dextrorphan. The model assumes a maximum inhibition (Imax) of 23% with an IC50 of 0.3 ng/mL, establishing dextrorphan's relative potency at 26% compared to dextromethorphan.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Rezaee_2025`
 - **model family:** `effect_compartment`
@@ -100,6 +100,7 @@ Verdict <span class="pk-badge pk-badge--blue">Simulated</span>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_dextromethorphan/Dextromethorphan_Rezaee2025_PD_e/Dextromethorphan_Rezaee2025_PD_e_sbml.zip" download>Dextromethorphan_Rezaee2025_PD_e_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_dextromethorphan/Dextromethorphan_Rezaee2025_PD_e/Dextromethorphan_Rezaee2025_PD_e_cellml.zip" download>Dextromethorphan_Rezaee2025_PD_e_cellml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -125,5 +126,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdextromethorphan%5D%20pd_Rezaee_2025_E&body=Drug%3A%20dextromethorphan%0ARecord%3A%20pd_Rezaee_2025_E%0APaper%3A%20Rezaee_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_dextromethorphan/pd_Rezaee_2025_E%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdextromethorphan%5D%20pd_Rezaee_2025_E&amp;body=Drug%3A%20dextromethorphan%0ARecord%3A%20pd_Rezaee_2025_E%0APaper%3A%20Rezaee_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_dextromethorphan%2Fpd_Rezaee_2025_E%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Dextromethorphan](drugs/toxin_dextromethorphan/)</sub>

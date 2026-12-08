@@ -20,11 +20,11 @@ Sumatriptan is a triptan medication that works as a serotonin receptor agonist t
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| sumatriptan | parent | 295.4 | C14H21N3O2S | DrugBank | [5358](https://pubchem.ncbi.nlm.nih.gov/compound/5358) | Christensen_2003, Fox_2010, Ohk_2022 |
+| sumatriptan | parent | 295.4 | C14H21N3O2S | DrugBank | [5358](https://pubchem.ncbi.nlm.nih.gov/compound/5358) | Christensen_2003, Fox_2010, Ohk_2018_PAGE, Ohk_2022 |
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">0.01</text><line x1="260.0" y1="18" x2="260.0" y2="74" stroke="#ddd"/><text x="260.0" y="88" font-size="10" text-anchor="middle">0.1</text><line x1="330.0" y1="18" x2="330.0" y2="74" stroke="#ddd"/><text x="330.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="400.0" y1="18" x2="400.0" y2="74" stroke="#ddd"/><text x="400.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="470.0" y1="18" x2="470.0" y2="74" stroke="#ddd"/><text x="470.0" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Ohk_2022 · CL/F</text><circle cx="190.0" cy="30.0" r="4" fill="#ef6c00"><title>Ohk_2022 · CL/F: 0.01 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Ohk_2022 · CL/F</text><circle cx="511.4" cy="46.0" r="4" fill="#ef6c00"><title>Ohk_2022 · CL/F: 390.7 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Ohk_2022 · CL/F</text><circle cx="514.2" cy="62.0" r="4" fill="#ef6c00"><title>Ohk_2022 · CL/F: 427.8 L/h</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">0.01</text><line x1="260.0" y1="18" x2="260.0" y2="90" stroke="#ddd"/><text x="260.0" y="104" font-size="10" text-anchor="middle">0.1</text><line x1="330.0" y1="18" x2="330.0" y2="90" stroke="#ddd"/><text x="330.0" y="104" font-size="10" text-anchor="middle">1</text><line x1="400.0" y1="18" x2="400.0" y2="90" stroke="#ddd"/><text x="400.0" y="104" font-size="10" text-anchor="middle">10</text><line x1="470.0" y1="18" x2="470.0" y2="90" stroke="#ddd"/><text x="470.0" y="104" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Ohk_2018_PAGE · CL</text><circle cx="514.3" cy="30.0" r="4" fill="#ef6c00"><title>Ohk_2018_PAGE · CL: 429 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Ohk_2022 · CL/F</text><circle cx="190.0" cy="46.0" r="4" fill="#ef6c00"><title>Ohk_2022 · CL/F: 0.01 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Ohk_2022 · CL/F</text><circle cx="511.4" cy="62.0" r="4" fill="#ef6c00"><title>Ohk_2022 · CL/F: 390.7 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Ohk_2022 · CL/F</text><circle cx="514.2" cy="78.0" r="4" fill="#ef6c00"><title>Ohk_2022 · CL/F: 427.8 L/h</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -32,6 +32,7 @@ Sumatriptan is a triptan medication that works as a serotonin receptor agonist t
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Ohk_2018_PAGE_reference](drugs/drug_sumatriptan/Sumatriptan_Ohk2018_reference.md) | — | 1-compartment (no model) | 1 | Boram Ohk et al., Population pharmacokinetics of sumatrip…, PAGE (2018) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q17, Q32, Q57, Q27 — no SI value to…</sub> | [Ohk_2022_females](drugs/drug_sumatriptan/Sumatriptan_Ohk2022_females.md) | — | 1-compartment (no model) | 5 | Ohk B et al., Evaluation of sex differences in the ph…, Biopharmaceutics & drug dis… (2022) | [10.1002/bdd.2307](https://doi.org/10.1002/bdd.2307) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q19, Q17 — no SI value to build from</sub> | [↳ males](drugs/drug_sumatriptan/Sumatriptan_Ohk2022_males.md) | — | 1-compartment (no model) | 5 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q19, Q17, Q32, Q56 — no SI value to…</sub> | [↳ p_value_d](drugs/drug_sumatriptan/Sumatriptan_Ohk2022_p_value_d.md) | — | 1-compartment (no model) | 6 |  |  |
@@ -66,28 +67,29 @@ Sumatriptan is a triptan medication that works as a serotonin receptor agonist t
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:52 | 0:01 | 4/5/0 | 7/0/0 | 0/0/0 | 1,466/89 | einfracz / qwen3.8-27b | 13 | 3/10 | 12/1 | 0 |
+| 2026-12-07 17:05 | 0:26 | 5/5/0 | 7/0/0 | 0/0/0 | 10,701/2,713 | einfracz / qwen3.8-27b | 13 | 3/10 | 12/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 133 matched, 56 returned
-- **screened:** 13  ·  **relevant:** 5
-- **records:** 9  ·  extracted 0  ·  needs review 4  ·  rejected 5  ·  stale 0
+- **screened:** 14  ·  **relevant:** 6
+- **records:** 10  ·  extracted 0  ·  needs review 5  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Ohk_2018_PAGE.pdf` | Boram Ohk et al., Population pharmacokinetics of sumatrip…, PAGE (2018) | popPK | 10 |  |  | The study reports a population PK model for sumatriptan in humans and explicitly provides numeric clearance values for males and females, although other parameters like volume are not listed in the text. |
 | `Gilibili_2026.pdf` | Gilibili RR et al., Investigating organic cation transporte…, Drug metabolism and disposi… (2026) | pgx | 8 | [10.1016/j.dmd.2025.100220](https://doi.org/10.1016/j.dmd.2025.100220) | [41529637](https://www.ncbi.nlm.nih.gov/pubmed/41529637) | metadata signals extractable PGX data (SLC22A1, PK/PD-context) |
 | `Kashihara_2017.pdf` | Kashihara Y et al., Small-Dosing Clinical Study: Pharmacoki…, Journal of pharmaceutical s… (2017) | pgx | 8 | [10.1016/j.xphs.2017.03.010](https://doi.org/10.1016/j.xphs.2017.03.010) | [28322941](https://www.ncbi.nlm.nih.gov/pubmed/28322941) | metadata signals extractable PGX data (ABCG2, PK/PD-context) |
 | `Morse_2020.pdf` | Morse BL et al., Pharmacokinetics of Organic Cation Tran…, Drug metabolism and disposi… (2020) | pgx | 8 | [10.1124/dmd.119.088781](https://doi.org/10.1124/dmd.119.088781) | [31771949](https://www.ncbi.nlm.nih.gov/pubmed/31771949) | metadata signals extractable PGX data (SLC22A1, PK/PD-context) |
 | `Varma_2023.pdf` | Varma MVS, Genetic variation in organic cation tra…, Expert opinion on drug meta… (2023) | pgx | 8 | [10.1080/17425255.2023.2202813](https://doi.org/10.1080/17425255.2023.2202813) | [37070463](https://www.ncbi.nlm.nih.gov/pubmed/37070463) | metadata signals extractable PGX data (SLC47A1, PK/PD-context) |
 | `Moore_2002.pdf` | Moore KH et al., The pharmacokinetics of sumatriptan whe…, Clinical therapeutics (2002) | pgx | 7 | [10.1016/s0149-2918(02)85134-7](https://doi.org/10.1016/s0149-2918(02)85134-7) | [12017403](https://www.ncbi.nlm.nih.gov/pubmed/12017403) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-12-07 00:52 UTC</sub>
+<sub>queue written 2026-12-07 17:04 UTC</sub>
 
 ## Screened and excluded
 
@@ -138,4 +140,4 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsumatriptan%5D&amp;body=Drug%3A%20sumatriptan%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sumatriptan%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 15:44 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 17:04 UTC</sub>

@@ -62,7 +62,7 @@ Isatuximab is a monoclonal antibody that targets CD38 for the treatment of multi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:17 | 0:11 | 2/2/0 | 10/0/0 | 0/0/0 | 9,082/1,933 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
+| 2026-12-07 19:02 | 0:01 | 2/2/0 | 10/0/0 | 0/0/0 | 3,750/93 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
 
 ## Coverage
 
@@ -77,17 +77,20 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Cerou_2026_PAGE.pdf` | Marc Cerou et al., Model-based assessment of isatuximab mo…, PAGE (2026) | popPK | 7 |  |  | The paper describes a two-compartment PK model for isatuximab in humans, but no specific numeric PK parameter values (CL, V, etc.) are provided in the text. |
+| `Thai_2016_PAGE.pdf` | Hoai-Thu Thai et al., Model-based drug development to support…, PAGE (2016) | popPK | 5 |  |  | The text describes a population PK model but does not provide any specific numeric parameter values (e.g., CL, V) within the evidence. |
 
-<sub>queue written 2026-12-07 00:17 UTC</sub>
+<sub>queue written 2026-12-07 19:02 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Brillac_2022_PAGE | irrelevant | 5 | 0 | The evidence describes a population PK model and PBPK approach for isatuximab but does not provide any numeric values for clearance, volume, or other parameters. |
 | PGx | Brillac_2025 | not_relevant | 0 | 0 | The paper reports pharmacokinetic modeling based on covariates such as body weight and age, with no mention or analysis of gene variants, genotypes, or genotypes. |
+| popPK | Cerou_2021_PAGE | irrelevant | 2 | 0 | The paper describes a disease progression model using PK data as a covariate, but does not report quantitative PK parameter values (CL, V, etc.) for isatuximab in the provided evidence. |
 | popPK | Cerou_2026_PAGE | relevant | 7 | 0 | The paper describes a two-compartment PK model for isatuximab in humans, but no specific numeric PK parameter values (CL, V, etc.) are provided in the text. |
 | PGx | Cerou_2026_PAGE | not_relevant | 0 | 0 | The paper investigates PK/PD modeling and dosing regimens; while a gene variant (FCGR3A) is mentioned, its effect on PFS is described as potentially confounded, and there is no report of a genotype effect on the drug's PK/PD parameters. |
+| popPK | FAU_2019_PAGE | relevant | 10 | 2 | This is a relevant population PK study of isatuximab, but the specific numeric parameter values are not listed in the abstract, likely residing in the full poster or supplementary data not provided. |
 | PGx | Fau_2020 | not_relevant | 0 | 0 | The paper investigates disease state (IgG vs non-IgG myeloma) as a covariate for PK, but does not report pharmacogenomic effects (gene variants/genotypes) on PK or PD parameters. |
 | popPK | Koiwai_2021 | relevant | 10 | 3 | The paper reports a human population PK model, but its PK parameter table is not provided in readable form; the numeric fragments cannot be reliably mapped to parameters. |
 | popPK | Korver_2019 | irrelevant | 0 | 0 | The study measures TAK-079 in monkeys; isatuximab is mentioned only as a non-crossreactive comparator. |
@@ -95,6 +98,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Pitoy_2024 | irrelevant | 5 | 2 | The study reports pharmacodynamic (serum M-protein) and PFS parameters, and while it uses a complex PK model for isatuximab to simulate exposure, no numeric PK parameter estimates (CL, V, ka, etc.) for isatuximab are provided in the text or tables. |
 | PGx | Pitoy_2024 | not_relevant | 0 | 0 | The paper models pharmacokinetics and progression-free survival based on clinical and baseline covariates (e.g., age, IgG type, cytogenetics), but does not investigate or report effects of specific gene variants or genotypes on PK/PD parameters. |
 | popPK | Rachedi_2022 | irrelevant | 2 | 1 | This is an exposure-response analysis, not a report of readable isatuximab disposition parameters; further model details are referenced in supplementary material. |
+| popPK | Thai_2016_PAGE | irrelevant | 5 | 0 | The text describes a population PK model but does not provide any specific numeric parameter values (e.g., CL, V) within the evidence. |
+| popPK | Thai_2024_PAGE | relevant | 4 | 0 | The paper describes a joint PK/PD model for isatuximab in humans and discusses PK parameters, but specific quantitative disposition values (CL, V, Q, t1/2) are not explicitly listed in the provided text. |
 | popPK | Thai_2026_PAGE | irrelevant | 0 | 0 | The paper focuses on tumor growth inhibition and M-protein pharmacodynamics, not the quantitative pharmacokinetic disposition parameters (CL, V, Q) of isatuximab itself. |
 
 

@@ -23,6 +23,7 @@ _not available_
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Khan_2025_PAGE_ferritin](drugs/drug_deferasirox/pd_Khan_2025_PAGE_ferritin.md) | serum ferritin biomarker turnover ← deferasirox | — | Anisa Khan et al., Exploring the implications of poor acce…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Borella_2017_PAGE_SF](drugs/drug_deferasirox/pd_Borella_2017_PAGE_SF.md) | serum ferritin ← deferasirox · direct Emax (saturable) effect | — | Elisa Borella et al., Paediatric trial design optimization us…, PAGE (2017) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Borella_2022_FERRITIN](drugs/drug_deferasirox/pd_Borella_2022_FERRITIN.md) | serum ferritin biomarker turnover ← deferasirox | — | Borella E et al., Characterisation of individual ferritin…, British journal of clinical… (2022) | [10.1111/bcp.15290](https://doi.org/10.1111/bcp.15290) |
 
 <details class="legend">
@@ -37,7 +38,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:12 | 0:09 | 0/0/0 | 2/0/0 | 0/0/0 | 10,188/1,507 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
+| 2026-12-07 17:43 | 0:14 | 0/0/0 | 3/0/0 | 0/0/0 | 8,862/1,296 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
 
 ## Coverage
 
@@ -46,10 +47,22 @@ _not available_
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Borella_2017_PAGE.pdf` | Elisa Borella et al., Paediatric trial design optimization us…, PAGE (2017) | popPK | 8 |  |  | The paper develops and applies a population PK model for deferasirox (2-compartment, allometric scaling on CL/V), which is directly relevant, but the specific numeric parameter values (e.g., typical CL, V1) are not listed in the provided text; the methods state the model was developed using "published data from several PK studies" and references [7-11] are not included, so the quantitative values are not extractable from this evidence alone. |
+
+<sub>queue written 2026-12-07 17:43 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Baiardi_2024_PAGE | relevant | 10 | 3 | The paper reports a population PK model for deferasirox in pediatric patients, but the specific numeric parameter values (CL, V, etc.) are not listed in the text, likely residing in poster figures or supplementary material not provided. |
+| popPK | Borella_2017_PAGE | relevant | 8 | 2 | The paper develops and applies a population PK model for deferasirox (2-compartment, allometric scaling on CL/V), which is directly relevant, but the specific numeric parameter values (e.g., typical CL, V1) are not listed in the provided text; the methods state the model was developed using "published data from several PK studies" and references [7-11] are not included, so the quantitative values are not extractable from this evidence alone. |
 | popPK | Borella_2022 | irrelevant | 2 | 1 | This is a drug–disease (ferritin/iron turnover) PD model; deferasirox PK is only cited from a prior publication, and no deferasirox CL/V/ka values appear in the evidence. |
 | popPK | Essmann_2022 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for busulfan (the subject drug of the PK analysis), while deferasirox acts only as a co-administered agent affecting busulfan clearance, not as the subject of the PK modeling. |
 | PGx | Essmann_2022 | not_relevant | 0 | 0 | The paper reports a drug-drug interaction between deferasirox and busulfan, not a pharmacogenomic effect of deferasirox. |

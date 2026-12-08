@@ -12,6 +12,22 @@
  "paper_doses_mg": [
   3500.0
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Pavan_2018:other_prose",
+    "value_si": 0.276
+   },
+   {
+    "source": "Pavan_2018:other_prose",
+    "value_si": 0.069
+   },
+   {
+    "source": "Pavan_2018:discussion_prose",
+    "value_si": 0.27
+   }
+  ]
+ },
  "parameters": {
   "A[1]": 1.0,
   "MM": 0.15425299999999997,

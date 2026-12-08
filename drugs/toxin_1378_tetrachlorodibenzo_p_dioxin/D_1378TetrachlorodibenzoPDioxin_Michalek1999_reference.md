@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pollutants&quot;,&quot;href&quot;:&quot;toxins/POLL.md&quot;},{&quot;label&quot;:&quot;1,3,7,8-Tetrachlorodibenzo-p-dioxin&quot;,&quot;href&quot;:&quot;drugs/toxin_1378_tetrachlorodibenzo_p_dioxin/&quot;},{&quot;label&quot;:&quot;Michalek_1999 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_1378TetrachlorodibenzoPDioxin_Philips2006_reference&quot;,&quot;label&quot;:&quot;Philips_2006_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_1378_tetrachlorodibenzo_p_dioxin/D_1378TetrachlorodibenzoPDioxin_Philips2006_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_1378TetrachlorodibenzoPDioxin_Michalek1999_reference&quot;,&quot;label&quot;:&quot;Michalek_1999_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_1378_tetrachlorodibenzo_p_dioxin/D_1378TetrachlorodibenzoPDioxin_Michalek1999_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_1378TetrachlorodibenzoPDioxin_Michalek1999_reference&quot;,&quot;label&quot;:&quot;Michalek_1999_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_1378_tetrachlorodibenzo_p_dioxin/D_1378TetrachlorodibenzoPDioxin_Michalek1999_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;D_1378TetrachlorodibenzoPDioxin_Philips2006_reference&quot;,&quot;label&quot;:&quot;Philips_2006_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_1378_tetrachlorodibenzo_p_dioxin/D_1378TetrachlorodibenzoPDioxin_Philips2006_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Kel has no unit.
 
 <div class="pk-model-meta" hidden drug="1,3,7,8-Tetrachlorodibenzo-p-dioxin" model-id="D_1378TetrachlorodibenzoPDioxin_Michalek1999_reference" status="needs_review" stale="false" population="veterans of Operation Ranch Hand (Air Force aerial spraying personnel)" measured-compound="2" parameterization="mechanistic" topology="retention"></div>
 
@@ -52,9 +52,13 @@ Michalek JE, Tripathi RC. Pharmacokinetics of TCDD in veterans of Operation Ranc
 
 ### Reviewer guidance
 
+**Kel has no unit.**
+
+Without a unit the value cannot be converted, so the model cannot use it. Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is 1378 tetrachlorodibenzo p dioxin's own; they describe 2. Extracted — 2: kel 0.0915 per year, t1/2z 7.6 year.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has TCDD (Agent Orange contaminant, exposure during Vietnam service), the second reading 2,3,7,8-tetrachlorodibenzo-p-dioxin; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -145,6 +149,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_1378_tetrachlorodibenzo_p_dioxin/D_1378TetrachlorodibenzoPDioxin_Michalek1999_reference/D_1378TetrachlorodibenzoPDioxin_Michalek1999_reference_sbml.zip" download>D_1378TetrachlorodibenzoPDioxin_Michalek1999_reference_sbml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_1378_tetrachlorodibenzo_p_dioxin/D_1378TetrachlorodibenzoPDioxin_Michalek1999_reference/D_1378TetrachlorodibenzoPDioxin_Michalek1999_reference_cellml.zip" download>D_1378TetrachlorodibenzoPDioxin_Michalek1999_reference_cellml.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

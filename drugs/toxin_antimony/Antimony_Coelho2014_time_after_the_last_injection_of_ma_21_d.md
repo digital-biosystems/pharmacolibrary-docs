@@ -35,11 +35,15 @@ Coelho DR, Miranda ES, Saint'Pierre TD, Paumgartten FJ. Tissue distribution of r
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_antimony t1_2_antimony t1_2_antimony_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 | t1/2z | 0.6 | h |
 | fast (t 1/2 | t1/2α | 0.6 | h) |
 | very slow terminal elimination phase, the half-life of which is longer than | t1/2β | 24 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_antimony/Antimony_Coelho2014_time_after_the_last_injection_of_ma_21_d/Antimony_Coelho2014_time_after_the_last_injection_of_ma_21_d_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -128,6 +132,7 @@ The model relies on a retention structure for antimony in male Wistar rats but f
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -139,5 +144,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bantimony%5D%20Antimony_Coelho2014_time_after_the_last_injection_of_ma_21_d&body=Drug%3A%20antimony%0ARecord%3A%20Antimony_Coelho2014_time_after_the_last_injection_of_ma_21_d%0APaper%3A%20Coelho_2014%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_antimony/Antimony_Coelho2014_time_after_the_last_injection_of_ma_21_d%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bantimony%5D%20Antimony_Coelho2014_time_after_the_last_injection_of_ma_21_d&amp;body=Drug%3A%20antimony%0ARecord%3A%20Antimony_Coelho2014_time_after_the_last_injection_of_ma_21_d%0APaper%3A%20Coelho_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_antimony%2FAntimony_Coelho2014_time_after_the_last_injection_of_ma_21_d%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-17 12:41 UTC</sub>

@@ -20,14 +20,21 @@ Selexipag is an antihypertensive medication used to treat pulmonary hypertension
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| selexipag | parent | 496.63 | C26H32N4O4S | DrugBank | [9913767](https://pubchem.ncbi.nlm.nih.gov/compound/9913767) | Axelsen_2021, Axelsen_2024, Krause_2017 |
+| selexipag | parent | 496.63 | C26H32N4O4S | DrugBank | [9913767](https://pubchem.ncbi.nlm.nih.gov/compound/9913767) | Axelsen_2021, Axelsen_2024, Krause_2017, PérezRuixo_2022_PAGE |
 | ACT-333679 | metabolite | 419.525 | C25H29N3O3 | PubChem | [9931891](https://pubchem.ncbi.nlm.nih.gov/compound/9931891) | Axelsen_2021, Krause_2017 |
 | JNJ-68006861 | metabolite | — (mass units only) | — | — | — | — |
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">PérezRuixo_2022_PAGE · CL</text><circle cx="247.5" cy="30.0" r="4" fill="#78909c"><title>PérezRuixo_2022_PAGE · CL: 14.6 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Krause_2017 · CL/F</text><circle cx="288.4" cy="46.0" r="4" fill="#ef6c00"><title>Krause_2017 · CL/F: 19.1 L/h</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [PérezRuixo_2022_PAGE_reference](drugs/drug_selexipag/Selexipag_PrezRuixo2022PAGE_reference.md) | — | 1-compartment (no model) | 4 | Carlos Pérez-Ruixo et al., Population pharmacokinetic modelling of…, PAGE (2022) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q30, Q99, Q30, Q99, Q1 — no SI valu…</sub> | [Krause_2017_reference](drugs/drug_selexipag/Selexipag_Krause2017_reference.md) | — | parent + metabolite (no model) | 12 (+5 cov.) | Krause A et al., Population Modeling of Selexipag Pharma…, CPT: pharmacometrics & syst… (2017) | [10.1002/psp4.12202](https://doi.org/10.1002/psp4.12202) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Axelsen_2021_reference](drugs/drug_selexipag/Selexipag_Axelsen2021_reference.md) | — | 1-compartment (no model) | 0 | Axelsen LN et al., Clopidogrel, a CYP2C8 inhibitor, causes…, British journal of clinical… (2021) | [10.1111/bcp.14365](https://doi.org/10.1111/bcp.14365) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Axelsen_2024_reference](drugs/drug_selexipag/Selexipag_Axelsen2024_reference.md) | — | parent + metabolite (no model) | 0 | Axelsen LN et al., Population pharmacokinetics of selexipa…, CPT: pharmacometrics & syst… (2024) | [10.1002/psp4.13231](https://doi.org/10.1002/psp4.13231) |
@@ -68,26 +75,27 @@ Selexipag is an antihypertensive medication used to treat pulmonary hypertension
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 18:22 | 2:15 | 1/2/0 | 5/0/0 | 1/0/1 | 144,754/13,017 | einfracz / qwen3.8-27b | 5 | 2/7 | 5/0 | 1 |
+| 2026-12-07 11:08 | 0:54 | 2/2/0 | 5/0/0 | 1/0/1 | 20,863/4,331 | einfracz / qwen3.8-27b | 5 | 2/7 | 5/0 | 1 |
 
 ## Coverage
 
 - **PubMed hits:** 33 matched, 33 returned
-- **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
+- **screened:** 4  ·  **relevant:** 4
+- **records:** 4  ·  extracted 1  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `PérezRuixo_2022_PAGE.pdf` | Carlos Pérez-Ruixo et al., Population pharmacokinetic modelling of…, PAGE (2022) | popPK | 10 |  |  | The paper reports a population PK model for selexipag and its metabolite with all key numeric parameters (Vss, CL, Ka) explicitly provided in the results text. |
 | `Gnerre_2018.pdf` | Gnerre C et al., The metabolism and drug-drug interactio…, Xenobiotica; the fate of fo… (2018) | pgx | 7 | [10.1080/00498254.2017.1357088](https://doi.org/10.1080/00498254.2017.1357088) | [28737453](https://www.ncbi.nlm.nih.gov/pubmed/28737453) | metadata signals extractable PGX data (CYP2C8, PK/PD-context) |
 | `Juif_2017.pdf` | Juif PE et al., A pharmacokinetic drug-drug interaction…, European journal of clinica… (2017) | pgx | 7 | [10.1007/s00228-017-2282-7](https://doi.org/10.1007/s00228-017-2282-7) | [28639119](https://www.ncbi.nlm.nih.gov/pubmed/28639119) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Kaufmann_2015.pdf` | Kaufmann P et al., Effect of lopinavir/ritonavir on the ph…, British journal of clinical… (2015) | pgx | 7 | [10.1111/bcp.12650](https://doi.org/10.1111/bcp.12650) | [25851691](https://www.ncbi.nlm.nih.gov/pubmed/25851691) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-07 18:20 UTC</sub>
+<sub>queue written 2026-12-07 11:07 UTC</sub>
 
 ## Screened and excluded
 
@@ -135,4 +143,4 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bselexipag%5D&amp;body=Drug%3A%20selexipag%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_selexipag%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 18:20 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 11:07 UTC</sub>

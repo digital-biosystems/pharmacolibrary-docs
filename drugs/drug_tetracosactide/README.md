@@ -14,11 +14,19 @@ Tetracosactide is a synthetic hormone fragment used to diagnose adrenal gland fu
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q560542](https://www.wikidata.org/wiki/Q560542), [Wikipedia](https://en.wikipedia.org/wiki/Adrenocorticotropic_hormone_(medication)?oldid=1329163841) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| tetracosactide | parent | 2933.49 | C136H210N40O31S | DrugBank | [16133751](https://pubchem.ncbi.nlm.nih.gov/compound/16133751) | Mirasbekov_2025_PAGE |
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Mirasbekov_2025_PAGE_reference](drugs/drug_tetracosactide/Tetracosactide_Mirasbekov2025_reference.md) | — | 1-compartment (no model) | 0 | Yersultan Mirasbekov et al., Quantification of tetracosactide (synth…, PAGE (2025) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C9 clearance/volume outside the adult human window — check the species, the rou…</sub> | [Mirasbekov_2025_PAGE_reference](drugs/drug_tetracosactide/Tetracosactide_Mirasbekov2025_reference.md) | — | 2-compartment (no model) | 4 | Yersultan Mirasbekov et al., Quantification of tetracosactide (synth…, PAGE (2025) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -39,13 +47,13 @@ Tetracosactide is a synthetic hormone fragment used to diagnose adrenal gland fu
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:25 | 0:36 | 0/1/0 | 1/1/0 | 0/0/0 | 18,447/7,033 | einfracz / qwen3.8-27b | 40 | 2/27 | 40/0 | 0 |
+| 2026-12-07 03:25 | 0:36 | 1/0/0 | 1/1/0 | 0/0/0 | 18,447/7,033 | einfracz / qwen3.8-27b | 40 | 2/27 | 40/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 10040 matched, 71 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

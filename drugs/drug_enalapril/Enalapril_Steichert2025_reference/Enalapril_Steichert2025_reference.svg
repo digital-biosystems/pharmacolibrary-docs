@@ -296,7 +296,7 @@ font-family="Noto Sans" font-size="9.72789" font-weight="700" font-style="normal
 font-family="Noto Sans" font-size="8" font-weight="400" font-style="normal" 
 >
 <text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="-7.04688" y="3" font-family="Noto Sans" font-size="8" font-weight="400" font-style="normal" 
- >2.83 L</text>
+ >4.98 L</text>
 </g>
 
 
@@ -650,7 +650,7 @@ font-family="Noto Sans" font-size="9.72789" font-weight="700" font-style="normal
 font-family="Noto Sans" font-size="8" font-weight="400" font-style="normal" 
 >
 <text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="-13.0625" y="3" font-family="Noto Sans" font-size="8" font-weight="400" font-style="normal" 
- >24.4 L</text>
+ >34.1 L</text>
 </g>
 
 
@@ -1355,7 +1355,7 @@ font-family="Sans" font-size="10" font-weight="400" font-style="normal"
 <g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="1" transform="matrix(1,0,0,1,337.183,218.324)"
 font-family="Noto Sans" font-size="8" font-weight="400" font-style="normal" 
 >
-<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="-35.405" y="3" font-family="Noto Sans" font-size="8" font-weight="400" font-style="normal" text-anchor="middle">m=2.1 mg</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="-35.405" y="3" font-family="Noto Sans" font-size="8" font-weight="400" font-style="normal" text-anchor="middle">m=4.2 mg</text>
 </g>
 
 
@@ -1426,7 +1426,7 @@ font-family="Noto Sans" font-size="8" font-weight="400" font-style="normal"
 <g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="1" transform="matrix(1,0,0,1,325.607,292.888)"
 font-family="Noto Sans" font-size="8" font-weight="400" font-style="normal" 
 >
-<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="-23.155" y="3" font-family="Noto Sans" font-size="8" font-weight="400" font-style="normal" text-anchor="middle">Tlag=11.7 min</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="-23.155" y="3" font-family="Noto Sans" font-size="8" font-weight="400" font-style="normal" text-anchor="middle">Tlag=30.9 min</text>
 </g>
 
 
@@ -1916,7 +1916,7 @@ font-family="Noto Sans" font-size="9.2415" font-weight="400" font-style="normal"
 font-family="Noto Sans" font-size="8" font-weight="400" font-style="normal" 
 >
 <text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="-14.7969" y="3" font-family="Noto Sans" font-size="8" font-weight="400" font-style="normal" 
- >3.43 L/h</text>
+ >4.61 L/h</text>
 </g>
 
 
@@ -2556,7 +2556,7 @@ font-family="Sans" font-size="10" font-weight="400" font-style="normal"
 font-family="Noto Sans" font-size="8.7551" font-weight="400" font-style="normal" 
 >
 <text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="-11.9688" y="3.5" font-family="Noto Sans" font-size="8.7551" font-weight="400" font-style="normal" 
- >1.36 L/h</text>
+ >1.55 L/h</text>
 </g>
 
 

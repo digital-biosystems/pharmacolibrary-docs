@@ -1,0 +1,81 @@
+{
+ "dose_source": "WHO ATC DDD 57.1 mg parenteral (L01FF05)",
+ "model_id": "Atezolizumab_Shemesh2019_nlmixr2lib",
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Shemesh_2019:other_prose",
+    "value_si": 0.27
+   },
+   {
+    "source": "Shemesh_2019:other_prose",
+    "value_si": 0.33
+   },
+   {
+    "source": "Shemesh_2019:other_prose",
+    "value_si": 0.34900000000000003
+   },
+   {
+    "source": "Shemesh_2019:other_prose",
+    "value_si": 0.492
+   },
+   {
+    "source": "Shemesh_2019:other_prose",
+    "value_si": 0.486
+   },
+   {
+    "source": "Shemesh_2019:other_prose",
+    "value_si": 0.326
+   },
+   {
+    "source": "Shemesh_2019:other_prose",
+    "value_si": 0.4
+   },
+   {
+    "source": "Shemesh_2019:other_prose",
+    "value_si": 0.463
+   },
+   {
+    "source": "Shemesh_2019:other_prose",
+    "value_si": 0.46
+   },
+   {
+    "source": "Shemesh_2019:other_prose",
+    "value_si": 0.664
+   },
+   {
+    "source": "Shemesh_2019:other_prose",
+    "value_si": 0.651
+   },
+   {
+    "source": "Shemesh_2019:other_prose",
+    "value_si": 0.404
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 2.5115749999999998e-09,
+  "F": 1.0,
+  "VdPerKg": 4.2999999999999995e-05,
+  "VdpPerKg": 1.942857142857143e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 5.71e-05,
+  "k12": 2.1180555555555554e-09,
+  "k21": 2.1180555555555554e-09,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.000000066205
+ },
+ "reference_peaks": {
+  "C_central": 0.01896135033400627
+ },
+ "stop_time": 4233600.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

@@ -1,13 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N06A&quot;,&quot;href&quot;:&quot;atc/N06A.md&quot;},{&quot;label&quot;:&quot;desvenlafaxine&quot;,&quot;href&quot;:&quot;drugs/drug_desvenlafaxine/&quot;},{&quot;label&quot;:&quot;Wang_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Desvenlafaxine_MangasSanjun2023_reference&quot;,&quot;label&quot;:&quot;Mangas-Sanju\u00e1n_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_desvenlafaxine/Desvenlafaxine_MangasSanjun2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Desvenlafaxine_MangasSanjun2023_reference&quot;,&quot;label&quot;:&quot;Mangas-Sanju\u00e1n_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_desvenlafaxine/Desvenlafaxine_MangasSanjun2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Desvenlafaxine_Wang2022_reference&quot;,&quot;label&quot;:&quot;Wang_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_desvenlafaxine/Desvenlafaxine_Wang2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # desvenlafaxine — `Desvenlafaxine_Wang2022_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange" title="molar_mass_missing:O-desmethyl venlafaxine (desvenlafaxine): a molar mass is missing: the model forms 1 mg of metabolite per mg of parent converted, not one molecule per molecule">Needs review</span>
 
-> CL has no unit.
+> Q12/q21 (hepatic flow, 90 L/h) use library defaults, not estimates from this paper; t3_molar_mass[O-desmethyl venlafaxine (desvenlafaxine)] (+1 more).
 
 <div class="pk-model-meta" hidden drug="desvenlafaxine" model-id="Desvenlafaxine_Wang2022_reference" status="needs_review" stale="false" population="healthy volunteers and psychiatric patients" measured-compound="O-desmethyl venlafaxine" parameterization="apparent" topology="parent_metabolite"></div>
 
@@ -19,21 +19,23 @@ Wang Z, Li L, Huang S, Wang X, Liu S, Li X et al. Joint population pharmacokinet
 
 **Population:** healthy volunteers and psychiatric patients · condition healthy and psychiatric disorders (depression/anxiety) · age group adult · n = 151.
 
-**Dosing:** 50 mg, oral, single.
+**Dosing:** 25, 50 mg, oral, single.
 
 **Dosed compound ≠ measured compound:** dosed venlafaxine, measured O-desmethyl venlafaxine.
 
 ## Model
 
-**Structure:** parent + metabolite; no model was built for this record.  
+**Structure:** parent–metabolite model: parent with 1 compartment(s) plus a liver compartment (first pass); metabolite O-desmethyl venlafaxine (desvenlafaxine): 1 compartment(s); formed in the liver; oral dose — template `PK_3M_3C`.  
 **Parameterization:** CL/F, V/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 7 extracted.  
-**Availability:** No model was generated from this record.
+**Parameters:** 6 extracted.  
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_desvenlafaxine/Desvenlafaxine_Wang2022_reference/Desvenlafaxine_Wang2022_reference.svg" alt="Desvenlafaxine_Wang2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_o_desmethyl_venlafaxine v_f_o_desmethyl_venlafaxine cl_f_o_desmethyl_venlafaxine_desvenlafaxine v1_f_o_desmethyl_venlafaxine_desvenlafaxine kabs_o_desmethyl_venlafaxine fm_o_desmethyl_venlafaxine_desvenlafaxine cl_o_desmethyl_venlafaxine_desvenlafaxine"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_o_desmethyl_venlafaxine v_f_o_desmethyl_venlafaxine cl_f_o_desmethyl_venlafaxine_desvenlafaxine v1_f_o_desmethyl_venlafaxine_desvenlafaxine kabs_o_desmethyl_venlafaxine fm_o_desmethyl_venlafaxine_desvenlafaxine"></div>
 
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
@@ -43,13 +45,16 @@ Wang Z, Li L, Huang S, Wang X, Liu S, Li X et al. Joint population pharmacokinet
 | V M/F, L | V1/F | 238 | L |  |
 | Ka, 1/h | kabs | 0.63 | 1/h |  |
 | FP | fm | 0.048 |  |  |
-| θamisulpride on CLM/F | CL | 0.593 |  | 0.156 (None% RSE) |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_desvenlafaxine/Desvenlafaxine_Wang2022_reference/Desvenlafaxine_Wang2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- a molar mass is missing: the model forms 1 mg of metabolite per mg of parent converted, not one molecule per molecule
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.111). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="molar_mass_missing:O-desmethyl venlafaxine (desvenlafaxine): a molar mass is missing: the model forms 1 mg of metabolite per mg of parent converted, not one molecule per molecule">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.111). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,13 +64,13 @@ Wang Z, Li L, Huang S, Wang X, Liu S, Li X et al. Joint population pharmacokinet
 
 ### Reviewer guidance
 
-**CL has no unit.**
+**Q12/q21 (hepatic flow, 90 L/h) use library defaults, not estimates from this paper; t3_molar_mass[O-desmethyl venlafaxine (desvenlafaxine)] (+1 more).**
 
-Without a unit the value cannot be converted, so the model cannot use it. Extracted — desvenlafaxine: CL/F 80.9 L/h, V/F 628 L, kabs 0.63 1/h; O-desmethyl venlafaxine (desvenlafaxine): CL/F 22.1 L/h, V1/F 238 L, fm 0.048, CL 0.593.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — desvenlafaxine: CL/F 80.9 L/h, V/F 628 L, kabs 0.63 1/h; O-desmethyl venlafaxine (desvenlafaxine): CL/F 22.1 L/h, V1/F 238 L, fm 0.048.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has venlafaxine, the second reading unknown; it also differs on 15 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -76,8 +81,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | CLM/F, L/h | `Q27` · CL/F | 22.1 | L/h | 6.139e-06 | m3/s | l/h | exact (1) | T2:row3:col1 |  |
 | V M/F, L | `Q290` · V1/F | 238 | L | 0.238 | m3 | l | exact (1) | T2:row4:col1 |  |
 | Ka, 1/h | `Q49` · kabs | 0.63 | 1/h | 0.000175 | 1/s | 1/h | exact (1) | T2:row5:col1 |  |
-| FP | `Q45` · fm | 0.048 |  |  |  |  | exact (1) | T2:row6:col1 |  |
-| θamisulpride on CLM/F | `Q22` · CL | 0.593 |  |  |  |  | llm_confirmed (0.6) | T2:row9:col1 | 0.156 (None% RSE) |
+| FP | `Q45` · fm | 0.048 |  | 0.048 |  |  | exact (1) | T2:row6:col1 |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -86,6 +90,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Departures & gaps
 
+**Deviations:**
+- `defaulted_parameters`: ['q12/q21 (hepatic flow, 90 L/h)', 'Tlag']
+- `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
+
 **Interpretation flags:**
 - table section iiv: 'CL/F' routed out of structural estimates ('Interindividual variability, %CV')
 - table section iiv: 'V/F' routed out of structural estimates ('Interindividual variability, %CV')
@@ -93,12 +101,14 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - table section iiv: 'V M/F' routed out of structural estimates ('Interindividual variability, %CV')
 - table section residual_error: 'Proportional error on VEN' routed out of structural estimates ('Residual variability, % CV')
 - table section residual_error: 'Proportional error on ODV' routed out of structural estimates ('Residual variability, % CV')
-- dropped duplicate Q27 ('θmorbid state on CL/F', value '0.617') — already have one for this compound
-- dropped duplicate Q27 ('θamisulpride on CL/F', value '0.392') — already have one for this compound
-- metabolite o-desmethyl venlafaxine (desvenlafaxine): Q351→Q22 — the model states fm, so its CL/V are not fm-divided
+- dropped unlinked row (NIL): 'θmorbid state on CL/F' — extend the ontology if this is a real PK parameter (source ['T2:row7:col1'])
+- dropped unlinked row (NIL): 'θamisulpride on CL/F' — extend the ontology if this is a real PK parameter (source ['T2:row8:col1'])
+- dropped unlinked row (NIL): 'θamisulpride on CLM/F' — extend the ontology if this is a real PK parameter (source ['T2:row9:col1'])
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=O-desmethyl venlafaxine
 - template fit: PK_3M_3C — first-pass formation; parent 1 + hepatic, metabolites [1] (site presystemic: 'Results and conclusion: Concentrations of VEN and ODV were well described with a one-compartment model incorporating fir')
 - row roles (LLM): model_class=compartmental; 15/15 row label(s) assigned, 6 linked by role; re-tagged parent→O-desmethyl venlafaxine (desvenlafaxine) ×7
+- molar mass: no plausible PubChem entry for 'O-desmethyl venlafaxine (desvenlafaxine)' ('O-desmethyl venlafaxine (desvenlafaxine)') — left in mass units
+- molar mass: none found for 'O-desmethyl venlafaxine (desvenlafaxine)' — its concentrations stay mass-only
 - review gap-fill skipped: this record measures 'O-desmethyl venlafaxine', not desvenlafaxine — the review values are the parent's
 
 **Extraction notes:**
@@ -160,7 +170,7 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 7 |  |
+| C0_has_structural_params | pass |  | 6 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['T2:row1:col1'] |
@@ -168,13 +178,30 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C5_dimension_Q290 | pass | [length] ** 3 |  | ['T2:row4:col1'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['T2:row5:col1'] |
 | C5_dimension_Q76 | pass | [length] ** 3 |  | ['T2:row2:col1'] |
-| C5_unit_missing_Q22 | fail | [length] ** 3 / [time] |  | ['T2:row9:col1'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 80.9 L/h | ['T2:row1:col1'] |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 22.1 L/h | ['T2:row3:col1'] |
 | C9_phys_window_Q290 | pass | volume within physiological range | 238 L | ['T2:row4:col1'] |
 | C9_phys_window_Q76 | pass | volume within physiological range | 628 L | ['T2:row2:col1'] |
+
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
+| T3_metabolite_built[O-desmethyl venlafaxine (desvenlafaxine)] | pass | own V, CL and formation clearance &gt; 0 | {'V': 0.23800000000000002, 'CL': 6.138888888888889e-06, 'formation': 1.078666666666667e-06} | O-desmethyl venlafaxine (desvenlafaxine) = compartment M1 with its own numbers |
+| T3_metabolite_output[O-desmethyl venlafaxine (desvenlafaxine)] | pass |  | 1.554e-06 | C_M1 (O-desmethyl venlafaxine (desvenlafaxine)) must rise above 0 when the parent is dosed |
+| T3_molar_mass[O-desmethyl venlafaxine (desvenlafaxine)] | fail |  | {'MW': 0.26337520000000003, 'MW_m1': 0.0} | a molar mass is missing: the model forms 1 mg of metabolite per mg of parent converted, not one molecule per molecule |
+| T3_output_variable | pass | C_central (measured=O-desmethyl venlafaxine) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 5 scholar param(s) emitted or defaulted | 5 covered | all structural parameters accounted for |
+| T3_rate_constant_conversion | pass | Kfm (rate_constant) → CL = k·V | no explicit k·V edge found in model | rate constant must not be used raw as a clearance |
+| T3_shared_parameters | skipped |  |  | parent–metabolite template: every compound has its own slot |
+| T3_topology_template | pass | parent_metabolite_hepatic → PK_3M_3C* | PK_3M_3C | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -189,20 +216,75 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_desvenlafaxine/Desvenlafaxine_Wang2022_reference/Desvenlafaxine_Wang2022_reference_modelica.zip" download>Desvenlafaxine_Wang2022_reference_modelica.zip</a> <span class="pk-size">(5.5 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_desvenlafaxine/Desvenlafaxine_Wang2022_reference/Desvenlafaxine_Wang2022_reference_fmi.zip" download>Desvenlafaxine_Wang2022_reference_fmi.zip</a> <span class="pk-size">(4.5 kB)</span><br><a href="models/fmu/PK_3M_3C.fmu" download>PK_3M_3C.fmu</a> <span class="pk-size">(1.4 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_desvenlafaxine/Desvenlafaxine_Wang2022_reference/Desvenlafaxine_Wang2022_reference_matlab.zip" download>Desvenlafaxine_Wang2022_reference_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_desvenlafaxine/Desvenlafaxine_Wang2022_reference/Desvenlafaxine_Wang2022_reference_sbml.zip" download>Desvenlafaxine_Wang2022_reference_sbml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_desvenlafaxine/Desvenlafaxine_Wang2022_reference/Desvenlafaxine_Wang2022_reference_cellml.zip" download>Desvenlafaxine_Wang2022_reference_cellml.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_desvenlafaxine/Desvenlafaxine_Wang2022_reference/Desvenlafaxine_Wang2022_reference_nlmixr2.zip" download>Desvenlafaxine_Wang2022_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-fail" title="Cmax and AUC against the .mo run in OpenModelica, tolerance 2 %; rxode2: Execution halted">FAIL</span> <span class="pk-check-why">run failed</span></td></tr>
 </tbody></table>
-<p>No model archives available.</p>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_3M_3C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | dosing | `F` | 1 | 1 |
+| input | dosing | `Tlag` | 0 | s |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 2.5e-05 | kg |
+| input | model | `CL1` | 2.139e-05 | m3/s |
+| input | model | `CLm1` | 6.139e-06 | m3/s |
+| input | model | `MW` | 0.2634 |  |
+| input | model | `MW_m1` | 0 |  |
+| input | model | `Vd1` | 0.628 |  |
+| input | model | `Vd1m1` | 0.238 | m3 |
+| input | model | `Vd2` | 0.628 |  |
+| input | model | `ka` | 0.000175 | 1/s |
+| input | model | `q12` | 2.5e-05 |  |
+| input | model | `q1_m11` | 1.079e-06 | m3/s |
+| input | model | `q21` | 2.5e-05 |  |
+| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_M1` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_3M_3C`, compiled by OpenModelica Compiler OpenModelica 1.26.7.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- Parent–metabolite exports (MATLAB, SBML, CellML) are checked against OpenModelica, Octave and roadrunner to 1e-5 in the generator's test suite (`test/test_three_m_formats.py`).
+
+## How to cite
+
+**Source paper** (the parameters are its): Wang Z, Li L, Huang S, Wang X, Liu S, Li X et al. Joint population pharmacokinetic modeling of venlafaxine and O-desmethyl venlafaxine in healthy volunteers and patients to evaluate the impact of morbidity and concomitant medication. Frontiers in pharmacology 13:978202 (2022). [doi:10.3389/fphar.2022.978202](https://doi.org/10.3389/fphar.2022.978202)
+
+**This record:** Pharmacolibrary, model `Desvenlafaxine_Wang2022_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_desvenlafaxine/Desvenlafaxine_Wang2022_reference>
+
+```bibtex
+@misc{pharmacolibrary_DesvenlafaxineWang2022reference,
+  title  = {{Pharmacolibrary model Desvenlafaxine_Wang2022_reference}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_desvenlafaxine/Desvenlafaxine_Wang2022_reference},
+  note   = {Parameters from doi:10.3389/fphar.2022.978202},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 25 mg, single dose, first-order absorption into a hepatic compartment first (first pass) (ka 0.63 /h, F 1). Doses in the paper: 25, 50 mg.
+
+<dbs-fmusim paramsurl="drugs/drug_desvenlafaxine/Desvenlafaxine_Wang2022_reference/Desvenlafaxine_Wang2022_reference_params.json" metaurl="assets/fmu/PK_3M_3C.vr.json" wasmurl="assets/fmu/PK_3M_3C.js" controlsurl="drugs/drug_desvenlafaxine/Desvenlafaxine_Wang2022_reference/Desvenlafaxine_Wang2022_reference_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_3M_3C` · parameters `Desvenlafaxine_Wang2022_reference_params.json` · controls `Desvenlafaxine_Wang2022_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

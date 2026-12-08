@@ -7,9 +7,9 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t6_deviations (+1 more).
+> model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t6_deviations.
 
-<div class="pk-model-meta" hidden drug="flurbiprofen" model-id="Flurbiprofen_Yao2025_reference" status="model_quarantined" stale="false" population="selective joint replacement patients with postoperative pain" measured-compound="S(+)-flurbiprofen, R(-)-flurbiprofen" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="flurbiprofen" model-id="Flurbiprofen_Yao2025_reference" status="model_quarantined" stale="false" population="selective joint replacement patients with postoperative pain" measured-compound="S(" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Yao H, Luo X, Yuan J, Zhang H, An H, Feng Y. Exploring the Population Pharmacokinetic and Pharmacogenetics Characteristics of Flurbiprofen Isomers in Selective Joint Replacement Patients with Postoperative Pain. Drug design, development and therapy 19:9169–9183 (2025).
@@ -21,28 +21,27 @@ Yao H, Luo X, Yuan J, Zhang H, An H, Feng Y. Exploring the Population Pharmacoki
 
 **Dosing:** 100 mg, iv, single.
 
-**Dosed compound ≠ measured compound:** dosed flurbiprofen, measured S(+)-flurbiprofen, R(-)-flurbiprofen.
+**Dosed compound ≠ measured compound:** dosed flurbiprofen, measured S(.
 
 ## Model
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v1_s_flurbiprofen cl_s_flurbiprofen v2_s_flurbiprofen q_s_flurbiprofen fg_s_flurbiprofen allometric_exponent_s_flurbiprofen"></div>
+<div class="pk-prov-rows" hidden data-keys="v1_s_flurbiprofen cl_s_flurbiprofen v2_s_flurbiprofen q_s_flurbiprofen fg_s_flurbiprofen"></div>
 
-| label | parameter | value | unit | RSE% | IIV |
-|---|---|---|---|---|---|
-| Vc, L | V1 | 17.0 | L | 15.0 | 0.13 (None% RSE) |
-| CL, L·h−1 | CL | 11.8 | L·h−1 | 2.92 | 0.16 (None% RSE) |
-| Vp, L | V2 | 79.1 | L | 33.5 | 0.25 (None% RSE) |
-| Q, L·h−1 | Q | 0.45 | L·h−1 | 0.32 |  |
-| GG | FG | -2.01 |  | -1.42 |  |
-| BSA on Vc | allometric_exponent | 1.37 |  | 0.59 |  |
+| label | parameter | value | unit |
+|---|---|---|---|
+| Vc, L | V1 | 17.0 | L |
+| CL, L·h−1 | CL | 11.8 | L·h−1 |
+| Vp, L | V2 | 79.1 | L |
+| Q, L·h−1 | Q | 0.45 | L·h−1 |
+| GG | FG | -2.01 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flurbiprofen/Flurbiprofen_Yao2025_reference/Flurbiprofen_Yao2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,9 +57,9 @@ Yao H, Luo X, Yuan J, Zhang H, An H, Feng Y. Exploring the Population Pharmacoki
 
 ### Reviewer guidance
 
-**model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t6_deviations (+1 more).**
+**model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t6_deviations.**
 
-None of the extracted parameters is flurbiprofen's own; they describe S(+)-flurbiprofen. Extracted — S(+)-flurbiprofen: V1 17 L, CL 11.8 L·h−1, V2 79.1 L, Q 0.45 L·h−1, FG -2.01, allometric_exponent 1.37.
+None of the extracted parameters is flurbiprofen's own; they describe S(+)-flurbiprofen. Extracted — S(+)-flurbiprofen: V1 17 L, CL 11.8 L·h−1, V2 79.1 L, Q 0.45 L·h−1, FG -2.01.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has flurbiprofen, the second reading flurbiprofen (intravenous); it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -68,18 +67,17 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source | IIV |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Vc, L | `Q63` · V1 | 17.0 | L | 0.017 | m3 | l | 15.0 | exact (1) | t0002:row3:col1, t0002:row3:col2, t0002:row3:col3, Yao_2025_table_3:row2:col1, Yao_2025_table_3:row2:col2, Yao_2025_table_3:row2:col3 | 0.13 (None% RSE) |
-| CL, L·h−1 | `Q22` · CL | 11.8 | L·h−1 | 3.278e-06 | m3/s | l/h | 2.92 | exact (1) | t0002:row4:col1, t0002:row4:col2, t0002:row4:col3, Yao_2025_table_3:row3:col1, Yao_2025_table_3:row3:col2, Yao_2025_table_3:row3:col3 | 0.16 (None% RSE) |
-| Vp, L | `Q64` · V2 | 79.1 | L | 0.0791 | m3 | l | 33.5 | exact (1) | t0002:row5:col1, t0002:row5:col2, t0002:row5:col3, Yao_2025_table_3:row4:col1, Yao_2025_table_3:row4:col2, Yao_2025_table_3:row4:col3 | 0.25 (None% RSE) |
-| Q, L·h−1 | `Q30` · Q | 0.45 | L·h−1 | 1.25e-07 | m3/s | l/h | 0.32 | exact (1) | t0002:row6:col1, t0002:row6:col2, t0002:row6:col3, Yao_2025_table_3:row5:col1, Yao_2025_table_3:row5:col2 |  |
-| GG | `Q41` · FG | -2.01 |  |  |  |  | -1.42 | llm (0.6) | t0002:row9:col1, t0002:row9:col2, Yao_2025_table_3:row9:col1, Yao_2025_table_3:row9:col2 |  |
-| BSA on Vc | `Q319` · allometric_exponent | 1.37 |  |  |  |  | 0.59 | llm_corrected (0.6) | Yao_2025_table_3:row6:col1, Yao_2025_table_3:row6:col2 |  |
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
+|---|---|---|---|---|---|---|---|---|
+| Vc, L | `Q63` · V1 | 17.0 | L | 0.017 | m3 | l | exact (1) | t0002:row3:col1, t0002:row3:col2, t0002:row3:col3, Yao_2025_table_3:row2:col1, Yao_2025_table_3:row2:col2, Yao_2025_table_3:row2:col3 |
+| CL, L·h−1 | `Q22` · CL | 11.8 | L·h−1 | 3.278e-06 | m3/s | l/h | exact (1) | t0002:row4:col1, t0002:row4:col2, t0002:row4:col3, Yao_2025_table_3:row3:col1, Yao_2025_table_3:row3:col2, Yao_2025_table_3:row3:col3 |
+| Vp, L | `Q64` · V2 | 79.1 | L | 0.0791 | m3 | l | exact (1) | t0002:row5:col1, t0002:row5:col2, t0002:row5:col3, Yao_2025_table_3:row4:col1, Yao_2025_table_3:row4:col2, Yao_2025_table_3:row4:col3 |
+| Q, L·h−1 | `Q30` · Q | 0.45 | L·h−1 | 1.25e-07 | m3/s | l/h | exact (1) | t0002:row6:col1, t0002:row6:col2, t0002:row6:col3, Yao_2025_table_3:row5:col1, Yao_2025_table_3:row5:col2 |
+| GG | `Q41` · FG | -2.01 |  |  |  |  | llm (0.6) | t0002:row9:col1, t0002:row9:col2, Yao_2025_table_3:row9:col1, Yao_2025_table_3:row9:col2 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>RSE%</code></td><td>Reported relative standard error (%).</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><td><code>IIV</code></td><td>Reported interindividual variability.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ## Departures & gaps
@@ -92,8 +90,11 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - table section residual_error: 'Plasma, additive error, σ' routed out of structural estimates ('Random residual variability')
 - table section residual_error: 'CSF, multiplicative error, σ' routed out of structural estimates ('Random residual variability')
 - dropped unlinked row (NIL): 'GA' — extend the ontology if this is a real PK parameter (source ['t0002:row8:col1', 't0002:row8:col2', 'Yao_2025_table_3:row8:col1', 'Yao_2025_table_3:row8:col2'])
-- apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=S(+)-flurbiprofen, R(-)-flurbiprofen
-- molar mass: none found for 'S(+)-flurbiprofen, R(-)-flurbiprofen' — its concentrations stay mass-only
+- dropped unlinked row (NIL): 'BSA on Vc' — extend the ontology if this is a real PK parameter (source ['Yao_2025_table_3:row6:col1', 'Yao_2025_table_3:row6:col2'])
+- apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=S(
+- molar mass: none of 2 PubChem candidate(s) is 'S(' (LLM) — left in mass units
+- molar mass: none found for 'S(' — its concentrations stay mass-only
+- review gap-fill skipped: this record measures 'S(', not flurbiprofen — the review values are the parent's
 
 **Extraction notes:**
 - unparsed cell t0002:row8:col3 = '−3.85 to −0.10'
@@ -143,7 +144,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 6 |  |
+| C0_has_structural_params | pass |  | 5 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['t0002:row4:col1', 't0002:row4:col2', 't0002:row4:col3', 'Yao_2025_table_3:row3:col1', 'Yao_2025_table_3:row3:col2', 'Yao_2025_table_3:row3:col3'] |
@@ -158,14 +159,14 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.143 (2 of 14 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.143 | cross-check contradicted by a second reader: verdict disputed; agreement 0.143 (2 of 14 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered | all structural parameters accounted for |
+| T3_topology_template | pass | 2C → PK_2C* | PK_2C | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -187,6 +188,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

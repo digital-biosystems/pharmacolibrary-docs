@@ -20,10 +20,17 @@ Tildrakizumab is a monoclonal antibody used to treat moderate-to-severe plaque p
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.01</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">0.1</text><text x="184" y="34.0" font-size="11" text-anchor="end">Jauslin_2018_PAGE · CL</text><circle cx="233.7" cy="30.0" r="4" fill="#78909c"><title>Jauslin_2018_PAGE · CL: 0.01333 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Jauslin_2019 · CL</text><circle cx="233.7" cy="46.0" r="4" fill="#ef6c00"><title>Jauslin_2019 · CL: 0.01333 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Jauslin_2018_PAGE · V</text><circle cx="201.7" cy="30.0" r="4" fill="#78909c"><title>Jauslin_2018_PAGE · V: 10.8 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Jauslin_2019 · V</text><circle cx="201.7" cy="46.0" r="4" fill="#ef6c00"><title>Jauslin_2019 · V: 10.8 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Jauslin_2018_PAGE_reference](drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2018_reference.md) | — | 1-compartment (no model) | 4 | Petra Jauslin et al., Population Pharmacokinetic Analysis of…, PAGE (2018) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Jauslin_2019_reference](drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 | Jauslin P et al., Population-Pharmacokinetic Modeling of…, Clinical pharmacokinetics (2019) | [10.1007/s40262-019-00743-7](https://doi.org/10.1007/s40262-019-00743-7) |
 
 ## Pharmacodynamics (PD)
@@ -45,13 +52,13 @@ Tildrakizumab is a monoclonal antibody used to treat moderate-to-severe plaque p
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 00:51 | 0:14 | 1/0/0 | 2/0/0 | 0/0/0 | 19,853/2,336 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 17:14 | 0:31 | 2/0/0 | 2/0/0 | 0/0/0 | 12,028/3,734 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 3 matched, 3 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -60,9 +67,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Jauslin_2019.pdf` | Jauslin P et al., Population-Pharmacokinetic Modeling of…, Clinical pharmacokinetics (2019) | popPK | 10 | [10.1007/s40262-019-00743-7](https://doi.org/10.1007/s40262-019-00743-7) | [30915660](https://pubmed.ncbi.nlm.nih.gov/30915660) | The abstract provides explicit numeric values for population PK parameters (CL, V, t1/2, ka) for tildrakizumab in humans. |
+| `Jauslin_2018_PAGE.pdf` | Petra Jauslin et al., Population Pharmacokinetic Analysis of…, PAGE (2018) | popPK | 10 |  |  | The paper explicitly reports quantitative population pharmacokinetic parameters (CL, V, t1/2) for tildrakizumab in the results section. |
 
-<sub>queue written 2026-10-07 00:51 UTC</sub>
+<sub>queue written 2026-12-07 17:13 UTC</sub>
 
 ## Screened and excluded
 
@@ -76,4 +83,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btildrakizumab%5D&amp;body=Drug%3A%20tildrakizumab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tildrakizumab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 00:51 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 17:13 UTC</sub>

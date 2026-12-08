@@ -41,7 +41,7 @@ Elliott HL, Meredith PA, Sumner DJ, Reid JL. Comparison of the clinical pharmaco
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.429). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,7 +55,7 @@ Elliott HL, Meredith PA, Sumner DJ, Reid JL. Comparison of the clinical pharmaco
 
 The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — labetalol: CL 947 ml/min, V 1.28e+03 L.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of CL: this record has 947, the second reading none; it also differs on 3 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q54: this record has none, the second reading 1.5; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -79,21 +79,20 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.429 (3/7 fields) | 4 |
+| `gpt-oss-120b` | not confirmed | 0.667 (6/9 fields) | 3 |
 
-<details><summary>4 field discrepancies</summary>
+<details><summary>3 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `values[Q22]` | 947 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q32]` | 2 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q53]` |  | 948 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q56]` |  | 2 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q54]` |  | 1.5 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q83]` |  | 7.9 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q88]` | 4594 | 4594 | mismatch |
 
 </details>
 

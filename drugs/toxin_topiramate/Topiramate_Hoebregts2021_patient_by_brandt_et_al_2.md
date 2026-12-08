@@ -31,6 +31,8 @@ Hoebregts VMG, Foudraine N, Janssen PKC, le Noble JLML. Iatrogenic topiramate po
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="d1_topiramate tmax_topiramate t1_2z_topiramate v_topiramate cl_topiramate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ingested dose (mg) | D1 | 800 | mg |
@@ -38,6 +40,8 @@ Hoebregts VMG, Foudraine N, Janssen PKC, le Noble JLML. Iatrogenic topiramate po
 | T1/2 (h) | t1/2z | 23.26 | h |
 | Vd (L/kg) | V | 0.46 | L/kg |
 | Total body clearance (L/h) | CL | 1.04 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_topiramate/Topiramate_Hoebregts2021_patient_by_brandt_et_al_2/Topiramate_Hoebregts2021_patient_by_brandt_et_al_2_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -127,5 +131,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btopiramate%5D%20Topiramate_Hoebregts2021_patient_by_brandt_et_al_2&body=Drug%3A%20topiramate%0ARecord%3A%20Topiramate_Hoebregts2021_patient_by_brandt_et_al_2%0APaper%3A%20Hoebregts_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_topiramate/Topiramate_Hoebregts2021_patient_by_brandt_et_al_2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btopiramate%5D%20Topiramate_Hoebregts2021_patient_by_brandt_et_al_2&amp;body=Drug%3A%20topiramate%0ARecord%3A%20Topiramate_Hoebregts2021_patient_by_brandt_et_al_2%0APaper%3A%20Hoebregts_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_topiramate%2FTopiramate_Hoebregts2021_patient_by_brandt_et_al_2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 13:59 UTC</sub>

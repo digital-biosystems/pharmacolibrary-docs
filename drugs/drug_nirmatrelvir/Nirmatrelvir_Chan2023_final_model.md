@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;Nirmatrelvir&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/&quot;},{&quot;label&quot;:&quot;Chan_2023 \u00b7 final_model&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nirmatrelvir_Yang2024_reference&quot;,&quot;label&quot;:&quot;Yang_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Yang2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Chen2024_reference&quot;,&quot;label&quot;:&quot;Chen_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Chen2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Li2026_reference&quot;,&quot;label&quot;:&quot;Li_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Li2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Zhang2024_reference&quot;,&quot;label&quot;:&quot;Zhang_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Zhang2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Esmaeili_2024_V&quot;,&quot;label&quot;:&quot;Esmaeili_2024 \u00b7 V&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/pd_Esmaeili_2024_V.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nirmatrelvir_Chen2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Chen_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Chen2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Yang2024_reference&quot;,&quot;label&quot;:&quot;Yang_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Yang2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Chan2023_final_model&quot;,&quot;label&quot;:&quot;Chan_2023_final_model&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Chan2023_final_model.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Nirmatrelvir_Chan2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Chan_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Chan2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Chan2023_sir_a_run_statistics&quot;,&quot;label&quot;:&quot;Chan_2023_sir_a_run_statistics&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Chan2023_sir_a_run_statistics.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Chen2024_reference&quot;,&quot;label&quot;:&quot;Chen_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Chen2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Li2026_reference&quot;,&quot;label&quot;:&quot;Li_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Li2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Zhang2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhang_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Zhang2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Zhang2024_reference&quot;,&quot;label&quot;:&quot;Zhang_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Zhang2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Esmaeili_2024_V&quot;,&quot;label&quot;:&quot;Esmaeili_2024 \u00b7 V&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/pd_Esmaeili_2024_V.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Liu_2024_PAGE_viral_load&quot;,&quot;label&quot;:&quot;Liu_2024_PAGE \u00b7 viral load&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/pd_Liu_2024_PAGE_viral_load.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Nirmatrelvir — `Nirmatrelvir_Chan2023_final_model`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> CLnorm has no unit.
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0159, model 0.00175); the covariate scenarios were not simulated (+1 more).
 
-<div class="pk-model-meta" hidden drug="Nirmatrelvir" model-id="Nirmatrelvir_Chan2023_final_model" status="needs_review" stale="false" population="adults and adolescents with/without COVID-19" measured-compound="nirmatrelvir" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Nirmatrelvir" model-id="Nirmatrelvir_Chan2023_final_model" status="needs_review" stale="false" population="adults and adolescents with/without COVID-19" measured-compound="nirmatrelvir" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Chan PLS, Singh RSP, Cox DS, Shi H, Damle B, Nicholas T. Dosing recommendation of nirmatrelvir/ritonavir using an integrated population pharmacokinetic analysis. CPT: pharmacometrics & systems pharmacology 12(12):1897–1910 (2023).
@@ -25,15 +25,17 @@ Chan PLS, Singh RSP, Cox DS, Shi H, Damle B, Nicholas T. Dosing recommendation o
 
 ## Model
 
-**Structure:** 1-compartment; no model was built for this record.  
-**Parameterization:** mechanistic.  
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
+**Parameterization:** CLnorm/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
 **Parameters:** 8 extracted, plus 3 covariate effects.  
-**Availability:** No model was generated from this record.
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_nirmatrelvir/Nirmatrelvir_Chan2023_final_model/Nirmatrelvir_Chan2023_final_model.svg" alt="Nirmatrelvir_Chan2023_final_model diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_nirmatrelvir v2_nirmatrelvir q_nirmatrelvir v3_nirmatrelvir kabs_nirmatrelvir clnorm_nirmatrelvir nclcrpower_lt_nclcrbreakpoint_nirmatrelvir f1power_nirmatrelvir cl_ratio_nirmatrelvir fab_nirmatrelvir theta_q314_age_power_nirmatrelvir"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_nirmatrelvir v2_nirmatrelvir q_nirmatrelvir v3_nirmatrelvir kabs_nirmatrelvir clnorm_f_nirmatrelvir nclcrpower_lt_nclcrbreakpoint_nirmatrelvir f1power_nirmatrelvir e_nirmatrelvir power_of_age_effect_on_v2_nirmatrelvir v_f_nirmatrelvir"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -42,18 +44,22 @@ Chan PLS, Singh RSP, Cox DS, Shi H, Damle B, Nicholas T. Dosing recommendation o
 | Q, L/h | Q | 1.28 | L/h |
 | V3, L | V3 | 12.8 | L |
 | ka, 1/h | kabs | 0.873 | 1/h |
-| nCLCRbreakpoint, ml/min/1.73 m2 | CLnorm | 70.1 |  |
+| nCLCRbreakpoint, ml/min/1.73 m2 | CLnorm/F | 70.1 | ml/min/1.73 m2 |
 | nclcrpower_lt_nclcrbreakpoint | nclcrpower_lt_nclcrbreakpoint | 1.05 |  |
 | f1power | f1power | -0.409 |  |
-| Effect of itraconazole on CL | CL_ratio | -0.308 |  |
-| Effect of 150‐mg tablet on F1 | Fab | -0.379 |  |
-| theta_q314_age_power | theta_q314_age_power | -0.425 |  |
+| Effect of 150‐mg tablet on F1 | E | -0.379 |  |
+| power_of_age_effect_on_v2 | power_of_age_effect_on_v2 | -0.425 |  |
+| V/F | V/F | 39.0 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nirmatrelvir/Nirmatrelvir_Chan2023_final_model/Nirmatrelvir_Chan2023_final_model_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.077). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.077). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,13 +69,13 @@ Chan PLS, Singh RSP, Cox DS, Shi H, Damle B, Nicholas T. Dosing recommendation o
 
 ### Reviewer guidance
 
-**CLnorm has no unit.**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0159, model 0.00175); the covariate scenarios were not simulated (+1 more).**
 
-Without a unit the value cannot be converted, so the model cannot use it. Extracted — nirmatrelvir: CL 9.09 L/h, V2 56.9 L, Q 1.28 L/h, V3 12.8 L, kabs 0.873 1/h, CLnorm 70.1, CL_ratio -0.308, Fab -0.379.
+Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. A reported unit could not be converted (CLnorm/F), so that value has no SI equivalent. Extracted — nirmatrelvir: CL 9.09 L/h, V2 56.9 L, Q 1.28 L/h, V3 12.8 L, kabs 0.873 1/h, CLnorm/F 70.1 ml/min/1.73 m2, E -0.379, V/F 39 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has nirmatrelvir/ritonavir, the second reading unknown; it also differs on 23 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -80,12 +86,12 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | Q, L/h | `Q30` · Q | 1.28 | L/h | 3.556e-07 | m3/s | l/h | exact (1) | psp413039-tbl-0003:row4:col1, psp413039-tbl-0003:row4:col2 |
 | V3, L | `Q77` · V3 | 12.8 | L | 0.0128 | m3 | l | exact (1) | psp413039-tbl-0003:row5:col1, psp413039-tbl-0003:row5:col2 |
 | ka, 1/h | `Q49` · kabs | 0.873 | 1/h | 0.0002425 | 1/s | 1/h | exact (1) | psp413039-tbl-0003:row6:col1, psp413039-tbl-0003:row6:col2 |
-| nCLCRbreakpoint, ml/min/1.73 m2 | `Q354` · CLnorm | 70.1 |  |  |  |  | llm (0.6) | psp413039-tbl-0003:row7:col1, psp413039-tbl-0003:row7:col2 |
+| nCLCRbreakpoint, ml/min/1.73 m2 | `Q355` · CLnorm/F | 70.1 | ml/min/1.73 m2 |  |  | ml/min/1.73 m2 | llm (0.6) | psp413039-tbl-0003:row7:col1, psp413039-tbl-0003:row7:col2 |
 | nclcrpower_lt_nclcrbreakpoint | `Q900` · nclcrpower_lt_nclcrbreakpoint | 1.05 |  |  |  |  |  | psp413039-tbl-0003:row8:col1, psp413039-tbl-0003:row8:col2 |
 | f1power | `Q900` · f1power | -0.409 |  |  |  |  |  | psp413039-tbl-0003:row9:col1, psp413039-tbl-0003:row9:col2 |
-| Effect of itraconazole on CL | `Q31` · CL_ratio | -0.308 |  |  |  |  | llm_corrected (0.6) | psp413039-tbl-0003:row11:col1, psp413039-tbl-0003:row11:col2 |
-| Effect of 150‐mg tablet on F1 | `Q40` · Fab | -0.379 |  |  |  |  | llm_confirmed (0.6) | psp413039-tbl-0003:row12:col1, psp413039-tbl-0003:row12:col2 |
-| theta_q314_age_power | `Q900` · theta_q314_age_power | -0.425 |  |  |  |  |  | psp413039-tbl-0003:row13:col1, psp413039-tbl-0003:row13:col2 |
+| Effect of 150‐mg tablet on F1 | `Q38` · E | -0.379 |  | -0.379 |  |  | llm_corrected (0.6) | psp413039-tbl-0003:row12:col1, psp413039-tbl-0003:row12:col2 |
+| power_of_age_effect_on_v2 | `Q900` · power_of_age_effect_on_v2 | -0.425 |  |  |  |  |  | psp413039-tbl-0003:row13:col1, psp413039-tbl-0003:row13:col2 |
+| V/F | `Q76` · V/F | 39.0 | L | 0.039 | m3 | L | review_gapfill (0.7) | Zhang_2024:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -94,18 +100,25 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Departures & gaps
 
+**Deviations:**
+- `defaulted_parameters`: ['Tlag']
+- `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
+- `topology_from_parameters`: topology 1C but the record's peripheral parameters describe 2 compartment(s) — built as 2C
+
 **Interpretation flags:**
 - covariate level 'nCLCRpower &lt; nCLCRbreakpoint' → Q900:nclcrpower_lt_nclcrbreakpoint = 1.05 (power on Q22)
 - covariate level 'F1power' → Q900:f1power = -0.409 (power on Q22)
-- routed 'Effect of carbamazepine on CL' → Q314 (omega_cov) to covariance — variability estimate, not a structural parameter
-- routed 'Effect of COVID‐19 on CL' → Q314 (omega_cov) to covariance — variability estimate, not a structural parameter
-- dropped value-less row: 'Note: Fixed parameters: F1 = 1, normalized to 300 mg; additive error = 10 ng/ml.'
-- covariate effect for Q314 has no base parameter row (kept as unattached equation-variable)
-- implicit units: 'nCLCRbreakpoint, ml/min/1.73 m2' — the LLM proposed 'ml/min/1.73 m2', whose dimension does not fit Q354; left unset
-- apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=nirmatrelvir
+- dropped unlinked row (NIL): 'Effect of carbamazepine on CL' — extend the ontology if this is a real PK parameter (source ['psp413039-tbl-0003:row10:col1', 'psp413039-tbl-0003:row10:col2'])
+- dropped unlinked row (NIL): 'Effect of itraconazole on CL' — extend the ontology if this is a real PK parameter (source ['psp413039-tbl-0003:row11:col1', 'psp413039-tbl-0003:row11:col2'])
+- covariate level 'Power of age effect on V2' → Q900:power_of_age_effect_on_v2 = -0.425 (power on Q22)
+- dropped 'Effect of COVID‐19 on CL' → Q22 = -0.341: a clearance of -0.341 is not a parameter value (source ['psp413039-tbl-0003:row14:col1', 'psp413039-tbl-0003:row14:col2'])
+- implicit units: 'nCLCRbreakpoint, ml/min/1.73 m2' → ml/min/1.73 m2 (from the paper text: "The parameter name in the input list explicitly includes the unit 'ml/min/1.73 m2', and the paper text states: 'a power ")
+- apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=nirmatrelvir
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - population split: 'final model' subgroup of Chan_2023 (paper reports 2 populations: final model, sir a run statistics)
+- gap-filled Q76 (V/F) from Zhang_2024's review values (primary lacked it)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
+- nonmem_v2_central: 'V2, L' read as the central volume and 'V3, L' as the peripheral one (ADVAN4 numbering, no V1/Vc reported)
 
 **Extraction notes:**
 - LLM selected parameter table(s) 3
@@ -160,20 +173,38 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 8 |  |
+| C0_has_structural_params | pass |  | 7 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C2_reference | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['psp413039-tbl-0003:row2:col1', 'psp413039-tbl-0003:row2:col2'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['psp413039-tbl-0003:row4:col1', 'psp413039-tbl-0003:row4:col2'] |
+| C5_dimension_Q355 | pass | [length] ** 3 / [time] |  | ['psp413039-tbl-0003:row7:col1', 'psp413039-tbl-0003:row7:col2'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['psp413039-tbl-0003:row6:col1', 'psp413039-tbl-0003:row6:col2'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['psp413039-tbl-0003:row3:col1', 'psp413039-tbl-0003:row3:col2'] |
+| C5_dimension_Q76 | pass | [length] ** 3 |  | ['Zhang_2024:review'] |
 | C5_dimension_Q77 | pass | [length] ** 3 |  | ['psp413039-tbl-0003:row5:col1', 'psp413039-tbl-0003:row5:col2'] |
-| C5_unit_missing_Q354 | fail | [length] ** 3 / [time] |  | ['psp413039-tbl-0003:row7:col1', 'psp413039-tbl-0003:row7:col2'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 9.09 | ['psp413039-tbl-0003:row2:col1', 'psp413039-tbl-0003:row2:col2'] |
+| C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 9.09 L/h | ['psp413039-tbl-0003:row2:col1', 'psp413039-tbl-0003:row2:col2'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 56.9 L | ['psp413039-tbl-0003:row3:col1', 'psp413039-tbl-0003:row3:col2'] |
+| C9_phys_window_Q76 | pass | volume within physiological range | 39 L | ['Zhang_2024:review'] |
+
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable |  | pass | C_central (measured=nirmatrelvir) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | fail | 1C → PK_1C* | PK_2C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 0.01594 | 0.001748 | 0.1097 | reported 15940.0 ng/ml→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.01 | 0.001748 | 0.1748 | reported 10000.0 ng/ml→SI vs simulated kg/m3 |
+| T1_cmin_ss | reference | skipped | 90 |  |  | no simulated metric for this quantity (single reference sim) |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -188,20 +219,71 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_nirmatrelvir/Nirmatrelvir_Chan2023_final_model/Nirmatrelvir_Chan2023_final_model_modelica.zip" download>Nirmatrelvir_Chan2023_final_model_modelica.zip</a> <span class="pk-size">(5.4 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_nirmatrelvir/Nirmatrelvir_Chan2023_final_model/Nirmatrelvir_Chan2023_final_model_fmi.zip" download>Nirmatrelvir_Chan2023_final_model_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_nirmatrelvir/Nirmatrelvir_Chan2023_final_model/Nirmatrelvir_Chan2023_final_model_matlab.zip" download>Nirmatrelvir_Chan2023_final_model_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_nirmatrelvir/Nirmatrelvir_Chan2023_final_model/Nirmatrelvir_Chan2023_final_model_matlab_simbio.zip" download>Nirmatrelvir_Chan2023_final_model_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_nirmatrelvir/Nirmatrelvir_Chan2023_final_model/Nirmatrelvir_Chan2023_final_model_sbml.zip" download>Nirmatrelvir_Chan2023_final_model_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_nirmatrelvir/Nirmatrelvir_Chan2023_final_model/Nirmatrelvir_Chan2023_final_model_cellml.zip" download>Nirmatrelvir_Chan2023_final_model_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_nirmatrelvir/Nirmatrelvir_Chan2023_final_model/Nirmatrelvir_Chan2023_final_model_nlmixr2.zip" download>Nirmatrelvir_Chan2023_final_model_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
-<p>No model archives available.</p>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | compound | `MM` | 0.4995 | kg/mol |
+| input | dosing | `F` | 1 | 1 |
+| input | dosing | `Tlag` | 0 | s |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 0.00015 | kg |
+| input | model | `Cl` | 2.525e-06 | m3/s |
+| input | model | `VdPerKg` | 0.0008129 | m3/kg |
+| input | model | `VdpPerKg` | 0.0001829 | m3/kg |
+| input | model | `k12` | 3.556e-07 | m3/s |
+| input | model | `k21` | 3.556e-07 | m3/s |
+| input | model | `ka` | 0.0002425 | 1/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `central.C` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Chan PLS, Singh RSP, Cox DS, Shi H, Damle B, Nicholas T. Dosing recommendation of nirmatrelvir/ritonavir using an integrated population pharmacokinetic analysis. CPT: pharmacometrics & systems pharmacology 12(12):1897–1910 (2023). [doi:10.1002/psp4.13039](https://doi.org/10.1002/psp4.13039)
+
+**This record:** Pharmacolibrary, model `Nirmatrelvir_Chan2023_final_model`. <https://pharmacolibrary.github.io/#/drugs/drug_nirmatrelvir/Nirmatrelvir_Chan2023_final_model>
+
+```bibtex
+@misc{pharmacolibrary_NirmatrelvirChan2023finalmodel,
+  title  = {{Pharmacolibrary model Nirmatrelvir_Chan2023_final_model}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_nirmatrelvir/Nirmatrelvir_Chan2023_final_model},
+  note   = {Parameters from doi:10.1002/psp4.13039},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 150 mg, single dose, first-order absorption (ka 0.873 /h, F 1). Doses in the paper: 150, 300 mg.
+
+<dbs-fmusim paramsurl="drugs/drug_nirmatrelvir/Nirmatrelvir_Chan2023_final_model/Nirmatrelvir_Chan2023_final_model_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_nirmatrelvir/Nirmatrelvir_Chan2023_final_model/Nirmatrelvir_Chan2023_final_model_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `Nirmatrelvir_Chan2023_final_model_params.json` · controls `Nirmatrelvir_Chan2023_final_model_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

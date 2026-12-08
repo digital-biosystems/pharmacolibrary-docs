@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Paraquat dichloride&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/&quot;},{&quot;label&quot;:&quot;Kim_2016 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;ParaquatDichloride_Breckenridge2013_reference&quot;,&quot;label&quot;:&quot;Breckenridge_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Breckenridge2013_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ParaquatDichloride_Lacher2014_reference&quot;,&quot;label&quot;:&quot;Lacher_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Lacher2014_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ParaquatDichloride_Wunnapuk2014_reference&quot;,&quot;label&quot;:&quot;Wunnapuk_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Wunnapuk2014_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ParaquatDichloride_Liu2011_reference&quot;,&quot;label&quot;:&quot;Liu_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Liu2011_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;ParaquatDichloride_Breckenridge2013_reference&quot;,&quot;label&quot;:&quot;Breckenridge_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Breckenridge2013_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ParaquatDichloride_Lacher2014_reference&quot;,&quot;label&quot;:&quot;Lacher_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Lacher2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ParaquatDichloride_Liu2011_reference&quot;,&quot;label&quot;:&quot;Liu_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Liu2011_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ParaquatDichloride_Wunnapuk2014_reference&quot;,&quot;label&quot;:&quot;Wunnapuk_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Wunnapuk2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record for paraquat dichloride was rejected because the units for the dose-normalized parameters are dimensionally incorrect.
 
 <div class="pk-model-meta" hidden drug="Paraquat dichloride" model-id="ParaquatDichloride_Kim2016_reference" status="rejected" stale="false" population="Korean patients with acute poisoning" measured-compound="Paraquat" parameterization="apparent" topology="1C"></div>
 
@@ -60,9 +60,13 @@ Kim HJ, Kim HK, Lee H, Bae JS, Kown JT, Gil HW et al. Toxicokinetics of paraquat
 
 ### Reviewer guidance
 
+**The record for paraquat dichloride was rejected because the units for the dose-normalized parameters are dimensionally incorrect.**
+
+The parameter for Cmax normalized to dose is recorded as 52.7 mg/l·g/kg, a unit dimension that conflicts with the required physical dimensions. Similarly, the AUC normalized to dose is recorded as 495.1 mg·l-h/g/kg, which also presents a dimensional mismatch. A second reader disagreed on the ingested amount, providing 20.7 where the record has no value. Extracted — paraquat dichloride: Cmax 20.8 mg/l, Cmax/dose 52.7 mg/l·g/kg, tmax 5.4 h, AUC∞ 172 mg·l/h, AUC/dose 495 mg·l-h/g/kg, t1/2z 13.1 h, CL/F 173 l/h, V/F 50.9 l/kg.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of amount ingested: this record has none, the second reading 20.7. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

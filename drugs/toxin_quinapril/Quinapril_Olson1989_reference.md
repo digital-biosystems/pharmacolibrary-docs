@@ -29,6 +29,8 @@ Olson SC, Horvath AM, Michniewicz BM, Sedman AJ, Colburn WA, Welling PG. The cli
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_quinaprilat cmax_quinapril t1_2z_quinapril t1_2z_quinaprilat q_quinapril cl_quinaprilat t1_2z_diketopiperazine_metabolites_of_q ae_diketopiperazine_metabolites_of_q t1_2z_quinapril_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Peak plasma QT concentrations | Cmax | 923 | ng/mL |
@@ -40,6 +42,8 @@ Olson SC, Horvath AM, Michniewicz BM, Sedman AJ, Colburn WA, Welling PG. The cli
 | half-life of metabolites | t1/2z | 1 | hour |
 | excreted in urine as each of these metabolites | Ae | 6 |  |
 | half-lives | t1/2z | 1.35 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_quinapril/Quinapril_Olson1989_reference/Quinapril_Olson1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -148,5 +152,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bquinapril%5D%20Quinapril_Olson1989_reference&body=Drug%3A%20quinapril%0ARecord%3A%20Quinapril_Olson1989_reference%0APaper%3A%20Olson_1989%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_quinapril/Quinapril_Olson1989_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bquinapril%5D%20Quinapril_Olson1989_reference&amp;body=Drug%3A%20quinapril%0ARecord%3A%20Quinapril_Olson1989_reference%0APaper%3A%20Olson_1989%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_quinapril%2FQuinapril_Olson1989_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 05:19 UTC</sub>

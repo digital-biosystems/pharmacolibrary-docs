@@ -31,6 +31,7 @@ Linerixibat is an ileal bile acid transporter inhibitor used to treat cholestati
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Carreño_2021_PAGE_MWDI](drugs/drug_linerixibat/pd_Carre_o_2021_PAGE_MWDI.md) | Mean Worst Daily Itch ← linerixibat · indirect response — drug inhibits the production of Mean Worst Daily Itch | — | Fernando Carreño et al., Modelling of Dose-Response-Time Data Us…, PAGE (2021) | — |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Carreño_2025_C4](drugs/drug_linerixibat/pd_Carre_o_2025_C4.md) | C4 ← linerixibat · indirect response — drug stimulates the production of C4 | model (no simulator) | Carreño F et al., Analysis of C4 Concentrations to Predic…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.13300](https://doi.org/10.1002/psp4.13300) |
 
 <details class="legend">
@@ -45,7 +46,7 @@ Linerixibat is an ileal bile acid transporter inhibitor used to treat cholestati
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 14:27 | 1:24 | 1/0/0 | 1/0/0 | 0/0/0 | 59,216/1,541 | ollama / qwen3.8:27b-mtp-q8_0 | 3 | 0/3 | 3/0 | 0 |
+| 2026-12-07 12:23 | 0:12 | 1/0/0 | 2/0/0 | 0/0/0 | 10,414/1,430 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
 
 ## Coverage
 

@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N06D&quot;,&quot;href&quot;:&quot;atc/N06D.md&quot;},{&quot;label&quot;:&quot;lecanemab&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/&quot;},{&quot;label&quot;:&quot;Majid_2024 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lecanemab_Majid2024_reference&quot;,&quot;label&quot;:&quot;Majid_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/Lecanemab_Majid2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Bhagunde_2026_2_GFAP&quot;,&quot;label&quot;:&quot;Bhagunde_2026_2 \u00b7 GFAP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/pd_Bhagunde_2026_2_GFAP.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hayato_2022_SUVr&quot;,&quot;label&quot;:&quot;Hayato_2022 \u00b7 SUVr&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/pd_Hayato_2022_SUVr.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_van_2025_amyloid_PET_plaque&quot;,&quot;label&quot;:&quot;van_2025 \u00b7 amyloid PET plaque&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/pd_van_2025_amyloid_PET_plaque.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lecanemab_Majid2024_reference&quot;,&quot;label&quot;:&quot;Majid_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/Lecanemab_Majid2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Bhagunde_2026_2_GFAP&quot;,&quot;label&quot;:&quot;Bhagunde_2026_2 \u00b7 GFAP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/pd_Bhagunde_2026_2_GFAP.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hayato_2022_SUVr&quot;,&quot;label&quot;:&quot;Hayato_2022 \u00b7 SUVr&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/pd_Hayato_2022_SUVr.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hayato_2022_PAGE_SUVr&quot;,&quot;label&quot;:&quot;Hayato_2022_PAGE \u00b7 SUVr&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/pd_Hayato_2022_PAGE_SUVr.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_van_2025_amyloid_PET_plaque&quot;,&quot;label&quot;:&quot;van_2025 \u00b7 amyloid PET plaque&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/pd_van_2025_amyloid_PET_plaque.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # lecanemab — `Lecanemab_Majid2024_reference`
 
-> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-> The covariate scenarios were not simulated; cross_check_disputed (+1 more).
-
-<div class="pk-model-meta" hidden drug="lecanemab" model-id="Lecanemab_Majid2024_reference" status="needs_review" stale="false" population="subjects with early Alzheimer&#39;s disease (MCI or mild dementia)" measured-compound="lecanemab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="lecanemab" model-id="Lecanemab_Majid2024_reference" status="simulated" stale="false" population="subjects with early Alzheimer&#39;s disease (MCI or mild dementia)" measured-compound="lecanemab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Majid O, Cao Y, Willis BA, Hayato S, Takenaka O, Lalovic B et al. Population pharmacokinetics and exposure-response analyses of safety (ARIA-E and isolated ARIA-H) of lecanemab in subjects with early Alzheimer's disease. CPT: pharmacometrics & systems pharmacology 13(12):2111–2123 (2024).
@@ -19,36 +17,32 @@ Majid O, Cao Y, Willis BA, Hayato S, Takenaka O, Lalovic B et al. Population pha
 
 **Population:** subjects with early Alzheimer's disease (MCI or mild dementia) · condition early Alzheimer's disease · age group adult · n = 1619.
 
-**Dosing:** 175, 350, 700 mg, iv, multiple, every 336 h.
+**Dosing:** 175, 350, 700 mg, intravenous, multiple, every 14 h.
 
 ## Model
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted, plus 6 covariate effects.  
+**Parameters:** 6 extracted, plus 4 covariate effects.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_lecanemab/Lecanemab_Majid2024_reference/Lecanemab_Majid2024_reference.svg" alt="Lecanemab_Majid2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
-
-<div class="pk-prov-rows" hidden data-keys="cl_lecanemab v1_lecanemab v2_lecanemab q_lecanemab frel_lecanemab cl_ratio_lecanemab theta_q319_weight_power_lecanemab theta_q319_albumin_power_lecanemab theta_cl_ratio_ada_power_lecanemab theta_q319_weight_power_lecanemab_2 theta_v1_ethnicity_power_lecanemab theta_v2_ethnicity_power_lecanemab"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_lecanemab v1_lecanemab v2_lecanemab q_lecanemab fe_lecanemab cl_ratio_lecanemab theta_q319_weight_power_lecanemab theta_q319_albumin_power_lecanemab theta_cl_ratio_ada_power_lecanemab theta_q319_weight_power_lecanemab_2"></div>
 
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
-| CL (L/h) | CL | 1.60 | L/h | 34.9 (None% RSE) |
-| V 1 (L) | V1 | 0.799 | L | 12.2 (None% RSE) |
-| V 2 (L) | V2 | 4.09 | L | 94.6 (None% RSE) |
-| Q (L/h) | Q | 4.23 | L/h |  |
-| F (comparability) for process B | Frel | 0.750 |  |  |
-| Females ~ CL (ratio to males) | CL_ratio | 2.17 | ratio to males |  |
-| theta_q319_weight_power | theta_q319_weight_power | 10.5 |  |  |
-| theta_q319_albumin_power | theta_q319_albumin_power | 9.71 |  |  |
-| theta_cl_ratio_ada_power | theta_cl_ratio_ada_power | 0.860 |  |  |
-| theta_q319_weight_power | theta_q319_weight_power | 5.01 |  |  |
-| theta_v1_ethnicity_power | theta_v1_ethnicity_power | 1.58 |  |  |
-| theta_v2_ethnicity_power | theta_v2_ethnicity_power | 11.8 |  |  |
+| CL (L/h) | CL | 0.0154 | L/h | 34.9 (None% RSE) |
+| V 1 (L) | V1 | 3.24 | L | 12.2 (None% RSE) |
+| V 2 (L) | V2 | 2.00 | L | 94.6 (None% RSE) |
+| Q (L/h) | Q | 0.00718 | L/h |  |
+| F (comparability) for process B | fe | 0.904 |  |  |
+| Females ~ CL (ratio to males) | CL_ratio | 0.791 | ratio to males |  |
+| theta_q319_weight_power | theta_q319_weight_power | 0.353 |  |  |
+| theta_q319_albumin_power | theta_q319_albumin_power | -0.374 |  |  |
+| theta_cl_ratio_ada_power | theta_cl_ratio_ada_power | 1.13 |  |  |
+| theta_q319_weight_power | theta_q319_weight_power | 0.513 |  |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lecanemab/Lecanemab_Majid2024_reference/Lecanemab_Majid2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,7 +52,7 @@ Majid O, Cao Y, Willis BA, Hayato S, Takenaka O, Lalovic B et al. Population pha
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by kimi-k3.1-pro (not confirmed, agreement 0.233), gpt-oss-120b (not confirmed, agreement 0.267). Primary extraction retained.">cross-check: disputed 0/2</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by kimi-k3.1-pro (not confirmed, agreement 0.233), gpt-oss-120b (not confirmed, agreement 0.267). Primary extraction retained.">cross-check: disputed 0/2</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -68,30 +62,28 @@ Majid O, Cao Y, Willis BA, Hayato S, Takenaka O, Lalovic B et al. Population pha
 
 ### Reviewer guidance
 
-**The covariate scenarios were not simulated; cross_check_disputed (+1 more).**
+**Simulated; the covariate scenarios were not simulated (advisory).**
 
-The base model was simulated, not the covariate effects the record defines. A reported unit could not be converted (CL_ratio), so that value has no SI equivalent. Extracted — lecanemab: CL 1.6 L/h, V1 0.799 L, V2 4.09 L, Q 4.23 L/h, Frel 0.75, CL_ratio 2.17 ratio to males.
+The base model was simulated, not the covariate effects the record defines. A reported unit could not be converted (CL_ratio), so that value has no SI equivalent.
 
 A second, independent reading of the paper (`kimi-k3.1-pro`) disagrees on `parameters[cl].value`: this record has 1.60, the second reading 0.0154; it also differs on 22 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source | IIV |
 |---|---|---|---|---|---|---|---|---|---|
-| CL (L/h) | `Q22` · CL | 1.60 | L/h | 4.444e-07 | m3/s | l/h | exact (1) | psp413224-tbl-0001:row3:col1, psp413224-tbl-0001:row3:col2, psp413224-tbl-0001:row3:col3, psp413224-tbl-0001:row3:col4 | 34.9 (None% RSE) |
-| V 1 (L) | `Q63` · V1 | 0.799 | L | 0.000799 | m3 | l | space_fold (0.95) | psp413224-tbl-0001:row4:col1, psp413224-tbl-0001:row4:col2, psp413224-tbl-0001:row4:col3, psp413224-tbl-0001:row4:col4 | 12.2 (None% RSE) |
-| V 2 (L) | `Q64` · V2 | 4.09 | L | 0.00409 | m3 | l | space_fold (0.95) | psp413224-tbl-0001:row5:col1, psp413224-tbl-0001:row5:col2, psp413224-tbl-0001:row5:col3, psp413224-tbl-0001:row5:col4 | 94.6 (None% RSE) |
-| Q (L/h) | `Q30` · Q | 4.23 | L/h | 1.175e-06 | m3/s | l/h | exact (1) | psp413224-tbl-0001:row6:col1, psp413224-tbl-0001:row6:col2, psp413224-tbl-0001:row6:col3, psp413224-tbl-0001:row6:col4 |  |
-| F (comparability) for process B | `Q87` · Frel | 0.750 |  |  |  |  | llm (0.6) | psp413224-tbl-0001:row7:col1, psp413224-tbl-0001:row7:col2, psp413224-tbl-0001:row7:col3, psp413224-tbl-0001:row7:col4 |  |
-| Females ~ CL (ratio to males) | `Q31` · CL_ratio | 2.17 | ratio to males |  |  | ratiotomales | llm_corrected (0.6) | psp413224-tbl-0001:row11:col1, psp413224-tbl-0001:row11:col2, psp413224-tbl-0001:row11:col3, psp413224-tbl-0001:row11:col4 |  |
-| theta_q319_weight_power | `Q900` · theta_q319_weight_power | 10.5 |  |  |  |  |  | psp413224-tbl-0001:row9:col1, psp413224-tbl-0001:row9:col2, psp413224-tbl-0001:row9:col3, psp413224-tbl-0001:row9:col4 |  |
-| theta_q319_albumin_power | `Q900` · theta_q319_albumin_power | 9.71 |  |  |  |  |  | psp413224-tbl-0001:row10:col1, psp413224-tbl-0001:row10:col2, psp413224-tbl-0001:row10:col3 |  |
-| theta_cl_ratio_ada_power | `Q900` · theta_cl_ratio_ada_power | 0.860 |  |  |  |  |  | psp413224-tbl-0001:row12:col1, psp413224-tbl-0001:row12:col2, psp413224-tbl-0001:row12:col3, psp413224-tbl-0001:row12:col4 |  |
-| theta_q319_weight_power | `Q900` · theta_q319_weight_power | 5.01 |  |  |  |  |  | psp413224-tbl-0001:row13:col1, psp413224-tbl-0001:row13:col2, psp413224-tbl-0001:row13:col3, psp413224-tbl-0001:row13:col4 |  |
-| theta_v1_ethnicity_power | `Q900` · theta_v1_ethnicity_power | 1.58 |  |  |  |  |  | psp413224-tbl-0001:row15:col1, psp413224-tbl-0001:row15:col2, psp413224-tbl-0001:row15:col3, psp413224-tbl-0001:row15:col4 |  |
-| theta_v2_ethnicity_power | `Q900` · theta_v2_ethnicity_power | 11.8 |  |  |  |  |  | psp413224-tbl-0001:row16:col1, psp413224-tbl-0001:row16:col2, psp413224-tbl-0001:row16:col3, psp413224-tbl-0001:row16:col4 |  |
+| CL (L/h) | `Q22` · CL | 0.0154 | L/h | 4.278e-09 | m3/s | l/h | exact (1) | psp413224-tbl-0001:row3:col1, psp413224-tbl-0001:row3:col2, psp413224-tbl-0001:row3:col3, psp413224-tbl-0001:row3:col4 | 34.9 (None% RSE) |
+| V 1 (L) | `Q63` · V1 | 3.24 | L | 0.00324 | m3 | l | space_fold (0.95) | psp413224-tbl-0001:row4:col1, psp413224-tbl-0001:row4:col2, psp413224-tbl-0001:row4:col3, psp413224-tbl-0001:row4:col4 | 12.2 (None% RSE) |
+| V 2 (L) | `Q64` · V2 | 2.00 | L | 0.002 | m3 | l | space_fold (0.95) | psp413224-tbl-0001:row5:col1, psp413224-tbl-0001:row5:col2, psp413224-tbl-0001:row5:col3, psp413224-tbl-0001:row5:col4 | 94.6 (None% RSE) |
+| Q (L/h) | `Q30` · Q | 0.00718 | L/h | 1.994e-09 | m3/s | l/h | exact (1) | psp413224-tbl-0001:row6:col1, psp413224-tbl-0001:row6:col2, psp413224-tbl-0001:row6:col3, psp413224-tbl-0001:row6:col4 |  |
+| F (comparability) for process B | `Q44` · fe | 0.904 |  |  |  |  | llm (0.6) | psp413224-tbl-0001:row7:col1, psp413224-tbl-0001:row7:col2, psp413224-tbl-0001:row7:col3, psp413224-tbl-0001:row7:col4 |  |
+| Females ~ CL (ratio to males) | `Q31` · CL_ratio | 0.791 | ratio to males |  |  | m·ales·ratio·to | llm_corrected (0.6) | psp413224-tbl-0001:row11:col1, psp413224-tbl-0001:row11:col2, psp413224-tbl-0001:row11:col3, psp413224-tbl-0001:row11:col4 |  |
+| theta_q319_weight_power | `Q900` · theta_q319_weight_power | 0.353 |  |  |  |  |  | psp413224-tbl-0001:row9:col1, psp413224-tbl-0001:row9:col2, psp413224-tbl-0001:row9:col3, psp413224-tbl-0001:row9:col4 |  |
+| theta_q319_albumin_power | `Q900` · theta_q319_albumin_power | -0.374 |  |  |  |  |  | psp413224-tbl-0001:row10:col1, psp413224-tbl-0001:row10:col2, psp413224-tbl-0001:row10:col3 |  |
+| theta_cl_ratio_ada_power | `Q900` · theta_cl_ratio_ada_power | 1.13 |  |  |  |  |  | psp413224-tbl-0001:row12:col1, psp413224-tbl-0001:row12:col2, psp413224-tbl-0001:row12:col3, psp413224-tbl-0001:row12:col4 |  |
+| theta_q319_weight_power | `Q900` · theta_q319_weight_power | 0.513 |  |  |  |  |  | psp413224-tbl-0001:row13:col1, psp413224-tbl-0001:row13:col2, psp413224-tbl-0001:row13:col3, psp413224-tbl-0001:row13:col4 |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -114,16 +106,17 @@ A second, independent reading of the paper (`kimi-k3.1-pro`) disagrees on `param
 - table section iiv: 'F' routed out of structural estimates ('Interindividual variability (%CV)')
 - table section residual_error: 'Proportional (%CV)' routed out of structural estimates ('Residual variability')
 - table section residual_error: 'Additive (SD; μg/mL)' routed out of structural estimates ('Residual variability')
+- column 'nonmem' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- column 'bootstrap' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - unit_dimension_unknown: 'ratio to males' (CL_ratio)
 - unit_dimension_unknown: 'ratio to males' (V1)
-- dropped duplicate Q63 ('Females ~ V 1 (ratio to males)', value '1.04') — already have one for this compound
+- dropped duplicate Q63 ('Females ~ V 1 (ratio to males)', value '0.868') — already have one for this compound
+- dropped unlinked row (NIL): 'Japanese ethnicity ~ V 1 (ratio to non‐Japanese)' — extend the ontology if this is a real PK parameter (source ['psp413224-tbl-0001:row15:col1', 'psp413224-tbl-0001:row15:col2', 'psp413224-tbl-0001:row15:col3', 'psp413224-tbl-0001:row15:col4'])
+- dropped unlinked row (NIL): 'Japanese ethnicity ~ V 2 (ratio to non‐Japanese)' — extend the ontology if this is a real PK parameter (source ['psp413224-tbl-0001:row16:col1', 'psp413224-tbl-0001:row16:col2', 'psp413224-tbl-0001:row16:col3', 'psp413224-tbl-0001:row16:col4'])
 - NIL: refused to back-fill base 'CL' from footnote/prose loose number None (source ['psp413224-tbl-0001:footnote']); the table cell was unparseable — needs review
 - NIL: refused to back-fill base 'V1' from footnote/prose loose number None (source ['psp413224-tbl-0001:footnote']); the table cell was unparseable — needs review
 - NIL: refused to back-fill base 'V2' from footnote/prose loose number None (source ['psp413224-tbl-0001:footnote']); the table cell was unparseable — needs review
-- NIL: refused to back-fill base 'IIV' from footnote/prose loose number 6.02 (source ['psp413224-tbl-0001:footnote']); the table cell was unparseable — needs review
-- NIL: refused to back-fill base 'V1' from footnote/prose loose number 29.3 (source ['psp413224-tbl-0001:footnote']); the table cell was unparseable — needs review
-- NIL: refused to back-fill base 'V2' from footnote/prose loose number 25.8 (source ['psp413224-tbl-0001:footnote']); the table cell was unparseable — needs review
-- NIL: refused to back-fill base 'Frel' from footnote/prose loose number 60.2 (source ['psp413224-tbl-0001:footnote']); the table cell was unparseable — needs review
+- NIL: refused to back-fill base 'NIL' from footnote/prose loose number 60.2 (source ['psp413224-tbl-0001:footnote']); the table cell was unparseable — needs review
 - covariate effect for Q319 has no base parameter row (kept as unattached equation-variable)
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=lecanemab
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
@@ -215,23 +208,23 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['psp413224-tbl-0001:row6:col1', 'psp413224-tbl-0001:row6:col2', 'psp413224-tbl-0001:row6:col3', 'psp413224-tbl-0001:row6:col4'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['psp413224-tbl-0001:row4:col1', 'psp413224-tbl-0001:row4:col2', 'psp413224-tbl-0001:row4:col3', 'psp413224-tbl-0001:row4:col4'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['psp413224-tbl-0001:row5:col1', 'psp413224-tbl-0001:row5:col2', 'psp413224-tbl-0001:row5:col3', 'psp413224-tbl-0001:row5:col4'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 1.6 | ['psp413224-tbl-0001:row3:col1', 'psp413224-tbl-0001:row3:col2', 'psp413224-tbl-0001:row3:col3', 'psp413224-tbl-0001:row3:col4'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.0154 | ['psp413224-tbl-0001:row3:col1', 'psp413224-tbl-0001:row3:col2', 'psp413224-tbl-0001:row3:col3', 'psp413224-tbl-0001:row3:col4'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 1.6 L/h | ['psp413224-tbl-0001:row3:col1', 'psp413224-tbl-0001:row3:col2', 'psp413224-tbl-0001:row3:col3', 'psp413224-tbl-0001:row3:col4'] |
-| C9_phys_window_Q63 | pass | volume within physiological range | 0.799 L | ['psp413224-tbl-0001:row4:col1', 'psp413224-tbl-0001:row4:col2', 'psp413224-tbl-0001:row4:col3', 'psp413224-tbl-0001:row4:col4'] |
-| C9_phys_window_Q64 | pass | volume within physiological range | 4.09 L | ['psp413224-tbl-0001:row5:col1', 'psp413224-tbl-0001:row5:col2', 'psp413224-tbl-0001:row5:col3', 'psp413224-tbl-0001:row5:col4'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.0154 L/h | ['psp413224-tbl-0001:row3:col1', 'psp413224-tbl-0001:row3:col2', 'psp413224-tbl-0001:row3:col3', 'psp413224-tbl-0001:row3:col4'] |
+| C9_phys_window_Q63 | pass | volume within physiological range | 3.24 L | ['psp413224-tbl-0001:row4:col1', 'psp413224-tbl-0001:row4:col2', 'psp413224-tbl-0001:row4:col3', 'psp413224-tbl-0001:row4:col4'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 2 L | ['psp413224-tbl-0001:row5:col1', 'psp413224-tbl-0001:row5:col2', 'psp413224-tbl-0001:row5:col3', 'psp413224-tbl-0001:row5:col4'] |
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|---|
-| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_output_variable |  | pass | C_central (measured=lecanemab) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.233 (15 of 60 compared fields agree, 2 extracted by one reader only); 0 of 2 reader(s) without a contradiction (gpt-oss-120b, kimi-k3.1-pro) | 0.233 | cross-check contradicted by a second reader: verdict disputed; agreement 0.233 (15 of 60 compared fields agree, 2 extracted by one reader only); 0 of 2 reader(s) without a contradiction (gpt-oss-120b, kimi-k3.1-pro) |
+| check | scenario | status | expected | obtained | note |
+|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_output_variable |  | pass | C_central (measured=lecanemab) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered | all structural parameters accounted for |
+| T3_topology_template |  | pass | 2C → PK_2C* | PK_2C | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  |  | no engineer deviations to adjudicate |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -247,16 +240,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_lecanemab/Lecanemab_Majid2024_reference/Lecanemab_Majid2024_reference_modelica.zip" download>Lecanemab_Majid2024_reference_modelica.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_lecanemab/Lecanemab_Majid2024_reference/Lecanemab_Majid2024_reference_modelica.zip" download>Lecanemab_Majid2024_reference_modelica.zip</a> <span class="pk-size">(4.5 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_lecanemab/Lecanemab_Majid2024_reference/Lecanemab_Majid2024_reference_fmi.zip" download>Lecanemab_Majid2024_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_2C.fmu" download>PK_2C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_lecanemab/Lecanemab_Majid2024_reference/Lecanemab_Majid2024_reference_matlab.zip" download>Lecanemab_Majid2024_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_lecanemab/Lecanemab_Majid2024_reference/Lecanemab_Majid2024_reference_matlab_simbio.zip" download>Lecanemab_Majid2024_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_lecanemab/Lecanemab_Majid2024_reference/Lecanemab_Majid2024_reference_sbml.zip" download>Lecanemab_Majid2024_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_lecanemab/Lecanemab_Majid2024_reference/Lecanemab_Majid2024_reference_cellml.zip" download>Lecanemab_Majid2024_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_lecanemab/Lecanemab_Majid2024_reference/Lecanemab_Majid2024_reference_nlmixr2.zip" download>Lecanemab_Majid2024_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -269,11 +263,11 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 0.000175 | kg |
-| input | model | `Cl` | 4.444e-07 | m3/s |
-| input | model | `VdPerKg` | 1.141e-05 | m3/kg |
-| input | model | `VdpPerKg` | 5.843e-05 | m3/kg |
-| input | model | `k12` | 1.175e-06 | m3/s |
-| input | model | `k21` | 1.175e-06 | m3/s |
+| input | model | `Cl` | 4.278e-09 | m3/s |
+| input | model | `VdPerKg` | 4.629e-05 | m3/kg |
+| input | model | `VdpPerKg` | 2.857e-05 | m3/kg |
+| input | model | `k12` | 1.994e-09 | m3/s |
+| input | model | `k21` | 1.994e-09 | m3/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 

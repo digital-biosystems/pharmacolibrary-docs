@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper reports a linear relationship (slope 3.24) between the concentration of the spinosad + novaluron mixture (g/ml) and binary mortality in western flower thrips. No specific mechanism (e.g., Emax, IC50) or rate constants are provided for this specific model; LC50 values are mentioned generally for other pesticides but not explicitly quantified for this mixture in the provided excerpts.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Willmott_2013`
 - **model family:** `linear`
 - **driver:** `conc_no_pk`
@@ -67,6 +71,7 @@ _No second reader extracted anything for this PD record; it is not cross-checked
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

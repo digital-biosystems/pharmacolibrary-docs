@@ -31,6 +31,8 @@ Xue C, Zhang X, Cai W. Prediction of Drug-Drug Interactions with Bupropion and I
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_bupropion equation_variable_bupropion fu_bupropion fab_bupropion kabs_bupropion tlag_bupropion kp_bupropion vss_bupropion vmax_bupropion km_bupropion"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mol weight (g/mol) | MW | 239.74 | g/mol |
@@ -43,6 +45,8 @@ Xue C, Zhang X, Cai W. Prediction of Drug-Drug Interactions with Bupropion and I
 | Vss (L/kg) | Vss | 19 | L/kg |
 | Vmax (pmol/min per milligram) | Vmax | 3623 | pmol/min per milligram |
 | Km (μM) | Km | 89 | μM |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_bupropion/Bupropion_Xue2017_bupropion_value/Bupropion_Xue2017_bupropion_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -153,5 +157,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbupropion%5D%20Bupropion_Xue2017_bupropion_value&body=Drug%3A%20bupropion%0ARecord%3A%20Bupropion_Xue2017_bupropion_value%0APaper%3A%20Xue_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_bupropion/Bupropion_Xue2017_bupropion_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbupropion%5D%20Bupropion_Xue2017_bupropion_value&amp;body=Drug%3A%20bupropion%0ARecord%3A%20Bupropion_Xue2017_bupropion_value%0APaper%3A%20Xue_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_bupropion%2FBupropion_Xue2017_bupropion_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 20:33 UTC</sub>

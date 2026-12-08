@@ -1,4 +1,5 @@
 {
+ "dose_source": "paper",
  "model_id": "Mesalazine_Cuffari2016_nonmem_estimates",
  "molar_masses": {
   "central.C": 0.1531354
@@ -7,21 +8,31 @@
  "observables": [
   "central.C"
  ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  2100.0,
+  4200.0,
+  7000.0
+ ],
  "parameters": {
-  "Cl": 2.1083333333333335e-05,
+  "Cl": 2.3777777777777777e-05,
   "F": 1.0,
   "MM": 0.1531354,
-  "Tlag": 15515.999999999998,
-  "VdPerKg": 0.0010014285714285713,
+  "Tlag": 18360.0,
+  "VdPerKg": 0.0015571428571428572,
   "adminCount": 1.0,
   "adminDuration": 600.0,
   "adminMass": 0.0021,
-  "ka": 5.75e-06,
+  "ka": 9.277777777777778e-06,
   "weight": 70.0
  },
- "reference_peak_times": {},
- "reference_peaks": {},
- "stop_time": 86400.0,
+ "reference_peak_times": {
+  "central.C": 33910.65080981009
+ },
+ "reference_peaks": {
+  "central.C": 0.0007121388880304251
+ },
+ "stop_time": 345600.0,
  "template": "PK_1C_enteral",
  "template_fmu": "PK_1C_enteral.fmu"
 }

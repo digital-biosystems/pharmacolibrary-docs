@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> QH and V/F have no unit.
 
 <div class="pk-model-meta" hidden drug="2,4,4&#39;-Trichlorobiphenyl" model-id="D_244Trichlorobiphenyl_Adamu2025_high_dose_hd" status="needs_review" stale="false" population="male rats" measured-compound="2" parameterization="apparent" topology="1C"></div>
 
@@ -57,9 +57,13 @@ Adamu Y, Brandon NM, Adamcakova-Dodd A, Wang H, Thorne PS. Whole-Body Dispositio
 
 ### Reviewer guidance
 
+**QH and V/F have no unit.**
+
+Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (QH and V/F), so that value has no SI equivalent. Extracted — 244 trichlorobiphenyl: QH 8.99 14C; 2: t1/2z 11.7 h, CL 0.35 L/h, V/F 5.83 mg.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has 2,4,4'-Trichlorobiphenyl (PCB28), the second reading 2,4,4'-Trichlorobiphenyl ([14C]-PCB28); it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -208,6 +212,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

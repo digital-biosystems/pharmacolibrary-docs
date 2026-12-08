@@ -1,0 +1,29 @@
+{
+ "dose_source": "WHO ATC DDD 27 mg parenteral (L04AA24)",
+ "model_id": "Abatacept_Takahashi2023_nlmixr2lib",
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 6.388888888888889e-09,
+  "F": 1.0,
+  "VdPerKg": 4.3714285714285715e-05,
+  "VdpPerKg": 7.628571428571428e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 2.7e-05,
+  "k12": 8.611111111111111e-09,
+  "k21": 8.611111111111111e-09,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662023
+ },
+ "reference_peaks": {
+  "C_central": 0.008810568742124188
+ },
+ "stop_time": 1728000.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

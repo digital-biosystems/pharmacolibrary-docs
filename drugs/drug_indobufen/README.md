@@ -36,7 +36,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 16:24 | 1:10 | 0/0/0 | 1/0/0 | 0/0/0 | 44,838/1,423 | ollama / qwen3.8:27b-mtp-q8_0 | 2 | 0/4 | 2/0 | 0 |
+| 2026-12-07 16:45 | 0:03 | 0/0/0 | 1/0/0 | 0/0/0 | 2,527/141 | einfracz / qwen3.8-27b | 2 | 0/4 | 2/0 | 0 |
 
 ## Coverage
 
@@ -47,20 +47,21 @@ _not available_
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Lu_2026.pdf` | Lu X et al., Pharmacokinetics and safety evaluation…, Naunyn-Schmiedeberg's archi… (2026) | popPK | 8 | [10.1007/s00210-025-04834-0](https://doi.org/10.1007/s00210-025-04834-0) | [41296033](https://pubmed.ncbi.nlm.nih.gov/41296033) | The study reports pharmacokinetic parameters for indobufen in humans, but the specific numeric values are not present in the provided evidence, only the bioequivalence conclusion. |
-| `Zhang_2026.pdf` | Zhang Z et al., Clopidogrel-indobufen conjugates as dua…, Drug metabolism and disposi… (2026) | popPK | 8 | [10.1016/j.dmd.2025.100212](https://doi.org/10.1016/j.dmd.2025.100212) | [41421299](https://pubmed.ncbi.nlm.nih.gov/41421299) | The study reports pharmacokinetic profiles for indobufen released from a prodrug in rats, but no specific numeric parameter values (CL, V, etc.) are present in the provided evidence. |
+| `Choe_2013_ACoP.pdf` | Choe et al., Enantioselective Pharmacokinetics of In… (2013) | popPK | 10 |  |  | The paper reports PK parameters (AUC, Cmax) and a two-compartment model for indobufen in humans, but the specific numeric values for CL, V, and Ka are not explicitly listed in the provided text (only AUC and Cmax are given). |
 | `Główka_2007.pdf` | Główka F et al., Enantioselective CE method for pharmaco…, Electrophoresis (2007) | pgx | 8 | [10.1002/elps.200600736](https://doi.org/10.1002/elps.200600736) | [17657761](https://www.ncbi.nlm.nih.gov/pubmed/17657761) | metadata signals extractable PGX data (CYP450, PK/PD-context) |
 
-<sub>queue written 2026-10-05 16:23 UTC</sub>
+<sub>queue written 2026-12-07 16:45 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Choe_2013_ACoP | relevant | 10 | 2 | The paper reports PK parameters (AUC, Cmax) and a two-compartment model for indobufen in humans, but the specific numeric values for CL, V, and Ka are not explicitly listed in the provided text (only AUC and Cmax are given). |
+| PGx | Choe_2013_ACoP | not_relevant | 0 | 0 | The study explicitly reports no significant association between UGT1A genotypes and the pharmacokinetic parameters of indobufen. |
 | popPK | Fuccella_1979 | relevant | 8 | 3 | The study reports PK parameters for indobufen, but only the half-life (7-8 h) is explicitly provided in the text, while other quantitative values like clearance and volume are not listed. |
 | PGx | Główka_2007 | not_relevant | 0 | 0 | The paper focuses on ibuprofen pharmacokinetics and CYP2C polymorphisms; indobufen is only used as an internal standard. |
 | popPK | Hou_2025 | irrelevant | 0 | 0 | The study investigates the pharmacodynamic mechanisms of indobufen in myocardial injury (apoptosis, oxidative stress) and does not report any pharmacokinetic parameters such as clearance, volume, or half-life. |
@@ -88,5 +89,5 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bindobufen%5D&body=Drug%3A%20indobufen%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_indobufen/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bindobufen%5D&amp;body=Drug%3A%20indobufen%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_indobufen%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

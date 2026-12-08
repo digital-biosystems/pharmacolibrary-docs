@@ -10,6 +10,14 @@
   10.0,
   15.0
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Ravandi_2025:discussion_prose",
+    "value_si": 0.76
+   }
+  ]
+ },
  "parameters": {
   "Cl": 1.113888888888889e-05,
   "F": 1.0,

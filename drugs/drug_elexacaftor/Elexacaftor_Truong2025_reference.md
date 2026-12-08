@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;R07A&quot;,&quot;href&quot;:&quot;atc/R07A.md&quot;},{&quot;label&quot;:&quot;Elexacaftor&quot;,&quot;href&quot;:&quot;drugs/drug_elexacaftor/&quot;},{&quot;label&quot;:&quot;Truong_2025 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Elexacaftor_Truong2025_reference&quot;,&quot;label&quot;:&quot;Truong_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_elexacaftor/Elexacaftor_Truong2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Elexacaftor_Truong2025_reference&quot;,&quot;label&quot;:&quot;Truong_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_elexacaftor/Elexacaftor_Truong2025_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Elexacaftor — `Elexacaftor_Truong2025_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--blue">Simulated</span>
 
-> cross_check_disputed; x1_cross_check.
-
-<div class="pk-model-meta" hidden drug="Elexacaftor" model-id="Elexacaftor_Truong2025_reference" status="needs_review" stale="false" population="children with cystic fibrosis" measured-compound="elexacaftor, ivacaftor, tezacaftor" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Elexacaftor" model-id="Elexacaftor_Truong2025_reference" status="simulated" stale="false" population="children with cystic fibrosis" measured-compound="elexacaftor" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Truong NH, Benaboud S, Bouazza N, Barboura M, Bardin E, Miralles M et al. Elexacaftor/Tezacaftor/Ivacaftor Population Pharmacokinetics in Pediatric Patients With Cystic Fibrosis. Clinical and translational science 18(5):e70245 (2025).
@@ -19,9 +17,9 @@ Truong NH, Benaboud S, Bouazza N, Barboura M, Bardin E, Miralles M et al. Elexac
 
 **Population:** children with cystic fibrosis · age group child.
 
-**Dosing:** 75, 150, 231.5 mg, oral, multiple, every 12 h.
+**Dosing:** 80, 100, 200 mg, oral, multiple, every 24 h.
 
-**Dosed compound ≠ measured compound:** dosed elexacaftor/tezacaftor/ivacaftor, measured elexacaftor, ivacaftor, tezacaftor.
+**Dosed compound ≠ measured compound:** dosed elexacaftor/tezacaftor/ivacaftor, measured elexacaftor.
 
 ## Model
 
@@ -33,22 +31,20 @@ Truong NH, Benaboud S, Bouazza N, Barboura M, Bardin E, Miralles M et al. Elexac
 <figure class="pk-models-diagram"><img src="drugs/drug_elexacaftor/Elexacaftor_Truong2025_reference/Elexacaftor_Truong2025_reference.svg" alt="Elexacaftor_Truong2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
-
-<div class="pk-prov-rows" hidden data-keys="tlag_elexacaftor_ivacaftor_tezacaftor kabs_elexacaftor_ivacaftor_tezacaftor cl_f_elexacaftor_ivacaftor_tezacaftor v_f_elexacaftor_ivacaftor_tezacaftor"></div>
+<div class="pk-prov-rows" hidden data-keys="tlag_elexacaftor kabs_elexacaftor cl_f_elexacaftor v_f_elexacaftor"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
-| T lag (h) | tlag | 0.70 | h |  |
-| K a (h−1) | kabs | 0.42 | h−1 |  |
-| CL/F (L/h/70 kg) | CL/F | 13.4 | L/h/70 kg | 3.9 |
-| V/F (L/70 kg) | V/F | 183 | L/70 kg | 9.9 |
+| T lag (h) | tlag | 2.17 | h |  |
+| K a (h−1) | kabs | 0.59 | h−1 |  |
+| CL/F (L/h/70 kg) | CL/F | 1.57 | L/h/70 kg | 3.9 |
+| V/F (L/70 kg) | V/F | 56.1 | L/70 kg | 9.9 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_elexacaftor/Elexacaftor_Truong2025_reference/Elexacaftor_Truong2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,22 +54,20 @@ Truong NH, Benaboud S, Bouazza N, Barboura M, Bardin E, Miralles M et al. Elexac
 
 ### Reviewer guidance
 
-**cross_check_disputed; x1_cross_check.**
-
-None of the extracted parameters is elexacaftor's own; they describe elexacaftor, ivacaftor, tezacaftor. Extracted — elexacaftor, ivacaftor, tezacaftor: tlag 0.7 h, kabs 0.42 h−1, CL/F 13.4 L/h/70 kg, V/F 183 L/70 kg.
+**Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has elexacaftor, ivacaftor, tezacaftor, the second reading elexacaftor; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source |
 |---|---|---|---|---|---|---|---|---|---|
-| T lag (h) | `Q83` · tlag | 0.70 | h | 2520 | s | h |  | space_fold (0.95) | cts70245-tbl-0002:row3:col1, cts70245-tbl-0002:row3:col3 |
-| K a (h−1) | `Q49` · kabs | 0.42 | h−1 | 0.0001167 | 1/s | 1/h |  | space_fold (0.95) | cts70245-tbl-0002:row4:col1, cts70245-tbl-0002:row4:col2, cts70245-tbl-0002:row4:col3 |
-| CL/F (L/h/70 kg) | `Q27` · CL/F | 13.4 | L/h/70 kg | 3.722e-06 | m3/s | l/(h·70kg) | 3.9 | exact (1) | cts70245-tbl-0002:row5:col1, cts70245-tbl-0002:row5:col2, cts70245-tbl-0002:row5:col3 |
-| V/F (L/70 kg) | `Q76` · V/F | 183 | L/70 kg | 0.183 | m3 | l/70kg | 9.9 | exact (1) | cts70245-tbl-0002:row6:col1, cts70245-tbl-0002:row6:col2, cts70245-tbl-0002:row6:col3 |
+| T lag (h) | `Q83` · tlag | 2.17 | h | 7812 | s | h |  | space_fold (0.95) | cts70245-tbl-0002:row3:col1, cts70245-tbl-0002:row3:col3 |
+| K a (h−1) | `Q49` · kabs | 0.59 | h−1 | 0.0001639 | 1/s | 1/h |  | space_fold (0.95) | cts70245-tbl-0002:row4:col1, cts70245-tbl-0002:row4:col2, cts70245-tbl-0002:row4:col3 |
+| CL/F (L/h/70 kg) | `Q27` · CL/F | 1.57 | L/h/70 kg | 4.361e-07 | m3/s | l/(h·70kg) | 3.9 | exact (1) | cts70245-tbl-0002:row5:col1, cts70245-tbl-0002:row5:col2, cts70245-tbl-0002:row5:col3 |
+| V/F (L/70 kg) | `Q76` · V/F | 56.1 | L/70 kg | 0.0561 | m3 | l/70kg | 9.9 | exact (1) | cts70245-tbl-0002:row6:col1, cts70245-tbl-0002:row6:col2, cts70245-tbl-0002:row6:col3 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -83,6 +77,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 ## Departures & gaps
 
 **Deviations:**
+- `defaulted_parameters`: ['Tlag']
 - `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
 
 **Interpretation flags:**
@@ -97,8 +92,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 - dropped value-less row: 'IVA C max (mg/L)' (captured trailing unit 'mg/L' for child rows)
 - dropped value-less row: 'IVA C trough (mg/L)' (captured trailing unit 'mg/L' for child rows)
 - dropped value-less row: 'IVA AUC0–12 (mg*h/L)' (captured trailing unit 'mg*h/L' for child rows)
-- apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=elexacaftor, ivacaftor, tezacaftor
-- molar mass: none of 1 PubChem candidate(s) is 'elexacaftor, ivacaftor, tezacaftor' (LLM) — left in mass units
+- apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=elexacaftor
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -159,21 +153,21 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q83 | pass | [time] |  | ['cts70245-tbl-0002:row3:col1', 'cts70245-tbl-0002:row3:col3'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 13.4 L/h | ['cts70245-tbl-0002:row5:col1', 'cts70245-tbl-0002:row5:col2', 'cts70245-tbl-0002:row5:col3'] |
-| C9_phys_window_Q76 | pass | volume within physiological range | 183 L | ['cts70245-tbl-0002:row6:col1', 'cts70245-tbl-0002:row6:col2', 'cts70245-tbl-0002:row6:col3'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 1.57 L/h | ['cts70245-tbl-0002:row5:col1', 'cts70245-tbl-0002:row5:col2', 'cts70245-tbl-0002:row5:col3'] |
+| C9_phys_window_Q76 | pass | volume within physiological range | 56.1 L | ['cts70245-tbl-0002:row6:col1', 'cts70245-tbl-0002:row6:col2', 'cts70245-tbl-0002:row6:col3'] |
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_output_variable | pass | C_central (measured=elexacaftor, ivacaftor, tezacaftor) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.25 (3 of 12 compared fields agree, 8 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.25 | cross-check contradicted by a second reader: verdict disputed; agreement 0.25 (3 of 12 compared fields agree, 8 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
+| T3_output_variable | pass | C_central (measured=elexacaftor) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
+| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -191,14 +185,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_elexacaftor/Elexacaftor_Truong2025_reference/Elexacaftor_Truong2025_reference_modelica.zip" download>Elexacaftor_Truong2025_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_elexacaftor/Elexacaftor_Truong2025_reference/Elexacaftor_Truong2025_reference_fmi.zip" download>Elexacaftor_Truong2025_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_elexacaftor/Elexacaftor_Truong2025_reference/Elexacaftor_Truong2025_reference_matlab.zip" download>Elexacaftor_Truong2025_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_elexacaftor/Elexacaftor_Truong2025_reference/Elexacaftor_Truong2025_reference_matlab.zip" download>Elexacaftor_Truong2025_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_elexacaftor/Elexacaftor_Truong2025_reference/Elexacaftor_Truong2025_reference_matlab_simbio.zip" download>Elexacaftor_Truong2025_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_elexacaftor/Elexacaftor_Truong2025_reference/Elexacaftor_Truong2025_reference_sbml.zip" download>Elexacaftor_Truong2025_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_elexacaftor/Elexacaftor_Truong2025_reference/Elexacaftor_Truong2025_reference_cellml.zip" download>Elexacaftor_Truong2025_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_elexacaftor/Elexacaftor_Truong2025_reference/Elexacaftor_Truong2025_reference_sbml.zip" download>Elexacaftor_Truong2025_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_elexacaftor/Elexacaftor_Truong2025_reference/Elexacaftor_Truong2025_reference_cellml.zip" download>Elexacaftor_Truong2025_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_elexacaftor/Elexacaftor_Truong2025_reference/Elexacaftor_Truong2025_reference_nlmixr2.zip" download>Elexacaftor_Truong2025_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -209,13 +204,13 @@ The parameters this record sets on the template, in the template's SI units, and
 |---|---|---|---|---|
 | input | compound | `MM` | 0.5977 | kg/mol |
 | input | dosing | `F` | 1 | 1 |
-| input | dosing | `Tlag` | 2520 | s |
+| input | dosing | `Tlag` | 0 | s |
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 7.5e-05 | kg |
-| input | model | `Cl` | 3.722e-06 | m3/s |
-| input | model | `VdPerKg` | 0.002614 | m3/kg |
-| input | model | `ka` | 0.0001167 | 1/s |
+| input | dosing | `adminMass` | 8e-05 | kg |
+| input | model | `Cl` | 4.361e-07 | m3/s |
+| input | model | `VdPerKg` | 0.0008014 | m3/kg |
+| input | model | `ka` | 0.0001639 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -244,7 +239,7 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 75 mg, single dose, first-order absorption (ka 0.42 /h, lag 42 min, F 1). Doses in the paper: 75, 150, 231.5 mg.
+**Administration: oral** — 80 mg, single dose, first-order absorption (ka 0.59 /h, F 1). Doses in the paper: 80, 100, 200 mg.
 
 <dbs-fmusim paramsurl="drugs/drug_elexacaftor/Elexacaftor_Truong2025_reference/Elexacaftor_Truong2025_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_elexacaftor/Elexacaftor_Truong2025_reference/Elexacaftor_Truong2025_reference_sim_controls.json"></dbs-fmusim>
 

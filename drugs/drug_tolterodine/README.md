@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;G04B&quot;,&quot;href&quot;:&quot;atc/G04B.md&quot;},{&quot;label&quot;:&quot;tolterodine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tolterodine_Sano2023_reference&quot;,&quot;label&quot;:&quot;Sano_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tolterodine/Tolterodine_Sano2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Sano_2023_MCC&quot;,&quot;label&quot;:&quot;Sano_2023 \u00b7 MCC&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_tolterodine/pd_Sano_2023_MCC.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tolterodine_Sano2023_reference&quot;,&quot;label&quot;:&quot;Sano_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tolterodine/Tolterodine_Sano2023_reference.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Sano_2023_MCC&quot;,&quot;label&quot;:&quot;Sano_2023 \u00b7 MCC&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_tolterodine/pd_Sano_2023_MCC.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # tolterodine
 
@@ -26,7 +26,7 @@ Tolterodine is a muscarinic antagonist used to treat urinary incontinence and bl
 
 ## Start here
 
-> **Sano_2023_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> pediatric patients with neurogenic detrusor overactivity, n = 142. [Run it in the simulator](drugs/drug_tolterodine/Tolterodine_Sano2023_reference.md?tab=Simulation) · [record](drugs/drug_tolterodine/Tolterodine_Sano2023_reference.md)
+> **Sano_2023_reference** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> pediatric patients with neurogenic detrusor overactivity, n = 142. [Run it in the simulator](drugs/drug_tolterodine/Tolterodine_Sano2023_reference.md?tab=Simulation) · [record](drugs/drug_tolterodine/Tolterodine_Sano2023_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -34,7 +34,7 @@ Tolterodine is a muscarinic antagonist used to treat urinary incontinence and bl
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: cross_check_disputed</sub> | [Sano_2023_reference](drugs/drug_tolterodine/Tolterodine_Sano2023_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 (+5 cov.) | Sano Y et al., Population Pharmacokinetic and Pharmaco…, European journal of drug me… (2023) | [10.1007/s13318-023-00818-8](https://doi.org/10.1007/s13318-023-00818-8) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Sano_2023_reference](drugs/drug_tolterodine/Tolterodine_Sano2023_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 (+3 cov.) | Sano Y et al., Population Pharmacokinetic and Pharmaco…, European journal of drug me… (2023) | [10.1007/s13318-023-00818-8](https://doi.org/10.1007/s13318-023-00818-8) |
 
 ## Pharmacodynamics (PD)
 
@@ -44,6 +44,20 @@ Tolterodine is a muscarinic antagonist used to treat urinary incontinence and bl
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Besson_2015_ASH](drugs/drug_tolterodine/pd_Besson_2015_ASH.md) | Area of secondary hyperalgesia biomarker turnover ← tolterodine | — | Besson M et al., GABAergic modulation in central sensiti…, Pain (2015) | [10.1097/01.j.pain.0000460331.33385.e8](https://doi.org/10.1097/01.j.pain.0000460331.33385.e8) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Besson_2015_Sedation](drugs/drug_tolterodine/pd_Besson_2015_Sedation.md) | Sedation biomarker turnover ← tolterodine | — | Besson M et al., GABAergic modulation in central sensiti…, Pain (2015) | [10.1097/01.j.pain.0000460331.33385.e8](https://doi.org/10.1097/01.j.pain.0000460331.33385.e8) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Sweeney_2010_QTc](drugs/drug_tolterodine/pd_Sweeney_2010_QTc.md) | QTc interval ← tolterodine · direct linear effect | — | Sweeney KR et al., Exposure-response modeling and clinical…, Drug discoveries & therapeu… (2010) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=tolterodine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | brain | `CYP2D6` substrate | DrugBank actor |
+| metabolism | liver | `CYP2C19` substrate, `CYP2C9` substrate, `CYP2D6` substrate, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: CHRM1 (target), CHRM2 (target), CHRM3 (target), CHRM4 (target), CHRM5 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,25 +71,14 @@ Tolterodine is a muscarinic antagonist used to treat urinary incontinence and bl
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 09:15 | 2:59 | 1/0/0 | 3/1/0 | 0/0/0 | 139,891/10,681 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 18:24 | 0:01 | 1/0/0 | 3/1/0 | 0/0/0 | 2,219/140 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 14 matched, 14 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Oishi_2014.pdf` | Oishi M et al., Population pharmacokinetics of the 5-hy…, Journal of clinical pharmac… (2014) | popPK | 10 | [10.1002/jcph.274](https://doi.org/10.1002/jcph.274) | [24619889](https://pubmed.ncbi.nlm.nih.gov/24619889) | The paper reports population PK parameters for 5-hydroxymethyl tolterodine (5-HMT), which is the active metabolite formed from fesoterodine (a prodrug of tolterodine), and provides specific quantitative values for the impact of covariates on apparent oral clearance (CL/F). |
-| `Idkaidek_2016.pdf` | Idkaidek N et al., Saliva versus Plasma Relative Bioavaila…, Drug research (2016) | popPK | 5 | [10.1055/s-0035-1569442](https://doi.org/10.1055/s-0035-1569442) | [27011385](https://pubmed.ncbi.nlm.nih.gov/27011385) | The study reports PK parameters (AUC, Cmax, Tmax) for tolterodine, but the specific numeric values for clearance, volume, or absolute bioavailability are not explicitly listed in the provided text, only correlation coefficients and ratios. |
-
-<sub>queue written 2026-10-07 09:12 UTC</sub>
 
 ## Screened and excluded
 
@@ -84,6 +87,8 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Besson_2015 | irrelevant | 0 | 0 | Tolterodine is used only as an active placebo/control agent in a study of GABAergic modulators, and no pharmacokinetic parameters for tolterodine are reported. |
 | popPK | Choppin_2001 | irrelevant | 0 | 0 | The study is a pharmacological characterization of muscarinic receptors in mouse bladder and reports affinity/antagonist constants (pKB) for tolterodine, but no pharmacokinetic disposition parameters (CL, V, etc.) for tolterodine. |
 | popPK | Choppin_2001_2 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological characterization of muscarinic receptors in dog tissues and does not report pharmacokinetic parameters for tolterodine. |
+| popPK | Feng_2017_PAGE | irrelevant | 0 | 0 | The paper is a methodology study on population modeling techniques using tolterodine as a theoretical example, but it does not report specific quantitative pharmacokinetic parameter values for tolterodine. |
+| PGx | Feng_2017_PAGE | not_relevant | 2 | 0 | The paper proposes a new modeling methodology for subpopulation classification using PBPK-simulated data; it does not report fitted pharmacokinetic parameters or specific genetic effect sizes for tolterodine from clinical data. |
 | popPK | Gupta_2009 | irrelevant | 0 | 0 | Tolterodine is used as an antagonist in an in-vitro mechanistic study of calcium signaling, not to report pharmacokinetic parameters. |
 | popPK | Idkaidek_2016 | relevant | 5 | 1 | The study reports PK parameters (AUC, Cmax, Tmax) for tolterodine, but the specific numeric values for clearance, volume, or absolute bioavailability are not explicitly listed in the provided text, only correlation coefficients and ratios. |
 | popPK | Idkaidek_2017 | relevant | 6 | 3 | The paper reports pharmacokinetic parameters (AUC, Cmax, ratios) for tolterodine in humans, but the specific numeric values are located in Tables 2, 3, and 4 which are not fully present in the provided evidence (only fragments of Table 2 are visible). |

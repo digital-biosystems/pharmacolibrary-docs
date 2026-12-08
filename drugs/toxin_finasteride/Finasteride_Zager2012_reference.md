@@ -33,6 +33,8 @@ Zager MG, Barton HA. A multiscale, mechanism-driven, dynamic model for the effec
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_finasteride km_finasteride kmet_finasteride k21_finasteride ki0_finasteride fm_finasteride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k1 | equation variable | 500 |  |
@@ -41,6 +43,8 @@ Zager MG, Barton HA. A multiscale, mechanism-driven, dynamic model for the effec
 | k4 | k21 | 500 | hr−1 |
 | Ki5aR2 | ki0 | 0.5 |  |
 | DNAo5aR20 | fm | 0.95 | fraction |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_finasteride/Finasteride_Zager2012_reference/Finasteride_Zager2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -175,5 +179,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfinasteride%5D%20Finasteride_Zager2012_reference&body=Drug%3A%20finasteride%0ARecord%3A%20Finasteride_Zager2012_reference%0APaper%3A%20Zager_2012%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_finasteride/Finasteride_Zager2012_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfinasteride%5D%20Finasteride_Zager2012_reference&amp;body=Drug%3A%20finasteride%0ARecord%3A%20Finasteride_Zager2012_reference%0APaper%3A%20Zager_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_finasteride%2FFinasteride_Zager2012_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 09:45 UTC</sub>

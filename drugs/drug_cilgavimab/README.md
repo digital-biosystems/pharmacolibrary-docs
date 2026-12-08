@@ -54,7 +54,7 @@ Cilgavimab is an antiviral monoclonal antibody used to treat certain viral infec
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 20:37 | 0:09 | 1/8/0 | 2/1/0 | 0/0/0 | 5,940/450 | einfracz / qwen3.8-27b | 29 | 4/22 | 29/0 | 0 |
+| 2026-12-07 05:54 | 0:01 | 1/8/0 | 2/1/0 | 0/0/0 | 3,580/30 | einfracz / qwen3.8-27b | 29 | 4/22 | 29/0 | 0 |
 
 ## Coverage
 
@@ -62,16 +62,6 @@ Cilgavimab is an antiviral monoclonal antibody used to treat certain viral infec
 - **screened:** 3  ·  **relevant:** 3
 - **records:** 9  ·  extracted 0  ·  needs review 1  ·  rejected 8  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Okada_2023.pdf` | Okada H et al., Safety, tolerability, and pharmacokinet…, Journal of infection and ch… (2023) | popPK | 10 | [10.1016/j.jiac.2023.07.014](https://doi.org/10.1016/j.jiac.2023.07.014) | [37524201](https://pubmed.ncbi.nlm.nih.gov/37524201) | Reports quantitative half-life values for cilgavimab in humans, but specific clearance and volume parameters are likely in the full text or figures not fully detailed in the excerpt. |
-
-<sub>queue written 2026-11-23 20:37 UTC</sub>
 
 ## Screened and excluded
 
@@ -97,6 +87,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Huygens_2024 | not_relevant | 0 | 0 | The paper reports clinical and virological outcomes of mAbs in immunocompromised patients but does not investigate pharmacogenomic variants or their effects on cilgavimab PK/PD. |
 | popPK | Jansen_2026 | irrelevant | 0 | 0 | The paper reports PK of rimteravimab (XVR011), a different drug; cilgavimab is only mentioned as a comparator therapeutic antibody with no PK values for it. |
 | PGx | Jiménez_2026 | not_relevant | 3 | 2 | Reports viral spike mutations under cilgavimab selection pressure, not a host gene variant effect on cilgavimab PK/PD parameters. |
+| popPK | Kekic_2024_PAGE | irrelevant | 0 | 0 | The paper describes a machine learning methodology for covariate selection and cites a tixagevimab/cilgavimab dataset only as a test case, without reporting any specific quantitative PK parameter values (CL, V, etc.) for cilgavimab. |
 | popPK | Kekic_2026 | irrelevant | 3 | 1 | This is a covariate-selection methodology paper using cilgavimab popPK data as an example; no numeric PK parameter values (CL, V, ka) for cilgavimab are reported, and details are deferred to original publications/supplementary figures. |
 | popPK | Li_2023 | irrelevant | 0 | 0 | The paper reports PK (CL, Vd, t½, population PK model) for HFB30132A, a different anti-SARS-CoV-2 mAb; cilgavimab is only mentioned as a comparator/EUA context, so no cilgavimab parameters are present. |
 | PGx | Li_2025 | not_relevant | 0 | 0 | No gene variant/genotype/phenotype effects on cilgavimab PK or PD are reported; only dose, safety, and PK/PD data in healthy Chinese adults. |

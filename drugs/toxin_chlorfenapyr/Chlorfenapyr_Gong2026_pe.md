@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Chlorfenapyr model lacks the elimination rate constant unit, preventing conversion and model construction.
 
 <div class="pk-model-meta" hidden drug="Chlorfenapyr" model-id="Chlorfenapyr_Gong2026_pe" status="needs_review" stale="false" population="acute poisoning patients" measured-compound="chlorfenapyr" parameterization="mechanistic" topology="retention"></div>
 
@@ -50,9 +50,13 @@ Gong Y, Dong Y, An Y, Zhang H, Sun Y, Men Y et al. Clearance effects of blood pu
 
 ### Reviewer guidance
 
+**Chlorfenapyr model lacks the elimination rate constant unit, preventing conversion and model construction.**
+
+The elimination rate constant values 2.15 and 3.04 lack units, making them impossible to convert to standard SI units. Additionally, the model structure is missing the first-order elimination rate constant or half-life required for retention calculations. A reported unit for a parameter was not recognized, preventing its conversion to an SI value. Extracted — chlorfenapyr: kel 2.15; tralopyril: Ct 1.54e+03 ng/mL, kel 3.04.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of initial chlorfenapyr concentration: this record has none, the second reading 202.10; it also differs on 3 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 
@@ -152,6 +156,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

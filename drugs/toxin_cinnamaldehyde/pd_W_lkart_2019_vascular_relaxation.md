@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Cinnamaldehyde&quot;,&quot;href&quot;:&quot;drugs/toxin_cinnamaldehyde/&quot;},{&quot;label&quot;:&quot;W\u00f6lkart_2019 \u00b7 PD vascular relaxation&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cinnamaldehyde_Ji2015_reference&quot;,&quot;label&quot;:&quot;Ji_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cinnamaldehyde/Cinnamaldehyde_Ji2015_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cinnamaldehyde_Yuan1992_reference&quot;,&quot;label&quot;:&quot;Yuan_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cinnamaldehyde/Cinnamaldehyde_Yuan1992_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cinnamaldehyde_Yuan1992_reference&quot;,&quot;label&quot;:&quot;Yuan_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cinnamaldehyde/Cinnamaldehyde_Yuan1992_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cinnamaldehyde_Ji2015_reference&quot;,&quot;label&quot;:&quot;Ji_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cinnamaldehyde/Cinnamaldehyde_Ji2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # vascular relaxation — PD  <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.6). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
@@ -19,6 +19,10 @@
 **As extracted:** Cinnamaldehyde (concentrations from the PK model of Yuan_1992) drives vascular relaxation: direct sigmoid Emax (Hill) effect.
 
 **Model:** No model was generated from this record.
+
+> Cinnamaldehyde directly inhibits vascular relaxation (mediated by the NO/cGMP pathway) with an EC50 of 0.5 mM, as part of a broader finding that it inhibits NO synthase activation and soluble guanylate cyclase activity. While the record describes the effect as stimulation, the paper explicitly states that cinnamaldehyde inhibits cGMP accumulation and shifts concentration-response curves, indicating an inhibitory mechanism on the vasodilatory signaling rather than direct relaxation.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Wölkart_2019`
 - **model family:** `sigmoid_emax`
@@ -75,6 +79,7 @@ Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

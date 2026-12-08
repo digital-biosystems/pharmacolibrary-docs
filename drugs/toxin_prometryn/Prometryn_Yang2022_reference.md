@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Prometryn record rejected because Kp 93.1 is a summary statistic, not a kinetic parameter like clearance.
 
 <div class="pk-model-meta" hidden drug="Prometryn" model-id="Prometryn_Yang2022_reference" status="rejected" stale="false" population="juvenile tilapia (Oreochromis niloticus)" measured-compound="Prometryn" parameterization="mechanistic" topology="1C"></div>
 
@@ -50,9 +50,13 @@ Yang Y, Li S, Wang Z, Ren Y, Mu Y, Zhang X et al. Acute toxicity, bioaccumulatio
 
 ### Reviewer guidance
 
+**Prometryn record rejected because Kp 93.1 is a summary statistic, not a kinetic parameter like clearance.**
+
+The record contains no rate constants, volumes, or clearances, which are required for a pharmacokinetic model. The parameter Kp is explicitly defined as a partition coefficient, yet its value 93.1 is labeled as a bioconcentration factor. Since the source was only the abstract, summary statistics were incorrectly used to represent model parameters. Extracted — prometryn: Kp 93.1 liver.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 0.55 mg/l treatment: this record has none, the second reading 0.55; it also differs on 3 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

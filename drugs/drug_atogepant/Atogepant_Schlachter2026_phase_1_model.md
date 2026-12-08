@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N02C&quot;,&quot;href&quot;:&quot;atc/N02C.md&quot;},{&quot;label&quot;:&quot;atogepant&quot;,&quot;href&quot;:&quot;drugs/drug_atogepant/&quot;},{&quot;label&quot;:&quot;Schlachter_2026 \u00b7 phase_1_model&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Atogepant_Schlachter2026_phase_2_modela&quot;,&quot;label&quot;:&quot;Schlachter_2026_phase_2_modela&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_atogepant/Atogepant_Schlachter2026_phase_2_modela.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Schlachter_2026_2_MMD&quot;,&quot;label&quot;:&quot;Schlachter_2026_2 \u00b7 MMD&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_atogepant/pd_Schlachter_2026_2_MMD.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Atogepant_Schlachter2026_phase_1_model&quot;,&quot;label&quot;:&quot;Schlachter_2026_phase_1_model&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_atogepant/Atogepant_Schlachter2026_phase_1_model.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Atogepant_Schlachter2026_phase_2_modela&quot;,&quot;label&quot;:&quot;Schlachter_2026_phase_2_modela&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_atogepant/Atogepant_Schlachter2026_phase_2_modela.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Schlachter_2026_2_MMD&quot;,&quot;label&quot;:&quot;Schlachter_2026_2 \u00b7 MMD&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_atogepant/pd_Schlachter_2026_2_MMD.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Dang_2026_PAGE_MMD50_2&quot;,&quot;label&quot;:&quot;Dang_2026_PAGE \u00b7 MMD50&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_atogepant/pd_Dang_2026_PAGE_MMD50_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # atogepant — `Atogepant_Schlachter2026_phase_1_model`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-> T1/2ka  has no unit.
-
-<div class="pk-model-meta" hidden drug="atogepant" model-id="Atogepant_Schlachter2026_phase_1_model" status="needs_review" stale="false" population="healthy participants and patients with migraine" measured-compound="atogepant" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="atogepant" model-id="Atogepant_Schlachter2026_phase_1_model" status="simulated" stale="false" population="healthy participants and patients with migraine" measured-compound="atogepant" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Schlachter L, Stodtmann S, Voelkner A, Jonsson F, Lagraauw HM, Boinpally RR. Population Pharmacokinetics of Atogepant for the Prevention of Migraine. Clinical pharmacokinetics 65(1):149–164 (2026).
@@ -19,19 +17,19 @@ Schlachter L, Stodtmann S, Voelkner A, Jonsson F, Lagraauw HM, Boinpally RR. Pop
 
 **Population:** healthy participants and patients with migraine · condition migraine · age group adult.
 
-**Dosing:** 10, 30, 60, 170, 300 mg, oral, multiple, every 24 h.
+**Dosing:** 60 mg, oral, single.
 
 ## Model
 
-**Structure:** 2-compartment; no model was built for this record.  
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 8 extracted, plus 2 covariate effects.  
-**Availability:** No model was generated from this record.
+**Parameters:** 6 extracted, plus 2 covariate effects.  
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_atogepant/Atogepant_Schlachter2026_phase_1_model/Atogepant_Schlachter2026_phase_1_model.svg" alt="Atogepant_Schlachter2026_phase_1_model diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
-
-<div class="pk-prov-rows" hidden data-keys="kabs_atogepant cl_f_atogepant v1_f_atogepant q_f_atogepant v2_atogepant tlag_atogepant female_sex_on_cl_f_atogepant frel_atogepant t1_2ka_atogepant theta_kabs_weight_power_atogepant"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_atogepant cl_f_atogepant v1_f_atogepant q_f_atogepant v2_atogepant tlag_atogepant female_sex_on_cl_f_atogepant exponential_dose_effect_on_ka_atogepant"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -42,15 +40,17 @@ Schlachter L, Stodtmann S, Voelkner A, Jonsson F, Lagraauw HM, Boinpally RR. Pop
 | Apparent first peripheral volume of distribution [V2/F (L)] | V2 | 47.97 | L |
 | Lag time [ALAG (h)] | tlag | 0.30 | h |
 | female_sex_on_cl_f | female_sex_on_cl_f | -0.19 |  |
-| Famotidine pre-treatment on Frel | Frel | -0.15 |  |
-| Famotidine pre-treatment on ka | t1/2ka | -0.51 |  |
-| theta_kabs_weight_power | theta_kabs_weight_power | -0.41 |  |
+| exponential_dose_effect_on_ka | exponential_dose_effect_on_ka | -0.41 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atogepant/Atogepant_Schlachter2026_phase_1_model/Atogepant_Schlachter2026_phase_1_model_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,9 +60,9 @@ Schlachter L, Stodtmann S, Voelkner A, Jonsson F, Lagraauw HM, Boinpally RR. Pop
 
 ### Reviewer guidance
 
-**T1/2ka  has no unit.**
+**Simulated; the covariate scenarios were not simulated (advisory).**
 
-Without a unit the value cannot be converted, so the model cannot use it. Extracted — atogepant: kabs 2.44 1/h, CL/F 19.8 L/h, V1/F 73.5 L, Q/F 2.75 L/h, V2 48 L, tlag 0.3 h, Frel -0.15, t1/2ka -0.51.
+The base model was simulated, not the covariate effects the record defines.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has atogepant, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -79,9 +79,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | Apparent first peripheral volume of distribution [V2/F (L)] | `Q64` · V2 | 47.97 | L | 0.04797 | m3 | L | boundary_compartment (0.9) | Tab2:row8:col1 |
 | Lag time [ALAG (h)] | `Q83` · tlag | 0.30 | h | 1080 | s | h | llm_confirmed (0.6) | Tab2:row11:col1 |
 | female_sex_on_cl_f | `Q900` · female_sex_on_cl_f | -0.19 |  |  |  |  |  | Tab2:row12:col1 |
-| Famotidine pre-treatment on Frel | `Q87` · Frel | -0.15 |  |  |  |  | llm_confirmed (0.6) | Tab2:row13:col1 |
-| Famotidine pre-treatment on ka | `Q95` · t1/2ka | -0.51 |  |  |  |  | llm_corrected (0.6) | Tab2:row15:col1 |
-| theta_kabs_weight_power | `Q900` · theta_kabs_weight_power | -0.41 |  |  |  |  |  | Tab2:row34:col1 |
+| exponential_dose_effect_on_ka | `Q900` · exponential_dose_effect_on_ka | -0.41 |  |  |  |  |  | Tab2:row34:col1 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -96,14 +94,20 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Departures & gaps
 
+**Deviations:**
+- `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
+
 **Interpretation flags:**
 - covariate level 'Female sex on CL/F' → Q900:female_sex_on_cl_f = -0.19 (linear_fractional on Q27)
-- implicit units: 'Absorption rate constant [ka (/h)]' → 1/h (from the paper text: "The paper states 'derived first-order absorption rate constant (ka) was 2.48/h' and defines the relationship 'ka = Fk0/[")
-- implicit units: 'Apparent clearance healthy participants [CL/F (L/h)]' → L/h (from the paper text: "The paper explicitly states 'CL/F ... was 22.9 L/h in healthy participants' and the model equation block shows 'CL/F = .")
-- implicit units: 'Apparent central volume of distribution [V1/F (L)]' → L (from the paper text: "The paper explicitly states 'The apparent central volume of distribution (V1/F) was 86.1 L'.")
-- implicit units: 'Apparent first intercompartmental clearance [Q/F (L/h)]' → L/h (from the popPK convention: 'Intercompartmental clearance (Q) is a flow rate parameter. In population PK, it is standardly expressed in L/h, and the ')
-- implicit units: 'Apparent first peripheral volume of distribution [V2/F (L)]' → L (from the popPK convention: 'Volume of distribution (V) is a volumetric parameter. In population PK, it is standardly expressed in L, and the value 4')
-- implicit units: 'Lag time [ALAG (h)]' → h (from the paper text: "The paper explicitly states 'lengthened absorption lag time from 0.276 to 0.46 h'.")
+- dropped unlinked row (NIL): 'Famotidine pre-treatment on Frel' — extend the ontology if this is a real PK parameter (source ['Tab2:row13:col1'])
+- dropped unlinked row (NIL): 'Famotidine pre-treatment on ka' — extend the ontology if this is a real PK parameter (source ['Tab2:row15:col1'])
+- covariate level 'Exponential dose effect on ka' → Q900:exponential_dose_effect_on_ka = -0.41 (power on Q27)
+- implicit units: 'Absorption rate constant [ka (/h)]' → 1/h (from the paper text: "The paper text states: 'the derived first-order absorption rate constant (ka) was 2.48/h'.")
+- implicit units: 'Apparent clearance healthy participants [CL/F (L/h)]' → L/h (from the paper text: "The paper text states: 'apparent clearance (CL/F), which was 22.9 L/h in healthy participants' and the equation defines ")
+- implicit units: 'Apparent central volume of distribution [V1/F (L)]' → L (from the paper text: "The paper text states: 'The apparent central volume of distribution (V1/F) was 86.1 L'.")
+- implicit units: 'Apparent first intercompartmental clearance [Q/F (L/h)]' → L/h (from the popPK convention: 'The paper does not explicitly state the unit for Q/F in the text, but Q/F is an intercompartmental clearance. In populat')
+- implicit units: 'Apparent first peripheral volume of distribution [V2/F (L)]' → L (from the popPK convention: 'The paper does not explicitly state the unit for V2/F in the text, but V2/F is a volume of distribution. In population P')
+- implicit units: 'Lag time [ALAG (h)]' → h (from the paper text: "The paper text discusses the absorption lag time in the context of time units, stating 'median time to reach Cmax of ~1–")
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=atogepant
 - bound model equation to Q40 (Fab): F = 86.1 * (bodyweight/76.8)^
 - Q40 (Fab) is equation-defined: value moved to equation-variable 'F'; equation kept verbatim
@@ -152,7 +156,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 9 |  |
+| C0_has_structural_params | pass |  | 7 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C2_reference | pass |  |  |  |
@@ -162,12 +166,29 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Tab2:row8:col1'] |
 | C5_dimension_Q69 | pass | [length] ** 3 / [time] |  | ['Tab2:row7:col1'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Tab2:row11:col1'] |
-| C5_unit_missing_Q95 | fail | [time] |  | ['Tab2:row15:col1'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 19.8 L/h | ['Tab2:row4:col1'] |
 | C9_phys_window_Q290 | pass | volume within physiological range | 73.5 L | ['Tab2:row6:col1'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 48 L | ['Tab2:row8:col1'] |
+
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | note |
+|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
+| T3_output_variable |  | pass | C_central (measured=atogepant) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered | all structural parameters accounted for |
+| T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
+| T1_cmax | reference | skipped |  | 0.0006054 | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped | 3 | 0.0006054 | unresolved concentration unit (exp '% decrease', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 13 | 0.0006054 | unresolved concentration unit (exp '% increase', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 3 | 0.0006054 | unresolved concentration unit (exp '%', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 13 | 0.0006054 | unresolved concentration unit (exp '%', sim 'kg/m3') |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -182,20 +203,71 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_atogepant/Atogepant_Schlachter2026_phase_1_model/Atogepant_Schlachter2026_phase_1_model_modelica.zip" download>Atogepant_Schlachter2026_phase_1_model_modelica.zip</a> <span class="pk-size">(5.3 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_atogepant/Atogepant_Schlachter2026_phase_1_model/Atogepant_Schlachter2026_phase_1_model_fmi.zip" download>Atogepant_Schlachter2026_phase_1_model_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_atogepant/Atogepant_Schlachter2026_phase_1_model/Atogepant_Schlachter2026_phase_1_model_matlab.zip" download>Atogepant_Schlachter2026_phase_1_model_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_atogepant/Atogepant_Schlachter2026_phase_1_model/Atogepant_Schlachter2026_phase_1_model_matlab_simbio.zip" download>Atogepant_Schlachter2026_phase_1_model_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_atogepant/Atogepant_Schlachter2026_phase_1_model/Atogepant_Schlachter2026_phase_1_model_sbml.zip" download>Atogepant_Schlachter2026_phase_1_model_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_atogepant/Atogepant_Schlachter2026_phase_1_model/Atogepant_Schlachter2026_phase_1_model_cellml.zip" download>Atogepant_Schlachter2026_phase_1_model_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_atogepant/Atogepant_Schlachter2026_phase_1_model/Atogepant_Schlachter2026_phase_1_model_nlmixr2.zip" download>Atogepant_Schlachter2026_phase_1_model_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
-<p>No model archives available.</p>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | compound | `MM` | 0.6035 | kg/mol |
+| input | dosing | `F` | 1 | 1 |
+| input | dosing | `Tlag` | 1080 | s |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 6e-05 | kg |
+| input | model | `Cl` | 5.506e-06 | m3/s |
+| input | model | `VdPerKg` | 0.00105 | m3/kg |
+| input | model | `VdpPerKg` | 0.0006853 | m3/kg |
+| input | model | `k12` | 7.639e-07 | m3/s |
+| input | model | `k21` | 7.639e-07 | m3/s |
+| input | model | `ka` | 0.0006778 | 1/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `central.C` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Schlachter L, Stodtmann S, Voelkner A, Jonsson F, Lagraauw HM, Boinpally RR. Population Pharmacokinetics of Atogepant for the Prevention of Migraine. Clinical pharmacokinetics 65(1):149–164 (2026). [doi:10.1007/s40262-025-01566-5](https://doi.org/10.1007/s40262-025-01566-5)
+
+**This record:** Pharmacolibrary, model `Atogepant_Schlachter2026_phase_1_model`. <https://pharmacolibrary.github.io/#/drugs/drug_atogepant/Atogepant_Schlachter2026_phase_1_model>
+
+```bibtex
+@misc{pharmacolibrary_AtogepantSchlachter2026phase1model,
+  title  = {{Pharmacolibrary model Atogepant_Schlachter2026_phase_1_model}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_atogepant/Atogepant_Schlachter2026_phase_1_model},
+  note   = {Parameters from doi:10.1007/s40262-025-01566-5},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 60 mg, single dose, first-order absorption (ka 2.44 /h, lag 18 min, F 1). Dose in the paper: 60 mg.
+
+<dbs-fmusim paramsurl="drugs/drug_atogepant/Atogepant_Schlachter2026_phase_1_model/Atogepant_Schlachter2026_phase_1_model_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_atogepant/Atogepant_Schlachter2026_phase_1_model/Atogepant_Schlachter2026_phase_1_model_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `Atogepant_Schlachter2026_phase_1_model_params.json` · controls `Atogepant_Schlachter2026_phase_1_model_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

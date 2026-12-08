@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Warfarin&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/&quot;},{&quot;label&quot;:&quot;Brantley_2014 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Warfarin_Brantley2014_reference&quot;,&quot;label&quot;:&quot;Brantley_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_Brantley2014_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Warfarin_Gomeni2026_reference&quot;,&quot;label&quot;:&quot;Gomeni_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_Gomeni2026_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Hamberg2014_final&quot;,&quot;label&quot;:&quot;Hamberg_2014_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_Hamberg2014_final.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Kong2026_nonmem_estimate&quot;,&quot;label&quot;:&quot;Kong_2026_nonmem_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_Kong2026_nonmem_estimate.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Kong2026_pkpy2_estimate&quot;,&quot;label&quot;:&quot;Kong_2026_pkpy2_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_Kong2026_pkpy2_estimate.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Kwack2026_reference&quot;,&quot;label&quot;:&quot;Kwack_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_Kwack2026_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Zhao2026v2_reference&quot;,&quot;label&quot;:&quot;Zhao_2026_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_Zhao2026v2_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Zhou2016_reference&quot;,&quot;label&quot;:&quot;Zhou_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_Zhou2016_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Hamberg2014_base&quot;,&quot;label&quot;:&quot;Hamberg_2014_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_Hamberg2014_base.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Hamberg2014_base_ii_base_model_with_parameters_esti&quot;,&quot;label&quot;:&quot;Hamberg_2014_base_ii_base_model_with_parameters_estimated_in_children&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_Hamberg2014_base_ii_base_model_with_parameters_esti.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_RodrguezFernndez2024_population_pk_model_estimates&quot;,&quot;label&quot;:&quot;Rodr\u00edguez-Fern\u00e1ndez_2024_population_pk_model_estimates_value&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_RodrguezFernndez2024_population_pk_model_estimates.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_RodrguezFernndez2024_population_pk_model_estimates&quot;,&quot;label&quot;:&quot;Rodr\u00edguez-Fern\u00e1ndez_2024_population_pk_model_estimates_shrinkage&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_RodrguezFernndez2024_population_pk_model_estimates.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Warfarin_Hamberg2014_final&quot;,&quot;label&quot;:&quot;Hamberg_2014_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_Hamberg2014_final.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Kong2026_nonmem_estimate&quot;,&quot;label&quot;:&quot;Kong_2026_nonmem_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_Kong2026_nonmem_estimate.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Kong2026_pkpy2_estimate&quot;,&quot;label&quot;:&quot;Kong_2026_pkpy2_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_Kong2026_pkpy2_estimate.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Zhou2016_reference&quot;,&quot;label&quot;:&quot;Zhou_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_Zhou2016_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Brantley2014_reference&quot;,&quot;label&quot;:&quot;Brantley_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_Brantley2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Warfarin_Gomeni2026_reference&quot;,&quot;label&quot;:&quot;Gomeni_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_Gomeni2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Hamberg2014_base&quot;,&quot;label&quot;:&quot;Hamberg_2014_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_Hamberg2014_base.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Hamberg2014_base_ii_base_model_with_parameters_esti&quot;,&quot;label&quot;:&quot;Hamberg_2014_base_ii_base_model_with_parameters_estimated_in_children&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_Hamberg2014_base_ii_base_model_with_parameters_esti.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Kwack2026_reference&quot;,&quot;label&quot;:&quot;Kwack_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_Kwack2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_RodrguezFernndez2024_population_pk_model_estimates&quot;,&quot;label&quot;:&quot;Rodr\u00edguez-Fern\u00e1ndez_2024_population_pk_model_estimates_value&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_RodrguezFernndez2024_population_pk_model_estimates.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_Zhao2026v2_reference&quot;,&quot;label&quot;:&quot;Zhao_2026_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_Zhao2026v2_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Warfarin_RodrguezFernndez2024_population_pk_model_estimates&quot;,&quot;label&quot;:&quot;Rodr\u00edguez-Fern\u00e1ndez_2024_population_pk_model_estimates_shrinkage&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_warfarin/Warfarin_RodrguezFernndez2024_population_pk_model_estimates.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Warfarin — `Warfarin_Brantley2014_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> The model does not reproduce the paper's time of the peak (tmax) (paper 1.25, model 0.0481).
 
-<div class="pk-model-meta" hidden drug="Warfarin" model-id="Warfarin_Brantley2014_reference" status="extracted" stale="false" population="Healthy volunteers" measured-compound="Warfarin (R-" parameterization="mechanistic" topology="retention"></div>
+<div class="pk-model-meta" hidden drug="Warfarin" model-id="Warfarin_Brantley2014_reference" status="needs_review" stale="false" population="Healthy volunteers" measured-compound="Warfarin (R-" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Brantley SJ, Gufford BT, Dua R, Fediuk DJ, Graf TN, Scarlett YV et al. Physiologically based pharmacokinetic modeling framework for quantitative prediction of an herb-drug interaction. CPT: pharmacometrics & systems pharmacology 3(3):e107 (2014).
@@ -31,6 +31,8 @@ Brantley SJ, Gufford BT, Dua R, Fediuk DJ, Graf TN, Scarlett YV et al. Physiolog
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_warfarin_r cl_warfarin_r v_warfarin_r kabs_warfarin_r tlag_warfarin_r"></div>
 
 | label | parameter | value | unit |
@@ -45,7 +47,7 @@ Brantley SJ, Gufford BT, Dua R, Fediuk DJ, Graf TN, Scarlett YV et al. Physiolog
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,7 +55,13 @@ Brantley SJ, Gufford BT, Dua R, Fediuk DJ, Graf TN, Scarlett YV et al. Physiolog
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**The model does not reproduce the paper's time of the peak (tmax) (paper 1.25, model 0.0481).**
+
+Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. None of the extracted parameters is warfarin's own; they describe Warfarin (R-. Extracted — Warfarin (R-: t1/2z 1.5 h, CL 2.36 L/h, V 8.09 L/70 kg, kabs 0.214 1/h, tlag 1.29 h.
+
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -110,6 +118,33 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 | C9_phys_window_Q22 | pass | clearance within physiological range | 2.36 L/h | ['Choules_2026:review'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 8.09 L | ['Gomeni_2026:review'] |
 
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | retainedFraction (measured=Warfarin (R-) | retainedFraction |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | skipped | 30 | 0.9928 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 6 | 0.9928 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_cmax | reference | skipped |  | 0.9928 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped | 2 | 0.9928 |  | unresolved concentration unit (exp 'fold', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 17 | 0.9928 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 2 | 0.9928 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 20 | 0.9928 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_t_half_terminal | reference | skipped | 1.5 | 1.507 |  | unresolved time unit 'fold' |
+| T1_t_half_terminal | reference | skipped |  | 1.507 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 1.25 | 0.0481 | 0.0385 | reported 1.25 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 1.5 | 0.0481 | 0.0321 | reported 1.5 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 0.25 | 0.0481 | 0.1924 | reported 15.0 minutes→SI vs simulated h |
+| T1_tmax | reference | fail | 0.5 | 0.0481 | 0.0962 | reported 0.5 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 3 | 0.0481 | 0.016 | reported 3.0 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 3.5 | 0.0481 | 0.0137 | reported 3.5 hours→SI vs simulated h |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -130,6 +165,7 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_warfarin/Warfarin_Brantley2014_reference/Warfarin_Brantley2014_reference_sbml.zip" download>Warfarin_Brantley2014_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_warfarin/Warfarin_Brantley2014_reference/Warfarin_Brantley2014_reference_cellml.zip" download>Warfarin_Brantley2014_reference_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

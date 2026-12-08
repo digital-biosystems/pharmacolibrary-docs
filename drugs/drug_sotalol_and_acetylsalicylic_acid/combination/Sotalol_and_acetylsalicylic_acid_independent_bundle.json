@@ -1,0 +1,83 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Sotalol_and_acetylsalicylic_acid_independent",
+ "combination": "drug_sotalol_and_acetylsalicylic_acid",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 60.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_sotalol",
+   "drugbank_id": "DB00489",
+   "metaurl": "assets/fmu/PK_2C_enteral.vr.json",
+   "model_id": "Sotalol_Yellepeddi2025_reference",
+   "molar_mass_kg_per_mol": 0.272364,
+   "name": "sotalol",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_sotalol/Sotalol_Yellepeddi2025_reference",
+   "paramsurl": "drugs/drug_sotalol_and_acetylsalicylic_acid/combination/Sotalol_Yellepeddi2025_reference_params.json",
+   "population": "adults with atrial arrhythmias",
+   "record_key": "Yellepeddi_2025::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, adults with atrial arrhythmias, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 104400.0,
+   "template": "PK_2C_enteral",
+   "template_fmu": "PK_2C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_2C_enteral.js"
+  },
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 2,
+   "dose_mg": 100.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_acetylsalicylic_acid",
+   "drugbank_id": "DB00945",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "AcetylsalicylicAcid_Koh2025_reference",
+   "molar_mass_kg_per_mol": 0.1801574,
+   "name": "acetylsalicylic acid",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Koh2025_reference",
+   "paramsurl": "drugs/drug_sotalol_and_acetylsalicylic_acid/combination/AcetylsalicylicAcid_Koh2025_reference_params.json",
+   "population": "healthy Korean adults",
+   "record_key": "Koh_2025::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": "AcetylsalicylicAcid_Shi2008_reference",
+   "selection_reason": "ranked first: needs_review, healthy Korean adults, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  }
+ ],
+ "generic_name": "sotalol and acetylsalicylic acid",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "none_recorded"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 104400.0,
+ "warnings": [
+  "population differs: adults with atrial arrhythmias vs healthy Korean adults",
+  "doses not from the product label: sotalol paper, acetylsalicylic acid paper",
+  "needs review: sotalol, acetylsalicylic acid"
+ ],
+ "weight_kg": 70.0
+}

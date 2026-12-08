@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;(\u00b1)-Methamidophos&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Methamidophos_Eigenberg1983_reference&quot;,&quot;label&quot;:&quot;Eigenberg_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methamidophos/Methamidophos_Eigenberg1983_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Methamidophos_Eigenberg1983_reference&quot;,&quot;label&quot;:&quot;Eigenberg_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methamidophos/Methamidophos_Eigenberg1983_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # (±)-Methamidophos
 
@@ -30,7 +30,7 @@ Methamidophos is a highly active, systemic, residual organophosphate insecticide
 
 ## Start here
 
-> **Eigenberg_1983_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> Rat. [Run it in the simulator](drugs/toxin_methamidophos/Methamidophos_Eigenberg1983_reference.md?tab=Simulation) · [record](drugs/toxin_methamidophos/Methamidophos_Eigenberg1983_reference.md)
+> **Eigenberg_1983_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> Rat. [Run it in the simulator](drugs/toxin_methamidophos/Methamidophos_Eigenberg1983_reference.md?tab=Simulation) · [record](drugs/toxin_methamidophos/Methamidophos_Eigenberg1983_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -38,15 +38,15 @@ Methamidophos is a highly active, systemic, residual organophosphate insecticide
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Eigenberg_1983_reference](drugs/toxin_methamidophos/Methamidophos_Eigenberg1983_reference.md) | ▶ model + simulator | 1-compartment, IV | 4 | Eigenberg DA et al., Hemoperfusion and pharmacokinetic studi…, Fundamental and applied tox… (1983) | [10.1016/s0272-0590(83)80094-3](https://doi.org/10.1016/s0272-0590(83)80094-3) |
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: cross_check_disputed</sub> | [Eigenberg_1983_reference](drugs/toxin_methamidophos/Methamidophos_Eigenberg1983_reference.md) | ▶ model + simulator | 1-compartment, IV | 4 | Eigenberg DA et al., Hemoperfusion and pharmacokinetic studi…, Fundamental and applied tox… (1983) | [10.1016/s0272-0590(83)80094-3](https://doi.org/10.1016/s0272-0590(83)80094-3) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Bosgra_2009_2_AChE](drugs/toxin_methamidophos/pd_Bosgra_2009_2_AChE.md) | AChE inhibition ← methamidophos · target-mediated drug disposition | — | Bosgra S et al., Toxicodynamic analysis of the inhibitio…, Toxicology and applied phar… (2009) | [10.1016/j.taap.2009.01.002](https://doi.org/10.1016/j.taap.2009.01.002) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from keyword rules on the title and abstract — no LLM answer yet).">bird</span> | [Wilson_1990_AChE](drugs/toxin_methamidophos/pd_Wilson_1990_AChE.md) | acetylcholinesterase ← acephate · direct linear effect | — | Wilson BW et al., Acetylcholinesterase and neuropathy tar…, Neurotoxicology (1990) | — |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from keyword rules on the title and abstract — no LLM answer yet).">bird</span> | [Wilson_1990_NTE](drugs/toxin_methamidophos/pd_Wilson_1990_NTE.md) | neuropathy target esterase ← acephate · direct linear effect | — | Wilson BW et al., Acetylcholinesterase and neuropathy tar…, Neurotoxicology (1990) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">bird</span> | [Wilson_1990_AChE](drugs/toxin_methamidophos/pd_Wilson_1990_AChE.md) | acetylcholinesterase ← acephate · direct linear effect | — | Wilson BW et al., Acetylcholinesterase and neuropathy tar…, Neurotoxicology (1990) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">bird</span> | [Wilson_1990_NTE](drugs/toxin_methamidophos/pd_Wilson_1990_NTE.md) | neuropathy target esterase ← acephate · direct linear effect | — | Wilson BW et al., Acetylcholinesterase and neuropathy tar…, Neurotoxicology (1990) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Bu_2001_probability_of_coma](drugs/toxin_methamidophos/pd_Bu_2001_probability_of_coma.md) | probability of coma ← methamidophos · categorical (graded) response model | — | Bu J et al., [Prospective study of lethal blood conc…, Fa yi xue za zhi (2001) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Bu_2001_probability_of_death](drugs/toxin_methamidophos/pd_Bu_2001_probability_of_death.md) | probability of death ← methamidophos · categorical (graded) response model | — | Bu J et al., [Prospective study of lethal blood conc…, Fa yi xue za zhi (2001) | — |
 
@@ -68,7 +68,7 @@ Methamidophos is a highly active, systemic, residual organophosphate insecticide
 
 - **PubMed hits:** 59 matched, 49 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

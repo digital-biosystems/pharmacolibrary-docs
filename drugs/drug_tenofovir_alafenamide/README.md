@@ -24,6 +24,12 @@ The medication is taken by mouth in tablet form and is well absorbed orally. It 
 | tenofovir | metabolite | 287.216 | C9H14N5O4P | PubChem | [464205](https://pubchem.ncbi.nlm.nih.gov/compound/464205) | Beliveau_2026, Kawakatsu_2025_PAGE, Kawakatsu_2026_PAGE, Kawuma_2023 |
 | tenofovir diphosphate | metabolite | 447.174 | C9H16N5O10P3 | PubChem | [5481180](https://pubchem.ncbi.nlm.nih.gov/compound/5481180) | Beliveau_2026 |
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Kawakatsu_2025_PAGE · CL/F</text><circle cx="361.0" cy="30.0" r="4" fill="#ef6c00"><title>Kawakatsu_2025_PAGE · CL/F: 30.8 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Kawakatsu_2026_PAGE · CL/F</text><circle cx="499.7" cy="46.0" r="4" fill="#78909c"><title>Kawakatsu_2026_PAGE · CL/F: 76.7 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Kawakatsu_2026_PAGE · V1</text><circle cx="213.9" cy="30.0" r="4" fill="#78909c"><title>Kawakatsu_2026_PAGE · V1: 11.7 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Kawakatsu_2025_PAGE · V1</text><circle cx="346.5" cy="46.0" r="4" fill="#ef6c00"><title>Kawakatsu_2025_PAGE · V1: 28 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
@@ -34,7 +40,7 @@ The medication is taken by mouth in tablet form and is well absorbed orally. It 
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ estimate](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Beliveau2026_estimate.md) | — | general linear (no model) | 5 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ group_1one_taf_implant](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Beliveau2026_group_1one_taf_implant.md) | — | general linear (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ group_2_aone_taf_implant](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Beliveau2026_group_2_aone_taf_implant.md) | — | general linear (no model) | 0 |  |  |
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Kawakatsu_2025_PAGE_reference](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Kawakatsu2025_reference.md) | — | parent + metabolite (no model) | 5 | Sonoko Kawakatsu et al., Population Pharmacokinetic Analysis of…, PAGE (2025) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints pa…</sub><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'apparent interco…</sub> | [Kawakatsu_2025_PAGE_reference](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Kawakatsu2025_reference.md) | — | parent + metabolite (no model) | 4 | Sonoko Kawakatsu et al., Population Pharmacokinetic Analysis of…, PAGE (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Kawuma_2023_reference](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Kawuma2023_reference.md) | — | general linear (no model) | 1 | Kawuma AN et al., Population pharmacokinetics of tenofovi…, CPT: pharmacometrics & syst… (2023) | [10.1002/psp4.12955](https://doi.org/10.1002/psp4.12955) |
 
 ## Pharmacodynamics (PD)
@@ -56,13 +62,13 @@ The medication is taken by mouth in tablet form and is well absorbed orally. It 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:25 | 0:53 | 3/5/0 | 2/0/0 | 0/0/0 | 18,829/9,497 | einfracz / qwen3.8-27b | 8 | 2/6 | 8/0 | 0 |
+| 2026-12-07 03:25 | 0:53 | 4/4/0 | 2/0/0 | 0/0/0 | 18,829/9,497 | einfracz / qwen3.8-27b | 8 | 2/6 | 8/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 54 matched, 20 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 8  ·  extracted 1  ·  needs review 2  ·  rejected 5  ·  stale 0
+- **records:** 8  ·  extracted 1  ·  needs review 3  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

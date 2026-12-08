@@ -31,12 +31,16 @@ Poirier A, Funk C, Scherrmann JM, Lavé T. Mechanistic modeling of hepatic trans
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_fexofenadine v_fexofenadine clint_fexofenadine kabs_fexofenadine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K(mI,u) | kel | 88.4 | microM |
 | V(maxI) | V | 384 | pmol/mg/min |
 | P(dif) | CLint | 2.08 | microL/mg/min |
 | ka2 | kabs | 0.282 | h⁻1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_fexofenadine/Fexofenadine_Poirier2009_reference/Fexofenadine_Poirier2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -157,5 +161,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfexofenadine%5D%20Fexofenadine_Poirier2009_reference&body=Drug%3A%20fexofenadine%0ARecord%3A%20Fexofenadine_Poirier2009_reference%0APaper%3A%20Poirier_2009%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_fexofenadine/Fexofenadine_Poirier2009_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfexofenadine%5D%20Fexofenadine_Poirier2009_reference&amp;body=Drug%3A%20fexofenadine%0ARecord%3A%20Fexofenadine_Poirier2009_reference%0APaper%3A%20Poirier_2009%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_fexofenadine%2FFexofenadine_Poirier2009_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 09:17 UTC</sub>

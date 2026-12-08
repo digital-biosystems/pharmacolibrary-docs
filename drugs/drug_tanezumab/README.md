@@ -18,7 +18,14 @@ Tanezumab is a monoclonal antibody analgesic developed to treat pain associated 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Jonsson_2016_reference](drugs/drug_tanezumab/Tanezumab_Jonsson2016_reference.md) | — | 2-compartment (no model) | 6 (+5 cov.) | Jonsson EN et al., Population pharmacokinetics of tanezuma…, British journal of clinical… (2016) | [10.1111/bcp.12850](https://doi.org/10.1111/bcp.12850) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Shoji_2021_PAGE_reference](drugs/drug_tanezumab/Tanezumab_Shoji2021_reference.md) | — | 2-compartment (no model) | 5 | Satoshi Shoji et al., Population Pharmacokinetic Analysis of…, PAGE (2021) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Shoji_2022_reference](drugs/drug_tanezumab/Tanezumab_Shoji2022_reference.md) | — | 2-compartment (no model) | 5 | Shoji S et al., Population pharmacokinetics of tanezuma…, British journal of clinical… (2022) | [10.1111/bcp.15259](https://doi.org/10.1111/bcp.15259) |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Shoji_2021_PAGE_2_NGF](drugs/drug_tanezumab/pd_Shoji_2021_PAGE_2_NGF.md) | free systemic NGF concentration ← tanezumab · target-mediated drug disposition | — | Satoshi Shoji et al., Prediction of Free Target Suppression F…, PAGE (2021) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -32,30 +39,22 @@ Tanezumab is a monoclonal antibody analgesic developed to treat pain associated 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 06:18 | 0:45 | 0/2/0 | 0/0/0 | 0/0/0 | 60,267/2,174 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
+| 2026-12-07 18:21 | 0:00 | 0/3/0 | 1/0/0 | 0/0/0 | 2,536/31 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 5 matched, 5 returned
-- **screened:** 3  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **screened:** 4  ·  **relevant:** 3
+- **records:** 3  ·  extracted 0  ·  needs review 0  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Shoji_2022.pdf` | Shoji S et al., Population pharmacokinetics of tanezuma…, British journal of clinical… (2022) | popPK | 10 | [10.1111/bcp.15259](https://doi.org/10.1111/bcp.15259) | [35112378](https://pubmed.ncbi.nlm.nih.gov/35112378) | The paper reports a population PK model with explicit numeric values for clearance, central volume, peripheral volume, and bioavailability in humans. |
-
-<sub>queue written 2026-10-07 06:17 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | PD | Lian_2022 | not_relevant | 1 | 0 | The paper is a meta-analysis of clinical trials reporting aggregate efficacy outcomes (mean differences in pain scores) and safety, but it does not report any pharmacokinetic data, exposure-response relationships, or numeric PD parameters (e.g., Emax, EC50). |
+| PGx | Shoji_2021_PAGE | not_relevant | 0 | 0 | The paper reports population PK models driven by demographic covariates (e.g., weight, sex, ADA status) and does not analyze or report any impact of genetic variants, genotypes, or pharmacogenomic phenotypes on PK or PD parameters. |
+| popPK | Shoji_2021_PAGE_2 | relevant | 4 | 0 | The study reports population pharmacodynamic parameter estimates for NGF but explicitly states that population pharmacokinetic parameters were fixed to external estimates and are not listed in the provided text. |
 | popPK | Shoji_2023 | irrelevant | 2 | 1 | The study focuses on target-mediated drug disposition (TMDD) modeling of NGF, and the specific population PK parameters for tanezumab (CL, V, etc.) are explicitly stated to be fixed from a previous reference and provided in Table S1, which is not included in the evidence. |
 | PD | Tahir_2023 | not_relevant | 2 | 1 | The paper is a meta-analysis of clinical trial outcomes (dose-response in terms of fixed doses vs placebo) but does not report pharmacokinetic data, concentration-effect relationships, or formal PD model parameters (Emax, EC50, etc.). |
 
@@ -64,4 +63,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btanezumab%5D&amp;body=Drug%3A%20tanezumab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tanezumab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 06:17 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 12:52 UTC</sub>

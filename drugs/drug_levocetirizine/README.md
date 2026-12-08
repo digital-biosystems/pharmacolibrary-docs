@@ -22,12 +22,20 @@ Levocetirizine is a second-generation antihistamine used to treat urticaria and 
 |---|---|---|---|---|---|---|
 | levocetirizine | parent | 388.89 | C21H25ClN2O3 | DrugBank | [1549000](https://pubchem.ncbi.nlm.nih.gov/compound/1549000) | Hussein_2005, Jeong_2024 |
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Jeong_2024 · V/F</text><circle cx="456.1" cy="30.0" r="4" fill="#ef6c00"><title>Jeong_2024 · V/F: 33.14 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Hussein_2005 · V1/F</text><circle cx="343.5" cy="46.0" r="4" fill="#78909c"><title>Hussein_2005 · V1/F: 7.54 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Jeong_2024_reference](drugs/drug_levocetirizine/Levocetirizine_Jeong2024_reference.md) | — | 1-compartment (no model) | 1 | Jeong SH et al., Is Gender an Important Factor in the Pr…, Pharmaceutics (2024) | [10.3390/pharmaceutics16010146](https://doi.org/10.3390/pharmaceutics16010146) |
-| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C7 apparent-parameter coherence violated (double correction)</sub> | [Hussein_2005_reference](drugs/drug_levocetirizine/Levocetirizine_Hussein2005_reference.md) | — | 1-compartment (no model) | 6 | Hussein Z et al., Retrospective population pharmacokineti…, British journal of clinical… (2005) | [10.1111/j.1365-2125.2005.02242.x](https://doi.org/10.1111/j.1365-2125.2005.02242.x) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hussein_2005_nlmixr2lib](drugs/drug_levocetirizine/Levocetirizine_Hussein2005_nlmixr2lib.md) | — | 1-compartment (no model) | 3 | Hussein Z et al., Retrospective population pharmacokineti…, British journal of clinical… (2005) | [10.1111/j.1365-2125.2005.02242.x](https://doi.org/10.1111/j.1365-2125.2005.02242.x) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C7 apparent-parameter coherence violated (double correction)</sub> | [↳ reference](drugs/drug_levocetirizine/Levocetirizine_Hussein2005_reference.md) | — | 1-compartment (no model) | 6 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, transit4…</sub> | [Jeong_2024_nlmixr2lib](drugs/drug_levocetirizine/Levocetirizine_Jeong2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Jeong SH et al., Is Gender an Important Factor in the Pr…, Pharmaceutics (2024) | [10.3390/pharmaceutics16010146](https://doi.org/10.3390/pharmaceutics16010146) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [↳ reference](drugs/drug_levocetirizine/Levocetirizine_Jeong2024_reference.md) | — | 1-compartment (no model) | 1 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Simons_2005_reference](drugs/drug_levocetirizine/Levocetirizine_Simons2005_reference.md) | — | 1-compartment (no model) | 0 | Simons FE, Population pharmacokinetics of levoceti…, Pediatric allergy and immun… (2005) | [10.1111/j.1399-3038.2005.00240.x](https://doi.org/10.1111/j.1399-3038.2005.00240.x) |
 
 ## Pharmacodynamics (PD)
@@ -36,6 +44,20 @@ Levocetirizine is a second-generation antihistamine used to treat urticaria and 
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">monkey</span> | [Komatsu_2019_QTca](drugs/drug_levocetirizine/pd_Komatsu_2019_QTca.md) | QTca ← levocetirizine · direct linear effect | — | Komatsu R et al., Exposure-response analysis of drug-indu…, Journal of pharmacological… (2019) | [10.1016/j.vascn.2019.106606](https://doi.org/10.1016/j.vascn.2019.106606) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Shawky_2014_Acetylcholine_induced_relaxation_of_aortic_rings](drugs/drug_levocetirizine/pd_Shawky_2014_Acetylcholine_induced_relaxation_of_aortic_rings.md) | Acetylcholine-induced relaxation of aortic rings ← none · stimulation effect | — | Shawky NM et al., Levocetirizine ameliorates high fructos…, European journal of pharmac… (2014) | [10.1016/j.ejphar.2014.07.021](https://doi.org/10.1016/j.ejphar.2014.07.021) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=levocetirizine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| distribution | blood | `ALB` binder | DrugBank actor |
+| metabolism | liver | `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: HRH1 (inhibitor), HRH1 (target), SLC22A11 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,26 +71,14 @@ Levocetirizine is a second-generation antihistamine used to treat urticaria and 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 21:20 | 3:25 | 1/2/0 | 1/1/0 | 0/0/0 | 143,771/9,068 | einfracz / qwen3.8-27b | 4 | 0/4 | 4/0 | 0 |
+| 2026-12-07 22:19 | 0:02 | 3/2/0 | 1/1/0 | 0/0/0 | 1,177/93 | einfracz / qwen3.8-27b | 4 | 0/4 | 4/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 11 matched, 11 returned
 - **screened:** 6  ·  **relevant:** 6
-- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
+- **records:** 5  ·  extracted 1  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Gupta_2006.pdf` | Gupta A et al., Stereoselective pharmacokinetics of cet…, Biopharmaceutics & drug dis… (2006) | popPK | 10 | [10.1002/bdd.509](https://doi.org/10.1002/bdd.509) | [16791848](https://pubmed.ncbi.nlm.nih.gov/16791848) | The paper reports quantitative pharmacokinetic parameters (CL, Vss) for levocetirizine derived from a compartmental model in guinea pigs. |
-| `Hussein_2005.pdf` | Hussein Z et al., Retrospective population pharmacokineti…, British journal of clinical… (2005) | popPK | 10 | [10.1111/j.1365-2125.2005.02242.x](https://doi.org/10.1111/j.1365-2125.2005.02242.x) | [15606437](https://pubmed.ncbi.nlm.nih.gov/15606437) | The paper reports a population pharmacokinetic model for levocetirizine with specific numeric estimates for CL/F and V/F based on weight. |
-| `Simons_2005.pdf` | Simons FE, Population pharmacokinetics of levoceti…, Pediatric allergy and immun… (2005) | popPK | 10 | [10.1111/j.1399-3038.2005.00240.x](https://doi.org/10.1111/j.1399-3038.2005.00240.x) | [15787865](https://pubmed.ncbi.nlm.nih.gov/15787865) | The paper reports a population PK model for levocetirizine and provides specific numeric slopes for body weight covariates (0.044 l/h/kg for CL, 0.639 l/kg for V) in the text, though full parameter estimates (intercepts, Q, ka) are not listed. |
-
-<sub>queue written 2026-10-07 21:17 UTC</sub>
 
 ## Screened and excluded
 
@@ -79,6 +89,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Moon_2020 | irrelevant | 4 | 0 | The study reports only non-compartmental AUC and Cmax equivalence ratios for a bioequivalence comparison, lacking compartmental PK parameters like clearance, volume, or half-life with volume. |
 | popPK | Shawky_2014 | irrelevant | 0 | 0 | The study investigates the therapeutic effects of levocetirizine on insulin resistance and metabolic parameters in rats, but does not report any pharmacokinetic parameters (clearance, volume, half-life, etc.). |
 | popPK | Wu_2005 | irrelevant | 0 | 0 | The study is an in vitro mechanistic investigation of levocetirizine's effect on eosinophil adhesion, reporting pharmacodynamic EC50 values rather than pharmacokinetic disposition parameters. |
+| popPK | Zhou_2015_ACoP | irrelevant | 3 | 1 | The paper uses levocetirizine as one of several drugs to validate a PBPK model but does not provide specific quantitative parameter values (CL, V, etc.) for levocetirizine in the evidence, only stating they are within 1.5-fold of observed data. |
 
 
 </details>

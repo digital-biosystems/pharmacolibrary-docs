@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Chlorfenapyr's elimination rate constant is recorded with hours instead of inverse hours, causing a dimension mismatch.
 
 <div class="pk-model-meta" hidden drug="Chlorfenapyr" model-id="Chlorfenapyr_Gong2026_time_from_admission_to_blood_purifi_ca" status="rejected" stale="false" population="acute poisoning patients" measured-compound="chlorfenapyr" parameterization="mechanistic" topology="retention"></div>
 
@@ -50,9 +50,13 @@ Gong Y, Dong Y, An Y, Zhang H, Sun Y, Men Y et al. Clearance effects of blood pu
 
 ### Reviewer guidance
 
+**Chlorfenapyr's elimination rate constant is recorded with hours instead of inverse hours, causing a dimension mismatch.**
+
+The terminal elimination rate constant (β) for chlorfenapyr is listed as 0.0052 with the unit hours, which conflicts with the required dimension of 1/hour. A second reader disagreed on the tralopyril elimination parameter, finding a 3.04 value where the record held a pre-treatment concentration of 1544.44 ng/mL. Extracted — chlorfenapyr: kel 0.0052 h; tralopyril: Ct 1.54e+03 ng/mL, kel 3.04 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of initial chlorfenapyr concentration: this record has none, the second reading 202.10; it also differs on 3 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 15 mg oral (N05AX12)",
+ "model_id": "Aripiprazole_Koue2007_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.448385
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 9.916666666666666e-07,
+  "F": 1.0,
+  "MM": 0.448385,
+  "Tlag": 2898.0,
+  "VdPerKg": 0.0038400000000000005,
+  "VdpPerKg": 0.00154,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1.5e-05,
+  "k12": 3.2666666666666666e-06,
+  "k21": 3.2666666666666666e-06,
+  "ka": 0.0007361111111111111,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 8935.37844306809
+ },
+ "reference_peaks": {
+  "C_central": 5.143476315604741e-05
+ },
+ "stop_time": 950400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

@@ -48,7 +48,7 @@ Thibonnier M, Holford NH, Upton RA, Blume CD, Williams RL. Pharmacokinetic-pharm
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.571). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.211). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,7 +62,7 @@ Thibonnier M, Holford NH, Upton RA, Blume CD, Williams RL. Pharmacokinetic-pharm
 
 A reported unit could not be converted (FG), so that value has no SI equivalent. Extracted — disopyramide: V/F 266 l, kel 0.0033 min⁻¹, tlag 22 min, CLu 0.86 l/min, t1/2z 218 min, Fab 0.04, FG 83 %.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has disopyramide, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has disopyramide, the second reading disopyramide (unbound); it also differs on 14 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -123,18 +123,27 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.571 (8/14 fields) | 6 |
+| `gpt-oss-120b` | not confirmed | 0.211 (4/19 fields) | 15 |
 
-<details><summary>6 field discrepancies</summary>
+<details><summary>15 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[bioavailability]` |  | 83 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[t_lag]` | 22 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[clu/f]` | 0.86 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[f]` | 0.04 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[f]` |  | 0.04 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[half-life]` | 218 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[half-life]` |  | 218 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[hinderling and garrett's (27) estimate of 83% bioavailability]` | 83 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k]` | 0.0033 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k]` |  | 0.0033 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[tko]` |  | 62 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[tlag]` | 22 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[tlag]` |  | 22 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[v/f]` | 266 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[v/f]` |  | 266 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[var]` | 0.4 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | disopyramide | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | disopyramide | unknown | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | disopyramide | disopyramide (unbound) | mismatch |
 
 </details>
 

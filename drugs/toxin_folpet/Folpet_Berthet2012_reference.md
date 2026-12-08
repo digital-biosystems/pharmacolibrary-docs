@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Folpet&quot;,&quot;href&quot;:&quot;drugs/toxin_folpet/&quot;},{&quot;label&quot;:&quot;Berthet_2012 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Folpet_Berthet2012v3_reference&quot;,&quot;label&quot;:&quot;Berthet_2012_3_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_folpet/Folpet_Berthet2012v3_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Folpet_HerediaOrtiz2013_reference&quot;,&quot;label&quot;:&quot;Heredia-Ortiz_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_folpet/Folpet_HerediaOrtiz2013_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Folpet_Berthet2012_reference&quot;,&quot;label&quot;:&quot;Berthet_2012_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_folpet/Folpet_Berthet2012_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Folpet_Berthet2012_reference&quot;,&quot;label&quot;:&quot;Berthet_2012_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_folpet/Folpet_Berthet2012_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Folpet_Berthet2012v3_reference&quot;,&quot;label&quot;:&quot;Berthet_2012_3_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_folpet/Folpet_Berthet2012v3_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Folpet_HerediaOrtiz2013_reference&quot;,&quot;label&quot;:&quot;Heredia-Ortiz_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_folpet/Folpet_HerediaOrtiz2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The folpet elimination half-life of 27.2 h is the midpoint of a reported range, not a point estimate, and the record is abstract-only.
 
 <div class="pk-model-meta" hidden drug="Folpet" model-id="Folpet_Berthet2012_reference" status="needs_review" stale="false" population="dermally exposed volunteers" measured-compound="Phthalic acid" parameterization="mechanistic" topology="retention"></div>
 
@@ -51,9 +51,13 @@ Berthet A, Bouchard M, Vernez D. Toxicokinetics of captan and folpet biomarkers 
 
 ### Reviewer guidance
 
+**The folpet elimination half-life of 27.2 h is the midpoint of a reported range, not a point estimate, and the record is abstract-only.**
+
+The elimination half-life for folpet is recorded as 27.2 hours, but this value represents the midpoint of a printed range rather than a precise fitted parameter. The record was constructed from the abstract alone, meaning summary statistics stand in for a full pharmacokinetic model. Consequently, the model is held back for review to verify if the original paper specifies distinct lower and upper bounds for this terminal phase half-life. Extracted — folpet: t1/2z 27.2 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of mean elimination half-life (t(1⁄2) ): this record has none, the second reading 24.7; it also differs on 5 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 
@@ -145,6 +149,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_folpet/Folpet_Berthet2012_reference/Folpet_Berthet2012_reference_sbml.zip" download>Folpet_Berthet2012_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_folpet/Folpet_Berthet2012_reference/Folpet_Berthet2012_reference_cellml.zip" download>Folpet_Berthet2012_reference_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

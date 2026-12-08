@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N01A&quot;,&quot;href&quot;:&quot;atc/N01A.md&quot;},{&quot;label&quot;:&quot;alfaxalone&quot;,&quot;href&quot;:&quot;drugs/drug_alfaxalone/&quot;},{&quot;label&quot;:&quot;White_2022 \u00b7 p_value&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Alfaxalone_Shippy2023_reference&quot;,&quot;label&quot;:&quot;Shippy_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_alfaxalone/Alfaxalone_Shippy2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Alfaxalone_White2022_adjusted_typical_values&quot;,&quot;label&quot;:&quot;White_2022_adjusted_typical_values&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_alfaxalone/Alfaxalone_White2022_adjusted_typical_values.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Alfaxalone_White2022_adjusted_typical_values_a&quot;,&quot;label&quot;:&quot;White_2022_adjusted_typical_values_a&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_alfaxalone/Alfaxalone_White2022_adjusted_typical_values_a.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Alfaxalone_White2022_female&quot;,&quot;label&quot;:&quot;White_2022_female&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_alfaxalone/Alfaxalone_White2022_female.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Alfaxalone_White2022_p_value&quot;,&quot;label&quot;:&quot;White_2022_p_value&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_alfaxalone/Alfaxalone_White2022_p_value.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Alfaxalone_Goodchild2020_reference&quot;,&quot;label&quot;:&quot;Goodchild_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_alfaxalone/Alfaxalone_Goodchild2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Goodchild_2020_BIS&quot;,&quot;label&quot;:&quot;Goodchild_2020 \u00b7 BIS&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_alfaxalone/pd_Goodchild_2020_BIS.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Alfaxalone_Shippy2023_reference&quot;,&quot;label&quot;:&quot;Shippy_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_alfaxalone/Alfaxalone_Shippy2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Alfaxalone_White2022_adjusted_typical_values&quot;,&quot;label&quot;:&quot;White_2022_adjusted_typical_values&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_alfaxalone/Alfaxalone_White2022_adjusted_typical_values.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Alfaxalone_White2022_adjusted_typical_values_a&quot;,&quot;label&quot;:&quot;White_2022_adjusted_typical_values_a&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_alfaxalone/Alfaxalone_White2022_adjusted_typical_values_a.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Alfaxalone_White2022_female&quot;,&quot;label&quot;:&quot;White_2022_female&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_alfaxalone/Alfaxalone_White2022_female.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Alfaxalone_White2022_nlmixr2lib_rat_pop1&quot;,&quot;label&quot;:&quot;White_2022_nlmixr2lib_rat_pop1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_alfaxalone/Alfaxalone_White2022_nlmixr2lib_rat_pop1.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Alfaxalone_White2022_nlmixr2lib_rat_pop2&quot;,&quot;label&quot;:&quot;White_2022_nlmixr2lib_rat_pop2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_alfaxalone/Alfaxalone_White2022_nlmixr2lib_rat_pop2.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Alfaxalone_Goodchild2020_reference&quot;,&quot;label&quot;:&quot;Goodchild_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_alfaxalone/Alfaxalone_Goodchild2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Alfaxalone_White2022_p_value&quot;,&quot;label&quot;:&quot;White_2022_p_value&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_alfaxalone/Alfaxalone_White2022_p_value.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Goodchild_2020_BIS&quot;,&quot;label&quot;:&quot;Goodchild_2020 \u00b7 BIS&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_alfaxalone/pd_Goodchild_2020_BIS.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # alfaxalone — `Alfaxalone_White2022_p_value`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-<div class="pk-model-meta" hidden drug="alfaxalone" model-id="Alfaxalone_White2022_p_value" status="simulated" stale="false" population="inbred and outbred rat strains" measured-compound="alfaxalone" parameterization="mechanistic" topology="1C"></div>
+> The model does not reproduce the paper's terminal half-life (paper 1.67e-06, model 1.1e+03).
+
+<div class="pk-model-meta" hidden drug="alfaxalone" model-id="Alfaxalone_White2022_p_value" status="needs_review" stale="false" population="inbred and outbred rat strains" measured-compound="alfaxalone" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 White K, Aldurdunji M, Harris J, Ortori C, Paine S. Alfaxalone population pharmacokinetics in the rat: Model application for pharmacokinetic and pharmacodynamic design in inbred and outbred strains and sexes. Pharmacology research & perspectives 10(6):e01031 (2022).
@@ -31,6 +33,8 @@ White K, Aldurdunji M, Harris J, Ortori C, Paine S. Alfaxalone population pharma
 <figure class="pk-models-diagram"><img src="drugs/drug_alfaxalone/Alfaxalone_White2022_p_value/Alfaxalone_White2022_p_value.svg" alt="Alfaxalone_White2022_p_value diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="cl_alfaxalone t1_2z_alfaxalone mrt_alfaxalone vss_alfaxalone"></div>
 
 | label | parameter | value | unit |
@@ -44,7 +48,7 @@ White K, Aldurdunji M, Harris J, Ortori C, Paine S. Alfaxalone population pharma
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,7 +58,9 @@ White K, Aldurdunji M, Harris J, Ortori C, Paine S. Alfaxalone population pharma
 
 ### Reviewer guidance
 
-**Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
+**The model does not reproduce the paper's terminal half-life (paper 1.67e-06, model 1.1e+03).**
+
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — alfaxalone: CL 0.0003 ml/min/kg, t1/2z 0.0001 min, MRT 0.0001 min, Vss 0.0286 L/kg.
 
 Independently confirmed by `gpt-oss-120b`.
 
@@ -125,15 +131,16 @@ _All readers agree on the compared fields of this record._
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=alfaxalone) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check | pass |  | verdict confirmed; agreement 1.0 (8 of 8 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | C_central (measured=alfaxalone) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (8 of 8 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
+| T1_t_half_terminal | reference | fail | 1.667e-06 | 1101 | 6.608e+08 | reported 1.6666666666666667e-06 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -149,12 +156,13 @@ _All readers agree on the compared fields of this record._
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_alfaxalone/Alfaxalone_White2022_p_value/Alfaxalone_White2022_p_value_modelica.zip" download>Alfaxalone_White2022_p_value_modelica.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_alfaxalone/Alfaxalone_White2022_p_value/Alfaxalone_White2022_p_value_modelica.zip" download>Alfaxalone_White2022_p_value_modelica.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_alfaxalone/Alfaxalone_White2022_p_value/Alfaxalone_White2022_p_value_fmi.zip" download>Alfaxalone_White2022_p_value_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_alfaxalone/Alfaxalone_White2022_p_value/Alfaxalone_White2022_p_value_matlab.zip" download>Alfaxalone_White2022_p_value_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_alfaxalone/Alfaxalone_White2022_p_value/Alfaxalone_White2022_p_value_matlab_simbio.zip" download>Alfaxalone_White2022_p_value_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_alfaxalone/Alfaxalone_White2022_p_value/Alfaxalone_White2022_p_value_sbml.zip" download>Alfaxalone_White2022_p_value_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_alfaxalone/Alfaxalone_White2022_p_value/Alfaxalone_White2022_p_value_cellml.zip" download>Alfaxalone_White2022_p_value_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_alfaxalone/Alfaxalone_White2022_p_value/Alfaxalone_White2022_p_value_nlmixr2.zip" download>Alfaxalone_White2022_p_value_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -175,7 +183,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `Cl` | 3.5e-10 | m3/s |
 | input | model | `VdPerKg` | 2.86e-05 | m3/kg |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 
@@ -211,5 +219,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Balfaxalone%5D%20Alfaxalone_White2022_p_value&body=Drug%3A%20alfaxalone%0ARecord%3A%20Alfaxalone_White2022_p_value%0APaper%3A%20White_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_alfaxalone/Alfaxalone_White2022_p_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Balfaxalone%5D%20Alfaxalone_White2022_p_value&amp;body=Drug%3A%20alfaxalone%0ARecord%3A%20Alfaxalone_White2022_p_value%0APaper%3A%20White_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_alfaxalone%2FAlfaxalone_White2022_p_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 04:01 UTC</sub>

@@ -20,14 +20,15 @@ Vinpocetine is a psychostimulant and nootropic drug used to treat vascular demen
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| vinpocetine | parent | 350.462 | C22H26N2O2 | DrugBank | [443955](https://pubchem.ncbi.nlm.nih.gov/compound/443955) | Petric_2023, Vereczkey_1979, Vereczkey_1987, Vlase_2005, Yao_1994 |
-| apovincaminic acid (AVA) (apovincaminic acid) | metabolite | 322.408 | C20H22N2O2 | PubChem | [160154](https://pubchem.ncbi.nlm.nih.gov/compound/160154) | Petric_2023, Vereczkey_1987, Vlase_2005 |
+| vinpocetine | parent | 350.462 | C22H26N2O2 | DrugBank | [443955](https://pubchem.ncbi.nlm.nih.gov/compound/443955) | Petric_2023, Petric_2024_PAGE, Vereczkey_1979, Vereczkey_1987, Vlase_2005, Yao_1994 |
+| apovincaminic acid (AVA) (apovincaminic acid) | metabolite | 322.408 | C20H22N2O2 | PubChem | [160154](https://pubchem.ncbi.nlm.nih.gov/compound/160154) | Petric_2023, Petric_2024_PAGE, Vereczkey_1987, Vlase_2005 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q290, Q69 — no SI value to build fr…</sub> | [Petric_2023_reference](drugs/drug_vinpocetine/Vinpocetine_Petric2023_reference.md) | — | 1-compartment (no model) | 9 | Petric Z et al., Clinical Pharmacology of Vinpocetine: P…, Pharmaceutics (2023) | [10.3390/pharmaceutics15102502](https://doi.org/10.3390/pharmaceutics15102502) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints pa…</sub><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'Tk0' 0.91 h ≠ Q4…</sub> | [Petric_2024_PAGE_reference](drugs/drug_vinpocetine/Vinpocetine_Petric2024_reference.md) | — | 2-compartment (no model) | 4 | Zvonimir Petric et al., Population Pharmacokinetic Model of Apo…, PAGE (2024) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Vereczkey_1979_reference](drugs/drug_vinpocetine/Vinpocetine_Vereczkey1979_reference.md) | — | 1-compartment (no model) | 4 | Vereczkey L et al., Pharmacokinetics of vinpocetine in huma…, Arzneimittel-Forschung (1979) | — |
 | <span class="pk-rf" hidden data-species="dog" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Vereczkey_1987_reference](drugs/drug_vinpocetine/Vinpocetine_Vereczkey1987_reference.md) | — | parent + metabolite (no model) | 3 | Vereczkey L et al., Pharmacokinetics of apovincaminic acid…, Polish journal of pharmacol… (1987) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Vlase_2005_reference](drugs/drug_vinpocetine/Vinpocetine_Vlase2005_reference.md) | — | 1-compartment (no model) | 2 | Vlase L et al., Pharmacokinetics and comparative bioava…, Arzneimittel-Forschung (2005) | [10.1055/s-0031-1296915](https://doi.org/10.1055/s-0031-1296915) |
@@ -55,13 +56,13 @@ Vinpocetine is a psychostimulant and nootropic drug used to treat vascular demen
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 06:27 | 0:29 | 3/2/0 | 5/0/0 | 0/0/0 | 9,584/2,474 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 07:34 | 0:38 | 4/2/0 | 5/0/0 | 0/0/0 | 9,914/6,468 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 14 matched, 14 returned
-- **screened:** 6  ·  **relevant:** 4
-- **records:** 5  ·  extracted 0  ·  needs review 3  ·  rejected 2  ·  stale 0
+- **screened:** 7  ·  **relevant:** 5
+- **records:** 6  ·  extracted 0  ·  needs review 4  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -70,9 +71,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Yao_1994.pdf` | Yao JH et al., [Pharmacokinetics and disposition of vi…, Yao xue xue bao = Acta phar… (1994) | popPK | 10 |  | [8042515](https://pubmed.ncbi.nlm.nih.gov/8042515) | The abstract reports specific quantitative parameters including elimination half-life, volumes of distribution, and bioavailability for vinpocetine. |
+| `Petric_2024_PAGE.pdf` | Zvonimir Petric et al., Population Pharmacokinetic Model of Apo…, PAGE (2024) | popPK | 9 |  |  | The paper provides a complete population PK model for AVA (vinpocetine's active metabolite) with explicit numeric values for CL/F, V/F, and Q/F derived from human data. |
 
-<sub>queue written 2026-11-24 06:26 UTC</sub>
+<sub>queue written 2026-12-07 07:33 UTC</sub>
 
 ## Screened and excluded
 
@@ -106,4 +107,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvinpocetine%5D&amp;body=Drug%3A%20vinpocetine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vinpocetine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-24 06:26 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 07:33 UTC</sub>

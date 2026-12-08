@@ -21,11 +21,13 @@ Cytarabine is a pyrimidine analogue used to manage various forms of leukemia, ly
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
 | cytarabine | parent | 243.217 | C9H13N3O5 | DrugBank | [6253](https://pubchem.ncbi.nlm.nih.gov/compound/6253) | Wang_2019 |
+| Ara-U | metabolite | — (mass units only) | — | — | — | — |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [HAMIMED_2022_PAGE_reference](drugs/drug_cytarabine/Cytarabine_HAMIMED2022_reference.md) | — | parent + metabolite (no model) | 0 | Mourad HAMIMED et al., Population pharmacokinetics of cytarabi…, PAGE (2022) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Wang_2019_overall_p_value](drugs/drug_cytarabine/Cytarabine_Wang2019_overall_p_value.md) | — | 1-compartment (no model) | 0 | Wang Q et al., Population Pharmacokinetics and Exposur…, Journal of clinical pharmac… (2019) | [10.1002/jcph.1366](https://doi.org/10.1002/jcph.1366) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ total_cytarabine](drugs/drug_cytarabine/Cytarabine_Wang2019_total_cytarabine.md) | — | 1-compartment (no model) | 0 |  |  |
 
@@ -48,27 +50,24 @@ Cytarabine is a pyrimidine analogue used to manage various forms of leukemia, ly
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 16:41 | 1:47 | 0/2/0 | 2/0/0 | 0/0/0 | 213,963/9,880 | einfracz / qwen3.8-27b | 5 | 3/2 | 5/0 | 0 |
+| 2026-12-07 13:59 | 0:05 | 0/3/0 | 2/0/0 | 0/0/0 | 4,820/109 | einfracz / qwen3.8-27b | 5 | 3/2 | 5/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 53 matched, 20 returned
-- **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **screened:** 3  ·  **relevant:** 3
+- **records:** 3  ·  extracted 0  ·  needs review 0  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Crook_2013.pdf` | Crook KI et al., The pharmacokinetics of cytarabine in d…, Journal of veterinary pharm… (2013) | popPK | 10 | [10.1111/jvp.12008](https://doi.org/10.1111/jvp.12008) | [22943060](https://pubmed.ncbi.nlm.nih.gov/22943060) | The study reports quantitative PK parameters (half-life, Cmax, Vd) for cytarabine in dogs directly in the text. |
-| `Nikanjam_2018.pdf` | Nikanjam M et al., Persistent cytarabine and daunorubicin…, Cancer chemotherapy and pha… (2018) | popPK | 10 | [10.1007/s00280-017-3484-5](https://doi.org/10.1007/s00280-017-3484-5) | [29167924](https://pubmed.ncbi.nlm.nih.gov/29167924) | The paper describes a population PK model for cytarabine (as part of CPX-351) in humans, but specific numeric parameter values (CL, V, etc.) are not present in the provided evidence text. |
-| `Imai_2025.pdf` | Imai S et al., Population pharmacokinetic and exposure…, Drug metabolism and pharmac… (2025) | popPK | 9 | [10.1016/j.dmpk.2024.101038](https://doi.org/10.1016/j.dmpk.2024.101038) | [39729780](https://pubmed.ncbi.nlm.nih.gov/39729780) | The paper describes a population PK analysis for CPX-351 (which contains cytarabine), but the specific numeric parameter values are not present in the provided evidence. |
-| `Krogh-Madsen_2012.pdf` | Krogh-Madsen M et al., Population pharmacokinetics of cytarabi…, Cancer chemotherapy and pha… (2012) | popPK | 9 | [10.1007/s00280-011-1800-z](https://doi.org/10.1007/s00280-011-1800-z) | [22212298](https://pubmed.ncbi.nlm.nih.gov/22212298) | The paper describes a population PK study of cytarabine, but specific numeric parameter values (like median CL or V) are not present in the provided evidence, likely residing in tables or figures not included. |
+| `Jost_2019_PAGE.pdf` | Felix Jost et al., Application of a feedback optimal contr…, PAGE (2019) | popPK | 8 |  |  | The study develops a population PK model for cytarabine in humans, but specific numeric parameter values (CL, V, etc.) are not present in the text, likely residing in the full publication or supplementary data. |
 
-<sub>queue written 2026-10-07 16:40 UTC</sub>
+<sub>queue written 2026-12-07 13:59 UTC</sub>
 
 ## Screened and excluded
 
@@ -80,9 +79,11 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Badawi_2024 | not_relevant | 0 | 0 | The paper analyzes the pharmacokinetics and exposure-response relationships of venetoclax, not cytarabine. |
 | popPK | Dahi_2022 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of melphalan, and cytarabine is only mentioned as part of the BEAM regimen without any PK parameter reporting. |
 | popPK | Guchelaar_1998 | irrelevant | 0 | 0 | The study is an in vitro pharmacodynamic analysis of apoptosis and necrosis, not a pharmacokinetic study reporting disposition parameters like clearance or volume. |
+| PGx | HAMIMED_2022_PAGE | not_relevant | 5 | 2 | The paper identifies CDA enzyme activity (a phenotype) as a significant covariate for clearance, but reports no specific gene variants or genotypes that modify PK parameters. |
 | popPK | Imai_2025 | relevant | 9 | 0 | The paper describes a population PK analysis for CPX-351 (which contains cytarabine), but the specific numeric parameter values are not present in the provided evidence. |
 | popPK | Inaba_2019 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of sorafenib, with cytarabine only mentioned as a co-administered comparator drug. |
 | popPK | Jackson_2024 | irrelevant | 0 | 0 | The paper is an in-vitro radiobiology study using cytarabine as a test compound for radiosensitization, not a pharmacokinetic study reporting disposition parameters. |
+| popPK | Jost_2019_PAGE | relevant | 8 | 0 | The study develops a population PK model for cytarabine in humans, but specific numeric parameter values (CL, V, etc.) are not present in the text, likely residing in the full publication or supplementary data. |
 | popPK | Jost_2020 | relevant | 8 | 2 | The study develops a population PK/PD model for cytarabine in humans, but the specific numeric parameter values for cytarabine clearance and volume are not present in the provided text (referenced in Table S1 of Supplementary Material or taken from a previous publication [34]). |
 | popPK | Krogh-Madsen_2012 | relevant | 9 | 2 | The paper describes a population PK study of cytarabine, but specific numeric parameter values (like median CL or V) are not present in the provided evidence, likely residing in tables or figures not included. |
 | popPK | Megías-Vericat_2019 | irrelevant | 0 | 0 | The study reports ex-vivo pharmacodynamic parameters (EC50, Emax) for cytarabine and anthracyclines, not in-vivo pharmacokinetic parameters (CL, V, etc.). |
@@ -98,4 +99,4 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcytarabine%5D&amp;body=Drug%3A%20cytarabine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cytarabine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 16:40 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 10:16 UTC</sub>

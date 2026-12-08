@@ -51,7 +51,7 @@ Tsamandouras N, Dickinson G, Guo Y, Hall S, Rostami-Hodjegan A, Galetin A et al.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.571). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.136). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,7 +65,7 @@ Tsamandouras N, Dickinson G, Guo Y, Hall S, Rostami-Hodjegan A, Galetin A et al.
 
 A reported unit could not be converted (CL, Kp, Kp and equation variable), so that value has no SI equivalent. Extracted — simvastatin: CL 13.9 a, Kp 19.1 a, CLint 0.37 a, V 100 L, kabs 2.76 per hour, tlag 0.212 hr; simvastatin acid: Kp 0.95 a, CL 8.27e+03 L/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has simvastatin → simvastatin acid (metabolism); simvastatin acid → simvastatin (interconversion), the second reading simvastatin → simvastatin acid (interconversion); it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has simvastatin → simvastatin acid (metabolism); simvastatin acid → simvastatin (interconversion), the second reading simvastatin → simvastatin acid (metabolism); it also differs on 18 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -138,21 +138,31 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.571 (12/21 fields) | 9 |
+| `gpt-oss-120b` | not confirmed | 0.136 (3/22 fields) | 19 |
 
-<details><summary>9 field discrepancies</summary>
+<details><summary>19 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['simvastatin', 'simvastatin acid', 'metabolism'], ['simvastatin acid', 'simvastatin', 'interconversion']] | [['simvastatin', 'simvastatin acid', 'interconversion']] | mismatch |
-| `gpt-oss-120b` | `parameters[cl&lt;sub&gt;int,cyp3a,vitro&lt;/sub&gt;].parameter_id` | Q22 | Q3 | mismatch |
+| `gpt-oss-120b` | `model.links` | [['simvastatin', 'simvastatin acid', 'metabolism'], ['simvastatin acid', 'simvastatin', 'interconversion']] | [['simvastatin', 'simvastatin acid', 'metabolism']] | mismatch |
+| `gpt-oss-120b` | `parameters[cl&lt;sub&gt;int,cyp3a,vitro&lt;/sub&gt;]` | 13.874 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[cl&lt;sub&gt;int,glic,vitro&lt;/sub&gt;]` | 0.3701 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl&lt;sub&gt;u,act&lt;/sub&gt;]` |  | 8266.8 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[cl&lt;sub&gt;u,act&lt;/sub&gt;]` | 8266.8 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k&lt;sub&gt;hydr,buff&lt;/sub&gt;]` |  | 0.0260 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k&lt;sub&gt;hydr,pl&lt;/sub&gt;].parameter_id` | Q900 | Q48 | mismatch |
+| `gpt-oss-120b` | `parameters[clint_glc,vitro]` |  | 2.10 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[d]` |  | 2.1 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[f_ub,b]` |  | 0.0235 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k&lt;sub&gt;hydr,pl&lt;/sub&gt;]` | 0.1300 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k_hyd,plt]` |  | 2.9 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ka]` | 2.76 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[kp'&lt;sub&gt;t,b,rob&lt;/sub&gt;]` | 0.9501 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[kp&lt;sub&gt;t,b,rob&lt;/sub&gt;]` | 19.106 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[kpu_t,ptt]` |  | 2.5 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[lag]` | 0.212 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ps_ulf]` |  | 49.42 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[r]` |  | 9.18 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[theta_kp_pm]` | 4315.6 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[theta_kp_pm]` | 1.3965 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vd(cla)]` | 100.0 |  | only_one_extracted |
 
 </details>
 

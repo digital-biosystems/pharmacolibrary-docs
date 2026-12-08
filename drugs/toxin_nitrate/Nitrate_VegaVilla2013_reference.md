@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Record rejected because Q parameter units of min⁻¹ conflicted with intercompartmental clearance dimensions, and a metabolite compartment was unreachable.
 
 <div class="pk-model-meta" hidden drug="Nitrate" model-id="Nitrate_VegaVilla2013_reference" status="rejected" stale="false" population="healthy individuals" measured-compound="Nitrate" parameterization="apparent" topology="general_linear"></div>
 
@@ -62,9 +62,13 @@ Vega-Villa K, Pluta R, Lonser R, Woo S. Quantitative Systems Pharmacology Model 
 
 ### Reviewer guidance
 
+**Record rejected because Q parameter units of min⁻¹ conflicted with intercompartmental clearance dimensions, and a metabolite compartment was unreachable.**
+
+The two Q parameters representing intercompartmental clearance were recorded with units of min⁻¹, which are dimensionally invalid for a volume/time parameter. Additionally, the model structure contained an unreachable metabolite compartment with no dose path. A second reader disputed the primary analyte, identifying nitrite rather than nitrate as the measured compound. Extracted — nitrate: k12 0.108 min⁻¹, kel 6.83e-05 min⁻¹, CLm/F 0.382 l·min⁻¹, Vm/F 12.4 l, CLm/F 0.00941 l·min⁻¹, Vm/F 12.4 l, Q 0.019 min⁻¹, Q 0.00517 min⁻¹, … (+1); Methemoglobin: kel 0.000142 min⁻¹.μmol⁻¹, V 3.28 l.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has Nitrate, the second reading nitrite; it also differs on 19 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

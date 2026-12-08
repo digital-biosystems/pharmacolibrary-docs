@@ -4,11 +4,11 @@
 
 # Contezolid — `Contezolid_Liu2026_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span>
 
-> The clearance plausibility check could not be computed.
+> This record was reviewed on 2026-11-20 12:50 UTC (Needs review), but the paper was screened again on 2026-10-22 10:19 UTC, so that review may no longer match the record. Until it is reviewed again, the status shown comes from the automatic checks. The clearance plausibility check could not be computed.
 
-<div class="pk-model-meta" hidden drug="Contezolid" model-id="Contezolid_Liu2026_reference" status="needs_review" stale="false" population="elderly patients" measured-compound="contezolid" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Contezolid" model-id="Contezolid_Liu2026_reference" status="needs_review" stale="true" population="elderly patients" measured-compound="contezolid" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Liu T, Li Z, Wei G, Yang Y, Wang F, Wang Y et al. Advances in Therapeutic Drug Monitoring and Pharmacokinetic Researches of Oxazolidinone Antibacterial Agents in the Elderly Patients. Clinical interventions in aging 21:587530 (2026).
@@ -41,7 +41,7 @@ Liu T, Li Z, Wei G, Yang Y, Wang F, Wang Y et al. Advances in Therapeutic Drug M
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.714). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.714). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

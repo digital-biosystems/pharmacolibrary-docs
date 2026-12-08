@@ -29,10 +29,14 @@ LeWitt PA, Stocchi F, Arkadir D, Caraco Y, Adar L, Perlstein I et al. The pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_l_dopa_levodopa t1_2z_l_dopa_levodopa"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (ng/ml) mean ±SD | Cmax | 487 | ng/ml |
 | plasma half-life | t1/2z | 120 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_l_dopa/LDopa_LeWitt2022_study_003/LDopa_LeWitt2022_study_003_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -123,6 +127,7 @@ The record lists a plasma half-life of 120 min for Levodopa. The review notes th
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_l_dopa/LDopa_LeWitt2022_study_003/LDopa_LeWitt2022_study_003_sbml.zip" download>LDopa_LeWitt2022_study_003_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_l_dopa/LDopa_LeWitt2022_study_003/LDopa_LeWitt2022_study_003_cellml.zip" download>LDopa_LeWitt2022_study_003_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -176,5 +181,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bl_dopa%5D%20LDopa_LeWitt2022_study_003&body=Drug%3A%20l_dopa%0ARecord%3A%20LDopa_LeWitt2022_study_003%0APaper%3A%20LeWitt_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_l_dopa/LDopa_LeWitt2022_study_003%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bl_dopa%5D%20LDopa_LeWitt2022_study_003&amp;body=Drug%3A%20l_dopa%0ARecord%3A%20LDopa_LeWitt2022_study_003%0APaper%3A%20LeWitt_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_l_dopa%2FLDopa_LeWitt2022_study_003%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-19 06:40 UTC</sub>

@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Thiodicarb concentrations (mg L−1) were assessed for their effect on mortality in the parasitoid A. arizonensis using a probit dose–response model; the paper does not specify a mechanistic link between concentration and mortality. The reported thiodicarb LC50 range was 0.0018–0.0043 mg L−1 (0.0018 mg L−1 for Chhindwara in the record), with a Chhindwara slope of 1.106 ± 0.183 in the record.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Shankarganesh_2022`
 - **model family:** `categorical`
 - **driver:** `not_resolved`
@@ -53,6 +57,7 @@ Shankarganesh K et al., Field evolved insecticide resistance in…, Scientific r
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

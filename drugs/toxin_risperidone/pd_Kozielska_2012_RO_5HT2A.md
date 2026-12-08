@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> Unbound concentrations of risperidone and paliperidone in the frontal cortex drive 5-HT2A receptor occupancy via a mechanism-based binding model characterized by a dissociation constant (Kd) of 0.219 nM, an association rate (kon) of 2.40 1/nM/h, and a dissociation rate (koff) of 0.525 1/h with a receptor density (Bmax) of 46.5 nM.
+> The model describes the binding of unbound risperidone and paliperidone in the frontal cortex to 5-HT2A receptors, quantified by receptor occupancy (%), using association (kon = 2.40 1/nM/h) and dissociation (koff = 0.525 1/h) rate constants. The equilibrium dissociation constant (Kd) is 0.219 nM and the maximum binding capacity (Bmax) is 46.5 nM.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Kozielska_2012`
 - **model family:** `transduction`
@@ -61,5 +61,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brisperidone%5D%20pd_Kozielska_2012_RO_5HT2A&body=Drug%3A%20risperidone%0ARecord%3A%20pd_Kozielska_2012_RO_5HT2A%0APaper%3A%20Kozielska_2012%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_risperidone/pd_Kozielska_2012_RO_5HT2A%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brisperidone%5D%20pd_Kozielska_2012_RO_5HT2A&amp;body=Drug%3A%20risperidone%0ARecord%3A%20pd_Kozielska_2012_RO_5HT2A%0APaper%3A%20Kozielska_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_risperidone%2Fpd_Kozielska_2012_RO_5HT2A%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Risperidone](drugs/toxin_risperidone/)</sub>

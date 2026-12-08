@@ -7,14 +7,24 @@
 - **DrugBank:** none · **PubChem:** none
 - **groups:** not captured
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.001</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">0.01</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">0.1</text><text x="184" y="34.0" font-size="11" text-anchor="end">Henninger_2024_PAGE · V</text><circle cx="268.3" cy="30.0" r="4" fill="#ef6c00"><title>Henninger_2024_PAGE · V: 0.0028 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Henninger_2024_PAGE · V/F</text><circle cx="395.8" cy="46.0" r="4" fill="#ef6c00"><title>Henninger_2024_PAGE · V/F: 0.015 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: C9 clearance/volume outside the adult human window — check the species, the rou…</sub><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'ka1' 2.34 hr-1 ≠…</sub> | [Henninger_2024_PAGE_reference](drugs/drug_dndi_6148/Dndi6148_Henninger2024_reference.md) | — | 2-compartment (no model) | 7 | Rasmus Henninger et al., Preclinical population pharmacokinetic…, PAGE (2024) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Assmus_2022_PAGE_amastigote_burden](drugs/drug_dndi_6148/pd_Assmus_2022_PAGE_amastigote_burden.md) | Relative reduction of amastigotes in target tissues (liver, spleen, bone marrow) compared to vehicle-treated infected animals ← DNDi-6148 · direct Emax (saturable) effect | — | Frauke Assmus et al., Pharmacokinetic-pharmacodynamic analysi…, PAGE (2022) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Assmus_2022_PAGE_amastigote_burden_2](drugs/drug_dndi_6148/pd_Assmus_2022_PAGE_amastigote_burden_2.md) | Relative reduction of amastigotes in target tissues (liver, spleen, bone marrow) compared to vehicle-treated infected animals ← DNDi-6148 · direct sigmoid Emax (Hill) effect | — | Frauke Assmus et al., Pharmacokinetic-pharmacodynamic analysi…, PAGE (2022) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Henninger_2025_PAGE_parasite_bioluminescence](drugs/drug_dndi_6148/pd_Henninger_2025_PAGE_parasite_bioluminescence.md) | parasite bioluminescence biomarker turnover ← DNDI-6148 | — | Rasmus Henninger et al., Target site pharmacokinetics-pharmacody…, PAGE (2025) | — |
 
 <details class="legend">
@@ -29,13 +39,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:14 | 0:16 | 0/0/0 | 1/0/0 | 0/0/0 | 9,153/3,330 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 10:23 | 0:10 | 1/0/0 | 3/0/0 | 0/0/0 | 7,227/1,903 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 1  ·  **relevant:** 1
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -44,14 +54,15 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Henninger_2025_PAGE.pdf` | Rasmus Henninger et al., Target site pharmacokinetics-pharmacody…, PAGE (2025) | popPK | 7 |  |  | The study reports a PK/PD model for DNDI-6148 in mice, but the primary quantitative parameters (CL, V, Q) are cited from a previous reference [5] and not explicitly provided in this text, which only lists PD parameters (Emax, EC50). |
+| `Assmus_2022_PAGE.pdf` | Frauke Assmus et al., Pharmacokinetic-pharmacodynamic analysi…, PAGE (2022) | popPK | 10 |  |  | The paper reports population PK parameters for DNDi-6148, but specific numeric values are not present in the provided evidence text. |
 
-<sub>queue written 2026-12-07 02:14 UTC</sub>
+<sub>queue written 2026-12-07 10:23 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Assmus_2022_PAGE | relevant | 10 | 0 | The paper reports population PK parameters for DNDi-6148, but specific numeric values are not present in the provided evidence text. |
 | popPK | Henninger_2025_PAGE | relevant | 7 | 3 | The study reports a PK/PD model for DNDI-6148 in mice, but the primary quantitative parameters (CL, V, Q) are cited from a previous reference [5] and not explicitly provided in this text, which only lists PD parameters (Emax, EC50). |
 
 
@@ -59,4 +70,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdndi_6148%5D&amp;body=Drug%3A%20dndi_6148%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dndi_6148%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 06:03 UTC</sub>

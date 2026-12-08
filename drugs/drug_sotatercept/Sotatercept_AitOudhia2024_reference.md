@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C02K&quot;,&quot;href&quot;:&quot;atc/C02K.md&quot;},{&quot;label&quot;:&quot;sotatercept&quot;,&quot;href&quot;:&quot;drugs/drug_sotatercept/&quot;},{&quot;label&quot;:&quot;Ait-Oudhia_2024 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Sotatercept_AitOudhia2024_reference&quot;,&quot;label&quot;:&quot;Ait-Oudhia_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sotatercept/Sotatercept_AitOudhia2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Ait_Oudhia_2025_PVR&quot;,&quot;label&quot;:&quot;Ait-Oudhia_2025 \u00b7 PVR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_sotatercept/pd_Ait_Oudhia_2025_PVR.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ait_Oudhia_2025_Hgb&quot;,&quot;label&quot;:&quot;Ait-Oudhia_2025 \u00b7 Hgb&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_sotatercept/pd_Ait_Oudhia_2025_Hgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Sotatercept_AitOudhia2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Ait-Oudhia_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sotatercept/Sotatercept_AitOudhia2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sotatercept_AitOudhia2024_reference&quot;,&quot;label&quot;:&quot;Ait-Oudhia_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sotatercept/Sotatercept_AitOudhia2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Ait_Oudhia_2025_PVR&quot;,&quot;label&quot;:&quot;Ait-Oudhia_2025 \u00b7 PVR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_sotatercept/pd_Ait_Oudhia_2025_PVR.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ait_Oudhia_2025_Hgb&quot;,&quot;label&quot;:&quot;Ait-Oudhia_2025 \u00b7 Hgb&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_sotatercept/pd_Ait_Oudhia_2025_Hgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 528, model 67); f use library defaults, not estimates from this paper (+3 more).
+> F use library defaults, not estimates from this paper; the covariate scenarios were not simulated (+1 more).
 
 <div class="pk-model-meta" hidden drug="sotatercept" model-id="Sotatercept_AitOudhia2024_reference" status="needs_review" stale="false" population="healthy participants and patients with pulmonary arterial hypertension" measured-compound="sotatercept" parameterization="mechanistic" topology="2C"></div>
 
@@ -19,7 +19,7 @@ Ait-Oudhia S, Jaworowicz D, Hu Z, Bihorel S, Hu S, Balasubrahmanyam B et al. Pop
 
 **Population:** healthy participants and patients with pulmonary arterial hypertension · condition pulmonary arterial hypertension · age group adult · n = 350.
 
-**Dosing:** 0.7, 2.1, 21, 49, 70, 210 mg, iv, sc, multiple, every 21 h.
+**Dosing:** 0.7, 2.1, 70, 210 mg, intravenous, subcutaneous, multiple, every 21 h.
 
 ## Model
 
@@ -33,18 +33,18 @@ Ait-Oudhia S, Jaworowicz D, Hu Z, Bihorel S, Hu S, Balasubrahmanyam B et al. Pop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_sotatercept exponent_of_baseline_albumin_effect_a_sotatercept v1_sotatercept q_sotatercept v2_sotatercept kabs_sotatercept fab_sotatercept theta_q319_body_weight_power_sotatercept theta_q319_body_weight_power_sotatercept_2"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_sotatercept v1_sotatercept q_sotatercept v2_sotatercept kabs_sotatercept fab_sotatercept theta_q319_body_weight_power_sotatercept theta_q319_albumin_power_sotatercept theta_q319_body_weight_power_sotatercept_2"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
-| CL | CL | 6.22 | L/day | 16.9 |
-| exponent_of_baseline_albumin_effect_a | exponent_of_baseline_albumin_effect_a | 24.2 |  |  |
-| VC | V1 | 5.50 | L | 31.0 |
-| Q | Q | 20.5 | L/day |  |
-| VP | V2 | 15.8 | L | 28.2 |
-| KA | kabs | 16.0 | 1/h | 24.2 |
-| F1 | Fab | 6.29 |  | 26.3 |
+| CL | CL | 0.177 | L/day | 16.9 |
+| VC | V1 | 3.60 | L | 31.0 |
+| Q | Q | 0.487 | L/day |  |
+| VP | V2 | 1.71 | L | 28.2 |
+| KA | kabs | 0.273 | 1/day | 24.2 |
+| F1 | Fab | 0.659 |  | 26.3 |
 | theta_q319_body_weight_power | theta_q319_body_weight_power | 11.9 |  |  |
+| theta_q319_albumin_power | theta_q319_albumin_power | 24.2 |  |  |
 | theta_q319_body_weight_power | theta_q319_body_weight_power | 11.8 |  |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sotatercept/Sotatercept_AitOudhia2024_reference/Sotatercept_AitOudhia2024_reference_provenance.json" list="off"></dbs-provenance></details>
@@ -65,9 +65,9 @@ Ait-Oudhia S, Jaworowicz D, Hu Z, Bihorel S, Hu S, Balasubrahmanyam B et al. Pop
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 528, model 67); f use library defaults, not estimates from this paper (+3 more).**
+**F use library defaults, not estimates from this paper; the covariate scenarios were not simulated (+1 more).**
 
-Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. The base model was simulated, not the covariate effects the record defines. Extracted — sotatercept: CL 6.22 L/day, V1 5.5 L, Q 20.5 L/day, V2 15.8 L, kabs 16 1/h, Fab 6.29.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. The base model was simulated, not the covariate effects the record defines. Extracted — sotatercept: CL 0.177 L/day, V1 3.6 L, Q 0.487 L/day, V2 1.71 L, kabs 0.273 1/day, Fab 0.659.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl].rse_percent`: this record has 16.9, the second reading none; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -77,14 +77,14 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source |
 |---|---|---|---|---|---|---|---|---|---|
-| CL | `Q22` · CL | 6.22 | L/day | 7.199e-08 | m3/s | L/h | 16.9 | exact (1) | psp413166-tbl-0002:row2:col2, psp413166-tbl-0002:row2:col3, psp413166-tbl-0002:row2:col6 |
-| exponent_of_baseline_albumin_effect_a | `Q900` · exponent_of_baseline_albumin_effect_a | 24.2 |  |  |  |  |  |  | psp413166-tbl-0002:row4:col1, psp413166-tbl-0002:row4:col2 |
-| VC | `Q63` · V1 | 5.50 | L | 0.0055 | m3 | L | 31.0 | exact (1) | psp413166-tbl-0002:row5:col2, psp413166-tbl-0002:row5:col3, psp413166-tbl-0002:row5:col6 |
-| Q | `Q30` · Q | 20.5 | L/day | 2.373e-07 | m3/s | L/h |  | exact (1) | psp413166-tbl-0002:row7:col2, psp413166-tbl-0002:row7:col3 |
-| VP | `Q64` · V2 | 15.8 | L | 0.0158 | m3 | L | 28.2 | exact (1) | psp413166-tbl-0002:row8:col2, psp413166-tbl-0002:row8:col3, psp413166-tbl-0002:row8:col6 |
-| KA | `Q49` · kabs | 16.0 | 1/h | 0.004444 | 1/s | 1/h | 24.2 | exact (1) | psp413166-tbl-0002:row9:col1, psp413166-tbl-0002:row9:col2, psp413166-tbl-0002:row9:col3, psp413166-tbl-0002:row9:col6 |
-| F1 | `Q40` · Fab | 6.29 |  |  |  |  | 26.3 | exact (1) | psp413166-tbl-0002:row10:col2, psp413166-tbl-0002:row10:col3, psp413166-tbl-0002:row10:col6 |
+| CL | `Q22` · CL | 0.177 | L/day | 2.049e-09 | m3/s | L/h | 16.9 | exact (1) | psp413166-tbl-0002:row2:col2, psp413166-tbl-0002:row2:col3, psp413166-tbl-0002:row2:col6 |
+| VC | `Q63` · V1 | 3.60 | L | 0.0036 | m3 | L | 31.0 | exact (1) | psp413166-tbl-0002:row5:col2, psp413166-tbl-0002:row5:col3, psp413166-tbl-0002:row5:col6 |
+| Q | `Q30` · Q | 0.487 | L/day | 5.637e-09 | m3/s | L/h |  | exact (1) | psp413166-tbl-0002:row7:col2, psp413166-tbl-0002:row7:col3 |
+| VP | `Q64` · V2 | 1.71 | L | 0.00171 | m3 | L | 28.2 | exact (1) | psp413166-tbl-0002:row8:col2, psp413166-tbl-0002:row8:col3, psp413166-tbl-0002:row8:col6 |
+| KA | `Q49` · kabs | 0.273 | 1/day | 3.16e-06 | 1/s | 1/h | 24.2 | exact (1) | psp413166-tbl-0002:row9:col1, psp413166-tbl-0002:row9:col2, psp413166-tbl-0002:row9:col3, psp413166-tbl-0002:row9:col6 |
+| F1 | `Q40` · Fab | 0.659 |  | 0.659 |  |  | 26.3 | exact (1) | psp413166-tbl-0002:row10:col2, psp413166-tbl-0002:row10:col3, psp413166-tbl-0002:row10:col6 |
 | theta_q319_body_weight_power | `Q900` · theta_q319_body_weight_power | 11.9 |  |  |  |  |  |  | psp413166-tbl-0002:row3:col1, psp413166-tbl-0002:row3:col2 |
+| theta_q319_albumin_power | `Q900` · theta_q319_albumin_power | 24.2 |  |  |  |  |  |  | psp413166-tbl-0002:row4:col1, psp413166-tbl-0002:row4:col2 |
 | theta_q319_body_weight_power | `Q900` · theta_q319_body_weight_power | 11.8 |  |  |  |  |  |  | psp413166-tbl-0002:row6:col1, psp413166-tbl-0002:row6:col2 |
 
 <details class="legend">
@@ -99,14 +99,13 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 **Interpretation flags:**
 - column 'parameter, definition and (unit)' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
-- covariate level 'Exponent of baseline albumin effect (−) a' → Q900:exponent_of_baseline_albumin_effect_a = 24.2 (power on Q22)
 - dropped unlinked row (NIL): 'Minimum value of the objective function = −6707.007; Condition number = 124' — extend the ontology if this is a real PK parameter (source ['psp413166-tbl-0002:row13:col1', 'psp413166-tbl-0002:row13:col2', 'psp413166-tbl-0002:row13:col3', 'psp413166-tbl-0002:row13:col4', 'psp413166-tbl-0002:row13:col5', 'psp413166-tbl-0002:row13:col6', 'psp413166-tbl-0002:row13:col7'])
 - covariate effect for Q319 has no base parameter row (kept as unattached equation-variable)
-- implicit units: 'CL' → L/day (from the paper text: 'The text states: "For example, the typical values for CL are 0.135, 0.177, and 0.237 L/day for subjects with BWs of 50, ')
-- implicit units: 'VC' → L (from the paper text: 'The text states: "...and the typical values for VC are 2.55, 3.60, and 5.18 L for subjects with BWs of 50, 70, and 100."')
-- implicit units: 'Q' → L/day (from the popPK convention: 'The paper does not explicitly state the unit for Q (intercompartmental clearance). However, since CL is reported in L/da')
-- implicit units: 'VP' → L (from the popPK convention: 'The paper does not explicitly state the unit for VP, but VP is a volume of distribution. The text states VC values in L ')
-- implicit units: 'KA' → 1/h (from the popPK convention: 'The paper does not explicitly state the unit for KA. First-order absorption rate constants are conventionally reported i')
+- implicit units: 'CL' → L/day (from the paper text: 'The text explicitly states typical values for CL are 0.135, 0.177, and 0.237 L/day for subjects with BWs of 50, 70, and ')
+- implicit units: 'VC' → L (from the paper text: 'The text explicitly states typical values for VC are 2.55, 3.60, and 5.18 L for subjects with BWs of 50, 70, and 100 kg.')
+- implicit units: 'Q' → L/day (from the popPK convention: 'Since the time unit established for the model is days (evidenced by CL being in L/day), the intercompartmental clearance')
+- implicit units: 'VP' → L (from the popPK convention: 'VP is a volume of distribution parameter, which is conventionally expressed in liters (L), consistent with the unit for ')
+- implicit units: 'KA' → 1/day (from the popPK convention: 'KA is a first-order absorption rate constant. Since the clearance (CL) is modeled in L/day, the time basis for the model')
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=sotatercept
 - molar mass: none found for 'sotatercept' — its concentrations stay mass-only
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
@@ -171,22 +170,22 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Scholar closed-form checks:**
 
-| check | status | expected | obtained | source |
-|---|---|---|---|---|
-| C0_has_structural_params | pass |  | 6 |  |
-| C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | pass |  |  |  |
-| C2_reference | pass |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['psp413166-tbl-0002:row2:col2', 'psp413166-tbl-0002:row2:col3', 'psp413166-tbl-0002:row2:col6'] |
-| C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['psp413166-tbl-0002:row7:col2', 'psp413166-tbl-0002:row7:col3'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['psp413166-tbl-0002:row9:col1', 'psp413166-tbl-0002:row9:col2', 'psp413166-tbl-0002:row9:col3', 'psp413166-tbl-0002:row9:col6'] |
-| C5_dimension_Q63 | pass | [length] ** 3 |  | ['psp413166-tbl-0002:row5:col2', 'psp413166-tbl-0002:row5:col3', 'psp413166-tbl-0002:row5:col6'] |
-| C5_dimension_Q64 | pass | [length] ** 3 |  | ['psp413166-tbl-0002:row8:col2', 'psp413166-tbl-0002:row8:col3', 'psp413166-tbl-0002:row8:col6'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 6.22 | ['psp413166-tbl-0002:row2:col2', 'psp413166-tbl-0002:row2:col3', 'psp413166-tbl-0002:row2:col6'] |
-| C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.259 L/h | ['psp413166-tbl-0002:row2:col2', 'psp413166-tbl-0002:row2:col3', 'psp413166-tbl-0002:row2:col6'] |
-| C9_phys_window_Q63 | pass | volume within physiological range | 5.5 L | ['psp413166-tbl-0002:row5:col2', 'psp413166-tbl-0002:row5:col3', 'psp413166-tbl-0002:row5:col6'] |
-| C9_phys_window_Q64 | pass | volume within physiological range | 15.8 L | ['psp413166-tbl-0002:row8:col2', 'psp413166-tbl-0002:row8:col3', 'psp413166-tbl-0002:row8:col6'] |
+| check | status | expected | obtained | ratio | tol | source |
+|---|---|---|---|---|---|---|
+| C0_has_structural_params | pass |  | 6 |  |  |  |
+| C0b_disposition_core | pass |  |  |  |  |  |
+| C0c_disposition_complete | pass |  |  |  |  |  |
+| C1_half_life_beta | pass | 22 | 21.64 | 0.9838 | 0.25 | reported t½β |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  |  |  | ['psp413166-tbl-0002:row2:col2', 'psp413166-tbl-0002:row2:col3', 'psp413166-tbl-0002:row2:col6'] |
+| C5_dimension_Q30 | pass | [length] ** 3 / [time] |  |  |  | ['psp413166-tbl-0002:row7:col2', 'psp413166-tbl-0002:row7:col3'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  |  |  | ['psp413166-tbl-0002:row9:col1', 'psp413166-tbl-0002:row9:col2', 'psp413166-tbl-0002:row9:col3', 'psp413166-tbl-0002:row9:col6'] |
+| C5_dimension_Q63 | pass | [length] ** 3 |  |  |  | ['psp413166-tbl-0002:row5:col2', 'psp413166-tbl-0002:row5:col3', 'psp413166-tbl-0002:row5:col6'] |
+| C5_dimension_Q64 | pass | [length] ** 3 |  |  |  | ['psp413166-tbl-0002:row8:col2', 'psp413166-tbl-0002:row8:col3', 'psp413166-tbl-0002:row8:col6'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.177 |  |  | ['psp413166-tbl-0002:row2:col2', 'psp413166-tbl-0002:row2:col3', 'psp413166-tbl-0002:row2:col6'] |
+| C8_topology | pass |  |  |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.00737 L/h |  |  | ['psp413166-tbl-0002:row2:col2', 'psp413166-tbl-0002:row2:col3', 'psp413166-tbl-0002:row2:col6'] |
+| C9_phys_window_Q63 | pass | volume within physiological range | 3.6 L |  |  | ['psp413166-tbl-0002:row5:col2', 'psp413166-tbl-0002:row5:col3', 'psp413166-tbl-0002:row5:col6'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 1.71 L |  |  | ['psp413166-tbl-0002:row8:col2', 'psp413166-tbl-0002:row8:col3', 'psp413166-tbl-0002:row8:col6'] |
 
 **Reviewer per-scenario checks:**
 
@@ -198,11 +197,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.579 (11 of 19 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.579 | cross-check contradicted by a second reader: verdict disputed; agreement 0.579 (11 of 19 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_t_half_beta | reference | skipped |  | 66.97 |  | the transcribed record carries no number for this value |
-| T1_t_half_terminal | reference | fail | 528 | 66.97 | 0.1268 | reported 22.0 days→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 528 | 66.97 | 0.1268 | reported 22.0 days→SI vs simulated h |
-| T1_t_half_terminal | reference | skipped |  | 66.97 |  | the transcribed record carries no number for this value |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_beta | reference | skipped |  | 519.4 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | pass | 528 | 519.4 | 0.9838 | reported 22.0 days→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 528 | 519.4 | 0.9838 | reported 22.0 days→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 519.4 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -218,16 +217,17 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_sotatercept/Sotatercept_AitOudhia2024_reference/Sotatercept_AitOudhia2024_reference_modelica.zip" download>Sotatercept_AitOudhia2024_reference_modelica.zip</a> <span class="pk-size">(5.4 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_sotatercept/Sotatercept_AitOudhia2024_reference/Sotatercept_AitOudhia2024_reference_modelica.zip" download>Sotatercept_AitOudhia2024_reference_modelica.zip</a> <span class="pk-size">(5.3 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_sotatercept/Sotatercept_AitOudhia2024_reference/Sotatercept_AitOudhia2024_reference_fmi.zip" download>Sotatercept_AitOudhia2024_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_sotatercept/Sotatercept_AitOudhia2024_reference/Sotatercept_AitOudhia2024_reference_matlab.zip" download>Sotatercept_AitOudhia2024_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_sotatercept/Sotatercept_AitOudhia2024_reference/Sotatercept_AitOudhia2024_reference_matlab_simbio.zip" download>Sotatercept_AitOudhia2024_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_sotatercept/Sotatercept_AitOudhia2024_reference/Sotatercept_AitOudhia2024_reference_sbml.zip" download>Sotatercept_AitOudhia2024_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_sotatercept/Sotatercept_AitOudhia2024_reference/Sotatercept_AitOudhia2024_reference_cellml.zip" download>Sotatercept_AitOudhia2024_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_sotatercept/Sotatercept_AitOudhia2024_reference/Sotatercept_AitOudhia2024_reference_nlmixr2.zip" download>Sotatercept_AitOudhia2024_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -241,12 +241,12 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 7e-07 | kg |
-| input | model | `Cl` | 7.199e-08 | m3/s |
-| input | model | `VdPerKg` | 7.857e-05 | m3/kg |
-| input | model | `VdpPerKg` | 0.0002257 | m3/kg |
-| input | model | `k12` | 2.373e-07 | m3/s |
-| input | model | `k21` | 2.373e-07 | m3/s |
-| input | model | `ka` | 0.004444 | 1/s |
+| input | model | `Cl` | 2.049e-09 | m3/s |
+| input | model | `VdPerKg` | 5.143e-05 | m3/kg |
+| input | model | `VdpPerKg` | 2.443e-05 | m3/kg |
+| input | model | `k12` | 5.637e-09 | m3/s |
+| input | model | `k21` | 5.637e-09 | m3/s |
+| input | model | `ka` | 3.16e-06 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -275,7 +275,7 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 0.7 mg, single dose, first-order absorption (ka 16 /h, F 0.9). Doses in the paper: 0.7, 2.1, 21, 49, 70, 210 mg.
+**Administration: oral** — 0.7 mg, single dose, first-order absorption (ka 0.0114 /h, F 0.9). Doses in the paper: 0.7, 2.1, 70, 210 mg.
 
 <dbs-fmusim paramsurl="drugs/drug_sotatercept/Sotatercept_AitOudhia2024_reference/Sotatercept_AitOudhia2024_reference_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_sotatercept/Sotatercept_AitOudhia2024_reference/Sotatercept_AitOudhia2024_reference_sim_controls.json"></dbs-fmusim>
 

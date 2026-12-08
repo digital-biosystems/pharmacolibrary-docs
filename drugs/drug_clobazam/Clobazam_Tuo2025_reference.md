@@ -5,11 +5,11 @@
 
 # clobazam — `Clobazam_Tuo2025_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q27 unit L−1 (1 / [length] ** 3) vs [length] ** 3 / [time]; Q27 unit L−1 (1 / [length] ** 3) vs [length] ** 3 / [time].
+> Only volume was extracted — no clearance; parameter(s) whose unit cannot belong to their code left out: 'CLCLB/F (L−1)' 5.63 L−1 ≠ Q27; 'CLN-CLB/Fm (L−1)' 1.01 L−1 ≠ Q351.
 
-<div class="pk-model-meta" hidden drug="clobazam" model-id="Clobazam_Tuo2025_reference" status="rejected" stale="false" population="Chinese children with refractory epilepsy" measured-compound="clobazam" parameterization="apparent" topology="parent_metabolite"></div>
+<div class="pk-model-meta" hidden drug="clobazam" model-id="Clobazam_Tuo2025_reference" status="needs_review" stale="false" population="Chinese children with refractory epilepsy" measured-compound="clobazam" parameterization="apparent" topology="parent_metabolite"></div>
 
 ## Citation
 Tuo Y, Yu X, Li S, Wang J, Liu M, Song X et al. Population Pharmacokinetics and Model-Informed Precision Dosing of Clobazam Based on the Developmental and Genetic Characteristics of Children with Epilepsy. Pharmaceutics 17(7) (2025).
@@ -24,28 +24,26 @@ Tuo Y, Yu X, Li S, Wang J, Liu M, Song X et al. Population Pharmacokinetics and 
 ## Model
 
 **Structure:** parent + metabolite; no model was built for this record.  
-**Parameterization:** CL/F, V/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameterization:** V/F, Vm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_clobazam v_f_clobazam cl_f_clobazam v1_f_n_desmethylclobazam cl_f_n_desmethylclobazam"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_clobazam v_f_clobazam vm_f_n_desmethylclobazam"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (h−1) | kabs | 1.99 | h−1 |
-| VCLB/F (L) | V/F | 31.15 | L |
-| CLCLB/F (L−1) | CL/F | 10.53 | L−1 |
-| VN-CLB/Fm (L) | V1/F | 29.66 | L |
-| CLN-CLB/Fm (L−1) | CL/F | 11.83 | L−1 |
+| VCLB/F (L) | V/F | 93.08 | L |
+| VN-CLB/Fm (L) | Vm/F | 1.87 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clobazam/Clobazam_Tuo2025_reference/Clobazam_Tuo2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.167). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.167). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,9 +53,9 @@ Tuo Y, Yu X, Li S, Wang J, Liu M, Song X et al. Population Pharmacokinetics and 
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q27 unit L−1 (1 / [length] ** 3) vs [length] ** 3 / [time]; Q27 unit L−1 (1 / [length] ** 3) vs [length] ** 3 / [time].**
+**Only volume was extracted — no clearance; parameter(s) whose unit cannot belong to their code left out: 'CLCLB/F (L−1)' 5.63 L−1 ≠ Q27; 'CLN-CLB/Fm (L−1)' 1.01 L−1 ≠ Q351.**
 
-A reported unit could not be converted (CL/F and CL/F), so that value has no SI equivalent. Extracted — clobazam: kabs 1.99 h−1, V/F 31.1 L, CL/F 10.5 L−1; N-desmethylclobazam: V1/F 29.7 L, CL/F 11.8 L−1.
+A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Extracted — clobazam: kabs 1.99 h−1, V/F 93.1 L; N-desmethylclobazam: Vm/F 1.87 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has clobazam, the second reading unknown; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -68,10 +66,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | Ka (h−1) | `Q49` · kabs | 1.99 | h−1 | 0.0005528 | 1/s | 1/h | exact (1) | pharmaceutics-17-00813-t002:row2:col1, pharmaceutics-17-00813-t002:row2:col3 |
-| VCLB/F (L) | `Q76` · V/F | 31.15 | L | 0.03115 | m3 | l | llm (0.6) | pharmaceutics-17-00813-t002:row3:col1, pharmaceutics-17-00813-t002:row3:col2, pharmaceutics-17-00813-t002:row3:col3, pharmaceutics-17-00813-t002:row3:col4, pharmaceutics-17-00813-t002:row3:col5 |
-| CLCLB/F (L−1) | `Q27` · CL/F | 10.53 | L−1 |  |  | 1/l | exact (1) | pharmaceutics-17-00813-t002:row4:col1, pharmaceutics-17-00813-t002:row4:col2, pharmaceutics-17-00813-t002:row4:col3, pharmaceutics-17-00813-t002:row4:col4, pharmaceutics-17-00813-t002:row4:col5 |
-| VN-CLB/Fm (L) | `Q290` · V1/F | 29.66 | L | 0.02966 | m3 | l | exact (1) | pharmaceutics-17-00813-t002:row5:col1, pharmaceutics-17-00813-t002:row5:col2, pharmaceutics-17-00813-t002:row5:col3, pharmaceutics-17-00813-t002:row5:col4, pharmaceutics-17-00813-t002:row5:col5 |
-| CLN-CLB/Fm (L−1) | `Q27` · CL/F | 11.83 | L−1 |  |  | 1/l | exact (1) | pharmaceutics-17-00813-t002:row6:col1, pharmaceutics-17-00813-t002:row6:col2, pharmaceutics-17-00813-t002:row6:col3, pharmaceutics-17-00813-t002:row6:col4, pharmaceutics-17-00813-t002:row6:col5 |
+| VCLB/F (L) | `Q76` · V/F | 93.08 | L | 0.09308 | m3 | l | llm_corrected (0.6) | pharmaceutics-17-00813-t002:row3:col1, pharmaceutics-17-00813-t002:row3:col2, pharmaceutics-17-00813-t002:row3:col3, pharmaceutics-17-00813-t002:row3:col4 |
+| VN-CLB/Fm (L) | `Q367` · Vm/F | 1.87 | L | 0.00187 | m3 | l | exact (1) | pharmaceutics-17-00813-t002:row5:col1, pharmaceutics-17-00813-t002:row5:col2, pharmaceutics-17-00813-t002:row5:col3, pharmaceutics-17-00813-t002:row5:col4 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -85,10 +81,17 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - table section iiv: 'ω2CLN-CLB/Fm (%)' routed out of structural estimates ('Interindividual variation')
 - table section iiv: 'η-Shrinkage-CLCLB (%)' routed out of structural estimates ('Interindividual variation')
 - table section iiv: 'η-Shrinkage-CLN-CLB (%)' routed out of structural estimates ('Interindividual variation')
-- column 'bias (%)' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- 'VCLB/F (L)': column 'bias (%)' names a statistic — its '1.10' is not the estimate (kept '93.08')
+- 'CLCLB/F (L−1)': column 'bias (%)' names a statistic — its '-0.53' is not the estimate (kept '5.63')
+- 'VN-CLB/Fm (L)': column 'bias (%)' names a statistic — its '1.63' is not the estimate (kept '1.87')
+- 'CLN-CLB/Fm (L−1)': column 'bias (%)' names a statistic — its '0' is not the estimate (kept '1.01')
+- 'σCLB': column 'bias (%)' names a statistic — its '0' is not the estimate (kept '0.33')
+- 'σN-CLB': column 'bias (%)' names a statistic — its '0' is not the estimate (kept '0.53')
 - unit_dimension_mismatch: 'CLCLB/F (L−1)' → Q27 (unit '1 / [length] ** 3' vs ontology '[length] ** 3 / [time]') — route to review
-- unit_dimension_mismatch: 'CLN-CLB/Fm (L−1)' → Q27 (unit '1 / [length] ** 3' vs ontology '[length] ** 3 / [time]') — route to review
-- dropped unlinked row (NIL): 'θCYP2C19,NM' — extend the ontology if this is a real PK parameter (source ['pharmaceutics-17-00813-t002:row7:col1', 'pharmaceutics-17-00813-t002:row7:col3'])
+- 'CLCLB/F (L−1)' left out of the parameters: its unit 'L−1' cannot be Q27 (CL/F) — see dimension_conflicts
+- unit_dimension_mismatch: 'CLN-CLB/Fm (L−1)' → Q351 (unit '1 / [length] ** 3' vs ontology '[length] ** 3 / [time]') — route to review
+- 'CLN-CLB/Fm (L−1)' left out of the parameters: its unit 'L−1' cannot be Q351 (CLm/F) — see dimension_conflicts
+- routed 'θCYP2C19,NM' → Q314 (omega_cov) to covariance — variability estimate, not a structural parameter
 - dropped diagnostic row 'ε-Shrinkage (%)' → Q318 (shrinkage) — reported statistic, not a parameter
 - dropped value-less row: 'RSE'
 - dropped value-less row: 'CI'
@@ -100,11 +103,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - dropped value-less row: 'θCYP2C19'
 - dropped value-less row: '—'
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=clobazam
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - template fit: PK_3M_9C — formed from central; parent 1, metabolites [1]
-- status held at "Needs review" — not promoted
 - row roles: per-genotype parameters — typical value from the reference group: θCYP2C19,NM
-- row roles (LLM): model_class=compartmental; 27/27 row label(s) assigned, 27 linked by role; re-tagged parent→N-desmethylclobazam ×23, clobazam→parent ×4, clobazam→N-desmethylclobazam ×4
+- row roles (LLM): model_class=compartmental; 27/27 row label(s) assigned, 22 linked by role; re-tagged parent→N-desmethylclobazam ×23, clobazam→parent ×4, clobazam→N-desmethylclobazam ×4
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
@@ -150,18 +151,15 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |
+| C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q27 | fail | [length] ** 3 / [time] | L−1 (1 / [length] ** 3) | ['pharmaceutics-17-00813-t002:row4:col1', 'pharmaceutics-17-00813-t002:row4:col2', 'pharmaceutics-17-00813-t002:row4:col3', 'pharmaceutics-17-00813-t002:row4:col4', 'pharmaceutics-17-00813-t002:row4:col5'] |
-| C5_dimension_Q27 | fail | [length] ** 3 / [time] | L−1 (1 / [length] ** 3) | ['pharmaceutics-17-00813-t002:row6:col1', 'pharmaceutics-17-00813-t002:row6:col2', 'pharmaceutics-17-00813-t002:row6:col3', 'pharmaceutics-17-00813-t002:row6:col4', 'pharmaceutics-17-00813-t002:row6:col5'] |
-| C5_dimension_Q290 | pass | [length] ** 3 |  | ['pharmaceutics-17-00813-t002:row5:col1', 'pharmaceutics-17-00813-t002:row5:col2', 'pharmaceutics-17-00813-t002:row5:col3', 'pharmaceutics-17-00813-t002:row5:col4', 'pharmaceutics-17-00813-t002:row5:col5'] |
+| C0c_disposition_complete | fail |  |  |  |
+| C5_dimension_Q367 | pass | [length] ** 3 |  | ['pharmaceutics-17-00813-t002:row5:col1', 'pharmaceutics-17-00813-t002:row5:col2', 'pharmaceutics-17-00813-t002:row5:col3', 'pharmaceutics-17-00813-t002:row5:col4'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['pharmaceutics-17-00813-t002:row2:col1', 'pharmaceutics-17-00813-t002:row2:col3'] |
-| C5_dimension_Q76 | pass | [length] ** 3 |  | ['pharmaceutics-17-00813-t002:row3:col1', 'pharmaceutics-17-00813-t002:row3:col2', 'pharmaceutics-17-00813-t002:row3:col3', 'pharmaceutics-17-00813-t002:row3:col4', 'pharmaceutics-17-00813-t002:row3:col5'] |
+| C5_dimension_Q76 | pass | [length] ** 3 |  | ['pharmaceutics-17-00813-t002:row3:col1', 'pharmaceutics-17-00813-t002:row3:col2', 'pharmaceutics-17-00813-t002:row3:col3', 'pharmaceutics-17-00813-t002:row3:col4'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q290 | pass | volume within physiological range | 29.7 L | ['pharmaceutics-17-00813-t002:row5:col1', 'pharmaceutics-17-00813-t002:row5:col2', 'pharmaceutics-17-00813-t002:row5:col3', 'pharmaceutics-17-00813-t002:row5:col4', 'pharmaceutics-17-00813-t002:row5:col5'] |
-| C9_phys_window_Q76 | pass | volume within physiological range | 31.2 L | ['pharmaceutics-17-00813-t002:row3:col1', 'pharmaceutics-17-00813-t002:row3:col2', 'pharmaceutics-17-00813-t002:row3:col3', 'pharmaceutics-17-00813-t002:row3:col4', 'pharmaceutics-17-00813-t002:row3:col5'] |
+| C9_phys_window_Q76 | pass | volume within physiological range | 93.1 L | ['pharmaceutics-17-00813-t002:row3:col1', 'pharmaceutics-17-00813-t002:row3:col2', 'pharmaceutics-17-00813-t002:row3:col3', 'pharmaceutics-17-00813-t002:row3:col4'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -173,9 +171,20 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

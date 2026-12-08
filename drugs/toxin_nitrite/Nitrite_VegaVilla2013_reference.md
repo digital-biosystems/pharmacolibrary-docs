@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Nitrite&quot;,&quot;href&quot;:&quot;drugs/toxin_nitrite/&quot;},{&quot;label&quot;:&quot;Vega-Villa_2013 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nitrite_Feng2026_reference&quot;,&quot;label&quot;:&quot;Feng_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nitrite/Nitrite_Feng2026_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Evangelopoulos_2021_PEF&quot;,&quot;label&quot;:&quot;Evangelopoulos_2021 \u00b7 PEF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_nitrite/pd_Evangelopoulos_2021_PEF.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nitrite_Feng2026_reference&quot;,&quot;label&quot;:&quot;Feng_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nitrite/Nitrite_Feng2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Evangelopoulos_2021_PEF&quot;,&quot;label&quot;:&quot;Evangelopoulos_2021 \u00b7 PEF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_nitrite/pd_Evangelopoulos_2021_PEF.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The methemoglobin metabolite is orphaned and several rate constants for the nitrate-to-nitrite pathway are missing from the record.
 
 <div class="pk-model-meta" hidden drug="Nitrite" model-id="Nitrite_VegaVilla2013_reference" status="rejected" stale="false" population="Twelve healthy individuals" measured-compound="Nitrite" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -63,9 +63,13 @@ Vega-Villa K, Pluta R, Lonser R, Woo S. Quantitative Systems Pharmacology Model 
 
 ### Reviewer guidance
 
+**The methemoglobin metabolite is orphaned and several rate constants for the nitrate-to-nitrite pathway are missing from the record.**
+
+The model links indicate that methemoglobin is formed from nitrite but lacks a link back to the central compartment, rendering it an unreachable metabolite. Additionally, multiple rate constants, including the reverse conversion from nitrate to nitrite and specific elimination rates, are not recorded in the parameter list. A second reader identified specific missing values, such as a rate constant of 6.83E-05, which were not present in the original extraction. This combination of structural isolation and missing parameters invalidates the pharmacokinetic model. Extracted — nitrite: kel 0.108 min⁻¹, kel 0.00165 min⁻¹, CL 0.382 l/min, V1 12.4 l, V2 5.82 l; Nitrate: kel 0.16 min⁻¹, CL 0.00941 l/min, V1 12.4 l, V2 4.39 l; Methemoglobin: kel 0.016 min⁻¹, V2 3.28 l.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has nitrite → nitrate (metabolism); nitrite → methemoglobin (metabolism); nitrite → no (metabolism) …, the second reading sodium nitrite → nitrate (oxidation (via oxyhemoglobin)); sodium nitrite → methemoglobin (oxidation (via deoxyhemoglobin)); nitrate → sodium nitrite (entero-salivary reduction); it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

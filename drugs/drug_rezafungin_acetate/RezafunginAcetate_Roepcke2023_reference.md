@@ -6,9 +6,9 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The covariate scenarios were not simulated; model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp (+3 more).
+> The covariate scenarios were not simulated; model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp (+1 more).
 
-<div class="pk-model-meta" hidden drug="rezafungin acetate" model-id="RezafunginAcetate_Roepcke2023_reference" status="model_quarantined" stale="false" population="healthy volunteers and patients with candidemia/invasive candidiasis" measured-compound="rezafungin" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="rezafungin acetate" model-id="RezafunginAcetate_Roepcke2023_reference" status="model_quarantined" stale="false" population="healthy volunteers and patients with candidemia/invasive candidiasis" measured-compound="rezafungin" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Roepcke S, Passarell J, Walker H, Flanagan S. Population pharmacokinetic modeling and target attainment analyses of rezafungin for the treatment of candidemia and invasive candidiasis. Antimicrobial agents and chemotherapy 67(12):e0091623 (2023).
@@ -24,21 +24,22 @@ Roepcke S, Passarell J, Walker H, Flanagan S. Population pharmacokinetic modelin
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted, plus 6 covariate effects.  
+**Parameters:** 5 extracted, plus 6 covariate effects.  
 **Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_rezafungin theta_cl_category_rezafungin v_rezafungin q_rezafungin q3_rezafungin theta_q319_weight_power_rezafungin theta_q319_weight_power_rezafungin_2 theta_v1_category_rezafungin theta_q319_weight_power_rezafungin_3 theta_q319_weight_power_rezafungin_4"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_rezafungin v1_rezafungin q_rezafungin v_rezafungin q3_rezafungin theta_q32_category_rezafungin theta_q319_weight_power_rezafungin theta_q319_weight_power_rezafungin_2 theta_v1_category_rezafungin theta_q319_weight_power_rezafungin_3 theta_q319_weight_power_rezafungin_4"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
-| CL | CL | 2.77 | L/h | 13.7 |
-| theta_cl_category | theta_cl_category | 9.25 |  |  |
-| V1 | V | 3.96 | L | 14.7 |
-| Q2 | Q | 5.38 | L/h |  |
-| Q3 | Q3 | 4.37 | L/h |  |
+| CL | CL | 0.328 | L/h | 13.7 |
+| V1 | V1 | 17.7 | L | 14.7 |
+| Q2 | Q | 0.236 | L/h |  |
+| V23 | V | 19.1 | L | 18.9 |
+| Q3 | Q3 | 12.4 | L/h |  |
+| theta_q32_category | theta_q32_category | 9.25 |  |  |
 | theta_q319_weight_power | theta_q319_weight_power | 16.4 |  |  |
 | theta_q319_weight_power | theta_q319_weight_power | 9.47 |  |  |
 | theta_v1_category | theta_v1_category | 18.1 |  |  |
@@ -63,9 +64,9 @@ Roepcke S, Passarell J, Walker H, Flanagan S. Population pharmacokinetic modelin
 
 ### Reviewer guidance
 
-**The covariate scenarios were not simulated; model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp (+3 more).**
+**The covariate scenarios were not simulated; model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp (+1 more).**
 
-The base model was simulated, not the covariate effects the record defines. Extracted — rezafungin acetate: CL 2.77 L/h, V 3.96 L, Q 5.38 L/h, Q3 4.37 L/h.
+The base model was simulated, not the covariate effects the record defines. Extracted — rezafungin acetate: CL 0.328 L/h, V1 17.7 L, Q 0.236 L/h, V 19.1 L, Q3 12.4 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has rezafungin, the second reading rezafungin_acetate; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -75,11 +76,12 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source |
 |---|---|---|---|---|---|---|---|---|---|
-| CL | `Q22` · CL | 2.77 | L/h | 7.694e-07 | m3/s | L/h | 13.7 | exact (1) | T2:row2:col2, T2:row2:col3, T2:row2:col5 |
-| theta_cl_category | `Q900` · theta_cl_category | 9.25 |  |  |  |  |  |  | T2:row3:col1, T2:row3:col2 |
-| V1 | `Q61` · V | 3.96 | L | 0.00396 | m3 | L | 14.7 | exact (1) | T2:row5:col2, T2:row5:col3, T2:row5:col5 |
-| Q2 | `Q30` · Q | 5.38 | L/h | 1.494e-06 | m3/s | L/h |  | special_case (0.95) | T2:row8:col1, T2:row8:col2, T2:row8:col3 |
-| Q3 | `Q308` · Q3 | 4.37 | L/h | 1.214e-06 | m3/s | L/h |  | exact (1) | T2:row12:col1, T2:row12:col2, T2:row12:col3 |
+| CL | `Q22` · CL | 0.328 | L/h | 9.111e-08 | m3/s | L/h | 13.7 | exact (1) | T2:row2:col2, T2:row2:col3, T2:row2:col5 |
+| V1 | `Q63` · V1 | 17.7 | L | 0.0177 | m3 | L | 14.7 | exact (1) | T2:row5:col2, T2:row5:col3, T2:row5:col5 |
+| Q2 | `Q30` · Q | 0.236 | L/h | 6.556e-08 | m3/s | L/h |  | special_case (0.95) | T2:row8:col1, T2:row8:col2, T2:row8:col3 |
+| V23 | `Q61` · V | 19.1 | L | 0.0191 | m3 | L | 18.9 | llm (0.6) | T2:row9:col2, T2:row9:col3, T2:row9:col5 |
+| Q3 | `Q308` · Q3 | 12.4 | L/h | 3.444e-06 | m3/s | L/h |  | exact (1) | T2:row12:col1, T2:row12:col2, T2:row12:col3 |
+| theta_q32_category | `Q900` · theta_q32_category | 9.25 |  |  |  |  |  |  | T2:row3:col1, T2:row3:col2 |
 | theta_q319_weight_power | `Q900` · theta_q319_weight_power | 16.4 |  |  |  |  |  |  | T2:row4:col1, T2:row4:col2 |
 | theta_q319_weight_power | `Q900` · theta_q319_weight_power | 9.47 |  |  |  |  |  |  | T2:row6:col1, T2:row6:col2 |
 | theta_v1_category | `Q900` · theta_v1_category | 18.1 |  |  |  |  |  |  | T2:row7:col1, T2:row7:col2 |
@@ -94,17 +96,16 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 ## Departures & gaps
 
 **Interpretation flags:**
-- covariate level 'Proportional shift in CL for healthy' → Q900:theta_cl_category = 9.25 (additive_shift on Q22)
-- dropped unlinked row (NIL): 'V23' — extend the ontology if this is a real PK parameter (source ['T2:row9:col2', 'T2:row9:col3', 'T2:row9:col5'])
 - dropped unlinked row (NIL): 'Minimum value of the objective function = 2067.21' — extend the ontology if this is a real PK parameter (source ['T2:row17:col1', 'T2:row17:col2', 'T2:row17:col3', 'T2:row17:col4', 'T2:row17:col5'])
+- covariate effect for Q32 has no base parameter row (kept as unattached equation-variable)
 - covariate effect for Q319 has no base parameter row (kept as unattached equation-variable)
-- implicit units: 'CL' → L/h (from the paper text: 'The paper text states: "a doubling of BSA from 1.3 to 2.6 m2 corresponded to an increase in CL from 0.235 to 0.433 L/h, ')
-- implicit units: 'V1' → L (from the popPK convention: 'No explicit unit is stated for V1 in the text. Based on population PK conventions and the value magnitude (3.96), the un')
-- implicit units: 'Q2' → L/h (from the popPK convention: 'No explicit unit is stated for Q2. Intercompartmental clearance is conventionally expressed in volume per time (L/h) in ')
-- implicit units: 'Q3' → L/h (from the popPK convention: 'No explicit unit is stated for Q3. Intercompartmental clearance is conventionally expressed in volume per time (L/h) in ')
+- implicit units: 'CL' → L/h (from the popPK convention: "The paper text identifies the parameter as 'clearance (CL)' in a three-compartment model with body surface area (BSA) as")
+- implicit units: 'V1' → L (from the popPK convention: "The paper text identifies the parameter as 'central volume (V1)'. The paper does not explicitly state the unit in the pr")
+- implicit units: 'Q2' → L/h (from the popPK convention: "The paper text identifies the parameter as 'intercompartmental clearance 1' (Q2). The paper does not explicitly state th")
+- implicit units: 'V23' → L (from the popPK convention: "The paper text identifies the parameter as 'peripheral volume (V23)'. The paper does not explicitly state the unit in th")
+- implicit units: 'Q3' → L/h (from the popPK convention: "The paper text identifies the parameter as 'intercompartmental clearance 2' (Q3). The paper does not explicitly state th")
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=rezafungin
-- structure disagreement: deterministic 1C vs LLM 3C — review compartment count
-- 1C volume normalization: Q63→Q61 (single-compartment model has no central/peripheral split; 'V1' is the general volume)
+- structure disagreement: deterministic 2C vs LLM 3C — review compartment count
 - review gap-fill skipped: this record measures 'rezafungin', not rezafungin_acetate — the review values are the parent's
 
 **Extraction notes:**
@@ -159,30 +160,32 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 4 |  |
+| C0_has_structural_params | pass |  | 5 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C2_reference | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['T2:row2:col2', 'T2:row2:col3', 'T2:row2:col5'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['T2:row8:col1', 'T2:row8:col2', 'T2:row8:col3'] |
 | C5_dimension_Q308 | pass | [length] ** 3 / [time] |  | ['T2:row12:col1', 'T2:row12:col2', 'T2:row12:col3'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['T2:row5:col2', 'T2:row5:col3', 'T2:row5:col5'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 2.77 | ['T2:row2:col2', 'T2:row2:col3', 'T2:row2:col5'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['T2:row9:col2', 'T2:row9:col3', 'T2:row9:col5'] |
+| C5_dimension_Q63 | pass | [length] ** 3 |  | ['T2:row5:col2', 'T2:row5:col3', 'T2:row5:col5'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.328 | ['T2:row2:col2', 'T2:row2:col3', 'T2:row2:col5'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 2.77 L/h | ['T2:row2:col2', 'T2:row2:col3', 'T2:row2:col5'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 3.96 L | ['T2:row5:col2', 'T2:row5:col3', 'T2:row5:col5'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.328 L/h | ['T2:row2:col2', 'T2:row2:col3', 'T2:row2:col5'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 19.1 L | ['T2:row9:col2', 'T2:row9:col3', 'T2:row9:col5'] |
+| C9_phys_window_Q63 | pass | volume within physiological range | 17.7 L | ['T2:row5:col2', 'T2:row5:col3', 'T2:row5:col5'] |
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|---|
-| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_output_variable |  | pass | C_central (measured=rezafungin) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | fail | 1C → PK_1C* | PK_2C |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.368 (7 of 19 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.368 | cross-check contradicted by a second reader: verdict disputed; agreement 0.368 (7 of 19 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| check | scenario | status | expected | obtained | note |
+|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_output_variable |  | pass | C_central (measured=rezafungin) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered | all structural parameters accounted for |
+| T3_topology_template |  | pass | 2C → PK_2C* | PK_2C | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -204,6 +207,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

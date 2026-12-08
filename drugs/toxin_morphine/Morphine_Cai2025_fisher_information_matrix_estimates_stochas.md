@@ -33,6 +33,8 @@ Cai L, Zhai J, Ji B, Han F, Niu T, Wang L et al. Intranasal diamorphine populati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_morphine fab_morphine v1_morphine v3_morphine k12_morphine kcomp_morphine k31_morphine kp_morphine clnorm_morphine"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | K_a [h−1] per 70 kg] | kabs | 3.04 | h−1 | 12.9 |
@@ -44,6 +46,8 @@ Cai L, Zhai J, Ji B, Han F, Niu T, Wang L et al. Intranasal diamorphine populati
 | K_3p [h−1/per 70 kg] | k31 | 24.2 |  | 14.1 |
 | K_p3 [h−1/per 70 kg] | Kp | 2.69 |  | 14.3 |
 | CL [L/h/per 70 kg] | CLnorm | 132 |  | 19.0 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_morphine/Morphine_Cai2025_fisher_information_matrix_estimates_stochas/Morphine_Cai2025_fisher_information_matrix_estimates_stochas_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -195,6 +199,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -206,5 +211,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmorphine%5D%20Morphine_Cai2025_fisher_information_matrix_estimates_stochas&body=Drug%3A%20morphine%0ARecord%3A%20Morphine_Cai2025_fisher_information_matrix_estimates_stochas%0APaper%3A%20Cai_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_morphine/Morphine_Cai2025_fisher_information_matrix_estimates_stochas%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmorphine%5D%20Morphine_Cai2025_fisher_information_matrix_estimates_stochas&amp;body=Drug%3A%20morphine%0ARecord%3A%20Morphine_Cai2025_fisher_information_matrix_estimates_stochas%0APaper%3A%20Cai_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_morphine%2FMorphine_Cai2025_fisher_information_matrix_estimates_stochas%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 17:59 UTC</sub>

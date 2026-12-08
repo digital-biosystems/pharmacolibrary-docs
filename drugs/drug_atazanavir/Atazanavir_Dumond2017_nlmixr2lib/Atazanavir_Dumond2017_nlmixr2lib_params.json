@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 300 mg oral (J05AE08)",
+ "model_id": "Atazanavir_Dumond2017_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.7048555
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.5907500000000002e-06,
+  "F": 1.0,
+  "MM": 0.7048555,
+  "Tlag": 1904.4,
+  "VdPerKg": 0.0008990999999999999,
+  "VdpPerKg": 0.0018468,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0003,
+  "k12": 2.1105000000000004e-06,
+  "k21": 2.1105000000000004e-06,
+  "ka": 0.00019583333333333331,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 11302.40147808965
+ },
+ "reference_peaks": {
+  "C_central": 0.002873867544982956
+ },
+ "stop_time": 154800.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

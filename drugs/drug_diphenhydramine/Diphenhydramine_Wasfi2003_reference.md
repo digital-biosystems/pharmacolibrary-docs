@@ -46,7 +46,7 @@ Wasfi IA, Abdel Hadi AA, Elghazali M, Alkateeri NA, Hussain MM, Hamid AM. Compar
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.8). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by kimi-k3.1-pro (partly confirmed, agreement 0.333), gpt-oss-120b (not confirmed, agreement 0.8). Primary extraction retained.">cross-check: disputed 0/2</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -93,19 +93,28 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  ·  0 of 2 readers agree  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
+| `kimi-k3.1-pro` | partly confirmed | 0.333 (4/12 fields) | 8 |
 | `gpt-oss-120b` | not confirmed | 0.8 (8/10 fields) | 2 |
 
-<details><summary>2 field discrepancies</summary>
+<details><summary>10 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[n]` |  | 8 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[total body clearances].parameter_id` | Q23 | Q22 | mismatch |
+| `kimi-k3.1-pro` | `parameters[terminal elimination half lives (h) were]` |  | 1.58 | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[terminal elimination half lives]` | 1.58 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[total body clearances (l/h per kg) were]` |  | 1.42 | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[total body clearances]` | 1.42 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[volumes of distribution at steady state (l/kg) were]` |  | 2.38 | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[volumes of distribution at steady state]` | 2.38 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[volumes of the central compartment of the two compartment pharmacokinetic model were]` |  | 1.58 | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[volumes of the central compartment of the two compartment pharmacokinetic model]` | 1.58 |  | only_one_extracted |
 
 </details>
 
@@ -143,7 +152,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.8 (8 of 10 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.8 | cross-check contradicted by a second reader: verdict disputed; agreement 0.8 (8 of 10 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.333 (12 of 22 compared fields agree, 9 extracted by one reader only); 1 of 2 reader(s) without a contradiction (gpt-oss-120b, kimi-k3.1-pro) | 0.333 | cross-check contradicted by a second reader: verdict disputed; agreement 0.333 (12 of 22 compared fields agree, 9 extracted by one reader only); 1 of 2 reader(s) without a contradiction (gpt-oss-120b, kimi-k3.1-pro) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

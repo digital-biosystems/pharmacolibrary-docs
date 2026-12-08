@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The elimination half-life of cyclohexanol is recorded as 16 h, which is a midpoint of a printed range.
 
 <div class="pk-model-meta" hidden drug="Cyclohexanol" model-id="Cyclohexanol_Mrz1998_reference" status="needs_review" stale="false" population="volunteers" measured-compound="cyclohexanol" parameterization="mechanistic" topology="retention"></div>
 
@@ -49,9 +49,13 @@ Mráz J, Gálová E, Nohová H, Vitková D. 1,2- and 1,4-Cyclohexanediol: major 
 
 ### Reviewer guidance
 
+**The elimination half-life of cyclohexanol is recorded as 16 h, which is a midpoint of a printed range.**
+
+The source text is abstract-only, so the recorded half-life is a summary statistic rather than a fitted model parameter. The specific value of 16 h represents the midpoint of a range, which is an imprecise substitution for the actual data. Additionally, the record lacks a fitted value for the elimination rate constant, which the second reader identified as 1010. Extracted — cyclohexanol: t1/2z 16 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of ch: this record has none, the second reading 1010; it also differs on 4 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 
@@ -147,6 +151,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_cyclohexanol/Cyclohexanol_Mrz1998_reference/Cyclohexanol_Mrz1998_reference_sbml.zip" download>Cyclohexanol_Mrz1998_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_cyclohexanol/Cyclohexanol_Mrz1998_reference/Cyclohexanol_Mrz1998_reference_cellml.zip" download>Cyclohexanol_Mrz1998_reference_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

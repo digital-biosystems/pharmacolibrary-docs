@@ -8,6 +8,42 @@
  "observables": [
   "retainedFraction"
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Lyu_2016:other_prose",
+    "value_si": 5.11e-05
+   },
+   {
+    "source": "Lyu_2016:other_prose",
+    "value_si": 4.33e-06
+   },
+   {
+    "source": "Lyu_2016:other_prose",
+    "value_si": 8.81e-06
+   },
+   {
+    "source": "Lyu_2016:other_prose",
+    "value_si": 1.37e-05
+   },
+   {
+    "source": "Lyu_2016:discussion_prose",
+    "value_si": 3.8799999999999994e-05
+   },
+   {
+    "source": "Lyu_2016:discussion_prose",
+    "value_si": 4.2099999999999995e-06
+   },
+   {
+    "source": "Lyu_2016:discussion_prose",
+    "value_si": 9.879999999999999e-05
+   },
+   {
+    "source": "Lyu_2016:discussion_prose",
+    "value_si": 0.000148
+   }
+  ]
+ },
  "parameters": {
   "A[1]": 1.0,
   "MM": 0.409614,

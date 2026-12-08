@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Amygdalin&quot;,&quot;href&quot;:&quot;drugs/toxin_amygdalin/&quot;},{&quot;label&quot;:&quot;Wen_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Amygdalin_Qin2021_reference&quot;,&quot;label&quot;:&quot;Qin_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_amygdalin/Amygdalin_Qin2021_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Amygdalin_Ames1981_reference&quot;,&quot;label&quot;:&quot;Ames_1981_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_amygdalin/Amygdalin_Ames1981_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Amygdalin_Liu2026_reference&quot;,&quot;label&quot;:&quot;Liu_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_amygdalin/Amygdalin_Liu2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Amygdalin_Zhang2022_reference&quot;,&quot;label&quot;:&quot;Zhang_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_amygdalin/Amygdalin_Zhang2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Amygdalin_Ames1981_reference&quot;,&quot;label&quot;:&quot;Ames_1981_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_amygdalin/Amygdalin_Ames1981_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Amygdalin_Liu2026_reference&quot;,&quot;label&quot;:&quot;Liu_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_amygdalin/Amygdalin_Liu2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Amygdalin_Qin2021_reference&quot;,&quot;label&quot;:&quot;Qin_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_amygdalin/Amygdalin_Qin2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Amygdalin_Zhang2022_reference&quot;,&quot;label&quot;:&quot;Zhang_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_amygdalin/Amygdalin_Zhang2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record was rejected because thiocyanate’s reported volume of distribution, 2192307.7 mL/kg, and clearance, 20076.9 mL/h/kg, were judged physiologically implausible.
 
 <div class="pk-model-meta" hidden drug="Amygdalin" model-id="Amygdalin_Wen2022_reference" status="rejected" stale="false" population="normal and pseudo germ-free rats; Table 3 reports the pseudo germ-free group" measured-compound="cyanide (CN)" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -58,7 +58,13 @@ Wen Q, Yu S, Wang S, Qin Y, Xia Q, Wang S et al. Impact of intestinal microbiota
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**The record was rejected because thiocyanate’s reported volume of distribution, 2192307.7 mL/kg, and clearance, 20076.9 mL/h/kg, were judged physiologically implausible.**
+
+A separate structural parameter was flagged because its μM unit denotes substance concentration, whereas mass per volume was expected; its name and value are not identified in the record. The model structure could not be represented within the available structures. Extracted — thiocyanate (SCN): Cmax 10.1 μM, tmax 13.7 h, AUC 396 0-t, t1/2z 82.3 h, V 2.19e+06 mL•kg−1, CL 2.01e+04 mL•h−1 •kg−1.
+
+<sub>reviewed by gpt-6-luna</sub>
 
 ### All parameter columns
 

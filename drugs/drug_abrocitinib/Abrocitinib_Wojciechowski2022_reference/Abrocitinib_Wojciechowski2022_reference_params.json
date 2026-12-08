@@ -36,12 +36,12 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 3003.580911599935
+  "central.C": 3003.57724443179
  },
  "reference_peaks": {
-  "central.C": 0.001718597628191498
+  "central.C": 0.001718597675655939
  },
- "stop_time": 86400.0,
+ "stop_time": 432000.0,
  "template": "PK_2C_enteral",
  "template_fmu": "PK_2C_enteral.fmu"
 }

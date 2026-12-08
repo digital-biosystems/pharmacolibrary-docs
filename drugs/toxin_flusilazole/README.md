@@ -30,7 +30,7 @@ _not available_
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM popPK screen).">fish</span> | [Staal_2018_M_PQ](drugs/toxin_flusilazole/pd_Staal_2018_M_PQ.md) | M–PQ angle ← Flusilazole · stimulation effect | — | Staal YCM et al., Head skeleton malformations in zebrafis…, Archives of toxicology (2018) | [10.1007/s00204-018-2320-y](https://doi.org/10.1007/s00204-018-2320-y) |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Chan-Cheng_2020_laccase_enzymatic_activity](drugs/toxin_flusilazole/pd_Chan_Cheng_2020_laccase_enzymatic_activity.md) | laccase enzymatic activity ← flusilazole · direct Emax (saturable) effect | — | Chan-Cheng M et al., Ecotoxicological test based on inhibiti…, Ecotoxicology and environme… (2020) | [10.1016/j.ecoenv.2020.110419](https://doi.org/10.1016/j.ecoenv.2020.110419) |
+| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Data from bacteria, fungi or plants, not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">other organism</span> | [Chan-Cheng_2020_laccase_enzymatic_activity](drugs/toxin_flusilazole/pd_Chan_Cheng_2020_laccase_enzymatic_activity.md) | laccase enzymatic activity ← flusilazole · direct Emax (saturable) effect | — | Chan-Cheng M et al., Ecotoxicological test based on inhibiti…, Ecotoxicology and environme… (2020) | [10.1016/j.ecoenv.2020.110419](https://doi.org/10.1016/j.ecoenv.2020.110419) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

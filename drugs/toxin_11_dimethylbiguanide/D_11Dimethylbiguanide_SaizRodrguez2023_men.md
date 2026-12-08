@@ -31,6 +31,8 @@ Saiz-Rodríguez M, Ochoa D, Zubiaur P, Navares-Gómez M, Román M, Camargo-Maman
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_metformin auc_dose_metformin cmax_metformin cmax_dose_metformin tmax_metformin t1_2z_metformin v_f_metformin cl_f_metformin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC (ng·h/mL) | AUC | 12945.7 | ng·h/mL |
@@ -41,6 +43,8 @@ Saiz-Rodríguez M, Ochoa D, Zubiaur P, Navares-Gómez M, Román M, Camargo-Maman
 | T1/2 (h) | t1/2z | 4.0 | h |
 | Vd/F (mL/kg) | V/F | 5236.0 | mL/kg |
 | Cl/F (mL/h·kg) | CL/F | 886.8 | mL/h·kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_SaizRodrguez2023_men/D_11Dimethylbiguanide_SaizRodrguez2023_men_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -139,5 +143,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5B11_dimethylbiguanide%5D%20D_11Dimethylbiguanide_SaizRodrguez2023_men&body=Drug%3A%2011_dimethylbiguanide%0ARecord%3A%20D_11Dimethylbiguanide_SaizRodrguez2023_men%0APaper%3A%20Saiz-Rodr%C3%ADguez_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_11_dimethylbiguanide/D_11Dimethylbiguanide_SaizRodrguez2023_men%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5B11_dimethylbiguanide%5D%20D_11Dimethylbiguanide_SaizRodrguez2023_men&amp;body=Drug%3A%2011_dimethylbiguanide%0ARecord%3A%20D_11Dimethylbiguanide_SaizRodrguez2023_men%0APaper%3A%20Saiz-Rodr%C3%ADguez_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_11_dimethylbiguanide%2FD_11Dimethylbiguanide_SaizRodrguez2023_men%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 14:10 UTC</sub>

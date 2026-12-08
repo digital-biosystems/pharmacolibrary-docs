@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The covariate scenarios were not simulated; model_quarantined: core parameter(s) left to base-class default: Cl, Vd (+3 more).
+> The covariate scenarios were not simulated; model_quarantined: core parameter(s) left to base-class default: Cl, Vd; peripheral parameter(s) of a multi-compartment model left to base-class default: k12, k21 (+2 more).
 
 <div class="pk-model-meta" hidden drug="belantamab mafodotin" model-id="BelantamabMafodotin_Papathanasiou2025_final" status="model_quarantined" stale="false" population="patients with relapsed/refractory multiple myeloma" measured-compound="belantamab_mafodotin ADC and cys-mcMMAF" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -19,7 +19,7 @@ Papathanasiou T, Kaullen J, Polireddy K, Chen X, Ho YL, Taylor A et al. Populati
 
 **Population:** patients with relapsed/refractory multiple myeloma · condition relapsed/refractory multiple myeloma · age group adult · n = 977.
 
-**Dosing:** 175 mg, iv, multiple, every 504 h.
+**Dosing:** 175 mg, iv, multiple, every 168 h.
 
 **Dosed compound ≠ measured compound:** dosed belantamab_mafodotin, measured belantamab_mafodotin ADC and cys-mcMMAF.
 
@@ -27,29 +27,23 @@ Papathanasiou T, Kaullen J, Polireddy K, Chen X, Ho YL, Taylor A et al. Populati
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted, plus 7 covariate effects.  
+**Parameters:** 3 extracted, plus 2 covariate effects.  
 **Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v1_belantamab_mafodotin_adc q_belantamab_mafodotin_adc v2_belantamab_mafodotin_adc t1_2z_belantamab_mafodotin_adc equation_variable_belantamab_mafodotin_adc theta_q319_weight_belantamab_mafodotin_adc theta_q319_weight_belantamab_mafodotin_adc_2 theta_equation_variable_albumin_belantamab_mafodotin_adc theta_v1_albumin_belantamab_mafodotin_adc theta_v1_bmi_belantamab_mafodotin_adc theta_cl_race_belantamab_mafodotin_adc theta_v2_albumin_belantamab_mafodotin_adc cl_belantamab_mafodotin_adc"></div>
+<div class="pk-prov-rows" hidden data-keys="v1_belantamab_mafodotin_adc v2_belantamab_mafodotin_adc v_belantamab_mafodotin_adc theta_q319_weight_belantamab_mafodotin_adc theta_q319_weight_belantamab_mafodotin_adc_2 cl_belantamab_mafodotin_adc q_belantamab_mafodotin_adc"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | ADC Vc (L) | V1 | 4.21 | L |
-| Q (L/day) | Q | 0.711 | L/day |
 | ADC Vp (L) | V2 | 6.63 | L |
-| TI50 (days) | t1/2z | 66.4 | days |
-| IgG on CL (θCL_IGGBL) | equation variable | 0.170 | θCL_IGGBL |
+| On ADC Vc | V | 20.0 | L |
 | theta_q319_weight | theta_q319_weight | 0.929 |  |
 | theta_q319_weight | theta_q319_weight | 0.542 |  |
-| theta_equation_variable_albumin | theta_equation_variable_albumin | 10.3 |  |
-| theta_v1_albumin | theta_v1_albumin | 17.9 |  |
-| theta_v1_bmi | theta_v1_bmi | 12.4 |  |
-| theta_cl_race | theta_cl_race | 0.861 |  |
-| theta_v2_albumin | theta_v2_albumin | 0.567 |  |
 | CL | CL | 0.926 | L/day |
+| Q | Q | 0.711 | L/day |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Papathanasiou2025_final/BelantamabMafodotin_Papathanasiou2025_final_provenance.json" list="off"></dbs-provenance></details>
 
@@ -69,9 +63,9 @@ Papathanasiou T, Kaullen J, Polireddy K, Chen X, Ho YL, Taylor A et al. Populati
 
 ### Reviewer guidance
 
-**The covariate scenarios were not simulated; model_quarantined: core parameter(s) left to base-class default: Cl, Vd (+3 more).**
+**The covariate scenarios were not simulated; model_quarantined: core parameter(s) left to base-class default: Cl, Vd; peripheral parameter(s) of a multi-compartment model left to base-class default: k12, k21 (+2 more).**
 
-The base model was simulated, not the covariate effects the record defines. A reported unit could not be converted (equation variable), so that value has no SI equivalent. None of the extracted parameters is belantamab mafodotin's own; they describe belantamab_mafodotin ADC. Extracted — belantamab_mafodotin ADC: V1 4.21 L, Q 0.711 L/day, V2 6.63 L, t1/2z 66.4 days.
+The base model was simulated, not the covariate effects the record defines. None of the extracted parameters is belantamab mafodotin's own; they describe belantamab_mafodotin ADC. Extracted — belantamab_mafodotin ADC: V1 4.21 L, V2 6.63 L, V 20 L.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which molecule was measured: this record has belantamab_mafodotin ADC and cys-mcMMAF, the second reading belantamab_mafodotin; it also differs on 27 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -82,18 +76,12 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which mo
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | ADC Vc (L) | `Q63` · V1 | 4.21 | L | 0.00421 | m3 | l | llm_confirmed (0.6) | Tab2:row4:col1, Tab2:row4:col2 |
-| Q (L/day) | `Q30` · Q | 0.711 | L/day | 8.229e-09 | m3/s | l/d | exact (1) | Tab2:row5:col1, Tab2:row5:col2 |
 | ADC Vp (L) | `Q64` · V2 | 6.63 | L | 0.00663 | m3 | l | llm_confirmed (0.6) | Tab2:row6:col1, Tab2:row6:col2 |
-| TI50 (days) | `Q57` · t1/2z | 66.4 | days | 5.737e+06 | s | d | llm (0.6) | Tab2:row8:col1, Tab2:row8:col2 |
-| IgG on CL (θCL_IGGBL) | `Q900` · equation variable | 0.170 | θCL_IGGBL |  |  | iggbl·θcl_ | llm_corrected (0.6) | Tab2:row16:col1, Tab2:row16:col2 |
+| On ADC Vc | `Q61` · V | 20.0 | L | 0.02 | m3 | L | llm_corrected (0.6) | Tab2:row29:col1, Tab2:row29:col2 |
 | theta_q319_weight | `Q900` · theta_q319_weight | 0.929 |  |  |  |  |  | Tab2:row11:col1, Tab2:row11:col2 |
 | theta_q319_weight | `Q900` · theta_q319_weight | 0.542 |  |  |  |  |  | Tab2:row12:col1, Tab2:row12:col2 |
-| theta_equation_variable_albumin | `Q900` · theta_equation_variable_albumin | 10.3 |  |  |  |  |  | Tab2:row13:col2 |
-| theta_v1_albumin | `Q900` · theta_v1_albumin | 17.9 |  |  |  |  |  | Tab2:row14:col2 |
-| theta_v1_bmi | `Q900` · theta_v1_bmi | 12.4 |  |  |  |  |  | Tab2:row17:col2 |
-| theta_cl_race | `Q900` · theta_cl_race | 0.861 |  |  |  |  |  | Tab2:row21:col1, Tab2:row21:col2 |
-| theta_v2_albumin | `Q900` · theta_v2_albumin | 0.567 |  |  |  |  |  | Tab2:row25:col1, Tab2:row25:col2 |
 | CL | `Q900` · CL | 0.926 | L/day | 1.072e-08 | m3/s |  |  | Tab2:row3:col1, Tab2:row3:col2 |
+| Q | `Q900` · Q | 0.711 | L/day | 8.229e-09 | m3/s |  |  | Tab2:row5:col1, Tab2:row5:col2 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -105,59 +93,66 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which mo
 | label (paper) | Q-code | link |
 |---|---|---|
 | CL (L/day) | Q22 | exact |
-| IMAXi | Q323 | boundary |
+| Q (L/day) | Q30 | exact |
+| (WTBL/75)θCL_WTBL· (θCL_RACEA) [if Asian] · (θCL_RACEB) [if AA] · exp(ηCL) | Q900 | llm |
+| IMAXi | Q323 | theta_prefix |
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - table section residual_error: 'Additive error variance on log scale ((log(ng/mL))2)' routed out of structural estimates ('Residual error')
 - dropped PD-category row 'Imax' → Q323 (Imax, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Tab2:row7:col2'])
+- dropped unlinked row (NIL): 'TI50 (days)' — extend the ontology if this is a real PK parameter (source ['Tab2:row8:col1', 'Tab2:row8:col2'])
 - dropped PD-category row 'Gamma' → Q325 (Hill, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Tab2:row9:col1', 'Tab2:row9:col2'])
-- unit_dimension_unknown: 'θCL_SBCMABL' (CL)
-- dropped duplicate Q22 ('sBCMA on CL (θCL_SBCMABL)', value '0.113') — already have one for this compound
-- unit_dimension_unknown: 'θCL_IGGBL' (equation variable)
+- dropped unlinked row (NIL): 'Albumin on CL (θCL_ALBBL)' — extend the ontology if this is a real PK parameter (source ['Tab2:row13:col2'])
+- dropped unlinked row (NIL): 'Albumin on ADC Vc (θADC Vc_ALBBL)' — extend the ontology if this is a real PK parameter (source ['Tab2:row14:col2'])
+- dropped unlinked row (NIL): 'sBCMA on CL (θCL_SBCMABL)' — extend the ontology if this is a real PK parameter (source ['Tab2:row15:col1', 'Tab2:row15:col2'])
+- dropped unlinked row (NIL): 'IgG on CL (θCL_IGGBL)' — extend the ontology if this is a real PK parameter (source ['Tab2:row16:col1', 'Tab2:row16:col2'])
+- dropped unlinked row (NIL): 'BMI on ADC Vc (θADC Vc_IBMIBL)' — extend the ontology if this is a real PK parameter (source ['Tab2:row17:col2'])
 - unit_dimension_unknown: 'θADC Vc_SBCMABL' (V1)
 - dropped duplicate Q63 ('sBCMA on ADC Vc (θADC Vc_SBCMABL)', value '0.0401') — already have one for this compound
 - dropped unlinked row (NIL): 'Asian race on CL (θCL_RACEA)' — extend the ontology if this is a real PK parameter (source ['Tab2:row20:col1', 'Tab2:row20:col2'])
+- dropped unlinked row (NIL): 'Black/African American race on CL (θCL_RACEB)' — extend the ontology if this is a real PK parameter (source ['Tab2:row21:col1', 'Tab2:row21:col2'])
 - dropped PD-category row 'Combination therapy on Imax (θIMAX_COMBO)' → Q323 (Imax, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Tab2:row22:col1', 'Tab2:row22:col2'])
 - dropped PD-category row 'IgG on Imax (θIMAX_IGGBL)' → Q323 (Imax, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Tab2:row23:col1', 'Tab2:row23:col2'])
 - dropped PD-category row 'sBCMA on Imax (θIMAX_SBCMABL)' → Q323 (Imax, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Tab2:row24:col1', 'Tab2:row24:col2'])
+- dropped unlinked row (NIL): 'Albumin on ADC Vp (θADC Vp_ALBBL)' — extend the ontology if this is a real PK parameter (source ['Tab2:row25:col1', 'Tab2:row25:col2'])
 - dropped duplicate Q22 ('On CL', value '26.1') — already have one for this compound
-- dropped duplicate Q63 ('On ADC Vc', value '20.0') — already have one for this compound
 - dropped duplicate Q30 ('On Q', value '19.0') — already have one for this compound
-- dropped duplicate Q64 ('On ADC Vp', value '30.6') — already have one for this compound
+- dropped duplicate Q63 ('On ADC Vp', value '30.6') — already have one for this compound
 - dropped PD-category row 'On Imax' → Q323 (Imax, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Tab2:row32:col1', 'Tab2:row32:col2'])
-- dropped unlinked row (NIL): 'On TI50' — extend the ontology if this is a real PK parameter (source ['Tab2:row33:col1', 'Tab2:row33:col2'])
+- dropped PD-category row 'On TI50' → Q321 (EC50, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Tab2:row33:col1', 'Tab2:row33:col2'])
 - dropped duplicate Q22 ('CLi = θCL·exp(CL,Time)·(ALBBL/40)θCL_ALBBL · (SBCMABL/50)θCL_SBCMABL · (IGGBL/15)θCL_IGGBL', value None) — already have one for this compound
-- unit_dimension_unknown: 'ηCL' (CL)
-- dropped duplicate Q22 ('(WTBL/75)θCL_WTBL· (θCL_RACEA) [if Asian] · (θCL_RACEB) [if AA] · exp(ηCL)', value None) — already have one for this compound
-- unit_dimension_unknown: 'ηADC Vc' (V1)
-- dropped duplicate Q63 ('ADC Vci = θADC Vc · (WTBL/75)θV_WTBL · (ALBBL/40)θADC Vc_ALBBL · (IBMIBL/27)θADC Vc_IBMIBL · (SBCMABL/50)θADC Vc_SBCMABL · exp(ηADC Vc)', value None) — already have one for this compound
-- unit_dimension_unknown: 'ηQ' (Q)
-- dropped duplicate Q30 ('Qi = θQ · (WTBL/75)θCL_WTBL · exp(ηQ)', value None) — already have one for this compound
-- unit_dimension_unknown: 'ηADC Vp' (V2)
-- dropped duplicate Q64 ('ADC Vpi = θADC Vp·(WTBL/75)θV_WTBL·(ALBBL/40)θADC Vp_ALBBL ·exp(ηADC Vp)', value None) — already have one for this compound
+- unit_dimension_unknown: 'ηCL' (equation variable)
+- unit_dimension_unknown: 'ηADC Vc' (equation variable)
+- dropped duplicate Q900 ('ADC Vci = θADC Vc · (WTBL/75)θV_WTBL · (ALBBL/40)θADC Vc_ALBBL · (IBMIBL/27)θADC Vc_IBMIBL · (SBCMABL/50)θADC Vc_SBCMABL · exp(ηADC Vc)', value None) — already have one for this compound
+- routed 'Qi = θQ · (WTBL/75)θCL_WTBL · exp(ηQ)' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
+- unit_dimension_unknown: 'ηADC Vp' (equation variable)
+- dropped duplicate Q900 ('ADC Vpi = θADC Vp·(WTBL/75)θV_WTBL·(ALBBL/40)θADC Vp_ALBBL ·exp(ηADC Vp)', value None) — already have one for this compound
 - dropped PD-category row 'IMAXi = θIMAX · (θIMAX_COMBO) [if not monotherapy] · (IGGBL/15)θIMAX_IGGBL · (SBCMABL/50)θIMAX_SBCMABL + (ηIMAX)' → Q323 (Imax, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Tab2:row42:col1', 'Tab2:row42:col2', 'Tab2:row42:col3', 'Tab2:row42:col4'])
-- unit_dimension_unknown: 'ηTI50' (equation variable)
-- dropped duplicate Q900 ('TI50i = θTI50 · (IGGBL/15)θΤΙ50_IGGBL · exp(ηTI50)', value None) — already have one for this compound
+- routed 'TI50i = θTI50 · (IGGBL/15)θΤΙ50_IGGBL · exp(ηTI50)' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
 - dropped duplicate Q22 ('CL,Time = [(IMAXi·Time^Gamma)/(TI50i^Gamma+Time^Gamma)]', value None) — already have one for this compound
 - routed 'Log-normal distribution CV% = SQRT(exp(Ω) − 1) · 100 and normal distribution CV% = (SQRT(Ω)/θ) ·100' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
 - covariate effect for Q319 has no base parameter row (kept as unattached equation-variable)
+- implicit units: 'On ADC Vc' → L (from the paper text: "The paper states in the Results section: 'The ADC typical parameter estimates for the final model (CL 0.926 L/day, ADC V")
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=belantamab_mafodotin ADC and cys-mcMMAF
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - topology: transfer parameter unlinked (Q100) — add Kfm/formation-rate/rate-constant to the ontology; routing to review
 - template fit: PK_3M_9C — formed from central; parent 2, metabolites [0]
 - bound model equation to Q22 (CL): CLi = θCL*exp(CL,Time)*(ALBBL/40)^θCL_ALBBL * (SBCMABL/50)^θCL_SBCMABL * (IGGBL/15)^θCL_IGGBL
-- model equation 'Qi = θQ * (WTBL/75)^θCL_WTBL * exp(ηQ)' not bound — neither LHS nor base term 'θQ' linked to an ontology parameter
+- bound model equation to Q30 (Q): Qi = θQ * (WTBL/75)^θCL_WTBL * exp(ηQ)
 - bound model equation to Q323 (Imax): IMAXi = θIMAX * (θIMAX_COMBO) [if not monotherapy] * (IGGBL/15)^θIMAX_IGGBL * (SBCMABL/50)^θIMAX_SBCMABL + (ηIMAX)
 - model equation 'TI50i = θTI50 * (IGGBL/15)^θΤΙ50_IGGBL * exp(ηTI50)' not bound — neither LHS nor base term 'θTI50' linked to an ontology parameter
 - Q22 (CL) is equation-defined: value moved to equation-variable 'CL (L/day)'; equation kept verbatim
+- Q30 (Q) is equation-defined: value moved to equation-variable 'Q (L/day)'; equation kept verbatim
 - Q323 (Imax) is equation-defined: value moved to equation-variable 'IMAXi'; equation kept verbatim
 - status held at "Needs review" — not promoted
-- model-stage split: 'adc final model' is the final model of Papathanasiou_2025 (paper reports 5 stages: adc final model, adc, % changeb, covariate valuesa, cys-mcmmaf final model, cys-mcmmaf, % changeb); same population, different model-building step
-- row roles (LLM): model_class=compartmental; 75/75 row label(s) assigned, 54 linked by role; re-tagged belantamab_mafodotin ADC→cys-mcMMAF ×63
+- model-stage split: 'adc final model' is the final model of Papathanasiou_2025 (paper reports 2 stages: adc final model, cys-mcmmaf final model); same population, different model-building step
+- row roles: 3 per-group rows of belantamab_mafodotin ADC covariate_effect but 0 reference group(s) — kept as printed
+- row roles: 2 per-group rows of cys-mcMMAF covariate_effect but 0 reference group(s) — kept as printed
+- row roles (LLM): model_class=compartmental; 75/75 row label(s) assigned, 18 linked by role; re-tagged belantamab_mafodotin ADC→cys-mcMMAF ×63
 - molar mass: no plausible PubChem entry for 'belantamab_mafodotin ADC' ('belantamab mafodotin') — left in mass units
-- molar mass: no plausible PubChem entry for 'belantamab_mafodotin ADC and cys-mcMMAF' ('belantamab mafodotin and cysteine maleimidocaproyl monomethyl auristatin F') — left in mass units
+- molar mass: no plausible PubChem entry for 'belantamab_mafodotin ADC and cys-mcMMAF' ('belantamab mafodotin') — left in mass units
 - molar mass: none found for 'belantamab_mafodotin ADC' — its concentrations stay mass-only
 - molar mass: none found for 'belantamab_mafodotin ADC and cys-mcMMAF' — its concentrations stay mass-only
 
@@ -318,35 +313,35 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 6 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C2_reference | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Tab2:row3:col1', 'Tab2:row3:col2'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Tab2:row5:col1', 'Tab2:row5:col2'] |
-| C5_dimension_Q57 | pass | [time] |  | ['Tab2:row8:col1', 'Tab2:row8:col2'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Tab2:row29:col1', 'Tab2:row29:col2'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Tab2:row4:col1', 'Tab2:row4:col2'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Tab2:row6:col1', 'Tab2:row6:col2'] |
 | C8_topology | pass |  |  |  |
+| C9_phys_window_Q61 | pass | volume within physiological range | 20 L | ['Tab2:row29:col1', 'Tab2:row29:col2'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 4.21 L | ['Tab2:row4:col1', 'Tab2:row4:col2'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 6.63 L | ['Tab2:row6:col1', 'Tab2:row6:col2'] |
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|---|
-| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | fail | parent_metabolite → PK_3M_9C* | PK_2C |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.067 (2 of 30 compared fields agree, 26 extracted by one reader only); 0 of 1 reader(s) without a contradiction (qwen3.8-27b) | 0.067 | cross-check contradicted by a second reader: verdict disputed; agreement 0.067 (2 of 30 compared fields agree, 26 extracted by one reader only); 0 of 1 reader(s) without a contradiction (qwen3.8-27b) |
-| T1_cmax | reference | skipped | 43.7 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_cmax | reference | skipped | 0.498 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_cmax | reference | skipped | 0.976 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_cmax | reference | skipped | 22.9 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_beta | reference | skipped | 13 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_beta | reference | skipped | 16.8 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_beta | reference | skipped | 19.1 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_beta | reference | skipped | 13.2 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_beta | reference | skipped | 17 |  |  | no simulated metric for this quantity (single reference sim) |
+| check | scenario | status | expected | obtained | note |
+|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
+| T3_topology_template |  | fail | parent_metabolite → PK_3M_9C* | PK_2C | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
+| T1_cmax | reference | skipped | 43.7 |  | no simulated metric for this quantity (single reference sim) |
+| T1_cmax | reference | skipped | 0.498 |  | no simulated metric for this quantity (single reference sim) |
+| T1_cmax | reference | skipped | 0.976 |  | no simulated metric for this quantity (single reference sim) |
+| T1_cmax | reference | skipped | 22.9 |  | no simulated metric for this quantity (single reference sim) |
+| T1_t_half_beta | reference | skipped | 13 |  | no simulated metric for this quantity (single reference sim) |
+| T1_t_half_beta | reference | skipped | 16.8 |  | no simulated metric for this quantity (single reference sim) |
+| T1_t_half_beta | reference | skipped | 19.1 |  | no simulated metric for this quantity (single reference sim) |
+| T1_t_half_beta | reference | skipped | 13.2 |  | no simulated metric for this quantity (single reference sim) |
+| T1_t_half_beta | reference | skipped | 17 |  | no simulated metric for this quantity (single reference sim) |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -368,6 +363,7 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

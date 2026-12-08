@@ -43,7 +43,7 @@ Breithaupt H, Dammann A, Aigner K. Pharmacokinetics of dacarbazine (DTIC) and it
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.20).">human + animal</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.4). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.20).">human + animal</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,7 +57,7 @@ Breithaupt H, Dammann A, Aigner K. Pharmacokinetics of dacarbazine (DTIC) and it
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Malik_2016) cannot stand in for this paper's evidence. Extracted — dacarbazine: CL 18.4 ml/min, V 16.8 L/Kg.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has dacarbazine, the second reading unknown; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 4: this record has none, the second reading 5.2; it also differs on 5 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -115,21 +115,23 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.333 (2/6 fields) | 4 |
+| `gpt-oss-120b` | partly confirmed | 0.4 (4/10 fields) | 6 |
 
-<details><summary>4 field discrepancies</summary>
+<details><summary>6 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[4]` |  | 5.2 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[7]` |  | 6.41 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[8]` |  | 11 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[bleomycin vd]` | 16.77 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[clearance of dtic]` |  | 18.4 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[the clearance of dtic was]` | 18.4 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | dacarbazine | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | dacarbazine | unknown | mismatch |
 
 </details>
 

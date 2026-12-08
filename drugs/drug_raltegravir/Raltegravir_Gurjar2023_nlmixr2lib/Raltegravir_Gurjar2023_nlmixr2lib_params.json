@@ -1,0 +1,43 @@
+{
+ "dose_source": "WHO ATC DDD 800 mg oral (J05AJ01)",
+ "model_id": "Raltegravir_Gurjar2023_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.4444163
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Gurjar_2023:results_prose",
+    "value_si": 0.0014399999999999999
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 1.5499999999999997e-05,
+  "F": 1.0,
+  "MM": 0.4444163,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0027714285714285714,
+  "VdpPerKg": 0.0016714285714285715,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0008,
+  "k12": 3.6111111111111115e-06,
+  "k21": 3.6111111111111115e-06,
+  "ka": 0.0003111111111111111,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 5834.339712952654
+ },
+ "reference_peaks": {
+  "C_central": 0.002429036636009102
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

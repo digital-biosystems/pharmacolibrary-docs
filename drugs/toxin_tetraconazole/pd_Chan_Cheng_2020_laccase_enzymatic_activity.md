@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Tetraconazole inhibits measured laccase enzymatic activity. The available excerpt does not specify whether the driver is concentration or dose, the mechanism, or any potency or rate values.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Chan-Cheng_2020`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

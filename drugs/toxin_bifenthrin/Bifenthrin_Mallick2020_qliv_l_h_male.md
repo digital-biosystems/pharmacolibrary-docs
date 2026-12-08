@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Bifenthrin&quot;,&quot;href&quot;:&quot;drugs/toxin_bifenthrin/&quot;},{&quot;label&quot;:&quot;Mallick_2020 \u00b7 qliv_l_h_male&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bifenthrin_Mohd2018_reference&quot;,&quot;label&quot;:&quot;Mohd_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bifenthrin/Bifenthrin_Mohd2018_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Akyeampong_2022_ALRI&quot;,&quot;label&quot;:&quot;Akyeampong_2022 \u00b7 ALRI&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_bifenthrin/pd_Akyeampong_2022_ALRI.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Akyeampong_2022_URI&quot;,&quot;label&quot;:&quot;Akyeampong_2022 \u00b7 URI&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_bifenthrin/pd_Akyeampong_2022_URI.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bifenthrin_Mohd2018_reference&quot;,&quot;label&quot;:&quot;Mohd_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bifenthrin/Bifenthrin_Mohd2018_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Akyeampong_2022_ALRI&quot;,&quot;label&quot;:&quot;Akyeampong_2022 \u00b7 ALRI&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_bifenthrin/pd_Akyeampong_2022_ALRI.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Akyeampong_2022_URI&quot;,&quot;label&quot;:&quot;Akyeampong_2022 \u00b7 URI&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_bifenthrin/pd_Akyeampong_2022_URI.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Bifenthrin's transit rate constant ktr is recorded with volume units (l/h) instead of reciprocal time (1/h), causing a dimension mismatch.
 
 <div class="pk-model-meta" hidden drug="Bifenthrin" model-id="Bifenthrin_Mallick2020_qliv_l_h_male" status="rejected" stale="false" population="human males" measured-compound="Bifenthrin" parameterization="mechanistic" topology="1C"></div>
 
@@ -53,9 +53,13 @@ Mallick P, Moreau M, Song G, Efremenko AY, Pendse SN, Creek MR et al. Developmen
 
 ### Reviewer guidance
 
+**Bifenthrin's transit rate constant ktr is recorded with volume units (l/h) instead of reciprocal time (1/h), causing a dimension mismatch.**
+
+The transit rate constant ktr is assigned a value of 49.9 l/h, but a rate constant requires reciprocal time units. A reported unit could not be converted to SI, so the parameter lacked a valid standard value for the model. Extracted — bifenthrin: CLH 12.2 l/h, Q2 18.3 l/h, Q 24 l/h, ktr 49.9 l/h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[0.5].parameter_id`: this record has Q25, the second reading Q22; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

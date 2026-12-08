@@ -96,7 +96,7 @@ Vinblastine is a vinca alkaloid chemotherapy agent used to manage various malign
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 02:54 | 48:24 | 8/7/0 | 7/0/0 | 0/0/4 | 1,293,883/173,404 | einfracz / qwen3.8-27b | 70 | 45/21 | 18/52 | 0 |
+| 2026-12-07 15:33 | 1:10 | 8/7/0 | 7/0/0 | 0/0/4 | 3,527/31 | einfracz / qwen3.8-27b | 70 | 45/21 | 18/52 | 0 |
 
 ## Coverage
 

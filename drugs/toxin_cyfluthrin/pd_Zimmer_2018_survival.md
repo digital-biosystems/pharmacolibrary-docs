@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Cyfluthrin&quot;,&quot;href&quot;:&quot;drugs/toxin_cyfluthrin/&quot;},{&quot;label&quot;:&quot;Zimmer_2018 \u00b7 PD survival&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cyfluthrin_Rodrguez2018_reference&quot;,&quot;label&quot;:&quot;Rodr\u00edguez_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyfluthrin/Cyfluthrin_Rodrguez2018_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cyfluthrin_Williams2003_reference&quot;,&quot;label&quot;:&quot;Williams_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyfluthrin/Cyfluthrin_Williams2003_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cyfluthrin_Rodrguez2018_reference&quot;,&quot;label&quot;:&quot;Rodr\u00edguez_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyfluthrin/Cyfluthrin_Rodrguez2018_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cyfluthrin_Williams2003_reference&quot;,&quot;label&quot;:&quot;Williams_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyfluthrin/Cyfluthrin_Williams2003_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # survival — PD  <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.143). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
@@ -19,6 +19,10 @@
 **As extracted:** Scaled internal concentration of cyfluthrin (measured concentrations) drives survival (inhibition; the model form was not identified).
 
 **Model:** No model was generated from this record.
+
+> The paper describes a mechanistic toxicokinetic-toxicodynamic (TKTD) model combined with a dynamic energy budget (DEB) approach, but does not specify the exact functional form of the relationship between the scaled internal concentration of cyfluthrin (in ng/L) and the survival response, nor does it state values for Imax, IC50, Emax, kin, kout, or ke0. The record lists parameters c0s (0.6908 ng/L) and b (0.01965 d−1), but the paper excerpts do not identify the specific mechanism (e.g., direct effect vs. energy allocation) or confirm that these are the only parameters governing the survival endpoint.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Zimmer_2018`
 - **model family:** `unknown`
@@ -80,6 +84,7 @@ Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -22,6 +22,7 @@ Amifampridine is a potassium channel blocker used primarily to treat Lambert-Eat
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
 | 3,4-diaminopyridine | parent | 109.132 | C5H7N3 | DrugBank | — | Thakkar_2017 |
+| amifampridine | parent | 109.132 | C5H7N3 | DrugBank | — | Thakkar_2017 |
 | 3-N-acetyl-3,4-diaminopyridine | metabolite | — (mass units only) | — | — | — | — |
 
 ## Start here
@@ -34,13 +35,28 @@ Amifampridine is a potassium channel blocker used primarily to treat Lambert-Eat
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Thakkar_2017_reference](drugs/drug_amifampridine/Amifampridine_Thakkar2017_reference.md) | ▶ model + simulator | 1-compartment, oral | 7 (+1 cov.) | Thakkar N et al., Population Pharmacokinetics/Pharmacodyn…, CPT: pharmacometrics & syst… (2017) | [10.1002/psp4.12218](https://doi.org/10.1002/psp4.12218) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_acdap</sub> | [Thakkar_2017_nlmixr2lib](drugs/drug_amifampridine/Amifampridine_Thakkar2017_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Thakkar N et al., Population Pharmacokinetics/Pharmacodyn…, CPT: pharmacometrics & syst… (2017) | [10.1002/psp4.12218](https://doi.org/10.1002/psp4.12218) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [↳ reference](drugs/drug_amifampridine/Amifampridine_Thakkar2017_reference.md) | ▶ model + simulator | 2-compartment, oral | 7 (+1 cov.) |  |  |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Thakkar_2017_3TUG](drugs/drug_amifampridine/pd_Thakkar_2017_3TUG.md) | Triple Timed Up & Go (3TUG) ← 3,4-DAP · direct Emax (saturable) effect | ▶ model + simulator | Thakkar N et al., Population Pharmacokinetics/Pharmacodyn…, CPT: pharmacometrics & syst… (2017) | [10.1002/psp4.12218](https://doi.org/10.1002/psp4.12218) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=amifampridine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | blood | `NAT1` substrate | DrugBank actor |
+| metabolism | liver | `NAT1` substrate, `NAT2` substrate | DrugBank actor |
+| metabolism | small intestine | `NAT2` substrate | DrugBank actor |
+| excretion | kidney | `SLC22A2` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: KCNA1 (blocker).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,13 +70,13 @@ Amifampridine is a potassium channel blocker used primarily to treat Lambert-Eat
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 17:38 | 0:04 | 1/0/0 | 1/0/0 | 0/0/0 | 4,340/140 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
+| 2026-11-23 17:38 | 0:04 | 2/0/0 | 1/0/0 | 0/0/0 | 4,340/140 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 51 matched, 20 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -99,5 +115,5 @@ Amifampridine is a potassium channel blocker used primarily to treat Lambert-Eat
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bamifampridine%5D&body=Drug%3A%20amifampridine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_amifampridine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bamifampridine%5D&amp;body=Drug%3A%20amifampridine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_amifampridine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-23 10:15 UTC</sub>

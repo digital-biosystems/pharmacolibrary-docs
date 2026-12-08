@@ -30,6 +30,8 @@ Blythe LL, Craig AM, Christensen JM, Appell LH, Slizeski ML. Pharmacokinetic dis
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_dimethyl_sulfoxide mrt_dimethyl_sulfoxide auc_dimethyl_sulfoxide cl_dimethyl_sulfoxide v_dimethyl_sulfoxide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | biological half-lives | t1/2z | 8.6 | hours |
@@ -37,6 +39,8 @@ Blythe LL, Craig AM, Christensen JM, Appell LH, Slizeski ML. Pharmacokinetic dis
 | areas under the curve | AUC | 12.55 | mg/ml/hr |
 | clearances | CL | 0.081 | L/kg/hr |
 | nab-paclitaxel (1650 L) versus CrEL-paclitaxel (177 L) | V | 1650.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_dimethyl_sulfoxide/DimethylSulfoxide_Blythe1986_reference/DimethylSulfoxide_Blythe1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -134,5 +138,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdimethyl_sulfoxide%5D%20DimethylSulfoxide_Blythe1986_reference&body=Drug%3A%20dimethyl_sulfoxide%0ARecord%3A%20DimethylSulfoxide_Blythe1986_reference%0APaper%3A%20Blythe_1986%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_dimethyl_sulfoxide/DimethylSulfoxide_Blythe1986_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdimethyl_sulfoxide%5D%20DimethylSulfoxide_Blythe1986_reference&amp;body=Drug%3A%20dimethyl_sulfoxide%0ARecord%3A%20DimethylSulfoxide_Blythe1986_reference%0APaper%3A%20Blythe_1986%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_dimethyl_sulfoxide%2FDimethylSulfoxide_Blythe1986_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-18 03:18 UTC</sub>

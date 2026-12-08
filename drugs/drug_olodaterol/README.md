@@ -34,6 +34,8 @@ Olodaterol is an ultra-long-acting beta-2 adrenergic agonist used to treat chron
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span> | [Calzetta_2017_bronchial_contractility](drugs/drug_olodaterol/pd_Calzetta_2017_bronchial_contractility.md) | bronchial contractility ← olodaterol · direct Emax (saturable) effect | — | Calzetta L et al., Pharmacological characterization of the…, COPD (2017) | [10.1080/15412555.2017.1344627](https://doi.org/10.1080/15412555.2017.1344627) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [LlanosPaez_2023_PAGE_ER](drugs/drug_olodaterol/pd_LlanosPaez_2023_PAGE_ER.md) | mean annual rate of moderate or severe exacerbations per patient ← olodaterol · disease-progression model | — | Carolina Llanos-Paez et al., Extended model-based meta-analysis of j…, PAGE (2023) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [LlanosPaez_2023_PAGE_FEV1](drugs/drug_olodaterol/pd_LlanosPaez_2023_PAGE_FEV1.md) | absolute morning trough FEV1 ← olodaterol · disease-progression model | — | Carolina Llanos-Paez et al., Extended model-based meta-analysis of j…, PAGE (2023) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span> | [Calzetta_2017_bronchial_contractility_2](drugs/drug_olodaterol/pd_Calzetta_2017_bronchial_contractility_2.md) | bronchial contractility ← tiotropium/olodaterol mixture · direct Emax (saturable) effect | — | Calzetta L et al., Pharmacological characterization of the…, COPD (2017) | [10.1080/15412555.2017.1344627](https://doi.org/10.1080/15412555.2017.1344627) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Gong_2022_trough_FEV1](drugs/drug_olodaterol/pd_Gong_2022_trough_FEV1.md) | change from baseline in trough FEV1 ← olodaterol/tiotropium (fixed-dose combination) · direct Emax (saturable) effect | — | Gong Y et al., Quantitative analysis of efficacy and s…, Therapeutic advances in res… (2022) | [10.1177/17534666211066068](https://doi.org/10.1177/17534666211066068) |
 
@@ -49,7 +51,7 @@ Olodaterol is an ultra-long-acting beta-2 adrenergic agonist used to treat chron
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 04:24 | 0:04 | 2/0/0 | 1/2/0 | 0/0/0 | 3,504/187 | einfracz / qwen3.8-27b | 3 | 2/1 | 3/0 | 0 |
+| 2026-12-07 09:14 | 0:14 | 2/0/0 | 3/2/0 | 0/0/0 | 6,154/2,930 | einfracz / qwen3.8-27b | 3 | 2/1 | 3/0 | 0 |
 
 ## Coverage
 

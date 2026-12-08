@@ -15,7 +15,9 @@ It was administered via subcutaneous injection. The medication was withdrawn fro
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Wald_2014_ACoP_reference](drugs/drug_albiglutide/Albiglutide_Wald2014_reference.md) | — | 1-compartment (no model) | 0 | JA Wald et al., Population PK/PD of Albiglutide (2014) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -29,30 +31,24 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 13:17 | 2:34 | 0/0/0 | 0/0/0 | 0/0/0 | 59,636/2,467 | ollama / qwen3.8:27b-mtp-q8_0 | 9 | 1/15 | 9/0 | 0 |
+| 2026-12-07 19:16 | 0:19 | 0/1/0 | 0/0/0 | 0/0/0 | 9,501/2,434 | einfracz / qwen3.8-27b | 9 | 1/15 | 9/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 46 matched, 93 returned
-- **screened:** 8  ·  **relevant:** 4
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 9  ·  **relevant:** 5
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Seino_2009.pdf` | Seino Y et al., Safety, tolerability, pharmacokinetics…, Current medical research an… (2009) | popPK | 10 | [10.1185/03007990903372999](https://doi.org/10.1185/03007990903372999) | [19863477](https://pubmed.ncbi.nlm.nih.gov/19863477) | The abstract explicitly reports quantitative PK parameters (half-life, clearance, volume of distribution) for albiglutide in human subjects. |
-| `Bush_2009.pdf` | Bush MA et al., Safety, tolerability, pharmacodynamics…, Diabetes, obesity & metabol… (2009) | popPK | 8 | [10.1111/j.1463-1326.2008.00992.x](https://doi.org/10.1111/j.1463-1326.2008.00992.x) | [19187286](https://pubmed.ncbi.nlm.nih.gov/19187286) | The study reports key PK parameters (half-life, Tmax) for albiglutide in humans, but specific numeric values for clearance (CL) or volume (V) are not explicitly listed in the provided text. |
-| `Matthews_2008.pdf` | Matthews JE et al., Pharmacodynamics, pharmacokinetics, saf…, The Journal of clinical end… (2008) | popPK | 8 | [10.1210/jc.2008-1518](https://doi.org/10.1210/jc.2008-1518) | [18812476](https://pubmed.ncbi.nlm.nih.gov/18812476) | The study reports the half-life of albiglutide (6-7 days) but lacks other quantitative disposition parameters like clearance or volume of distribution in the provided text. |
-| `Seino_2014.pdf` | Seino Y et al., A randomized dose-finding study demonst…, Current medical research an… (2014) | popPK | 8 | [10.1185/03007995.2014.896327](https://doi.org/10.1185/03007995.2014.896327) | [24552155](https://pubmed.ncbi.nlm.nih.gov/24552155) | The study explicitly assesses population pharmacokinetics of albiglutide in humans, but the specific numeric parameter values are not present in the provided evidence text. |
-| `Young_2014.pdf` | Young MA et al., Clinical pharmacology of albiglutide, a…, Postgraduate medicine (2014) | popPK | 8 | [10.3810/pgm.2014.11.2836](https://doi.org/10.3810/pgm.2014.11.2836) | [25387217](https://pubmed.ncbi.nlm.nih.gov/25387217) | The abstract reports quantitative PK parameters (clearance 67 mL/h, half-life ~5 days) for albiglutide in humans. |
-| `Young_2014_2.pdf` | Young MA et al., Effect of renal impairment on the pharm…, Postgraduate medicine (2014) | popPK | 8 | [10.3810/pgm.2014.05.2754](https://doi.org/10.3810/pgm.2014.05.2754) | [24918790](https://pubmed.ncbi.nlm.nih.gov/24918790) | The study reports population PK analysis and AUC ratios for albiglutide in humans, but specific quantitative disposition parameters (CL, V, Q, ka) are not explicitly listed in the provided text. |
-| `Shaddinger_2019.pdf` | Shaddinger BC et al., A Randomized, Double-Blind, Single-Dose…, Clinical pharmacology in dr… (2019) | popPK | 5 | [10.1002/cpdd.606](https://doi.org/10.1002/cpdd.606) | [30063297](https://pubmed.ncbi.nlm.nih.gov/30063297) | The study reports PK parameters (AUC, Cmax) for albiglutide in humans, but lacks specific disposition parameters like clearance (CL), volume (V), or half-life (t1/2) required for a full PK model. |
+| `Wald_2014_ACoP.pdf` | JA Wald et al., Population PK/PD of Albiglutide (2014) | popPK | 10 |  |  | The paper reports a population PK model for albiglutide in humans with a specific numeric value for apparent clearance (CL/F = 67 mL/h), although volume parameters are not explicitly listed in the provided text. |
 
-<sub>queue written 2026-10-13 13:17 UTC</sub>
+<sub>queue written 2026-12-07 19:16 UTC</sub>
 
 ## Screened and excluded
 
@@ -158,5 +154,5 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Balbiglutide%5D&body=Drug%3A%20albiglutide%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_albiglutide/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Balbiglutide%5D&amp;body=Drug%3A%20albiglutide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_albiglutide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 19:16 UTC</sub>

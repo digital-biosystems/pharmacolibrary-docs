@@ -67,7 +67,7 @@ Flecainide is a class Ic antiarrhythmic agent used to prevent and treat abnormal
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-08 18:14 | 18:19 | 4/2/0 | 4/0/0 | 0/0/0 | 193,871/51,894 | ollama / qwen3.8:27b-mtp-q8_0 | 24 | 24/0 | 4/6 | 0 |
+| 2026-12-07 10:27 | 0:01 | 4/2/0 | 4/0/0 | 0/0/0 | 3,644/34 | einfracz / qwen3.8-27b | 24 | 24/0 | 4/6 | 0 |
 
 ## Coverage
 

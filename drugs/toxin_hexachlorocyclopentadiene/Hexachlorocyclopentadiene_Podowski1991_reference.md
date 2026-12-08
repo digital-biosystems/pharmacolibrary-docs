@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Clearance of 162 units in days causes a dimensional mismatch, rejecting the record.
 
 <div class="pk-model-meta" hidden drug="Hexachlorocyclopentadiene" model-id="Hexachlorocyclopentadiene_Podowski1991_reference" status="rejected" stale="false" population="goldfish and bluegills" measured-compound="Hexachlorocyclopentadiene" parameterization="mechanistic" topology="1C"></div>
 
@@ -51,9 +51,13 @@ Podowski AA, Sclove SL, Pilipowicz A, Khan MA. Biotransformation and disposition
 
 ### Reviewer guidance
 
+**Clearance of 162 units in days causes a dimensional mismatch, rejecting the record.**
+
+The clearance parameter is recorded as 162 days, which is a time unit rather than a volume-per-time unit. The dimension check found a conflict between the recorded time unit and the required volume-per-time unit. Because the record was built from the abstract alone, the reported summary statistics stand in for a fitted model. Extracted — hexachlorocyclopentadiene: t1/2z 7 days, CL 162 days.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 90 ... clearance: this record has 162, the second reading none; it also differs on 2 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

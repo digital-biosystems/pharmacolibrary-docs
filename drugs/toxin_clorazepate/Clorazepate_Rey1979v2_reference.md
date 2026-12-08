@@ -29,11 +29,15 @@ Rey E, d'Athis P, Giraux P, de Lauture D, Turquais JM, Chavinie J et al. Pharmac
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2ka_clorazepate t1_2z_clorazepate v_clorazepate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | absorption half life | t1/2ka | 0.77 | h |
 | elimination half life | t1/2z | 1.3 | h |
 | volume of distribution | V | 0.43 | l |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_clorazepate/Clorazepate_Rey1979v2_reference/Clorazepate_Rey1979v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -148,5 +152,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bclorazepate%5D%20Clorazepate_Rey1979v2_reference&body=Drug%3A%20clorazepate%0ARecord%3A%20Clorazepate_Rey1979v2_reference%0APaper%3A%20Rey_1979_2%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_clorazepate/Clorazepate_Rey1979v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bclorazepate%5D%20Clorazepate_Rey1979v2_reference&amp;body=Drug%3A%20clorazepate%0ARecord%3A%20Clorazepate_Rey1979v2_reference%0APaper%3A%20Rey_1979_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_clorazepate%2FClorazepate_Rey1979v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 17:11 UTC</sub>

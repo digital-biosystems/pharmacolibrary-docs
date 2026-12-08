@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper describes dose-response experiments for mesosulfuron-methyl on plant survival (recorded as new growth or active tiller formation 21 days after treatment) rather than the biomass endpoint specified in the record. The paper does not provide specific potency values (such as GR50 or EC50) or mechanism details for mesosulfuron-methyl, only stating it is an ALS inhibitor tested at 1x, 2x, and 4x the 13.5 g ai ha−1 field rate.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Lan_2022`
 - **model family:** `sigmoid_emax`
 - **driver:** `dose_only`
@@ -60,6 +64,7 @@ _No second reader extracted anything for this PD record; it is not cross-checked
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

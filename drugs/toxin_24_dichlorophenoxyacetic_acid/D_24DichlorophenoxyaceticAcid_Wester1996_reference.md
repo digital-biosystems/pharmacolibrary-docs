@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The 24-dichlorophenoxyacetic acid record lacks kinetic parameters, listing only an 8.6 exposure value that the second reader assigned to absorption.
 
 <div class="pk-model-meta" hidden drug="2,4-Dichlorophenoxyacetic acid" model-id="D_24DichlorophenoxyaceticAcid_Wester1996_reference" status="rejected" stale="false" population="rhesus monkeys and human skin" measured-compound="2" parameterization="mechanistic" topology="1C"></div>
 
@@ -52,9 +52,13 @@ Wester RC, Melendres J, Logan F, Hui X, Maiback HI, Wade M et al. Percutaneous a
 
 ### Reviewer guidance
 
+**The 24-dichlorophenoxyacetic acid record lacks kinetic parameters, listing only an 8.6 exposure value that the second reader assigned to absorption.**
+
+The record provides no half-life, rate constant, volume, or clearance, making it impossible to describe the drug's kinetics. The single parameter is an 8.6 area under the curve over 24 hours. The second reader disagreed on its meaning, interpreting 8.6 as in vivo absorption rather than the recorded exposure metric. Extracted — 2: AUCt 8.6.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of in vivo absorption of 2,4-d in the rhesus monkey: this record has none, the second reading 8.6; it also differs on 1 more field. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

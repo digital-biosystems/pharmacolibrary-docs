@@ -31,6 +31,8 @@ Pan X, Rowland Yeo K. Advancing inclusive healthcare through PBPK modelling: pre
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ae_venlafaxine_plus_odv_as_combined_active_moieties theta_q45_cyp2c9_venlafaxine_plus_odv_as_combined_active_moieties cl_venlafaxine_plus_odv_as_combined_active_moieties v_venlafaxine_plus_odv_as_combined_active_moieties kabs_venlafaxine_plus_odv_as_combined_active_moieties"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | All EMs | Ae | 0.131 | mg/kg/day |
@@ -38,6 +40,8 @@ Pan X, Rowland Yeo K. Advancing inclusive healthcare through PBPK modelling: pre
 | population-predicted clearance in healthy Chinese subjects for VEN | CL | 81.0 | L/h |
 | population-predicted volume of distribution for VEN | V | 628.0 | L |
 | absorption rate (Chen et al., 2014) | kabs | 0.08 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_venlafaxine/Venlafaxine_Pan2025_idd_active_moieties_mg_kg_day_mean/Venlafaxine_Pan2025_idd_active_moieties_mg_kg_day_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -167,5 +171,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvenlafaxine%5D%20Venlafaxine_Pan2025_idd_active_moieties_mg_kg_day_mean&body=Drug%3A%20venlafaxine%0ARecord%3A%20Venlafaxine_Pan2025_idd_active_moieties_mg_kg_day_mean%0APaper%3A%20Pan_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_venlafaxine/Venlafaxine_Pan2025_idd_active_moieties_mg_kg_day_mean%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvenlafaxine%5D%20Venlafaxine_Pan2025_idd_active_moieties_mg_kg_day_mean&amp;body=Drug%3A%20venlafaxine%0ARecord%3A%20Venlafaxine_Pan2025_idd_active_moieties_mg_kg_day_mean%0APaper%3A%20Pan_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_venlafaxine%2FVenlafaxine_Pan2025_idd_active_moieties_mg_kg_day_mean%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 20:29 UTC</sub>

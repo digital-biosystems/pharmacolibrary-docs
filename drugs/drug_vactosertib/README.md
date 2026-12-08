@@ -22,7 +22,7 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Valade_2025_PAGE_QTcF](drugs/drug_vactosertib/pd_Valade_2025_PAGE_QTcF.md) | baseline-adjusted Fridericia corrected QT interval ← vactosertib · direct linear effect | — | Elodie Valade et al., Assessment of Vactosertib effect on QT…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Valade_2025_PAGE_QTcF](drugs/drug_vactosertib/pd_Valade_2025_PAGE_QTcF.md) | baseline-adjusted Fridericia corrected QT interval ← vactosertib · direct linear effect | — | Elodie Valade et al., Assessment of Vactosertib effect on QT…, PAGE (2025) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -36,7 +36,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:27 | 0:10 | 0/0/0 | 0/1/0 | 0/0/0 | 8,601/1,905 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 03:27 | 0:10 | 0/0/0 | 1/0/0 | 0/0/0 | 8,601/1,905 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 

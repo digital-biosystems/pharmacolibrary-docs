@@ -40,14 +40,24 @@ Pilocarpine is a muscarinic agonist used to treat glaucoma, angle-closure glauco
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 02:46 | 0:03 | 0/1/0 | 0/0/0 | 0/0/0 | 4,567/169 | einfracz / qwen3.8-27b | 6 | 4/2 | 4/2 | 0 |
+| 2026-12-07 15:01 | 0:03 | 0/1/0 | 0/0/0 | 0/0/0 | 8,495/712 | einfracz / qwen3.8-27b | 6 | 4/2 | 4/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 73 matched, 19 returned
-- **screened:** 1  ·  **relevant:** 1
+- **screened:** 2  ·  **relevant:** 1
 - **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Fayyaz_2019_PAGE_2.pdf` | Anam Fayyaz et al., Development and Performance Verificatio…, PAGE (2019) | popPK | 9 |  |  | The paper reports a semi-PBPK model for pilocarpine in rabbit eyes with summary exposure metrics (Cmax, AUC), but the specific quantitative disposition parameters (clearance, volume) are defined as fitted/estimated and are not explicitly listed as numeric values in the provided text. |
+
+<sub>queue written 2026-12-07 15:01 UTC</sub>
 
 ## Screened and excluded
 
@@ -62,6 +72,8 @@ Pilocarpine is a muscarinic agonist used to treat glaucoma, angle-closure glauco
 | PGx | Eldefrawi_1977 | not_relevant | 0 | 0 | The paper investigates the interaction between organic mercury compounds and acetylcholine receptors, not the effect of gene variants on the pharmacokinetics or pharmacodynamics of pilocarpine. |
 | popPK | Falenski_2007 | irrelevant | 0 | 0 | This study investigates CB1 receptor expression and function in the rat pilocarpine model of epilepsy; pilocarpine is used as a tool to induce status epilepticus, not as the subject of a pharmacokinetic analysis. |
 | PGx | Falenski_2007 | not_relevant | 0 | 0 | The paper investigates the effect of status epilepticus on CB1 receptor expression in a rat model and does not report on human pharmacogenomics or genetic variants affecting pilocarpine PK/PD. |
+| popPK | Fayyaz_2019_PAGE | relevant | 5 | 2 | The paper describes a semi-PBPK model for pilocarpine in rabbits and reports observed Cmax and AUC values, but the specific clearance, volume, and rate constant parameters used in the model are not explicitly listed as numeric values in the text. |
+| popPK | Fayyaz_2019_PAGE_2 | relevant | 9 | 2 | The paper reports a semi-PBPK model for pilocarpine in rabbit eyes with summary exposure metrics (Cmax, AUC), but the specific quantitative disposition parameters (clearance, volume) are defined as fitted/estimated and are not explicitly listed as numeric values in the provided text. |
 | popPK | Goodman_2025 | irrelevant | 0 | 0 | Pilocarpine is only used to induce epilepsy in mice; no PK parameters (CL, V, ka, half-life) are reported. |
 | popPK | Lai_2018 | irrelevant | 0 | 0 | The study investigates the electrophysiological effects of sodium metabisulfite and excitotoxicity, using pilocarpine only as an agent to induce seizures in rats rather than as the subject of pharmacokinetic analysis. |
 | PGx | Lai_2018 | not_relevant | 0 | 0 | The study investigates the interaction between sodium metabisulfite and pilocarpine-induced toxicity, not the effect of a gene variant on pilocarpine's pharmacokinetics or pharmacodynamics. |
@@ -93,5 +105,5 @@ Pilocarpine is a muscarinic agonist used to treat glaucoma, angle-closure glauco
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpilocarpine%5D&body=Drug%3A%20pilocarpine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_pilocarpine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpilocarpine%5D&amp;body=Drug%3A%20pilocarpine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pilocarpine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-24 02:42 UTC</sub>

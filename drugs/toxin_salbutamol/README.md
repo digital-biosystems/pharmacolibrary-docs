@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Salbutamol&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Salbutamol_Heuberger2018_reference&quot;,&quot;label&quot;:&quot;Heuberger_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_salbutamol/Salbutamol_Heuberger2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Salbutamol_Vet2020_reference&quot;,&quot;label&quot;:&quot;Vet_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_salbutamol/Salbutamol_Vet2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Salbutamol_Veseli2026_reference&quot;,&quot;label&quot;:&quot;Veseli_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_salbutamol/Salbutamol_Veseli2026_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Salbutamol_Covantsev2025_reference&quot;,&quot;label&quot;:&quot;Covantsev_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_salbutamol/Salbutamol_Covantsev2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Salbutamol_Heuberger2018_reference&quot;,&quot;label&quot;:&quot;Heuberger_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_salbutamol/Salbutamol_Heuberger2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Salbutamol_Veseli2026_reference&quot;,&quot;label&quot;:&quot;Veseli_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_salbutamol/Salbutamol_Veseli2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Salbutamol_Vet2020_reference&quot;,&quot;label&quot;:&quot;Vet_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_salbutamol/Salbutamol_Vet2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Salbutamol_Covantsev2025_reference&quot;,&quot;label&quot;:&quot;Covantsev_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_salbutamol/Salbutamol_Covantsev2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # Salbutamol
 
@@ -32,7 +32,7 @@ Salbutamol is a short-acting, selective beta2-adrenergic receptor agonist used i
 
 ## Start here
 
-> **Veseli_2026_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> Ross 308 broiler chickens, n = 168. [Run it in the simulator](drugs/toxin_salbutamol/Salbutamol_Veseli2026_reference.md?tab=Simulation) · [record](drugs/toxin_salbutamol/Salbutamol_Veseli2026_reference.md)
+> **Heuberger_2018_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> humans (extrapolated from dogs). [Run it in the simulator](drugs/toxin_salbutamol/Salbutamol_Heuberger2018_reference.md?tab=Simulation) · [record](drugs/toxin_salbutamol/Salbutamol_Heuberger2018_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -53,8 +53,8 @@ Salbutamol is a short-acting, selective beta2-adrenergic receptor agonist used i
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [↳ east_asian](drugs/toxin_salbutamol/Salbutamol_Marques2024v2_east_asian.md) | — | 1-compartment (no model) | 4 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [↳ female](drugs/toxin_salbutamol/Salbutamol_Marques2024v2_female.md) | — | 1-compartment (no model) | 4 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [↳ male](drugs/toxin_salbutamol/Salbutamol_Marques2024v2_male.md) | — | 1-compartment (no model) | 4 |  |  |
+| <span class="pk-rf" hidden data-species="bird" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span><br><sub>blocking: cross_check_disputed</sub> | [Veseli_2026_reference](drugs/toxin_salbutamol/Salbutamol_Veseli2026_reference.md) | ▶ model + simulator | retention, 1 pool | 5 | Veseli D et al., Comparative residue depletion and tissu…, Frontiers in veterinary sci… (2026) | [10.3389/fvets.2026.1967907](https://doi.org/10.3389/fvets.2026.1967907) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Vet_2020_reference](drugs/toxin_salbutamol/Salbutamol_Vet2020_reference.md) | ▶ model + simulator | 2-compartment, oral | 7 | Vet NJ et al., Population Pharmacokinetics of Intraven…, Clinical pharmacokinetics (2020) | [10.1007/s40262-019-00811-y](https://doi.org/10.1007/s40262-019-00811-y) |
-| <span class="pk-rf" hidden data-species="bird" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span> | [Veseli_2026_reference](drugs/toxin_salbutamol/Salbutamol_Veseli2026_reference.md) | ▶ model + simulator | retention, 1 pool | 5 | Veseli D et al., Comparative residue depletion and tissu…, Frontiers in veterinary sci… (2026) | [10.3389/fvets.2026.1967907](https://doi.org/10.3389/fvets.2026.1967907) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Covantsev_2025_reference](drugs/toxin_salbutamol/Salbutamol_Covantsev2025_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Covantsev S et al., Potential of doxofylline in the treatme…, Biomedical reports (2025) | [10.3892/br.2025.2060](https://doi.org/10.3892/br.2025.2060) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Hostrup_2025_reference](drugs/toxin_salbutamol/Salbutamol_Hostrup2025_reference.md) | — | 1-compartment (no model) | 0 | Hostrup M et al., Beta2-adrenergic agonist salbutamol exh…, Drug testing and analysis (2025) | [10.1002/dta.3787](https://doi.org/10.1002/dta.3787) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Valenzuela_2006_reference](drugs/toxin_salbutamol/Salbutamol_Valenzuela2006_reference.md) | — | 1-compartment (no model) | 5 | Valenzuela B et al., Modelling intestinal absorption of salb…, International journal of ph… (2006) | [10.1016/j.ijpharm.2006.01.019](https://doi.org/10.1016/j.ijpharm.2006.01.019) |
@@ -66,6 +66,23 @@ Salbutamol is a short-acting, selective beta2-adrenergic receptor agonist used i
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Rosenborg_2002_FEV1](drugs/toxin_salbutamol/pd_Rosenborg_2002_FEV1.md) | FEV1 ← salbutamol · direct log-linear effect | — | Rosenborg J et al., Relative therapeutic index between inha…, Respiratory medicine (2002) | [10.1053/rmed.2002.1291](https://doi.org/10.1053/rmed.2002.1291) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Rosenborg_2002_S_K](drugs/toxin_salbutamol/pd_Rosenborg_2002_S_K.md) | serum potassium concentration ← salbutamol · direct sigmoid Emax (Hill) effect | — | Rosenborg J et al., Relative therapeutic index between inha…, Respiratory medicine (2002) | [10.1053/rmed.2002.1291](https://doi.org/10.1053/rmed.2002.1291) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=salbutamol).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | skeletal muscle | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP3A4` inhibitor | DrugBank actor |
+| metabolism | lung | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | small intestine | `CYP3A4` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ADRB1 (target), ADRB2 (target), ADRB3 (unknown).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -85,7 +102,7 @@ Salbutamol is a short-acting, selective beta2-adrenergic receptor agonist used i
 
 - **PubMed hits:** 404 matched, 101 returned
 - **screened:** 26  ·  **relevant:** 13
-- **records:** 13  ·  extracted 0  ·  needs review 4  ·  rejected 8  ·  stale 0
+- **records:** 13  ·  extracted 0  ·  needs review 5  ·  rejected 8  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

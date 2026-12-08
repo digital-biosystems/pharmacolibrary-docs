@@ -33,6 +33,8 @@ Chen WY, Cheng YH, Hsieh NH, Wu BC, Chou WC, Ho CC et al. Physiologically based 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kp_65zn_radiolabeled_zinc_in_zno_nps_and_zinc_nitrate equation_variable_65zn_radiolabeled_zinc_in_zno_nps_and_zinc_nitrate fg_65zn_radiolabeled_zinc_in_zno_nps_and_zinc_nitrate kuptake_65zn_radiolabeled_zinc_in_zno_nps_and_zinc_nitrate k13_65zn_radiolabeled_zinc_in_zno_nps_and_zinc_nitrate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | pLi | Kp | 1.32 |  |
@@ -40,6 +42,8 @@ Chen WY, Cheng YH, Hsieh NH, Wu BC, Chou WC, Ho CC et al. Physiologically based 
 | pGI | FG | 0.63 |  |
 | kLi | kuptake | 0.0192 |  |
 | kKi | k13 | 0.0319 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_zinc_oxide/ZincOxide_Chen2015_10_nm_65zno_nps/ZincOxide_Chen2015_10_nm_65zno_nps_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -171,5 +175,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bzinc_oxide%5D%20ZincOxide_Chen2015_10_nm_65zno_nps&body=Drug%3A%20zinc_oxide%0ARecord%3A%20ZincOxide_Chen2015_10_nm_65zno_nps%0APaper%3A%20Chen_2015%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_zinc_oxide/ZincOxide_Chen2015_10_nm_65zno_nps%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bzinc_oxide%5D%20ZincOxide_Chen2015_10_nm_65zno_nps&amp;body=Drug%3A%20zinc_oxide%0ARecord%3A%20ZincOxide_Chen2015_10_nm_65zno_nps%0APaper%3A%20Chen_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_zinc_oxide%2FZincOxide_Chen2015_10_nm_65zno_nps%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 00:55 UTC</sub>

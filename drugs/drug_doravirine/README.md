@@ -54,7 +54,7 @@ Doravirine is a non-nucleoside reverse transcriptase inhibitor used to treat HIV
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 22:42 | 0:09 | 1/0/0 | 2/0/0 | 0/0/0 | 9,483/826 | einfracz / qwen3.8-27b | 3 | 2/1 | 3/0 | 0 |
+| 2026-12-07 12:00 | 0:00 | 1/0/0 | 2/0/0 | 0/0/0 | 1,805/84 | einfracz / qwen3.8-27b | 3 | 2/1 | 3/0 | 0 |
 
 ## Coverage
 
@@ -63,10 +63,21 @@ Doravirine is a non-nucleoside reverse transcriptase inhibitor used to treat HIV
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Bukkems_2021_PAGE.pdf` | V.E. Bukkems et al., A combined modelling approach to assess…, PAGE (2021) | popPK | 5 |  |  | The paper describes a PBPK model for doravirine and reports exposure metrics (AUC, Cmax) in pregnant women, but does not explicitly list the standard quantitative disposition parameters (CL, V, Q, ka) in the provided evidence. |
+
+<sub>queue written 2026-12-07 12:00 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Bukkems_2021_PAGE | relevant | 5 | 0 | The paper describes a PBPK model for doravirine and reports exposure metrics (AUC, Cmax) in pregnant women, but does not explicitly list the standard quantitative disposition parameters (CL, V, Q, ka) in the provided evidence. |
 | popPK | Fromage_2024 | irrelevant | 0 | 0 | The study is an in silico simulation using pre-existing models and does not report the original quantitative pharmacokinetic parameter estimates (CL, V, etc.) for doravirine. |
 | PGx | Fromage_2024 | not_relevant | 0 | 0 | The paper is an in silico pharmacokinetic simulation of drug forgiveness (adherence impact) and does not report any pharmacogenomic effects (gene variants/genotypes) on PK or PD parameters. |
 | popPK | Li_2022 | irrelevant | 1 | 0 | This is a review article, and while it mentions doravirine, the provided text snippet does not contain specific quantitative population-pharmacokinetic parameter values (CL, V, etc.) for doravirine. |

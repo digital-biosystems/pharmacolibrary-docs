@@ -37,6 +37,7 @@ Felodipine is a dihydropyridine calcium channel blocker used to treat arterial h
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Blychert_1992_2_BP](drugs/drug_felodipine/pd_Blychert_1992_2_BP.md) | blood pressure ← felodipine · direct Emax (saturable) effect | — | Blychert E, Felodipine pharmacokinetics and plasma…, Blood pressure. Supplement (1992) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Fuhr_2022_DBP](drugs/drug_felodipine/pd_Fuhr_2022_DBP.md) | diastolic blood pressure ← felodipine · direct sigmoid Emax (Hill) effect | — | Fuhr LM et al., A Physiologically Based Pharmacokinetic…, Pharmaceutics (2022) | [10.3390/pharmaceutics14071474](https://doi.org/10.3390/pharmaceutics14071474) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Fuhr_2022_HR](drugs/drug_felodipine/pd_Fuhr_2022_HR.md) | heart rate ← felodipine · direct sigmoid Emax (Hill) effect | — | Fuhr LM et al., A Physiologically Based Pharmacokinetic…, Pharmaceutics (2022) | [10.3390/pharmaceutics14071474](https://doi.org/10.3390/pharmaceutics14071474) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Fuhr_2022_PAGE_Fel](drugs/drug_felodipine/pd_Fuhr_2022_PAGE_Fel.md) | felodipine plasma concentration ← felodipine · inhibition effect | — | Laura Maria Fuhr et al., Peeling the grapefruit – investigating…, PAGE (2022) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [van_2001_forearm_blood_flow](drugs/drug_felodipine/pd_van_2001_forearm_blood_flow.md) | forearm blood flow ← felodipine · direct Emax (saturable) effect | — | van der Lee R et al., Comparison of the time courses and pote…, Blood pressure (2001) | [10.1080/08037050152669738](https://doi.org/10.1080/08037050152669738) |
 
 <details class="legend">
@@ -51,7 +52,7 @@ Felodipine is a dihydropyridine calcium channel blocker used to treat arterial h
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 03:22 | 10:47 | 2/0/0 | 4/0/0 | 0/0/0 | 208,824/27,811 | ollama / qwen3.8:27b-mtp-q8_0 | 9 | 4/5 | 9/0 | 0 |
+| 2026-12-07 10:25 | 0:03 | 2/0/0 | 5/0/0 | 0/0/0 | 8,043/425 | einfracz / qwen3.8-27b | 9 | 4/5 | 9/0 | 0 |
 
 ## Coverage
 
@@ -62,14 +63,10 @@ Felodipine is a dihydropyridine calcium channel blocker used to treat arterial h
 
 ## Full-text requests
 
-_40 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_36 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Edgar_1987.pdf` | Edgar B et al., Pharmacokinetic and pharmacodynamic stu…, Biopharmaceutics & drug dis… (1987) | popPK | 10 | [10.1002/bdd.2510080305](https://doi.org/10.1002/bdd.2510080305) | [3593901](https://pubmed.ncbi.nlm.nih.gov/3593901) | The study describes a two-compartment model for felodipine in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-| `Yang_1998.pdf` | Yang L et al., [Determination of felodipine concentrat…, Yao xue xue bao = Acta phar… (1998) | popPK | 10 |  | [12016918](https://pubmed.ncbi.nlm.nih.gov/12016918) | The study reports quantitative pharmacokinetic parameters (T1/2, Cmax, Tmax, AUC) for felodipine in humans, though clearance and volume of distribution are not explicitly listed. |
-| `Blychert_1992_2.pdf` | Blychert E, Felodipine pharmacokinetics and plasma…, Blood pressure. Supplement (1992) | popPK | 8 |  | [1343111](https://pubmed.ncbi.nlm.nih.gov/1343111) | The study reports qualitative PK trends (increased half-life, decreased clearance with age) and Emax model parameters, but specific numeric PK values (CL, V, t1/2) are not present in the provided abstract text. |
-| `Zhao_2016.pdf` | Zhao S et al., Synchronous delivery of felodipine and…, Drug development and indust… (2016) | popPK | 8 | [10.3109/03639045.2016.1171332](https://doi.org/10.3109/03639045.2016.1171332) | [27074758](https://pubmed.ncbi.nlm.nih.gov/27074758) | The study reports pharmacokinetic parameters for felodipine in beagle dogs, but the specific numeric values are not present in the provided evidence text. |
 | `Blychert_1992.pdf` | Blychert E et al., Plasma concentration--effect relationsh…, Clinical pharmacology and t… (1992) | pd | 5 | [10.1038/clpt.1992.105](https://doi.org/10.1038/clpt.1992.105) | [1385566](https://www.ncbi.nlm.nih.gov/pubmed/1385566) | metadata signals extractable PD data (Emax) |
 | `Ericsson_1999.pdf` | Ericsson H et al., Pharmacokinetics of new calcium channel…, Drug metabolism and disposi… (1999) | pd | 5 |  | [10220482](https://www.ncbi.nlm.nih.gov/pubmed/10220482) | metadata signals extractable PD data (Emax) |
 | `Larsson_1990.pdf` | Larsson R et al., Acute and steady-state pharmacokinetics…, Journal of clinical pharmac… (1990) | pd | 5 | [10.1002/j.1552-4604.1990.tb03589.x](https://doi.org/10.1002/j.1552-4604.1990.tb03589.x) | [2243149](https://www.ncbi.nlm.nih.gov/pubmed/2243149) | metadata signals extractable PD data (Emax) |
@@ -107,7 +104,7 @@ _40 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Walsky_2004.pdf` | Walsky RL et al., Validated assays for human cytochrome P…, Drug metabolism and disposi… (2004) | pgx | 7 | [10.1124/dmd.32.6.647](https://doi.org/10.1124/dmd.32.6.647) | [15155557](https://www.ncbi.nlm.nih.gov/pubmed/15155557) | metadata signals extractable PGX data (CYP1A2, PK/PD-context) |
 | `von_1995.pdf` | von Rosensteil NA et al., Macrolide antibacterials. Drug interact…, Drug safety (1995) | pgx | 7 | [10.2165/00002018-199513020-00005](https://doi.org/10.2165/00002018-199513020-00005) | [7576262](https://www.ncbi.nlm.nih.gov/pubmed/7576262) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-07 03:12 UTC</sub>
+<sub>queue written 2026-12-07 10:25 UTC</sub>
 
 ## Screened and excluded
 
@@ -126,6 +123,7 @@ _40 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Benet_2004 | not_relevant | 0 | 0 | The paper investigates transporter-enzyme interactions using inhibitors and cell models, not the effect of genetic variants on felodipine pharmacokinetics. |
 | popPK | Blychert_1992 | irrelevant | 0 | 0 | no_text gate: only 74 chars of text extracted (&lt; 400) |
 | popPK | Blychert_1992_2 | relevant | 8 | 2 | The study reports qualitative PK trends (increased half-life, decreased clearance with age) and Emax model parameters, but specific numeric PK values (CL, V, t1/2) are not present in the provided abstract text. |
+| popPK | Brochot_2024_PAGE | irrelevant | 0 | 0 | The paper is a methodological study comparing modeling approaches using simulated PBPK data, and felodipine is used only as one of six simulated compounds to test the methodology, not as the subject of original PK parameter estimation. |
 | PD | Chaturvedi_2014 | not_relevant | 1 | 0 | The paper is a systematic review that explicitly concludes there is no consistent dose-response relationship for felodipine and does not provide numeric PD parameters or concentration-effect curves. |
 | PD | Chaturvedi_2014_2 | not_relevant | 1 | 0 | The paper is a systematic review that reports mean blood pressure changes for felodipine compared to placebo but explicitly states that no consistent dose-response relationship was observed, providing no numeric PD parameters (Emax, EC50, etc.) or concentration-effect curves. |
 | PGx | Chen_2018 | not_relevant | 0 | 0 | The paper is a review of food-drug interactions (fruit juices) and does not report pharmacogenomic effects (gene variants) on felodipine PK/PD. |
@@ -141,6 +139,7 @@ _40 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Fraser_2015 | not_relevant | 0 | 0 | The study investigates a drug-drug interaction (clarithromycin vs. azithromycin) and fracture risk, not the effect of a specific gene variant or genotype on the pharmacokinetics or pharmacodynamics of felodipine. |
 | PGx | Fuhr_1998 | not_relevant | 0 | 0 | The paper discusses a drug-food interaction (grapefruit juice) affecting CYP3A4, not a pharmacogenomic effect based on a specific gene variant or genotype. |
 | PGx | Fuhr_2022 | not_relevant | 0 | 0 | The paper develops a PBPK/PD model for felodipine to predict drug-drug interactions (DDIs) with CYP3A4 inhibitors/inducers, but it does not report pharmacogenomic effects (gene variants/genotypes) on PK or PD parameters. |
+| popPK | Fuhr_2022_PAGE | irrelevant | 3 | 0 | Felodipine is used as a comparator/victim drug for a PBPK grapefruit interaction model, and no specific felodipine PK parameter values are provided in the text. |
 | PGx | Fujita_2004 | not_relevant | 0 | 0 | The paper is a review of food-drug interactions involving CYP3A4 and does not report pharmacogenomic effects (gene variants) on felodipine PK/PD. |
 | PGx | Galetin_2002 | not_relevant | 0 | 0 | The study investigates drug-drug interactions (quinidine/haloperidol) on CYP3A4 activity in vitro, not the effect of a genetic variant on felodipine pharmacokinetics or pharmacodynamics. |
 | PGx | Galetin_2003 | not_relevant | 0 | 0 | The paper reports in vitro CYP3A4 substrate interaction kinetics, not pharmacogenomic effects on PK/PD parameters. |
@@ -185,6 +184,7 @@ _40 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Rameis_1993 | not_relevant | 2 | 0 | The text is a general review of calcium antagonists that qualitatively mentions plasma-concentration-response relationships exist but provides no specific numeric PD parameters or data for felodipine. |
 | PGx | Reddy_2021 | not_relevant | 0 | 0 | The paper investigates felodipine as a PXR agonist and its binding properties, but does not report how genetic variants affect the pharmacokinetics or pharmacodynamics of felodipine. |
 | popPK | Riggs_1997 | irrelevant | 2 | 0 | The paper is a review summarizing population PK/PD approaches using felodipine as an example, but it does not provide original quantitative parameter values in the evidence. |
+| popPK | RodriguezFernandez_2024_PAGE | irrelevant | 0 | 0 | Felodipine is used only as a comparator in a PBPK food-effect study, and no specific quantitative PK parameters (CL, V, etc.) are reported for it. |
 | popPK | Sahi_2003 | irrelevant | 0 | 0 | no_text gate: only 125 chars of text extracted (&lt; 400) |
 | PD | Sahi_2003 | not_relevant | 0 | 0 | The paper focuses on the molecular mechanism of Avasimibe (PXR activation) and does not report pharmacodynamic or exposure-response data for felodipine. |
 | PGx | Sahi_2003 | not_relevant | 0 | 0 | The paper focuses on the mechanism of avasimibe inducing CYP3A4 and MDR1 via PXR, and does not report pharmacogenomic effects on felodipine PK/PD parameters. |

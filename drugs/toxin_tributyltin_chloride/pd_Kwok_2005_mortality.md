@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The record describes tributyltin chloride concentrations (µg L−1) as producing a linear, additive stimulation of mortality. The available paper excerpt does not specify the mechanism or any potency or rate values.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Kwok_2005`
 - **model family:** `linear`
 - **driver:** `not_resolved`

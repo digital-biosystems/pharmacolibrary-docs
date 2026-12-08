@@ -33,6 +33,8 @@ Wang X, Wu Y, Huang J, Shan S, Mai M, Zhu J et al. Estimation of Mycophenolic Ac
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_mycophenolic_acid cl_f_mycophenolic_acid v2_f_mycophenolic_acid q_f_mycophenolic_acid v3_f_mycophenolic_acid tlag_mycophenolic_acid fab_mycophenolic_acid cl_mycophenolic_acid v2_mycophenolic_acid css_mycophenolic_acid v_f_mycophenolic_acid"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Ka, 1/h | kabs | 0.780 | 1/h | 41.3 (None% RSE) |
@@ -46,6 +48,8 @@ Wang X, Wu Y, Huang J, Shan S, Mai M, Zhu J et al. Estimation of Mycophenolic Ac
 | No | V2 | 30 | g/L |  |
 | Yes | Css | 30 | g/L |  |
 | Vd/F | V/F | 12.6 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_mycophenolic_acid/MycophenolicAcid_Wang2021_results_by_bootstraps_000_median/MycophenolicAcid_Wang2021_results_by_bootstraps_000_median_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -192,5 +196,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmycophenolic_acid%5D%20MycophenolicAcid_Wang2021_results_by_bootstraps_000_median&body=Drug%3A%20mycophenolic_acid%0ARecord%3A%20MycophenolicAcid_Wang2021_results_by_bootstraps_000_median%0APaper%3A%20Wang_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_mycophenolic_acid/MycophenolicAcid_Wang2021_results_by_bootstraps_000_median%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmycophenolic_acid%5D%20MycophenolicAcid_Wang2021_results_by_bootstraps_000_median&amp;body=Drug%3A%20mycophenolic_acid%0ARecord%3A%20MycophenolicAcid_Wang2021_results_by_bootstraps_000_median%0APaper%3A%20Wang_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_mycophenolic_acid%2FMycophenolicAcid_Wang2021_results_by_bootstraps_000_median%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 04:52 UTC</sub>

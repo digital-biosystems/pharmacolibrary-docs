@@ -77,7 +77,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 ## Departures & gaps
 
 **Interpretation flags:**
-- column 'aza' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - dropped unlinked row (NIL): 'MB' — extend the ontology if this is a real PK parameter (source ['Odlind_1986_table_5:row2:col3'])
 - dropped unlinked row (NIL): 'MC' — extend the ontology if this is a real PK parameter (source ['Odlind_1986_table_5:row3:col3'])
 - dropped unlinked row (NIL): 'TM' — extend the ontology if this is a real PK parameter (source ['Odlind_1986_table_5:row6:col3'])
@@ -89,12 +88,13 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - table mostly unlinked (8/9 table-cell rows NIL) — likely the wrong table was located, not 1 genuinely-missing ontology parameter(s); "Needs review" instead of building a model from the residual linked cell(s)
 - salvaged Q22 ('mean total plasma clearance (Cl)'=6.9) from results prose — parameter table was unreadable
 - salvaged Q61 ('mean VD'=438) from results prose — parameter table was unreadable
+- implicit units: 'KD' — the LLM proposed 'M', whose dimension does not fit Q331; left unset
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=azathioprine
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - template fit: none — noncompartmental model — not a compartmental parent–metabolite model
 - status held at "Needs review" — not promoted
-- population split: 'aza' subgroup of Odlind_1986 (paper reports 1 populations: aza)
-- row roles (LLM): model_class=noncompartmental; 28/28 row label(s) assigned, 34 linked by role
+- population split: 'aza' subgroup of Odlind_1986 (paper reports 2 populations: 6-mp, aza)
+- row roles (LLM): model_class=noncompartmental; 28/28 row label(s) assigned, 66 linked by role
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 
@@ -170,6 +170,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -181,5 +182,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bazathioprine%5D%20Azathioprine_Odlind1986_aza&body=Drug%3A%20azathioprine%0ARecord%3A%20Azathioprine_Odlind1986_aza%0APaper%3A%20Odlind_1986%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_azathioprine/Azathioprine_Odlind1986_aza%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bazathioprine%5D%20Azathioprine_Odlind1986_aza&amp;body=Drug%3A%20azathioprine%0ARecord%3A%20Azathioprine_Odlind1986_aza%0APaper%3A%20Odlind_1986%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_azathioprine%2FAzathioprine_Odlind1986_aza%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-20 02:09 UTC</sub>

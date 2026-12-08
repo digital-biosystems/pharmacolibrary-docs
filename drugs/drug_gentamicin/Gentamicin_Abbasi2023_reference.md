@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;D06A&quot;,&quot;href&quot;:&quot;atc/D06A.md&quot;},{&quot;label&quot;:&quot;gentamicin&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/&quot;},{&quot;label&quot;:&quot;Abbasi_2023 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Gentamicin_Abbasi2023_reference&quot;,&quot;label&quot;:&quot;Abbasi_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Abbasi2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Gentamicin_Crcek2019_reference&quot;,&quot;label&quot;:&quot;Crcek_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Crcek2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Gentamicin_Abbasi2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Abbasi_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Abbasi2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Abbasi2023_reference&quot;,&quot;label&quot;:&quot;Abbasi_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Abbasi2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Gentamicin_AbouAuda2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;AbouAuda_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_AbouAuda2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Duong2022_nlmixr2lib_bos&quot;,&quot;label&quot;:&quot;Duong_2022_nlmixr2lib_bos&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Duong2022_nlmixr2lib_bos.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Duong2022_nlmixr2lib_hodiamont2017ijaa&quot;,&quot;label&quot;:&quot;Duong_2022_nlmixr2lib_hodiamont2017ijaa&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Duong2022_nlmixr2lib_hodiamont2017ijaa.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Duong2022_nlmixr2lib_hodiamont2017tdm&quot;,&quot;label&quot;:&quot;Duong_2022_nlmixr2lib_hodiamont2017tdm&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Duong2022_nlmixr2lib_hodiamont2017tdm.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Duong2022_nlmixr2lib_rea&quot;,&quot;label&quot;:&quot;Duong_2022_nlmixr2lib_rea&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Duong2022_nlmixr2lib_rea.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Frymoyer2013_nlmixr2lib&quot;,&quot;label&quot;:&quot;Frymoyer_2013_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Frymoyer2013_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Fuchs2014_nlmixr2lib&quot;,&quot;label&quot;:&quot;Fuchs_2014_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Fuchs2014_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Ghoneim2021_nlmixr2lib&quot;,&quot;label&quot;:&quot;Ghoneim_2021_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Ghoneim2021_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Gomes2017_nlmixr2lib_endocarditis&quot;,&quot;label&quot;:&quot;Gomes_2017_nlmixr2lib_endocarditis&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Gomes2017_nlmixr2lib_endocarditis.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Gomes2017_nlmixr2lib_icu&quot;,&quot;label&quot;:&quot;Gomes_2017_nlmixr2lib_icu&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Gomes2017_nlmixr2lib_icu.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Gomes2017_nlmixr2lib_standard&quot;,&quot;label&quot;:&quot;Gomes_2017_nlmixr2lib_standard&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Gomes2017_nlmixr2lib_standard.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Hodiamont2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Hodiamont_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Hodiamont2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Lee2024_nlmixr2lib_teigen&quot;,&quot;label&quot;:&quot;Lee_2024_nlmixr2lib_teigen&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Lee2024_nlmixr2lib_teigen.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_MedellinGaribay2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;MedellinGaribay_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_MedellinGaribay2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Paioni2021_nlmixr2lib&quot;,&quot;label&quot;:&quot;Paioni_2021_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Paioni2021_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Sampson2014_nlmixr2lib&quot;,&quot;label&quot;:&quot;Sampson_2014_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Sampson2014_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Smit2019_nlmixr2lib&quot;,&quot;label&quot;:&quot;Smit_2019_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Smit2019_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Staatz2005_nlmixr2lib&quot;,&quot;label&quot;:&quot;Staatz_2005_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Staatz2005_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Thomson2003_nlmixr2lib&quot;,&quot;label&quot;:&quot;Thomson_2003_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Thomson2003_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Veinstein2013_nlmixr2lib&quot;,&quot;label&quot;:&quot;Veinstein_2013_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Veinstein2013_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Crcek2019_reference&quot;,&quot;label&quot;:&quot;Crcek_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Crcek2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Alikhani2025_nlmixr2lib_tobramycin_ca&quot;,&quot;label&quot;:&quot;Alikhani_2025_nlmixr2lib_tobramycin_ca&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Alikhani2025_nlmixr2lib_tobramycin_ca.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Fuchs2013_reference&quot;,&quot;label&quot;:&quot;Fuchs_2013_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Fuchs2013_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Germovsek2013_reference&quot;,&quot;label&quot;:&quot;Germovsek_2013_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Germovsek2013_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gentamicin_Kelman1984_nlmixr2lib_manchester2&quot;,&quot;label&quot;:&quot;Kelman_1984_nlmixr2lib_manchester2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/Gentamicin_Kelman1984_nlmixr2lib_manchester2.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_LlanosPaez_2017_PAGE_CR&quot;,&quot;label&quot;:&quot;LlanosPaez_2017_PAGE \u00b7 CR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_gentamicin/pd_LlanosPaez_2017_PAGE_CR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -17,24 +17,23 @@ Abbasi MY, Chaijamorn W, Wiwattanawongsa K, Charoensareerat T, Doungngern T. Rec
 
 **Population:** critically ill adult patients · condition critical illness · age group adult.
 
-**Dosing:** 5, 6, 7, 8, 9, 10 mg/kg/day, multiple, every 24 h.
+**Dosing:** 350, 420, 490, 560, 630, 700 mg, iv, multiple, every 24 h.
 
 ## Model
 
 **Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_gentamicin/Gentamicin_Abbasi2023_reference/Gentamicin_Abbasi2023_reference.svg" alt="Gentamicin_Abbasi2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-<div class="pk-prov-rows" hidden data-keys="auc_ratio_gentamicin auc_gentamicin v_gentamicin cl_gentamicin"></div>
+<div class="pk-prov-rows" hidden data-keys="equation_variable_gentamicin v_gentamicin cl_gentamicin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| 5 (368.2±87.9) | AUC ratio | 0.4 |  |
-| 8 (586.0±143.0) | AUC | 3.0 | mg*h/L |
+| 5 (368.2±87.9) | equation variable | 1 |  |
 | Vd | V | 0.33 | L/kg |
 | CL | CL | 4.70 | L/h |
 
@@ -54,8 +53,6 @@ Abbasi MY, Chaijamorn W, Wiwattanawongsa K, Charoensareerat T, Doungngern T. Rec
 
 **Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
 
-A reported unit could not be converted (AUC), so that value has no SI equivalent.
-
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of 5: this record has 0.4, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
@@ -64,8 +61,7 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| 5 (368.2±87.9) | `Q21` · AUC ratio | 0.4 |  |  |  |  | llm (0.6) | Abbasi_2023_table_1:row1:col1, Abbasi_2023_table_1:row1:col2, Abbasi_2023_table_1:row1:col3, Abbasi_2023_table_1:row1:col4, Abbasi_2023_table_1:row1:col5 |
-| 8 (586.0±143.0) | `Q88` · AUC | 3.0 | mg*h/L |  |  | mg*h/L | llm (0.6) | Abbasi_2023_table_1:row7:col1, Abbasi_2023_table_1:row7:col2, Abbasi_2023_table_1:row7:col3, Abbasi_2023_table_1:row7:col4, Abbasi_2023_table_1:row7:col5 |
+| 5 (368.2±87.9) | `Q900` · equation variable | 1 |  | 1 |  |  | llm (0.6) | Abbasi_2023_table_1:row1:col1 |
 | Vd | `Q61` · V | 0.33 | L/kg | 0.0231 | m3 | L | exact (1) | Abbasi_2023:results_prose |
 | CL | `Q22` · CL | 4.70 | L/h | 1.306e-06 | m3/s | L/h | exact (1) | Abbasi_2023:results_prose |
 
@@ -77,15 +73,58 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 ## Departures & gaps
 
 **Interpretation flags:**
+- '5 (368.2±87.9)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '77.3' is not the estimate (kept '1')
+- '5 (368.2±87.9)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '34.7' is not the estimate (kept '1')
+- '5 (368.2±87.9)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '6.3' is not the estimate (kept '1')
+- '5 (368.2±87.9)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '0.4' is not the estimate (kept '1')
+- '3': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '38.2' is not the estimate (kept '80.2')
+- '3': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '7.4' is not the estimate (kept '80.2')
+- '3': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '0.4' is not the estimate (kept '80.2')
+- '6 (440.7±107.2)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '85.4' is not the estimate (kept '1')
+- '6 (440.7±107.2)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '46.5' is not the estimate (kept '1')
+- '6 (440.7±107.2)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '11.1' is not the estimate (kept '1')
+- '6 (440.7±107.2)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '0.9' is not the estimate (kept '1')
+- '3': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '50.0' is not the estimate (kept '80.2')
+- '3': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '12.8' is not the estimate (kept '80.2')
+- '3': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '1.0' is not the estimate (kept '80.2')
+- '7 (513.9±123.6)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '90.9' is not the estimate (kept '1')
+- '7 (513.9±123.6)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '55.8' is not the estimate (kept '1')
+- '7 (513.9±123.6)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '16.4' is not the estimate (kept '1')
+- '7 (513.9±123.6)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '1.8' is not the estimate (kept '1')
+- '3': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '59.5' is not the estimate (kept '80.2')
+- '3': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '18.5' is not the estimate (kept '80.2')
+- '3': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '2.1' is not the estimate (kept '80.2')
+- '8 (586.0±143.0)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '94.3' is not the estimate (kept '1')
+- '8 (586.0±143.0)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '64.8' is not the estimate (kept '1')
+- '8 (586.0±143.0)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '22.0' is not the estimate (kept '1')
+- '8 (586.0±143.0)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '3.0' is not the estimate (kept '1')
+- '3': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '68.3' is not the estimate (kept '80.2')
+- '3': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '24.9' is not the estimate (kept '80.2')
+- '3': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '3.7' is not the estimate (kept '80.2')
+- '9 (660.8±158.6)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '96.8' is not the estimate (kept '1')
+- '9 (660.8±158.6)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '71.6' is not the estimate (kept '1')
+- '9 (660.8±158.6)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '28.7' is not the estimate (kept '1')
+- '9 (660.8±158.6)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '4.7' is not the estimate (kept '1')
+- '3': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '75.0' is not the estimate (kept '80.2')
+- '3': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '31.8' is not the estimate (kept '80.2')
+- '3': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '5.4' is not the estimate (kept '80.2')
+- '10 (732.9±176.9)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '98.0' is not the estimate (kept '1')
+- '10 (732.9±176.9)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '77.7' is not the estimate (kept '1')
+- '10 (732.9±176.9)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '34.8' is not the estimate (kept '1')
+- '10 (732.9±176.9)': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '6.3' is not the estimate (kept '1')
+- '3': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '80.7' is not the estimate (kept '80.2')
+- '3': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '38.1' is not the estimate (kept '80.2')
+- '3': column '% pta target of auc24h/mic ≥ 110' names a statistic — its '7.6' is not the estimate (kept '80.2')
 - dropped unlinked row (NIL): 'MIC 0.5 mg/L' — extend the ontology if this is a real PK parameter (source ['Abbasi_2023_table_1:row0:col1', 'Abbasi_2023_table_1:row0:col2', 'Abbasi_2023_table_1:row0:col3'])
-- dropped unlinked row (NIL): '3' — extend the ontology if this is a real PK parameter (source ['Abbasi_2023_table_1:row2:col1', 'Abbasi_2023_table_1:row2:col2', 'Abbasi_2023_table_1:row2:col3', 'Abbasi_2023_table_1:row2:col4', 'Abbasi_2023_table_1:row4:col1', 'Abbasi_2023_table_1:row4:col2', 'Abbasi_2023_table_1:row4:col3', 'Abbasi_2023_table_1:row4:col4', 'Abbasi_2023_table_1:row6:col1', 'Abbasi_2023_table_1:row6:col2', 'Abbasi_2023_table_1:row6:col3', 'Abbasi_2023_table_1:row6:col4', 'Abbasi_2023_table_1:row8:col1', 'Abbasi_2023_table_1:row8:col2', 'Abbasi_2023_table_1:row8:col3', 'Abbasi_2023_table_1:row8:col4', 'Abbasi_2023_table_1:row10:col1', 'Abbasi_2023_table_1:row10:col2', 'Abbasi_2023_table_1:row10:col3', 'Abbasi_2023_table_1:row10:col4', 'Abbasi_2023_table_1:row12:col1', 'Abbasi_2023_table_1:row12:col2', 'Abbasi_2023_table_1:row12:col3', 'Abbasi_2023_table_1:row12:col4'])
-- dropped duplicate Q21 ('6 (440.7±107.2)', value '0.9') — already have one for this compound
-- dropped duplicate Q21 ('7 (513.9±123.6)', value '1.8') — already have one for this compound
-- dropped unlinked row (NIL): '9 (660.8±158.6)' — extend the ontology if this is a real PK parameter (source ['Abbasi_2023_table_1:row9:col1', 'Abbasi_2023_table_1:row9:col2', 'Abbasi_2023_table_1:row9:col3', 'Abbasi_2023_table_1:row9:col4', 'Abbasi_2023_table_1:row9:col5'])
-- dropped unlinked row (NIL): '10 (732.9±176.9)' — extend the ontology if this is a real PK parameter (source ['Abbasi_2023_table_1:row11:col1', 'Abbasi_2023_table_1:row11:col2', 'Abbasi_2023_table_1:row11:col3', 'Abbasi_2023_table_1:row11:col4', 'Abbasi_2023_table_1:row11:col5'])
+- dropped unlinked row (NIL): '3' — extend the ontology if this is a real PK parameter (source ['Abbasi_2023_table_1:row2:col1', 'Abbasi_2023_table_1:row4:col1', 'Abbasi_2023_table_1:row6:col1', 'Abbasi_2023_table_1:row8:col1', 'Abbasi_2023_table_1:row10:col1', 'Abbasi_2023_table_1:row12:col1'])
+- dropped unlinked row (NIL): '6 (440.7±107.2)' — extend the ontology if this is a real PK parameter (source ['Abbasi_2023_table_1:row3:col1'])
+- dropped unlinked row (NIL): '7 (513.9±123.6)' — extend the ontology if this is a real PK parameter (source ['Abbasi_2023_table_1:row5:col1'])
+- dropped unlinked row (NIL): '8 (586.0±143.0)' — extend the ontology if this is a real PK parameter (source ['Abbasi_2023_table_1:row7:col1'])
+- dropped unlinked row (NIL): '9 (660.8±158.6)' — extend the ontology if this is a real PK parameter (source ['Abbasi_2023_table_1:row9:col1'])
+- dropped unlinked row (NIL): '10 (732.9±176.9)' — extend the ontology if this is a real PK parameter (source ['Abbasi_2023_table_1:row11:col1'])
+- table mostly unlinked (7/8 table-cell rows NIL) — likely the wrong table was located, not 1 genuinely-missing ontology parameter(s); "Needs review" instead of building a model from the residual linked cell(s)
 - salvaged Q61 ('Vd'=0.33) from results prose — parameter table was unreadable
 - salvaged Q22 ('CL'=4.70) from results prose — parameter table was unreadable
-- implicit units: '8 (586.0±143.0)' → mg*h/L (from the paper text: 'The paper states “AUC24h &gt;700 mg⋅h/L” and defines AUC24h as the area under the concentration-time curve.')
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=gentamicin
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
@@ -120,10 +159,9 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 4 |  |
+| C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q88 | pass | [mass] * [time] / [length] ** 3 |  | ['Abbasi_2023_table_1:row7:col1', 'Abbasi_2023_table_1:row7:col2', 'Abbasi_2023_table_1:row7:col3', 'Abbasi_2023_table_1:row7:col4', 'Abbasi_2023_table_1:row7:col5'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 4.7 | ['Abbasi_2023:results_prose'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 4.7 L/h | ['Abbasi_2023:results_prose'] |
@@ -131,31 +169,31 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|---|
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
-| T3_output_variable |  | pass | C_central (measured=gentamicin) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check |  | pass |  | verdict partial; agreement 0.75 (6 of 8 compared fields agree, 2 extracted by one reader only); 1 of 1 reader(s) without a contradiction (qwen3.8-27b) | 0.75 | a second reader did not contradict the extraction |
-| T1_cmax | reference | skipped | 5 | 0.01022 |  | unresolved concentration unit (exp 'mg/kg/day', sim 'kg/m3') |
-| T1_cmax | reference | skipped | 8 | 0.01022 |  | unresolved concentration unit (exp 'mg/kg/day', sim 'kg/m3') |
-| T1_cmax | reference | skipped | 10 | 0.01022 |  | unresolved concentration unit (exp 'mg/kg/day', sim 'kg/m3') |
-| T1_cmax | reference | skipped |  | 0.01022 |  | the transcribed record carries no number for this value |
-| T1_cmax | reference | skipped | 8 | 0.01022 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_cmax | reference | skipped | 10 | 0.01022 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_cmax | reference | skipped | 76.2 | 0.01022 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
-| T1_cmax | reference | skipped | 66.9 | 0.01022 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
-| T1_cmax | reference | skipped | 8 | 0.01022 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
-| T1_cmax | reference | skipped |  | 0.01022 |  | the transcribed record carries no number for this value |
-| T1_cmax | reference | skipped |  | 0.01022 |  | the transcribed record carries no number for this value |
-| T1_cmax | reference | skipped |  | 0.01022 |  | the transcribed record carries no number for this value |
-| T1_cmax | reference | skipped |  | 0.01022 |  | the transcribed record carries no number for this value |
-| T1_cmax | reference | skipped |  | 0.01022 |  | the transcribed record carries no number for this value |
-| T1_cmax | reference | skipped |  | 0.01022 |  | the transcribed record carries no number for this value |
-| T1_cmax | reference | skipped |  | 0.01022 |  | the transcribed record carries no number for this value |
+| check | scenario | status | expected | obtained | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | C_central (measured=gentamicin) | C_central | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  |  | no engineer deviations to adjudicate |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
+| T1_cmax | reference | skipped | 5 | 0.0149 | unresolved concentration unit (exp 'mg/kg/day', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 8 | 0.0149 | unresolved concentration unit (exp 'mg/kg/day', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 10 | 0.0149 | unresolved concentration unit (exp 'mg/kg/day', sim 'kg/m3') |
+| T1_cmax | reference | skipped |  | 0.0149 | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped | 8 | 0.0149 | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 10 | 0.0149 | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 76.2 | 0.0149 | unresolved concentration unit (exp '%', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 66.9 | 0.0149 | unresolved concentration unit (exp '%', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 8 | 0.0149 | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_cmax | reference | skipped |  | 0.0149 | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.0149 | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.0149 | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.0149 | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.0149 | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.0149 | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 0.0149 | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -171,12 +209,13 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_gentamicin/Gentamicin_Abbasi2023_reference/Gentamicin_Abbasi2023_reference_modelica.zip" download>Gentamicin_Abbasi2023_reference_modelica.zip</a> <span class="pk-size">(4.9 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_gentamicin/Gentamicin_Abbasi2023_reference/Gentamicin_Abbasi2023_reference_modelica.zip" download>Gentamicin_Abbasi2023_reference_modelica.zip</a> <span class="pk-size">(4.7 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_gentamicin/Gentamicin_Abbasi2023_reference/Gentamicin_Abbasi2023_reference_fmi.zip" download>Gentamicin_Abbasi2023_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_gentamicin/Gentamicin_Abbasi2023_reference/Gentamicin_Abbasi2023_reference_matlab.zip" download>Gentamicin_Abbasi2023_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_gentamicin/Gentamicin_Abbasi2023_reference/Gentamicin_Abbasi2023_reference_matlab_simbio.zip" download>Gentamicin_Abbasi2023_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_gentamicin/Gentamicin_Abbasi2023_reference/Gentamicin_Abbasi2023_reference_sbml.zip" download>Gentamicin_Abbasi2023_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_gentamicin/Gentamicin_Abbasi2023_reference/Gentamicin_Abbasi2023_reference_cellml.zip" download>Gentamicin_Abbasi2023_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_gentamicin/Gentamicin_Abbasi2023_reference/Gentamicin_Abbasi2023_reference_nlmixr2.zip" download>Gentamicin_Abbasi2023_reference_nlmixr2.zip</a> <span class="pk-size">(2.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -193,11 +232,11 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `F` | 1 | 1 |
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 0.00024 | kg |
+| input | dosing | `adminMass` | 0.00035 | kg |
 | input | model | `Cl` | 1.306e-06 | m3/s |
 | input | model | `VdPerKg` | 0.00033 | m3/kg |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 
@@ -224,7 +263,7 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: intravenous** — 240 mg infusion over 10 min, single dose. _The paper's dose was not captured; the default is the WHO ATC DDD 240 mg parenteral (J01GB03) (defined daily dose)._
+**Administration: intravenous** — 350 mg infusion over 10 min, single dose. Doses in the paper: 350, 420, 490, 560, 630, 700 mg.
 
 <dbs-fmusim paramsurl="drugs/drug_gentamicin/Gentamicin_Abbasi2023_reference/Gentamicin_Abbasi2023_reference_params.json" metaurl="assets/fmu/PK_1C.vr.json" wasmurl="assets/fmu/PK_1C.js" controlsurl="drugs/drug_gentamicin/Gentamicin_Abbasi2023_reference/Gentamicin_Abbasi2023_reference_sim_controls.json"></dbs-fmusim>
 

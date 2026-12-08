@@ -33,6 +33,8 @@ Back HM, Song B, Pradhan S, Chae JW, Han N, Kang W et al. A mechanism-based phar
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_fenofibric_acid kfm_fenofibric_acid v1_f_fenofibric_acid kel_fenofibric_acid e_fenofibric_acid mtt_fenofibric_acid ktr_fenofibric_acid"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | kg (hr−1) | kabs | 0.0412 | hr−1 | 8.5 |
@@ -42,6 +44,8 @@ Back HM, Song B, Pradhan S, Chae JW, Han N, Kang W et al. A mechanism-based phar
 | E bile | E | 0.0239 | L | 22.2 |
 | MTIME2 (hr) | MTT | 6.94 | hr | 12.4 |
 | E food | ktr | 0.617 | hr | 40.4 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_fenofibrate/Fenofibrate_Back2018_estimates_rse/Fenofibrate_Back2018_estimates_rse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -155,5 +159,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfenofibrate%5D%20Fenofibrate_Back2018_estimates_rse&body=Drug%3A%20fenofibrate%0ARecord%3A%20Fenofibrate_Back2018_estimates_rse%0APaper%3A%20Back_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_fenofibrate/Fenofibrate_Back2018_estimates_rse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfenofibrate%5D%20Fenofibrate_Back2018_estimates_rse&amp;body=Drug%3A%20fenofibrate%0ARecord%3A%20Fenofibrate_Back2018_estimates_rse%0APaper%3A%20Back_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_fenofibrate%2FFenofibrate_Back2018_estimates_rse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 17:52 UTC</sub>

@@ -19,9 +19,9 @@
 
 **Model:** No model was generated from this record.
 
-> Isoprenaline concentrations act on heart rate increases via a linear, proportional stimulatory mechanism, but the paper does not provide the specific mechanism or potency parameters such as EC50 or Emax.
+> The paper excerpts are unavailable, so no pharmacodynamic mechanism or parameter values can be described for the effect of isoprenaline on heart rate.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Leung_1982`
 - **model family:** `linear`
@@ -50,5 +50,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bisoprenaline%5D%20pd_Leung_1982_HR_increase&body=Drug%3A%20isoprenaline%0ARecord%3A%20pd_Leung_1982_HR_increase%0APaper%3A%20Leung_1982%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_isoprenaline/pd_Leung_1982_HR_increase%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bisoprenaline%5D%20pd_Leung_1982_HR_increase&amp;body=Drug%3A%20isoprenaline%0ARecord%3A%20pd_Leung_1982_HR_increase%0APaper%3A%20Leung_1982%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_isoprenaline%2Fpd_Leung_1982_HR_increase%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Isoprenaline](drugs/toxin_isoprenaline/)</sub>

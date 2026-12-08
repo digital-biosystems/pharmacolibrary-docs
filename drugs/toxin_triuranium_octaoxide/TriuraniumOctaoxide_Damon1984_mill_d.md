@@ -34,11 +34,15 @@ Damon EG, Eidson AF, Hahn FF, Griffith WC, Guilmette RA. Comparison of early lun
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="a1_uranium equation_variable_uranium a2_uranium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Retentionᵃ or Dissolutionᵇ Parameters A₁ (%) | A1 | 26 | % |
 | Retentionᵃ or Dissolutionᵇ Parameters T₁ (days) | equation variable | 0.13 | days |
 | Retentionᵃ or Dissolutionᵇ Parameters A₂ (%) | A2 | 75 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_triuranium_octaoxide/TriuraniumOctaoxide_Damon1984_mill_d/TriuraniumOctaoxide_Damon1984_mill_d_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -118,5 +122,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btriuranium_octaoxide%5D%20TriuraniumOctaoxide_Damon1984_mill_d&body=Drug%3A%20triuranium_octaoxide%0ARecord%3A%20TriuraniumOctaoxide_Damon1984_mill_d%0APaper%3A%20Damon_1984%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_triuranium_octaoxide/TriuraniumOctaoxide_Damon1984_mill_d%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btriuranium_octaoxide%5D%20TriuraniumOctaoxide_Damon1984_mill_d&amp;body=Drug%3A%20triuranium_octaoxide%0ARecord%3A%20TriuraniumOctaoxide_Damon1984_mill_d%0APaper%3A%20Damon_1984%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_triuranium_octaoxide%2FTriuraniumOctaoxide_Damon1984_mill_d%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-09 01:05 UTC</sub>

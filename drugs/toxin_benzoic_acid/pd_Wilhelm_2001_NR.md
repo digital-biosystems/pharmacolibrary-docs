@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Benzoic acid&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoic_acid/&quot;},{&quot;label&quot;:&quot;Wilhelm_2001 \u00b7 PD neutral red uptake&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;BenzoicAcid_Yu2019_intravenous_2_mg_kg_1&quot;,&quot;label&quot;:&quot;Yu_2019_intravenous_2_mg_kg_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoic_acid/BenzoicAcid_Yu2019_intravenous_2_mg_kg_1.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BenzoicAcid_Yu2019_normal_group_benzoic_acid&quot;,&quot;label&quot;:&quot;Yu_2019_normal_group_benzoic_acid&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoic_acid/BenzoicAcid_Yu2019_normal_group_benzoic_acid.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BenzoicAcid_Yu2019_oral_20_mg_kg_1&quot;,&quot;label&quot;:&quot;Yu_2019_oral_20_mg_kg_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoic_acid/BenzoicAcid_Yu2019_oral_20_mg_kg_1.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BenzoicAcid_Yu2019_pgf_group_benzoic_acid&quot;,&quot;label&quot;:&quot;Yu_2019_pgf_group_benzoic_acid&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoic_acid/BenzoicAcid_Yu2019_pgf_group_benzoic_acid.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;BenzoicAcid_Yu2019_intravenous_2_mg_kg_1&quot;,&quot;label&quot;:&quot;Yu_2019_intravenous_2_mg_kg_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoic_acid/BenzoicAcid_Yu2019_intravenous_2_mg_kg_1.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BenzoicAcid_Yu2019_normal_group_benzoic_acid&quot;,&quot;label&quot;:&quot;Yu_2019_normal_group_benzoic_acid&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoic_acid/BenzoicAcid_Yu2019_normal_group_benzoic_acid.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BenzoicAcid_Yu2019_oral_20_mg_kg_1&quot;,&quot;label&quot;:&quot;Yu_2019_oral_20_mg_kg_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoic_acid/BenzoicAcid_Yu2019_oral_20_mg_kg_1.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BenzoicAcid_Yu2019_pgf_group_benzoic_acid&quot;,&quot;label&quot;:&quot;Yu_2019_pgf_group_benzoic_acid&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoic_acid/BenzoicAcid_Yu2019_pgf_group_benzoic_acid.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # neutral red uptake — PD  <span class="pk-badge pk-badge--neutral">Not simulated</span>
@@ -17,6 +17,10 @@
 **As extracted:** Benzoic acid (concentrations from the PK model of Huang_1985) drives neutral red uptake (inhibition; the model form was not identified).
 
 **Model:** No model was generated from this record.
+
+> Benzoic acid inhibits neutral red uptake (NR), but the mechanism is not specified in the available paper excerpts. No potency or rate values are provided.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
 
 - **paper:** `Wilhelm_2001`
 - **model family:** `unknown`
@@ -44,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

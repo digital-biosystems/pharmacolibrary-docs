@@ -33,8 +33,8 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--orange">Needs review</span> | [THEVASAGAYAM_1957_mortality](drugs/toxin_endrin/pd_THEVASAGAYAM_1957_mortality.md) | mortality ← endrin · categorical (graded) response model | — | THEVASAGAYAM ES, Toxicity of some newer insecticides to…, Bulletin of the World Healt… (1957) | — |
-| <span class="pk-badge pk-badge--orange">Needs review</span> | [THEVASAGAYAM_1957_mortality_2](drugs/toxin_endrin/pd_THEVASAGAYAM_1957_mortality_2.md) | mortality ← endrin · categorical (graded) response model | — | THEVASAGAYAM ES, Toxicity of some newer insecticides to…, Bulletin of the World Healt… (1957) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">other animal</span> | [THEVASAGAYAM_1957_mortality](drugs/toxin_endrin/pd_THEVASAGAYAM_1957_mortality.md) | mortality ← endrin · categorical (graded) response model | — | THEVASAGAYAM ES, Toxicity of some newer insecticides to…, Bulletin of the World Healt… (1957) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">other animal</span> | [THEVASAGAYAM_1957_mortality_2](drugs/toxin_endrin/pd_THEVASAGAYAM_1957_mortality_2.md) | mortality ← endrin · categorical (graded) response model | — | THEVASAGAYAM ES, Toxicity of some newer insecticides to…, Bulletin of the World Healt… (1957) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

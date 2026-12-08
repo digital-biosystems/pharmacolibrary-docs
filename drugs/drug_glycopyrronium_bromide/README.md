@@ -49,7 +49,7 @@ Glycopyrronium bromide is a synthetic anticholinergic compound used to treat fun
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 12:50 | 7:24 | 3/0/0 | 0/0/0 | 0/0/0 | 131,983/24,763 | ollama / qwen3.8:27b-mtp-q8_0 | 1 | 1/0 | 1/0 | 0 |
+| 2026-12-07 17:57 | 0:00 | 3/0/0 | 0/0/0 | 0/0/0 | 1,352/78 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
@@ -58,16 +58,27 @@ Glycopyrronium bromide is a synthetic anticholinergic compound used to treat fun
 - **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Hénin_2017_PAGE.pdf` | Emilie Hénin et al., CHF5993 a triple combination therapy fo…, PAGE (2017) | popPK | 10 |  |  | The study reports a population PK model for glycopyrronium bromide, but specific numeric parameter values (CL, V, etc.) are not provided in the abstract, likely residing in the full text or supplementary material. |
+
+<sub>queue written 2026-12-07 17:57 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Chen_2025 | irrelevant | 1 | 0 | The study focuses on the pharmacodynamic effects of scopolamine, with glycopyrronium bromide serving only as a comparator agent, and no quantitative PK parameters for glycopyrronium are reported. |
 | PD | Chen_2025 | not_relevant | 4 | 2 | The paper reports a PK/PD model for scopolamine's effect on HRV, but glycopyrronium bromide was used only as a control and no PD parameters or concentration-effect relationship are reported for it. |
+| popPK | Hénin_2017_PAGE | relevant | 10 | 0 | The study reports a population PK model for glycopyrronium bromide, but specific numeric parameter values (CL, V, etc.) are not provided in the abstract, likely residing in the full text or supplementary material. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bglycopyrronium_bromide%5D&body=Drug%3A%20glycopyrronium_bromide%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_glycopyrronium_bromide/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bglycopyrronium_bromide%5D&amp;body=Drug%3A%20glycopyrronium_bromide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_glycopyrronium_bromide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-04 12:43 UTC</sub>

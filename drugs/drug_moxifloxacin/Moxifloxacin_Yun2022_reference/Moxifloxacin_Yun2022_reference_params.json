@@ -2,11 +2,11 @@
  "dose_source": "paper",
  "model_id": "Moxifloxacin_Yun2022_reference",
  "molar_masses": {
-  "central.C": 0.4014314
+  "C_central": 0.4014314
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "paper_doses_kind": "discrete",
  "paper_doses_mg": [
@@ -14,27 +14,27 @@
   800.0
  ],
  "parameters": {
-  "Cl": 2.027777777777778e-06,
+  "Cl": 2.6222222222222225e-06,
   "F": 100.0,
   "MM": 0.4014314,
   "Tlag": 0.0,
-  "VdPerKg": 0.00014428571428571428,
-  "VdpPerKg": 0.00034857142857142856,
+  "VdPerKg": 0.001985714285714286,
+  "VdpPerKg": 0.012314285714285713,
   "adminCount": 1.0,
   "adminDuration": 600.0,
   "adminMass": 0.0004,
-  "k12": 5.805555555555555e-06,
-  "k21": 5.805555555555555e-06,
-  "ka": 0.005611111111111111,
+  "k12": 3.9444444444444444e-07,
+  "k21": 3.9444444444444444e-07,
+  "ka": 0.0002916666666666667,
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 867.9960728792594
+  "C_central": 9990.370104736265
  },
  "reference_peaks": {
-  "central.C": 2.749621199780341
+  "C_central": 0.2335110623801343
  },
- "stop_time": 86400.0,
+ "stop_time": 259200.0,
  "template": "PK_2C_enteral",
  "template_fmu": "PK_2C_enteral.fmu"
 }

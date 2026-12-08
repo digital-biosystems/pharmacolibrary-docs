@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The paper reports none of the model's key parameters.
 
 <div class="pk-model-meta" hidden drug="2,3,4,7,8,9-Hexachlorodibenzofuran" model-id="D_234789Hexachlorodibenzofuran_Ryan1993_reference" status="rejected" stale="false" population="yusho and yu-cheng rice oil poisoning victims" measured-compound="2" parameterization="mechanistic" topology="1C"></div>
 
@@ -44,9 +44,13 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
+**The paper reports none of the model's key parameters.**
+
+No clearance, volume or rate constant of the model is reported in it. Only the abstract was available, so reported summary statistics stand in for a fitted model. No parameter values were extracted.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has contaminated rice oil (PCDFs and PCBs mixture), the second reading contaminated rice oil; it also differs on 2 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 

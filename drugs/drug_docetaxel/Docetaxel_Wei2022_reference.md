@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01C&quot;,&quot;href&quot;:&quot;atc/L01C.md&quot;},{&quot;label&quot;:&quot;docetaxel&quot;,&quot;href&quot;:&quot;drugs/drug_docetaxel/&quot;},{&quot;label&quot;:&quot;Wei_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Docetaxel_Clarke1999_reference&quot;,&quot;label&quot;:&quot;Clarke_1999_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_docetaxel/Docetaxel_Clarke1999_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Docetaxel_LaunayIliadis1995_reference&quot;,&quot;label&quot;:&quot;Launay-Iliadis_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_docetaxel/Docetaxel_LaunayIliadis1995_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Docetaxel_Clarke1999_reference&quot;,&quot;label&quot;:&quot;Clarke_1999_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_docetaxel/Docetaxel_Clarke1999_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Docetaxel_LaunayIliadis1995_reference&quot;,&quot;label&quot;:&quot;Launay-Iliadis_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_docetaxel/Docetaxel_LaunayIliadis1995_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Docetaxel_Zeiser2024_reference&quot;,&quot;label&quot;:&quot;Zeiser_2024_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_docetaxel/Docetaxel_Zeiser2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Docetaxel_HeermavanVoss2024_nlmixr2lib_millidose&quot;,&quot;label&quot;:&quot;HeermavanVoss_2024_nlmixr2lib_millidose&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_docetaxel/Docetaxel_HeermavanVoss2024_nlmixr2lib_millidose.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Docetaxel_Kenmotsu2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Kenmotsu_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_docetaxel/Docetaxel_Kenmotsu2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Docetaxel_Wang2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wang_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_docetaxel/Docetaxel_Wang2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_OHanlon_2025_PAGE_neutrophils&quot;,&quot;label&quot;:&quot;OHanlon_2025_PAGE \u00b7 neutrophils&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_docetaxel/pd_OHanlon_2025_PAGE_neutrophils.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # docetaxel — `Docetaxel_Wei2022_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
+> CLnorm has no unit.
 
-<div class="pk-model-meta" hidden drug="docetaxel" model-id="Docetaxel_Wei2022_reference" status="rejected" stale="false" population="Chinese cancer patients" measured-compound="docetaxel" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="docetaxel" model-id="Docetaxel_Wei2022_reference" status="needs_review" stale="false" population="Chinese cancer patients" measured-compound="docetaxel" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Wei J, Zhang Y, Li Z, Li X, Zhao C. Docetaxel population pharmacokinetic modelling and simulation in Chinese cancer patients. Annals of translational medicine 10(12):705 (2022).
@@ -29,23 +29,23 @@ Wei J, Zhang Y, Li Z, Li X, Zhao C. Docetaxel population pharmacokinetic modelli
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_docetaxel v1_docetaxel q_docetaxel v2_docetaxel allometric_exponent_docetaxel"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_docetaxel v1_docetaxel q_docetaxel v2_docetaxel clnorm_docetaxel"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| CL (L/h) | CL | 53.40 | L/h |
-| Vc (L) | V1 | 48.21 | L |
-| Q (L/h) | Q | 0.42 | L/h |
-| Vp (L) | V2 | 0.06 | L |
-| fAge-CL | allometric_exponent | -0.71 |  |
+| CL (L/h) | CL | 37.99 | L/h |
+| Vc (L) | V1 | 5.75 | L |
+| Q (L/h) | Q | 41.83 | L/h |
+| Vp (L) | V2 | 268.15 | L |
+| fBSA-CL | CLnorm | 1.04 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_docetaxel/Docetaxel_Wei2022_reference/Docetaxel_Wei2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.556). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.556). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,23 +55,23 @@ Wei J, Zhang Y, Li Z, Li X, Zhao C. Docetaxel population pharmacokinetic modelli
 
 ### Reviewer guidance
 
-**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
+**CLnorm has no unit.**
 
-Extracted — docetaxel: CL 53.4 L/h, V1 48.2 L, Q 0.42 L/h, V2 0.06 L, allometric_exponent -0.71.
+Without a unit the value cannot be converted, so the model cannot use it. Extracted — docetaxel: CL 38 L/h, V1 5.75 L, Q 41.8 L/h, V2 268 L, CLnorm 1.04.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl].value`: this record has 53.40, the second reading 52.42; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| CL (L/h) | `Q22` · CL | 53.40 | L/h | 1.483e-05 | m3/s | l/h | exact (1) | t2:row2:col1, t2:row2:col2, t2:row2:col4, t2:row2:col6, t2:row2:col8 |
-| Vc (L) | `Q63` · V1 | 48.21 | L | 0.04821 | m3 | l | exact (1) | t2:row3:col1, t2:row3:col2, t2:row3:col4, t2:row3:col6, t2:row3:col8 |
-| Q (L/h) | `Q30` · Q | 0.42 | L/h | 1.167e-07 | m3/s | l/h | exact (1) | t2:row4:col1, t2:row4:col2, t2:row4:col4, t2:row4:col6, t2:row4:col8 |
-| Vp (L) | `Q64` · V2 | 0.06 | L | 6e-05 | m3 | l | exact (1) | t2:row5:col1, t2:row5:col2, t2:row5:col4, t2:row5:col6, t2:row5:col8 |
-| fAge-CL | `Q319` · allometric_exponent | -0.71 |  |  |  |  | llm_corrected (0.6) | t2:row6:col1, t2:row6:col2, t2:row6:col6 |
+| CL (L/h) | `Q22` · CL | 37.99 | L/h | 1.055e-05 | m3/s | l/h | exact (1) | t2:row2:col1, t2:row2:col2, t2:row2:col4, t2:row2:col6, t2:row2:col8 |
+| Vc (L) | `Q63` · V1 | 5.75 | L | 0.00575 | m3 | l | exact (1) | t2:row3:col1, t2:row3:col2, t2:row3:col4, t2:row3:col6, t2:row3:col8 |
+| Q (L/h) | `Q30` · Q | 41.83 | L/h | 1.162e-05 | m3/s | l/h | exact (1) | t2:row4:col1, t2:row4:col2, t2:row4:col4, t2:row4:col6, t2:row4:col8 |
+| Vp (L) | `Q64` · V2 | 268.15 | L | 0.2681 | m3 | l | exact (1) | t2:row5:col1, t2:row5:col2, t2:row5:col4, t2:row5:col6, t2:row5:col8 |
+| fBSA-CL | `Q354` · CLnorm | 1.04 |  |  |  |  | llm_corrected (0.6) | t2:row8:col1, t2:row8:col2, t2:row8:col6 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -82,8 +82,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 **Interpretation flags:**
 - table section residual_error: 'σ' routed out of structural estimates ('Residual error (proportional error, CV%)')
+- dropped 'fAge-CL' → Q22 = -0.71: a clearance of -0.71 is not a parameter value (source ['t2:row6:col1', 't2:row6:col2', 't2:row6:col6'])
 - dropped duplicate Q22 ('fBMI-CL', value '1.35') — already have one for this compound
-- dropped duplicate Q22 ('fBSA-CL', value '1.04') — already have one for this compound
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=docetaxel
 
 **Extraction notes:**
@@ -142,11 +142,12 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['t2:row4:col1', 't2:row4:col2', 't2:row4:col4', 't2:row4:col6', 't2:row4:col8'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['t2:row3:col1', 't2:row3:col2', 't2:row3:col4', 't2:row3:col6', 't2:row3:col8'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['t2:row5:col1', 't2:row5:col2', 't2:row5:col4', 't2:row5:col6', 't2:row5:col8'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 53.4 | ['t2:row2:col1', 't2:row2:col2', 't2:row2:col4', 't2:row2:col6', 't2:row2:col8'] |
+| C5_unit_missing_Q354 | fail | [length] ** 3 / [time] |  | ['t2:row8:col1', 't2:row8:col2', 't2:row8:col6'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 37.99 | ['t2:row2:col1', 't2:row2:col2', 't2:row2:col4', 't2:row2:col6', 't2:row2:col8'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 53.4 L/h | ['t2:row2:col1', 't2:row2:col2', 't2:row2:col4', 't2:row2:col6', 't2:row2:col8'] |
-| C9_phys_window_Q63 | pass | volume within physiological range | 48.2 L | ['t2:row3:col1', 't2:row3:col2', 't2:row3:col4', 't2:row3:col6', 't2:row3:col8'] |
-| C9_phys_window_Q64 | fail | volume within physiological range | 0.06 L | ['t2:row5:col1', 't2:row5:col2', 't2:row5:col4', 't2:row5:col6', 't2:row5:col8'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 38 L/h | ['t2:row2:col1', 't2:row2:col2', 't2:row2:col4', 't2:row2:col6', 't2:row2:col8'] |
+| C9_phys_window_Q63 | pass | volume within physiological range | 5.75 L | ['t2:row3:col1', 't2:row3:col2', 't2:row3:col4', 't2:row3:col6', 't2:row3:col8'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 268 L | ['t2:row5:col1', 't2:row5:col2', 't2:row5:col4', 't2:row5:col6', 't2:row5:col8'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -158,9 +159,20 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

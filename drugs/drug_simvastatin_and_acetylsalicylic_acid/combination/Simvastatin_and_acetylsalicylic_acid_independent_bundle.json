@@ -1,0 +1,126 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Simvastatin_and_acetylsalicylic_acid_independent",
+ "combination": "drug_simvastatin_and_acetylsalicylic_acid",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 4,
+   "dose_mg": 20.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_simvastatin",
+   "drugbank_id": "DB00641",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Simvastatin_Kaleem2018_simvastatin_20_mg_alone",
+   "molar_mass_kg_per_mol": 0.4185662,
+   "name": "simvastatin",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_simvastatin/Simvastatin_Kaleem2018_simvastatin_20_mg_alone",
+   "paramsurl": "drugs/drug_simvastatin_and_acetylsalicylic_acid/combination/Simvastatin_Kaleem2018_simvastatin_20_mg_alone_params.json",
+   "population": "healthy adult male subjects",
+   "record_key": "Kaleem_2018::simvastatin_20_mg_alone",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": "Simvastatin_Kaleem2018_simvastatin_20_mg_with_clarithromycin",
+   "selection_reason": "ranked first: needs_review, healthy adult male subjects, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  },
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 2,
+   "dose_mg": 100.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_acetylsalicylic_acid",
+   "drugbank_id": "DB00945",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "AcetylsalicylicAcid_Koh2025_reference",
+   "molar_mass_kg_per_mol": 0.1801574,
+   "name": "acetylsalicylic acid",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Koh2025_reference",
+   "paramsurl": "drugs/drug_simvastatin_and_acetylsalicylic_acid/combination/AcetylsalicylicAcid_Koh2025_reference_params.json",
+   "population": "healthy Korean adults",
+   "record_key": "Koh_2025::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": "AcetylsalicylicAcid_Shi2008_reference",
+   "selection_reason": "ranked first: needs_review, healthy Korean adults, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  }
+ ],
+ "generic_name": "simvastatin and acetylsalicylic acid",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "CYP2C9",
+    "drug_a": "acetylsalicylic_acid",
+    "drug_b": "simvastatin",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "inhibitor"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "CYP2C19",
+    "drug_a": "acetylsalicylic_acid",
+    "drug_b": "simvastatin",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inducer"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "ABCB1",
+    "drug_a": "acetylsalicylic_acid",
+    "drug_b": "simvastatin",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inducer",
+     "modulator",
+     "substrate"
+    ],
+    "roles_b": [
+     "inhibitor"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 86400.0,
+ "warnings": [
+  "population differs: healthy Korean adults vs healthy adult male subjects",
+  "doses not from the product label: simvastatin paper, acetylsalicylic acid paper",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): ABCB1, CYP2C19, CYP2C9",
+  "needs review: simvastatin, acetylsalicylic acid"
+ ],
+ "weight_kg": 70.0
+}

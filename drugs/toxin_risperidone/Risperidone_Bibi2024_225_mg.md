@@ -35,6 +35,8 @@ Bibi D, Bilgraer R, Steiner L, Hallak H. Physiologically-Based Pharmacokinetic M
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_risperidone fr_risperidone cl_risperidone v_risperidone kabs_risperidone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Time lag (h) | tlag | 0.095 | h |
@@ -42,6 +44,8 @@ Bibi D, Bilgraer R, Steiner L, Hallak H. Physiologically-Based Pharmacokinetic M
 | CLbv | CL | 0.312 | L/h/kg |
 | apical compartment volume | V | 0.2 | mL |
 | KaSC-RIS | kabs | 2.84 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_risperidone/Risperidone_Bibi2024_225_mg/Risperidone_Bibi2024_225_mg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -143,5 +147,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brisperidone%5D%20Risperidone_Bibi2024_225_mg&body=Drug%3A%20risperidone%0ARecord%3A%20Risperidone_Bibi2024_225_mg%0APaper%3A%20Bibi_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_risperidone/Risperidone_Bibi2024_225_mg%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brisperidone%5D%20Risperidone_Bibi2024_225_mg&amp;body=Drug%3A%20risperidone%0ARecord%3A%20Risperidone_Bibi2024_225_mg%0APaper%3A%20Bibi_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_risperidone%2FRisperidone_Bibi2024_225_mg%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 01:51 UTC</sub>

@@ -12,6 +12,30 @@
  "paper_doses_mg": [
   700.0
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Yang_2025:results_prose",
+    "value_si": 7.471799999999999e-06
+   },
+   {
+    "source": "Yang_2025:results_prose",
+    "value_si": 9.916e-06
+   },
+   {
+    "source": "Yang_2025:results_prose",
+    "value_si": 1.7092999999999999e-06
+   },
+   {
+    "source": "Yang_2025:results_prose",
+    "value_si": 1.2843e-06
+   },
+   {
+    "source": "Yang_2025:results_prose",
+    "value_si": 9.391e-07
+   }
+  ]
+ },
  "parameters": {
   "A[1]": 1.0,
   "MM": 0.6457459999999999,

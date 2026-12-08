@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Boric acid (H3BO3)&quot;,&quot;href&quot;:&quot;drugs/toxin_boric_acid_h3bo3/&quot;},{&quot;label&quot;:&quot;Pahl_2001 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;BoricAcidH3bo3_Murray1998_reference&quot;,&quot;label&quot;:&quot;Murray_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_boric_acid_h3bo3/BoricAcidH3bo3_Murray1998_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BoricAcidH3bo3_Schou1984_reference&quot;,&quot;label&quot;:&quot;Schou_1984_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_boric_acid_h3bo3/BoricAcidH3bo3_Schou1984_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BoricAcidH3bo3_Usuda1998_reference&quot;,&quot;label&quot;:&quot;Usuda_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_boric_acid_h3bo3/BoricAcidH3bo3_Usuda1998_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;BoricAcidH3bo3_Murray1998_reference&quot;,&quot;label&quot;:&quot;Murray_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_boric_acid_h3bo3/BoricAcidH3bo3_Murray1998_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BoricAcidH3bo3_Schou1984_reference&quot;,&quot;label&quot;:&quot;Schou_1984_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_boric_acid_h3bo3/BoricAcidH3bo3_Schou1984_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BoricAcidH3bo3_Usuda1998_reference&quot;,&quot;label&quot;:&quot;Usuda_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_boric_acid_h3bo3/BoricAcidH3bo3_Usuda1998_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> No kinetic quantity like half-life, rate constant, or volume was recorded for the single-compartment boric acid model.
 
 <div class="pk-model-meta" hidden drug="Boric acid (H3BO3)" model-id="BoricAcidH3bo3_Pahl2001_reference" status="rejected" stale="false" population="pregnant and nonpregnant women" measured-compound="Boron" parameterization="mechanistic" topology="1C"></div>
 
@@ -51,9 +51,13 @@ Pahl MV, Culver BD, Strong PL, Murray FJ, Vaziri ND. The effect of pregnancy on 
 
 ### Reviewer guidance
 
+**No kinetic quantity like half-life, rate constant, or volume was recorded for the single-compartment boric acid model.**
+
+The record was built from the paper's abstract alone, so the reported summary statistics stood in for a fitted model. This caused all true kinetic quantities like half-life or rate constant to be missing from the record. The only number extracted was a renal clearance of 68.3 ml/min/1.73 m(2) for Boron. Extracted — Boron: CLR 68.3 ml/min/1.73 m(2).
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Boron (dietary), the second reading Boric acid (H3BO3); it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

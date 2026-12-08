@@ -31,6 +31,8 @@ Devreese M, Broekaert N, De Mil T, Fraeyman S, De Backer P, Croubels S. Pilot to
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_enniatin_b1 t1_2_enniatin_b1 t1_2_enniatin_b1_2 cl_enniatin_b1 v_enniatin_b1 tlag_enniatin_b1"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T 1/2a | t1/2z | 0.15 | h |
@@ -39,6 +41,8 @@ Devreese M, Broekaert N, De Mil T, Fraeyman S, De Backer P, Croubels S. Pilot to
 | The systemic clearance | CL | 6.5 | L/h/kg |
 | a volume of distribution (VD) of | V | 33.9 | L/kg |
 | ENNB | tlag | 9.6 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_enniatin_b/EnniatinB_Devreese2014_reference/EnniatinB_Devreese2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -135,6 +139,7 @@ The model uses a retention structure but does not define the transfer parameters
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_enniatin_b/EnniatinB_Devreese2014_reference/EnniatinB_Devreese2014_reference_sbml.zip" download>EnniatinB_Devreese2014_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_enniatin_b/EnniatinB_Devreese2014_reference/EnniatinB_Devreese2014_reference_cellml.zip" download>EnniatinB_Devreese2014_reference_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -163,5 +168,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Benniatin_b%5D%20EnniatinB_Devreese2014_reference&body=Drug%3A%20enniatin_b%0ARecord%3A%20EnniatinB_Devreese2014_reference%0APaper%3A%20Devreese_2014%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_enniatin_b/EnniatinB_Devreese2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Benniatin_b%5D%20EnniatinB_Devreese2014_reference&amp;body=Drug%3A%20enniatin_b%0ARecord%3A%20EnniatinB_Devreese2014_reference%0APaper%3A%20Devreese_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_enniatin_b%2FEnniatinB_Devreese2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-18 23:27 UTC</sub>

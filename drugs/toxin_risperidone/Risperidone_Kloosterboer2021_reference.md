@@ -29,6 +29,8 @@ Kloosterboer SM, de Winter BCM, Reichart CG, Kouijzer MEJ, de Kroon MMJ, van Daa
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_risperidone kabs_risperidone v1_f_risperidone v2_f_risperidone q_f_risperidone cl_f_risperidone cl_risperidone v1_f_9_hydroxyrisperidone cl_f_9_hydroxyrisperidone clm_f_9_hydroxyrisperidone"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | t_lag (h) | tlag | 0.42 | h |  |
@@ -41,6 +43,8 @@ Kloosterboer SM, de Winter BCM, Reichart CG, Kouijzer MEJ, de Kroon MMJ, van Daa
 | V_CM/F^a (L/70 kg) | V1/F | 111 | L/70 kg |  |
 | CL_M/F^a (L/h/70 kg) | CL/F | 5.19 | L/h/70 kg |  |
 | IPV CL_M | CLm/F | 28 |  | 12 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_risperidone/Risperidone_Kloosterboer2021_reference/Risperidone_Kloosterboer2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -145,5 +149,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brisperidone%5D%20Risperidone_Kloosterboer2021_reference&body=Drug%3A%20risperidone%0ARecord%3A%20Risperidone_Kloosterboer2021_reference%0APaper%3A%20Kloosterboer_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_risperidone/Risperidone_Kloosterboer2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brisperidone%5D%20Risperidone_Kloosterboer2021_reference&amp;body=Drug%3A%20risperidone%0ARecord%3A%20Risperidone_Kloosterboer2021_reference%0APaper%3A%20Kloosterboer_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_risperidone%2FRisperidone_Kloosterboer2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 01:51 UTC</sub>

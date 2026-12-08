@@ -33,6 +33,8 @@ Ahlström C, Peletier LA, Jansson-Löfmark R, Gabrielsson J. Feedback modeling o
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vmax_nicotinic_acid km_nicotinic_acid v1_nicotinic_acid q_nicotinic_acid v_nicotinic_acid cl_nicotinic_acid v2_nicotinic_acid kabs_nicotinic_acid"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | V max1 (μmol min−1 kg−1) | Vmax | 0.0573 | μmol min−1 kg−1 | 1.57 |  |
@@ -43,6 +45,8 @@ Ahlström C, Peletier LA, Jansson-Löfmark R, Gabrielsson J. Feedback modeling o
 | Vitamin B 2 Control participants | CL | 1.87 | ml/min |  |  |
 | Vp (L kg-1) | V2 | 0.393 | L kg-1 |  |  |
 | ka (h-1) | kabs | 4.27 | h-1 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_nicotinic_acid/NicotinicAcid_Ahlstrm2011_reference/NicotinicAcid_Ahlstrm2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -149,5 +153,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnicotinic_acid%5D%20NicotinicAcid_Ahlstrm2011_reference&body=Drug%3A%20nicotinic_acid%0ARecord%3A%20NicotinicAcid_Ahlstrm2011_reference%0APaper%3A%20Ahlstr%C3%B6m_2011%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_nicotinic_acid/NicotinicAcid_Ahlstrm2011_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnicotinic_acid%5D%20NicotinicAcid_Ahlstrm2011_reference&amp;body=Drug%3A%20nicotinic_acid%0ARecord%3A%20NicotinicAcid_Ahlstrm2011_reference%0APaper%3A%20Ahlstr%C3%B6m_2011%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_nicotinic_acid%2FNicotinicAcid_Ahlstrm2011_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 00:21 UTC</sub>

@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper reports that high cumulative exposure to cyanazine, measured as intensity-weighted lifetime days, is associated with a statistically significant increased risk of renal cell carcinoma (RCC) with a rate ratio of 1.59 (95% CI: 1.05, 2.39) for a 10-year lag and 1.61 (95% CI: 1.03, 2.50) for a 20-year lag. This epidemiological analysis does not provide a specific pharmacodynamic model, mechanism of action, or potency parameters such as IC50 or Emax.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Andreotti_2020`
 - **model family:** `categorical`
 - **driver:** `dose_only`
@@ -65,6 +69,7 @@ Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

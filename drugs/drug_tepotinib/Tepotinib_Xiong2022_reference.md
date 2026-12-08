@@ -1,12 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01E&quot;,&quot;href&quot;:&quot;atc/L01E.md&quot;},{&quot;label&quot;:&quot;tepotinib&quot;,&quot;href&quot;:&quot;drugs/drug_tepotinib/&quot;},{&quot;label&quot;:&quot;Xiong_2022 \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tepotinib_Hu2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Hu_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tepotinib/Tepotinib_Hu2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tepotinib_Xiong2022_reference&quot;,&quot;label&quot;:&quot;Xiong_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tepotinib/Tepotinib_Xiong2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # tepotinib — `Tepotinib_Xiong2022_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> Q/F and CL have no unit.
+> The covariate scenarios were not simulated; t3_topology_template.
 
 <div class="pk-model-meta" hidden drug="tepotinib" model-id="Tepotinib_Xiong2022_reference" status="needs_review" stale="false" population="patients with cancer and healthy participants" measured-compound="tepotinib" parameterization="apparent" topology="parent_metabolite"></div>
 
@@ -22,30 +23,28 @@ Xiong W, Papasouliotis O, Jonsson EN, Strotmann R, Girard P. Population pharmaco
 
 ## Model
 
-**Structure:** parent + metabolite; no model was built for this record.  
-**Parameterization:** CL/F, Q/F, Q2/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 15 extracted, plus 6 covariate effects.  
-**Availability:** No model was generated from this record.
+**Structure:** 3-compartment, oral mammillary model — template `PK_3C_enteral`.  
+**Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 10 extracted, plus 6 covariate effects.  
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_tepotinib/Tepotinib_Xiong2022_reference/Tepotinib_Xiong2022_reference.svg" alt="Tepotinib_Xiong2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_tepotinib v1_f_tepotinib kabs_tepotinib q2_f_tepotinib v2_f_tepotinib d1_tepotinib equation_variable_tepotinib fab_tepotinib frel_tepotinib egfr_at_baseline_covariate_on_clpar_f_tepotinib body_weight_at_baseline_covariate_on_fpar_tepotinib q_f_tepotinib serum_albumin_at_baseline_covariate_on_qpar_f_tepotinib cl_msc2571109a v1_msc2571109a q_msc2571109a v2_msc2571109a egfr_at_baseline_covariate_on_clmet_msc2571109a body_weight_at_baseline_covariate_on_clmet_msc2571109a cl_msc2571109a_2 fm_msc2571109a theta_v1_f_age_tepotinib"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_tepotinib v1_f_tepotinib kabs_tepotinib q_f_tepotinib v2_f_tepotinib d1_tepotinib egfr_at_baseline_covariate_on_clpar_f_tepotinib body_weight_at_baseline_covariate_on_fpar_tepotinib serum_albumin_at_baseline_covariate_on_qpar_f_tepotinib cl_msc2571109a v1_msc2571109a q_msc2571109a v2_msc2571109a egfr_at_baseline_covariate_on_clmet_msc2571109a body_weight_at_baseline_covariate_on_clmet_msc2571109a theta_v1_f_age_tepotinib"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLpar/Fa (L/h) | CL/F | 20.4 | L/h |
 | Vc,par/Fa (L) | V1/F | 1020 | L |
 | ka (h−1) | kabs | 0.278 | h−1 |
-| Qpar/Fa (L/h) | Q2/F | 1.32 | L/h |
+| Qpar/Fa (L/h) | Q/F | 1.32 | L/h |
 | Vp,par/Fa (L) | V2/F | 1180 | L |
 | D1 (h) | D1 | 4.09 | h |
-| Fasting state covariate on D1 | equation variable | -0.370 |  |
-| DOSE covariate on Fpar (/100 mg) | Fab | -0.0412 |  |
-| Fasting state covariate on Fpar | Frel | -0.209 |  |
 | egfr_at_baseline_covariate_on_clpar_f | egfr_at_baseline_covariate_on_clpar_f | 0.199 |  |
 | body_weight_at_baseline_covariate_on_fpar | body_weight_at_baseline_covariate_on_fpar | -0.475 |  |
-| INR at baseline covariate on Qpar/F | Q/F | 3.81 |  |
 | serum_albumin_at_baseline_covariate_on_qpar_f | serum_albumin_at_baseline_covariate_on_qpar_f | 4.14 |  |
 | CLmeta (L/h) | CL | 40.2 | L/h |
 | Vc, meta (L) | V1 | 131 | L |
@@ -53,15 +52,17 @@ Xiong W, Papasouliotis O, Jonsson EN, Strotmann R, Girard P. Population pharmaco
 | Vp, meta (L) | V2 | 152 | L |
 | egfr_at_baseline_covariate_on_clmet | egfr_at_baseline_covariate_on_clmet | 0.311 |  |
 | body_weight_at_baseline_covariate_on_clmet | body_weight_at_baseline_covariate_on_clmet | -0.696 |  |
-| Non-small cell lung cancer covariate on CLmet | CL | 0.498 |  |
-| Hepatocellular carcinoma covariate on FM | fm | -0.398 |  |
 | theta_v1_f_age | theta_v1_f_age | 0.219 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tepotinib/Tepotinib_Xiong2022_reference/Tepotinib_Xiong2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by qwen3.8-27b (not confirmed, agreement 0.733). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by qwen3.8-27b (not confirmed, agreement 0.733). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -71,13 +72,13 @@ Xiong W, Papasouliotis O, Jonsson EN, Strotmann R, Girard P. Population pharmaco
 
 ### Reviewer guidance
 
-**Q/F and CL have no unit.**
+**The covariate scenarios were not simulated; t3_topology_template.**
 
-Without a unit the value cannot be converted, so the model cannot use it. Extracted — tepotinib: CL/F 20.4 L/h, V1/F 1.02e+03 L, kabs 0.278 h−1, Q2/F 1.32 L/h, V2/F 1.18e+03 L, D1 4.09 h, Fab -0.0412, Frel -0.209, … (+1); MSC2571109A: CL 40.2 L/h, V1 131 L, Q 106 L/h, V2 152 L, CL 0.498, fm -0.398.
+The base model was simulated, not the covariate effects the record defines. Extracted — tepotinib: CL/F 20.4 L/h, V1/F 1.02e+03 L, kabs 0.278 h−1, Q/F 1.32 L/h, V2/F 1.18e+03 L, D1 4.09 h; MSC2571109A: CL 40.2 L/h, V1 131 L, Q 106 L/h, V2 152 L.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of cf1 covariate on fpar: this record has none, the second reading -0.656; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -86,15 +87,11 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 | CLpar/Fa (L/h) | `Q27` · CL/F | 20.4 | L/h | 5.667e-06 | m3/s | l/h | llm (0.6) | Tab3:row3:col1, Tab3:row3:col2 |
 | Vc,par/Fa (L) | `Q290` · V1/F | 1020 | L | 1.02 | m3 | l | llm_corrected (0.6) | Tab3:row4:col1, Tab3:row4:col2 |
 | ka (h−1) | `Q49` · kabs | 0.278 | h−1 | 7.722e-05 | 1/s | 1/h | exact (1) | Tab3:row5:col1, Tab3:row5:col2 |
-| Qpar/Fa (L/h) | `Q80` · Q2/F | 1.32 | L/h | 3.667e-07 | m3/s | l/h | llm (0.6) | Tab3:row6:col1, Tab3:row6:col2 |
+| Qpar/Fa (L/h) | `Q69` · Q/F | 1.32 | L/h | 3.667e-07 | m3/s | l/h | llm (0.6) | Tab3:row6:col1, Tab3:row6:col2 |
 | Vp,par/Fa (L) | `Q82` · V2/F | 1180 | L | 1.18 | m3 | l | llm_corrected (0.6) | Tab3:row7:col1, Tab3:row7:col2 |
 | D1 (h) | `Q310` · D1 | 4.09 | h | 1.472e+04 | s | h | exact (1) | Tab3:row8:col1, Tab3:row8:col2 |
-| Fasting state covariate on D1 | `Q900` · equation variable | -0.370 |  |  |  |  | llm_corrected (0.6) | Tab3:row10:col1, Tab3:row10:col2 |
-| DOSE covariate on Fpar (/100 mg) | `Q40` · Fab | -0.0412 |  |  |  |  | llm (0.6) | Tab3:row11:col1, Tab3:row11:col2 |
-| Fasting state covariate on Fpar | `Q87` · Frel | -0.209 |  |  |  |  | llm (0.6) | Tab3:row12:col1, Tab3:row12:col2 |
 | egfr_at_baseline_covariate_on_clpar_f | `Q900` · egfr_at_baseline_covariate_on_clpar_f | 0.199 |  |  |  |  |  | Tab3:row20:col1, Tab3:row20:col2 |
 | body_weight_at_baseline_covariate_on_fpar | `Q900` · body_weight_at_baseline_covariate_on_fpar | -0.475 |  |  |  |  |  | Tab3:row25:col1, Tab3:row25:col2 |
-| INR at baseline covariate on Qpar/F | `Q69` · Q/F | 3.81 |  |  |  |  | llm_corrected (0.6) | Tab3:row27:col1, Tab3:row27:col2 |
 | serum_albumin_at_baseline_covariate_on_qpar_f | `Q900` · serum_albumin_at_baseline_covariate_on_qpar_f | 4.14 |  |  |  |  |  | Tab3:row28:col1 |
 | CLmeta (L/h) | `Q22` · CL | 40.2 | L/h | 1.117e-05 | m3/s | l/h | exact (1) | Tab3:row42:col1, Tab3:row42:col2 |
 | Vc, meta (L) | `Q63` · V1 | 131 | L | 0.131 | m3 | l | exact (1) | Tab3:row43:col1, Tab3:row43:col2 |
@@ -102,8 +99,6 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 | Vp, meta (L) | `Q64` · V2 | 152 | L | 0.152 | m3 | l | exact (1) | Tab3:row45:col1, Tab3:row45:col2 |
 | egfr_at_baseline_covariate_on_clmet | `Q900` · egfr_at_baseline_covariate_on_clmet | 0.311 |  |  |  |  |  | Tab3:row46:col1, Tab3:row46:col2 |
 | body_weight_at_baseline_covariate_on_clmet | `Q900` · body_weight_at_baseline_covariate_on_clmet | -0.696 |  |  |  |  |  | Tab3:row47:col1, Tab3:row47:col2 |
-| Non-small cell lung cancer covariate on CLmet | `Q22` · CL | 0.498 |  |  |  |  | llm (0.6) | Tab3:row48:col1, Tab3:row48:col2 |
-| Hepatocellular carcinoma covariate on FM | `Q45` · fm | -0.398 |  |  |  |  | llm_confirmed (0.6) | Tab3:row49:col1, Tab3:row49:col2 |
 | theta_v1_f_age | `Q900` · theta_v1_f_age | 0.219 |  |  |  |  |  | Tab3:row29:col1, Tab3:row29:col2 |
 
 <details class="legend">
@@ -113,36 +108,45 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 
 ## Departures & gaps
 
+**Deviations:**
+- `defaulted_parameters`: ['Tlag']
+- `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
+
 **Interpretation flags:**
 - dropped unlinked row (NIL): 'Relative Fpar (CV)' — extend the ontology if this is a real PK parameter (source ['Tab3:row9:col1'])
-- dropped duplicate Q87 ('High-fat meal covariate on Fpar', value '0.320') — already have one for this compound
-- dropped duplicate Q87 ('CF1 covariate on Fpar', value '-0.656') — already have one for this compound
-- dropped duplicate Q87 ('TF3 covariate on Fpar', value '0.154') — already have one for this compound
-- dropped duplicate Q49 ('Fasting state covariate on ka', value '-0.561') — already have one for this compound
+- dropped unlinked row (NIL): 'Fasting state covariate on D1' — extend the ontology if this is a real PK parameter (source ['Tab3:row10:col1', 'Tab3:row10:col2'])
+- dropped unlinked row (NIL): 'DOSE covariate on Fpar (/100 mg)' — extend the ontology if this is a real PK parameter (source ['Tab3:row11:col1', 'Tab3:row11:col2'])
+- dropped unlinked row (NIL): 'Fasting state covariate on Fpar' — extend the ontology if this is a real PK parameter (source ['Tab3:row12:col1', 'Tab3:row12:col2'])
+- dropped unlinked row (NIL): 'High-fat meal covariate on Fpar' — extend the ontology if this is a real PK parameter (source ['Tab3:row13:col1', 'Tab3:row13:col2'])
+- dropped unlinked row (NIL): 'CF1 covariate on Fpar' — extend the ontology if this is a real PK parameter (source ['Tab3:row14:col1', 'Tab3:row14:col2'])
+- dropped unlinked row (NIL): 'TF3 covariate on Fpar' — extend the ontology if this is a real PK parameter (source ['Tab3:row15:col1', 'Tab3:row15:col2'])
+- dropped unlinked row (NIL): 'Fasting state covariate on ka' — extend the ontology if this is a real PK parameter (source ['Tab3:row16:col1', 'Tab3:row16:col2'])
 - dropped unlinked row (NIL): 'CF1 covariate on ka' — extend the ontology if this is a real PK parameter (source ['Tab3:row17:col1', 'Tab3:row17:col2'])
-- dropped duplicate Q49 ('TF1 covariate on ka', value '0.305') — already have one for this compound
-- dropped unlinked row (NIL): 'TF1* covariate on ka' — extend the ontology if this is a real PK parameter (source ['Tab3:row19:col1', 'Tab3:row19:col2'])
+- dropped unlinked row (NIL): 'TF1 covariate on ka' — extend the ontology if this is a real PK parameter (source ['Tab3:row18:col1', 'Tab3:row18:col2'])
+- dropped duplicate Q49 ('TF1* covariate on ka', value '0.674') — already have one for this compound
 - covariate level 'eGFR at baseline covariate on CLpar/F' → Q900:egfr_at_baseline_covariate_on_clpar_f = 0.199 (linear_fractional on Q27)
-- dropped duplicate Q27 ('Hepatocellular carcinoma covariate on CLpar/F', value '0.130') — already have one for this compound
-- dropped duplicate Q27 ('Colorectal cancer covariate on CLpar/F', value '-0.281') — already have one for this compound
-- dropped duplicate Q27 ('μ-Opioids covariate on CLpar/F', value '-0.167') — already have one for this compound
-- dropped duplicate Q310 ('NCI-ODG class &gt; 0 covariate (liver dysfunction) on D1', value '-0.332') — already have one for this compound
+- dropped unlinked row (NIL): 'Hepatocellular carcinoma covariate on CLpar/F' — extend the ontology if this is a real PK parameter (source ['Tab3:row21:col1', 'Tab3:row21:col2'])
+- dropped unlinked row (NIL): 'Colorectal cancer covariate on CLpar/F' — extend the ontology if this is a real PK parameter (source ['Tab3:row22:col1', 'Tab3:row22:col2'])
+- dropped unlinked row (NIL): 'μ-Opioids covariate on CLpar/F' — extend the ontology if this is a real PK parameter (source ['Tab3:row23:col1', 'Tab3:row23:col2'])
+- dropped unlinked row (NIL): 'NCI-ODG class &gt; 0 covariate (liver dysfunction) on D1' — extend the ontology if this is a real PK parameter (source ['Tab3:row24:col1', 'Tab3:row24:col2'])
 - covariate level 'Body weight at baseline covariate on Fpar' → Q900:body_weight_at_baseline_covariate_on_fpar = -0.475 (linear_fractional on Q27)
-- dropped duplicate Q87 ('NCI-ODG class &gt; 0 covariate on Fpar', value '-0.0729') — already have one for this compound
+- dropped unlinked row (NIL): 'NCI-ODG class &gt; 0 covariate on Fpar' — extend the ontology if this is a real PK parameter (source ['Tab3:row26:col1', 'Tab3:row26:col2'])
+- dropped unlinked row (NIL): 'INR at baseline covariate on Qpar/F' — extend the ontology if this is a real PK parameter (source ['Tab3:row27:col1', 'Tab3:row27:col2'])
 - covariate level 'Serum albumin at baseline covariate on Qpar/F' → Q900:serum_albumin_at_baseline_covariate_on_qpar_f = 4.14 (linear_fractional on Q27)
-- dropped duplicate Q290 ('Non-small cell lung cancer covariate on Vc,par/F', value '-0.232') — already have one for this compound
-- dropped duplicate Q82 ('Patient/participant covariate on Vp,par/F', value '-0.810') — already have one for this compound
+- dropped 'Non-small cell lung cancer covariate on Vc,par/F' → Q290 = -0.232: a volume of -0.232 is not a parameter value (source ['Tab3:row30:col1', 'Tab3:row30:col2'])
+- dropped 'Patient/participant covariate on Vp,par/F' → Q82 = -0.810: a volume of -0.810 is not a parameter value (source ['Tab3:row31:col1', 'Tab3:row31:col2'])
 - dropped unlinked row (NIL): 'Study MS200095-0028 covariate on CLpar/F' — extend the ontology if this is a real PK parameter (source ['Tab3:row32:col1', 'Tab3:row32:col2'])
 - covariate level 'eGFR at baseline covariate on CLmet' → Q900:egfr_at_baseline_covariate_on_clmet = 0.311 (linear_fractional on Q27)
 - covariate level 'Body weight at baseline covariate on CLmet' → Q900:body_weight_at_baseline_covariate_on_clmet = -0.696 (linear_fractional on Q27)
-- dropped duplicate Q30 ('East Asian on Qmet', value '1.40') — already have one for this compound
+- dropped unlinked row (NIL): 'Non-small cell lung cancer covariate on CLmet' — extend the ontology if this is a real PK parameter (source ['Tab3:row48:col1', 'Tab3:row48:col2'])
+- dropped unlinked row (NIL): 'Hepatocellular carcinoma covariate on FM' — extend the ontology if this is a real PK parameter (source ['Tab3:row49:col1', 'Tab3:row49:col2'])
+- dropped unlinked row (NIL): 'East Asian on Qmet' — extend the ontology if this is a real PK parameter (source ['Tab3:row50:col1', 'Tab3:row50:col2'])
 - dropped duplicate Q64 ('Patient/participant covariate on Vp,met', value '2.31') — already have one for this compound
-- dropped duplicate Q63 ('NCI-ODG class &gt; 0 covariate on Vc.met', value '0.520') — already have one for this compound
-- metabolite msc2571109a: Q351→Q22 — the model states fm, so its CL/V are not fm-divided
+- dropped unlinked row (NIL): 'NCI-ODG class &gt; 0 covariate on Vc.met' — extend the ontology if this is a real PK parameter (source ['Tab3:row52:col1', 'Tab3:row52:col2'])
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=tepotinib
 - template fit: PK_3M_9C — formed from central; parent 2, metabolites [2]
-- row roles (LLM): model_class=compartmental; 55/55 row label(s) assigned, 18 linked by role; re-tagged tepotinib→parent ×79, tepotinib→MSC2571109A ×37
-- molar mass: no plausible PubChem entry for 'MSC2571109A' ('Tepotinib M506 metabolite') — left in mass units
+- row roles (LLM): model_class=compartmental; 55/55 row label(s) assigned, 18 linked by role; re-tagged tepotinib→parent ×82, tepotinib→MSC2571109A ×40
+- molar mass: no plausible PubChem entry for 'MSC2571109A' ('R-enantiomer of M506') — left in mass units
 - molar mass: none found for 'MSC2571109A' — its concentrations stay mass-only
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
@@ -183,7 +187,7 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 15 |  |
+| C0_has_structural_params | pass |  | 10 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C2_reference | pass |  |  |  |
@@ -195,10 +199,8 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Tab3:row5:col1', 'Tab3:row5:col2'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Tab3:row43:col1', 'Tab3:row43:col2'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Tab3:row45:col1', 'Tab3:row45:col2'] |
-| C5_dimension_Q80 | pass | [length] ** 3 / [time] |  | ['Tab3:row6:col1', 'Tab3:row6:col2'] |
+| C5_dimension_Q69 | pass | [length] ** 3 / [time] |  | ['Tab3:row6:col1', 'Tab3:row6:col2'] |
 | C5_dimension_Q82 | pass | [length] ** 3 |  | ['Tab3:row7:col1', 'Tab3:row7:col2'] |
-| C5_unit_missing_Q22 | fail | [length] ** 3 / [time] |  | ['Tab3:row48:col1', 'Tab3:row48:col2'] |
-| C5_unit_missing_Q69 | fail | [length] ** 3 / [time] |  | ['Tab3:row27:col1', 'Tab3:row27:col2'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 40.2 L/h | ['Tab3:row42:col1', 'Tab3:row42:col2'] |
@@ -207,6 +209,21 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | C9_phys_window_Q63 | pass | volume within physiological range | 131 L | ['Tab3:row43:col1', 'Tab3:row43:col2'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 152 L | ['Tab3:row45:col1', 'Tab3:row45:col2'] |
 | C9_phys_window_Q82 | pass | volume within physiological range | 1.18e+03 L | ['Tab3:row7:col1', 'Tab3:row7:col2'] |
+
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | note |
+|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
+| T3_output_variable |  | pass | C_central (measured=tepotinib) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 9 scholar param(s) emitted or defaulted | 9 covered | all structural parameters accounted for |
+| T3_topology_template |  | fail | parent_metabolite_central → PK_3M_9C* | PK_3C_enteral | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | skipped |  | 39.66 | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 39.66 | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -221,20 +238,74 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_tepotinib/Tepotinib_Xiong2022_reference/Tepotinib_Xiong2022_reference_modelica.zip" download>Tepotinib_Xiong2022_reference_modelica.zip</a> <span class="pk-size">(5.6 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_tepotinib/Tepotinib_Xiong2022_reference/Tepotinib_Xiong2022_reference_fmi.zip" download>Tepotinib_Xiong2022_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_3C_enteral.fmu" download>PK_3C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_tepotinib/Tepotinib_Xiong2022_reference/Tepotinib_Xiong2022_reference_matlab.zip" download>Tepotinib_Xiong2022_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_tepotinib/Tepotinib_Xiong2022_reference/Tepotinib_Xiong2022_reference_matlab_simbio.zip" download>Tepotinib_Xiong2022_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_tepotinib/Tepotinib_Xiong2022_reference/Tepotinib_Xiong2022_reference_sbml.zip" download>Tepotinib_Xiong2022_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_tepotinib/Tepotinib_Xiong2022_reference/Tepotinib_Xiong2022_reference_cellml.zip" download>Tepotinib_Xiong2022_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_tepotinib/Tepotinib_Xiong2022_reference/Tepotinib_Xiong2022_reference_nlmixr2.zip" download>Tepotinib_Xiong2022_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
-<p>No model archives available.</p>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_3C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | compound | `MM` | 0.4926 | kg/mol |
+| input | dosing | `F` | 1 | 1 |
+| input | dosing | `Tlag` | 0 | s |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 3e-05 | kg |
+| input | model | `Cl` | 5.667e-06 | m3/s |
+| input | model | `VdPerKg` | 0.01457 | m3/kg |
+| input | model | `Vdp2PerKg` | 0.002171 | m3/kg |
+| input | model | `VdpPerKg` | 0.01686 | m3/kg |
+| input | model | `k12` | 3.667e-07 | m3/s |
+| input | model | `k13` | 2.944e-05 | m3/s |
+| input | model | `k21` | 3.667e-07 | m3/s |
+| input | model | `k31` | 2.944e-05 | m3/s |
+| input | model | `ka` | 7.722e-05 | 1/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `central.C` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_3C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Xiong W, Papasouliotis O, Jonsson EN, Strotmann R, Girard P. Population pharmacokinetic analysis of tepotinib, an oral MET kinase inhibitor, including data from the VISION study. Cancer chemotherapy and pharmacology 89(5):655–669 (2022). [doi:10.1007/s00280-022-04423-5](https://doi.org/10.1007/s00280-022-04423-5)
+
+**This record:** Pharmacolibrary, model `Tepotinib_Xiong2022_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_tepotinib/Tepotinib_Xiong2022_reference>
+
+```bibtex
+@misc{pharmacolibrary_TepotinibXiong2022reference,
+  title  = {{Pharmacolibrary model Tepotinib_Xiong2022_reference}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_tepotinib/Tepotinib_Xiong2022_reference},
+  note   = {Parameters from doi:10.1007/s00280-022-04423-5},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 30 mg, single dose, first-order absorption (ka 0.278 /h, F 1). Doses in the paper: 30–1400 mg.
+
+<dbs-fmusim paramsurl="drugs/drug_tepotinib/Tepotinib_Xiong2022_reference/Tepotinib_Xiong2022_reference_params.json" metaurl="assets/fmu/PK_3C_enteral.vr.json" wasmurl="assets/fmu/PK_3C_enteral.js" controlsurl="drugs/drug_tepotinib/Tepotinib_Xiong2022_reference/Tepotinib_Xiong2022_reference_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_3C_enteral` · parameters `Tepotinib_Xiong2022_reference_params.json` · controls `Tepotinib_Xiong2022_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

@@ -30,7 +30,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:40 | 0:02 | 0/0/0 | 0/0/0 | 0/0/0 | 1,887/76 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 19:57 | 0:00 | 0/0/0 | 0/0/0 | 0/0/0 | 1,177/68 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -39,11 +39,22 @@ _not available_
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Lu_2014_ACoP_4.pdf` | Tong Lu et al., Where Top-Down Meets Bottom-Up: Combine… (2014) | popPK | 9 |  |  | The paper describes a Population PK study of pictilisib in humans, but specific numeric parameter values (CL, V, Ka) are not present in the provided abstract evidence. |
+
+<sub>queue written 2026-12-07 19:57 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Cheng_2026_PAGE | irrelevant | 4 | 2 | The paper is a PBPK modeling study focused on food effects that reports fed-to-fasted fold changes and qualitative validation, but lacks explicit quantitative disposition parameter values (CL, V, ka) for pictilisib. |
+| popPK | Lu_2014_ACoP_4 | relevant | 9 | 1 | The paper describes a Population PK study of pictilisib in humans, but specific numeric parameter values (CL, V, Ka) are not present in the provided abstract evidence. |
 
 
 </details>

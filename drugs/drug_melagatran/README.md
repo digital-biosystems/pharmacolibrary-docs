@@ -42,7 +42,7 @@ Melagatran is a direct thrombin inhibitor, a type of blood thinner. It is given 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 15:00 | 4:15 | 1/1/0 | 0/0/0 | 0/0/0 | 45,834/11,264 | ollama / qwen3.8:27b-mtp-q8_0 | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 10:40 | 0:02 | 1/1/0 | 0/0/0 | 0/0/0 | 1,352/76 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -53,17 +53,13 @@ Melagatran is a direct thrombin inhibitor, a type of blood thinner. It is given 
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Bååthe_2006.pdf` | Bååthe S et al., Population pharmacokinetics of melagatr…, Clinical pharmacokinetics (2006) | popPK | 10 | [10.2165/00003088-200645080-00004](https://doi.org/10.2165/00003088-200645080-00004) | [16884319](https://pubmed.ncbi.nlm.nih.gov/16884319) | The paper describes a population PK model for melagatran in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-| `Cullberg_2005.pdf` | Cullberg M et al., Pharmacokinetics of ximelagatran and re…, Clinical pharmacology and t… (2005) | popPK | 10 | [10.1016/j.clpt.2004.11.001](https://doi.org/10.1016/j.clpt.2004.11.001) | [15903126](https://pubmed.ncbi.nlm.nih.gov/15903126) | The abstract explicitly reports population mean clearance (27.3 L/h) and volume of distribution (176 L) for melagatran. |
-| `Eriksson_2003.pdf` | Eriksson UG et al., Pharmacokinetics of melagatran and the…, Clinical pharmacokinetics (2003) | popPK | 10 | [10.2165/00003088-200342070-00006](https://doi.org/10.2165/00003088-200342070-00006) | [12844328](https://pubmed.ncbi.nlm.nih.gov/12844328) | The paper reports a population pharmacokinetic model for melagatran in humans with specific numeric values for clearance and volume of distribution provided in the abstract. |
-| `Bergqvist_2004.pdf` | Bergqvist D et al., Pharmacokinetics, preliminary efficacy…, Clinical drug investigation (2004) | popPK | 8 | [10.2165/00044011-200424030-00001](https://doi.org/10.2165/00044011-200424030-00001) | [17516699](https://pubmed.ncbi.nlm.nih.gov/17516699) | The study reports a one-compartment PK model and bioavailability for melagatran, but specific numeric values for clearance, volume, or half-life are not present in the provided text. |
 | `Bredberg_2003.pdf` | Bredberg E et al., Ximelagatran, an oral direct thrombin i…, Clinical pharmacokinetics (2003) | pgx | 7 | [10.2165/00003088-200342080-00005](https://doi.org/10.2165/00003088-200342080-00005) | [12846597](https://www.ncbi.nlm.nih.gov/pubmed/12846597) | metadata signals extractable PGX data (CYP2C9, PK/PD-context) |
 
-<sub>queue written 2026-10-05 14:56 UTC</sub>
+<sub>queue written 2026-12-07 10:40 UTC</sub>
 
 ## Screened and excluded
 
@@ -74,6 +70,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Bååthe_2006 | relevant | 10 | 2 | The paper describes a population PK model for melagatran in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
 | PGx | Clement_2003 | not_relevant | 0 | 0 | The paper describes in vitro biotransformation mechanisms of ximelagatran to melagatran but does not report any pharmacogenomic effects (gene variants) on PK or PD parameters. |
 | popPK | Elg_1997 | irrelevant | 1 | 0 | The study focuses on enzyme inhibition kinetics (Ki, kon) and antithrombotic efficacy in a rat model, not on the pharmacokinetic disposition parameters (CL, V, ka) of melagatran. |
+| popPK | Huang_2022_PAGE_2 | irrelevant | 1 | 0 | The paper is a methodological study comparing data transformation scales for PK modeling, using melagatran as one of several example drugs, but it does not report specific quantitative PK parameter values for melagatran. |
 | PGx | Nowak_2002 | not_relevant | 0 | 0 | The paper is a general pharmacological review of direct thrombin inhibitors and does not report any pharmacogenomic effects or gene-variant specific PK/PD data for melagatran. |
 | popPK | Nylander_2003 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of platelet activation and does not report pharmacokinetic parameters for melagatran. |
 
@@ -81,5 +78,5 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmelagatran%5D&body=Drug%3A%20melagatran%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_melagatran/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmelagatran%5D&amp;body=Drug%3A%20melagatran%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_melagatran%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-05 14:56 UTC</sub>

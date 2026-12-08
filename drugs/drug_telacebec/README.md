@@ -20,7 +20,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Boles_2025_PAGE_reference](drugs/drug_telacebec/Telacebec_Boles2025_reference.md) | — | 1-compartment (no model) | 5 | Laura Boles et al., A translational PKPD framework for the…, PAGE (2025) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Boles_2025_PAGE_reference](drugs/drug_telacebec/Telacebec_Boles2025_reference.md) | — | 1-compartment (no model) | 5 | Laura Boles et al., A translational PKPD framework for the…, PAGE (2025) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -40,13 +40,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:23 | 0:33 | 0/1/0 | 1/0/0 | 0/0/0 | 25,358/5,738 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 03:23 | 0:33 | 1/0/0 | 1/0/0 | 0/0/0 | 25,358/5,738 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

@@ -35,6 +35,8 @@ Wen Q, Yu S, Wang S, Qin Y, Xia Q, Wang S et al. Impact of intestinal microbiota
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_hydrogen_cyanide tmax_hydrogen_cyanide auc_hydrogen_cyanide t1_2z_hydrogen_cyanide vm_norm_f_hydrogen_cyanide clm_norm_f_hydrogen_cyanide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (μM) | Cmax | 10.1 | μM |
@@ -43,6 +45,8 @@ Wen Q, Yu S, Wang S, Qin Y, Xia Q, Wang S et al. Impact of intestinal microbiota
 | T1/2 (h) | t1/2z | 82.3 | h |
 | Vd (mL•kg−1) | Vm,norm/F | 2192307.7 | mL/kg |
 | CL (mL•h−1 •kg−1) | CLm,norm/F | 20076.9 | mL/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_hydrogen_cyanide/HydrogenCyanide_Wen2022_cn/HydrogenCyanide_Wen2022_cn_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -148,5 +152,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bhydrogen_cyanide%5D%20HydrogenCyanide_Wen2022_cn&body=Drug%3A%20hydrogen_cyanide%0ARecord%3A%20HydrogenCyanide_Wen2022_cn%0APaper%3A%20Wen_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_hydrogen_cyanide/HydrogenCyanide_Wen2022_cn%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bhydrogen_cyanide%5D%20HydrogenCyanide_Wen2022_cn&amp;body=Drug%3A%20hydrogen_cyanide%0ARecord%3A%20HydrogenCyanide_Wen2022_cn%0APaper%3A%20Wen_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_hydrogen_cyanide%2FHydrogenCyanide_Wen2022_cn%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-18 12:10 UTC</sub>

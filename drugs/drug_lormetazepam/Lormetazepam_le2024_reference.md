@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N05C&quot;,&quot;href&quot;:&quot;atc/N05C.md&quot;},{&quot;label&quot;:&quot;lormetazepam&quot;,&quot;href&quot;:&quot;drugs/drug_lormetazepam/&quot;},{&quot;label&quot;:&quot;le_2024 \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lormetazepam_le2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;le_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lormetazepam/Lormetazepam_le2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -18,7 +19,7 @@ le Noble JLML, Shudofsky KN, Foudraine N, Punt N, Janssen PKJ. Pharmacokinetics 
 
 **Population:** mechanically ventilated ICU patients with COVID-19/ARDS · condition COVID-19-associated ARDS requiring mechanical ventilation · age group adult.
 
-**Dosing:** 2 mg, enteral, multiple, every 12 h.
+**Dosing:** 2 mg, oral, multiple, every 12 h.
 
 ## Model
 
@@ -34,9 +35,9 @@ le Noble JLML, Shudofsky KN, Foudraine N, Punt N, Janssen PKJ. Pharmacokinetics 
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| Ka | kabs | 39.4 | 1/h |
-| V/F | V/F | 13.1 | L |
-| CL/F | CL/F | 12.9 |  |
+| Ka | kabs | 6.4 | 1/h |
+| V/F | V/F | 207 | L/70 kg |
+| CL/F | CL/F | 14.5 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lormetazepam/Lormetazepam_le2024_reference/Lormetazepam_le2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,7 +55,7 @@ le Noble JLML, Shudofsky KN, Foudraine N, Punt N, Janssen PKJ. Pharmacokinetics 
 
 **CL/F has no unit.**
 
-Without a unit the value cannot be converted, so the model cannot use it. Extracted — lormetazepam: kabs 39.4 1/h, V/F 13.1 L, CL/F 12.9.
+Without a unit the value cannot be converted, so the model cannot use it. Extracted — lormetazepam: kabs 6.4 1/h, V/F 207 L/70 kg, CL/F 14.5.
 
 Independently confirmed by `gpt-oss-120b`.
 
@@ -64,9 +65,9 @@ Independently confirmed by `gpt-oss-120b`.
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| Ka | `Q49` · kabs | 39.4 | 1/h | 0.01094 | 1/s | 1/h | exact (1) | Tab2:row2:col2, Tab2:row2:col3, Tab2:row2:col4, Tab2:row2:col5, Tab2:row2:col6 |
-| V/F | `Q76` · V/F | 13.1 | L | 0.0131 | m3 | L | exact (1) | Tab2:row3:col1, Tab2:row3:col2, Tab2:row3:col3, Tab2:row3:col4, Tab2:row3:col5, Tab2:row3:col6 |
-| CL/F | `Q27` · CL/F | 12.9 |  |  |  |  | exact (1) | Tab2:row4:col1, Tab2:row4:col2, Tab2:row4:col3, Tab2:row4:col4, Tab2:row4:col5, Tab2:row4:col6 |
+| Ka | `Q49` · kabs | 6.4 | 1/h | 0.001778 | 1/s | 1/h | exact (1) | Tab2:row2:col2, Tab2:row2:col3, Tab2:row2:col4, Tab2:row2:col5, Tab2:row2:col6 |
+| V/F | `Q76` · V/F | 207 | L/70 kg | 0.207 | m3 | L | exact (1) | Tab2:row3:col1, Tab2:row3:col2, Tab2:row3:col3, Tab2:row3:col4, Tab2:row3:col5, Tab2:row3:col6 |
+| CL/F | `Q27` · CL/F | 14.5 |  |  |  |  | exact (1) | Tab2:row4:col1, Tab2:row4:col2, Tab2:row4:col3, Tab2:row4:col4, Tab2:row4:col5, Tab2:row4:col6 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -78,10 +79,10 @@ Independently confirmed by `gpt-oss-120b`.
 **Interpretation flags:**
 - column 'bootstrap' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - column 'unit' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
-- routed 'Prop' → Q316 (prop_error) to residual_error — variability estimate, not a structural parameter
-- implicit units: 'Ka' → 1/h (from the paper text: "Abstract states: 'absorption constant (Ka) ... 6.4 h−1'")
-- implicit units: 'V/F' → L (from the paper text: "Abstract states: 'volume of distribution (Vd/F) ... 207 L/70 kg', indicating volume units of L")
-- implicit units: 'CL/F' — the LLM proposed 'L/h/kg^0.75', whose dimension does not fit Q27; left unset
+- dropped unlinked row (NIL): 'Prop' — extend the ontology if this is a real PK parameter (source ['Tab2:row5:col2', 'Tab2:row5:col4', 'Tab2:row5:col5'])
+- implicit units: 'Ka' → 1/h (from the paper text: 'The abstract explicitly states: "The primary PK parameters... for absorption constant (Ka), volume of distribution (Vd/F')
+- implicit units: 'V/F' → L/70 kg (from the paper text: 'The abstract explicitly states: "The primary PK parameters... for absorption constant (Ka), volume of distribution (Vd/F')
+- implicit units: 'CL/F' — the LLM proposed 'L/h/kg0.75', whose dimension does not fit Q27; left unset
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=lormetazepam
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
@@ -110,17 +111,18 @@ _All readers agree on the compared fields of this record._
 
 **Scholar closed-form checks:**
 
-| check | status | expected | obtained | source |
-|---|---|---|---|---|
-| C0_has_structural_params | pass |  | 3 |  |
-| C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Tab2:row2:col2', 'Tab2:row2:col3', 'Tab2:row2:col4', 'Tab2:row2:col5', 'Tab2:row2:col6'] |
-| C5_dimension_Q76 | pass | [length] ** 3 |  | ['Tab2:row3:col1', 'Tab2:row3:col2', 'Tab2:row3:col3', 'Tab2:row3:col4', 'Tab2:row3:col5', 'Tab2:row3:col6'] |
-| C5_unit_missing_Q27 | fail | [length] ** 3 / [time] |  | ['Tab2:row4:col1', 'Tab2:row4:col2', 'Tab2:row4:col3', 'Tab2:row4:col4', 'Tab2:row4:col5', 'Tab2:row4:col6'] |
-| C7_apparent_coherence | pass |  |  |  |
-| C8_topology | pass |  |  |  |
-| C9_phys_window_Q76 | pass | volume within physiological range | 13.1 L | ['Tab2:row3:col1', 'Tab2:row3:col2', 'Tab2:row3:col3', 'Tab2:row3:col4', 'Tab2:row3:col5', 'Tab2:row3:col6'] |
+| check | status | expected | obtained | ratio | tol | source |
+|---|---|---|---|---|---|---|
+| C0_has_structural_params | pass |  | 3 |  |  |  |
+| C0b_disposition_core | pass |  |  |  |  |  |
+| C0c_disposition_complete | pass |  |  |  |  |  |
+| C1_half_life_beta | pass | 10.7 | 9.895 | 0.9248 | 0.25 | reported t½β |
+| C5_dimension_Q49 | pass | 1 / [time] |  |  |  | ['Tab2:row2:col2', 'Tab2:row2:col3', 'Tab2:row2:col4', 'Tab2:row2:col5', 'Tab2:row2:col6'] |
+| C5_dimension_Q76 | pass | [length] ** 3 |  |  |  | ['Tab2:row3:col1', 'Tab2:row3:col2', 'Tab2:row3:col3', 'Tab2:row3:col4', 'Tab2:row3:col5', 'Tab2:row3:col6'] |
+| C5_unit_missing_Q27 | fail | [length] ** 3 / [time] |  |  |  | ['Tab2:row4:col1', 'Tab2:row4:col2', 'Tab2:row4:col3', 'Tab2:row4:col4', 'Tab2:row4:col5', 'Tab2:row4:col6'] |
+| C7_apparent_coherence | pass |  |  |  |  |  |
+| C8_topology | pass |  |  |  |  |  |
+| C9_phys_window_Q76 | pass | volume within physiological range | 207 L |  |  | ['Tab2:row3:col1', 'Tab2:row3:col2', 'Tab2:row3:col3', 'Tab2:row3:col4', 'Tab2:row3:col5', 'Tab2:row3:col6'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -142,6 +144,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Only clearance was extracted — no volume; aUC has no unit.
 
 <div class="pk-model-meta" hidden drug="Simazine" model-id="Simazine_Brandhonneur2020_reference" status="needs_review" stale="false" population="pregnant rats" measured-compound="Simazine" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -55,9 +55,13 @@ Brandhonneur N, Hutin V, Chevrier C, Cordier S, Le Corre P. Maternal and Fetal B
 
 ### Reviewer guidance
 
+**Only clearance was extracted — no volume; aUC has no unit.**
+
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Without a unit the value cannot be converted, so the model cannot use it. Extracted — Atrazine: AUC 300, AUC ratio 2.7; simazine: t1/2z 36.8 min, CL 0.724 L/h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has simazine → diamino-s-chlorotriazine (dact) (metabolism), the second reading none; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -154,6 +158,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

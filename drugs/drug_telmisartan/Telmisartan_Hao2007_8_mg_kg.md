@@ -47,7 +47,7 @@ Hao K, Chen YC, Cao YG, Yu D, Liu XQ, Wang GJ. Pharmacokinetic-pharmacodynamic m
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.833). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,7 +61,7 @@ Hao K, Chen YC, Cao YG, Yu D, Liu XQ, Wang GJ. Pharmacokinetic-pharmacodynamic m
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Chae_2018, Jeong_2025) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (AUMC), so that value has no SI equivalent. Extracted — telmisartan: AUMC 2.09e+03 mmHg·h, CL 22 L/h, V 500 L, kabs 4.53 /h, tlag 0.25 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[*auec].parameter_id`: this record has Q20, the second reading Q88. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[*auec].parameter_id`: this record has Q20, the second reading Q88; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -111,13 +111,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.833 (5/6 fields) | 1 |
+| `gpt-oss-120b` | not confirmed | 0.5 (5/10 fields) | 5 |
 
-<details><summary>1 field discrepancy</summary>
+<details><summary>5 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[*auec].parameter_id` | Q20 | Q88 | mismatch |
+| `gpt-oss-120b` | `parameters[cl]` | 22.04 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ka]` | 4.53 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[tlag]` | 0.25 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[volume of distribution]` | 500.0 |  | only_one_extracted |
 
 </details>
 
@@ -163,6 +167,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

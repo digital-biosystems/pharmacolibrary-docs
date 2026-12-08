@@ -18,9 +18,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> Simvastatin dose exhibits a direct, additive inhibitory effect on LDL-C levels, characterized by a mean Emax of 79.8 mg/dL and an ED50 of 13.1 mg relative to a baseline (E0) of 149.6 mg/dL.
+> Simvastatin reduces LDL-C via a direct dose-dependent Emax inhibitory model, where the drug dose drives the response without an explicit mechanism description in the text. Key parameters for simvastatin are an E0 of 149.6 mg/dL, an Emax of 79.8 mg/dL, and an ED50 of 13.1 mg.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Aggarwal_2024`
 - **model family:** `emax`
@@ -93,6 +93,7 @@ Advisory:
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_simvastatin/Simvastatin_Aggarwal2024_PD_ldl_c/Simvastatin_Aggarwal2024_PD_ldl_c_sbml.zip" download>Simvastatin_Aggarwal2024_PD_ldl_c_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_simvastatin/Simvastatin_Aggarwal2024_PD_ldl_c/Simvastatin_Aggarwal2024_PD_ldl_c_cellml.zip" download>Simvastatin_Aggarwal2024_PD_ldl_c_cellml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -118,5 +119,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsimvastatin%5D%20pd_Aggarwal_2024_LDL_C&body=Drug%3A%20simvastatin%0ARecord%3A%20pd_Aggarwal_2024_LDL_C%0APaper%3A%20Aggarwal_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_simvastatin/pd_Aggarwal_2024_LDL_C%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsimvastatin%5D%20pd_Aggarwal_2024_LDL_C&amp;body=Drug%3A%20simvastatin%0ARecord%3A%20pd_Aggarwal_2024_LDL_C%0APaper%3A%20Aggarwal_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_simvastatin%2Fpd_Aggarwal_2024_LDL_C%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Simvastatin](drugs/toxin_simvastatin/)</sub>

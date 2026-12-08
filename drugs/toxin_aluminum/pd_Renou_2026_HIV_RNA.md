@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The provided excerpts do not describe a pharmacodynamic model, mechanism of action, or any potency and rate parameters for aluminum affecting viral load. Only data collection methods for HIV RNA and CD4 counts are mentioned, with no quantitative PD parameters stated.
+> The provided paper excerpt does not describe any pharmacodynamic model, drug concentration-response relationship, or mechanism of action for the response to aluminum on HIV viral load. Consequently, no potency or rate parameters (such as IC50, EC50, kin, or kout) are stated in the available text.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Renou_2026`
 - **model family:** `unknown`
@@ -49,5 +49,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Baluminum%5D%20pd_Renou_2026_HIV_RNA&body=Drug%3A%20aluminum%0ARecord%3A%20pd_Renou_2026_HIV_RNA%0APaper%3A%20Renou_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_aluminum/pd_Renou_2026_HIV_RNA%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baluminum%5D%20pd_Renou_2026_HIV_RNA&amp;body=Drug%3A%20aluminum%0ARecord%3A%20pd_Renou_2026_HIV_RNA%0APaper%3A%20Renou_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_aluminum%2Fpd_Renou_2026_HIV_RNA%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Aluminum](drugs/toxin_aluminum/)</sub>

@@ -2,23 +2,24 @@
  "dose_source": "paper",
  "model_id": "Propranolol_Takechi2018_reference",
  "molar_masses": {
-  "central.C": 0.2593434
+  "C_central": 0.2593434
  },
  "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "paper_doses_kind": "discrete",
  "paper_doses_mg": [
   70.0,
+  140.0,
   210.0
  ],
  "parameters": {
-  "Cl": 2.547222222222222e-06,
+  "Cl": 2.6194444444444443e-06,
   "F": 1.0,
   "MM": 0.2593434,
   "Tlag": 0.0,
-  "VdPerKg": 0.0019142857142857145,
+  "VdPerKg": 0.0021857142857142856,
   "adminCount": 1.0,
   "adminDuration": 600.0,
   "adminMass": 7e-05,
@@ -26,10 +27,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 10559.04865950394
+  "C_central": 10887.64707590428
  },
  "reference_peaks": {
-  "central.C": 0.0004306746956446288
+  "C_central": 0.0003824095810763776
  },
  "stop_time": 259200.0,
  "template": "PK_1C_enteral",

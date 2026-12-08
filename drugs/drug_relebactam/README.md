@@ -56,7 +56,7 @@ Relebactam is a beta-lactamase inhibitor used in combination with antibiotics to
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 11:46 | 3:08 | 3/0/0 | 0/0/0 | 0/0/0 | 199,496/6,840 | einfracz / qwen3.8-27b | 8 | 0/8 | 8/0 | 0 |
+| 2026-12-07 15:09 | 0:01 | 3/0/0 | 0/0/0 | 0/0/0 | 4,351/102 | einfracz / qwen3.8-27b | 8 | 0/8 | 8/0 | 0 |
 
 ## Coverage
 
@@ -67,15 +67,13 @@ Relebactam is a beta-lactamase inhibitor used in combination with antibiotics to
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Fratoni_2022.pdf` | Fratoni AJ et al., Imipenem/cilastatin/relebactam pharmaco…, The Journal of antimicrobia… (2022) | popPK | 10 | [10.1093/jac/dkac261](https://doi.org/10.1093/jac/dkac261) | [35906810](https://pubmed.ncbi.nlm.nih.gov/35906810) | The paper reports quantitative population pharmacokinetic parameters (CL, Vc, k12, k21) specifically for relebactam in human subjects, and the numeric values are explicitly provided in the results section. |
-| `Shi_2026.pdf` | Shi X et al., Cost-minimizing alternative dosage regi…, European journal of clinica… (2026) | popPK | 6 | [10.1007/s00228-025-03944-1](https://doi.org/10.1007/s00228-025-03944-1) | [41483214](https://pubmed.ncbi.nlm.nih.gov/41483214) | The study involves PK/PD simulations for relebactam, but no specific numeric parameter values (CL, V, etc.) are present in the provided evidence, likely residing in supplementary material or the full text not included here. |
-| `Zhanel_2018.pdf` | Zhanel GG et al., Imipenem-Relebactam and Meropenem-Vabor…, Drugs (2018) | popPK | 5 | [10.1007/s40265-017-0851-9](https://doi.org/10.1007/s40265-017-0851-9) | [29230684](https://pubmed.ncbi.nlm.nih.gov/29230684) | The text reports approximate volume of distribution and half-life for relebactam, but lacks specific clearance values and detailed compartmental parameters, appearing to be a review summarizing data. |
+| `Vaddady_2019_PAGE.pdf` | Pavan Vaddady et al., Application of Bayesian Methodology to…, PAGE (2019) | popPK | 8 |  |  | The study reports qualitative PK model structures and dosing recommendations for pediatric relebactam, but no specific quantitative parameter values (e.g., CL, V) are provided in the evidence. |
 
-<sub>queue written 2026-10-07 11:44 UTC</sub>
+<sub>queue written 2026-12-07 15:09 UTC</sub>
 
 ## Screened and excluded
 
@@ -85,12 +83,14 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Gatti_2023 | irrelevant | 0 | 0 | This is a narrative review discussing PK/PD optimization strategies for novel beta-lactams in general, with no quantitative PK parameters reported for relebactam specifically. |
 | popPK | Lombardi_2024 | irrelevant | 0 | 0 | The paper is a review focusing on the clinical use and efficacy of new antibiotics in liver transplantation, and does not report original quantitative pharmacokinetic parameters (CL, V, ka) for relebactam. |
 | popPK | Lombardi_2026 | irrelevant | 0 | 0 | The paper is a clinical review of antibiotics in lung transplantation that discusses relebactam's efficacy and safety but contains no quantitative pharmacokinetic parameters (CL, V, Q, ka) for relebactam. |
+| popPK | OJeanson_2023_PAGE | irrelevant | 0 | 0 | This is a simulation study using literature-derived parameters; no original quantitative PK parameter values for relebactam are reported in the text. |
 | popPK | Patel_2026 | irrelevant | 3 | 0 | This is an exposure-efficacy analysis that reports PK/PD indices (fAUC/MIC) but does not report underlying quantitative disposition parameters (CL, V, Q, ka) for relebactam, as it relies on a previously developed population PK model cited in reference 21. |
 | popPK | Principe_2022 | irrelevant | 0 | 0 | The paper is a review that discusses relebactam only as part of the imipenem/relebactam combination but provides no quantitative pharmacokinetic parameter values (CL, Vd, etc.) specifically for relebactam. |
 | popPK | Rando_2024 | irrelevant | 2 | 0 | This is a systematic review that does not report original quantitative parameter values for relebactam in the provided text. |
 | popPK | Shen_2023 | irrelevant | 2 | 0 | This is a review article discussing PK/PD modeling strategies and citing data for relebactam but does not report original quantitative parameter values for relebactam in the provided evidence. |
 | popPK | Shi_2026 | relevant | 6 | 1 | The study involves PK/PD simulations for relebactam, but no specific numeric parameter values (CL, V, etc.) are present in the provided evidence, likely residing in supplementary material or the full text not included here. |
 | popPK | Takahashi_2026 | irrelevant | 0 | 0 | The paper is a methodological simulation/study on sampling windows for NCA and does not report specific PK parameters for the subject drug relebactam. |
+| popPK | Vaddady_2019_PAGE | irrelevant | 8 | 0 | The study reports qualitative PK model structures and dosing recommendations for pediatric relebactam, but no specific quantitative parameter values (e.g., CL, V) are provided in the evidence. |
 | popPK | Zhanel_2018 | relevant | 5 | 3 | The text reports approximate volume of distribution and half-life for relebactam, but lacks specific clearance values and detailed compartmental parameters, appearing to be a review summarizing data. |
 
 

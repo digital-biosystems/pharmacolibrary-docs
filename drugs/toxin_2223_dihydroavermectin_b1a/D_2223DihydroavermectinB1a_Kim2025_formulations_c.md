@@ -33,6 +33,8 @@ Kim S, Sayem SAJ, Chae H, Park SW, Gui L, Park SC et al. Comparative pharmacokin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="c0_ivermectin_22_23_dihydroavermectin_b1a kabs_ivermectin_22_23_dihydroavermectin_b1a kel_ivermectin_22_23_dihydroavermectin_b1a t1_2ka_ivermectin_22_23_dihydroavermectin_b1a t1_2z_ivermectin_22_23_dihydroavermectin_b1a v_ivermectin_22_23_dihydroavermectin_b1a cl_f_ivermectin_22_23_dihydroavermectin_b1a tmax_ivermectin_22_23_dihydroavermectin_b1a cmax_ivermectin_22_23_dihydroavermectin_b1a auct_ivermectin_22_23_dihydroavermectin_b1a auc_ivermectin_22_23_dihydroavermectin_b1a aumc_ivermectin_22_23_dihydroavermectin_b1a mrt_ivermectin_22_23_dihydroavermectin_b1a"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A | C0 | 15.11 | ng/mL |
@@ -48,6 +50,8 @@ Kim S, Sayem SAJ, Chae H, Park SW, Gui L, Park SC et al. Comparative pharmacokin
 | AUC0-inf | AUC∞ | 225.78 | ng·h/mL |
 | AUMC | AUMC | 6376.89 | ng·h2/mL |
 | MRT | MRT | 28.24 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_2223_dihydroavermectin_b1a/D_2223DihydroavermectinB1a_Kim2025_formulations_c/D_2223DihydroavermectinB1a_Kim2025_formulations_c_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -183,5 +187,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5B2223_dihydroavermectin_b1a%5D%20D_2223DihydroavermectinB1a_Kim2025_formulations_c&body=Drug%3A%202223_dihydroavermectin_b1a%0ARecord%3A%20D_2223DihydroavermectinB1a_Kim2025_formulations_c%0APaper%3A%20Kim_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_2223_dihydroavermectin_b1a/D_2223DihydroavermectinB1a_Kim2025_formulations_c%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5B2223_dihydroavermectin_b1a%5D%20D_2223DihydroavermectinB1a_Kim2025_formulations_c&amp;body=Drug%3A%202223_dihydroavermectin_b1a%0ARecord%3A%20D_2223DihydroavermectinB1a_Kim2025_formulations_c%0APaper%3A%20Kim_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_2223_dihydroavermectin_b1a%2FD_2223DihydroavermectinB1a_Kim2025_formulations_c%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-11 16:21 UTC</sub>

@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;P01B&quot;,&quot;href&quot;:&quot;atc/P01B.md&quot;},{&quot;label&quot;:&quot;Lumefantrine&quot;,&quot;href&quot;:&quot;drugs/drug_lumefantrine/&quot;},{&quot;label&quot;:&quot;Francis_2020 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lumefantrine_Kloprogge2018_reference&quot;,&quot;label&quot;:&quot;Kloprogge_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lumefantrine/Lumefantrine_Kloprogge2018_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lumefantrine_Kay2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Kay_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lumefantrine/Lumefantrine_Kay2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lumefantrine_Maganda2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Maganda_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lumefantrine/Lumefantrine_Maganda2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lumefantrine_Mosha2014_nlmixr2lib&quot;,&quot;label&quot;:&quot;Mosha_2014_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lumefantrine/Lumefantrine_Mosha2014_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lumefantrine_Tchaparian2016_nlmixr2lib&quot;,&quot;label&quot;:&quot;Tchaparian_2016_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lumefantrine/Lumefantrine_Tchaparian2016_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lumefantrine_Francis2017_reference&quot;,&quot;label&quot;:&quot;Francis_2017_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lumefantrine/Lumefantrine_Francis2017_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lumefantrine_Kloprogge2018_reference&quot;,&quot;label&quot;:&quot;Kloprogge_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lumefantrine/Lumefantrine_Kloprogge2018_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kamunkhwala_2018_PAGE_QTc&quot;,&quot;label&quot;:&quot;Kamunkhwala_2018_PAGE \u00b7 QTc&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lumefantrine/pd_Kamunkhwala_2018_PAGE_QTc.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Lumefantrine — `Lumefantrine_Francis2020_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q49 unit Ka ([time]) vs 1 / [time].
+> parameter(s) whose unit cannot belong to their code left out: 'First-order absorption rate constant (1/h) (Ka)' 0.727 Ka ≠ Q49.
 
-<div class="pk-model-meta" hidden drug="Lumefantrine" model-id="Lumefantrine_Francis2020_reference" status="rejected" stale="false" population="nonpregnant adults with uncomplicated malaria, HIV infection, or both" measured-compound="lumefantrine" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="Lumefantrine" model-id="Lumefantrine_Francis2020_reference" status="needs_review" stale="false" population="nonpregnant adults with uncomplicated malaria, HIV infection, or both" measured-compound="lumefantrine" parameterization="apparent" topology="3C"></div>
 
 ## Citation
 Francis J, Barnes KI, Workman L, Kredo T, Vestergaard LS, Hoglund RM et al. An Individual Participant Data Population Pharmacokinetic Meta-analysis of Drug-Drug Interactions between Lumefantrine and Commonly Used Antiretroviral Treatment. Antimicrobial agents and chemotherapy 64(5) (2020).
@@ -21,37 +21,35 @@ Francis J, Barnes KI, Workman L, Kredo T, Vestergaard LS, Hoglund RM et al. An I
 
 ## Model
 
-**Structure:** 2-compartment; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 11 extracted, plus 2 covariate effects.  
+**Structure:** 3-compartment; no model was built for this record.  
+**Parameterization:** V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 9 extracted, plus 2 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_lumefantrine v1_lumefantrine frel_lumefantrine mtt_lumefantrine n_transit_lumefantrine kabs_lumefantrine q_lumefantrine v2_lumefantrine q3_lumefantrine v3_lumefantrine fab_lumefantrine theta_q83_category_lumefantrine theta_q900_category_lumefantrine"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_lumefantrine v1_lumefantrine frel_lumefantrine mat_lumefantrine n_transit_lumefantrine q_lumefantrine v2_f_lumefantrine q2_lumefantrine v2_lumefantrine delay_for_unobserved_dose_h_d_lumefantrine scaling_factor_for_dbs_concn_fold_e_lumefantrine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance (CL) (liters/h)c | CL | 3.28 | L/h |
 | Central vol of distribution (liters)c | V1 | 60 | L |
 | Relative oral bioavailability (F) | Frel | 1 | F |
-| Mean absorption transit time (h) | MTT | 2.86 | h |
+| Mean absorption transit time (h) | MAT | 2.86 | h |
 | No. of hypothetical transit compartments | n_transit | 7.58 |  |
-| First-order absorption rate constant (1/h) (Ka) | kabs | 0.727 | Ka |
 | Intercompartmental clearance between central and first peripheral compartment (liters/h)c | Q | 0.63 | L/h |
-| Vol. of distribution of the first peripheral compartment (liters)c | V2 | 182 | L |
-| Intercompartmental clearance between central and second peripheral compartment (liters/h)c | Q3 | 1.55 | L/h |
-| Vol. of distribution of the second peripheral compartment (liters)c | V3 | 39.1 | L |
-| Lopinavir-ritonavir on F (%) | Fab | 67.2 |  |
-| theta_q83_category | theta_q83_category | 4.30 |  |
-| theta_q900_category | theta_q900_category | 2.28 |  |
+| Vol. of distribution of the first peripheral compartment (liters)c | V2/F | 182 | L |
+| Intercompartmental clearance between central and second peripheral compartment (liters/h)c | Q2 | 1.55 | L/h |
+| Vol. of distribution of the second peripheral compartment (liters)c | V2 | 39.1 | L |
+| delay_for_unobserved_dose_h_d | delay_for_unobserved_dose_h_d | 4.30 |  |
+| scaling_factor_for_dbs_concn_fold_e | scaling_factor_for_dbs_concn_fold_e | 2.28 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lumefantrine/Lumefantrine_Francis2020_reference/Lumefantrine_Francis2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,9 +59,9 @@ Francis J, Barnes KI, Workman L, Kredo T, Vestergaard LS, Hoglund RM et al. An I
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q49 unit Ka ([time]) vs 1 / [time].**
+**parameter(s) whose unit cannot belong to their code left out: 'First-order absorption rate constant (1/h) (Ka)' 0.727 Ka ≠ Q49.**
 
-A reported unit could not be converted (Frel, MTT and kabs), so that value has no SI equivalent. Extracted — lumefantrine: CL 3.28 L/h, V1 60 L, Frel 1 F, MTT 2.86 h, n_transit 7.58, kabs 0.727 Ka, Q 0.63 L/h, V2 182 L, … (+3).
+A reported unit could not be converted (Frel), so that value has no SI equivalent. Extracted — lumefantrine: CL 3.28 L/h, V1 60 L, Frel 1 F, MAT 2.86 h, n_transit 7.58, Q 0.63 L/h, V2/F 182 L, Q2 1.55 L/h, … (+1).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of intercompartmental clearance between central and second peripheral compartment (liters/h)c: this record has 1.55, the second reading none; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -76,16 +74,14 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | Clearance (CL) (liters/h)c | `Q22` · CL | 3.28 | L/h | 9.111e-07 | m3/s | L/h | llm_confirmed (0.6) | T3:row1:col1 |
 | Central vol of distribution (liters)c | `Q63` · V1 | 60 | L | 0.06 | m3 | L | llm (0.6) | T3:row2:col1 |
 | Relative oral bioavailability (F) | `Q87` · Frel | 1 | F |  |  |  | exact (1) | T3:row3:col1 |
-| Mean absorption transit time (h) | `Q81` · MTT | 2.86 | h |  |  | h | llm_corrected (0.6) | T3:row4:col1 |
-| No. of hypothetical transit compartments | `Q311` · n_transit | 7.58 |  |  |  |  | llm_corrected (0.6) | T3:row5:col1 |
-| First-order absorption rate constant (1/h) (Ka) | `Q49` · kabs | 0.727 | Ka |  |  | ka | llm_confirmed (0.6) | T3:row6:col1 |
+| Mean absorption transit time (h) | `Q73` · MAT | 2.86 | h | 1.03e+04 | s | h | llm_corrected (0.6) | T3:row4:col1 |
+| No. of hypothetical transit compartments | `Q311` · n_transit | 7.58 |  | 7.58 |  |  | llm_corrected (0.6) | T3:row5:col1 |
 | Intercompartmental clearance between central and first peripheral compartment (liters/h)c | `Q30` · Q | 0.63 | L/h | 1.75e-07 | m3/s | L/h | llm_confirmed (0.6) | T3:row7:col1 |
-| Vol. of distribution of the first peripheral compartment (liters)c | `Q64` · V2 | 182 | L | 0.182 | m3 | L | llm (0.6) | T3:row8:col1 |
-| Intercompartmental clearance between central and second peripheral compartment (liters/h)c | `Q308` · Q3 | 1.55 | L/h | 4.306e-07 | m3/s | L/h | llm_corrected (0.6) | T3:row9:col1 |
-| Vol. of distribution of the second peripheral compartment (liters)c | `Q77` · V3 | 39.1 | L | 0.0391 | m3 | L | llm (0.6) | T3:row10:col1 |
-| Lopinavir-ritonavir on F (%) | `Q40` · Fab | 67.2 |  |  |  |  | llm (0.6) | T3:row15:col1 |
-| theta_q83_category | `Q900` · theta_q83_category | 4.30 |  |  |  |  |  | T3:row22:col1 |
-| theta_q900_category | `Q900` · theta_q900_category | 2.28 |  |  |  |  |  | T3:row23:col1 |
+| Vol. of distribution of the first peripheral compartment (liters)c | `Q82` · V2/F | 182 | L | 0.182 | m3 | L | llm (0.6) | T3:row8:col1 |
+| Intercompartmental clearance between central and second peripheral compartment (liters/h)c | `Q99` · Q2 | 1.55 | L/h | 4.306e-07 | m3/s | L/h | llm_corrected (0.6) | T3:row9:col1 |
+| Vol. of distribution of the second peripheral compartment (liters)c | `Q64` · V2 | 39.1 | L | 0.0391 | m3 | L | llm (0.6) | T3:row10:col1 |
+| delay_for_unobserved_dose_h_d | `Q900` · delay_for_unobserved_dose_h_d | 4.30 |  |  |  |  |  | T3:row22:col1 |
+| scaling_factor_for_dbs_concn_fold_e | `Q900` · scaling_factor_for_dbs_concn_fold_e | 2.28 |  |  |  |  |  | T3:row23:col1 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -96,27 +92,27 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 **Interpretation flags:**
 - unit_dimension_mismatch: 'First-order absorption rate constant (1/h) (Ka)' → Q49 (unit '[time]' vs ontology '1 / [time]') — route to review
+- 'First-order absorption rate constant (1/h) (Ka)' left out of the parameters: its unit 'Ka' cannot be Q49 (kabs) — see dimension_conflicts
 - dropped unlinked row (NIL): 'Efavirenz on CL (%)' — extend the ontology if this is a real PK parameter (source ['T3:row13:col1'])
-- dropped duplicate Q22 ('Lopinavir-ritonavir on CL (%)', value '-50.1') — already have one for this compound
-- dropped duplicate Q49 ('Lopinavir-ritonavir on Ka (%)', value '-47.6') — already have one for this compound
+- dropped unlinked row (NIL): 'Lopinavir-ritonavir on CL (%)' — extend the ontology if this is a real PK parameter (source ['T3:row14:col1'])
+- dropped unlinked row (NIL): 'Lopinavir-ritonavir on F (%)' — extend the ontology if this is a real PK parameter (source ['T3:row15:col1'])
+- dropped unlinked row (NIL): 'Lopinavir-ritonavir on Ka (%)' — extend the ontology if this is a real PK parameter (source ['T3:row16:col1'])
 - dropped unlinked row (NIL): 'Rifampin-based TB treatment on CL (%)' — extend the ontology if this is a real PK parameter (source ['T3:row17:col1'])
-- dropped duplicate Q40 ('First dose in SECAT on F (%)', value '-48.6') — already have one for this compound
-- dropped duplicate Q40 ('Consecutive morning doses in SEACAT on F (%)', value '-77.2') — already have one for this compound
-- dropped duplicate Q40 ('Uganda studies on F (%)', value '-26.9') — already have one for this compound
-- dropped duplicate Q40 ('Nigeria study 1 on F (%)', value '-60.8') — already have one for this compound
-- covariate effect for Q83 has no base parameter row (kept as unattached equation-variable)
-- covariate effect for Q900 has no base parameter row (kept as unattached equation-variable)
-- implicit units: 'Clearance (CL) (liters/h)c' → L/h (from the paper text: 'Table 3 lists "Clearance (CL) (liters/h)"; text states "the apparent clearance (CL) was 3.28 liters/h".')
-- implicit units: 'Central vol of distribution (liters)c' → L (from the paper text: 'Table 3 lists "Central vol of distribution (liters)".')
-- implicit units: 'Intercompartmental clearance between central and first peripheral compartment (liters/h)c' → L/h (from the paper text: 'Table 3 lists "Intercompartmental clearance between central and first peripheral compartment (liters/h)".')
-- implicit units: 'Vol. of distribution of the first peripheral compartment (liters)c' → L (from the paper text: 'Table 3 lists "Vol. of distribution of the first peripheral compartment (liters)".')
-- implicit units: 'Intercompartmental clearance between central and second peripheral compartment (liters/h)c' → L/h (from the paper text: 'Table 3 lists "Intercompartmental clearance between central and second peripheral compartment (liters/h)".')
-- implicit units: 'Vol. of distribution of the second peripheral compartment (liters)c' → L (from the paper text: 'Table 3 lists "Vol. of distribution of the second peripheral compartment (liters)".')
-- apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=lumefantrine
+- dropped unlinked row (NIL): 'First dose in SECAT on F (%)' — extend the ontology if this is a real PK parameter (source ['T3:row18:col1'])
+- dropped unlinked row (NIL): 'Consecutive morning doses in SEACAT on F (%)' — extend the ontology if this is a real PK parameter (source ['T3:row19:col1'])
+- dropped unlinked row (NIL): 'Uganda studies on F (%)' — extend the ontology if this is a real PK parameter (source ['T3:row20:col1'])
+- dropped unlinked row (NIL): 'Nigeria study 1 on F (%)' — extend the ontology if this is a real PK parameter (source ['T3:row21:col1'])
+- covariate level 'Delay for unobserved dose (h)d' → Q900:delay_for_unobserved_dose_h_d = 4.30 (additive_shift on Q22)
+- covariate level 'Scaling factor for DBS concn (fold)e' → Q900:scaling_factor_for_dbs_concn_fold_e = 2.28 (additive_shift on Q22)
+- implicit units: 'Clearance (CL) (liters/h)c' → L/h (from the paper text: "In the text section (i) Structural model, it states: 'In a typical patient weighing 57 kg, the apparent clearance (CL) w")
+- implicit units: 'Central vol of distribution (liters)c' → L (from the paper text: "The parameter name in the table includes the unit in parentheses: 'Central vol of distribution (liters)c'. Additionally,")
+- implicit units: 'Intercompartmental clearance between central and first peripheral compartment (liters/h)c' → L/h (from the paper text: "The parameter name in the table includes the unit in parentheses: 'Intercompartmental clearance between central and firs")
+- implicit units: 'Vol. of distribution of the first peripheral compartment (liters)c' → L (from the paper text: "The parameter name in the table includes the unit in parentheses: 'Vol. of distribution of the first peripheral compartm")
+- implicit units: 'Intercompartmental clearance between central and second peripheral compartment (liters/h)c' → L/h (from the paper text: "The parameter name in the table includes the unit in parentheses: 'Intercompartmental clearance between central and seco")
+- implicit units: 'Vol. of distribution of the second peripheral compartment (liters)c' → L (from the paper text: "The parameter name in the table includes the unit in parentheses: 'Vol. of distribution of the second peripheral compart")
+- apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=lumefantrine
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- structure disagreement: deterministic 2C vs LLM 3C — review compartment count
 - status held at "Needs review" — not promoted
-- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - unparsed cell T3:row1:col2 = '3.14 to 3.46'
@@ -186,22 +182,23 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 11 |  |
+| C0_has_structural_params | pass |  | 9 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
+| C2_reference | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['T3:row1:col1'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['T3:row7:col1'] |
-| C5_dimension_Q308 | pass | [length] ** 3 / [time] |  | ['T3:row9:col1'] |
-| C5_dimension_Q49 | fail | 1 / [time] | Ka ([time]) | ['T3:row6:col1'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['T3:row2:col1'] |
-| C5_dimension_Q64 | pass | [length] ** 3 |  | ['T3:row8:col1'] |
-| C5_dimension_Q77 | pass | [length] ** 3 |  | ['T3:row10:col1'] |
-| C5_unit_missing_Q81 | fail | [time] | h | ['T3:row4:col1'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 3.28 | ['T3:row1:col1'] |
+| C5_dimension_Q64 | pass | [length] ** 3 |  | ['T3:row10:col1'] |
+| C5_dimension_Q73 | pass | [time] |  | ['T3:row4:col1'] |
+| C5_dimension_Q82 | pass | [length] ** 3 |  | ['T3:row8:col1'] |
+| C5_dimension_Q99 | pass | [length] ** 3 / [time] |  | ['T3:row9:col1'] |
+| C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 3.28 L/h | ['T3:row1:col1'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 60 L | ['T3:row2:col1'] |
-| C9_phys_window_Q64 | pass | volume within physiological range | 182 L | ['T3:row8:col1'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 39.1 L | ['T3:row10:col1'] |
+| C9_phys_window_Q82 | pass | volume within physiological range | 182 L | ['T3:row8:col1'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -213,9 +210,20 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

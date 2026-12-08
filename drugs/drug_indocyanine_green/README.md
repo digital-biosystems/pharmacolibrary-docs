@@ -20,13 +20,14 @@ Indocyanine green is a diagnostic agent used to evaluate cardiac output, hepatic
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| indocyanine green | parent | 774.97 | C43H47N2NaO6S2 | DrugBank | — | Alacam_2005, Kim_2009, Mathes_2019, Middleton_1989 |
+| indocyanine green | parent | 774.97 | C43H47N2NaO6S2 | DrugBank | — | Alacam_2005, Kim_2009, Köller_2021, Mathes_2019, Middleton_1989 |
 | indocyanine_green | metabolite | 774.97 | C43H47N2NaO6S2 | DrugBank | — | Alacam_2005, Kim_2009, Mathes_2019, Meijer_1988, Middleton_1989, Thiessen_1984 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_iv, venous, lung_plasma, arteria…</sub> | [Köller_2021_nlmixr2lib_pbpk](drugs/drug_indocyanine_green/IndocyanineGreen_Kller2021_nlmixr2lib_pbpk.md) | — | nonlinear / manual (no model) | 0 | Köller A et al., Prediction of Survival After Partial He…, Frontiers in physiology (2021) | [10.3389/fphys.2021.730418](https://doi.org/10.3389/fphys.2021.730418) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Alacam_2005_rat_1](drugs/drug_indocyanine_green/IndocyanineGreen_Alacam2005_rat_1.md) | — | 2-compartment (no model) | 4 | Alacam B et al., Analysis of ICG Pharmacokinetics in Can…, Conference proceedings : ..… (2005) | [10.1109/IEMBS.2005.1616342](https://doi.org/10.1109/IEMBS.2005.1616342) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ rat_2](drugs/drug_indocyanine_green/IndocyanineGreen_Alacam2005_rat_2.md) | — | 2-compartment (no model) | 4 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ rat_3](drugs/drug_indocyanine_green/IndocyanineGreen_Alacam2005_rat_3.md) | — | 2-compartment (no model) | 4 |  |  |
@@ -60,14 +61,24 @@ Indocyanine green is a diagnostic agent used to evaluate cardiac output, hepatic
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 23:13 | 0:07 | 0/14/0 | 1/0/0 | 0/0/0 | 3,340/158 | einfracz / qwen3.8-27b | 52 | 3/47 | 51/1 | 0 |
+| 2026-12-07 22:12 | 0:01 | 1/14/0 | 1/0/0 | 0/0/0 | 1,222/71 | einfracz / qwen3.8-27b | 52 | 3/47 | 51/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 314 matched, 149 returned
 - **screened:** 12  ·  **relevant:** 11
-- **records:** 14  ·  extracted 0  ·  needs review 0  ·  rejected 14  ·  stale 0
+- **records:** 15  ·  extracted 0  ·  needs review 1  ·  rejected 14  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Sherer_2015_ACoP.pdf` | Eric A. Sherer et al., Real-Time Pharmacokinetic Analysis (2015) | popPK | 8 |  |  | The paper describes a population pharmacokinetic model for indocyanine green in mice, but specific numeric parameter values (CL, V, etc.) are not reported in the provided text. |
+
+<sub>queue written 2026-12-07 22:12 UTC</sub>
 
 ## Screened and excluded
 
@@ -178,6 +189,7 @@ Indocyanine green is a diagnostic agent used to evaluate cardiac output, hepatic
 | popPK | Kuipers_2001 | irrelevant | 0 | 0 | The paper is a pharmacokinetic study of rocuronium, and indocyanine green is used only as a co-administered diagnostic agent to assess cardiac output/recirculation, not as the subject drug for parameter estimation. |
 | PGx | Kuipers_2001 | not_relevant | 0 | 0 | The paper studies the influence of cardiac output (a physiological parameter) on rocuronium pharmacokinetics and uses indocyanine green only as a flow marker; it does not report pharmacogenomic effects. |
 | popPK | Köller_2021_2 | relevant | 8 | 4 | PBPK modeling study of ICG's own disposition in humans, but the quantitative parameter values largely reside in figures (Figures 2–9) not included in the evidence; only scattered numbers (e.g., extraction ratio 0.6–0.9, fcirrhosis values) are readable. |
+| popPK | Köller_2021_PAGE | relevant | 9 | 2 | The paper describes the development and validation of a PBPK model for indocyanine green in humans, but specific quantitative parameter values are not provided in the abstract evidence. |
 | popPK | Lan_2026 | irrelevant | 0 | 0 | The paper studies necrotizing enterocolitis and thromboinflammation mechanisms; it does not mention indocyanine green or report any pharmacokinetic parameters. |
 | PGx | Lan_2026 | not_relevant | 0 | 0 | The paper investigates necrotizing enterocolitis and thromboinflammation, showing no data on the pharmacokinetics or pharmacodynamics of indocyanine green. |
 | popPK | Lemmer_1991 | irrelevant | 2 | 0 | The study focuses on the pharmacokinetics of nifedipine, using indocyanine green only as a probe for hepatic blood flow without reporting specific ICG disposition parameters. |
@@ -240,6 +252,7 @@ Indocyanine green is a diagnostic agent used to evaluate cardiac output, hepatic
 | PGx | Sathirakul_1994 | not_relevant | 0 | 0 | The paper describes transporter interactions and mechanisms for indocyanine green but does not report any genetic variants or pharmacogenomic effects. |
 | popPK | Seow_1981 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of chlormethiazole, and indocyanine green is only mentioned as a comparator for clearance. |
 | PGx | Seow_1981 | not_relevant | 0 | 0 | The paper studies the pharmacokinetics of chlormethiazole in healthy volunteers and only mentions indocyanine green for comparison of clearance, without reporting any genetic variants or pharmacogenomic effects. |
+| popPK | Sherer_2015_ACoP | relevant | 8 | 2 | The paper describes a population pharmacokinetic model for indocyanine green in mice, but specific numeric parameter values (CL, V, etc.) are not reported in the provided text. |
 | popPK | Singh_2004 | irrelevant | 1 | 0 | This is a review article discussing dyes as diagnostic aids in ophthalmology, and it does not provide original quantitative PK parameter values for indocyanine green. |
 | PGx | Singh_2004 | not_relevant | 0 | 0 | The paper is a general review of dyes in ophthalmology and does not report any pharmacogenomic associations for indocyanine green. |
 | popPK | Sousa-Junior_2020 | irrelevant | 1 | 1 | The PK model concerns erythrocyte-membrane nanocarriers containing IR-780 (an ICG-like dye), not indocyanine green itself, and no numeric PK parameter values appear in the evidence. |

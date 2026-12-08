@@ -27,10 +27,14 @@ D'Angelo A, Sobhani N, Bagby S, Casadei-Gardini A, Roviello G. Cabozantinib as a
 <figure class="pk-models-diagram"><img src="drugs/toxin_l_tyrosine/LTyrosine_DAngelo2020_reference/LTyrosine_DAngelo2020_reference.svg" alt="LTyrosine_DAngelo2020_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_l_tyrosine v_f_l_tyrosine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | estimated average clearance | CL | 5.5 | L/h |
 | oral volume distribution | V/F | 319.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_l_tyrosine/LTyrosine_DAngelo2020_reference/LTyrosine_DAngelo2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -113,6 +117,7 @@ D'Angelo A, Sobhani N, Bagby S, Casadei-Gardini A, Roviello G. Cabozantinib as a
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_l_tyrosine/LTyrosine_DAngelo2020_reference/LTyrosine_DAngelo2020_reference_matlab_simbio.zip" download>LTyrosine_DAngelo2020_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_l_tyrosine/LTyrosine_DAngelo2020_reference/LTyrosine_DAngelo2020_reference_sbml.zip" download>LTyrosine_DAngelo2020_reference_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_l_tyrosine/LTyrosine_DAngelo2020_reference/LTyrosine_DAngelo2020_reference_cellml.zip" download>LTyrosine_DAngelo2020_reference_cellml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -168,5 +173,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bl_tyrosine%5D%20LTyrosine_DAngelo2020_reference&body=Drug%3A%20l_tyrosine%0ARecord%3A%20LTyrosine_DAngelo2020_reference%0APaper%3A%20DAngelo_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_l_tyrosine/LTyrosine_DAngelo2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bl_tyrosine%5D%20LTyrosine_DAngelo2020_reference&amp;body=Drug%3A%20l_tyrosine%0ARecord%3A%20LTyrosine_DAngelo2020_reference%0APaper%3A%20DAngelo_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_l_tyrosine%2FLTyrosine_DAngelo2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-10 22:43 UTC</sub>

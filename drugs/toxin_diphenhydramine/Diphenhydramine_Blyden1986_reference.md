@@ -29,6 +29,8 @@ Blyden GT, Greenblatt DJ, Scavone JM, Shader RI. Pharmacokinetics of diphenhydra
 ## Parameters
 > ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_diphenhydramine t1_2z_diphenhydramine cl_diphenhydramine fab_diphenhydramine equation_variable_diphenhydramine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution | V | 4.5 | L/kg |
@@ -36,6 +38,8 @@ Blyden GT, Greenblatt DJ, Scavone JM, Shader RI. Pharmacokinetics of diphenhydra
 | clearance | CL | 6.2 | mL/min/kg |
 | Systemic availability | Fab | 72 |  |
 | r | equation variable | 0.79 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_diphenhydramine/Diphenhydramine_Blyden1986_reference/Diphenhydramine_Blyden1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -175,6 +179,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_diphenhydramine/Diphenhydramine_Blyden1986_reference/Diphenhydramine_Blyden1986_reference_matlab_simbio.zip" download>Diphenhydramine_Blyden1986_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_diphenhydramine/Diphenhydramine_Blyden1986_reference/Diphenhydramine_Blyden1986_reference_sbml.zip" download>Diphenhydramine_Blyden1986_reference_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_diphenhydramine/Diphenhydramine_Blyden1986_reference/Diphenhydramine_Blyden1986_reference_cellml.zip" download>Diphenhydramine_Blyden1986_reference_cellml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -203,5 +208,5 @@ _Browser simulation unavailable: no shared WebAssembly template. The **Models** 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdiphenhydramine%5D%20Diphenhydramine_Blyden1986_reference&body=Drug%3A%20diphenhydramine%0ARecord%3A%20Diphenhydramine_Blyden1986_reference%0APaper%3A%20Blyden_1986%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_diphenhydramine/Diphenhydramine_Blyden1986_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdiphenhydramine%5D%20Diphenhydramine_Blyden1986_reference&amp;body=Drug%3A%20diphenhydramine%0ARecord%3A%20Diphenhydramine_Blyden1986_reference%0APaper%3A%20Blyden_1986%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_diphenhydramine%2FDiphenhydramine_Blyden1986_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 02:54 UTC</sub>

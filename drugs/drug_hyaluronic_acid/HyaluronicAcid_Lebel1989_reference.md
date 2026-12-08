@@ -40,7 +40,7 @@ Lebel L, Fraser JR, Kimpton WS, Gabrielsson J, Gerdin B, Laurent TC. A pharmacok
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.833). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.625). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,7 +54,7 @@ Lebel L, Fraser JR, Kimpton WS, Gabrielsson J, Gerdin B, Laurent TC. A pharmacok
 
 A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — hyaluronic acid: t1/2z 5.3 min.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of normal plasma ha concentration: this record has none, the second reading 0.12. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of apparent t 1/2 at higher plasma concentrations: this record has none, the second reading none; it also differs on 2 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -93,12 +93,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.833 (5/6 fields) | 1 |
+| `gpt-oss-120b` | partly confirmed | 0.625 (5/8 fields) | 3 |
 
-<details><summary>1 field discrepancy</summary>
+<details><summary>3 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[apparent t 1/2 at higher plasma concentrations]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[higher plasma concentrations]` |  |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[normal plasma ha concentration]` |  | 0.12 | only_one_extracted |
 
 </details>

@@ -33,7 +33,7 @@
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from keyword rules on the title and abstract — no LLM answer yet).">rat</span> | [Keith_1992_PCO](drugs/toxin_2_ethylhexanoic_acid/pd_Keith_1992_PCO.md) | cyanide-insensitive palmitoyl CoA oxidation ← 2-ethylhexanoic acid · direct linear effect | — | Keith Y et al., Peroxisome proliferation due to di (2-e…, Archives of toxicology (1992) | [10.1007/BF01973626](https://doi.org/10.1007/BF01973626) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span> | [Keith_1992_PCO](drugs/toxin_2_ethylhexanoic_acid/pd_Keith_1992_PCO.md) | cyanide-insensitive palmitoyl CoA oxidation ← 2-ethylhexanoic acid · direct linear effect | — | Keith Y et al., Peroxisome proliferation due to di (2-e…, Archives of toxicology (1992) | [10.1007/BF01973626](https://doi.org/10.1007/BF01973626) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

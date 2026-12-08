@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 50 mg oral (J05AJ03)",
+ "model_id": "Dolutegravir_Dickinson2026_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.4193788
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.186111111111111e-07,
+  "F": 1.0,
+  "MM": 0.4193788,
+  "Tlag": 3009.6,
+  "VdPerKg": 0.00021428571428571427,
+  "VdpPerKg": 9.585714285714286e-06,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 5e-05,
+  "k12": 2.583333333333333e-09,
+  "k21": 2.583333333333333e-09,
+  "ka": 0.00019636666666666665,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 17642.90148060842
+ },
+ "reference_peaks": {
+  "C_central": 0.002701365686339181
+ },
+ "stop_time": 259200.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

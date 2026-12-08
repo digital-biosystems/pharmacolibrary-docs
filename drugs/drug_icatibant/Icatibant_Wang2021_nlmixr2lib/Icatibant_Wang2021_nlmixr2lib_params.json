@@ -1,0 +1,43 @@
+{
+ "dose_source": "library default",
+ "model_id": "Icatibant_Wang2021_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 1.304541
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Wang_2021:other_prose",
+    "value_si": 42.0
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 4.277777777777778e-06,
+  "F": 1.0,
+  "MM": 1.304541,
+  "Tlag": 153.35999999999999,
+  "VdPerKg": 0.00032348571428571427,
+  "VdpPerKg": 2.5e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 1.1055555555555556e-07,
+  "k21": 1.1055555555555556e-07,
+  "ka": 0.0009083333333333334,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 2694.254269975235
+ },
+ "reference_peaks": {
+  "C_central": 0.002898044430593623
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

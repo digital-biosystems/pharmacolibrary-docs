@@ -33,10 +33,14 @@ Yang X, Morris SM, Gearhart JM, Ruark CD, Paule MG, Slikker W et al. Development
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kp_methylphenidate_l_mph v_ritalinic_acid_d_ra"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K5lC (1/h/kg0.75) | Kp | 0.1 | 1/h/kg0.75 |
 | Volume of distribution (VbodyC, L/kg) | V | 0.572 | RA |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_methylphenidate/Methylphenidate_Yang2014_children/Methylphenidate_Yang2014_children_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -127,5 +131,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmethylphenidate%5D%20Methylphenidate_Yang2014_children&body=Drug%3A%20methylphenidate%0ARecord%3A%20Methylphenidate_Yang2014_children%0APaper%3A%20Yang_2014%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_methylphenidate/Methylphenidate_Yang2014_children%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmethylphenidate%5D%20Methylphenidate_Yang2014_children&amp;body=Drug%3A%20methylphenidate%0ARecord%3A%20Methylphenidate_Yang2014_children%0APaper%3A%20Yang_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_methylphenidate%2FMethylphenidate_Yang2014_children%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 07:59 UTC</sub>

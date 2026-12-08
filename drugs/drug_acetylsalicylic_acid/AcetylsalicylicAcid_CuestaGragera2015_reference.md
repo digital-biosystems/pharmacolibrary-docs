@@ -35,7 +35,7 @@ _No resolved parameters._
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.909). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,7 +49,7 @@ _No resolved parameters._
 
 No clearance, volume or rate constant of the model is reported in it. No parameter values were extracted.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has acetylsalicylic_acid, the second reading unknown; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has acetylsalicylic_acid → salicylic_acid (hydrolysis); salicylic_acid → salicyluric_acid (metabolism); salicylic_acid → salicylphenolicglucuronide (metabolism), the second reading acetylsalicylic_acid → salicylic_acid (metabolism); salicylic_acid → salicyluric_acid (metabolism). That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -108,22 +108,13 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.333 (5/15 fields) | 10 |
+| `gpt-oss-120b` | not confirmed | 0.909 (10/11 fields) | 1 |
 
-<details><summary>10 field discrepancies</summary>
+<details><summary>1 field discrepancy</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['acetylsalicylic_acid', 'salicylic_acid', 'hydrolysis'], ['salicylic_acid', 'salicyluric_acid', 'metabolism']] | [['acetylsalicylic_acid', 'salicylic_acid', 'metabolism'], ['salicylic_acid', 'salicyluric_acid', 'metabolism']] | mismatch |
-| `gpt-oss-120b` | `parameters[asa hepatic intrinsic clearance at time 0]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[asa hepatic intrinsic clearance at time 0]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[asa renal clearance]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[asa renal clearance]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[sa hepatic intrinsic clearance at time 0].parameter_id` | Q3 | Q22 | mismatch |
-| `gpt-oss-120b` | `parameters[sa hepatic michaelis-menten constant]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[sa renal clearance]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | acetylsalicylic_acid | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | acetylsalicylic_acid | unknown | mismatch |
+| `gpt-oss-120b` | `model.links` | [['acetylsalicylic_acid', 'salicylic_acid', 'hydrolysis'], ['salicylic_acid', 'salicyluric_acid', 'metabolism'], ['salicylic_acid', 'salicylphenolicglucuronide', 'metabolism']] | [['acetylsalicylic_acid', 'salicylic_acid', 'metabolism'], ['salicylic_acid', 'salicyluric_acid', 'metabolism']] | mismatch |
 
 </details>
 

@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper does not specify the mechanistic model or parameter values for how unbound levonorgestrel concentrations affect the probability of maximum follicle size $≥$30 mm. Only the drug (levonorgestrel), driver (unbound concentration, ng/mL), and response are identified, with no potency or rate constants provided.
+> The record links unbound levonorgestrel concentrations (ng/mL) to the binary probability of maximum follicle size ≥30 mm as an inhibitor, but the paper excerpts do not describe the mechanism or provide specific potency and rate values.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Reinecke_2017`
 - **model family:** `unknown`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevonorgestrel%5D%20pd_Reinecke_2017_P_Foll&body=Drug%3A%20levonorgestrel%0ARecord%3A%20pd_Reinecke_2017_P_Foll%0APaper%3A%20Reinecke_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_levonorgestrel/pd_Reinecke_2017_P_Foll%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevonorgestrel%5D%20pd_Reinecke_2017_P_Foll&amp;body=Drug%3A%20levonorgestrel%0ARecord%3A%20pd_Reinecke_2017_P_Foll%0APaper%3A%20Reinecke_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_levonorgestrel%2Fpd_Reinecke_2017_P_Foll%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Levonorgestrel](drugs/toxin_levonorgestrel/)</sub>

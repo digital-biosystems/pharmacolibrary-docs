@@ -58,7 +58,7 @@ Omecamtiv mecarbil is a cardiac stimulant acting as a calcium sensitizer for the
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 12:48 | 0:07 | 1/0/0 | 6/0/0 | 0/0/0 | 7,096/587 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
+| 2026-12-07 19:53 | 0:01 | 1/0/0 | 6/0/0 | 0/0/0 | 1,206/76 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
 
 ## Coverage
 
@@ -69,16 +69,15 @@ Omecamtiv mecarbil is a cardiac stimulant acting as a calcium sensitizer for the
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Chen_2022.pdf` | Chen PW et al., Population Pharmacokinetic Properties o…, Journal of cardiovascular p… (2022) | popPK | 10 | [10.1097/FJC.0000000000001207](https://doi.org/10.1097/FJC.0000000000001207) | [34983909](https://pubmed.ncbi.nlm.nih.gov/34983909) | The abstract explicitly reports quantitative population PK parameters (clearance, volume, half-life) for omecamtiv mecarbil in humans. |
-| `Vu_2015.pdf` | Vu T et al., Population pharmacokinetic-pharmacodyna…, Journal of clinical pharmac… (2015) | popPK | 10 | [10.1002/jcph.538](https://doi.org/10.1002/jcph.538) | [25951506](https://pubmed.ncbi.nlm.nih.gov/25951506) | The paper reports a population PK model for omecamtiv mecarbil in humans with specific numeric values for absorption half-life, bioavailability, and elimination half-life provided in the text. |
+| `Palaparthy_2014_ACoP.pdf` | Ramesh Palaparthy et al., Population Pharmacokinetic Modeling of… (2014) | popPK | 10 |  |  | The paper describes a population PK model for omecamtiv mecarbil in humans, but specific numeric parameter values are not provided in the text, likely residing in the referenced Table 1 or supplementary data. |
 | `Tang_2019.pdf` | Tang W et al., Dilated cardiomyopathy mutation in the…, The Journal of biological c… (2019) | pd | 4 | [10.1074/jbc.RA119.010217](https://doi.org/10.1074/jbc.RA119.010217) | [31578282](https://www.ncbi.nlm.nih.gov/pubmed/31578282) | metadata signals extractable PD data (EC50) |
 | `Trivedi_2022.pdf` | Trivedi A et al., Pharmacokinetic Evaluation of the CYP3A…, Clinical pharmacology in dr… (2022) | pgx | 8 | [10.1002/cpdd.987](https://doi.org/10.1002/cpdd.987) | [34145992](https://www.ncbi.nlm.nih.gov/pubmed/34145992) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-06 09:58 UTC</sub>
+<sub>queue written 2026-12-07 19:53 UTC</sub>
 
 ## Screened and excluded
 
@@ -86,6 +85,7 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 |---|---|---|---|---|---|
 | PGx | Forouzandehmehr_2022 | not_relevant | 0 | 0 | The paper is an in silico modeling study of hypertrophic cardiomyopathy pathophysiology and drug mechanisms, not a pharmacogenomic study reporting how genetic variants affect the PK or PD of omecamtiv mecarbil. |
 | popPK | Nagy_2015 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of cardiac myosin activation in isolated rat cardiomyocytes and muscle fibers, reporting no pharmacokinetic parameters. |
+| popPK | Palaparthy_2014_ACoP | relevant | 10 | 2 | The paper describes a population PK model for omecamtiv mecarbil in humans, but specific numeric parameter values are not provided in the text, likely residing in the referenced Table 1 or supplementary data. |
 | popPK | Parikh_2022 | irrelevant | 0 | 0 | The paper describes a mechanistic biophysical model of myofilament contraction in rat myocytes to study the drug's mechanism of action, not a pharmacokinetic study reporting disposition parameters like clearance or volume. |
 | popPK | Potoskueva_2025 | irrelevant | 0 | 0 | The study is an in vitro mechanistic investigation of muscle physiology and does not report pharmacokinetic parameters. |
 | PD | Potoskueva_2025 | not_relevant | 3 | 2 | The study reports qualitative changes in muscle mechanics (velocity, force) at a single fixed concentration (1 μM) and different treatment durations, but does not provide a concentration-response curve or numeric PD parameters (e.g., EC50, Emax) for omecamtiv mecarbil. |
@@ -98,5 +98,5 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bomecamtiv_mecarbil%5D&body=Drug%3A%20omecamtiv_mecarbil%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_omecamtiv_mecarbil/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bomecamtiv_mecarbil%5D&amp;body=Drug%3A%20omecamtiv_mecarbil%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_omecamtiv_mecarbil%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-06 09:58 UTC</sub>

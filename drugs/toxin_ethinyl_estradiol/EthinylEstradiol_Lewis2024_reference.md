@@ -30,6 +30,8 @@ Lewis GJ, Ahire D, Taskar KS. Physiologically-based pharmacokinetic modeling of 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_dienogest mw_ethinyl_estradiol_and_progestins_cyp3a4_mediated_kinetics mw_levonorgestrel mw_norethindrone kp_dienogest kp_ethinyl_estradiol_and_progestins_cyp3a4_mediated_kinetics kp_levonorgestrel kp_norethindrone fu_dienogest fu_ethinyl_estradiol_and_progestins_cyp3a4_mediated_kinetics fu_levonorgestrel fu_norethindrone kd_levonorgestrel kd_norethindrone fab_dienogest fab_ethinyl_estradiol_and_progestins_cyp3a4_mediated_kinetics fab_levonorgestrel fab_norethindrone kabs_dienogest kabs_ethinyl_estradiol_and_progestins_cyp3a4_mediated_kinetics kabs_levonorgestrel kabs_norethindrone tlag_dienogest tlag_ethinyl_estradiol_and_progestins_cyp3a4_mediated_kinetics tlag_levonorgestrel tlag_norethindrone fg_levonorgestrel q3_ethinyl_estradiol_and_progestins_cyp3a4_mediated_kinetics q_norethindrone equation_variable_levonorgestrel vss_dienogest vss_ethinyl_estradiol_and_progestins_cyp3a4_mediated_kinetics vss_levonorgestrel vss_norethindrone fm_dienogest fm_ethinyl_estradiol_and_progestins_cyp3a4_mediated_kinetics fm_levonorgestrel fm_norethindrone clint_dienogest clint_ethinyl_estradiol_and_progestins_cyp3a4_mediated_kinetics clint_levonorgestrel clint_norethindrone clr_dienogest clr_ethinyl_estradiol_and_progestins_cyp3a4_mediated_kinetics clr_levonorgestrel clr_norethindrone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Molecular weight | MW | 311.43 |  |
@@ -78,6 +80,8 @@ Lewis GJ, Ahire D, Taskar KS. Physiologically-based pharmacokinetic modeling of 
 | Clrenal (L/h) | CLR | 0.130 | L/h |
 | Clrenal (L/h) | CLR | 0.010 | L/h |
 | Clrenal (L/h) | CLR | 0.203 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_ethinyl_estradiol/EthinylEstradiol_Lewis2024_reference/EthinylEstradiol_Lewis2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -341,5 +345,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bethinyl_estradiol%5D%20EthinylEstradiol_Lewis2024_reference&body=Drug%3A%20ethinyl_estradiol%0ARecord%3A%20EthinylEstradiol_Lewis2024_reference%0APaper%3A%20Lewis_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ethinyl_estradiol/EthinylEstradiol_Lewis2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bethinyl_estradiol%5D%20EthinylEstradiol_Lewis2024_reference&amp;body=Drug%3A%20ethinyl_estradiol%0ARecord%3A%20EthinylEstradiol_Lewis2024_reference%0APaper%3A%20Lewis_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ethinyl_estradiol%2FEthinylEstradiol_Lewis2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 07:43 UTC</sub>

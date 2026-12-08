@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pollutants&quot;,&quot;href&quot;:&quot;toxins/POLL.md&quot;},{&quot;label&quot;:&quot;1,2,8,9-Tetrachlorodibenzo-p-dioxin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_1289TetrachlorodibenzoPDioxin_Abraham1988_reference&quot;,&quot;label&quot;:&quot;Abraham_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_1289_tetrachlorodibenzo_p_dioxin/D_1289TetrachlorodibenzoPDioxin_Abraham1988_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_1289TetrachlorodibenzoPDioxin_Abraham1988_reference&quot;,&quot;label&quot;:&quot;Abraham_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_1289_tetrachlorodibenzo_p_dioxin/D_1289TetrachlorodibenzoPDioxin_Abraham1988_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # 1,2,8,9-Tetrachlorodibenzo-p-dioxin
 
@@ -33,18 +33,12 @@ Chronic Oral: 0.000001 ug/kg/day
 |---|---|---|---|---|---|---|
 | 1289_tetrachlorodibenzo_p_dioxin | metabolite | 322 | C12H4Cl4O2 | PubChem | [44070](https://pubchem.ncbi.nlm.nih.gov/compound/44070) | Abraham_1988, Emond_2018 |
 
-## Start here
-
-> **Abraham_1988_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> rats (single subcutaneous injection study). [Run it in the simulator](drugs/toxin_1289_tetrachlorodibenzo_p_dioxin/D_1289TetrachlorodibenzoPDioxin_Abraham1988_reference.md?tab=Simulation) · [record](drugs/toxin_1289_tetrachlorodibenzo_p_dioxin/D_1289TetrachlorodibenzoPDioxin_Abraham1988_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Abraham_1988_reference](drugs/toxin_1289_tetrachlorodibenzo_p_dioxin/D_1289TetrachlorodibenzoPDioxin_Abraham1988_reference.md) | ▶ model + simulator | retention, 1 pool | 3 | Abraham K et al., Pharmacokinetics and biological activit…, Archives of toxicology (1988) | [10.1007/BF00293624](https://doi.org/10.1007/BF00293624) |
 | <span class="pk-rf" hidden data-species="mouse" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: disposition incomplete — retention function missing λ1 or its half-life — TK_Re…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q57 — no SI value to build from</sub> | [Emond_2018_reference](drugs/toxin_1289_tetrachlorodibenzo_p_dioxin/D_1289TetrachlorodibenzoPDioxin_Emond2018_reference.md) | held back | retention, 1 pool | 1 | Emond C et al., The Influence of Obesity on the Pharmac…, Toxicological sciences : an… (2018) | [10.1093/toxsci/kfy078](https://doi.org/10.1093/toxsci/kfy078) |
+| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Abraham_1988_reference](drugs/toxin_1289_tetrachlorodibenzo_p_dioxin/D_1289TetrachlorodibenzoPDioxin_Abraham1988_reference.md) | ▶ model + simulator | retention, 1 pool | 3 | Abraham K et al., Pharmacokinetics and biological activit…, Archives of toxicology (1988) | [10.1007/BF00293624](https://doi.org/10.1007/BF00293624) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,13 +52,13 @@ Chronic Oral: 0.000001 ug/kg/day
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:24 | 9:19 | 2/0/0 | 0/0/0 | 0/0/0 | 218,799/38,349 | ollama / glm-5.3-flash | 3 | 3/0 | 3/0 | 0 |
+| 2026-12-07 00:24 | 9:19 | 1/1/0 | 0/0/0 | 0/0/0 | 218,799/38,349 | ollama / glm-5.3-flash | 3 | 3/0 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 84 matched, 59 returned
 - **screened:** 11  ·  **relevant:** 11
-- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

@@ -33,12 +33,16 @@ Mégarbane B, Declèves X, Bloch V, Bardin C, Chast F, Baud FJ. Case report: qua
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_s_methadone v_f_s_methadone cl_f_s_methadone kabs_r_methadone_and_s_methadone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T1/2 | t1/2z | 14.5 | h |
 | Vz/F | V/F | 189 | L |
 | Clt/F | CL/F | 9.1 | L/h |
 | absorption rate constant (KA) | kabs | 2.72 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_methadone/Methadone_Mgarbane2007_r_s_methadone/Methadone_Mgarbane2007_r_s_methadone_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -142,6 +146,7 @@ The record lists parameters for S-methadone and R-methadone, but the model struc
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -153,5 +158,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmethadone%5D%20Methadone_Mgarbane2007_r_s_methadone&body=Drug%3A%20methadone%0ARecord%3A%20Methadone_Mgarbane2007_r_s_methadone%0APaper%3A%20M%C3%A9garbane_2007%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_methadone/Methadone_Mgarbane2007_r_s_methadone%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmethadone%5D%20Methadone_Mgarbane2007_r_s_methadone&amp;body=Drug%3A%20methadone%0ARecord%3A%20Methadone_Mgarbane2007_r_s_methadone%0APaper%3A%20M%C3%A9garbane_2007%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_methadone%2FMethadone_Mgarbane2007_r_s_methadone%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 02:36 UTC</sub>

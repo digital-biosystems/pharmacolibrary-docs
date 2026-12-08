@@ -14,9 +14,21 @@ It is taken by mouth in tablet or capsule form. It is widely used and is listed 
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q410074](https://www.wikidata.org/wiki/Q410074), [Wikipedia](https://en.wikipedia.org/wiki/Losartan?oldid=1384198156) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| losartan | parent | 422.911 | C22H23ClN6O | DrugBank | [3961](https://pubchem.ncbi.nlm.nih.gov/compound/3961) | Karatza_2018_PAGE, Tensil_2026 |
+| EXP-3174 | metabolite | 436.9 | C22H21ClN6O2 | PubChem | [108185](https://pubchem.ncbi.nlm.nih.gov/compound/108185) | Karatza_2018_PAGE |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'tau1' 0.131 h ≠…</sub> | [Karatza_2018_PAGE_reference](drugs/drug_losartan/Losartan_Karatza2018_reference.md) | — | parent + metabolite (no model) | 9 | Eleni Karatza et al., Mathematical modeling of gastric emptyi…, PAGE (2018) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_iv, depot_iv_e3174, gut_lumen, g…</sub> | [Tensil_2026_nlmixr2lib_pbpk](drugs/drug_losartan/Losartan_Tensil2026_nlmixr2lib_pbpk.md) | — | nonlinear / manual (no model) | 0 | Tensil E et al., A Digital Twin of the Angiotensin II Re…, Pharmaceutics (2026) | [10.3390/pharmaceutics18020262](https://doi.org/10.3390/pharmaceutics18020262) |
 
 ## Pharmacodynamics (PD)
 
@@ -50,6 +62,26 @@ _not available_
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=losartan).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate/transport | DrugBank actor |
+| distribution | blood | `ALB` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate/transport | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate/transport | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate/transport | DrugBank actor |
+| metabolism | kidney | `UGT2B7` substrate | DrugBank actor |
+| metabolism | liver | `CYP2C19` inhibitor, `CYP2C8` inhibitor, `CYP2C9` safety_allele/substrate, `CYP3A4` inhibitor/substrate, `POR` metabolism, `UGT1A1` substrate, `UGT1A3` substrate, `UGT2B17` substrate, `UGT2B7` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `UGT1A1` substrate, `UGT2B17` substrate, `UGT2B7` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor/substrate/transport, `SLC22A6` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate/transport, `ABCB11` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADRB1 (target), AGTR1 (target), EPOR (stimulator), SLC22A12 (inhibitor), SLC2A9 (inhibitor), UGT1A10 (substrate).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -62,22 +94,21 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:23 | 0:03 | 0/0/0 | 3/2/0 | 7/0/3 | 2,913/165 | einfracz / qwen3.8-27b | 31 | 12/17 | 30/1 | 0 |
+| 2026-12-08 03:17 | 0:02 | 2/0/0 | 3/2/0 | 7/0/3 | 3,987/97 | einfracz / qwen3.8-27b | 31 | 12/17 | 30/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 915 matched, 216 returned
-- **screened:** 14  ·  **relevant:** 2
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 15  ·  **relevant:** 3
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_55 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_54 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Alberg_2026_PAGE.pdf` | Veronika Alberg et al., PHYSIOLOGICALLY BASED PHARMACOKINETIC M…, PAGE (2026) | popPK | 9 |  |  | This is a PBPK modeling study of losartan (relevant), but it is a conference abstract that only reports model performance metrics (e.g., 48/58 within two-fold) without listing the specific quantitative PK parameter values (CL, V, etc.). |
 | `Reid_1993.pdf` | Reid JL, Inhibitors of the renin-angiotensin sys…, Arzneimittel-Forschung (1993) | pd | 5 |  | [8498975](https://www.ncbi.nlm.nih.gov/pubmed/8498975) | metadata signals extractable PD data (concentration-effect) |
 | `Reque_2021.pdf` | Reque R et al., Ecotoxicity of losartan potassium in aq…, Environmental toxicology an… (2021) | pd | 5 | [10.1016/j.etap.2021.103727](https://doi.org/10.1016/j.etap.2021.103727) | [34454063](https://www.ncbi.nlm.nih.gov/pubmed/34454063) | metadata signals extractable PD data (EC50) |
 | `Baan_1998.pdf` | Baan J et al., Effects of angiotensin II and losartan…, Journal of hypertension (1998) | pd | 4 | [10.1097/00004872-199816090-00011](https://doi.org/10.1097/00004872-199816090-00011) | [9746117](https://www.ncbi.nlm.nih.gov/pubmed/9746117) | metadata signals extractable PD data (Emax) |
@@ -133,7 +164,7 @@ _55 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Lajer_2007.pdf` | Lajer M et al., CYP2C9 variant modifies blood pressure-…, Diabetic medicine : a journ… (2007) | pgx | 5 | [10.1111/j.1464-5491.2007.02086.x](https://doi.org/10.1111/j.1464-5491.2007.02086.x) | [17305793](https://www.ncbi.nlm.nih.gov/pubmed/17305793) | metadata signals extractable PGX data (CYP2C9) |
 | `Thu_2016.pdf` | Thu OK et al., Effect of commercial Rhodiola rosea on…, European journal of clinica… (2016) | pgx | 5 | [10.1007/s00228-015-1988-7](https://doi.org/10.1007/s00228-015-1988-7) | [26613955](https://www.ncbi.nlm.nih.gov/pubmed/26613955) | metadata signals extractable PGX data (CYP1A2) |
 
-<sub>queue written 2026-12-07 00:23 UTC</sub>
+<sub>queue written 2026-12-08 03:17 UTC</sub>
 
 ## Screened and excluded
 
@@ -142,6 +173,8 @@ _55 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Ahad_2020 | not_relevant | 2 | 0 | SBP effects and losartan PK are reported separately, but no numeric losartan exposure- or dose-response relationship or derivable PD parameters are provided. |
 | PD | Ahad_2022 | not_relevant | 2 | 1 | Reports group-level blood-pressure changes and losartan exposure changes, but no analyzed or derivable exposure-effect relationship or numeric PD parameters. |
 | popPK | Alberg_2026_PAGE | relevant | 9 | 2 | This is a PBPK modeling study of losartan (relevant), but it is a conference abstract that only reports model performance metrics (e.g., 48/58 within two-fold) without listing the specific quantitative PK parameter values (CL, V, etc.). |
+| popPK | Alimpertis_2023_PAGE | irrelevant | 1 | 0 | The paper is a methodological conference abstract describing a new absorption model; losartan is only cited as one of many examples of drugs analyzed in a referenced study, and no specific quantitative PK parameter values for losartan are reported in this text. |
+| popPK | Alimpertis_2024_PAGE | irrelevant | 5 | 0 | Losartan is mentioned only as an example in a methodological review regarding PBPK modeling, and no quantitative PK parameter values (CL, V, ka, etc.) are reported for it in the evidence. |
 | PD | Alnajjar_2020 | not_relevant | 0 | 0 | Losartan is evaluated by docking, but no losartan exposure- or dose-response relationship or numeric PD parameters are reported; the stated IC50 is for olmesartan. |
 | PD | Anderson_2009 | not_relevant | 1 | 0 | This review-style summary mentions renal effects of losartan but reports no dose-response relationship or numeric PD parameters. |
 | popPK | Angeli_2018 | irrelevant | 0 | 0 | The paper is a review of fimasartan, a different drug, and does not report quantitative PK parameters for losartan. |
@@ -223,6 +256,7 @@ _55 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Juarez_2017 | not_relevant | 1 | 0 | Losartan is used as a fixed antagonist condition, but no losartan dose/concentration-response or numeric losartan PD parameters are reported or derivable. |
 | popPK | Kamal_2017 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of receptor trafficking and calcium homeostasis, not a pharmacokinetic study, and losartan is used only as a receptor blocker. |
 | PD | Kamal_2017 | not_relevant | 0 | 0 | Losartan is mentioned only as an AT1-receptor blocker; the reported calcium dose-response and EC50 values are for AngII, with no numeric losartan exposure- or dose-response relationship. |
+| popPK | Karatza_2019_PAGE | relevant | 8 | 3 | The paper reports a population PK model for losartan and its metabolite, but specific numeric parameter estimates (CL, V, ka) are not listed in the text, only PCA loadings and qualitative model descriptions are provided. |
 | popPK | Karatza_2020 | relevant | 10 | 0 | The paper describes a population PK model for losartan and its metabolite, but the specific numeric parameter values are not present in the provided evidence text. |
 | popPK | Karatza_2021 | relevant | 9 | 0 | The paper describes a population PK model for losartan, but the specific numeric parameter values (CL, V, ka, etc.) are not present in the provided evidence. |
 | PD | Kariv_2001 | not_relevant | 0 | 0 | The paper measures losartan plasma protein binding to validate an assay and reports no pharmacodynamic or exposure-response relationship. |
@@ -240,6 +274,7 @@ _55 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Li_1998 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of losartan's effect on platelet aggregation and vascular constriction, reporting no pharmacokinetic parameters. |
 | popPK | Li_2000 | irrelevant | 0 | 0 | The study is a pharmacodynamic investigation of irbesartan's effect on vasoconstriction and platelet aggregation, with losartan serving only as a comparator for potency, and no pharmacokinetic parameters are reported. |
 | PD | Li_2000 | not_relevant | 3 | 2 | Losartan is only mentioned in a relative potency comparison (irbesartan is twofold more potent); no losartan-specific concentration-effect curve or numeric PD parameter is reported or derivable. |
+| popPK | Li_2015_PAGE | irrelevant | 5 | 1 | While the study models losartan's PK, the evidence text reports only qualitative outcomes and lacks specific numeric values for clearance, volume, or other parameters. |
 | popPK | Lill_2000 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of cyclosporine, with losartan listed only as a concomitant medication that interacts with cyclosporine. |
 | PGx | Lindamood_2011 | not_relevant | 0 | 0 | The paper investigates the pharmacokinetics of nebivolol, not losartan. |
 | PD | Luong_2021 | not_relevant | 0 | 0 | The title indicates a preclinical drug–drug interaction study, not a losartan dose- or exposure–response analysis with numeric PD parameters. |
@@ -254,6 +289,7 @@ _55 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Mukai_2016 | not_relevant | 2 | 5 | The study investigates the effect of CYP2C8/2C9 genotypes on the inhibition of paclitaxel metabolism by losartan, rather than the effect of genotypes on losartan's own pharmacokinetic or pharmacodynamic parameters. |
 | popPK | Murali_2014 | irrelevant | 0 | 0 | The study is a mechanistic electrophysiology investigation in rat cells where losartan is used only as a receptor antagonist, not as the subject of pharmacokinetic analysis. |
 | PD | Murali_2014 | not_relevant | 2 | 0 | Losartan is tested only as a single-concentration blocker (1 μm); the reported EC50 is for ANG II, with no losartan exposure-response relationship or numeric PD parameters. |
+| popPK | Nakada_2017_ACoP | irrelevant | 1 | 0 | The paper focuses on a QSP model for hyperkalemia prediction; losartan is used only as a comparator for model validation without reporting specific PK parameter values for it. |
 | popPK | Neves_2008 | irrelevant | 2 | 0 | The study reports only bioequivalence ratios (Cmax, AUC) and confidence intervals, lacking absolute quantitative disposition parameters like clearance, volume, or half-life. |
 | PD | Nie_2012 | not_relevant | 0 | 0 | Losartan is mentioned only as an acute-toxicity comparator; no losartan dose- or exposure-response relationship or PD parameters are reported. |
 | popPK | Niles_2016 | irrelevant | 0 | 0 | The study evaluates renal perfusion and oxygenation via MRI in transplant recipients, using losartan as a therapeutic agent rather than measuring its pharmacokinetic parameters. |
@@ -304,6 +340,7 @@ _55 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Touyz_1999 | not_relevant | 2 | 0 | Losartan is tested only at a fixed concentration as an antagonist, with qualitative blockade reported; no losartan dose- or exposure-response relationship or numeric PD parameters are provided. |
 | PGx | Treijtel_2019 | not_relevant | 0 | 0 | The study evaluates drug-drug interactions (ASP8477 inhibiting CYP enzymes) and explicitly excludes subjects with poor metabolizer genotypes, so it does not report pharmacogenomic effects on losartan PK. |
 | popPK | Van_2020 | irrelevant | 0 | 0 | The study is a pharmacogenetic analysis of clinical response (aortic root dilation) to losartan and atenolol, reporting no pharmacokinetic parameters (CL, V, ka, etc.). |
+| popPK | VandeKreeke_2024_PAGE | irrelevant | 1 | 0 | Losartan is used only as a CYP2C9 probe drug in a mechanistic PBPK simulation study, and no specific quantitative pharmacokinetic parameter values for losartan are reported in the text. |
 | popPK | Vanderheyden_1999 | irrelevant | 0 | 0 | no_text gate: only 155 chars of text extracted (&lt; 400) |
 | PGx | Varshney_2019 | not_relevant | 0 | 0 | The paper uses losartan as a probe drug to phenotype CYP2C9 activity in a general population, but does not report specific pharmacogenomic effects of gene variants on losartan's PK parameters. |
 | PGx | Wang_2016 | not_relevant | 0 | 0 | The paper investigates the inhibitory effect of apigenin (a chemical compound) on losartan metabolism in vitro, not the effect of a gene variant or genotype. |
@@ -338,4 +375,4 @@ _55 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blosartan%5D&amp;body=Drug%3A%20losartan%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_losartan%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 16:31 UTC</sub>

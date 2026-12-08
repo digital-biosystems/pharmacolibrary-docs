@@ -33,6 +33,8 @@ Rizk ML, Rhee EG, Jumes PA, Gotfried MH, Zhao T, Mangin E et al. Intrapulmonary 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_relebactam v1_relebactam v2_relebactam q_relebactam theta_q410_category_relebactam"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Clearance | CL | 9.17 | liters/h | 5.04 |
@@ -40,6 +42,8 @@ Rizk ML, Rhee EG, Jumes PA, Gotfried MH, Zhao T, Mangin E et al. Intrapulmonary 
 | Volume of distribution in the peripheral compartment | V2 | 10.6 | liters | 384.9 |
 | Intercompartmental clearance | Q | 2.64 | liters/h | 107.2 |
 | theta_q410_category | theta_q410_category | 0.553 |  | 9.06 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_imipenem/Imipenem_Rizk2018_reference/Imipenem_Rizk2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -128,5 +132,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bimipenem%5D%20Imipenem_Rizk2018_reference&body=Drug%3A%20imipenem%0ARecord%3A%20Imipenem_Rizk2018_reference%0APaper%3A%20Rizk_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_imipenem/Imipenem_Rizk2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bimipenem%5D%20Imipenem_Rizk2018_reference&amp;body=Drug%3A%20imipenem%0ARecord%3A%20Imipenem_Rizk2018_reference%0APaper%3A%20Rizk_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_imipenem%2FImipenem_Rizk2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 01:00 UTC</sub>

@@ -53,9 +53,9 @@ Khera E et al., QSP modeling of a transiently inactivat…, Journal of pharmacok
 | parameter | value (paper units) | SI |
 |---|---|---|
 | E0 | 0 | — |
-| slope | 0.00016 1/nM | 1.6e+05 1 / meter |
+| slope | 0.00016 1/nM | 160 meter ** 3 / mole |
 
-Closed-form check points (response, SI): `at_0` = 0, `per_exposure_unit` = 1.6e+05
+Closed-form check points (response, SI): `at_0` = 0, `per_exposure_unit` = 160
 
 Deviations:
 

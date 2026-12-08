@@ -35,6 +35,8 @@ Nordmeier F, Sihinevich I, Doerr AA, Walle N, Laschke MW, Lehr T et al. Toxicoki
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_tramadol cl_tramadol v2_tramadol q_tramadol v3_tramadol q3_tramadol"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Vcentral | V1 | 1.3 | L/kg | 17.8 |  |
@@ -43,6 +45,8 @@ Nordmeier F, Sihinevich I, Doerr AA, Walle N, Laschke MW, Lehr T et al. Toxicoki
 | Q2 | Q | 0.7 | L/h/kg | 13.9 | 31.5 (32.0% RSE) |
 | V3 | V3 | 0.7 | L/kg | 18.9 |  |
 | Q3 | Q3 | 3.4 | L/h/kg | 51.6 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate/Tramadol_Nordmeier2021_tramadol_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -173,6 +177,7 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate/Tramadol_Nordmeier2021_tramadol_estimate_matlab_simbio.zip" download>Tramadol_Nordmeier2021_tramadol_estimate_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate/Tramadol_Nordmeier2021_tramadol_estimate_sbml.zip" download>Tramadol_Nordmeier2021_tramadol_estimate_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate/Tramadol_Nordmeier2021_tramadol_estimate_cellml.zip" download>Tramadol_Nordmeier2021_tramadol_estimate_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -191,8 +196,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 7e-06 | kg |
 | input | model | `Cl` | 3.694e-05 | m3/s |
 | input | model | `VdPerKg` | 0.0013 | m3/kg |
-| input | model | `k12` | 0.0001496 | 1/s |
-| input | model | `k21` | 0.0001144 | 1/s |
+| input | model | `k12` | 0.0001496 | m3/s |
+| input | model | `k21` | 0.0001144 | m3/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -230,5 +235,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btramadol%5D%20Tramadol_Nordmeier2021_tramadol_estimate&body=Drug%3A%20tramadol%0ARecord%3A%20Tramadol_Nordmeier2021_tramadol_estimate%0APaper%3A%20Nordmeier_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_tramadol/Tramadol_Nordmeier2021_tramadol_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btramadol%5D%20Tramadol_Nordmeier2021_tramadol_estimate&amp;body=Drug%3A%20tramadol%0ARecord%3A%20Tramadol_Nordmeier2021_tramadol_estimate%0APaper%3A%20Nordmeier_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_tramadol%2FTramadol_Nordmeier2021_tramadol_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 04:52 UTC</sub>

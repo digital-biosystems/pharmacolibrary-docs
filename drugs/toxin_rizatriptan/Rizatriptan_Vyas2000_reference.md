@@ -27,6 +27,8 @@ Vyas KP, Halpin RA, Geer LA, Ellis JD, Liu L, Cheng H et al. Disposition and pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fe_rizatriptan cl_rizatriptan clr_rizatriptan fab_rizatriptan v_rizatriptan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | unchanged rizatriptan and its metabolites being excreted mainly in the urine | fe | 89 |  |
@@ -34,6 +36,8 @@ Vyas KP, Halpin RA, Geer LA, Ellis JD, Liu L, Cheng H et al. Disposition and pha
 | renal clearance (CL(r)) | CLR | 349 | ml/min |
 | The absorption of rizatriptan | Fab | 90 |  |
 | Volume dispersion | V | 10.0 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_rizatriptan/Rizatriptan_Vyas2000_reference/Rizatriptan_Vyas2000_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -133,5 +137,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brizatriptan%5D%20Rizatriptan_Vyas2000_reference&body=Drug%3A%20rizatriptan%0ARecord%3A%20Rizatriptan_Vyas2000_reference%0APaper%3A%20Vyas_2000%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_rizatriptan/Rizatriptan_Vyas2000_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brizatriptan%5D%20Rizatriptan_Vyas2000_reference&amp;body=Drug%3A%20rizatriptan%0ARecord%3A%20Rizatriptan_Vyas2000_reference%0APaper%3A%20Vyas_2000%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_rizatriptan%2FRizatriptan_Vyas2000_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 14:28 UTC</sub>

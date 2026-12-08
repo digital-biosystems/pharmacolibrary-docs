@@ -39,7 +39,21 @@ Azelaic acid is a saturated dicarboxylic acid found naturally in wheat, rye, and
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zaffaroni_1990_antiproliferative_effect](drugs/toxin_azelaic_acid/pd_Zaffaroni_1990_antiproliferative_effect.md) | antiproliferative effect ← azelaic acid · inhibition effect | — | Zaffaroni N et al., Cytotoxic activity of azelaic acid agai…, Anticancer research (1990) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Zaffaroni_1990_antiproliferative_effect](drugs/toxin_azelaic_acid/pd_Zaffaroni_1990_antiproliferative_effect.md) | antiproliferative effect ← azelaic acid · inhibition effect | — | Zaffaroni N et al., Cytotoxic activity of azelaic acid agai…, Anticancer research (1990) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=azelaic_acid).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| — | liver | `SRD5A1` inhibitor | DrugBank actor |
+| — | prostate gland | `SRD5A1` inhibitor, `SRD5A2` inhibitor | DrugBank actor |
+| — | skin | `SRD5A1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: AKR1D1 (inhibitor), SRD5A3 (inhibitor), TYR (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

@@ -61,7 +61,7 @@ Desipramine is a tricyclic antidepressant used to treat depression. It is given 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 19:32 | 0:22 | 2/1/0 | 7/1/0 | 0/0/0 | 6,324/1,225 | einfracz / qwen3.8-27b | 16 | 14/2 | 5/0 | 0 |
+| 2026-12-07 19:26 | 0:01 | 2/1/0 | 7/1/0 | 0/0/0 | 1,200/76 | einfracz / qwen3.8-27b | 16 | 14/2 | 5/0 | 0 |
 
 ## Coverage
 
@@ -69,16 +69,6 @@ Desipramine is a tricyclic antidepressant used to treat depression. It is given 
 - **screened:** 14  ·  **relevant:** 4
 - **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Yuen_2017.pdf` | Yuen E et al., Prediction of human efficacious antidep…, Pharmacology, biochemistry,… (2017) | popPK | 7 | [10.1016/j.pbb.2017.09.002](https://doi.org/10.1016/j.pbb.2017.09.002) | [28888484](https://pubmed.ncbi.nlm.nih.gov/28888484) | The paper describes a population PK/PD analysis for desipramine in mice, but no specific quantitative parameter values (CL, V, etc.) are present in the provided evidence. |
-
-<sub>queue written 2026-11-23 19:31 UTC</sub>
 
 ## Screened and excluded
 
@@ -92,6 +82,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Baumann_1996_2 | not_relevant | 1 | 0 | The paper reviews SSRI pharmacokinetics and interactions, mentioning desipramine only to describe moderate CYP2D6 inhibition by sertraline, without reporting a pharmacogenomic effect of a gene variant on desipramine's PK/PD parameters. |
 | popPK | Broch_1987 | irrelevant | 0 | 0 | The study focuses on the acute effects of nomifensine on neurotransmitter metabolism in rat brain, using desipramine only as a comparator for metabolic effects, not for pharmacokinetic parameter estimation. |
 | PGx | Broch_1987 | not_relevant | 0 | 0 | The study investigates the pharmacodynamic effects of nomifensine and compares them to desipramine in rats, but it does not report any pharmacogenomic effects (gene variants) on desipramine's PK or PD parameters. |
+| popPK | Chetty_2018_PAGE | irrelevant | 0 | 0 | This is a PBPK simulation study where desipramine is one of six drugs analyzed for age-related exposure changes, rather than a population pharmacokinetic study reporting specific parameter estimates (CL, V, ka) for desipramine. |
 | PGx | Cruz_2014 | not_relevant | 0 | 0 | The paper reports a drug-drug interaction (pharmacokinetic interaction between almorexant and desipramine) rather than a pharmacogenomic effect caused by a gene variant. |
 | popPK | Davis_2003 | irrelevant | 0 | 0 | The paper is a review of pain management in the elderly and mentions desipramine only as a preferred adjuvant for neuropathic pain, without providing any pharmacokinetic data for the drug. |
 | PGx | Davis_2003 | not_relevant | 0 | 0 | The paper is a general review of pain management in the elderly and mentions desipramine only as a recommended adjuvant, without reporting any pharmacogenomic effects on its PK or PD parameters. |
@@ -100,6 +91,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | DeVane_1981_2 | not_relevant | 0 | 0 | The study reports pharmacokinetic parameters in healthy volunteers but does not investigate any gene variants, genotypes, or genetic phenotypes. |
 | popPK | Desmarais_2011 | irrelevant | 0 | 0 | This is a review article on generic substitution issues; it mentions desipramine only in a table of case reports regarding clinical deterioration, with no original quantitative PK parameters reported. |
 | PGx | Desmarais_2011 | not_relevant | 0 | 0 | The paper is a review of generic drug substitution issues and does not report pharmacogenomic effects on desipramine pharmacokinetics or pharmacodynamics. |
+| popPK | Feng_2017_PAGE | irrelevant | 0 | 0 | Desipramine is only mentioned as an example of a CYP2D6 substrate in the context of methodological development; no quantitative PK parameters or data for desipramine are reported. |
+| PGx | Feng_2017_PAGE | not_relevant | 5 | 0 | The paper is a methodology study on subpopulation classification algorithms using simulated data; it does not report actual fitted pharmacokinetic or pharmacodynamic parameters or effect sizes for desipramine. |
 | popPK | Gareri_2000 | irrelevant | 2 | 0 | The paper is a clinical review of depression in the elderly; while it mentions desipramine's half-life in a summary table, it does not report original quantitative population pharmacokinetic parameters (CL, V, Q, ka) derived from a PK study. |
 | PGx | Gareri_2000 | not_relevant | 1 | 0 | The paper is a general review of antidepressants in the elderly and mentions desipramine only as a drug of choice, without reporting specific pharmacogenomic data or effect sizes. |
 | popPK | Gillman_2007 | irrelevant | 1 | 2 | This is a review of pharmacology and toxicity that cites general ranges for half-life and volume of distribution in the text, but does not report original quantitative PK parameter estimation or population PK model data for desipramine. |
@@ -111,6 +104,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Jan_2003 | not_relevant | 0 | 0 | The paper investigates the mechanism of action of desipramine in osteosarcoma cells (calcium flux and proliferation) and does not report any pharmacogenomic effects on PK or PD parameters. |
 | popPK | Lancaster_1989 | irrelevant | 2 | 1 | This is a drug monograph/review for lofepramine where desipramine is mentioned only as a major metabolite or comparator, without a dedicated compartmental PK model or specific quantitative disposition parameters (CL, V, Q) for desipramine itself. |
 | PGx | Lancaster_1989 | not_relevant | 0 | 0 | The paper describes the general pharmacology and pharmacokinetics of lofepramine and its metabolite desipramine but does not report any genetic variants or genotypes affecting their PK or PD parameters. |
+| popPK | Loer_2024_PAGE | relevant | 4 | 0 | The paper describes the development of a PBPK model for desipramine but does not report specific numerical PK parameters (CL, V, etc.) for desipramine alone in the provided text, focusing instead on interaction ratios and GMFEs. |
 | popPK | Mosaddeghi_1989 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of phosphatidylinositol hydrolysis, not a pharmacokinetic study reporting disposition parameters. |
 | PGx | Mosaddeghi_1989 | not_relevant | 0 | 0 | The study investigates the mechanism of action of desipramine (and other inhibitors) on in vitro biochemical signaling pathways, without examining the impact of genetic variants on desipramine's PK or PD parameters. |
 | popPK | Mu_2020 | irrelevant | 0 | 0 | Desipramine is only used as a NET-blocking probe in a PET tracer ([11C]mHED) kinetic study in mice; no PK parameters of desipramine itself are reported. |
@@ -121,6 +115,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Saivin_1998 | irrelevant | 0 | 0 | The paper is a pharmacokinetic review of acamprosate, and desipramine is only mentioned as a co-administered drug in interaction studies with no PK parameters reported for it. |
 | PGx | Saivin_1998 | not_relevant | 0 | 0 | The paper discusses the pharmacokinetics of acamprosate and mentions that it does not influence the kinetics of desipramine, but it does not report on how genetic variants affect desipramine's PK or PD. |
 | popPK | Sallee_1990 | relevant | 6 | 3 | The paper is a review that summarizes pharmacokinetic parameters for desipramine, including ranges and specific cited values in text and a partial table, but lacks a single original experimental dataset or complete population model values. |
+| popPK | Samant_2014_ACoP_2 | irrelevant | 0 | 0 | Desipramine is used only as a probe substrate to characterize CYP2D6 for the study's main subject (acetaminophen), and no quantitative PK parameters are reported for desipramine. |
 | popPK | Shin_2018 | irrelevant | 0 | 0 | The study is an in vitro mechanistic investigation of desipramine's effect on ion channels, not a pharmacokinetic study reporting disposition parameters. |
 | PGx | Shin_2018 | not_relevant | 0 | 0 | The paper describes the direct pharmacological effect of desipramine on ion channels in an ex vivo cell preparation, not a pharmacogenomic effect on PK or PD parameters. |
 | popPK | Sistovaris_1983 | irrelevant | 1 | 0 | The study is a method validation for imipramine where desipramine is analyzed as a metabolite, and no quantitative pharmacokinetic parameters (clearance, volume, etc.) are reported in the provided evidence. |

@@ -20,13 +20,24 @@ Esketamine is a general anesthetic and antidepressant indicated for treatment-re
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
+| esketamine (S-Ketamine) | parent | 237.73 | C13H16ClNO | DrugBank | [182137](https://pubchem.ncbi.nlm.nih.gov/compound/182137) | Ashraf_2017_PAGE, Ashraf_2018_PAGE |
 | esnorketamine | metabolite | — (mass units only) | — | — | — | — |
+| S-norketamine | metabolite | 223.7 | C12H14ClNO | PubChem | [11775775](https://pubchem.ncbi.nlm.nih.gov/compound/11775775) | Ashraf_2018_PAGE |
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="306.7" y1="18" x2="306.7" y2="58" stroke="#ddd"/><text x="306.7" y="72" font-size="10" text-anchor="middle">1</text><line x1="423.3" y1="18" x2="423.3" y2="58" stroke="#ddd"/><text x="423.3" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Ashraf_2018_PAGE · CL</text><circle cx="288.6" cy="30.0" r="4" fill="#ef6c00"><title>Ashraf_2018_PAGE · CL: 0.7 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Ashraf_2017_PAGE · CL</text><circle cx="435.0" cy="46.0" r="4" fill="#78909c"><title>Ashraf_2017_PAGE · CL: 12.6 L/h</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ashraf_2017_PAGE_reference](drugs/drug_esketamine/Esketamine_Ashraf2017_reference.md) | — | 2-compartment (no model) | 6 | Muhammad Waqar Ashraf et al., A semi-mechanistic model to characteriz…, PAGE (2017) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Ashraf_2018_PAGE_reference](drugs/drug_esketamine/Esketamine_Ashraf2018_reference.md) | — | parent + metabolite (no model) | 3 | Muhammad Waqar Ashraf et al., A semi-PBPK model to describe the mecha…, PAGE (2018) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Jonkman_2017_reference](drugs/drug_esketamine/Esketamine_Jonkman2017_reference.md) | — | parent + metabolite (no model) | 0 | Jonkman K et al., Pharmacokinetics and Bioavailability of…, Anesthesiology (2017) | [10.1097/ALN.0000000000001798](https://doi.org/10.1097/ALN.0000000000001798) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Otto_2024_PAGE_reference](drugs/drug_esketamine/Esketamine_Otto2024_reference.md) | — | 1-compartment (no model) | 0 | Marije E. Otto et al., Characterization of absorption kinetics…, PAGE (2024) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -35,11 +46,12 @@ Esketamine is a general anesthetic and antidepressant indicated for treatment-re
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Coulter_2014_2_P05](drugs/drug_esketamine/pd_Coulter_2014_2_P05.md) | loss of response to a 5-s transcutaneous tetanus ← esketamine · direct Emax (saturable) effect | — | Coulter FL et al., Ketofol simulations for dosing in pedia…, Paediatric anaesthesia (2014) | [10.1111/pan.12386](https://doi.org/10.1111/pan.12386) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Gao_2018_HCN_current](drugs/drug_esketamine/pd_Gao_2018_HCN_current.md) | HCN current ← ketamine · inhibition effect | — | Gao J et al., HCN channels contribute to the sensitiv…, Oncotarget (2018) | [10.18632/oncotarget.24408](https://doi.org/10.18632/oncotarget.24408) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Gao_2018_LORR](drugs/drug_esketamine/pd_Gao_2018_LORR.md) | loss-of-righting reflex (LORR) ← ketamine · direct sigmoid Emax (Hill) effect | — | Gao J et al., HCN channels contribute to the sensitiv…, Oncotarget (2018) | [10.18632/oncotarget.24408](https://doi.org/10.18632/oncotarget.24408) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Goulooze_2019_PAGE_NRSwithdrawal](drugs/drug_esketamine/pd_Goulooze_2019_PAGE_NRSwithdrawal.md) | NRSwithdrawal ← esketamine · direct linear effect | — | Sebastiaan C. Goulooze et al., Novel pharmacometric techniques to quan…, PAGE (2019) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Otto_2025_PAGE_VAS_Feeling_High](drugs/drug_esketamine/pd_Otto_2025_PAGE_VAS_Feeling_High.md) | VAS ‘Feeling High’ ← esketamine · direct linear effect | — | Marije Otto et al., Quantification of subjective effects of…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Coulter_2014_CHOWSS_2](drugs/drug_esketamine/pd_Coulter_2014_CHOWSS_2.md) | Children's Hospital of Wisconsin Sedation Scale score of less than 2 ← ketamine · categorical (graded) response model | — | Coulter FL et al., Ketofol dosing simulations for procedur…, Pediatric emergency care (2014) | [10.1097/PEC.0000000000000222](https://doi.org/10.1097/PEC.0000000000000222) |
-| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Flores_2015_HFO](drugs/drug_esketamine/pd_Flores_2015_HFO.md) | HFO power ← ketamine · stimulation effect | — | Flores FJ et al., A PK-PD model of ketamine-induced high-…, Journal of neural engineeri… (2015) | [10.1088/1741-2560/12/5/056006](https://doi.org/10.1088/1741-2560/12/5/056006) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Flores_2015_HFO](drugs/drug_esketamine/pd_Flores_2015_HFO.md) | HFO power ← ketamine · stimulation effect | — | Flores FJ et al., A PK-PD model of ketamine-induced high-…, Journal of neural engineeri… (2015) | [10.1088/1741-2560/12/5/056006](https://doi.org/10.1088/1741-2560/12/5/056006) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Ko_1997_KATP_channel_activity](drugs/drug_esketamine/pd_Ko_1997_KATP_channel_activity.md) | KATP channel activity ← ketamine · direct sigmoid Emax (Hill) effect | — | Ko SH et al., Blockade of myocardial ATP-sensitive po…, Anesthesiology (1997) | [10.1097/00000542-199707000-00010](https://doi.org/10.1097/00000542-199707000-00010) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Kamp_2021_CO](drugs/drug_esketamine/pd_Kamp_2021_CO.md) | cardiac output ← S-ketamine · direct linear effect | — | Kamp J et al., Stereoselective ketamine effect on card…, British journal of anaesthe… (2021) | [10.1016/j.bja.2021.02.034](https://doi.org/10.1016/j.bja.2021.02.034) |
-| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Ko_1997_KATP_channel_activity](drugs/drug_esketamine/pd_Ko_1997_KATP_channel_activity.md) | KATP channel activity ← ketamine · direct sigmoid Emax (Hill) effect | — | Ko SH et al., Blockade of myocardial ATP-sensitive po…, Anesthesiology (1997) | [10.1097/00000542-199707000-00010](https://doi.org/10.1097/00000542-199707000-00010) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,13 +65,13 @@ Esketamine is a general anesthetic and antidepressant indicated for treatment-re
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:20 | 0:16 | 0/1/0 | 5/3/0 | 0/0/0 | 8,329/3,108 | einfracz / qwen3.8-27b | 29 | 5/14 | 27/2 | 0 |
+| 2026-12-07 17:49 | 0:35 | 2/2/0 | 8/1/0 | 0/0/0 | 12,140/3,622 | einfracz / qwen3.8-27b | 29 | 5/14 | 27/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1245 matched, 186 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **screened:** 4  ·  **relevant:** 4
+- **records:** 4  ·  extracted 1  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -68,9 +80,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Otto_2025_PAGE.pdf` | Marije Otto et al., Quantification of subjective effects of…, PAGE (2025) | popPK | 8 |  |  | The study reports PK/PD parameters (baseline latent variable, exponential constant) for esketamine and its metabolite, but the core population PK disposition parameters (CL, V, Q, ka) are not explicitly listed in the text, only referenced as fixed individual estimates from a previous model. |
+| `Ashraf_2017_PAGE.pdf` | Muhammad Waqar Ashraf et al., A semi-mechanistic model to characteriz…, PAGE (2017) | popPK | 9 |  |  | The paper reports a population PK model for esketamine (S-Ketamine) with specific numeric values for ka, CL, and V present in the text. |
 
-<sub>queue written 2026-12-07 02:20 UTC</sub>
+<sub>queue written 2026-12-07 17:48 UTC</sub>
 
 ## Screened and excluded
 
@@ -84,6 +96,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Aroke_2016 | not_relevant | 0 | 0 | The paper reviews general anesthetic pharmacogenetics and mentions ketamine but does not provide specific pharmacogenomic data or effect sizes for esketamine. |
 | PGx | Aroke_2017 | not_relevant | 3 | 5 | The study investigates pharmacogenetic associations with emergence phenomena (a behavioral/PD adverse event) for ketamine (the prodrug/enantiomer context of esketamine), but reports negative results and focuses on feasibility rather than providing quantitative PK/PD parameter modifications. |
 | PGx | Ashraf_2018 | not_relevant | 0 | 0 | The paper reports a pharmacokinetic drug-drug interaction (DDI) between esketamine and ticlopidine, not a pharmacogenomic effect based on genetic variants. |
+| PGx | Ashraf_2018_PAGE | not_relevant | 0 | 0 | The paper models a drug-drug interaction (DDI) between S-ketamine and ticlopidine, not a pharmacogenomic effect. |
 | popPK | Baggot_1976 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of ketamine, not esketamine. |
 | popPK | Bensel_2017 | irrelevant | 0 | 0 | The study is a mechanistic investigation of propofol's interaction with kinesin motor proteins and does not report pharmacokinetic parameters for esketamine. |
 | PGx | Björkholm_2016 | not_relevant | 0 | 0 | The paper reviews the mechanism of action of ketamine and antidepressants via BDNF signaling but does not report pharmacogenomic effects of gene variants on esketamine's PK or PD parameters. |
@@ -114,6 +127,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Gitlin_2020 | irrelevant | 0 | 0 | This is a clinical pharmacodynamic study focusing on analgesic and dissociative properties, with no reporting of pharmacokinetic parameters (CL, V, t1/2, etc.) for esketamine or ketamine. |
 | popPK | Glue_2011 | irrelevant | 0 | 0 | no_text gate: only 53 chars of text extracted (&lt; 400) |
 | popPK | Gonzalez_2020 | irrelevant | 0 | 0 | The study focuses on cerebral blood flow changes after ketamine infusion, not esketamine pharmacokinetics, and contains no PK parameters. |
+| popPK | Goulooze_2019_PAGE | irrelevant | 0 | 0 | The study models iatrogenic withdrawal dynamics and uses published PK parameters as input, but does not report original quantitative pharmacokinetic disposition parameters (CL, V, etc.) for esketamine. |
 | popPK | Graham_2011 | irrelevant | 0 | 0 | The study is a functional electrophysiology investigation of glycine receptors in mouse spinal cord slices, not a pharmacokinetic study, and the reported values are synaptic currents and receptor affinity constants, not drug disposition parameters. |
 | popPK | Green_2025 | irrelevant | 0 | 0 | The study investigates hemodynamic and analgesic outcomes of ketamine co-administration, not pharmacokinetic disposition parameters (CL, Vd, etc.) for esketamine. |
 | popPK | Greenberg_1994 | irrelevant | 0 | 0 | The study examines the effects of alcohol and E. coli on endothelium-dependent relaxation and NO production in rat aorta, with ketamine used only as an anesthetic; it contains no pharmacokinetic data for esketamine. |
@@ -160,6 +174,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Nofziger_2019 | not_relevant | 0 | 0 | The paper investigates dextromethorphan, not esketamine, and focuses on clinical outcomes in a mixed CYP2D6 population rather than a specific pharmacogenomic effect on esketamine PK/PD. |
 | PGx | Noppers_2011 | not_relevant | 1 | 1 | The study assesses the effect of a pharmacokinetic drug-drug interaction (CYP enzyme induction by rifampicin) rather than a genetic variant, and therefore does not report a pharmacogenomic effect. |
 | popPK | Olofsen_2022 | relevant | 8 | 0 | The study reports a population pharmacokinetic-pharmacodynamic model for esketamine (S-ketamine), but the specific numeric PK parameters (CL, V, etc.) are not present in the provided text, which only lists pharmacodynamic parameters (C50, half-life). |
+| popPK | Otto_2023_PAGE_2 | relevant | 10 | 0 | The paper describes a population PK model for esketamine but does not provide any specific numeric parameter values (CL, V, etc.) in the provided abstract or poster text. |
 | popPK | Otto_2025_PAGE | relevant | 8 | 2 | The study reports PK/PD parameters (baseline latent variable, exponential constant) for esketamine and its metabolite, but the core population PK disposition parameters (CL, V, Q, ka) are not explicitly listed in the text, only referenced as fixed individual estimates from a previous model. |
 | popPK | Pedersen_1993 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological evaluation of smooth muscle relaxation potency (EC50), not a pharmacokinetic study reporting disposition parameters for esketamine. |
 | popPK | Pelletier_2022 | irrelevant | 2 | 3 | This is a review article that primarily discusses ketamine (racemate) and other ACH derivatives, mentioning esketamine only to note it has a longer excretion half-life than the racemate without providing specific population PK model parameters or distinct quantitative disposition values (CL, V) for esketamine alone. |
@@ -213,4 +228,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Besketamine%5D&amp;body=Drug%3A%20esketamine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_esketamine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 04:36 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 17:48 UTC</sub>

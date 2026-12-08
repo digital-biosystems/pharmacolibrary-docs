@@ -23,6 +23,7 @@
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ma_2018_PAGE_HbA1c](drugs/drug_efpeglenatide/pd_Ma_2018_PAGE_HbA1c.md) | glycated hemoglobin A1c (HbA1c) ← efpeglenatide · indirect response — drug inhibits the production of glycated hemoglobin A1c (HbA1c) | — | Lei Ma et al., Efpeglenatide dose selection for a phas…, PAGE (2018) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Seo_2025_PAGE_Nausea_and_Vomiting](drugs/drug_efpeglenatide/pd_Seo_2025_PAGE_Nausea_and_Vomiting.md) | Nausea and Vomiting ← efpeglenatide · inhibition effect | — | Jiyoung Seo et al., Repeated time-to-events model of Nausea…, PAGE (2025) | — |
 
 <details class="legend">
@@ -37,7 +38,7 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:16 | 0:16 | 0/1/0 | 1/0/0 | 0/0/0 | 9,268/2,996 | einfracz / qwen3.8-27b | 6 | 2/4 | 6/0 | 0 |
+| 2026-12-07 16:10 | 0:12 | 0/1/0 | 2/0/0 | 0/0/0 | 8,056/1,897 | einfracz / qwen3.8-27b | 6 | 2/4 | 6/0 | 0 |
 
 ## Coverage
 
@@ -52,6 +53,7 @@
 |---|---|---|---|---|---|
 | PD | Choi_2025 | not_relevant | 0 | 0 | The paper reports a population pharmacokinetic (PK) analysis only, with no pharmacodynamic (PD) or exposure-response modeling or numeric PD parameters. |
 | popPK | Lam_2022 | irrelevant | 0 | 0 | The paper is a cardiovascular outcome trial analysis focusing on clinical efficacy and safety, not pharmacokinetics, and contains no PK parameters for efpeglenatide. |
+| popPK | Ma_2018_PAGE | irrelevant | 2 | 1 | The study focuses on pharmacodynamics (HbA1c exposure-response) and clinical trial simulation for dose selection, reporting only exposure-response metrics (IC50, Cavg) rather than quantitative PK disposition parameters (CL, V, ka). |
 | popPK | Min_2025 | irrelevant | 0 | 0 | The paper is a review of other GLP-1 receptor agonists (exenatide, liraglutide, etc.) and does not contain any data or parameters for efpeglenatide. |
 | PD | Min_2025 | not_relevant | 1 | 0 | The paper is a review of pharmacokinetics and drug-drug interactions for GLP-1 RAs and does not report specific numeric pharmacodynamic parameters (e.g., Emax, EC50) or exposure-response relationships for efpeglenatide. |
 | popPK | Seo_2025_PAGE | irrelevant | 2 | 2 | The study focuses on pharmacodynamic modeling of nausea and vomiting (time-to-event) and only reports PK-driven model parameters (TC50, Emax parameters) rather than direct quantitative disposition parameters (CL, V, ka) for efpeglenatide. |

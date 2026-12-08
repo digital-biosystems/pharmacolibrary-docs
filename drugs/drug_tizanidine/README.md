@@ -30,7 +30,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 02:59 | 4:41 | 0/0/0 | 0/0/0 | 0/0/0 | 40,930/1,939 | einfracz / qwen3.8-27b | 6 | 6/0 | 6/0 | 0 |
+| 2026-12-07 12:56 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 2,985/164 | einfracz / qwen3.8-27b | 6 | 6/0 | 6/0 | 0 |
 
 ## Coverage
 
@@ -57,7 +57,7 @@ _11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Zhang_2017.pdf` | Zhang W et al., Clinical Pharmacokinetics of Vemurafenib, Clinical pharmacokinetics (2017) | pgx | 7 | [10.1007/s40262-017-0523-7](https://doi.org/10.1007/s40262-017-0523-7) | [28255850](https://www.ncbi.nlm.nih.gov/pubmed/28255850) | metadata signals extractable PGX data (CYP1A2, PK/PD-context) |
 | `Zhang_2020.pdf` | Zhang W et al., Effect of Vemurafenib on the Pharmacoki…, Clinical pharmacology in dr… (2020) | pgx | 7 | [10.1002/cpdd.788](https://doi.org/10.1002/cpdd.788) | [32311241](https://www.ncbi.nlm.nih.gov/pubmed/32311241) | metadata signals extractable PGX data (CYP1A2, PK/PD-context) |
 
-<sub>queue written 2026-10-07 02:59 UTC</sub>
+<sub>queue written 2026-12-07 12:56 UTC</sub>
 
 ## Screened and excluded
 
@@ -74,6 +74,8 @@ _11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Haraya_2016 | not_relevant | 0 | 0 | The study focuses on environmental factors and overall inter-individual variability (CV) of CYP1A2, not on specific genetic variants affecting tizanidine pharmacokinetics. |
 | PGx | Kaddar_2012 | not_relevant | 0 | 0 | The study evaluates the cardiotoxicity of tizanidine in animal models without investigating any genetic variants or pharmacogenomic effects on PK/PD. |
 | PGx | Kanacher_2020 | not_relevant | 2 | 2 | The paper focuses on PBPK modeling for drug-drug interactions (DDI), and while it uses tizanidine data for qualification, it does not report a primary pharmacogenomic effect or fitted genotype-specific parameters for tizanidine itself. |
+| popPK | Kanacher_2021_PAGE | irrelevant | 3 | 0 | The paper is a PBPK modeling study focused on drug-drug interactions, and while it uses tizanidine as a substrate, the evidence provided contains no quantitative tizanidine-specific pharmacokinetic parameters (such as CL or V), only simulation outcomes. |
+| PGx | Kanacher_2021_PAGE | not_relevant | 5 | 10 | The paper uses tizanidine solely as a CYP1A2 substrate to validate the PBPK model against drug-drug interactions (DDIs), and does not report pharmacogenomic (genetic) effects on tizanidine's PK or PD parameters. |
 | PGx | Karjalainen_2007 | not_relevant | 0 | 0 | The paper discusses a drug interaction between tolfenamic acid and CYP1A2 substrates, not a pharmacogenomic effect on tizanidine. |
 | PGx | Karjalainen_2008 | not_relevant | 0 | 0 | The paper studies a drug-drug interaction (celecoxib vs. tizanidine) and contains no genetic variants or pharmacogenomic data. |
 | PGx | Karjalainen_2008_2 | not_relevant | 0 | 0 | The paper studies in vitro inhibition of CYP1A2 by drugs and predicts drug-drug interactions, but does not investigate pharmacogenomic (genetic) effects. |
@@ -82,6 +84,7 @@ _11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Momo_2013 | not_relevant | 0 | 0 | The paper investigates drug-drug interactions (CYP1A2 inhibition) and does not report any pharmacogenomic effects of gene variants on tizanidine's PK or PD. |
 | PGx | Moody_2018 | not_relevant | 0 | 0 | The study reports in vitro inhibition of opioid metabolism by tizanidine, which is a drug-drug interaction study, not a pharmacogenomic study investigating the effect of gene variants on tizanidine's PK or PD parameters. |
 | PGx | Neuvonen_2012 | not_relevant | 0 | 0 | The text is a general reflection on safer drug treatment and does not mention tizanidine or specific pharmacogenomic effects. |
+| popPK | RodriguezFernandez_2024_PAGE | irrelevant | 0 | 0 | The paper is a methodological study on PBPK modeling for BCS class II/IV drugs, and tizanidine is only used as a case study to demonstrate the prediction of a "lack of food effect" rather than as the subject of a quantitative PK parameter estimation. |
 | PGx | Rudolph_2021 | not_relevant | 0 | 0 | The paper reports a drug-drug interaction (ciprofloxacin inhibiting CYP1A2 metabolism of tizanidine), not a pharmacogenomic effect based on a specific gene variant or genotype. |
 | popPK | Siarey_1992 | irrelevant | 0 | 0 | The study is an in vitro pharmacological investigation of synaptic transmission in rat spinal cord, not a pharmacokinetic study, and reports no disposition parameters (CL, V, etc.) for tizanidine. |
 | PGx | Srinivas_2013 | not_relevant | 0 | 0 | The paper reviews cranberry-drug interactions (pharmacokinetics/dynamics) and does not report any pharmacogenomic effects based on gene variants or genotypes. |
@@ -97,5 +100,5 @@ _11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btizanidine%5D&body=Drug%3A%20tizanidine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_tizanidine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btizanidine%5D&amp;body=Drug%3A%20tizanidine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tizanidine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

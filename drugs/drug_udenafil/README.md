@@ -30,7 +30,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 09:15 | 0:27 | 0/0/0 | 0/0/0 | 0/0/0 | 23,018/752 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 20:17 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 1,104/82 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
@@ -45,19 +45,20 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Kim_2016.pdf` | Kim A et al., Population pharmacokinetic analysis to…, British journal of clinical… (2016) | popPK | 10 | [10.1111/bcp.12977](https://doi.org/10.1111/bcp.12977) | [27084997](https://pubmed.ncbi.nlm.nih.gov/27084997) | Study is a population PK analysis of udenafil but the evidence text lacks specific numeric parameter estimates (CL, V, etc.), only providing GMRs for AUC. |
+| `Kim_2014_ACoP_2.pdf` | AnHye Kim et al., Population Pharmacokinetic Analysis to… (2014) | popPK | 10 |  |  | The paper describes a population PK model for udenafil and its metabolite in humans, but the specific numeric parameter values (CL, V, ka) are not present in the provided text, which only lists AUC ratios and study design. |
 
-<sub>queue written 2026-10-07 09:15 UTC</sub>
+<sub>queue written 2026-12-07 20:17 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Kim_2014_ACoP_2 | relevant | 10 | 2 | The paper describes a population PK model for udenafil and its metabolite in humans, but the specific numeric parameter values (CL, V, ka) are not present in the provided text, which only lists AUC ratios and study design. |
 | popPK | Kim_2016 | relevant | 10 | 2 | Study is a population PK analysis of udenafil but the evidence text lacks specific numeric parameter estimates (CL, V, etc.), only providing GMRs for AUC. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Budenafil%5D&body=Drug%3A%20udenafil%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_udenafil/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Budenafil%5D&amp;body=Drug%3A%20udenafil%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_udenafil%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

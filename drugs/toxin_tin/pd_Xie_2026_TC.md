@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> Higher plasma Sn concentration was associated with binary thyroid cancer risk as a positively weighted component of the Sn/Cd/Ni/As mixture (Sn weight 0.346; mixture OR 1.69); FT4 was reported to mediate 46–69.3% of the risk for Sn and the other listed metals. The paper gives no direct pharmacodynamic mechanism or potency/rate parameters (such as IC50 or Emax); the reported effects are statistical exposure–risk associations.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Xie_2026`
 - **model family:** `categorical`
 - **driver:** `conc_no_pk`
@@ -43,6 +47,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

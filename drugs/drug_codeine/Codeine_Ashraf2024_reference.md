@@ -51,7 +51,7 @@ Ashraf MW, Poikola S, Neuvonen M, Kiiski JI, Kontinen VK, Olkkola KT et al. Popu
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.824). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.778). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,7 +65,7 @@ Ashraf MW, Poikola S, Neuvonen M, Kiiski JI, Kontinen VK, Olkkola KT et al. Popu
 
 Extracted — codeine: kabs 8.74 h-1, CL 110 L/h, V1 428 L, kout_peripheral 1 1/h; morphine: CL 358 L/h, V 22.8 L, fm 0.16; codeine-6-glucuronide: CL 7.96 L/h, V 5.36 L; morphine-3-glucuronide: CL 9.45 L/h, V 8.47 L.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of fcod: this record has none, the second reading 0.84; it also differs on 2 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of fcod: this record has none, the second reading 0.84; it also differs on 3 more fields. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -123,15 +123,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.824 (14/17 fields) | 3 |
+| `gpt-oss-120b` | partly confirmed | 0.778 (14/18 fields) | 4 |
 
-<details><summary>3 field discrepancies</summary>
+<details><summary>4 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[*10/*10, *3/*41, *3/*9, *4/*41, *4/*9, *5/*41]` |  | 66 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[*1xn/*35xn, *1xn/*2xn]` |  | 832 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[fcod]` |  | 0.84 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[geneff]` | 1.00 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[εmor]` |  | 0.149 | only_one_extracted |
 
 </details>
 

@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> Urinary thiacloprid (THD; μg/g Cr) was considered in relation to children’s emotional-symptom scores; in the girls’ mixture model, THD had a WQS weight of 0.127. The paper does not specify a pharmacodynamic mechanism or report potency or rate parameters for THD.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Zhou_2025`
 - **model family:** `linear`
 - **driver:** `not_resolved`

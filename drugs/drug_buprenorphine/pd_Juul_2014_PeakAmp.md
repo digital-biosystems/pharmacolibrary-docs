@@ -2,7 +2,7 @@
 <div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Buprenorphine_Kraft2018_reference&quot;,&quot;label&quot;:&quot;Kraft_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/Buprenorphine_Kraft2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Buprenorphine_Robertson2005_i_v&quot;,&quot;label&quot;:&quot;Robertson_2005_i_v&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/Buprenorphine_Robertson2005_i_v.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Buprenorphine_Robertson2005_otm&quot;,&quot;label&quot;:&quot;Robertson_2005_otm&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/Buprenorphine_Robertson2005_otm.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Buprenorphine_Thigpen2019_reference&quot;,&quot;label&quot;:&quot;Thigpen_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/Buprenorphine_Thigpen2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Walsh_2024_VAS&quot;,&quot;label&quot;:&quot;Walsh_2024 \u00b7 VAS&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/pd_Walsh_2024_VAS.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
-# PeakAmp — PD  <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss:120b (not confirmed, agreement 0.521). Primary extraction retained.">cross-check: disputed</span>
+# PeakAmp — PD  <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.714). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="pk-legend"><summary>PGx evidence and model availability</summary><table><tbody><tr><td><span class="pk-badge pk-badge--green">quantitative</span></td><td>Phenotype/genotype-specific effect on a named model parameter (θ).</td></tr><tr><td><span class="pk-badge pk-badge--neutral">qualitative</span></td><td>Gene–drug association without a quantitative parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">guideline estimate</span></td><td>CPIC/DPWG-derived estimate, not a primary-paper estimate.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">safety allele</span></td><td>Adverse-reaction risk allele; no quantitative PK/PD parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--orange">needs review</span></td><td>the extraction is incomplete or inconsistent.</td></tr><tr><td><span class="pk-badge pk-badge--red">rejected</span></td><td>not accepted.</td></tr><tr><td><span class="pk-badge pk-badge--green">▶ simulatable</span></td><td>Phenotype-specific browser simulation and downloadable PGx model available.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">model only</span></td><td>PGx model available; browser simulation unavailable.</td></tr></tbody></table></details>
 
@@ -72,39 +72,18 @@ Verdict <span class="pk-badge pk-badge--blue">Simulated</span>
 
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.6:27b-q8_0`; retained regardless of cross-check verdict.
+Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss:120b` | not confirmed | 0.521 (25/48 fields) | 23 |
+| `gpt-oss-120b` | not confirmed | 0.714 (5/7 fields) | 2 |
 
-<details><summary>23 field discrepancies</summary>
+<details><summary>2 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss:120b` | `model_family` | log_linear | indirect_response_i | mismatch |
-| `gpt-oss:120b` | `parameters[Q317]` |  | 3.54 | only_one_extracted |
-| `gpt-oss:120b` | `parameters[Q320]` |  | 8.82 | only_one_extracted |
-| `gpt-oss:120b` | `parameters[Q325]` |  |  | only_one_extracted |
-| `gpt-oss:120b` | `parameters[Q32]` |  | 0.855 | only_one_extracted |
-| `gpt-oss:120b` | `parameters[Q335]` | 98.1 |  | only_one_extracted |
-| `gpt-oss:120b` | `parameters[Q335]` | 66.9 |  | only_one_extracted |
-| `gpt-oss:120b` | `parameters[Q335]` | 55.2 |  | only_one_extracted |
-| `gpt-oss:120b` | `parameters[Q38]` |  | 98.1 | only_one_extracted |
-| `gpt-oss:120b` | `parameters[Q38]` |  | 66.9 | only_one_extracted |
-| `gpt-oss:120b` | `parameters[Q38]` |  | 9.20 | only_one_extracted |
-| `gpt-oss:120b` | `parameters[Q38]` |  | 55.2 | only_one_extracted |
-| `gpt-oss:120b` | `parameters[Q38]` |  | 1.80 | only_one_extracted |
-| `gpt-oss:120b` | `parameters[Q38]` |  | 0.00488 | only_one_extracted |
-| `gpt-oss:120b` | `parameters[Q56]` |  | 3.30 | only_one_extracted |
-| `gpt-oss:120b` | `parameters[Q56]` |  | 3.46 | only_one_extracted |
-| `gpt-oss:120b` | `parameters[Q57]` |  | 48.4 | only_one_extracted |
-| `gpt-oss:120b` | `parameters[Q57]` |  |  | only_one_extracted |
-| `gpt-oss:120b` | `parameters[Q57]` |  | 36.7 | only_one_extracted |
-| `gpt-oss:120b` | `parameters[Q57]` |  |  | only_one_extracted |
-| `gpt-oss:120b` | `parameters[Q57]` |  | 51.6 | only_one_extracted |
-| `gpt-oss:120b` | `parameters[Q57]` |  |  | only_one_extracted |
-| `gpt-oss:120b` | `parameters[Q57]` |  | 22.0 | only_one_extracted |
+| `gpt-oss-120b` | `effect_direction` | inhibition | unknown | mismatch |
+| `gpt-oss-120b` | `model_family` | log_linear | effect_compartment | mismatch |
 
 </details>
 
@@ -126,6 +105,7 @@ Primary extraction: `qwen3.6:27b-q8_0`; retained regardless of cross-check verdi
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_buprenorphine/Buprenorphine_Juul2014_PD_peakamp/Buprenorphine_Juul2014_PD_peakamp_sbml.zip" download>Buprenorphine_Juul2014_PD_peakamp_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_buprenorphine/Buprenorphine_Juul2014_PD_peakamp/Buprenorphine_Juul2014_PD_peakamp_cellml.zip" download>Buprenorphine_Juul2014_PD_peakamp_cellml.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-01).</p>

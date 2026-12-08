@@ -31,12 +31,16 @@ Patel M, Bellanti F, Daryani NM, Noormohamed N, Hilbert DW, Young K et al. Popul
 <figure class="pk-models-diagram"><img src="drugs/toxin_imipenem/Imipenem_Patel2022_imipenem_nonmem_estimate_b_rse_d/Imipenem_Patel2022_imipenem_nonmem_estimate_b_rse_d.svg" alt="Imipenem_Patel2022_imipenem_nonmem_estimate_b_rse_d diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_imipenem v1_imipenem v2_imipenem q_imipenem"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL (L/h) | CL | 12.7 | L/h | 1.7 |
 | V1 (L) | V1 | 11.4 | L | 3.8 |
 | V2 (L) | V2 | 7.79 | L | 5.7 |
 | Q (L/h) | Q | 23.1 | L/h | 10.9 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_imipenem/Imipenem_Patel2022_imipenem_nonmem_estimate_b_rse_d/Imipenem_Patel2022_imipenem_nonmem_estimate_b_rse_d_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -148,6 +152,7 @@ Patel M, Bellanti F, Daryani NM, Noormohamed N, Hilbert DW, Young K et al. Popul
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_imipenem/Imipenem_Patel2022_imipenem_nonmem_estimate_b_rse_d/Imipenem_Patel2022_imipenem_nonmem_estimate_b_rse_d_matlab_simbio.zip" download>Imipenem_Patel2022_imipenem_nonmem_estimate_b_rse_d_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_imipenem/Imipenem_Patel2022_imipenem_nonmem_estimate_b_rse_d/Imipenem_Patel2022_imipenem_nonmem_estimate_b_rse_d_sbml.zip" download>Imipenem_Patel2022_imipenem_nonmem_estimate_b_rse_d_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_imipenem/Imipenem_Patel2022_imipenem_nonmem_estimate_b_rse_d/Imipenem_Patel2022_imipenem_nonmem_estimate_b_rse_d_cellml.zip" download>Imipenem_Patel2022_imipenem_nonmem_estimate_b_rse_d_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -166,8 +171,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 0.0005 | kg |
 | input | model | `Cl` | 3.528e-06 | m3/s |
 | input | model | `VdPerKg` | 0.0001629 | m3/kg |
-| input | model | `k12` | 0.0005629 | 1/s |
-| input | model | `k21` | 0.0008237 | 1/s |
+| input | model | `k12` | 0.0005629 | m3/s |
+| input | model | `k21` | 0.0008237 | m3/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -205,5 +210,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bimipenem%5D%20Imipenem_Patel2022_imipenem_nonmem_estimate_b_rse_d&body=Drug%3A%20imipenem%0ARecord%3A%20Imipenem_Patel2022_imipenem_nonmem_estimate_b_rse_d%0APaper%3A%20Patel_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_imipenem/Imipenem_Patel2022_imipenem_nonmem_estimate_b_rse_d%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bimipenem%5D%20Imipenem_Patel2022_imipenem_nonmem_estimate_b_rse_d&amp;body=Drug%3A%20imipenem%0ARecord%3A%20Imipenem_Patel2022_imipenem_nonmem_estimate_b_rse_d%0APaper%3A%20Patel_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_imipenem%2FImipenem_Patel2022_imipenem_nonmem_estimate_b_rse_d%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 01:00 UTC</sub>

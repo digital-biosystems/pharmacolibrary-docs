@@ -1,13 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Chlorpheniramine&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpheniramine/&quot;},{&quot;label&quot;:&quot;Alas-Pineda_2025 \u00b7 dog&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chlorpheniramine_AlasPineda2025_buccal_mucoadhesive_patch_4&quot;,&quot;label&quot;:&quot;Alas-Pineda_2025_buccal_mucoadhesive_patch_4_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpheniramine/Chlorpheniramine_AlasPineda2025_buccal_mucoadhesive_patch_4.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlorpheniramine_AlasPineda2025_dog&quot;,&quot;label&quot;:&quot;Alas-Pineda_2025_dog&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpheniramine/Chlorpheniramine_AlasPineda2025_dog.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Chlorpheniramine_AlasPineda2025_horse&quot;,&quot;label&quot;:&quot;Alas-Pineda_2025_horse&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpheniramine/Chlorpheniramine_AlasPineda2025_horse.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlorpheniramine_AlasPineda2025_human&quot;,&quot;label&quot;:&quot;Alas-Pineda_2025_human&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpheniramine/Chlorpheniramine_AlasPineda2025_human.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlorpheniramine_AlasPineda2025_reference&quot;,&quot;label&quot;:&quot;Alas-Pineda_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpheniramine/Chlorpheniramine_AlasPineda2025_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chlorpheniramine_AlasPineda2025_buccal_mucoadhesive_patch_4&quot;,&quot;label&quot;:&quot;Alas-Pineda_2025_buccal_mucoadhesive_patch_4_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpheniramine/Chlorpheniramine_AlasPineda2025_buccal_mucoadhesive_patch_4.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlorpheniramine_AlasPineda2025_dog&quot;,&quot;label&quot;:&quot;Alas-Pineda_2025_dog&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpheniramine/Chlorpheniramine_AlasPineda2025_dog.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Chlorpheniramine_AlasPineda2025_reference&quot;,&quot;label&quot;:&quot;Alas-Pineda_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpheniramine/Chlorpheniramine_AlasPineda2025_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlorpheniramine_AlasPineda2025_horse&quot;,&quot;label&quot;:&quot;Alas-Pineda_2025_horse&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpheniramine/Chlorpheniramine_AlasPineda2025_horse.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlorpheniramine_AlasPineda2025_human&quot;,&quot;label&quot;:&quot;Alas-Pineda_2025_human&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpheniramine/Chlorpheniramine_AlasPineda2025_human.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Chlorpheniramine — `Chlorpheniramine_AlasPineda2025_dog`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.40).">human + animal</span>
+> ## <span class="pk-badge pk-badge--green">Reproduces paper</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.40).">human + animal</span>
 
-<div class="pk-model-meta" hidden drug="Chlorpheniramine" model-id="Chlorpheniramine_AlasPineda2025_dog" status="not_simulated" stale="false" population="humans and animal models (rats, rabbits, horses, dogs, humans)" measured-compound="Chlorpheniramine maleate" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Chlorpheniramine" model-id="Chlorpheniramine_AlasPineda2025_dog" status="curated_candidate" stale="false" population="humans and animal models (rats, rabbits, horses, dogs, humans)" measured-compound="Chlorpheniramine maleate" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Alas-Pineda C, Pavón-Varela DJ, Gaitán-Zambrano K, Ferrer G. Relevant pharmacokinetics, bioavailability, and bioequivalence studies on Chlorpheniramine maleate (various species): a review. Frontiers in pharmacology 16:1737690 (2025).
@@ -31,8 +31,6 @@ Alas-Pineda C, Pavón-Varela DJ, Gaitán-Zambrano K, Ferrer G. Relevant pharmaco
 <figure class="pk-models-diagram"><img src="drugs/toxin_chlorpheniramine/Chlorpheniramine_AlasPineda2025_dog/Chlorpheniramine_AlasPineda2025_dog.svg" alt="Chlorpheniramine_AlasPineda2025_dog diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
-
 <div class="pk-prov-rows" hidden data-keys="v_chlorpheniramine_maleate t1_2z_chlorpheniramine_maleate"></div>
 
 | label | parameter | value | unit |
@@ -44,7 +42,7 @@ Alas-Pineda C, Pavón-Varela DJ, Gaitán-Zambrano K, Ferrer G. Relevant pharmaco
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.857). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.40).">human + animal</span>
+**Status and checks:** <span class="pk-badge pk-badge--green">Reproduces paper</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.857). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.40).">human + animal</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,7 +52,7 @@ Alas-Pineda C, Pavón-Varela DJ, Gaitán-Zambrano K, Ferrer G. Relevant pharmaco
 
 ### Reviewer guidance
 
-**The model was built but has not been simulated yet.**
+**Reproduces paper: every check that could be run on this record passed.**
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of auc (ng-h/ml) or f: this record has none, the second reading 344.5. That field does not shape the model.
 
@@ -134,13 +132,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_derived_parameters |  | pass | 1 deterministic parameter derivation(s) emitted | derived values and bindings match the report |  | rate-derived clearance must be the value the Modelica model uses |
+| T3_output_variable |  | pass | C_central (measured=Chlorpheniramine maleate) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
 | X1_cross_check |  | pass |  | verdict partial; agreement 0.857 (6 of 7 compared fields agree, 1 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.857 | a second reader did not contradict the extraction |
-| T1_t_half_terminal | reference | skipped | 2.6 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 2.6 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
+| T1_t_half_terminal | reference | pass | 2.6 | 2.596 | 0.9986 | reported 2.6 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.6 | 2.596 | 0.9986 | reported 2.6 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 2.596 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -162,6 +161,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_chlorpheniramine/Chlorpheniramine_AlasPineda2025_dog/Chlorpheniramine_AlasPineda2025_dog_matlab_simbio.zip" download>Chlorpheniramine_AlasPineda2025_dog_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_chlorpheniramine/Chlorpheniramine_AlasPineda2025_dog/Chlorpheniramine_AlasPineda2025_dog_sbml.zip" download>Chlorpheniramine_AlasPineda2025_dog_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_chlorpheniramine/Chlorpheniramine_AlasPineda2025_dog/Chlorpheniramine_AlasPineda2025_dog_cellml.zip" download>Chlorpheniramine_AlasPineda2025_dog_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

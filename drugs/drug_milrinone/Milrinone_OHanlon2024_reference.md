@@ -44,7 +44,7 @@ O'Hanlon CJ, Sumpter A, Anderson BJ, Hannam JA. Time-Varying Clearance in Milrin
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.444). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by kimi-k3.1-pro (not confirmed, agreement 0.091), gpt-oss-120b (not confirmed, agreement 0.444). Primary extraction retained.">cross-check: disputed 0/2</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,7 +58,7 @@ O'Hanlon CJ, Sumpter A, Anderson BJ, Hannam JA. Time-Varying Clearance in Milrin
 
 Extracted — milrinone: CL 17.8 L/h/70 kg, V 20.4 L/70 kg.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl].value`: this record has 17.8, the second reading 17.6; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`kimi-k3.1-pro`) disagrees on which compound was dosed: this record has milrinone, the second reading unknown; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -107,14 +107,15 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  ·  0 of 2 readers agree  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
+| `kimi-k3.1-pro` | not confirmed | 0.091 (1/11 fields) | 10 |
 | `gpt-oss-120b` | not confirmed | 0.444 (4/9 fields) | 5 |
 
-<details><summary>5 field discrepancies</summary>
+<details><summary>15 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
@@ -123,6 +124,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | `gpt-oss-120b` | `parameters[tcl]` |  | 11.9 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v].rse_percent` | 5.08 |  | mismatch |
 | `gpt-oss-120b` | `parameters[v].value` | 20.4 | 20.8 | mismatch |
+| `kimi-k3.1-pro` | `model.parameterization` | mechanistic | apparent | mismatch |
+| `kimi-k3.1-pro` | `parameters[cl].rse_percent` | 4.58 |  | mismatch |
+| `kimi-k3.1-pro` | `parameters[cl].value` | 17.8 | 17.6 | mismatch |
+| `kimi-k3.1-pro` | `parameters[fcl]` |  | 0.363 | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[ffat v]` |  | 0 | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[tm50]` |  | 49.8 | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[v].rse_percent` | 5.08 |  | mismatch |
+| `kimi-k3.1-pro` | `parameters[v].value` | 20.4 | 20.8 | mismatch |
+| `kimi-k3.1-pro` | `screen.dose_compound` | milrinone | unknown | mismatch |
+| `kimi-k3.1-pro` | `screen.primary_analyte` | milrinone | unknown | mismatch |
 
 </details>
 
@@ -156,7 +167,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.444 (4 of 9 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.444 | cross-check contradicted by a second reader: verdict disputed; agreement 0.444 (4 of 9 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.091 (5 of 20 compared fields agree, 4 extracted by one reader only); 0 of 2 reader(s) without a contradiction (gpt-oss-120b, kimi-k3.1-pro) | 0.091 | cross-check contradicted by a second reader: verdict disputed; agreement 0.091 (5 of 20 compared fields agree, 4 extracted by one reader only); 0 of 2 reader(s) without a contradiction (gpt-oss-120b, kimi-k3.1-pro) |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -178,6 +189,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_milrinone/Milrinone_OHanlon2024_reference/Milrinone_OHanlon2024_reference_matlab_simbio.zip" download>Milrinone_OHanlon2024_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_milrinone/Milrinone_OHanlon2024_reference/Milrinone_OHanlon2024_reference_sbml.zip" download>Milrinone_OHanlon2024_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_milrinone/Milrinone_OHanlon2024_reference/Milrinone_OHanlon2024_reference_cellml.zip" download>Milrinone_OHanlon2024_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

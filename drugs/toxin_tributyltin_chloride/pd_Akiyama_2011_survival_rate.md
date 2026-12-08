@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Tributyltin chloride (TBT) concentrations reduce yeast cell survival; the paper does not specify the pharmacodynamic mechanism. The reported LC₅₀ values are 25 μM for the parent strain and 10.2 μM for the mutant.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Akiyama_2011`
 - **model family:** `unknown`
 - **driver:** `conc_no_pk`
@@ -53,6 +57,7 @@ Akiyama K et al., Bfr1p is responsible for tributyltin re…, The Journal of tox
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

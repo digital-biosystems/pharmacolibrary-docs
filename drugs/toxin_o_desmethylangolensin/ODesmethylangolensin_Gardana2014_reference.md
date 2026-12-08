@@ -30,11 +30,15 @@ Gardana C, Canzi E, Simonetti P. R(-)-O-desmethylangolensin is the main enantiom
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_o_desmethylangolensin tmax_o_desmethylangolensin t1_2z_o_desmethylangolensin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 62 | nM |
 | tmax | tmax | 28 | h |
 | half-life | t1/2z | 15 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_o_desmethylangolensin/ODesmethylangolensin_Gardana2014_reference/ODesmethylangolensin_Gardana2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -123,5 +127,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bo_desmethylangolensin%5D%20ODesmethylangolensin_Gardana2014_reference&body=Drug%3A%20o_desmethylangolensin%0ARecord%3A%20ODesmethylangolensin_Gardana2014_reference%0APaper%3A%20Gardana_2014%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_o_desmethylangolensin/ODesmethylangolensin_Gardana2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bo_desmethylangolensin%5D%20ODesmethylangolensin_Gardana2014_reference&amp;body=Drug%3A%20o_desmethylangolensin%0ARecord%3A%20ODesmethylangolensin_Gardana2014_reference%0APaper%3A%20Gardana_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_o_desmethylangolensin%2FODesmethylangolensin_Gardana2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-10 14:19 UTC</sub>

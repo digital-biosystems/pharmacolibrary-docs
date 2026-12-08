@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> Risperidone and 9-hydroxyrisperidone sum trough concentrations act on prolactin levels via a linear, additive stimulatory effect, where higher plasma concentrations predict increased prolactin elevation in units of U/L. The provided excerpts do not specify potency or rate constants (such as Imax, IC50, or EC50) for this pharmacodynamic relationship.
+> The sum trough concentration of risperidone and 9-hydroxyrisperidone (μg/L) acts as a driver for the stimulation of prolactin levels (U/L) via a linear additive model. The paper does not state the specific mechanistic parameters (e.g., Imax, EC50) or the detailed rate of action for this concentration-response relationship.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Kloosterboer_2021`
 - **model family:** `linear`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brisperidone%5D%20pd_Kloosterboer_2021_Prolactin&body=Drug%3A%20risperidone%0ARecord%3A%20pd_Kloosterboer_2021_Prolactin%0APaper%3A%20Kloosterboer_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_risperidone/pd_Kloosterboer_2021_Prolactin%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brisperidone%5D%20pd_Kloosterboer_2021_Prolactin&amp;body=Drug%3A%20risperidone%0ARecord%3A%20pd_Kloosterboer_2021_Prolactin%0APaper%3A%20Kloosterboer_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_risperidone%2Fpd_Kloosterboer_2021_Prolactin%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Risperidone](drugs/toxin_risperidone/)</sub>

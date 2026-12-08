@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> The record does not specify a pharmacodynamic mechanism or quantitative parameters for the relationship between 2-naphthol concentrations (measured in µg/g Cr) and gestational age (days), and the paper excerpts are unavailable to confirm these details.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Hu_2024`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

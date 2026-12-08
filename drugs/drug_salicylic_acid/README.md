@@ -41,7 +41,7 @@ Salicylic acid is a topical agent used to treat conditions such as acne, warts, 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q304 — no SI value to build from</sub> | [Koh_2025_reference](drugs/drug_salicylic_acid/SalicylicAcid_Koh2025_reference.md) | — | parent + metabolite (no model) | 13 | Koh J et al., Population Pharmacokinetic and Pharmaco…, Drug design, development an… (2025) | [10.2147/DDDT.S533428](https://doi.org/10.2147/DDDT.S533428) |
-| <span class="pk-rf" hidden data-species="sheep" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span><br><sub>blocking: param_derived: model built from a non-compartmental / descriptive PK analysis,…</sub> | [Mathurkar_2018_reference](drugs/drug_salicylic_acid/SalicylicAcid_Mathurkar2018_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Mathurkar S et al., Pharmacokinetics of Salicylic Acid Foll…, Animals : an open access jo… (2018) | [10.3390/ani8070122](https://doi.org/10.3390/ani8070122) |
+| <span class="pk-rf" hidden data-species="sheep" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span><br><sub>blocking: cross_check_disputed</sub> | [Mathurkar_2018_reference](drugs/drug_salicylic_acid/SalicylicAcid_Mathurkar2018_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Mathurkar S et al., Pharmacokinetics of Salicylic Acid Foll…, Animals : an open access jo… (2018) | [10.3390/ani8070122](https://doi.org/10.3390/ani8070122) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Shintaku_2007_reference](drugs/drug_salicylic_acid/SalicylicAcid_Shintaku2007_reference.md) | — | 1-compartment (no model) | 0 | Shintaku K et al., Kinetic analysis of the transport of sa…, Drug metabolism and disposi… (2007) | [10.1124/dmd.106.013029](https://doi.org/10.1124/dmd.106.013029) |
 
 ## Pharmacodynamics (PD)
@@ -62,7 +62,7 @@ Salicylic acid is a topical agent used to treat conditions such as acne, warts, 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 13:22 | 17:08 | 2/1/0 | 1/0/0 | 0/0/0 | 280,841/45,026 | ollama / qwen3.8:27b-mtp-q8_0 | 7 | 2/5 | 7/0 | 0 |
+| 2026-12-07 20:02 | 0:01 | 2/1/0 | 1/0/0 | 0/0/0 | 2,767/28 | einfracz / qwen3.8-27b | 7 | 2/5 | 7/0 | 0 |
 
 ## Coverage
 
@@ -73,14 +73,13 @@ Salicylic acid is a topical agent used to treat conditions such as acne, warts, 
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Dubovská_1995.pdf` | Dubovská D et al., Pharmacokinetics of acetylsalicylic aci…, Methods and findings in exp… (1995) | popPK | 9 |  | [7623523](https://pubmed.ncbi.nlm.nih.gov/7623523) | The study reports compartmental pharmacokinetic modeling for salicylic acid in humans, but the specific numeric parameter values are not present in the provided abstract text. |
-| `Shintaku_2007.pdf` | Shintaku K et al., Kinetic analysis of the transport of sa…, Drug metabolism and disposi… (2007) | popPK | 8 | [10.1124/dmd.106.013029](https://doi.org/10.1124/dmd.106.013029) | [17312018](https://pubmed.ncbi.nlm.nih.gov/17312018) | The study reports quantitative pharmacokinetic parameters (clearances and rate constants) for salicylic acid in a human placental perfusion model. |
+| `Dings_2016_PAGE.pdf` | Christiane Dings et al., Pharmacokinetic and Pharmacodynamic Mod…, PAGE (2016) | popPK | 9 |  |  | The paper describes a PK model for salicylic acid (a major metabolite of ASA) and is relevant, but the evidence contains no numeric parameter values, only model structures and qualitative results. |
 
-<sub>queue written 2026-10-07 13:07 UTC</sub>
+<sub>queue written 2026-12-07 19:42 UTC</sub>
 
 ## Screened and excluded
 
@@ -88,6 +87,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 |---|---|---|---|---|---|
 | popPK | Caldas_2023 | irrelevant | 0 | 0 | The study is an environmental toxicology assessment measuring acute and chronic toxicity (EC50, fecundity) in a cladoceran, not a pharmacokinetic study reporting disposition parameters for salicylic acid. |
 | popPK | Cuesta-Gragera_2015 | irrelevant | 0 | 0 | The study focuses on acetylsalicylic acid (ASA), not salicylic acid, and does not report quantitative PK parameters for salicylic acid. |
+| popPK | Dings_2016_PAGE | relevant | 9 | 2 | The paper describes a PK model for salicylic acid (a major metabolite of ASA) and is relevant, but the evidence contains no numeric parameter values, only model structures and qualitative results. |
 | popPK | Dubovská_1995 | relevant | 9 | 2 | The study reports compartmental pharmacokinetic modeling for salicylic acid in humans, but the specific numeric parameter values are not present in the provided abstract text. |
 | popPK | Han_2023 | irrelevant | 0 | 0 | The study investigates plant physiology and signal transduction in Salvia miltiorrhiza, not the pharmacokinetics of salicylic acid as a drug. |
 | popPK | Henschel_1997 | irrelevant | 0 | 0 | The paper is an environmental hazard assessment reporting ecotoxicity (EC50) and degradability, not pharmacokinetic parameters. |

@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> Memantine use acts as a binary covariate that lowers the baseline DAD score by -7.95 points and reduces the disease progression rate by -9.39 points/year within a beta regression model. The paper notes that concomitant use of memantine or acetylcholinesterase inhibitors is associated with a progression rate of 17 points/year compared to 7.6 points/year in non-users, attributing this association to confounding by disease severity rather than a direct concentration-dependent mechanism.
+> Memantine use acts as a binary covariate in the disease progression model, where it is reported to have a statistically significant additive effect on the baseline DAD score, estimated at -7.95 points. The paper does not describe the mechanism of action (e.g., inhibition of production or elimination) for the DAD response; instead, it characterizes the model as a beta regression where concomitant medication use was associated with a progression rate of 17 points/year for users compared to 7.6 points/year for non-users.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Xu_2015`
 - **model family:** `disease_progression`
@@ -56,6 +56,7 @@ Xu SX et al., Alzheimer's disease progression model u…, Alzheimer's & dementia
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -67,5 +68,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmemantine%5D%20pd_Xu_2015_DAD&body=Drug%3A%20memantine%0ARecord%3A%20pd_Xu_2015_DAD%0APaper%3A%20Xu_2015%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_memantine/pd_Xu_2015_DAD%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmemantine%5D%20pd_Xu_2015_DAD&amp;body=Drug%3A%20memantine%0ARecord%3A%20pd_Xu_2015_DAD%0APaper%3A%20Xu_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_memantine%2Fpd_Xu_2015_DAD%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Memantine](drugs/toxin_memantine/)</sub>

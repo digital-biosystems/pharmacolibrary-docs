@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> Risperidone and paliperidone unbound concentrations in the striatum inhibit D2 receptor occupancy via a mechanism characterized by association/dissociation rate constants ($k_{on} = 1.45$ 1/nM/h, $k_{off} = 0.671$ 1/h) and an equilibrium dissociation constant ($K_d = 0.463$ nM) within a maximum binding capacity ($B_{max}$) of 245 nM. The paper describes the effect as receptor antagonism (inhibition) modeled through specific binding kinetics rather than a generic signal transduction function.
+> The model describes D2 receptor occupancy as a direct binding equilibrium driven by the unbound concentrations of risperidone and paliperidone in the striatum, characterized by an association rate constant (kon) of 1.45 1/nM/h and a dissociation rate constant (koff) of 0.671 1/h, with an estimated affinity constant (Kd) of 0.463 nM.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Kozielska_2012`
 - **model family:** `transduction`
@@ -61,5 +61,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brisperidone%5D%20pd_Kozielska_2012_RO_D2&body=Drug%3A%20risperidone%0ARecord%3A%20pd_Kozielska_2012_RO_D2%0APaper%3A%20Kozielska_2012%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_risperidone/pd_Kozielska_2012_RO_D2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brisperidone%5D%20pd_Kozielska_2012_RO_D2&amp;body=Drug%3A%20risperidone%0ARecord%3A%20pd_Kozielska_2012_RO_D2%0APaper%3A%20Kozielska_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_risperidone%2Fpd_Kozielska_2012_RO_D2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Risperidone](drugs/toxin_risperidone/)</sub>

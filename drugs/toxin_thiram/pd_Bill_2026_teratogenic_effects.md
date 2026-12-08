@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Thiram concentration acts on binary teratogenic effects, but the available paper excerpt does not state the mechanism. The record gives an EC50 of 2.76 μg/L; the excerpt provides no potency or rate values.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Billè_2026`
 - **model family:** `unknown`
 - **driver:** `conc_no_pk`
@@ -52,6 +56,7 @@ Billè B et al., The fungicide thiram alters the embryo-…, Environmental resea
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

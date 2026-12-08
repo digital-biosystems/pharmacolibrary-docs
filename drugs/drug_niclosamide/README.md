@@ -53,7 +53,7 @@ Niclosamide is an anthelmintic that targets parasitic worm infections in the int
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:35 | 0:01 | 0/5/0 | 4/0/0 | 0/0/0 | 1,554/73 | einfracz / qwen3.8-27b | 7 | 0/7 | 7/0 | 0 |
+| 2026-12-07 06:47 | 0:02 | 0/5/0 | 4/0/0 | 0/0/0 | 1,428/84 | einfracz / qwen3.8-27b | 7 | 0/7 | 7/0 | 0 |
 
 ## Coverage
 
@@ -68,9 +68,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Yang_2026_PAGE_2.pdf` | Hyunju Yang et al., DEVELOPMENT OF NASAL PHYSIOLOGICALLY BA…, PAGE (2026) | popPK | 9 |  |  | The paper reports a PBPK model for niclosamide in rats but specific clearance (CL) and volume (V) parameter values are not explicitly listed in the provided text, only model error metrics. |
+| `Kim_2024_PAGE.pdf` | Taeheon Kim et al., Predicting lung exposure of intramuscul…, PAGE (2024) | popPK | 10 |  |  | The paper describes a PK study of niclosamide in hamsters with a compartmental/power-law model, but specific numeric parameter values (CL, V, ka) are not listed in the provided evidence text. |
 
-<sub>queue written 2026-12-07 00:35 UTC</sub>
+<sub>queue written 2026-12-07 06:47 UTC</sub>
 
 ## Screened and excluded
 
@@ -83,6 +83,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Gutreuter_2007 | irrelevant | 0 | 0 | The paper is a methodological study on toxicological modeling (LC50/EC50) and does not report pharmacokinetic parameters (CL, V, t1/2, etc.) for niclosamide. |
 | PGx | Gutreuter_2007 | not_relevant | 0 | 0 | The paper focuses on statistical modeling methods for estimating toxicological endpoints (LC50/EC50) in an environmental species (sea lamprey) and does not report pharmacogenomic effects on PK/PD parameters. |
 | PGx | Kim_2024 | not_relevant | 0 | 0 | The paper reports standard pharmacokinetic modeling of niclosamide in hamsters but does not mention any genetic variants, genotypes, or pharmacogenomic factors. |
+| popPK | Kim_2024_PAGE | relevant | 10 | 2 | The paper describes a PK study of niclosamide in hamsters with a compartmental/power-law model, but specific numeric parameter values (CL, V, ka) are not listed in the provided evidence text. |
 | popPK | Li_2023 | relevant | 7 | 4 | The study reports pharmacokinetic parameters (Cmax, AUC, t1/2, F) for niclosamide as a comparator in mice, but specific numeric values for niclosamide are fragmented or contained in tables (Table 3, 4, 5) not fully rendered as a structured list in the evidence, though some values are mentioned in the text. |
 | PGx | Li_2023 | not_relevant | 0 | 0 | The paper reports pharmacokinetic studies of niclosamide analogs in mice and microsomes, but contains no information on genetic variants or pharmacogenomic effects. |
 | popPK | Niyomdecha_2021 | irrelevant | 0 | 0 | The study is an in vitro mechanistic investigation of antiviral activity, not a pharmacokinetic study, and contains no PK parameter values. |

@@ -29,6 +29,8 @@ Bouchard J, Shepherd G, Hoffman RS, Gosselin S, Roberts DM, Li Y et al. Extracor
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_atenolol v_atenolol cl_atenolol clr_atenolol kabs_atenolol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | MW (Da) | MW | 265 | Da |
@@ -36,6 +38,8 @@ Bouchard J, Shepherd G, Hoffman RS, Gosselin S, Roberts DM, Li Y et al. Extracor
 | Endogenous Cl (mL/min) ESKD | CL | 550 | mL/min |
 | Renal Cl (mL/min), Normal GFR | CLR | 10 | mL/min |
 | Ka | kabs | 1.13 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_atenolol/Atenolol_Bouchard2021_oxprenolol/Atenolol_Bouchard2021_oxprenolol_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -143,5 +147,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Batenolol%5D%20Atenolol_Bouchard2021_oxprenolol&body=Drug%3A%20atenolol%0ARecord%3A%20Atenolol_Bouchard2021_oxprenolol%0APaper%3A%20Bouchard_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_atenolol/Atenolol_Bouchard2021_oxprenolol%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Batenolol%5D%20Atenolol_Bouchard2021_oxprenolol&amp;body=Drug%3A%20atenolol%0ARecord%3A%20Atenolol_Bouchard2021_oxprenolol%0APaper%3A%20Bouchard_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_atenolol%2FAtenolol_Bouchard2021_oxprenolol%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-17 19:26 UTC</sub>

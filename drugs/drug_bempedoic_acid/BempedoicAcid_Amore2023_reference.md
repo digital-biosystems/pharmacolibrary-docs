@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t6_deviations.
+> model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t6_deviations (+1 more).
 
 <div class="pk-model-meta" hidden drug="bempedoic acid" model-id="BempedoicAcid_Amore2023_reference" status="model_quarantined" stale="false" population="healthy adults" measured-compound="bempedoic_acid" parameterization="mechanistic" topology="2C"></div>
 
@@ -43,7 +43,7 @@ Amore BM, Patel N, Batheja P, Templeton IE, Jones HM, Louie MJ et al. Physiologi
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.263). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,11 +53,11 @@ Amore BM, Patel N, Batheja P, Templeton IE, Jones HM, Louie MJ et al. Physiologi
 
 ### Reviewer guidance
 
-**model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t6_deviations.**
+**model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t6_deviations (+1 more).**
 
 Extracted — bempedoic acid: CL 0.81 L/h, V 24.5 L, Q 1.5 mL/min.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q21: this record has 1.06, the second reading 2.3; it also differs on 13 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q21: this record has 1.06, the second reading 2.3; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -87,9 +87,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.263 (5/19 fields) | 14 |
+| `gpt-oss-120b` | not confirmed | 0.333 (6/18 fields) | 12 |
 
-<details><summary>14 field discrepancies</summary>
+<details><summary>12 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
@@ -100,12 +100,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | `gpt-oss-120b` | `values[Q27]` |  | 0.81 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q30]` | 1.5 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q32]` | 3.5 | 0.489 | mismatch |
+| `gpt-oss-120b` | `values[Q33]` | 0.86 | 0.86 | mismatch |
 | `gpt-oss-120b` | `values[Q349]` | 1 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q369]` | 90 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q410]` |  | 0.55 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q41]` | 1 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q46]` | 2.6 | 2.6 | mismatch |
-| `gpt-oss-120b` | `values[Q56]` |  | 3.5 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q88]` | 0.498 | 0.498 | mismatch |
 
 </details>
@@ -133,15 +131,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=bempedoic_acid) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 2C → PK_2C* | PK_2C | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=bempedoic_acid) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.444 (8 of 18 compared fields agree, 6 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.444 | cross-check contradicted by a second reader: verdict disputed; agreement 0.444 (8 of 18 compared fields agree, 6 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

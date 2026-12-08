@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record was rejected because the volume of distribution, 0.0545 L/kg, conflicted dimensionally with the model structure.
 
 <div class="pk-model-meta" hidden drug="Prometryn" model-id="Prometryn_Peng2026_muscle_female" status="rejected" stale="false" population="red swamp crayfish (Procambarus clarkii)" measured-compound="Prometryn" parameterization="apparent" topology="1C"></div>
 
@@ -59,9 +59,13 @@ Peng J, Wan Y, Yu Y, Mao T, Zhou J, Zhang L et al. Comprehensive assessment of p
 
 ### Reviewer guidance
 
+**The record was rejected because the volume of distribution, 0.0545 L/kg, conflicted dimensionally with the model structure.**
+
+The unit for volume of distribution, L/kg, was incompatible with the expected structural dimensions. Similar dimensional conflicts appeared in the area under the curve and dose-normalized parameters. A reported unit could not be converted to standard SI units, so the model lacked the necessary numerical value. Extracted — prometryn: kel 0.0421 1/h, t1/2z 16.4 h, tmax 12 h, Cmax 131 µg/kg, AUCt 3.04e+03 h·μg/kg, AUC∞ 4.18e+03 h·μg/kg, AUC/dose 436 h·μg·kg/L/mg, AUC%ext 27.3, … (+2).
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[auc0-120 h].parameter_id`: this record has Q19, the second reading Q88. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

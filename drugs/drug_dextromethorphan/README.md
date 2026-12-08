@@ -40,7 +40,11 @@ Dextromethorphan is a morphinan antitussive used to treat cough. It is given ora
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: F, Cl, Tlag left at base-class defaults</sub> | [Ehret_2013_reference](drugs/drug_dextromethorphan/Dextromethorphan_Ehret2013_reference.md) | held back | 1-compartment, oral | 6 (+1 cov.) | Ehret GB et al., Influence of CYP2D6 activity on pre-emp…, Pain physician (2013) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_iv, gut_lumen, feces, gut_plasma…</sub> | [Grzegorzewski_2022_nlmixr2lib_pbpk](drugs/drug_dextromethorphan/Dextromethorphan_Grzegorzewski2022_nlmixr2lib_pbpk.md) | — | nonlinear / manual (no model) | 0 | Grzegorzewski (2022) | — |
 | <span class="pk-rf" hidden data-species="dog" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Kukanich_2004_reference](drugs/drug_dextromethorphan/Dextromethorphan_Kukanich2004_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Kukanich B et al., Plasma profile and pharmacokinetics of…, Journal of veterinary pharm… (2004) | [10.1111/j.1365-2885.2004.00608.x](https://doi.org/10.1111/j.1365-2885.2004.00608.x) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states stim_cyp3a1_1, stim_cyp3a2_1, stim_cyp…</sub> | [Li_2012_nlmixr2lib_dexamethasone_rat](drugs/drug_dextromethorphan/Dextromethorphan_Li2012_nlmixr2lib_dexamethasone_rat.md) | — | nonlinear / manual (no model) | 0 | Li (2012) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_dxor, central_dxor, peripheral1_…</sub> | [Rezaee_2025_nlmixr2lib](drugs/drug_dextromethorphan/Dextromethorphan_Rezaee2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Rezaee (2025) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_dxor, central_3mm, central_3hm…</sub> | [ter_2014_nlmixr2lib](drugs/drug_dextromethorphan/Dextromethorphan_ter2014_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | ter Heine R et al., Population pharmacokinetic modelling to…, British journal of clinical… (2014) | [10.1111/bcp.12388](https://doi.org/10.1111/bcp.12388) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Abduljalil_2010_reference](drugs/drug_dextromethorphan/Dextromethorphan_Abduljalil2010_reference.md) | — | parent + metabolite (no model) | 0 | Abduljalil K et al., Assessment of activity levels for CYP2D…, Clinical pharmacology and t… (2010) | [10.1038/clpt.2010.137](https://doi.org/10.1038/clpt.2010.137) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Moghadamnia_2003_reference](drugs/drug_dextromethorphan/Dextromethorphan_Moghadamnia2003_reference.md) | — | parent + metabolite (no model) | 1 | Moghadamnia AA et al., Physiologically based modelling of inhi…, British journal of clinical… (2003) | [10.1046/j.1365-2125.2003.01853.x](https://doi.org/10.1046/j.1365-2125.2003.01853.x) |
 
@@ -81,6 +85,30 @@ Dextromethorphan is a morphinan antitussive used to treat cough. It is given ora
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=dextromethorphan).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` transport | PGx paper |
+| distribution | blood-brain barrier | `ABCB1` transport | PGx paper |
+| distribution | placenta | `ABCB1` transport | PGx paper |
+| distribution | testis | `ABCB1` transport | PGx paper |
+| metabolism | brain | `CYP2D6` metabolism/substrate | DrugBank actor |
+| metabolism | kidney | `UGT2B7` substrate | DrugBank actor |
+| metabolism | liver | `CYP2B6` substrate, `CYP2C19` substrate, `CYP2C9` substrate, `CYP2D6` metabolism/substrate, `CYP3A4` substrate, `CYP3A7` substrate, `UGT2B15` substrate, `UGT2B17` substrate, `UGT2B7` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `UGT2B17` substrate, `UGT2B7` substrate | DrugBank actor |
+| excretion | kidney | `ABCB1` transport | PGx paper |
+| excretion | liver | `ABCB1` transport | PGx paper |
+| — | adipose tissue | `CYP19A1` inhibitor | DrugBank actor |
+| — | brain | `SLC6A4` inhibitor | DrugBank actor |
+| — | ovary | `CYP19A1` inhibitor | DrugBank actor |
+| — | platelet | `SLC6A4` inhibitor | DrugBank actor |
+| — | testis | `CYP19A1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: CHRNA2 (target), CHRNA3 (target), CHRNA4 (target), CHRNA7 (target), CHRNB2 (target), CHRNB4 (target), CYBA (inhibitor), GRIN3A (target), OPRD1 (target), OPRK1 (target), OPRM1 (regulator), OPRM1 (target), PGRMC1 (binder), SIGMAR1 (target), SLC6A2 (inhibitor), UGT2B4 (substrate).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -93,13 +121,13 @@ Dextromethorphan is a morphinan antitussive used to treat cough. It is given ora
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 23:55 | 0:03 | 2/2/0 | 12/4/0 | 0/0/4 | 3,290/167 | einfracz / qwen3.8-27b | 17 | 5/10 | 16/1 | 0 |
+| 2026-12-07 20:55 | 0:02 | 6/2/0 | 12/4/0 | 0/0/4 | 1,126/89 | einfracz / qwen3.8-27b | 17 | 5/10 | 16/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1930 matched, 135 returned
 - **screened:** 7  ·  **relevant:** 6
-- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
+- **records:** 8  ·  extracted 0  ·  needs review 6  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -147,7 +175,7 @@ _38 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Wadelius_1997.pdf` | Wadelius M et al., Induction of CYP2D6 in pregnancy, Clinical pharmacology and t… (1997) | pgx | 5 | [10.1016/S0009-9236(97)90118-1](https://doi.org/10.1016/S0009-9236(97)90118-1) | [9357391](https://www.ncbi.nlm.nih.gov/pubmed/9357391) | metadata signals extractable PGX data (CYP2D6) |
 | `Zhao_2024.pdf` | Zhao Y et al., Effect of isotretinoin on CYP2D6 and CY…, British journal of clinical… (2024) | pgx | 5 | [10.1111/bcp.15938](https://doi.org/10.1111/bcp.15938) | [37864393](https://www.ncbi.nlm.nih.gov/pubmed/37864393) | metadata signals extractable PGX data (CYP2D6) |
 
-<sub>queue written 2026-12-06 23:54 UTC</sub>
+<sub>queue written 2026-12-07 20:55 UTC</sub>
 
 ## Screened and excluded
 
@@ -163,6 +191,7 @@ _38 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Aylward_1984 | not_relevant | 0 | 0 | The paper reports population pharmacokinetics and dose-response relationships but does not assess the influence of specific gene variants or genotypes on these parameters. |
 | popPK | Bagli_1995 | irrelevant | 0 | 0 | Dextromethorphan is used only as a CYP2D6 phenotyping probe, and no pharmacokinetic parameters are reported for it. |
 | PGx | Bagli_1995 | not_relevant | 0 | 0 | The study investigates the pharmacokinetics of levomepromazine, not dextromethorphan, and concludes that levomepromazine is not metabolized by CYP2D6. |
+| popPK | Baier_2022_PAGE | relevant | 7 | 0 | The paper describes a PBPK model for dextromethorphan as a probe drug, but the provided evidence contains no numeric parameter values (CL, V, etc.), only qualitative descriptions of the simulation setup. |
 | popPK | Bansal_2023 | irrelevant | 0 | 0 | no_text gate: only 98 chars of text extracted (&lt; 400) |
 | PGx | Bansal_2023 | not_relevant | 0 | 0 | The paper focuses on cannabinoid-drug interactions and does not mention dextromethorphan or its specific pharmacogenomic effects. |
 | popPK | Baumann_1992 | irrelevant | 1 | 0 | The study is a pharmacogenetic phenotyping investigation focusing on metabolic ratios and status (EM/PM) rather than quantitative population PK parameters like clearance or volume, and no specific numeric PK values are provided in the evidence. |
@@ -197,6 +226,8 @@ _38 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Dodgen_2016 | irrelevant | 3 | 2 | This is a pharmacogenetic phenotyping study that reports metabolic ratios (DX/DM) and phenotype classifications, but does not report quantitative pharmacokinetic disposition parameters such as clearance, volume of distribution, or compartmental model parameters for dextromethorphan. |
 | PGx | Dodgen_2016 | not_relevant | 6 | 3 | The paper reports concordance between predicted and measured CYP2D6 phenotypes rather than specific effect sizes of genotypes on dextromethorphan PK parameters. |
 | PGx | Ehret_2013 | not_relevant | 6 | 5 | The study reports PK changes due to CYP2D6 inhibition by quinidine (a drug-drug interaction), not a direct pharmacogenomic effect of CYP2D6 variants on Dextromethorphan PK/PD. |
+| popPK | Feng_2017_PAGE | relevant | 5 | 0 | The study involves population PK modeling of dextromethorphan, but no specific quantitative parameter values (CL, V, etc.) are provided in the text, which describes a methodological approach using virtual patients. |
+| PGx | Feng_2017_PAGE | not_relevant | 4 | 0 | The paper is a methodological simulation study using PBPK to test subpopulation classification algorithms for CYP2D6 phenotypes; it does not report fitted effect sizes from actual patient data for dextromethorphan. |
 | PGx | Ferri_2024 | not_relevant | 2 | 3 | Effects on dextromethorphan PK are due to drug–drug interaction (esmethadone/CYP2D6 inhibition), not a gene variant/genotype/phenotype. |
 | popPK | Fleishaker_2000 | irrelevant | 0 | 0 | no_text gate: only 132 chars of text extracted (&lt; 400) |
 | PGx | Fleishaker_2000 | not_relevant | 0 | 0 | The paper focuses on the clinical pharmacokinetics of reboxetine, not dextromethorphan, and does not report pharmacogenomic effects. |
@@ -206,6 +237,7 @@ _38 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Funck-Brentano_1991 | irrelevant | 2 | 2 | The study reports metabolic ratios and urinary excretion amounts for phenotyping CYP2D6 activity, but does not report standard pharmacokinetic disposition parameters such as clearance (CL), volume of distribution (V), or half-life (t1/2). |
 | popPK | Funck-Brentano_1994 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of flecainide, using dextromethorphan only as a probe drug to determine CYP2D6 phenotype. |
 | PGx | Funck-Brentano_1994 | not_relevant | 0 | 0 | The study examines the pharmacogenetics of flecainide metabolism, not dextromethorphan. |
+| popPK | Gaohua_2015_PAGE | irrelevant | 2 | 0 | This is a poster abstract for a PBPK modeling study of a drug-drug interaction; it describes model construction and verification strategy but does not report specific quantitative disposition parameters (CL, V, etc.) for dextromethorphan, nor are specific numeric PK values provided in the evidence. |
 | popPK | Ge_2024 | irrelevant | 1 | 1 | Dextromethorphan is used only as a probe substrate to assess CYP2D6 inhibition, not as the subject drug for pharmacokinetic parameter determination. |
 | PGx | Ge_2024 | not_relevant | 0 | 0 | The paper uses dextromethorphan as a probe substrate to test the enzyme inhibitory potential of a herbal extract (Pinellia ternata) on CYP2D6, but it does not investigate how genetic variants (pharmacogenomics) alter the PK/PD parameters of dextromethorphan itself. |
 | popPK | Giron_1991 | irrelevant | 0 | 0 | The study investigates the clinical effect of dextromethorphan on exercise performance and dyspnea in COPD patients, but does not report any pharmacokinetic parameters such as clearance, volume, or half-life. |
@@ -262,6 +294,10 @@ _38 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Liu_2004 | not_relevant | 0 | 0 | The paper describes a general population PK study for dextrorphan without mentioning any specific gene variants, genotypes, or phenotypes. |
 | popPK | Liu_2019 | irrelevant | 0 | 0 | The study is a mechanistic/neuropharmacological investigation of dextromethorphan's effect on Parkinson's disease markers (DAT/SERT) and a epidemiological association study, containing no pharmacokinetic parameters (CL, V, ka, etc.). |
 | PGx | Liu_2019 | not_relevant | 0 | 0 | The study examines the therapeutic effect of dextromethorphan on Parkinson's disease models and risk associations, but does not investigate the impact of genetic variants on dextromethorphan's pharmacokinetics or pharmacodynamics. |
+| popPK | Loer_2024_PAGE | relevant | 8 | 0 | The paper develops a PBPK model for dextromethorphan and evaluates DDIs, but specific numeric disposition parameters (CL, V, etc.) are not provided in the text; they are likely embedded in the PK-Sim model or supplementary data not included here. |
+| PGx | Loer_2024_PAGE | not_relevant | 5 | 2 | This is a PBPK modeling poster validating a network using aggregate data; it does not report new fitted pharmacogenomic effect sizes (thetas) for dextromethorphan from primary experimental data. |
+| popPK | Lootens_2024_PAGE | irrelevant | 2 | 0 | Dextromethorphan is used only as a CYP2D6 probe substrate in a PBPK simulation framework for Sub-Saharan African populations; no original quantitative PK parameter values are provided in the text. |
+| PGx | Lootens_2024_PAGE | not_relevant | 5 | 2 | SimCYP simulation study using a dextromethorphan probe for CYP2D6 phenotyping to characterize regional populations, not a study reporting a specific pharmacogenomic effect on dextromethorphan PK/PD. |
 | popPK | Magalhães_2016 | relevant | 6 | 4 | Rat PK study of the CEIBA cocktail reports non-compartmental parameters (Cmax, AUC, t1/2) for dextromethorphan and dextrorphan in Table 1, but the table is garbled in the evidence and DM-specific rows are only partially readable. |
 | PGx | Magalhães_2016 | not_relevant | 0 | 0 | Rat drug-interaction cocktail study with no gene variant/genotype/phenotype effects on dextromethorphan PK. |
 | PGx | Majhi_2024 | not_relevant | 0 | 0 | The study investigates the effect of a plant extract (Tinospora cordifolia) on dextromethorphan PK via enzyme inhibition, not the effect of a human gene variant or genotype. |
@@ -276,6 +312,7 @@ _38 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Montané_2018 | not_relevant | 2 | 0 | The study investigates the pharmacokinetics of venlafaxine, using dextromethorphan only as a phenotyping probe, and does not report pharmacogenomic effects on dextromethorphan's own PK/PD parameters. |
 | popPK | Murray_2019 | irrelevant | 0 | 0 | The study is an in-vitro mechanism study analyzing sorafenib's inhibition of CYP2D6 using dextromethorphan as a probe substrate, not a pharmacokinetic study of dextromethorphan itself. |
 | PGx | Murray_2019 | not_relevant | 0 | 0 | The paper investigates CYP2D6 inhibition by sorafenib metabolites in vitro, not the effect of a human gene variant on dextromethorphan PK/PD. |
+| popPK | Musther_2015_PAGE | irrelevant | 0 | 0 | The paper describes a validation study for a PBPK peripheral sampling model using multiple drugs as case studies, but it does not report specific quantitative disposition parameters (CL, V, etc.) for dextromethorphan; it focuses on the performance of the Cmax prediction model. |
 | popPK | Nagai_1996 | irrelevant | 3 | 0 | The paper focuses on phenotyping and urinary excretion ratios without reporting quantitative compartmental disposition parameters (CL, V, t1/2) for the parent drug in the provided text. |
 | PGx | Nagai_1996 | not_relevant | 3 | 2 | Phenotyping study that identifies one poor metabolizer in a Japanese population but does not provide genotype-specific PK parameter data (e.g. CYP2D6 genotype vs. AUC). |
 | popPK | Netzer_1993 | irrelevant | 0 | 0 | The study is an in-vitro electrophysiological investigation of dextromethorphan's mechanism of action on ion channels, not a pharmacokinetic study. |
@@ -317,6 +354,7 @@ _38 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Vaghela_2018 | irrelevant | 0 | 0 | The study is an in-vitro CYP450 inhibition assay where dextromethorphan is used as a probe substrate, not a pharmacokinetic study of dextromethorphan's disposition. |
 | PD | Vaghela_2018 | not_relevant | 0 | 0 | The paper focuses on in vitro CYP450 inhibition by Gymnema sylvestre and does not report any pharmacodynamic or exposure-response data for dextromethorphan. |
 | PGx | Vaghela_2018 | not_relevant | 0 | 0 | The study reports in vitro CYP inhibition by herbal extracts, not the effect of a genetic variant on dextromethorphan PK/PD parameters. |
+| popPK | VandeKreeke_2024_PAGE | irrelevant | 2 | 0 | The paper is a mechanistic PBPK modeling study evaluating the sensitivity of CYP probe drugs, using dextromethorphan as a comparator/subject of simulation rather than reporting original quantitative PK disposition parameters (CL, V, t1/2) from a pharmacokinetic study. |
 | popPK | Vandel_1995 | irrelevant | 1 | 0 | Dextromethorphan is used solely as a CYP2D6 phenotyping probe (metabolic ratio), with no quantitative pharmacokinetic parameters (CL, V, ka) reported. |
 | popPK | Vandel_2004 | irrelevant | 1 | 0 | The study reports the dextromethorphan metabolic ratio (MR) to assess CYP2D6 activity, which is a diagnostic measure rather than the reporting of dextromethorphan's quantitative pharmacokinetic disposition parameters (CL, V, ka, etc.). |
 | PGx | Vandel_2004 | not_relevant | 5 | 8 | The paper reports an effect of drugs (fluoxetine/clomipramine) on CYP2D6 activity (measured by dextromethorphan), not a genetic effect on dextromethorphan PK/PD. |
@@ -351,4 +389,4 @@ _38 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdextromethorphan%5D&amp;body=Drug%3A%20dextromethorphan%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dextromethorphan%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-23 19:48 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-11-23 20:01 UTC</sub>

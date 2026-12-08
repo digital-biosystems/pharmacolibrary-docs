@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> Epinephrine concentration stimulates plasma glucose levels by directly increasing the zero-order production rate of glucose, with no effect on elimination. The model parameters are a maximal stimulation of 1.69 (Gmax), a C50GLY of 0.52 μg⋅L-1, a basal glucose level of 5.46 mmol⋅L-1, and a basal glucose production rate of 0.04 mmol⋅L-1.min-1.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Oualha_2014`
 - **model family:** `indirect_response_iii`
 - **driver:** `not_resolved`
@@ -69,6 +73,7 @@ _No second reader extracted anything for this PD record; it is not cross-checked
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

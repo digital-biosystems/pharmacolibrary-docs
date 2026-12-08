@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Endosulfan sulfate&quot;,&quot;href&quot;:&quot;drugs/toxin_endosulfan_sulfate/&quot;},{&quot;label&quot;:&quot;Quansah_2016 \u00b7 PD wheezing&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;EndosulfanSulfate_Berntssen2008_reference&quot;,&quot;label&quot;:&quot;Berntssen_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_endosulfan_sulfate/EndosulfanSulfate_Berntssen2008_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;EndosulfanSulfate_Berntssen2008_reference&quot;,&quot;label&quot;:&quot;Berntssen_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_endosulfan_sulfate/EndosulfanSulfate_Berntssen2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # wheezing — PD  <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--neutral" title="gpt-oss-120b re-read this paper but extracted nothing for this record — no evidence for or against it. Primary extraction retained.">cross-check: no answer</span>
@@ -17,6 +17,10 @@
 **As extracted:** Endosulfan sulfate (the dose) drives wheezing: categorical (graded) response model.
 
 **Model:** No model was generated from this record.
+
+> The paper does not provide a full text or a specific mechanism, so the pharmacodynamic model for endosulfan sulfate's effect on wheezing is not described. No potency, rate, or dose-response parameters are stated in the provided information.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Quansah_2016`
 - **model family:** `categorical`
@@ -59,6 +63,7 @@ _No second reader extracted anything for this PD record; it is not cross-checked
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

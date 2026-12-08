@@ -18,9 +18,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> Ketamine dose (mg/kg/h) acts on pain score via a fractional sigmoid Emax model where the drug reduces the baseline pain proportionally. The estimated parameters are ED50 of 1.5 mg/kg/h, Emax of 0.11 (representing an 11% maximum pain reduction), and a Hill exponent of 0.26.
+> The model describes ketamine (EFFECTKET) as directly reducing the continuous pain score (0-10 scale) via a sigmoid Emax mechanism proportional to the infusion dose rate (mg/kg/h). The paper states the baseline pain score (E0) was 6.3, the maximum fractional pain reduction by ketamine (EMAX KET) was 11% (0.11), the half-maximal effective dose (ED50 KET) was 1.5 mg/kg/h, and the Hill coefficient (HILLk) was 0.26.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Douglas_2025`
 - **model family:** `sigmoid_emax`
@@ -89,6 +89,7 @@ Verdict <span class="pk-badge pk-badge--blue">Simulated</span>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_ketamine/Ketamine_Douglas2025_PD_effectket/Ketamine_Douglas2025_PD_effectket_sbml.zip" download>Ketamine_Douglas2025_PD_effectket_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_ketamine/Ketamine_Douglas2025_PD_effectket/Ketamine_Douglas2025_PD_effectket_cellml.zip" download>Ketamine_Douglas2025_PD_effectket_cellml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -114,5 +115,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bketamine%5D%20pd_Douglas_2025_EFFECTKET&body=Drug%3A%20ketamine%0ARecord%3A%20pd_Douglas_2025_EFFECTKET%0APaper%3A%20Douglas_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ketamine/pd_Douglas_2025_EFFECTKET%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bketamine%5D%20pd_Douglas_2025_EFFECTKET&amp;body=Drug%3A%20ketamine%0ARecord%3A%20pd_Douglas_2025_EFFECTKET%0APaper%3A%20Douglas_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ketamine%2Fpd_Douglas_2025_EFFECTKET%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Ketamine](drugs/toxin_ketamine/)</sub>

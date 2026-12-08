@@ -31,6 +31,8 @@ LeGrange SN, Boothe DM, Herndon S, Willard MD. Pharmacokinetics and suggested or
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_cisapride fab_cisapride c0_cisapride cl_cisapride t1_2z_cisapride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 73.32 | ng/ml |
@@ -38,6 +40,8 @@ LeGrange SN, Boothe DM, Herndon S, Willard MD. Pharmacokinetics and suggested or
 | C0 | C0 | 421.3 | ng/ml |
 | clearance | CL | 15 | ml/kg per minute |
 | T1/2(oral) | t1/2z | 5.27 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_cisapride/Cisapride_LeGrange1997_reference/Cisapride_LeGrange1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -156,5 +160,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcisapride%5D%20Cisapride_LeGrange1997_reference&body=Drug%3A%20cisapride%0ARecord%3A%20Cisapride_LeGrange1997_reference%0APaper%3A%20LeGrange_1997%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_cisapride/Cisapride_LeGrange1997_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcisapride%5D%20Cisapride_LeGrange1997_reference&amp;body=Drug%3A%20cisapride%0ARecord%3A%20Cisapride_LeGrange1997_reference%0APaper%3A%20LeGrange_1997%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_cisapride%2FCisapride_LeGrange1997_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 09:00 UTC</sub>

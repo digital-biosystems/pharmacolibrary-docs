@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Veratramine&quot;,&quot;href&quot;:&quot;drugs/toxin_veratramine/&quot;},{&quot;label&quot;:&quot;Lyu_2016 \u00b7 intravenous_administration_female&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Veratramine_Lyu2016_7_hydroxyl_veratramine_female&quot;,&quot;label&quot;:&quot;Lyu_2016_7_hydroxyl_veratramine_female&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_veratramine/Veratramine_Lyu2016_7_hydroxyl_veratramine_female.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Veratramine_Lyu2016_7_hydroxyl_veratramine_male&quot;,&quot;label&quot;:&quot;Lyu_2016_7_hydroxyl_veratramine_male&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_veratramine/Veratramine_Lyu2016_7_hydroxyl_veratramine_male.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Veratramine_Lyu2016_veratramine_3_o_sulfate_female&quot;,&quot;label&quot;:&quot;Lyu_2016_veratramine_3_o_sulfate_female&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_veratramine/Veratramine_Lyu2016_veratramine_3_o_sulfate_female.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Veratramine_Lyu2016_veratramine_3_o_sulfate_male&quot;,&quot;label&quot;:&quot;Lyu_2016_veratramine_3_o_sulfate_male&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_veratramine/Veratramine_Lyu2016_veratramine_3_o_sulfate_male.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Veratramine_Lyu2016_7_hydroxyl_veratramine_female&quot;,&quot;label&quot;:&quot;Lyu_2016_7_hydroxyl_veratramine_female&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_veratramine/Veratramine_Lyu2016_7_hydroxyl_veratramine_female.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Veratramine_Lyu2016_7_hydroxyl_veratramine_male&quot;,&quot;label&quot;:&quot;Lyu_2016_7_hydroxyl_veratramine_male&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_veratramine/Veratramine_Lyu2016_7_hydroxyl_veratramine_male.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Veratramine_Lyu2016_veratramine_3_o_sulfate_female&quot;,&quot;label&quot;:&quot;Lyu_2016_veratramine_3_o_sulfate_female&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_veratramine/Veratramine_Lyu2016_veratramine_3_o_sulfate_female.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Veratramine_Lyu2016_veratramine_3_o_sulfate_male&quot;,&quot;label&quot;:&quot;Lyu_2016_veratramine_3_o_sulfate_male&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_veratramine/Veratramine_Lyu2016_veratramine_3_o_sulfate_male.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="Veratramine" model-id="Veratramine_Lyu2016_intravenous_administration_female" status="rejected" stale="false" population="male and female Sprague-Dawley rats" measured-compound="Veratramine" parameterization="mechanistic" topology="1C"></div>
 
@@ -58,9 +58,13 @@ Lyu C, Zhang Y, Zhou W, Zhang S, Kou F, Wei H et al. Gender-Dependent Pharmacoki
 
 ### Reviewer guidance
 
+**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
+
+Extracted — veratramine: Cmax 13.7 ng/mL, AUC∞ 0.581 min μg/mL, AUCt 0.745 min μg/mL, t1/2z 53.2 min, MRT 72.8 min, CL 17.5 mL/min, CLR 0.126 ml/min, V 20 mL.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

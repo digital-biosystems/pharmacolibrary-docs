@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper reports observed mortality percentages (ranging from 79.2% to 100%) in cabbage seedpod fly (CSFB) populations following application of tau-fluvalinate at concentrations equivalent to 100% of the recommended field dose, noting that mortality decreased over time (2015–2018) indicating reduced susceptibility. No mechanistic pharmacodynamic model parameters (such as Emax, IC50, or kinetic rates) or specific dose-response functional forms are provided in the text, which instead relies on LC50 comparisons and ANOVA for statistical analysis.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Stará_2019`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

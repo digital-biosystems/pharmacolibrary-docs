@@ -22,7 +22,8 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span> | [Saporta_2025_PAGE_CFU](drugs/drug_afabicin/pd_Saporta_2025_PAGE_CFU.md) | bacterial count ← afabicin · direct sigmoid Emax (Hill) effect | — | Raphaël Saporta et al., Model-based characterisation of antibio…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 0.90).">mouse</span> | [Saporta_2023_PAGE_bacterial_killing_dynamics](drugs/drug_afabicin/pd_Saporta_2023_PAGE_bacterial_killing_dynamics.md) | bacterial killing dynamics ← afabicin desphosphono · direct sigmoid Emax (Hill) effect | — | Raphaël Saporta et al., Translation of the in vitro antimicrobi…, PAGE (2023) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span> | [Saporta_2025_PAGE_CFU](drugs/drug_afabicin/pd_Saporta_2025_PAGE_CFU.md) | bacterial count ← afabicin · direct sigmoid Emax (Hill) effect | — | Raphaël Saporta et al., Model-based characterisation of antibio…, PAGE (2025) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -36,7 +37,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 01:48 | 0:08 | 0/0/0 | 0/1/0 | 0/0/0 | 9,058/1,406 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 07:51 | 0:10 | 0/0/0 | 2/0/0 | 0/0/0 | 7,382/2,026 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -45,20 +46,11 @@ _not available_
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Saporta_2025_PAGE.pdf` | Raphaël Saporta et al., Model-based characterisation of antibio…, PAGE (2025) | popPK | 10 |  |  | The study is a population PK/PD modeling analysis of afabicin in mice and humans, but specific numeric PK parameter values (CL, V, Q, ka) are not explicitly listed in the text evidence, likely residing in the supplementary material or figures. |
-
-<sub>queue written 2026-12-07 01:48 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Saporta_2023_PAGE | irrelevant | 3 | 1 | The paper models in vitro antimicrobial PKPD for afabicin desphosphono and references a mouse PK model for afabicin, but the specific quantitative PK parameters (CL, V) for afabicin are not present in the provided evidence (referenced as 'previously developed' and likely in a separate source or not detailed here). |
 | popPK | Saporta_2025_PAGE | relevant | 10 | 3 | The study is a population PK/PD modeling analysis of afabicin in mice and humans, but specific numeric PK parameter values (CL, V, Q, ka) are not explicitly listed in the text evidence, likely residing in the supplementary material or figures. |
 
 

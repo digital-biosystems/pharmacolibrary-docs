@@ -31,6 +31,8 @@ Simons P, Olofsen E, van Velzen M, van Lemmen M, Mooren R, van Dasselaar T et al
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_s_ketamine tlag_s_ketamine kabs_s_ketamine v1_s_ketamine v2_s_ketamine v3_s_ketamine clfm_s_norketamine q_s_ketamine q2_s_ketamine mtt_s_ketamine v1_s_norketamine v2_s_norketamine kel_s_norketamine q_s_norketamine mtt_s_norketamine v1_s_hydroxynorketamine v2_s_hydroxynorketamine kel_s_hydroxynorketamine q_s_hydroxynorketamine mtt_s_hydroxynorketamine theta_kabs_category_s_ketamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | F1 (bioavailability) % | Fab | 26.3 |  |
@@ -54,6 +56,8 @@ Simons P, Olofsen E, van Velzen M, van Lemmen M, Mooren R, van Dasselaar T et al
 | Clearance of S-hydroxynorketamine compartment 2; CLH2 (L/min @ 70 kg) | Q | 1.70 | L/min |
 | Mean transit time NK → HNK (min) | MTT | 1.12 | min |
 | theta_kabs_category | theta_kabs_category | 0.012 | min−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_ketamine/Ketamine_Simons2022v2_reference/Ketamine_Simons2022v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -253,5 +257,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bketamine%5D%20Ketamine_Simons2022v2_reference&body=Drug%3A%20ketamine%0ARecord%3A%20Ketamine_Simons2022v2_reference%0APaper%3A%20Simons_2022_2%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ketamine/Ketamine_Simons2022v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bketamine%5D%20Ketamine_Simons2022v2_reference&amp;body=Drug%3A%20ketamine%0ARecord%3A%20Ketamine_Simons2022v2_reference%0APaper%3A%20Simons_2022_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ketamine%2FKetamine_Simons2022v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 04:07 UTC</sub>

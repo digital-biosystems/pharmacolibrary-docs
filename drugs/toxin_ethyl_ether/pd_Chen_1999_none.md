@@ -49,5 +49,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bethyl_ether%5D%20pd_Chen_1999_none&body=Drug%3A%20ethyl_ether%0ARecord%3A%20pd_Chen_1999_none%0APaper%3A%20Chen_1999%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ethyl_ether/pd_Chen_1999_none%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bethyl_ether%5D%20pd_Chen_1999_none&amp;body=Drug%3A%20ethyl_ether%0ARecord%3A%20pd_Chen_1999_none%0APaper%3A%20Chen_1999%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ethyl_ether%2Fpd_Chen_1999_none%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Ethyl ether](drugs/toxin_ethyl_ether/)</sub>

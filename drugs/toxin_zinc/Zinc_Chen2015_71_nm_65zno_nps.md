@@ -35,6 +35,8 @@ Chen WY, Cheng YH, Hsieh NH, Wu BC, Chou WC, Ho CC et al. Physiologically based 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kp_65zn_radiolabeled_zinc_in_zno_nps_and_zn2_fraction kabs_65zn_radiolabeled_zinc_in_zno_nps_and_zn2_fraction kuptake_65zn_radiolabeled_zinc_in_zno_nps_and_zn2_fraction cl_65zn_radiolabeled_zinc_in_zno_nps_and_zn2_fraction v_65zn_radiolabeled_zinc_in_zno_nps_and_zn2_fraction"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | pLi | Kp | 3.53 |  |
@@ -42,6 +44,8 @@ Chen WY, Cheng YH, Hsieh NH, Wu BC, Chou WC, Ho CC et al. Physiologically based 
 | kLi | kuptake | 0.0229 |  |
 | L15 total clearance | CL | 1.057 | ml.min−1 kg−1 |
 | L10 VD | V | 0.067 | L kg-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_zinc/Zinc_Chen2015_71_nm_65zno_nps/Zinc_Chen2015_71_nm_65zno_nps_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -159,6 +163,7 @@ A volume and a clearance/elimination estimate from this paper are needed to buil
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_zinc/Zinc_Chen2015_71_nm_65zno_nps/Zinc_Chen2015_71_nm_65zno_nps_matlab_simbio.zip" download>Zinc_Chen2015_71_nm_65zno_nps_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_zinc/Zinc_Chen2015_71_nm_65zno_nps/Zinc_Chen2015_71_nm_65zno_nps_sbml.zip" download>Zinc_Chen2015_71_nm_65zno_nps_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_zinc/Zinc_Chen2015_71_nm_65zno_nps/Zinc_Chen2015_71_nm_65zno_nps_cellml.zip" download>Zinc_Chen2015_71_nm_65zno_nps_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -217,5 +222,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bzinc%5D%20Zinc_Chen2015_71_nm_65zno_nps&body=Drug%3A%20zinc%0ARecord%3A%20Zinc_Chen2015_71_nm_65zno_nps%0APaper%3A%20Chen_2015%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_zinc/Zinc_Chen2015_71_nm_65zno_nps%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bzinc%5D%20Zinc_Chen2015_71_nm_65zno_nps&amp;body=Drug%3A%20zinc%0ARecord%3A%20Zinc_Chen2015_71_nm_65zno_nps%0APaper%3A%20Chen_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_zinc%2FZinc_Chen2015_71_nm_65zno_nps%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 23:29 UTC</sub>

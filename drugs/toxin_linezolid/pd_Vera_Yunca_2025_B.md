@@ -20,9 +20,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> Linezolid concentration (mg/L) inhibits bacterial growth to reduce bacterial load (log10 cfu/mL) via a mechanism combining direct concentration-effect killing and a time-dependent delay in effect onset. The maximum killing rate constant is 1.97 h-1, with a concentration required for 50% of maximum effect (EC50) of 0.560 mg/L (Hill coefficient 2.19) and a time to reach 50% of maximum effect of 2.24 h (Hill coefficient 1.31).
+> Linezolid concentrations (mg/L) inhibit the production of bacterial load (log10 cfu/mL) in an effect compartment model, where the drug mediates a maximum killing rate constant of 1.97 h⁻¹ with an EC50 of 0.560 mg/L (Hill coefficient 2.19). The time-dependent effect is characterized by a 50% maximal effect time (T50) of 2.24 h and a time-Hill coefficient of 1.31.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Vera-Yunca_2025`
 - **model family:** `effect_compartment`
@@ -98,6 +98,7 @@ Advisory:
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_linezolid/Linezolid_VeraYunca2025_PD_b/Linezolid_VeraYunca2025_PD_b_sbml.zip" download>Linezolid_VeraYunca2025_PD_b_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_linezolid/Linezolid_VeraYunca2025_PD_b/Linezolid_VeraYunca2025_PD_b_cellml.zip" download>Linezolid_VeraYunca2025_PD_b_cellml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -123,5 +124,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blinezolid%5D%20pd_Vera_Yunca_2025_B&body=Drug%3A%20linezolid%0ARecord%3A%20pd_Vera_Yunca_2025_B%0APaper%3A%20Vera-Yunca_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_linezolid/pd_Vera_Yunca_2025_B%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blinezolid%5D%20pd_Vera_Yunca_2025_B&amp;body=Drug%3A%20linezolid%0ARecord%3A%20pd_Vera_Yunca_2025_B%0APaper%3A%20Vera-Yunca_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_linezolid%2Fpd_Vera_Yunca_2025_B%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Linezolid](drugs/toxin_linezolid/)</sub>

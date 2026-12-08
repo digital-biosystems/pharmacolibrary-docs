@@ -29,12 +29,16 @@ Cox JM, Verwaaijen JAM, Hendriks RMF, Smeets D, van Rijswijk S, Bosch TM. Severe
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_diltiazem cl_diltiazem v_diltiazem kabs_diltiazem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Apparent Half-Life (hr) | t1/2z | 28.8 | hr |
 | CLsys | CL | 53.363 | L/h |
 | Vd | V | 80.0 | L |
 | Ka | kabs | 4.48 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_diltiazem/Diltiazem_Cox2026_66_7/Diltiazem_Cox2026_66_7_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -121,5 +125,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdiltiazem%5D%20Diltiazem_Cox2026_66_7&body=Drug%3A%20diltiazem%0ARecord%3A%20Diltiazem_Cox2026_66_7%0APaper%3A%20Cox_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_diltiazem/Diltiazem_Cox2026_66_7%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdiltiazem%5D%20Diltiazem_Cox2026_66_7&amp;body=Drug%3A%20diltiazem%0ARecord%3A%20Diltiazem_Cox2026_66_7%0APaper%3A%20Cox_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_diltiazem%2FDiltiazem_Cox2026_66_7%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 18:35 UTC</sub>

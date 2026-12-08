@@ -31,6 +31,8 @@ Nagelschmitz J, Blunck M, Kraetzschmar J, Ludwig M, Wensing G, Hohlfeld T. Pharm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_acetylsalicylic_acid auc_dose_acetylsalicylic_acid cmax_acetylsalicylic_acid cmax_dose_acetylsalicylic_acid tmax_acetylsalicylic_acid t1_2z_acetylsalicylic_acid cl_acetylsalicylic_acid ae_acetylsalicylic_acid fab_acetylsalicylic_acid v_acetylsalicylic_acid kabs_acetylsalicylic_acid tlag_acetylsalicylic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0–∞ (mg · hour/L) | AUC∞ | 34.7 | mg · hour/L |
@@ -45,6 +47,8 @@ Nagelschmitz J, Blunck M, Kraetzschmar J, Ludwig M, Wensing G, Hohlfeld T. Pharm
 | volume of distribution | V | 45.0 | L |
 | absorption rate constant | kabs | 0.135 | min−1 |
 | Tlag | tlag | 2.85 | minutes |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_aspirin/Aspirin_Nagelschmitz2014_asa_250_mg_iv/Aspirin_Nagelschmitz2014_asa_250_mg_iv_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -156,5 +160,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Baspirin%5D%20Aspirin_Nagelschmitz2014_asa_250_mg_iv&body=Drug%3A%20aspirin%0ARecord%3A%20Aspirin_Nagelschmitz2014_asa_250_mg_iv%0APaper%3A%20Nagelschmitz_2014%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_aspirin/Aspirin_Nagelschmitz2014_asa_250_mg_iv%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baspirin%5D%20Aspirin_Nagelschmitz2014_asa_250_mg_iv&amp;body=Drug%3A%20aspirin%0ARecord%3A%20Aspirin_Nagelschmitz2014_asa_250_mg_iv%0APaper%3A%20Nagelschmitz_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_aspirin%2FAspirin_Nagelschmitz2014_asa_250_mg_iv%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-17 18:08 UTC</sub>

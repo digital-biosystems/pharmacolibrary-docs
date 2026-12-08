@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;emtricitabine&quot;,&quot;href&quot;:&quot;drugs/drug_emtricitabine/&quot;},{&quot;label&quot;:&quot;Wang_2025_PAGE_5 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Emtricitabine_Valade2014_reference&quot;,&quot;label&quot;:&quot;Valade_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Emtricitabine_Valade2014_reference&quot;,&quot;label&quot;:&quot;Valade_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Emtricitabine_Valade2014_reference&quot;,&quot;label&quot;:&quot;Valade_2014_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> This paper's disposition core is incomplete.
 
 <div class="pk-model-meta" hidden drug="emtricitabine" model-id="Emtricitabine_Wang2025_reference" status="needs_review" stale="false" population="adolescents and children with HIV-1" measured-compound="emtricitabine" parameterization="mechanistic" topology="1C"></div>
 
@@ -22,17 +22,20 @@ Xiaoning (Shelly) Wang, Sonoko Kawakatsu, Anita Wen, Vinicius A. Vieira, Yanan Z
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 1 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v_emtricitabine"></div>
+<div class="pk-prov-rows" hidden data-keys="v_emtricitabine cl_emtricitabine kabs_emtricitabine tlag_emtricitabine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | central volume (V/F) | V | 64.4 | L |
+| CL | CL | 19.8 | L/h |
+| ka | kabs | 3.1 | 1/h |
+| ALAG | tlag | 0.522 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_emtricitabine/Emtricitabine_Wang2025_reference/Emtricitabine_Wang2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -48,15 +51,22 @@ Xiaoning (Shelly) Wang, Sonoko Kawakatsu, Anita Wen, Vinicius A. Vieira, Yanan Z
 
 ### Reviewer guidance
 
+**This paper's disposition core is incomplete.**
+
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Tanaudommongkon_2022) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — emtricitabine: V 64.4 L, CL 19.8 L/h, kabs 3.1 1/h, tlag 0.522 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has mechanistic, the second reading apparent; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | central volume (V/F) | `Q61` · V | 64.4 | L | 0.0644 | m3 | l | exact (1) | Wang_2025_PAGE_5:abstract |
+| CL | `Q22` · CL | 19.8 | L/h | 5.5e-06 | m3/s | L/h | review_gapfill (0.7) | Tanaudommongkon_2022:review |
+| ka | `Q49` · kabs | 3.1 | 1/h | 0.0008611 | 1/s | 1/h | review_gapfill (0.7) | Tanaudommongkon_2022:review |
+| ALAG | `Q83` · tlag | 0.522 | h | 1879 | s | h | review_gapfill (0.7) | Tanaudommongkon_2022:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -74,6 +84,11 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=emtricitabine
 - 1C volume normalization: Q63→Q61 (single-compartment model has no central/peripheral split; 'central volume (V/F)' is the general volume)
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- gap-filled Q22 (CL) from Tanaudommongkon_2022's review values (primary lacked it)
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
+- gap-filled Q49 (kabs) from Tanaudommongkon_2022's review values (primary lacked it)
+- gap-filled Q83 (tlag) from Tanaudommongkon_2022's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Wang_2025_PAGE_5_metadata.yaml (6 record(s)); values are summary statistics, not a fitted model
@@ -109,8 +124,13 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 1 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Tanaudommongkon_2022:review'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Tanaudommongkon_2022:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Wang_2025_PAGE_5:abstract'] |
+| C5_dimension_Q83 | pass | [time] |  | ['Tanaudommongkon_2022:review'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 19.8 | ['Tanaudommongkon_2022:review'] |
 | C8_topology | pass |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 19.8 L/h | ['Tanaudommongkon_2022:review'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 64.4 L | ['Wang_2025_PAGE_5:abstract'] |
 
 <details class="legend">
@@ -133,6 +153,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

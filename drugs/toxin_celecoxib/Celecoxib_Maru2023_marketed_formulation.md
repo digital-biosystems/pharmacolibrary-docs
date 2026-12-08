@@ -31,6 +31,8 @@ Maru S, Verma J, Wilen CE, Rosenholm JM, Bansal KK. Attenuation of celecoxib car
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2ka_celecoxib t1_2z_celecoxib v_f_celecoxib cl_f_celecoxib tmax_celecoxib cmax_celecoxib auct_celecoxib auc_celecoxib aumc_celecoxib mrt_celecoxib kabs_celecoxib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t 1/2 ka | t1/2ka | 0.87 | h |
@@ -44,6 +46,8 @@ Maru S, Verma J, Wilen CE, Rosenholm JM, Bansal KK. Attenuation of celecoxib car
 | AUMC | AUMC | 35.32 | μg/ml*h^2 |
 | MRT | MRT | 4.13 | h |
 | ka | kabs | 0.02 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_celecoxib/Celecoxib_Maru2023_marketed_formulation/Celecoxib_Maru2023_marketed_formulation_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -180,5 +184,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcelecoxib%5D%20Celecoxib_Maru2023_marketed_formulation&body=Drug%3A%20celecoxib%0ARecord%3A%20Celecoxib_Maru2023_marketed_formulation%0APaper%3A%20Maru_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_celecoxib/Celecoxib_Maru2023_marketed_formulation%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcelecoxib%5D%20Celecoxib_Maru2023_marketed_formulation&amp;body=Drug%3A%20celecoxib%0ARecord%3A%20Celecoxib_Maru2023_marketed_formulation%0APaper%3A%20Maru_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_celecoxib%2FCelecoxib_Maru2023_marketed_formulation%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 03:34 UTC</sub>

@@ -32,6 +32,8 @@ Chae YJ, Kim MS, Chung SJ, Lee MK, Lee KR, Maeng HJ. Pharmacokinetic Estimation 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_calcitriol auc_calcitriol auct_calcitriol cmax_ratio_calcitriol auc_ratio_calcitriol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Midazolam Cmax (ng/mL) | Cmax | 12.18 | ng/mL |
@@ -39,6 +41,8 @@ Chae YJ, Kim MS, Chung SJ, Lee MK, Lee KR, Maeng HJ. Pharmacokinetic Estimation 
 | Midazolam + Calcitriol AUC0-24h (ng/mL·h) | AUCt | 35.39 | ng/mL·h |
 | Geometric Mean Ratio (Midazolam + Calcitriol /Midazolam) Cmax | Cmax_ratio | 0.9989 |  |
 | Geometric Mean Ratio (Midazolam + Calcitriol /Midazolam) AUC0-24h | AUC ratio | 0.9969 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_calcitriol/Calcitriol_Chae2021_hepatocytes_1/Calcitriol_Chae2021_hepatocytes_1_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -145,5 +149,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcalcitriol%5D%20Calcitriol_Chae2021_hepatocytes_1&body=Drug%3A%20calcitriol%0ARecord%3A%20Calcitriol_Chae2021_hepatocytes_1%0APaper%3A%20Chae_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_calcitriol/Calcitriol_Chae2021_hepatocytes_1%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcalcitriol%5D%20Calcitriol_Chae2021_hepatocytes_1&amp;body=Drug%3A%20calcitriol%0ARecord%3A%20Calcitriol_Chae2021_hepatocytes_1%0APaper%3A%20Chae_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_calcitriol%2FCalcitriol_Chae2021_hepatocytes_1%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 23:39 UTC</sub>

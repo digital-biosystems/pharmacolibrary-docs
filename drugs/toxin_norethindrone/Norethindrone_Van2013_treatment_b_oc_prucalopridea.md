@@ -33,6 +33,8 @@ Van de Velde V, Vandeplassche L, Hoppenbrouwers M, Boterman M, Ausma J. Effect o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_norethisterone cmax_norethisterone auc_norethisterone cmin_norethisterone auct_norethisterone t1_2z_norethisterone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | tmax (h) | tmax | 1.0 | h |
@@ -41,6 +43,8 @@ Van de Velde V, Vandeplassche L, Hoppenbrouwers M, Boterman M, Ausma J. Effect o
 | Cmin (ng/mL) | Cmin | 0.92 | ng/mL |
 | AUCτ (ng·h/mL) | AUCt | 98.9 | ng·h/mL |
 | t½ (h) | t1/2z | 9.8 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_norethindrone/Norethindrone_Van2013_treatment_b_oc_prucalopridea/Norethindrone_Van2013_treatment_b_oc_prucalopridea_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -246,6 +250,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_norethindrone/Norethindrone_Van2013_treatment_b_oc_prucalopridea/Norethindrone_Van2013_treatment_b_oc_prucalopridea_sbml.zip" download>Norethindrone_Van2013_treatment_b_oc_prucalopridea_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_norethindrone/Norethindrone_Van2013_treatment_b_oc_prucalopridea/Norethindrone_Van2013_treatment_b_oc_prucalopridea_cellml.zip" download>Norethindrone_Van2013_treatment_b_oc_prucalopridea_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -297,5 +302,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnorethindrone%5D%20Norethindrone_Van2013_treatment_b_oc_prucalopridea&body=Drug%3A%20norethindrone%0ARecord%3A%20Norethindrone_Van2013_treatment_b_oc_prucalopridea%0APaper%3A%20Van_2013%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_norethindrone/Norethindrone_Van2013_treatment_b_oc_prucalopridea%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnorethindrone%5D%20Norethindrone_Van2013_treatment_b_oc_prucalopridea&amp;body=Drug%3A%20norethindrone%0ARecord%3A%20Norethindrone_Van2013_treatment_b_oc_prucalopridea%0APaper%3A%20Van_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_norethindrone%2FNorethindrone_Van2013_treatment_b_oc_prucalopridea%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 09:06 UTC</sub>

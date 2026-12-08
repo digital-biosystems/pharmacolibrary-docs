@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L04A&quot;,&quot;href&quot;:&quot;atc/L04A.md&quot;},{&quot;label&quot;:&quot;ustekinumab&quot;,&quot;href&quot;:&quot;drugs/drug_ustekinumab/&quot;},{&quot;label&quot;:&quot;Aguiar_2021 \u00b7 base&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ustekinumab_Adedokun2022_reference&quot;,&quot;label&quot;:&quot;Adedokun_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ustekinumab/Ustekinumab_Adedokun2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ustekinumab_Lam2026_reference&quot;,&quot;label&quot;:&quot;Lam_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ustekinumab/Ustekinumab_Lam2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ustekinumab_RodrguezFernndez2022_reference&quot;,&quot;label&quot;:&quot;Rodr\u00edguez-Fern\u00e1ndez_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ustekinumab/Ustekinumab_RodrguezFernndez2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ustekinumab_Adedokun2022_reference&quot;,&quot;label&quot;:&quot;Adedokun_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ustekinumab/Ustekinumab_Adedokun2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ustekinumab_Lam2026_reference&quot;,&quot;label&quot;:&quot;Lam_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ustekinumab/Ustekinumab_Lam2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ustekinumab_RodrguezFernndez2022_reference&quot;,&quot;label&quot;:&quot;Rodr\u00edguez-Fern\u00e1ndez_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ustekinumab/Ustekinumab_RodrguezFernndez2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ustekinumab_Widigson2024_reference&quot;,&quot;label&quot;:&quot;Widigson_2024_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ustekinumab/Ustekinumab_Widigson2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # ustekinumab — `Ustekinumab_Aguiar2021_base`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q331 unit nmol/L ([substance] / [length] ** 3) vs [mass] / [length] ** 3.
+> parameter(s) whose unit cannot belong to their code left out: 'Kd (nmol/L)' 0.350 nmol/L ≠ Q331.
 
-<div class="pk-model-meta" hidden drug="ustekinumab" model-id="Ustekinumab_Aguiar2021_base" status="rejected" stale="false" population="patients with Crohn&#39;s disease" measured-compound="ustekinumab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="ustekinumab" model-id="Ustekinumab_Aguiar2021_base" status="needs_review" stale="false" population="patients with Crohn&#39;s disease" measured-compound="ustekinumab" parameterization="mechanistic" topology="3C"></div>
 
 ## Citation
 Aguiar Zdovc J, Hanžel J, Kurent T, Sever N, Koželj M, Smrekar N et al. Ustekinumab Dosing Individualization in Crohn's Disease Guided by a Population Pharmacokinetic-Pharmacodynamic Model. Pharmaceutics 13(10) (2021).
@@ -19,35 +19,35 @@ Aguiar Zdovc J, Hanžel J, Kurent T, Sever N, Koželj M, Smrekar N et al. Usteki
 
 **Population:** patients with Crohn's disease · condition Crohn's disease · age group adult.
 
-**Dosing:** 90, 260, 390, 520 mg, iv/sc, multiple, every 168 h.
+**Dosing:** 90, 260, 390, 520 mg, mixed (iv, sc), multiple.
 
 ## Model
 
-**Structure:** 2-compartment; no model was built for this record.  
+**Structure:** 3-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
 **Parameters:** 7 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_ustekinumab cl_ustekinumab v1_ustekinumab q_ustekinumab v2_ustekinumab fab_ustekinumab kd_ustekinumab"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_ustekinumab cl_ustekinumab v1_ustekinumab q_ustekinumab v2_ustekinumab fab_ustekinumab v_ustekinumab"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (day−1) | kabs | 0.518 | day−1 |
-| CL (L/day) a | CL | 0.264 |  |
-| Vc (L) b | V1 | 2.18 |  |
+| CL (L/day) a | CL | 0.264 | L/day |
+| Vc (L) b | V1 | 2.18 | L |
 | Q (L/day) | Q | 20.1 | L/day |
-| Vp (L) c | V2 | 5.04 |  |
-| Fraction absorbed, F (%) | Fab | 71.7 |  |
-| Kd (nmol/L) | KD | 0.350 | nmol/L |
+| Vp (L) c | V2 | 5.04 | L |
+| Fraction absorbed, F (%) | Fab | 71.7 | % |
+| Vc–target (L) | V | 18.8 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ustekinumab/Ustekinumab_Aguiar2021_base/Ustekinumab_Aguiar2021_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,9 +57,9 @@ Aguiar Zdovc J, Hanžel J, Kurent T, Sever N, Koželj M, Smrekar N et al. Usteki
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q331 unit nmol/L ([substance] / [length] ** 3) vs [mass] / [length] ** 3.**
+**parameter(s) whose unit cannot belong to their code left out: 'Kd (nmol/L)' 0.350 nmol/L ≠ Q331.**
 
-A reported unit could not be converted (KD), so that value has no SI equivalent. Extracted — ustekinumab: kabs 0.518 day−1, CL 0.264, V1 2.18, Q 20.1 L/day, V2 5.04, Fab 71.7, KD 0.35 nmol/L.
+Extracted — ustekinumab: kabs 0.518 day−1, CL 0.264 L/day, V1 2.18 L, Q 20.1 L/day, V2 5.04 L, Fab 71.7 %, V 18.8 L.
 
 Independently confirmed by `gpt-oss-120b`.
 
@@ -70,12 +70,12 @@ Independently confirmed by `gpt-oss-120b`.
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | Ka (day−1) | `Q49` · kabs | 0.518 | day−1 | 5.995e-06 | 1/s | 1/d | exact (1) | pharmaceutics-13-01587-t002:row3:col1 |
-| CL (L/day) a | `Q22` · CL | 0.264 |  |  |  |  | llm_confirmed (0.6) | pharmaceutics-13-01587-t002:row4:col1 |
-| Vc (L) b | `Q63` · V1 | 2.18 |  |  |  |  | llm_confirmed (0.6) | pharmaceutics-13-01587-t002:row8:col1 |
+| CL (L/day) a | `Q22` · CL | 0.264 | L/day | 3.056e-09 | m3/s | L/h | llm_confirmed (0.6) | pharmaceutics-13-01587-t002:row4:col1 |
+| Vc (L) b | `Q63` · V1 | 2.18 | L | 0.00218 | m3 | L | llm_confirmed (0.6) | pharmaceutics-13-01587-t002:row8:col1 |
 | Q (L/day) | `Q30` · Q | 20.1 | L/day | 2.326e-07 | m3/s | l/d | exact (1) | pharmaceutics-13-01587-t002:row10:col1 |
-| Vp (L) c | `Q64` · V2 | 5.04 |  |  |  |  | llm_confirmed (0.6) | pharmaceutics-13-01587-t002:row11:col1 |
-| Fraction absorbed, F (%) | `Q40` · Fab | 71.7 |  |  |  |  | llm_confirmed (0.6) | pharmaceutics-13-01587-t002:row13:col1 |
-| Kd (nmol/L) | `Q331` · KD | 0.350 | nmol/L |  |  | nM/l | exact (1) | pharmaceutics-13-01587-t002:row25:col1 |
+| Vp (L) c | `Q64` · V2 | 5.04 | L | 0.00504 | m3 | L | llm_confirmed (0.6) | pharmaceutics-13-01587-t002:row11:col1 |
+| Fraction absorbed, F (%) | `Q40` · Fab | 71.7 | % | 0.717 |  | % | llm_confirmed (0.6) | pharmaceutics-13-01587-t002:row13:col1 |
+| Vc–target (L) | `Q61` · V | 18.8 | L | 0.0188 | m3 | l | llm_corrected (0.6) | pharmaceutics-13-01587-t002:row20:col1 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -92,13 +92,15 @@ Independently confirmed by `gpt-oss-120b`.
 - table section iiv: 'IIV Ksyn (%, CV) e' routed out of structural estimates ('Interindividual variability')
 - table section residual_error: 'Additive RUV (nmol/L) e' routed out of structural estimates ('Residual variability')
 - table section residual_error: 'Proportional RUV (%) e' routed out of structural estimates ('Residual variability')
-- dropped duplicate Q63 ('Vc–target (L)', value '18.8') — already have one for this compound
 - dropped duplicate Q30 ('Qtarget (L/d)', value '0.752') — already have one for this compound
 - dropped unlinked row (NIL): 'Vp–target (L)' — extend the ontology if this is a real PK parameter (source ['pharmaceutics-13-01587-t002:row22:col1'])
 - unit_dimension_mismatch: 'Kd (nmol/L)' → Q331 (unit '[substance] / [length] ** 3' vs ontology '[mass] / [length] ** 3') — route to review
+- 'Kd (nmol/L)' left out of the parameters: its unit 'nmol/L' cannot be Q331 (KD) — see dimension_conflicts
+- implicit units: 'CL (L/day) a' → L/day (from the paper text: "Paper text explicitly states: 'our study: 0.277 L/day' for linear CL, and the parameter value 0.264 in Table 2 is the fi")
+- implicit units: 'Vc (L) b' → L (from the popPK convention: 'Volume of distribution is conventionally expressed in liters (L) in population PK studies, consistent with the value 2.1')
+- implicit units: 'Vp (L) c' → L (from the popPK convention: 'Volume of distribution is conventionally expressed in liters (L) in population PK studies, consistent with the value 5.0')
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=ustekinumab
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- status held at "Needs review" — not promoted
+- structure disagreement: deterministic 3C vs LLM 2C — review compartment count
 - model-stage split: 'base model' is the base model of Aguiar_2021 (paper reports 2 stages: base model, final model); same population, different model-building step
 - molar mass: none found for 'ustekinumab' — its concentrations stay mass-only
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
@@ -149,20 +151,23 @@ _All readers agree on the compared fields of this record._
 
 **Scholar closed-form checks:**
 
-| check | status | expected | obtained | ratio | tol | source |
-|---|---|---|---|---|---|---|
-| C0_has_structural_params | pass |  | 7 |  |  |  |
-| C0b_disposition_core | pass |  |  |  |  |  |
-| C0c_disposition_complete | pass |  |  |  |  |  |
-| C1_half_life_beta | pass | 17 | 19.08 | 1.122 | 0.25 | reported t½β |
-| C5_dimension_Q30 | pass | [length] ** 3 / [time] |  |  |  | ['pharmaceutics-13-01587-t002:row10:col1'] |
-| C5_dimension_Q331 | fail | [mass] / [length] ** 3 | nmol/L ([substance] / [length] ** 3) |  |  | ['pharmaceutics-13-01587-t002:row25:col1'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  |  |  | ['pharmaceutics-13-01587-t002:row3:col1'] |
-| C5_unit_missing_Q22 | fail | [length] ** 3 / [time] |  |  |  | ['pharmaceutics-13-01587-t002:row4:col1'] |
-| C5_unit_missing_Q63 | fail | [length] ** 3 |  |  |  | ['pharmaceutics-13-01587-t002:row8:col1'] |
-| C5_unit_missing_Q64 | fail | [length] ** 3 |  |  |  | ['pharmaceutics-13-01587-t002:row11:col1'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.264 |  |  | ['pharmaceutics-13-01587-t002:row4:col1'] |
-| C8_topology | pass |  |  |  |  |  |
+| check | status | expected | obtained | source |
+|---|---|---|---|---|
+| C0_has_structural_params | pass |  | 7 |  |
+| C0b_disposition_core | pass |  |  |  |
+| C0c_disposition_complete | pass |  |  |  |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['pharmaceutics-13-01587-t002:row4:col1'] |
+| C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['pharmaceutics-13-01587-t002:row10:col1'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['pharmaceutics-13-01587-t002:row3:col1'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['pharmaceutics-13-01587-t002:row20:col1'] |
+| C5_dimension_Q63 | pass | [length] ** 3 |  | ['pharmaceutics-13-01587-t002:row8:col1'] |
+| C5_dimension_Q64 | pass | [length] ** 3 |  | ['pharmaceutics-13-01587-t002:row11:col1'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.264 | ['pharmaceutics-13-01587-t002:row4:col1'] |
+| C8_topology | pass |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.011 L/h | ['pharmaceutics-13-01587-t002:row4:col1'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 18.8 L | ['pharmaceutics-13-01587-t002:row20:col1'] |
+| C9_phys_window_Q63 | pass | volume within physiological range | 2.18 L | ['pharmaceutics-13-01587-t002:row8:col1'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 5.04 L | ['pharmaceutics-13-01587-t002:row11:col1'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -174,9 +179,20 @@ _All readers agree on the compared fields of this record._
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

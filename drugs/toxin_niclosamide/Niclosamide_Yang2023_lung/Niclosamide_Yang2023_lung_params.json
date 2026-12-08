@@ -13,6 +13,18 @@
   210.0,
   700.0
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Yang_2023:other_prose",
+    "value_si": 190.0
+   },
+   {
+    "source": "Yang_2023:other_prose",
+    "value_si": 1170.0
+   }
+  ]
+ },
  "parameters": {
   "A[1]": 1.0,
   "MM": 0.327117,

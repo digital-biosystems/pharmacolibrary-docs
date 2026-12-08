@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Ethylenethiourea&quot;,&quot;href&quot;:&quot;drugs/toxin_ethylenethiourea/&quot;},{&quot;label&quot;:&quot;Ekman_2013 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ethylenethiourea_Martin2026_reference&quot;,&quot;label&quot;:&quot;Martin_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ethylenethiourea/Ethylenethiourea_Martin2026_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ethylenethiourea_Ekman2013_reference&quot;,&quot;label&quot;:&quot;Ekman_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ethylenethiourea/Ethylenethiourea_Ekman2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ethylenethiourea_Ekman2013_reference&quot;,&quot;label&quot;:&quot;Ekman_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ethylenethiourea/Ethylenethiourea_Ekman2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Ethylenethiourea_Martin2026_reference&quot;,&quot;label&quot;:&quot;Martin_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ethylenethiourea/Ethylenethiourea_Martin2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The 53 h half-life for ethylenethiourea is a midpoint of a range, not a fitted parameter.
 
 <div class="pk-model-meta" hidden drug="Ethylenethiourea" model-id="Ethylenethiourea_Ekman2013_reference" status="needs_review" stale="false" population="two individuals" measured-compound="Ethylenethiourea" parameterization="mechanistic" topology="retention"></div>
 
@@ -49,9 +49,13 @@ Ekman E, Maxe M, Littorin M, Jönsson BA, Lindh CH. High-throughput method for t
 
 ### Reviewer guidance
 
+**The 53 h half-life for ethylenethiourea is a midpoint of a range, not a fitted parameter.**
+
+The record stores 53 h as the value for the terminal half-life, yet this figure represents the midpoint of a reported range. The review flagged this value as merely a range summary rather than a precise estimate. Since the record was built from the abstract alone, these summary statistics stand in for a fitted model, masking the original data spread. Extracted — ethylenethiourea: t1/2z 53 h.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 
@@ -130,6 +134,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_ethylenethiourea/Ethylenethiourea_Ekman2013_reference/Ethylenethiourea_Ekman2013_reference_sbml.zip" download>Ethylenethiourea_Ekman2013_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_ethylenethiourea/Ethylenethiourea_Ekman2013_reference/Ethylenethiourea_Ekman2013_reference_cellml.zip" download>Ethylenethiourea_Ekman2013_reference_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N02C&quot;,&quot;href&quot;:&quot;atc/N02C.md&quot;},{&quot;label&quot;:&quot;atogepant&quot;,&quot;href&quot;:&quot;drugs/drug_atogepant/&quot;},{&quot;label&quot;:&quot;Schlachter_2026 \u00b7 phase_3_modela&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Atogepant_Schlachter2026_phase_2_modela&quot;,&quot;label&quot;:&quot;Schlachter_2026_phase_2_modela&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_atogepant/Atogepant_Schlachter2026_phase_2_modela.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Schlachter_2026_2_MMD&quot;,&quot;label&quot;:&quot;Schlachter_2026_2 \u00b7 MMD&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_atogepant/pd_Schlachter_2026_2_MMD.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Atogepant_Schlachter2026_phase_1_model&quot;,&quot;label&quot;:&quot;Schlachter_2026_phase_1_model&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_atogepant/Atogepant_Schlachter2026_phase_1_model.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Atogepant_Schlachter2026_phase_2_modela&quot;,&quot;label&quot;:&quot;Schlachter_2026_phase_2_modela&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_atogepant/Atogepant_Schlachter2026_phase_2_modela.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Schlachter_2026_2_MMD&quot;,&quot;label&quot;:&quot;Schlachter_2026_2 \u00b7 MMD&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_atogepant/pd_Schlachter_2026_2_MMD.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Dang_2026_PAGE_MMD50_2&quot;,&quot;label&quot;:&quot;Dang_2026_PAGE \u00b7 MMD50&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_atogepant/pd_Dang_2026_PAGE_MMD50_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -19,7 +19,7 @@ Schlachter L, Stodtmann S, Voelkner A, Jonsson F, Lagraauw HM, Boinpally RR. Pop
 
 **Population:** healthy participants and patients with migraine · condition migraine · age group adult.
 
-**Dosing:** 10, 30, 60, 170, 300 mg, oral, multiple, every 24 h.
+**Dosing:** 60 mg, oral, single.
 
 ## Model
 
@@ -31,7 +31,7 @@ Schlachter L, Stodtmann S, Voelkner A, Jonsson F, Lagraauw HM, Boinpally RR. Pop
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_atogepant v1_f_atogepant q_f_atogepant v2_atogepant q2_f_atogepant v3_f_atogepant tlag_atogepant frel_atogepant food_effect_on_alag_atogepant exponential_dose_effect_on_frel_atogepant v2_f_atogepant theta_cl_f_hepatic_atogepant theta_q95_formulation_atogepant theta_v1_f_weight_power_atogepant theta_q49_weight_power_atogepant"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_atogepant v1_f_atogepant q_f_atogepant v2_atogepant q2_f_atogepant v3_f_atogepant tlag_atogepant frel_atogepant effect_of_severe_hepatic_impairment_on_cl_f_atogepant food_effect_on_alag_atogepant exponential_dose_effect_on_frel_atogepant exponential_weight_effect_on_v1_f_atogepant exponential_dose_effect_on_ka_atogepant v2_f_atogepant theta_q49_formulation_atogepant"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -42,14 +42,14 @@ Schlachter L, Stodtmann S, Voelkner A, Jonsson F, Lagraauw HM, Boinpally RR. Pop
 | Apparent second intercompartmental clearance [Q2/F (L/h)] | Q2/F | 1.68 | L/h |
 | Apparent second peripheral volume of distribution [V3/F (L)] | V3/F | 13.0 | L |
 | Lag time [ALAG (h)] | tlag | 0.276 | h |
-| Itraconazole effect on Frel | Frel | 0.949 |  |
+| Rifampin effect on Frel following multiple doses | Frel | -0.248 |  |
+| effect_of_severe_hepatic_impairment_on_cl_f | effect_of_severe_hepatic_impairment_on_cl_f | -0.366 |  |
 | food_effect_on_alag | food_effect_on_alag | 0.672 |  |
 | exponential_dose_effect_on_frel | exponential_dose_effect_on_frel | 0.119 |  |
+| exponential_weight_effect_on_v1_f | exponential_weight_effect_on_v1_f | 0.411 |  |
+| exponential_dose_effect_on_ka | exponential_dose_effect_on_ka | 0.199 |  |
 | CovQ/F,V2/F | V2/F | 0.422 |  |
-| theta_cl_f_hepatic | theta_cl_f_hepatic | -0.366 |  |
-| theta_q95_formulation | theta_q95_formulation | -0.353 |  |
-| theta_v1_f_weight_power | theta_v1_f_weight_power | 0.411 |  |
-| theta_q49_weight_power | theta_q49_weight_power | 0.199 |  |
+| theta_q49_formulation | theta_q49_formulation | -0.353 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atogepant/Atogepant_Schlachter2026_phase_3_modela/Atogepant_Schlachter2026_phase_3_modela_provenance.json" list="off"></dbs-provenance></details>
 
@@ -67,7 +67,7 @@ Schlachter L, Stodtmann S, Voelkner A, Jonsson F, Lagraauw HM, Boinpally RR. Pop
 
 **V2/F has no unit.**
 
-Without a unit the value cannot be converted, so the model cannot use it. Extracted — atogepant: CL/F 17.4 L/h, V1/F 86.1 L, Q/F 1.43 L/h, V2 40.5 L, Q2/F 1.68 L/h, V3/F 13 L, tlag 0.276 h, Frel 0.949, … (+1).
+Without a unit the value cannot be converted, so the model cannot use it. Extracted — atogepant: CL/F 17.4 L/h, V1/F 86.1 L, Q/F 1.43 L/h, V2 40.5 L, Q2/F 1.68 L/h, V3/F 13 L, tlag 0.276 h, Frel -0.248, … (+1).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has atogepant, the second reading unknown; it also differs on 13 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -84,14 +84,14 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | Apparent second intercompartmental clearance [Q2/F (L/h)] | `Q80` · Q2/F | 1.68 | L/h | 4.667e-07 | m3/s | L/h | llm_corrected (0.6) | Tab2:row9:col3, Tab2:row9:col4, Tab2:row9:col5 |
 | Apparent second peripheral volume of distribution [V3/F (L)] | `Q78` · V3/F | 13.0 | L | 0.013 | m3 | L | llm_confirmed (0.6) | Tab2:row10:col3, Tab2:row10:col4, Tab2:row10:col5 |
 | Lag time [ALAG (h)] | `Q83` · tlag | 0.276 | h | 993.6 | s | h | llm_confirmed (0.6) | Tab2:row11:col3, Tab2:row11:col4, Tab2:row11:col5 |
-| Itraconazole effect on Frel | `Q87` · Frel | 0.949 |  |  |  |  | llm_confirmed (0.6) | Tab2:row26:col3, Tab2:row26:col4, Tab2:row26:col5 |
+| Rifampin effect on Frel following multiple doses | `Q87` · Frel | -0.248 |  | -0.248 |  |  | llm_confirmed (0.6) | Tab2:row27:col3, Tab2:row27:col4 |
+| effect_of_severe_hepatic_impairment_on_cl_f | `Q900` · effect_of_severe_hepatic_impairment_on_cl_f | -0.366 |  |  |  |  |  | Tab2:row29:col3, Tab2:row29:col4 |
 | food_effect_on_alag | `Q900` · food_effect_on_alag | 0.672 |  |  |  |  |  | Tab2:row30:col3, Tab2:row30:col4, Tab2:row30:col5 |
 | exponential_dose_effect_on_frel | `Q900` · exponential_dose_effect_on_frel | 0.119 |  |  |  |  |  | Tab2:row31:col3, Tab2:row31:col4, Tab2:row31:col5 |
+| exponential_weight_effect_on_v1_f | `Q900` · exponential_weight_effect_on_v1_f | 0.411 |  |  |  |  |  | Tab2:row33:col3, Tab2:row33:col4, Tab2:row33:col5 |
+| exponential_dose_effect_on_ka | `Q900` · exponential_dose_effect_on_ka | 0.199 |  |  |  |  |  | Tab2:row34:col3, Tab2:row34:col4, Tab2:row34:col5 |
 | CovQ/F,V2/F | `Q82` · V2/F | 0.422 |  |  |  |  | llm_confirmed (0.6) | Tab2:row42:col3, Tab2:row42:col4, Tab2:row42:col5 |
-| theta_cl_f_hepatic | `Q900` · theta_cl_f_hepatic | -0.366 |  |  |  |  |  | Tab2:row29:col3, Tab2:row29:col4 |
-| theta_q95_formulation | `Q900` · theta_q95_formulation | -0.353 |  |  |  |  |  | Tab2:row32:col3, Tab2:row32:col4 |
-| theta_v1_f_weight_power | `Q900` · theta_v1_f_weight_power | 0.411 |  |  |  |  |  | Tab2:row33:col3, Tab2:row33:col4, Tab2:row33:col5 |
-| theta_q49_weight_power | `Q900` · theta_q49_weight_power | 0.199 |  |  |  |  |  | Tab2:row34:col3, Tab2:row34:col4, Tab2:row34:col5 |
+| theta_q49_formulation | `Q900` · theta_q49_formulation | -0.353 |  |  |  |  |  | Tab2:row32:col3, Tab2:row32:col4 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -107,27 +107,30 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 ## Departures & gaps
 
 **Interpretation flags:**
+- column 'phase 3 modela' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - dropped duplicate Q27 ('Apparent clearance healthy participants [CL/F (L/h)]', value '22.9') — already have one for this compound
 - dropped unlinked row (NIL): 'Duration zero-order absorption [Tk0 (h)]' — extend the ontology if this is a real PK parameter (source ['Tab2:row5:col3', 'Tab2:row5:col4', 'Tab2:row5:col5'])
 - dropped unlinked row (NIL): 'Fraction zero-order absorption (Fk0)' — extend the ontology if this is a real PK parameter (source ['Tab2:row16:col3', 'Tab2:row16:col4', 'Tab2:row16:col5'])
 - dropped unlinked row (NIL): 'Blood-plasma ratio' — extend the ontology if this is a real PK parameter (source ['Tab2:row17:col3', 'Tab2:row17:col4', 'Tab2:row17:col5'])
-- dropped duplicate Q27 ('Itraconazole effect on CL/F', value '-0.662') — already have one for this compound
-- dropped duplicate Q27 ('Rifampin effect on CL/F after first dose', value '-0.128') — already have one for this compound
+- dropped unlinked row (NIL): 'Itraconazole effect on CL/F' — extend the ontology if this is a real PK parameter (source ['Tab2:row18:col3', 'Tab2:row18:col4'])
+- dropped unlinked row (NIL): 'Rifampin effect on CL/F after first dose' — extend the ontology if this is a real PK parameter (source ['Tab2:row19:col3', 'Tab2:row19:col4'])
 - dropped duplicate Q27 ('Rifampin effect on CL/F following multiple doses', value '0.818') — already have one for this compound
-- dropped duplicate Q27 ('Quinidine effect on CL/F', value '-0.285') — already have one for this compound
-- dropped unlinked row (NIL): 'Rifampin effect on Frel following multiple doses' — extend the ontology if this is a real PK parameter (source ['Tab2:row27:col3', 'Tab2:row27:col4'])
+- dropped unlinked row (NIL): 'Quinidine effect on CL/F' — extend the ontology if this is a real PK parameter (source ['Tab2:row25:col3', 'Tab2:row25:col4'])
+- dropped unlinked row (NIL): 'Itraconazole effect on Frel' — extend the ontology if this is a real PK parameter (source ['Tab2:row26:col3', 'Tab2:row26:col4', 'Tab2:row26:col5'])
 - dropped duplicate Q87 ('Rifampin effect on Frel after first dose', value '1.42') — already have one for this compound
+- covariate level 'Effect of severe hepatic impairment on CL/F' → Q900:effect_of_severe_hepatic_impairment_on_cl_f = -0.366 (linear_fractional on Q27)
 - covariate level 'Food effect on ALAG' → Q900:food_effect_on_alag = 0.672 (linear_fractional on Q27)
 - covariate level 'Exponential dose effect on Frel' → Q900:exponential_dose_effect_on_frel = 0.119 (power on Q27)
-- covariate effect for Q95 has no base parameter row (kept as unattached equation-variable)
+- covariate level 'Exponential weight effect on V1/F' → Q900:exponential_weight_effect_on_v1_f = 0.411 (power on Q27)
+- covariate level 'Exponential dose effect on ka' → Q900:exponential_dose_effect_on_ka = 0.199 (power on Q27)
 - covariate effect for Q49 has no base parameter row (kept as unattached equation-variable)
-- implicit units: 'Apparent clearance patients [CL/F (L/h)]' → L/h (from the paper text: 'The text explicitly states: "apparent clearance (CL/F), which was 22.9 L/h in healthy participants and was found to be 2')
-- implicit units: 'Apparent central volume of distribution [V1/F (L)]' → L (from the paper text: 'The text explicitly states: "The apparent central volume of distribution (V1/F) was 86.1 L"')
-- implicit units: 'Apparent first intercompartmental clearance [Q/F (L/h)]' → L/h (from the popPK convention: 'The paper does not explicitly state the unit for Q/F in the provided excerpts. However, the prompt instructions specify ')
-- implicit units: 'Apparent first peripheral volume of distribution [V2/F (L)]' → L (from the popPK convention: 'The paper does not explicitly state the unit for V2/F in the provided excerpts. However, the prompt instructions specify')
-- implicit units: 'Apparent second intercompartmental clearance [Q2/F (L/h)]' → L/h (from the popPK convention: 'The paper does not explicitly state the unit for Q2/F in the provided excerpts. However, the prompt instructions specify')
-- implicit units: 'Apparent second peripheral volume of distribution [V3/F (L)]' → L (from the popPK convention: 'The paper does not explicitly state the unit for V3/F in the provided excerpts. However, the prompt instructions specify')
-- implicit units: 'Lag time [ALAG (h)]' → h (from the popPK convention: 'The paper does not explicitly state the unit for ALAG in the provided excerpts (though Tk0 is given in hours). However, ')
+- implicit units: 'Apparent clearance patients [CL/F (L/h)]' → L/h (from the paper text: "The text explicitly states: 'CL/F = 17.4 L/h' and the model equation block defines it as '17.4 L/h, in patients'.")
+- implicit units: 'Apparent central volume of distribution [V1/F (L)]' → L (from the paper text: "The text explicitly states: 'The apparent central volume of distribution (V1/F) was 86.1 L'.")
+- implicit units: 'Apparent first intercompartmental clearance [Q/F (L/h)]' → L/h (from the popPK convention: 'Intercompartmental clearances (Q/F) in population PK models are conventionally expressed in L/h. The magnitude (1.43) is')
+- implicit units: 'Apparent first peripheral volume of distribution [V2/F (L)]' → L (from the popPK convention: 'Volumes of distribution (V2/F) in population PK models are conventionally expressed in L. The magnitude (40.5) is consis')
+- implicit units: 'Apparent second intercompartmental clearance [Q2/F (L/h)]' → L/h (from the popPK convention: 'Intercompartmental clearances (Q2/F) in population PK models are conventionally expressed in L/h. The magnitude (1.68) i')
+- implicit units: 'Apparent second peripheral volume of distribution [V3/F (L)]' → L (from the popPK convention: 'Volumes of distribution (V3/F) in population PK models are conventionally expressed in L. The magnitude (13.0) is consis')
+- implicit units: 'Lag time [ALAG (h)]' → h (from the popPK convention: 'Lag times (ALAG) in population PK models are conventionally expressed in hours (h). The value 0.276 is consistent with a')
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=atogepant
 - bound model equation to Q40 (Fab): F = 86.1 * (bodyweight/76.8)^
 - Q40 (Fab) is equation-defined: value moved to equation-variable 'F'; equation kept verbatim
@@ -222,6 +225,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

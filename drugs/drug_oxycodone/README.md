@@ -21,7 +21,7 @@ Oxycodone is a semi-synthetic opioid analgesic prescribed for moderate to severe
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| oxycodone | parent | 315.364 | C18H21NO4 | DrugBank | [5284603](https://pubchem.ncbi.nlm.nih.gov/compound/5284603) | Ladebo_2020, Morse_2021, Saari_2012 |
+| oxycodone | parent | 315.364 | C18H21NO4 | DrugBank | [5284603](https://pubchem.ncbi.nlm.nih.gov/compound/5284603) | Hammann_2018_PAGE, Ladebo_2020, Morse_2021, Saari_2012 |
 
 ## Start here
 
@@ -39,6 +39,7 @@ Oxycodone is a semi-synthetic opioid analgesic prescribed for moderate to severe
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Hammann_2018_PAGE_reference](drugs/drug_oxycodone/Oxycodone_Hammann2018_reference.md) | — | 1-compartment (no model) | 2 | Felix Hammann et al., Whole-body physiology pharmacokinetic m…, PAGE (2018) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_param_coverage</sub><br><sub>blocking: T3_topology_template</sub> | [Morse_2021_reference](drugs/drug_oxycodone/Oxycodone_Morse2021_reference.md) | ▶ model + simulator | 3-compartment, IV | 8 | Morse JD et al., Population pharmacokinetics of oxycodon…, Paediatric anaesthesia (2021) | [10.1111/pan.14283](https://doi.org/10.1111/pan.14283) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a non-compartmental / descriptive PK analysis,…</sub> | [Shi_2026_reference](drugs/drug_oxycodone/Oxycodone_Shi2026_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Shi S et al., Pharmacokinetics of intravenous oxycodo…, Frontiers in medicine (2026) | [10.3389/fmed.2026.1834903](https://doi.org/10.3389/fmed.2026.1834903) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Chaw_2023_reference](drugs/drug_oxycodone/Oxycodone_Chaw2023_reference.md) | — | 1-compartment (no model) | 0 | Chaw SH et al., Population Pharmacokinetics and Dosing…, European journal of drug me… (2023) | [10.1007/s13318-022-00795-4](https://doi.org/10.1007/s13318-022-00795-4) |
@@ -68,13 +69,13 @@ Oxycodone is a semi-synthetic opioid analgesic prescribed for moderate to severe
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:38 | 0:04 | 2/4/0 | 5/0/0 | 0/0/0 | 6,458/257 | einfracz / qwen3.8-27b | 17 | 5/2 | 6/1 | 0 |
+| 2026-12-07 19:27 | 0:01 | 3/4/0 | 5/0/0 | 0/0/0 | 2,734/34 | einfracz / qwen3.8-27b | 17 | 5/2 | 6/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 95 matched, 20 returned
-- **screened:** 6  ·  **relevant:** 6
-- **records:** 6  ·  extracted 0  ·  needs review 2  ·  rejected 4  ·  stale 0
+- **screened:** 7  ·  **relevant:** 7
+- **records:** 7  ·  extracted 0  ·  needs review 3  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -83,9 +84,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `VanValkengoed_2026_PAGE.pdf` | Daan Van Valkengoed et al., IN VITRO-IN VIVO EXTRAPOLATION OF ACTIV…, PAGE (2026) | popPK | 5 |  |  | Study is a rat PBPK modeling case study for oxycodone using published in vivo data, not a primary population-PK parameter determination for human subjects. |
+| `Hammann_2018_PAGE.pdf` | Felix Hammann et al., Whole-body physiology pharmacokinetic m…, PAGE (2018) | popPK | 9 |  |  | Study reports quantitative PK parameters (kel, ka) for oxycodone in pediatric humans, but other key parameters like CL and V are described qualitatively as covariate-adjusted without explicit final values listed in the text. |
 
-<sub>queue written 2026-12-07 00:38 UTC</sub>
+<sub>queue written 2026-12-07 16:45 UTC</sub>
 
 ## Screened and excluded
 
@@ -96,6 +97,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Benziger_1997 | relevant | 5 | 2 | The study is a PK/PD bioequivalence trial for oxycodone in humans, but the evidence only contains relative bioequivalence statistics (ratios/percentages) and correlation coefficients, lacking absolute quantitative disposition parameters like clearance (CL) or volume (V). |
 | popPK | Choi_2017 | relevant | 10 | 3 | The study is a population PK analysis of oxycodone in humans, but the specific numeric values for clearance and volume of distribution are described only qualitatively (covariates listed) in the provided evidence, likely residing in tables or figures not included. |
 | popPK | Dari_2021 | relevant | 9 | 2 | The paper describes a PK-PD model for oxycodone, but the specific numeric parameter values (ka, ke, V) are located in Table 2 and Figure S10, which are not provided in the evidence text. |
+| popPK | Gülave_2021_PAGE | irrelevant | 0 | 0 | The study uses a PBPK model to predict CNS distribution based on literature parameters and does not report quantitative PK parameters (CL, V, etc.) for oxycodone itself. |
 | popPK | Hellinga_2023 | irrelevant | 4 | 0 | The paper reports PK/PD modeling parameters (Emax/EC50) but the specific quantitative disposition parameters (CL, V) are not present in the extracted evidence text. |
 | popPK | Ing_2012 | irrelevant | 2 | 0 | This is a MiniReview providing a general overview of PK/PD modeling concepts and citing other studies; it does not report original quantitative pharmacokinetic parameters (CL, V, ka) for oxycodone. |
 | PD | Ing_2012 | not_relevant | 2 | 0 | The paper is a mini-review that discusses PK/PD concepts and models for opioids, including oxycodone, but does not report specific numeric PD parameters (e.g., Emax, EC50) or extractable concentration-effect data for oxycodone in the provided text. |
@@ -109,6 +111,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Olsen_2016 | relevant | 9 | 2 | The study develops a population PKPD model for oxycodone in humans, but the abstract only reports qualitative findings and does not contain the specific numeric PK parameter values (CL, V, etc.). |
 | popPK | Shram_2023 | irrelevant | 1 | 0 | Oxycodone is used only as a positive control for abuse potential, and no quantitative pharmacokinetic parameter values for oxycodone are reported in the provided text. |
 | PD | Shram_2023 | not_relevant | 0 | 0 | The paper evaluates the abuse potential of esmethadone using oxycodone as a positive control, but it does not report any pharmacodynamic modeling, exposure-response analysis, or numeric PD parameters (e.g., EC50, Emax) for oxycodone itself. |
+| popPK | Twarogowska_2022_PAGE | irrelevant | 7 | 0 | The paper describes a software methodology library using oxycodone as an example, but no specific quantitative PK parameter values are reported in the text. |
 | popPK | VanValkengoed_2026_PAGE | irrelevant | 5 | 5 | Study is a rat PBPK modeling case study for oxycodone using published in vivo data, not a primary population-PK parameter determination for human subjects. |
 
 
@@ -116,4 +119,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Boxycodone%5D&amp;body=Drug%3A%20oxycodone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_oxycodone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 14:56 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 16:45 UTC</sub>

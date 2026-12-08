@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q310 unit g/kg/day ([mass] / [time]) vs [time]; Q91 unit ppm (dimensionless) vs [mass].
 
 <div class="pk-model-meta" hidden drug="Tartaric acid" model-id="TartaricAcid_Down1977_reference" status="rejected" stale="false" population="rats" measured-compound="radioactivity from [14C]tartrate" parameterization="mechanistic" topology="retention"></div>
 
@@ -57,9 +57,13 @@ Down WH, Sacharin RM, Chasseaud LF, Kirkpatrick D, Franklin ER. Renal and bone u
 
 ### Reviewer guidance
 
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q310 unit g/kg/day ([mass] / [time]) vs [time]; Q91 unit ppm (dimensionless) vs [mass].**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is tartaric acid's own; they describe radioactivity from [14C]tartrate. Extracted — radioactivity from [14C]tartrate: t1/2α 15 h, t1/2z 58 h, D1 2.73 g/kg/day, Ae 1.12e+04 ppm, fe 1.29e+03 ppm, n_transit 8.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has monosodium [14C]tartrate (L(+) and DL forms), the second reading monosodium DL-[14C]tartrate (and monosodium L(+)-[14C]tartrate); it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

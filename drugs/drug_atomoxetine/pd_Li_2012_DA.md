@@ -51,12 +51,12 @@ Li CS et al., Mechanism-based pharmacokinetic/pharmac…, The AAPS journal (2012
 
 | parameter | value (paper units) | SI |
 |---|---|---|
-| E0 | 0.303 nM | — |
+| E0 | 0.303 nM | 3.03e-07 mol/m3 |
 | Emax | 0.552 | — |
 | EC50 | 4.67 ng/mL | 4.67e-06 kg/m3 |
 | gamma | 1 | — |
 
-Closed-form check points (response, SI): `at_0` = 0.303, `at_EC50` = 0.4185, `at_inf` = 0.6763
+Closed-form check points (response, SI): `at_0` = 3.03e-07, `at_EC50` = 4.185e-07, `at_inf` = 6.763e-07
 
 ## Review
 
@@ -99,6 +99,7 @@ _All readers agree on the compared fields of this PD record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_atomoxetine/Atomoxetine_Li2012_PD_da/Atomoxetine_Li2012_PD_da_sbml.zip" download>Atomoxetine_Li2012_PD_da_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_atomoxetine/Atomoxetine_Li2012_PD_da/Atomoxetine_Li2012_PD_da_cellml.zip" download>Atomoxetine_Li2012_PD_da_cellml.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-01).</p>

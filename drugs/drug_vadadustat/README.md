@@ -14,9 +14,19 @@ Vadadustat is an antianemic medication used to treat symptomatic anemia associat
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q27280485](https://www.wikidata.org/wiki/Q27280485), [Wikipedia](https://en.wikipedia.org/wiki/Vadadustat?oldid=1365572461) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| vadadustat | parent | 306.7 | C14H11ClN2O4 | DrugBank | [23634441](https://pubchem.ncbi.nlm.nih.gov/compound/23634441) | Roberts_2023_PAGE |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Roberts_2023_PAGE_reference](drugs/drug_vadadustat/Vadadustat_Roberts2023_reference.md) | — | 1-compartment (no model) | 1 | Jessica Roberts et al., Population pharmacokinetics of vadadust…, PAGE (2023) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -30,27 +40,26 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 21:53 | 3:37 | 0/0/0 | 0/0/0 | 0/0/0 | 131,568/3,801 | ollama / qwen3.8:27b-mtp-q8_0 | 6 | 2/32 | 6/0 | 0 |
+| 2026-12-07 09:42 | 0:42 | 1/0/0 | 0/0/0 | 0/0/0 | 30,605/6,813 | einfracz / qwen3.8-27b | 6 | 2/32 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 106 matched, 70 returned
-- **screened:** 3  ·  **relevant:** 3
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 4  ·  **relevant:** 4
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Chavan_2021.pdf` | Chavan A et al., Effect of Moderate Hepatic Impairment o…, Clinical pharmacology in dr… (2021) | popPK | 8 | [10.1002/cpdd.927](https://doi.org/10.1002/cpdd.927) | [33661566](https://pubmed.ncbi.nlm.nih.gov/33661566) | The study reports quantitative PK parameters (AUC, Cmax, half-life) for vadadustat in humans, but lacks compartmental model parameters (CL, V, Q) and specific geometric mean values for AUC/Cmax are not explicitly listed, only ratios and half-lives. |
-| `Navarro-Gonzales_2024.pdf` | Navarro-Gonzales P et al., Pharmacokinetics, Pharmacodynamics, and…, Clinical pharmacology and t… (2024) | popPK | 8 | [10.1002/cpt.3342](https://doi.org/10.1002/cpt.3342) | [38924087](https://pubmed.ncbi.nlm.nih.gov/38924087) | The paper reports quantitative PK parameters (t1/2, Tmax) for vadadustat in humans, but lacks detailed compartmental model parameters (CL, V, Q) which are likely in the full text or supplementary material not fully provided here. |
+| `Roberts_2023_PAGE.pdf` | Jessica Roberts et al., Population pharmacokinetics of vadadust…, PAGE (2023) | popPK | 10 |  |  | The paper presents a population pharmacokinetic model for vadadustat in humans, and all key quantitative parameters (CL/F, Vc/F, covariate effects) are explicitly listed in Table 2 within the evidence. |
 | `Janssens_2021.pdf` | Janssens LK et al., Sensing an Oxygen Sensor: Development a…, Analytical chemistry (2021) | pd | 4 | [10.1021/acs.analchem.1c02923](https://doi.org/10.1021/acs.analchem.1c02923) | [34677954](https://www.ncbi.nlm.nih.gov/pubmed/34677954) | metadata signals extractable PD data (EC50) |
 | `Yokoyama_2026.pdf` | Yokoyama S et al., Impact of SLCO1B1 Gene Polymorphisms on…, European journal of drug me… (2026) | pgx | 8 | [10.1007/s13318-026-01005-1](https://doi.org/10.1007/s13318-026-01005-1) | [42310169](https://www.ncbi.nlm.nih.gov/pubmed/42310169) | metadata signals extractable PGX data (SLCO1B1, PK/PD-context) |
 
-<sub>queue written 2026-10-05 21:52 UTC</sub>
+<sub>queue written 2026-12-07 09:42 UTC</sub>
 
 ## Screened and excluded
 
@@ -158,5 +167,5 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvadadustat%5D&body=Drug%3A%20vadadustat%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_vadadustat/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvadadustat%5D&amp;body=Drug%3A%20vadadustat%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vadadustat%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 09:42 UTC</sub>

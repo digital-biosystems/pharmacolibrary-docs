@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;maribavir&quot;,&quot;href&quot;:&quot;drugs/drug_maribavir/&quot;},{&quot;label&quot;:&quot;Song_2024 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Maribavir_Sun2025_estimates&quot;,&quot;label&quot;:&quot;Sun_2025_estimates&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_maribavir/Maribavir_Sun2025_estimates.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Maribavir_Fromage2025_reference&quot;,&quot;label&quot;:&quot;Fromage_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_maribavir/Maribavir_Fromage2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Maribavir_Song2020_reference&quot;,&quot;label&quot;:&quot;Song_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_maribavir/Maribavir_Song2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Maribavir_Song2024_reference&quot;,&quot;label&quot;:&quot;Song_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_maribavir/Maribavir_Song2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Maribavir_Song2024_reference&quot;,&quot;label&quot;:&quot;Song_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_maribavir/Maribavir_Song2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Maribavir_Sun2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Sun_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_maribavir/Maribavir_Sun2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Maribavir_Sun2025_estimates&quot;,&quot;label&quot;:&quot;Sun_2025_estimates&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_maribavir/Maribavir_Sun2025_estimates.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Maribavir_Sun2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Sun_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_maribavir/Maribavir_Sun2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Maribavir_Fromage2025_reference&quot;,&quot;label&quot;:&quot;Fromage_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_maribavir/Maribavir_Fromage2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Maribavir_Song2020_reference&quot;,&quot;label&quot;:&quot;Song_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_maribavir/Maribavir_Song2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # maribavir — `Maribavir_Song2024_reference`
 
-> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-> The covariate scenarios were not simulated; cross_check_disputed (+1 more).
-
-<div class="pk-model-meta" hidden drug="maribavir" model-id="Maribavir_Song2024_reference" status="needs_review" stale="false" population="transplant recipients with CMV infection (pooled phase 1-3 incl. healthy volunteers and hepatic/renal impairment)" measured-compound="maribavir" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="maribavir" model-id="Maribavir_Song2024_reference" status="simulated" stale="false" population="transplant recipients with CMV infection (pooled phase 1-3 incl. healthy volunteers and hepatic/renal impairment)" measured-compound="maribavir" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Song IH, Chen G, Hayes S, Farrell C, Jomphe C, Gosselin NH et al. Population pharmacokinetics and exposure-response relationships of maribavir in transplant recipients with cytomegalovirus infection. Journal of pharmacokinetics and pharmacodynamics 51(6):887–904 (2024).
@@ -31,22 +29,20 @@ Song IH, Chen G, Hayes S, Farrell C, Jomphe C, Gosselin NH et al. Population pha
 <figure class="pk-models-diagram"><img src="drugs/drug_maribavir/Maribavir_Song2024_reference/Maribavir_Song2024_reference.svg" alt="Maribavir_Song2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
-
-<div class="pk-prov-rows" hidden data-keys="cl_f_maribavir v1_f_maribavir q_f_maribavir v2_f_maribavir kabs_maribavir tlag_maribavir theta_cl_f_weight_power_maribavir theta_v1_f_weight_power_maribavir theta_q_f_weight_power_maribavir theta_v2_f_weight_power_maribavir"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_maribavir v1_f_maribavir q_f_maribavir v2_f_maribavir kabs_maribavir tlag_maribavir vp_f_weight_maribavir theta_cl_f_weight_power_maribavir theta_v1_f_weight_power_maribavir theta_q_f_weight_power_maribavir"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| CL/F (L/h) | CL/F | 52.5 | L/h |
-| Vc/F (L) | V1/F | 34.0 | L |
-| Q/F (L/h) | Q/F | 90.7 | L/h |
-| Vp/F (L) | V2/F | 103 | L |
-| Ka (h–1) | kabs | 152 | h–1 |
-| Lag-time (h) | tlag | 44.1 | h |
+| CL/F (L/h) | CL/F | 3.77 | L/h |
+| Vc/F (L) | V1/F | 18.6 | L |
+| Q/F (L/h) | Q/F | 0.908 | L/h |
+| Vp/F (L) | V2/F | 8.66 | L |
+| Ka (h–1) | kabs | 0.336 | h–1 |
+| Lag-time (h) | tlag | 0.271 | h |
+| vp_f_weight | vp_f_weight | 1 |  |
 | theta_cl_f_weight_power | theta_cl_f_weight_power | 0.75 |  |
 | theta_v1_f_weight_power | theta_v1_f_weight_power | 1 |  |
 | theta_q_f_weight_power | theta_q_f_weight_power | 0.75 |  |
-| theta_v2_f_weight_power | theta_v2_f_weight_power | 1 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_maribavir/Maribavir_Song2024_reference/Maribavir_Song2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -56,7 +52,7 @@ Song IH, Chen G, Hayes S, Farrell C, Jomphe C, Gosselin NH et al. Population pha
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -66,28 +62,28 @@ Song IH, Chen G, Hayes S, Farrell C, Jomphe C, Gosselin NH et al. Population pha
 
 ### Reviewer guidance
 
-**The covariate scenarios were not simulated; cross_check_disputed (+1 more).**
+**Simulated; the covariate scenarios were not simulated (advisory).**
 
-The base model was simulated, not the covariate effects the record defines. Extracted — maribavir: CL/F 52.5 L/h, V1/F 34 L, Q/F 90.7 L/h, V2/F 103 L, kabs 152 h–1, tlag 44.1 h.
+The base model was simulated, not the covariate effects the record defines.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl/f].value`: this record has 52.5, the second reading 3.77; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| CL/F (L/h) | `Q27` · CL/F | 52.5 | L/h | 1.458e-05 | m3/s | l/h | exact (1) | Tab2:row2:col1, Tab2:row2:col2, Tab2:row2:col3 |
-| Vc/F (L) | `Q290` · V1/F | 34.0 | L | 0.034 | m3 | l | exact (1) | Tab2:row3:col1, Tab2:row3:col2, Tab2:row3:col3 |
-| Q/F (L/h) | `Q69` · Q/F | 90.7 | L/h | 2.519e-05 | m3/s | l/h | exact (1) | Tab2:row4:col1, Tab2:row4:col2, Tab2:row4:col3 |
-| Vp/F (L) | `Q82` · V2/F | 103 | L | 0.103 | m3 | l | exact (1) | Tab2:row5:col1, Tab2:row5:col2, Tab2:row5:col3 |
-| Ka (h–1) | `Q49` · kabs | 152 | h–1 | 0.04222 | 1/s | 1/h | exact (1) | Tab2:row6:col1, Tab2:row6:col2, Tab2:row6:col3 |
-| Lag-time (h) | `Q83` · tlag | 44.1 | h | 1.588e+05 | s | h | llm (0.6) | Tab2:row7:col1, Tab2:row7:col2, Tab2:row7:col3 |
+| CL/F (L/h) | `Q27` · CL/F | 3.77 | L/h | 1.047e-06 | m3/s | l/h | exact (1) | Tab2:row2:col1, Tab2:row2:col2, Tab2:row2:col3 |
+| Vc/F (L) | `Q290` · V1/F | 18.6 | L | 0.0186 | m3 | l | exact (1) | Tab2:row3:col1, Tab2:row3:col2, Tab2:row3:col3 |
+| Q/F (L/h) | `Q69` · Q/F | 0.908 | L/h | 2.522e-07 | m3/s | l/h | exact (1) | Tab2:row4:col1, Tab2:row4:col2, Tab2:row4:col3 |
+| Vp/F (L) | `Q82` · V2/F | 8.66 | L | 0.00866 | m3 | l | exact (1) | Tab2:row5:col1, Tab2:row5:col2, Tab2:row5:col3 |
+| Ka (h–1) | `Q49` · kabs | 0.336 | h–1 | 9.333e-05 | 1/s | 1/h | exact (1) | Tab2:row6:col1, Tab2:row6:col2, Tab2:row6:col3 |
+| Lag-time (h) | `Q83` · tlag | 0.271 | h | 975.6 | s | h | llm (0.6) | Tab2:row7:col1, Tab2:row7:col2, Tab2:row7:col3 |
+| vp_f_weight | `Q900` · vp_f_weight | 1 |  |  |  |  |  | Tab2:row11:col1 |
 | theta_cl_f_weight_power | `Q900` · theta_cl_f_weight_power | 0.75 |  |  |  |  |  | Tab2:row8:col1 |
 | theta_v1_f_weight_power | `Q900` · theta_v1_f_weight_power | 1 |  |  |  |  |  | Tab2:row9:col1 |
 | theta_q_f_weight_power | `Q900` · theta_q_f_weight_power | 0.75 |  |  |  |  |  | Tab2:row10:col1 |
-| theta_v2_f_weight_power | `Q900` · theta_v2_f_weight_power | 1 |  |  |  |  |  | Tab2:row11:col1 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -100,10 +96,11 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
 
 **Interpretation flags:**
-- dropped duplicate Q27 ('CL/F ~ CYP3A strong inhibitors', value '1.98') — already have one for this compound
-- dropped duplicate Q27 ('CL/F ~ CYP3A strong inducers', value '2.95') — already have one for this compound
+- covariate level 'Vp/F ~ weight' → Q900:vp_f_weight = 1 (power on Q27)
+- dropped duplicate Q27 ('CL/F ~ CYP3A strong inhibitors', value '0.700') — already have one for this compound
+- dropped duplicate Q27 ('CL/F ~ CYP3A strong inducers', value '2.24') — already have one for this compound
 - dropped duplicate Q49 ('Ka ~ dose', value '6.49') — already have one for this compound
-- dropped duplicate Q27 ('CL/F ~ transplant patients with CMV', value '4.63') — already have one for this compound
+- dropped duplicate Q27 ('CL/F ~ transplant patients with CMV', value '0.756') — already have one for this compound
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=maribavir
 
 **Extraction notes:**
@@ -154,26 +151,26 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q83 | pass | [time] |  | ['Tab2:row7:col1', 'Tab2:row7:col2', 'Tab2:row7:col3'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 52.5 L/h | ['Tab2:row2:col1', 'Tab2:row2:col2', 'Tab2:row2:col3'] |
-| C9_phys_window_Q290 | pass | volume within physiological range | 34 L | ['Tab2:row3:col1', 'Tab2:row3:col2', 'Tab2:row3:col3'] |
-| C9_phys_window_Q82 | pass | volume within physiological range | 103 L | ['Tab2:row5:col1', 'Tab2:row5:col2', 'Tab2:row5:col3'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 3.77 L/h | ['Tab2:row2:col1', 'Tab2:row2:col2', 'Tab2:row2:col3'] |
+| C9_phys_window_Q290 | pass | volume within physiological range | 18.6 L | ['Tab2:row3:col1', 'Tab2:row3:col2', 'Tab2:row3:col3'] |
+| C9_phys_window_Q82 | pass | volume within physiological range | 8.66 L | ['Tab2:row5:col1', 'Tab2:row5:col2', 'Tab2:row5:col3'] |
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|---|
-| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_output_variable |  | pass | C_central (measured=maribavir) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.667 (12 of 18 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.667 | cross-check contradicted by a second reader: verdict disputed; agreement 0.667 (12 of 18 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_cmax | reference | skipped | 31 | 0 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
-| T1_cmax | reference | skipped | 25 | 0 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
-| T1_cmax | reference | skipped | 38 | 0 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
-| T1_cmax | reference | skipped | 310.1 | 0 |  | unresolved concentration unit (exp 'Cmax.ss', sim 'kg/m3') |
+| check | scenario | status | expected | obtained | note |
+|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
+| T3_output_variable |  | pass | C_central (measured=maribavir) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered | all structural parameters accounted for |
+| T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
+| T1_cmax | reference | skipped | 31 | 0.002299 | unresolved concentration unit (exp '%', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 25 | 0.002299 | unresolved concentration unit (exp '%', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 38 | 0.002299 | unresolved concentration unit (exp '%', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 310.1 | 0.002299 | unresolved concentration unit (exp 'Cmax.ss', sim 'kg/m3') |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -189,16 +186,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_maribavir/Maribavir_Song2024_reference/Maribavir_Song2024_reference_modelica.zip" download>Maribavir_Song2024_reference_modelica.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_maribavir/Maribavir_Song2024_reference/Maribavir_Song2024_reference_modelica.zip" download>Maribavir_Song2024_reference_modelica.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_maribavir/Maribavir_Song2024_reference/Maribavir_Song2024_reference_fmi.zip" download>Maribavir_Song2024_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_maribavir/Maribavir_Song2024_reference/Maribavir_Song2024_reference_matlab.zip" download>Maribavir_Song2024_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_maribavir/Maribavir_Song2024_reference/Maribavir_Song2024_reference_matlab_simbio.zip" download>Maribavir_Song2024_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_maribavir/Maribavir_Song2024_reference/Maribavir_Song2024_reference_sbml.zip" download>Maribavir_Song2024_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_maribavir/Maribavir_Song2024_reference/Maribavir_Song2024_reference_cellml.zip" download>Maribavir_Song2024_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_maribavir/Maribavir_Song2024_reference/Maribavir_Song2024_reference_nlmixr2.zip" download>Maribavir_Song2024_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-01).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -209,16 +207,16 @@ The parameters this record sets on the template, in the template's SI units, and
 |---|---|---|---|---|
 | input | compound | `MM` | 0.3762 | kg/mol |
 | input | dosing | `F` | 1 | 1 |
-| input | dosing | `Tlag` | 1.588e+05 | s |
+| input | dosing | `Tlag` | 975.6 | s |
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 0.0001 | kg |
-| input | model | `Cl` | 1.458e-05 | m3/s |
-| input | model | `VdPerKg` | 0.0004857 | m3/kg |
-| input | model | `VdpPerKg` | 0.001471 | m3/kg |
-| input | model | `k12` | 2.519e-05 | m3/s |
-| input | model | `k21` | 2.519e-05 | m3/s |
-| input | model | `ka` | 0.04222 | 1/s |
+| input | model | `Cl` | 1.047e-06 | m3/s |
+| input | model | `VdPerKg` | 0.0002657 | m3/kg |
+| input | model | `VdpPerKg` | 0.0001237 | m3/kg |
+| input | model | `k12` | 2.522e-07 | m3/s |
+| input | model | `k21` | 2.522e-07 | m3/s |
+| input | model | `ka` | 9.333e-05 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -247,7 +245,7 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 100 mg, single dose, first-order absorption (ka 152 /h, lag 2.65e+03 min, F 1). Doses in the paper: 100, 200, 400, 800, 1200 mg.
+**Administration: oral** — 100 mg, single dose, first-order absorption (ka 0.336 /h, lag 16.3 min, F 1). Doses in the paper: 100, 200, 400, 800, 1200 mg.
 
 <dbs-fmusim paramsurl="drugs/drug_maribavir/Maribavir_Song2024_reference/Maribavir_Song2024_reference_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_maribavir/Maribavir_Song2024_reference/Maribavir_Song2024_reference_sim_controls.json"></dbs-fmusim>
 

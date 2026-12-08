@@ -29,6 +29,8 @@ Kondo E, Ikeda T, Goto H, Nishikori M, Maeda N, Matsumoto K et al. Pharmacokinet
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_thiotepa cl_thiotepa t1_2z_thiotepa auct_thiotepa auc_thiotepa kel_thiotepa v_tepa_triethylene_phosphoramide cl_tepa_triethylene_phosphoramide t1_2z_tepa_triethylene_phosphoramide auct_tepa_triethylene_phosphoramide auc_tepa_triethylene_phosphoramide kel_tepa_triethylene_phosphoramide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vz (L/m2) | V | 14.6 | L/m2 |
@@ -43,6 +45,8 @@ Kondo E, Ikeda T, Goto H, Nishikori M, Maeda N, Matsumoto K et al. Pharmacokinet
 | AUC0-t (h*ng/mL)a | AUCt | 9 | h*ng/mL |
 | AUC0-∞(h*ng/mL) | AUC∞ | 9 | h*ng/mL |
 | λz (/h) | kel | 9 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_thiotepa/Thiotepa_Kondo2019_tepa/Thiotepa_Kondo2019_tepa_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -191,5 +195,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bthiotepa%5D%20Thiotepa_Kondo2019_tepa&body=Drug%3A%20thiotepa%0ARecord%3A%20Thiotepa_Kondo2019_tepa%0APaper%3A%20Kondo_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_thiotepa/Thiotepa_Kondo2019_tepa%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bthiotepa%5D%20Thiotepa_Kondo2019_tepa&amp;body=Drug%3A%20thiotepa%0ARecord%3A%20Thiotepa_Kondo2019_tepa%0APaper%3A%20Kondo_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_thiotepa%2FThiotepa_Kondo2019_tepa%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 03:28 UTC</sub>

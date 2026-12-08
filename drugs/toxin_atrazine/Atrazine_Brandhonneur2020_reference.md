@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record was rejected because the metabolite DACT is unreachable, lacking a direct compartment path from the atrazine dose.
 
 <div class="pk-model-meta" hidden drug="Atrazine" model-id="Atrazine_Brandhonneur2020_reference" status="rejected" stale="false" population="pregnant rats and fetuses" measured-compound="Diamino-s-chlorotriazine (DACT)" parameterization="apparent" topology="general_linear"></div>
 
@@ -55,9 +55,13 @@ Brandhonneur N, Hutin V, Chevrier C, Cordier S, Le Corre P. Maternal and Fetal B
 
 ### Reviewer guidance
 
+**The record was rejected because the metabolite DACT is unreachable, lacking a direct compartment path from the atrazine dose.**
+
+The model structure links atrazine to DACT via a presystemic metabolic extraction ratio of 87%, but DACT has zero compartments defined. Consequently, DACT acts as an orphan entity with no path from the dose, triggering the rejection for an unreachable metabolite. Extracted — Diamino-s-chlorotriazine (DACT): t1/2z 36.8 min, CLm/F 0.724 L/h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has Diamino-s-chlorotriazine (DACT), the second reading atrazine; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

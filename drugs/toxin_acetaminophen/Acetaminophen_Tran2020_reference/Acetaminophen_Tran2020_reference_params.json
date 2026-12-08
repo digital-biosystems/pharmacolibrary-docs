@@ -13,6 +13,26 @@
   500.0,
   640.0
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Tran_2020:other_prose",
+    "value_si": 1.0871999999999999e-05
+   },
+   {
+    "source": "Tran_2020:other_prose",
+    "value_si": 0.009474
+   },
+   {
+    "source": "Tran_2020:other_prose",
+    "value_si": 1.3678999999999999e-05
+   },
+   {
+    "source": "Tran_2020:other_prose",
+    "value_si": 1.3148999999999999e-05
+   }
+  ]
+ },
  "parameters": {
   "Cl": 6.2499999999999995e-06,
   "F": 1.0,

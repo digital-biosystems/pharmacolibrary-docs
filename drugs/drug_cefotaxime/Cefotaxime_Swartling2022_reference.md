@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01D&quot;,&quot;href&quot;:&quot;atc/J01D.md&quot;},{&quot;label&quot;:&quot;cefotaxime&quot;,&quot;href&quot;:&quot;drugs/drug_cefotaxime/&quot;},{&quot;label&quot;:&quot;Swartling_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cefotaxime_Guerrini1986_reference&quot;,&quot;label&quot;:&quot;Guerrini_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefotaxime/Cefotaxime_Guerrini1986_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefotaxime_Trang1985_dctx&quot;,&quot;label&quot;:&quot;Trang_1985_dctx&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefotaxime/Cefotaxime_Trang1985_dctx.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefotaxime_Trang1985_noncompartmental&quot;,&quot;label&quot;:&quot;Trang_1985_noncompartmental&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefotaxime/Cefotaxime_Trang1985_noncompartmental.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefotaxime_Branger2018_reference&quot;,&quot;label&quot;:&quot;B\u00e9ranger_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefotaxime/Cefotaxime_Branger2018_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cefotaxime_Deschamps2023_reference&quot;,&quot;label&quot;:&quot;Deschamps_2023_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefotaxime/Cefotaxime_Deschamps2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefotaxime_Guerrini1986_reference&quot;,&quot;label&quot;:&quot;Guerrini_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefotaxime/Cefotaxime_Guerrini1986_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefotaxime_Trang1985_dctx&quot;,&quot;label&quot;:&quot;Trang_1985_dctx&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefotaxime/Cefotaxime_Trang1985_dctx.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefotaxime_Trang1985_noncompartmental&quot;,&quot;label&quot;:&quot;Trang_1985_noncompartmental&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefotaxime/Cefotaxime_Trang1985_noncompartmental.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefotaxime_Branger2018_reference&quot;,&quot;label&quot;:&quot;B\u00e9ranger_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefotaxime/Cefotaxime_Branger2018_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -9,7 +9,7 @@
 
 > C8 unreachable/orphan compartment or unlinked metabolite.
 
-<div class="pk-model-meta" hidden drug="cefotaxime" model-id="Cefotaxime_Swartling2022_reference" status="rejected" stale="false" population="adult ICU patients" measured-compound="cefotaxime" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="cefotaxime" model-id="Cefotaxime_Swartling2022_reference" status="rejected" stale="false" population="adult ICU patients" measured-compound="cefotaxime" parameterization="mechanistic" topology="3C"></div>
 
 ## Citation
 Swartling M, Smekal AK, Furebring M, Lipcsey M, Jönsson S, Nielsen EI. Population pharmacokinetics of cefotaxime in intensive care patients. European journal of clinical pharmacology 78(2):251–258 (2022).
@@ -23,22 +23,24 @@ Swartling M, Smekal AK, Furebring M, Lipcsey M, Jönsson S, Nielsen EI. Populati
 
 ## Model
 
-**Structure:** 2-compartment; no model was built for this record.  
+**Structure:** 3-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 6 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_cefotaxime v1_cefotaxime v2_cefotaxime qd_cefotaxime"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_cefotaxime v_cefotaxime v2_cefotaxime qd_cefotaxime km_cefotaxime v1_cefotaxime"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| CL (L/h)a | CL | 8.5 | L/h |
-| Vc (L)b | V1 | 1.5 | L |
-| Vp (L)c | V2 | 8.0 | L |
-| Q (L/h)d | Qd | 3.1 | L/h |
+| CL (L/h)a | CL | 11.1 | L/h |
+| Vc (L)b | V | 5.13 | L |
+| Vp (L)c | V2 | 18.2 | L |
+| Q (L/h)d | Qd | 14.5 | L/h |
+| θcov (eCLcr ≤ 120) | Km | 6.67 | eCLcr ≤ 120 |
+| fCL, Vc | V1 | 1.31 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefotaxime/Cefotaxime_Swartling2022_reference/Cefotaxime_Swartling2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -56,7 +58,7 @@ Swartling M, Smekal AK, Furebring M, Lipcsey M, Jönsson S, Nielsen EI. Populati
 
 **C8 unreachable/orphan compartment or unlinked metabolite.**
 
-Extracted — cefotaxime: CL 8.5 L/h, V1 1.5 L, V2 8 L, Qd 3.1 L/h.
+A reported unit could not be converted (Km), so that value has no SI equivalent. Extracted — cefotaxime: CL 11.1 L/h, V 5.13 L, V2 18.2 L, Qd 14.5 L/h, Km 6.67 eCLcr ≤ 120, V1 1.31.
 
 Independently confirmed by `gpt-oss-120b`.
 
@@ -66,10 +68,12 @@ Independently confirmed by `gpt-oss-120b`.
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| CL (L/h)a | `Q22` · CL | 8.5 | L/h | 2.361e-06 | m3/s | L/h | llm_confirmed (0.6) | Tab2:row2:col2, Tab2:row2:col4, Tab2:row2:col5 |
-| Vc (L)b | `Q63` · V1 | 1.5 | L | 0.0015 | m3 | L | llm_confirmed (0.6) | Tab2:row3:col2, Tab2:row3:col4, Tab2:row3:col5 |
-| Vp (L)c | `Q64` · V2 | 8.0 | L | 0.008 | m3 | L | boundary (0.8) | Tab2:row4:col2, Tab2:row4:col4, Tab2:row4:col5 |
-| Q (L/h)d | `Q364` · Qd | 3.1 | L/h | 8.611e-07 | m3/s | L/h | space_fold (0.95) | Tab2:row5:col2, Tab2:row5:col4, Tab2:row5:col5 |
+| CL (L/h)a | `Q22` · CL | 11.1 | L/h | 3.083e-06 | m3/s | L/h | llm_confirmed (0.6) | Tab2:row2:col2, Tab2:row2:col4, Tab2:row2:col5 |
+| Vc (L)b | `Q61` · V | 5.13 | L | 0.00513 | m3 | L | llm_corrected (0.6) | Tab2:row3:col2, Tab2:row3:col4, Tab2:row3:col5 |
+| Vp (L)c | `Q64` · V2 | 18.2 | L | 0.0182 | m3 | L | llm_confirmed (0.6) | Tab2:row4:col2, Tab2:row4:col4, Tab2:row4:col5 |
+| Q (L/h)d | `Q364` · Qd | 14.5 | L/h | 4.028e-06 | m3/s | L/h | space_fold (0.95) | Tab2:row5:col2, Tab2:row5:col4, Tab2:row5:col5 |
+| θcov (eCLcr ≤ 120) | `Q1` · Km | 6.67 | eCLcr ≤ 120 |  |  | eclcr≤120 | llm (0.6) | Tab2:row6:col2, Tab2:row6:col4, Tab2:row6:col5 |
+| fCL, Vc | `Q63` · V1 | 1.31 |  |  |  |  | llm_confirmed (0.6) | Tab2:row7:col2, Tab2:row7:col4, Tab2:row7:col5 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -80,13 +84,16 @@ Independently confirmed by `gpt-oss-120b`.
 
 **Interpretation flags:**
 - table section iiv: 'Proportional residual error (%CV)' routed out of structural estimates ('IIV Vc (%CV)')
-- dropped unlinked row (NIL): 'θcov (eCLcr ≤ 120)' — extend the ontology if this is a real PK parameter (source ['Tab2:row6:col2', 'Tab2:row6:col4', 'Tab2:row6:col5'])
-- dropped duplicate Q22 ('fCL, Vc', value '0.2') — already have one for this compound
-- implicit units: 'CL (L/h)a' → L/h (from the paper text: "The text states 'The resulting typical value of clearance was 11.1 L/h' and the table row is labeled 'CL (L/h)a'. Additi")
-- implicit units: 'Vc (L)b' → L (from the paper text: "The text states 'central volume of distribution 5.1 L' and the table row is labeled 'Vc (L)b'.")
-- implicit units: 'Vp (L)c' → L (from the paper text: "The text states 'peripheral volume of distribution 18.2 L' and the table row is labeled 'Vp (L)c'.")
-- implicit units: 'Q (L/h)d' → L/h (from the paper text: "The text states 'inter-compartmental clearance 14.5 L/h' and the table row is labeled 'Q (L/h)d'. Note: The description ")
+- unit_dimension_unknown: 'eCLcr ≤ 120' (Km)
+- implicit units: 'CL (L/h)a' → L/h (from the paper text: "The table caption lists 'CL (L/h)a' in the Parameter column, and the text states: 'Figure 3 illustrates the covariate ef")
+- implicit units: 'Vc (L)b' → L (from the paper text: "The table caption lists 'Vc (L)b' in the Parameter column. The text describes Vc as 'Central volume of distribution'.")
+- implicit units: 'Vp (L)c' → L (from the paper text: "The table caption lists 'Vp (L)c' in the Parameter column. The text describes Vp as 'Peripheral volume of distribution'.")
+- implicit units: 'Q (L/h)d' → L/h (from the paper text: "The table caption lists 'Q (L/h)d' in the Parameter column. The text describes Q as 'Inter-compartmental clearance'. The")
+- implicit units: 'θcov (eCLcr ≤ 120)' — the LLM proposed '1/(mL/min)', whose dimension does not fit Q1; left unset
+- implicit units: 'fCL, Vc' — the LLM proposed 'dimensionless', whose dimension does not fit Q63; left unset
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=cefotaxime
+- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
+- status held at "Needs review" — not promoted
 
 **Extraction notes:**
 - unparsed cell Tab2:row2:col3 = '(8.2)'
@@ -120,18 +127,20 @@ _All readers agree on the compared fields of this record._
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 4 |  |
+| C0_has_structural_params | pass |  | 6 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Tab2:row2:col2', 'Tab2:row2:col4', 'Tab2:row2:col5'] |
 | C5_dimension_Q364 | pass | [length] ** 3 / [time] |  | ['Tab2:row5:col2', 'Tab2:row5:col4', 'Tab2:row5:col5'] |
-| C5_dimension_Q63 | pass | [length] ** 3 |  | ['Tab2:row3:col2', 'Tab2:row3:col4', 'Tab2:row3:col5'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Tab2:row3:col2', 'Tab2:row3:col4', 'Tab2:row3:col5'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Tab2:row4:col2', 'Tab2:row4:col4', 'Tab2:row4:col5'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 8.5 | ['Tab2:row2:col2', 'Tab2:row2:col4', 'Tab2:row2:col5'] |
+| C5_unit_missing_Q1 | fail | [mass] / [length] ** 3 | eCLcr ≤ 120 | ['Tab2:row6:col2', 'Tab2:row6:col4', 'Tab2:row6:col5'] |
+| C5_unit_missing_Q63 | fail | [length] ** 3 |  | ['Tab2:row7:col2', 'Tab2:row7:col4', 'Tab2:row7:col5'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 11.1 | ['Tab2:row2:col2', 'Tab2:row2:col4', 'Tab2:row2:col5'] |
 | C8_topology | fail |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 8.5 L/h | ['Tab2:row2:col2', 'Tab2:row2:col4', 'Tab2:row2:col5'] |
-| C9_phys_window_Q63 | pass | volume within physiological range | 1.5 L | ['Tab2:row3:col2', 'Tab2:row3:col4', 'Tab2:row3:col5'] |
-| C9_phys_window_Q64 | pass | volume within physiological range | 8 L | ['Tab2:row4:col2', 'Tab2:row4:col4', 'Tab2:row4:col5'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 11.1 L/h | ['Tab2:row2:col2', 'Tab2:row2:col4', 'Tab2:row2:col5'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 5.13 L | ['Tab2:row3:col2', 'Tab2:row3:col4', 'Tab2:row3:col5'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 18.2 L | ['Tab2:row4:col2', 'Tab2:row4:col4', 'Tab2:row4:col5'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>

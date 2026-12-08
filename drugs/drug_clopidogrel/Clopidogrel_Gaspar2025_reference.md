@@ -5,11 +5,11 @@
 
 # clopidogrel — `Clopidogrel_Gaspar2025_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
 > The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="clopidogrel" model-id="Clopidogrel_Gaspar2025_reference" status="rejected" stale="false" population="hospitalized patients" measured-compound="clopiH4" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="clopidogrel" model-id="Clopidogrel_Gaspar2025_reference" status="needs_review" stale="false" population="hospitalized patients" measured-compound="clopiH4" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Frédéric Gaspar, Jean Terrier, Pierre Fontana, Pauline Gosselin, Youssef Daali, Jean-Luc Reny et al. Beyond Genotype: The Added Value of CYP2C19 Phenotype on clopidogrel plasma concentrations in a hospitalized cohort using Pharmacokinetic Modeling. PAGE 33 (2025) (2025).
@@ -24,27 +24,24 @@ Frédéric Gaspar, Jean Terrier, Pierre Fontana, Pauline Gosselin, Youssef Daali
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** CLm/F, Vm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="auc_ratio_clopih4 clm_f_clopih4 vm_f_clopih4 d1_clopih4 kabs_clopih4"></div>
+<div class="pk-prov-rows" hidden data-keys="clm_f_clopih4 vm_f_clopih4"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| reduction in ClopiH4 exposure compared to NMs | AUC ratio | 54 |  |
 | CL | CLm/F | 7860 | L/h |
 | V | Vm/F | 2280 | L |
-| D1 | D1 | 0.57 | h |
-| Ka | kabs | 2.94 | h?¹ |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clopidogrel/Clopidogrel_Gaspar2025_reference/Clopidogrel_Gaspar2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.727). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.727). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,11 +59,8 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| reduction in ClopiH4 exposure compared to NMs | `Q21` · AUC ratio | 54 |  | 54 |  |  | llm_corrected (0.6) | Gaspar_2025_PAGE:abstract |
 | CL | `Q351` · CLm/F | 7860 | L/h | 0.002183 | m3/s | l/h | exact (1) | Gaspar_2025_PAGE:abstract, Gaspar_2025_PAGE:abstract |
 | V | `Q367` · Vm/F | 2280 | L | 2.28 | m3 | l | exact (1) | Gaspar_2025_PAGE:abstract |
-| D1 | `Q310` · D1 | 0.57 | h | 2052 | s | h | exact (1) | Gaspar_2025_PAGE:abstract |
-| Ka | `Q49` · kabs | 2.94 | h?¹ |  |  | h?1 | exact (1) | Gaspar_2025_PAGE:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -76,17 +70,19 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 ## Departures & gaps
 
 **Interpretation flags:**
+- dropped unlinked row (NIL): 'reduction in ClopiH4 exposure compared to NMs' — extend the ontology if this is a real PK parameter (source ['Gaspar_2025_PAGE:abstract'])
 - dropped unlinked row (NIL): 'reduced by 24% in PMs' — extend the ontology if this is a real PK parameter (source ['Gaspar_2025_PAGE:abstract'])
 - dropped unlinked row (NIL): '?CYP2C19' — extend the ontology if this is a real PK parameter (source ['Gaspar_2025_PAGE:abstract'])
+- unit_dimension_mismatch: 'D1' → Q30 (unit '[time]' vs ontology '[length] ** 3 / [time]') — route to review
+- 'D1' left out of the parameters: its unit 'h' cannot be Q30 (Q) — see dimension_conflicts
 - unit_dimension_mismatch: 'Ka' → Q49 (unit '[time]' vs ontology '1 / [time]') — route to review
+- 'Ka' left out of the parameters: its unit 'h?¹' cannot be Q49 (kabs) — see dimension_conflicts
 - metabolite clopih4: Q22→Q351 — only the metabolite is measured and fm is not identifiable, so its CL/V are apparent (fm-divided)
 - metabolite clopih4: Q61→Q367 — only the metabolite is measured and fm is not identifiable, so its CL/V are apparent (fm-divided)
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=clopiH4
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - template fit: PK_3M_9C — formed from central; parent 1, metabolites [0]
-- status held at "Needs review" — not promoted
-- row roles (LLM): model_class=compartmental; 9/9 row label(s) assigned, 4 linked by role; re-tagged clopiH4→parent ×7
-- molar mass: no plausible PubChem entry for 'clopiH4' ('H4') — left in mass units
+- row roles (LLM): model_class=compartmental; 9/9 row label(s) assigned, 5 linked by role; re-tagged clopiH4→parent ×9
+- molar mass: no plausible PubChem entry for 'clopiH4' ('no full name in the paper') — left in mass units
 - molar mass: none found for 'clopiH4' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
@@ -122,13 +118,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |
+| C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q310 | pass | [time] |  | ['Gaspar_2025_PAGE:abstract'] |
 | C5_dimension_Q351 | pass | [length] ** 3 / [time] |  | ['Gaspar_2025_PAGE:abstract', 'Gaspar_2025_PAGE:abstract'] |
 | C5_dimension_Q367 | pass | [length] ** 3 |  | ['Gaspar_2025_PAGE:abstract'] |
-| C5_dimension_Q49 | fail | 1 / [time] | h?¹ ([time]) | ['Gaspar_2025_PAGE:abstract'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 
@@ -142,9 +136,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

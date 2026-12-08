@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper assessed trifluralin exposure measured as intensity-weighted lifetime days in relation to incident shingles risk using Cox proportional-hazards models, but the provided excerpts give no trifluralin-specific effect estimate. The paper does not specify a drug-effect mechanism or report potency or rate parameters.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Parks_2021`
 - **model family:** `tte`
 - **driver:** `dose_only`
@@ -43,6 +47,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

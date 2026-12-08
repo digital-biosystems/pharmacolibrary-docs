@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Amitraz peak concentration was recorded with time units, mismatching the required concentration dimension for the retention model.
 
 <div class="pk-model-meta" hidden drug="Amitraz" model-id="Amitraz_Hugnet1996_reference" status="rejected" stale="false" population="male Beagle dogs" measured-compound="Amitraz" parameterization="mechanistic" topology="retention"></div>
 
@@ -51,9 +51,13 @@ Hugnet C, Buronrosse F, Pineau X, Cadoré JL, Lorgue G, Berny PJ. Toxicity and k
 
 ### Reviewer guidance
 
+**Amitraz peak concentration was recorded with time units, mismatching the required concentration dimension for the retention model.**
+
+The record lists a peak plasma concentration of 5 with units of hours, conflicting with the expected mass per volume dimension. A second reader identified 5 hours as the time to peak and 24 hours as the elimination half-life, not concentration values. Because the record relied solely on the abstract, these summary statistics were incorrectly mapped to model parameters. Extracted — amitraz: Cmax 5 hours, t1/2z 24 hours.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of elimination half-life: this record has 24, the second reading none; it also differs on 3 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

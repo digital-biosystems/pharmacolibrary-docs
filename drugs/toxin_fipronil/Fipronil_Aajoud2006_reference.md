@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Fipronil&quot;,&quot;href&quot;:&quot;drugs/toxin_fipronil/&quot;},{&quot;label&quot;:&quot;Aajoud_2006 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fipronil_Roques2012_fipronil&quot;,&quot;label&quot;:&quot;Roques_2012_fipronil&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fipronil/Fipronil_Roques2012_fipronil.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fipronil_Roques2012_fipronil_sulfone&quot;,&quot;label&quot;:&quot;Roques_2012_fipronil_sulfone&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fipronil/Fipronil_Roques2012_fipronil_sulfone.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fipronil_Roques2012_vehicle&quot;,&quot;label&quot;:&quot;Roques_2012_vehicle&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fipronil/Fipronil_Roques2012_vehicle.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fipronil_Raju2016_reference&quot;,&quot;label&quot;:&quot;Raju_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fipronil/Fipronil_Raju2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fipronil_Raju2016_reference&quot;,&quot;label&quot;:&quot;Raju_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fipronil/Fipronil_Raju2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fipronil_Roques2012_fipronil&quot;,&quot;label&quot;:&quot;Roques_2012_fipronil&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fipronil/Fipronil_Roques2012_fipronil.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fipronil_Roques2012_fipronil_sulfone&quot;,&quot;label&quot;:&quot;Roques_2012_fipronil_sulfone&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fipronil/Fipronil_Roques2012_fipronil_sulfone.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fipronil_Roques2012_vehicle&quot;,&quot;label&quot;:&quot;Roques_2012_vehicle&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fipronil/Fipronil_Roques2012_vehicle.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> This paper's disposition core is incomplete; the clearance plausibility check could not be computed.
 
 <div class="pk-model-meta" hidden drug="Fipronil" model-id="Fipronil_Aajoud2006_reference" status="needs_review" stale="false" population="sunflower seedlings" measured-compound="Fipronil" parameterization="mechanistic" topology="1C"></div>
 
@@ -52,9 +52,13 @@ Aajoud A, Raveton M, Aouadi H, Tissut M, Ravanel P. Uptake and xylem transport o
 
 ### Reviewer guidance
 
+**This paper's disposition core is incomplete; the clearance plausibility check could not be computed.**
+
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Raju_2016) cannot stand in for this paper's evidence. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — fipronil: Kp 386 20% organic carbon, CL 256 ml/h/kg.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -137,6 +141,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

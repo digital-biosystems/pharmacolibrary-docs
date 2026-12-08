@@ -21,7 +21,7 @@ Etoposide is a plant-based chemotherapy agent that inhibits topoisomerase to tre
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| etoposide | parent | 588.557 | C29H32O13 | DrugBank | [36462](https://pubchem.ncbi.nlm.nih.gov/compound/36462) | Evans_1982, Nguyen_1998, Toffoli_2001, Urien_2011, Wu_2026_PAGE |
+| etoposide | parent | 588.557 | C29H32O13 | DrugBank | [36462](https://pubchem.ncbi.nlm.nih.gov/compound/36462) | Evans_1982, Hellmann_2019_PAGE, Nguyen_1998, Toffoli_2001, Urien_2011, Wu_2026_PAGE |
 
 ## Start here
 
@@ -31,7 +31,7 @@ Etoposide is a plant-based chemotherapy agent that inhibits topoisomerase to tre
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Toffoli_2001 · CL</text><circle cx="209.9" cy="30.0" r="4" fill="#ef6c00"><title>Toffoli_2001 · CL: 1.14 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Toffoli_2001 · CL</text><circle cx="209.9" cy="46.0" r="4" fill="#ef6c00"><title>Toffoli_2001 · CL: 1.14 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Wu_2026_PAGE · CL</text><circle cx="326.2" cy="62.0" r="4" fill="#78909c"><title>Wu_2026_PAGE · CL: 2.45 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Toffoli_2001 · V</text><circle cx="462.4" cy="30.0" r="4" fill="#ef6c00"><title>Toffoli_2001 · V: 6 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Toffoli_2001 · V</text><circle cx="464.9" cy="46.0" r="4" fill="#ef6c00"><title>Toffoli_2001 · V: 6.1 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Wu_2026_PAGE · V1</text><circle cx="500.7" cy="62.0" r="4" fill="#78909c"><title>Wu_2026_PAGE · V1: 7.72 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Toffoli_2001 · CL</text><circle cx="209.9" cy="30.0" r="4" fill="#ef6c00"><title>Toffoli_2001 · CL: 1.14 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Toffoli_2001 · CL</text><circle cx="209.9" cy="46.0" r="4" fill="#ef6c00"><title>Toffoli_2001 · CL: 1.14 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Hellmann_2019_PAGE · CL</text><circle cx="293.1" cy="62.0" r="4" fill="#ef6c00"><title>Hellmann_2019_PAGE · CL: 1.97 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Wu_2026_PAGE · CL</text><circle cx="326.2" cy="78.0" r="4" fill="#78909c"><title>Wu_2026_PAGE · CL: 2.45 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Toffoli_2001 · V</text><circle cx="462.4" cy="30.0" r="4" fill="#ef6c00"><title>Toffoli_2001 · V: 6 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Toffoli_2001 · V</text><circle cx="464.9" cy="46.0" r="4" fill="#ef6c00"><title>Toffoli_2001 · V: 6.1 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Hellmann_2019_PAGE · V1</text><circle cx="451.6" cy="62.0" r="4" fill="#ef6c00"><title>Hellmann_2019_PAGE · V1: 5.59 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Wu_2026_PAGE · V1</text><circle cx="500.7" cy="78.0" r="4" fill="#78909c"><title>Wu_2026_PAGE · V1: 7.72 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -40,6 +40,7 @@ Etoposide is a plant-based chemotherapy agent that inhibits topoisomerase to tre
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Wu_2026_PAGE_reference](drugs/drug_etoposide/Etoposide_Wu2026_reference.md) | — | 2-compartment (no model) | 5 | Jen-Hao (Eric) Wu et al., Population pharmacokinetic analysis of…, PAGE (2026) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints pa…</sub> | [Hellmann_2019_PAGE_reference](drugs/drug_etoposide/Etoposide_Hellmann2019_reference.md) | — | 2-compartment (no model) | 3 | Farina Hellmann et al., Population pharmacokinetic modelling in…, PAGE (2019) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Toffoli_2001_mean](drugs/drug_etoposide/Etoposide_Toffoli2001_mean.md) | ▶ model + simulator | 1-compartment, IV | 5 | Toffoli G et al., Population pharmacokinetics and pharmac…, British journal of clinical… (2001) | [10.1046/j.0306-5251.2001.01468.x](https://doi.org/10.1046/j.0306-5251.2001.01468.x) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [↳ mean_with_covariables](drugs/drug_etoposide/Etoposide_Toffoli2001_mean_with_covariables.md) | ▶ model + simulator | 1-compartment, IV | 5 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Ciccolini_2002_reference](drugs/drug_etoposide/Etoposide_Ciccolini2002_reference.md) | — | 1-compartment (no model) | 0 | Ciccolini J et al., Population pharmacokinetics of etoposid…, Therapeutic drug monitoring (2002) | [10.1097/00007691-200212000-00005](https://doi.org/10.1097/00007691-200212000-00005) |
@@ -52,6 +53,8 @@ Etoposide is a plant-based chemotherapy agent that inhibits topoisomerase to tre
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [ElCheikh_2016_PAGE_hematopoietic_chain](drugs/drug_etoposide/pd_ElCheikh_2016_PAGE_hematopoietic_chain.md) | hematopoietic chain ← etoposide · disease-progression model | — | R. El Cheikh et al., A New Protocol for the Administration o…, PAGE (2016) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [ElCheikh_2016_PAGE_tumor_growth](drugs/drug_etoposide/pd_ElCheikh_2016_PAGE_tumor_growth.md) | tumor growth ← etoposide · disease-progression model | — | R. El Cheikh et al., A New Protocol for the Administration o…, PAGE (2016) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Friberg_2002_ANC](drugs/drug_etoposide/pd_Friberg_2002_ANC.md) | neutrophil ← etoposide · indirect response — drug inhibits the production of neutrophil | — | Friberg LE et al., Model of chemotherapy-induced myelosupp…, Journal of clinical oncolog… (2002) | [10.1200/JCO.2002.02.140](https://doi.org/10.1200/JCO.2002.02.140) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Friberg_2002_WBC](drugs/drug_etoposide/pd_Friberg_2002_WBC.md) | leukocyte ← etoposide · indirect response — drug inhibits the production of leukocyte | — | Friberg LE et al., Model of chemotherapy-induced myelosupp…, Journal of clinical oncolog… (2002) | [10.1200/JCO.2002.02.140](https://doi.org/10.1200/JCO.2002.02.140) |
 
@@ -83,24 +86,14 @@ Etoposide is a plant-based chemotherapy agent that inhibits topoisomerase to tre
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:04 | 2:26 | 3/5/0 | 2/0/0 | 1/0/3 | 26,996/39,111 | einfracz / qwen3.8-27b | 29 | 6/17 | 27/2 | 0 |
+| 2026-12-07 18:57 | 0:06 | 4/5/0 | 4/0/0 | 1/0/3 | 6,775/693 | einfracz / qwen3.8-27b | 29 | 6/17 | 27/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1398 matched, 175 returned
-- **screened:** 13  ·  **relevant:** 13
-- **records:** 8  ·  extracted 1  ·  needs review 2  ·  rejected 5  ·  stale 0
+- **screened:** 14  ·  **relevant:** 14
+- **records:** 9  ·  extracted 1  ·  needs review 3  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Wu_2026_PAGE.pdf` | Jen-Hao (Eric) Wu et al., Population pharmacokinetic analysis of…, PAGE (2026) | popPK | 10 |  |  | The paper reports a population pharmacokinetic model for etoposide with all key quantitative parameters (CL, Vc, Q, V2) explicitly stated in the results section. |
-
-<sub>queue written 2026-12-07 00:01 UTC</sub>
 
 ## Screened and excluded
 
@@ -128,6 +121,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Dahi_2022 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of melphalan, with etoposide serving only as a co-administered component of the BEAM regimen. |
 | PGx | Davis_2015 | not_relevant | 1 | 5 | The paper investigates the mechanism of a pharmacological compound (nanotetrac) affecting P-gp and etoposide retention, rather than a gene variant or genotype. |
 | popPK | Dimitrakopoulou-Strauss_2010 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for the radiotracer 18F-FDG (K1, k2, etc.), not for the drug etoposide. |
+| popPK | ElCheikh_2016_PAGE | relevant | 4 | 0 | The paper describes a PK/PD model including compartmental descriptions for etoposide in humans, but no specific quantitative PK parameter values (CL, V, etc.) are provided in the text. |
 | popPK | Ferguson_2015 | irrelevant | 0 | 0 | The study focuses on the in-vitro antiproliferative activity of acridine-based catalytic topoisomerase II inhibitors, with no pharmacokinetic parameters reported for etoposide. |
 | popPK | Friberg_2002 | irrelevant | 3 | 0 | The study focuses on a pharmacodynamic model of myelosuppression rather than the pharmacokinetic disposition parameters (CL, V, Q) of etoposide, and no numeric PK values are provided in the evidence. |
 | popPK | Friberg_2010 | irrelevant | 1 | 0 | The study focuses on pharmacodynamics (myelosuppression modeling) and does not report original quantitative pharmacokinetic parameters for etoposide. |
@@ -187,6 +181,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Roundhill_2019 | irrelevant | 0 | 0 | The paper is a mechanistic cell biology study focused on drug resistance mechanisms in osteosarcoma cells, not a pharmacokinetic study reporting quantitative disposition parameters for etoposide. |
 | popPK | Rousseau_2002 | irrelevant | 2 | 0 | The paper is a review of therapeutic drug monitoring methods that mentions etoposide only as an example of a drug for which multilinear regression models have been developed, without providing any original quantitative pharmacokinetic parameter values. |
 | PGx | Saulnier_2015 | not_relevant | 0 | 0 | The paper reports pharmacogenomic effects of the ODC rs2302616 variant on the efficacy (PFS) and biomarkers of DFMO, not on the pharmacokinetics or pharmacodynamics of etoposide. |
+| popPK | Schulthess_2018_PAGE | irrelevant | 0 | 0 | The paper is a theoretical/methodological study on dosing frequency optimization using frequency-domain analysis and does not report quantitative pharmacokinetic parameter values (CL, V, etc.) for etoposide. |
 | popPK | Secreto_2017 | irrelevant | 0 | 0 | This is an in vitro study using etoposide as a cytotoxic agent to assess stem cell quality, not a pharmacokinetic study reporting disposition parameters. |
 | PGx | Shalinsky_1990 | not_relevant | 0 | 0 | The study investigates the effect of a chemical modulator (dipyridamole) on drug sensitivity in cell lines, not a genetic variant or polymorphism in humans. |
 | popPK | Shamash_2017 | irrelevant | 0 | 0 | The study focuses on bleomycin lung toxicity in a combination regimen where etoposide is a co-administered agent, and no pharmacokinetic parameters for etoposide are reported. |
@@ -221,4 +216,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Betoposide%5D&amp;body=Drug%3A%20etoposide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_etoposide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-07 00:03 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 14:13 UTC</sub>

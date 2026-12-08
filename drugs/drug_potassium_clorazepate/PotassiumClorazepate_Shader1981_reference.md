@@ -41,7 +41,7 @@ Shader RI, Greenblatt DJ, Ciraulo DA, Divoll M, Harmatz JS, Georgotas A. Effect 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.429). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,7 +55,7 @@ Shader RI, Greenblatt DJ, Ciraulo DA, Divoll M, Harmatz JS, Georgotas A. Effect 
 
 Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — potassium clorazepate: kabs 24 min; desmethyldiazepam: kel 82 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has clorazepate, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has clorazepate, the second reading unknown; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -97,18 +97,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.2 (2/10 fields) | 8 |
+| `gpt-oss-120b` | not confirmed | 0.429 (3/7 fields) | 4 |
 
-<details><summary>8 field discrepancies</summary>
+<details><summary>4 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[absorption half-life (t1/2 a) averaged]` |  | 24 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[absorption half-life]` | 24 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[elimination half-life]` | 82 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[mean elimination half-life]` |  | 82 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[r (clearance of total (free bound) dmdz vs age in male subjects)]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[range]` |  |  | only_one_extracted |
 | `gpt-oss-120b` | `screen.dose_compound` | clorazepate | unknown | mismatch |
 | `gpt-oss-120b` | `screen.primary_analyte` | desmethyldiazepam | unknown | mismatch |
 

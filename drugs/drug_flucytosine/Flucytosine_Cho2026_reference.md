@@ -22,19 +22,19 @@ Youjung Cho, Elin M. Svensson, Isabela Ribeiro, Thomas P.C. Dorlo. Characterizat
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="auct_flucytosine kabs_flucytosine equation_variable_flucytosine"></div>
+<div class="pk-prov-rows" hidden data-keys="auct_flucytosine kabs_flucytosine a2_flucytosine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0-48 | AUCt | 658.8 | mg*h/L |
 | Ka,slow,B | kabs | 0.00486 | h-1 |
-| FRACTslow,B | equation variable | 73.4 |  |
+| FRACTslow,D | A2 | 25.2 | D |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flucytosine/Flucytosine_Cho2026_reference/Flucytosine_Cho2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -60,7 +60,7 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 |---|---|---|---|---|---|---|---|---|
 | AUC0-48 | `Q19` · AUCt | 658.8 | mg*h/L | 2372 | kg*s/m3 | (h·mg)/l | llm (0.6) | Cho_2026_PAGE:abstract, Cho_2026_PAGE:abstract, Cho_2026_PAGE:abstract, Cho_2026_PAGE:abstract |
 | Ka,slow,B | `Q49` · kabs | 0.00486 | h-1 | 1.35e-06 | 1/s | 1/h | llm_confirmed (0.6) | Cho_2026_PAGE:abstract |
-| FRACTslow,B | `Q900` · equation variable | 73.4 |  | 73.4 |  |  | llm (0.6) | Cho_2026_PAGE:abstract |
+| FRACTslow,D | `Q416` · A2 | 25.2 | D |  |  | d | llm (0.6) | Cho_2026_PAGE:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -71,12 +71,12 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 
 **Interpretation flags:**
 - dropped unlinked row (NIL): 'TDISS,B' — extend the ontology if this is a real PK parameter (source ['Cho_2026_PAGE:abstract'])
+- dropped unlinked row (NIL): 'FRACTslow,B' — extend the ontology if this is a real PK parameter (source ['Cho_2026_PAGE:abstract'])
 - dropped duplicate Q49 ('Ka,slow,C', value 0.0125) — already have one for this compound
 - dropped unlinked row (NIL): 'TDISS,C' — extend the ontology if this is a real PK parameter (source ['Cho_2026_PAGE:abstract'])
 - dropped unlinked row (NIL): 'FRACTslow,C' — extend the ontology if this is a real PK parameter (source ['Cho_2026_PAGE:abstract'])
 - dropped duplicate Q49 ('Ka,slow,D', value 0.0231) — already have one for this compound
 - dropped unlinked row (NIL): 'TDISS,D' — extend the ontology if this is a real PK parameter (source ['Cho_2026_PAGE:abstract'])
-- dropped unlinked row (NIL): 'FRACTslow,D' — extend the ontology if this is a real PK parameter (source ['Cho_2026_PAGE:abstract'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=flucytosine
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
@@ -112,9 +112,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 2 |  |
+| C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | fail |  |  |  |
-| C5_dimension_Q19 | pass | [time] * [mass] / [length] ** 3 |  | ['Cho_2026_PAGE:abstract', 'Cho_2026_PAGE:abstract', 'Cho_2026_PAGE:abstract', 'Cho_2026_PAGE:abstract'] |
+| C5_dimension_Q19 | pass | [mass] * [time] / [length] ** 3 |  | ['Cho_2026_PAGE:abstract', 'Cho_2026_PAGE:abstract', 'Cho_2026_PAGE:abstract', 'Cho_2026_PAGE:abstract'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Cho_2026_PAGE:abstract'] |
 | C8_topology | pass |  |  |  |
 

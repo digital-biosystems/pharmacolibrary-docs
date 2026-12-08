@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> Midazolam concentrations (µg/L) influenced the probability of categorical COMFORT-B scores in an ordinal logistic regression model, where higher concentrations reduced the probability of undersedation. Key estimated parameters included cut-off points of 1.5 and -4.2, a midazolam effect magnitude of 0.0019, and an NRS effect magnitude of -1.8.
+> Midazolam concentrations (µg/L) were related to the probability of COMFORT-B score categories (undersedation, adequate, oversedation) using an ordinal logistic regression model, where higher midazolam levels decreased the probability of undersedation. The paper does not explicitly state a mechanistic model (e.g., Emax or indirect response); instead, it reports parameters for a logistic cut-off point (1.5) and a magnitude of the midazolam effect (0.0019), noting that the observed therapeutic effect was marginal.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Valkenburg_2021`
 - **model family:** `categorical`
@@ -58,6 +58,7 @@ Valkenburg AJ et al., Sedation With Midazolam After Cardiac S…, Pediatric crit
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -69,5 +70,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmidazolam%5D%20pd_Valkenburg_2021_COMFORT_B&body=Drug%3A%20midazolam%0ARecord%3A%20pd_Valkenburg_2021_COMFORT_B%0APaper%3A%20Valkenburg_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_midazolam/pd_Valkenburg_2021_COMFORT_B%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmidazolam%5D%20pd_Valkenburg_2021_COMFORT_B&amp;body=Drug%3A%20midazolam%0ARecord%3A%20pd_Valkenburg_2021_COMFORT_B%0APaper%3A%20Valkenburg_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_midazolam%2Fpd_Valkenburg_2021_COMFORT_B%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Midazolam](drugs/toxin_midazolam/)</sub>

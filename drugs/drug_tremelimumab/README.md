@@ -56,7 +56,7 @@ Tremelimumab is a monoclonal antibody used to treat hepatocellular carcinoma and
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 22:18 | 2:45 | 3/0/0 | 5/0/0 | 0/0/0 | 76,885/4,717 | ollama / qwen3.8:27b-mtp-q8_0 | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 12:59 | 0:00 | 3/0/0 | 5/0/0 | 0/0/0 | 2,854/34 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
@@ -64,19 +64,6 @@ Tremelimumab is a monoclonal antibody used to treat hepatocellular carcinoma and
 - **screened:** 3  ·  **relevant:** 3
 - **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `He_2023.pdf` | He JZ et al., Population Pharmacokinetics and Exposur…, Clinical pharmacology and t… (2023) | popPK | 10 | [10.1002/cpt.3063](https://doi.org/10.1002/cpt.3063) | [37777827](https://pubmed.ncbi.nlm.nih.gov/37777827) | The paper describes a population PK model for tremelimumab, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-| `Hwang_2023.pdf` | Hwang M et al., Population pharmacokinetic modelling of…, British journal of clinical… (2023) | popPK | 10 | [10.1111/bcp.15622](https://doi.org/10.1111/bcp.15622) | [36454221](https://pubmed.ncbi.nlm.nih.gov/36454221) | The paper is a population PK study of tremelimumab in humans, but the evidence only provides the baseline clearance value (0.276 L/day) and lacks other key parameters like volume of distribution or half-life. |
-| `Lim_2023.pdf` | Lim K et al., Population Pharmacokinetics and Exposur…, Journal of clinical pharmac… (2023) | popPK | 10 | [10.1002/jcph.2288](https://doi.org/10.1002/jcph.2288) | [37300457](https://pubmed.ncbi.nlm.nih.gov/37300457) | The paper describes a population pharmacokinetic model for tremelimumab, but the specific numeric parameter values (clearance, volume, etc.) are not present in the provided abstract text. |
-| `Wang_2014.pdf` | Wang E et al., Population pharmacokinetic and pharmaco…, Journal of clinical pharmac… (2014) | popPK | 10 | [10.1002/jcph.309](https://doi.org/10.1002/jcph.309) | [24737343](https://pubmed.ncbi.nlm.nih.gov/24737343) | The paper reports specific population pharmacokinetic parameter estimates (CL and Vc) for tremelimumab in humans directly in the text. |
-
-<sub>queue written 2026-10-07 22:16 UTC</sub>
 
 ## Screened and excluded
 
@@ -86,6 +73,7 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Lim_2023 | relevant | 10 | 0 | The paper describes a population pharmacokinetic model for tremelimumab, but the specific numeric parameter values (clearance, volume, etc.) are not present in the provided abstract text. |
 | popPK | Song_2023 | relevant | 8 | 2 | The paper validates a population PK model for tremelimumab and reports exposure metrics (Cmin1, AUC), but specific quantitative disposition parameters (CL, V, Q) are not explicitly listed in the provided text, likely residing in the referenced historical model or supplementary figures. |
 | popPK | Song_2023_2 | irrelevant | 2 | 0 | The study models pharmacodynamic T-cell responses to tremelimumab exposure rather than reporting quantitative pharmacokinetic disposition parameters (CL, V, etc.) for the drug itself. |
+| popPK | Zhang_2023_PAGE | irrelevant | 0 | 0 | The study is a meta-analysis of adverse events that uses pre-existing PK models to simulate exposure, but it does not report original quantitative PK parameter estimates (CL, V, etc.) for tremelimumab. |
 
 
 </details>

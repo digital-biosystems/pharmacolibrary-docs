@@ -61,7 +61,7 @@ Cetirizine is a second-generation antihistamine used to treat allergic rhinitis,
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:06 | 0:01 | 1/5/0 | 3/0/0 | 0/0/0 | 3,210/69 | einfracz / qwen3.8-27b | 4 | 0/4 | 4/0 | 0 |
+| 2026-12-07 18:48 | 0:00 | 1/5/0 | 3/0/0 | 0/0/0 | 1,246/75 | einfracz / qwen3.8-27b | 4 | 0/4 | 4/0 | 0 |
 
 ## Coverage
 
@@ -70,16 +70,6 @@ Cetirizine is a second-generation antihistamine used to treat allergic rhinitis,
 - **records:** 6  ·  extracted 0  ·  needs review 1  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Macente_2025_PAGE.pdf` | Julia Macente et al., In Vitro-To-In Vivo Extrapolation Of Dr…, PAGE (2025) | popPK | 5 |  |  | Cetirizine is one of five drugs used to validate a lactation PBPK model, and no specific numeric PK parameters for cetirizine are provided in the text. |
-
-<sub>queue written 2026-12-07 02:06 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
@@ -87,8 +77,10 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Desager_1995 | irrelevant | 2 | 0 | This is a review article summarizing PK-PD relationships for multiple antihistamines, including cetirizine, but it does not report original quantitative disposition parameters (CL, V, etc.) for cetirizine in the provided text. |
 | popPK | Gera_2013 | irrelevant | 0 | 0 | The study is a mechanistic in vitro investigation of a cetirizine conjugate's receptor binding and vascular effects, reporting no pharmacokinetic disposition parameters for cetirizine. |
 | popPK | Ino_2014 | relevant | 4 | 5 | The study reports non-compartmental PK parameters (Cmax, AUC, t1/2) for levocetirizine (the active enantiomer of cetirizine) in humans, but lacks compartmental model parameters (CL, V, Q) and focuses on bioequivalence rather than population PK modeling. |
+| popPK | Lee_2016_PAGE | irrelevant | 1 | 0 | The paper is an in-vitro permeability study (Caco-2) and PBPK setup, not a pharmacokinetic study reporting disposition parameters like clearance or volume for cetirizine. |
 | popPK | Liu_2024 | relevant | 10 | 2 | The study develops a population PK model for cetirizine in children, but the specific numeric parameter estimates (CL, V, Ka) are located in Supplementary Table S1, which is not included in the provided evidence. |
 | popPK | Macente_2025_PAGE | irrelevant | 5 | 0 | Cetirizine is one of five drugs used to validate a lactation PBPK model, and no specific numeric PK parameters for cetirizine are provided in the text. |
+| popPK | Nauwelaerts_2023_PAGE | irrelevant | 2 | 0 | The paper is a PBPK modeling study focused on drug transfer to human milk, reporting only M/P ratios and infant doses for cetirizine without specific disposition parameters like CL or Vd. |
 | popPK | Olsén_2008 | relevant | 8 | 3 | The study reports PK parameters for cetirizine in horses, but only provides half-life and trough concentrations, lacking explicit clearance, volume, or rate constants. |
 | popPK | Paine_2022 | relevant | 10 | 0 | The study reports a population PK model for cetirizine in horses, but the specific numeric parameter values are not present in the provided evidence. |
 | popPK | Zhang_2020 | irrelevant | 0 | 0 | The study is a pharmacodynamic evaluation of allergic rhinitis in rats where cetirizine is used only as a positive control, with no pharmacokinetic parameters reported. |

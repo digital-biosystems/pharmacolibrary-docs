@@ -43,6 +43,7 @@ Vincristine is a plant-derived chemotherapy agent used to treat various cancers,
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_param_coverage</sub> | [Centanni_2024_reference](drugs/drug_vincristine/Vincristine_Centanni2024_reference.md) | ▶ model + simulator | 2-compartment, IV | 5 | Centanni M et al., Model-Informed Precision Dosing to Redu…, Clinical pharmacokinetics (2024) | [10.1007/s40262-023-01336-1](https://doi.org/10.1007/s40262-023-01336-1) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Moore_2011_reference](drugs/drug_vincristine/Vincristine_Moore2011_reference.md) | — | 1-compartment (no model) | 3 | Moore AS et al., Vincristine pharmacodynamics and pharma…, Journal of paediatrics and… (2011) | [10.1111/j.1440-1754.2011.02103.x](https://doi.org/10.1111/j.1440-1754.2011.02103.x) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — no disposition parameter from this paper; review-gap-f…</sub> | [van_2022_reference](drugs/drug_vincristine/Vincristine_van2022_reference.md) | — | 1-compartment (no model) | 3 | van de Velde ME et al., Genetic Polymorphisms Associated with V…, Cancers (2022) | [10.3390/cancers14143510](https://doi.org/10.3390/cancers14143510) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Chu_2021_PAGE_reference](drugs/drug_vincristine/Vincristine_Chu2021_reference.md) | — | 1-compartment (no model) | 0 | Wan-Yu Chu et al., Elucidating the effect of platelet bind…, PAGE (2021) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Igarashi_2021_reference](drugs/drug_vincristine/Vincristine_Igarashi2021_reference.md) | — | 1-compartment (no model) | 0 | Igarashi T et al., Population pharmacokinetic model develo…, Cancer chemotherapy and pha… (2021) | [10.1007/s00280-020-04220-y](https://doi.org/10.1007/s00280-020-04220-y) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Owellen_1977_reference](drugs/drug_vincristine/Vincristine_Owellen1977_reference.md) | — | 2-compartment (no model) | 6 | Owellen RJ et al., Pharmacokinetics of vindesine and vincr…, Cancer research (1977) | — |
 
@@ -90,14 +91,24 @@ Vincristine is a plant-derived chemotherapy agent used to treat various cancers,
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:28 | 0:01 | 3/2/0 | 3/0/0 | 1/0/11 | 1,478/90 | einfracz / qwen3.8-27b | 12 | 3/10 | 9/3 | 0 |
+| 2026-12-07 15:33 | 0:01 | 3/3/0 | 3/0/0 | 1/0/11 | 3,540/29 | einfracz / qwen3.8-27b | 12 | 3/10 | 9/3 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 584 matched, 73 returned
-- **screened:** 5  ·  **relevant:** 5
-- **records:** 5  ·  extracted 0  ·  needs review 3  ·  rejected 2  ·  stale 0
+- **screened:** 6  ·  **relevant:** 6
+- **records:** 6  ·  extracted 0  ·  needs review 3  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Chu_2021_PAGE.pdf` | Wan-Yu Chu et al., Elucidating the effect of platelet bind…, PAGE (2021) | popPK | 9 |  |  | The study develops a quantitative PBPK model for vincristine and reports specific mechanistic parameter values (tubulin concentration, binding capacity) necessary for the model, though standard compartmental PK parameters (CL, V) are not explicitly listed as final numeric estimates. |
+
+<sub>queue written 2026-12-07 13:02 UTC</sub>
 
 ## Screened and excluded
 
@@ -218,4 +229,4 @@ Vincristine is a plant-derived chemotherapy agent used to treat various cancers,
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvincristine%5D&amp;body=Drug%3A%20vincristine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vincristine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-24 06:07 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 13:02 UTC</sub>

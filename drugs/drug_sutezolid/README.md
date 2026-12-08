@@ -23,6 +23,7 @@ _not available_
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Heinrich_2025_time_to_positivity](drugs/drug_sutezolid/pd_Heinrich_2025_time_to_positivity.md) | mycobacterial load ← sutezolid · direct linear effect | — | Heinrich N et al., Sutezolid in combination with bedaquili…, The Lancet. Infectious dise… (2025) | [10.1016/S1473-3099(25)00213-0](https://doi.org/10.1016/S1473-3099(25)00213-0) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Koele_2023_PAGE_TTP](drugs/drug_sutezolid/pd_Koele_2023_PAGE_TTP.md) | time-to-positivity ← sutezolid · direct linear effect | — | Simon E Koele et al., Population pharmacokinetics of sutezoli…, PAGE (2023) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -36,7 +37,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:52 | 0:01 | 0/0/0 | 1/0/0 | 0/0/0 | 5,112/113 | einfracz / qwen3.8-27b | 2 | 1/1 | 2/0 | 0 |
+| 2026-12-07 09:32 | 0:11 | 0/0/0 | 2/0/0 | 0/0/0 | 8,797/1,893 | einfracz / qwen3.8-27b | 2 | 1/1 | 2/0 | 0 |
 
 ## Coverage
 
@@ -51,9 +52,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Boaretti_2026_PAGE.pdf` | Daniele Boaretti et al., A lesion-centric extension of a minimal…, PAGE (2026) | popPK | 8 |  |  | The paper models the pharmacokinetics of sutezolid in rabbits using a PBPK model and reports estimated parameters (clearance, absorption rate), but the specific numeric values are not present in the provided text (likely in tables/figures). |
+| `Koele_2023_PAGE.pdf` | Simon E Koele et al., Population pharmacokinetics of sutezoli…, PAGE (2023) | popPK | 10 |  |  | The paper describes a population PK model for sutezolid, but specific quantitative parameter estimates (CL, V, ka, etc.) are not listed in the provided text, likely residing in the full article or supplementary material. |
 
-<sub>queue written 2026-12-07 00:52 UTC</sub>
+<sub>queue written 2026-12-07 09:32 UTC</sub>
 
 ## Screened and excluded
 
@@ -61,10 +62,13 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 |---|---|---|---|---|---|
 | popPK | Alsultan_2017 | irrelevant | 3 | 0 | The paper reports population PK parameters for AZD-5847, not sutezolid, which is used only as a comparator in simulations. |
 | popPK | Boaretti_2026_PAGE | relevant | 8 | 0 | The paper models the pharmacokinetics of sutezolid in rabbits using a PBPK model and reports estimated parameters (clearance, absorption rate), but the specific numeric values are not present in the provided text (likely in tables/figures). |
+| popPK | Fochesato_2023_PAGE | relevant | 9 | 2 | The paper describes a PBPK model for sutezolid in rabbits and mentions benchmarking with PK measurements, but specific quantitative parameter values (CL, V, etc.) for sutezolid are not explicitly listed in the provided text. |
 | popPK | Heinrich_2025 | irrelevant | 4 | 2 | This is a dose-finding clinical trial reporting standard PK exposure metrics (AUC, Cmax) rather than quantitative compartmental parameters (CL, V, ka) or a population PK model. |
 | popPK | Karpiuk_2017 | irrelevant | 0 | 0 | The paper is a review of new oxazolidinone agents in clinical trials and does not report original quantitative pharmacokinetic parameter values for sutezolid. |
 | popPK | Kim_2020 | relevant | 8 | 1 | The study models sutezolid PK in non-human primates but the specific numeric parameter values are not present in the provided text, likely residing in figures or supplementary material. |
+| popPK | Koele_2023_PAGE | relevant | 10 | 2 | The paper describes a population PK model for sutezolid, but specific quantitative parameter estimates (CL, V, ka, etc.) are not listed in the provided text, likely residing in the full article or supplementary material. |
 | popPK | Koele_2025 | irrelevant | 0 | 0 | This is a pharmacodynamic study analyzing QTc prolongation, not a pharmacokinetic study reporting disposition parameters for sutezolid. |
+| popPK | Patel_2024_PAGE | relevant | 4 | 0 | The paper describes a population PK model for sutezolid in humans and mice/rabbits, but no specific quantitative parameter values (CL, V, ka, etc.) are present in the provided text. |
 | popPK | Wang_2026 | irrelevant | 0 | 0 | The paper is a review of TB chemotherapy progress that mentions Sutezolid as a new agent but provides no quantitative pharmacokinetic parameters. |
 | popPK | Zhu_2014 | relevant | 8 | 2 | The study is a population PK/PD analysis for sutezolid in humans, but the specific PK parameter values (CL, V, etc.) are not explicitly listed in the provided abstract text. |
 

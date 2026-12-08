@@ -32,6 +32,8 @@ Rucker JJ, Roberts C, Seynaeve M, Young AH, Suttle B, Yamamoto T et al. Phase 1,
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_5_methoxy_n_n_dimethyltryptamine tmax_5_methoxy_n_n_dimethyltryptamine auc_5_methoxy_n_n_dimethyltryptamine auclast_5_methoxy_n_n_dimethyltryptamine t1_2z_5_methoxy_n_n_dimethyltryptamine cl_f_5_methoxy_n_n_dimethyltryptamine ae_5_methoxy_n_n_dimethyltryptamine fe_5_methoxy_n_n_dimethyltryptamine clr_5_methoxy_n_n_dimethyltryptamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (ng/mL) | Cmax | 28.6 | ng/mL |
@@ -43,6 +45,8 @@ Rucker JJ, Roberts C, Seynaeve M, Young AH, Suttle B, Yamamoto T et al. Phase 1,
 | Ae (µg) | Ae | 22.5 | µg |
 | fe (%) | fe | 0.2 | % |
 | CLR (L/h) | CLR | 1.5 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_bufotenin/Bufotenin_Rucker2024_bpl_003_dose_mg_10/Bufotenin_Rucker2024_bpl_003_dose_mg_10_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -178,5 +182,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbufotenin%5D%20Bufotenin_Rucker2024_bpl_003_dose_mg_10&body=Drug%3A%20bufotenin%0ARecord%3A%20Bufotenin_Rucker2024_bpl_003_dose_mg_10%0APaper%3A%20Rucker_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_bufotenin/Bufotenin_Rucker2024_bpl_003_dose_mg_10%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbufotenin%5D%20Bufotenin_Rucker2024_bpl_003_dose_mg_10&amp;body=Drug%3A%20bufotenin%0ARecord%3A%20Bufotenin_Rucker2024_bpl_003_dose_mg_10%0APaper%3A%20Rucker_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_bufotenin%2FBufotenin_Rucker2024_bpl_003_dose_mg_10%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-18 18:11 UTC</sub>

@@ -43,7 +43,7 @@ He J, Cao G, Yu J, Wang J, Cheng N, Wu J et al. Safety, Tolerability and Pharmac
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.167). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.6). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,7 +57,7 @@ He J, Cao G, Yu J, Wang J, Cheng N, Wu J et al. Safety, Tolerability and Pharmac
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Jung_2026) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — tegoprazan: tmax 0.5 h, Cmax 814 ng/mL, AUC∞ 2.76e+03 ng∙h/mL, V 56.6 L, kabs 0.156 1/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has tegoprazan, the second reading unknown; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[auc0-inf].value`: this record has 2761.0, the second reading none; it also differs on 3 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -97,27 +97,21 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.167 (2/12 fields) | 10 |
+| `gpt-oss-120b` | partly confirmed | 0.6 (6/10 fields) | 4 |
 
-<details><summary>10 field discrepancies</summary>
+<details><summary>4 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[auc0-inf]` | 2761.0 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[auc0-inf]` |  | 2761.00 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cmax]` | 813.8 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cmax]` |  | 813.80 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[t1/2]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[t1/2]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[tmax]` | 0.5 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[tmax]` |  | 0.5 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | tegoprazan | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | tegoprazan | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[auc0-inf].value` | 2761.0 |  | mismatch |
+| `gpt-oss-120b` | `parameters[cmax].value` | 813.8 |  | mismatch |
+| `gpt-oss-120b` | `parameters[k a]` | 0.156 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[v d]` | 56.6 |  | only_one_extracted |
 
 </details>
 

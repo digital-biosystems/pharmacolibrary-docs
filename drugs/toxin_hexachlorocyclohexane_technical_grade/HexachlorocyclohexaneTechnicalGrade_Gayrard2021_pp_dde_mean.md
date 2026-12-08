@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The β-hexachlorocyclohexane record is rejected because the linked di(2-ethylhexyl)phthalate metabolite has no dose path.
 
 <div class="pk-model-meta" hidden drug="Hexachlorocyclohexane, technical Grade" model-id="HexachlorocyclohexaneTechnicalGrade_Gayrard2021_pp_dde_mean" status="rejected" stale="false" population="rabbits" measured-compound="β-Hexachlorocyclohexane" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -57,9 +57,13 @@ Gayrard V, Moreau J, Picard-Hagen N, Helies V, Marchand P, Antignac JP et al. Us
 
 ### Reviewer guidance
 
+**The β-hexachlorocyclohexane record is rejected because the linked di(2-ethylhexyl)phthalate metabolite has no dose path.**
+
+All extracted kinetic parameters, such as the 0.72 bioavailability and 0.13 L/kg/h clearance, belong to BDE-47 rather than the measured β-hexachlorocyclohexane. The model structure incorrectly defines a link from di(2-ethylhexyl)phthalate to mono-2-ethylhexyl phthalate, which is unrelated to the target molecule. This orphan metabolite path causes the rejection, while the second reader correctly noted that no such link exists for β-hexachlorocyclohexane. Extracted — 2,2′,4,4′-tetrabromodiphenyl ether (BDE-47): Fab 0.72, CL 0.13 L/kg/h, V2 32 L/kg, AUC 17 μmol×h/L, AUC/dose 5.35 μmol×h/L per μmol/kg BW, Vss 35 L/kg, t1/2z 271 h, MRT 261 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has β-Hexachlorocyclohexane, the second reading β-HCH; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

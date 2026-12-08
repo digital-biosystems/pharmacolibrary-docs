@@ -1,0 +1,36 @@
+{
+ "dose_source": "library default",
+ "model_id": "Nicotine_Olsson2021_nlmixr2lib_iv",
+ "molar_masses": {
+  "central.C": 0.16223159999999998
+ },
+ "note": "Values for the shared PK_3C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 1.8726e-05,
+  "F": 1.0,
+  "MM": 0.16223159999999998,
+  "VdPerKg": 0.0016767571428571429,
+  "Vdp2PerKg": 0.0007631271428571429,
+  "VdpPerKg": 0.001862457142857143,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 1.072638888888889e-05,
+  "k13": 6.008055555555556e-05,
+  "k21": 1.072638888888889e-05,
+  "k31": 6.008055555555556e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.000000066206
+ },
+ "reference_peaks": {
+  "central.C": 7.04082096162739e-05
+ },
+ "stop_time": 86400.0,
+ "template": "PK_3C",
+ "template_fmu": "PK_3C.fmu"
+}

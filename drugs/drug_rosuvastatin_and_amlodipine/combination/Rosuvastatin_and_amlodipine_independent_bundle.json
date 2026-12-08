@@ -1,0 +1,70 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Rosuvastatin_and_amlodipine_independent",
+ "combination": "drug_rosuvastatin_and_amlodipine",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 4,
+   "dose_mg": 10.0,
+   "dose_note": "WHO ATC DDD 10 mg oral (C10AA07)",
+   "dose_source": "component_ddd",
+   "drug_dir": "drug_rosuvastatin",
+   "drugbank_id": "DB01098",
+   "metaurl": "assets/fmu/PK_2C_enteral.vr.json",
+   "model_id": "Rosuvastatin_Aoyama2010_reference",
+   "molar_mass_kg_per_mol": 0.481538,
+   "name": "rosuvastatin",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_rosuvastatin/Rosuvastatin_Aoyama2010_reference",
+   "paramsurl": "drugs/drug_rosuvastatin_and_amlodipine/combination/Rosuvastatin_Aoyama2010_reference_params.json",
+   "population": "review reference",
+   "record_key": "Aoyama_2010::reference",
+   "review_status": "simulated",
+   "route": "oral",
+   "runner_up": "Rosuvastatin_Macpherson2016_final",
+   "selection_reason": "ranked first: simulated, review reference, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_2C_enteral",
+   "template_fmu": "PK_2C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_2C_enteral.js"
+  }
+ ],
+ "generic_name": "rosuvastatin and amlodipine",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "CYP2C9",
+    "drug_a": "amlodipine",
+    "drug_b": "rosuvastatin",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "reviewed",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 86400.0,
+ "warnings": [
+  "population differs: review reference vs virtual healthy adults",
+  "doses not from the product label: rosuvastatin component_ddd, amlodipine paper",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): CYP2C9"
+ ],
+ "weight_kg": 70.0
+}

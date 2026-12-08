@@ -200,7 +200,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q65 | pass | [length] ** 3 |  | ['pharmaceutics-12-01049-t003:row21:col1'] |
 | C5_unit_missing_Q1 | fail | [mass] / [length] ** 3 |  | ['pharmaceutics-12-01049-t003:row16:col1'] |
 | C5_unit_missing_Q27 | fail | [length] ** 3 / [time] | % | ['Loisios-Konstantinidis_2020_2:results_prose'] |
-| C5_unit_missing_Q3 | fail | [length] ** 3 / [mass] / [time] | μL/min/mg proein | ['pharmaceutics-12-01049-t003:row41:col1', 'pharmaceutics-12-01049-t003:row41:col2'] |
+| C5_unit_missing_Q3 | fail | [length] ** 3 / [time] / [mass] | μL/min/mg proein | ['pharmaceutics-12-01049-t003:row41:col1', 'pharmaceutics-12-01049-t003:row41:col2'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q65 | pass | volume within physiological range | 5.18 L | ['pharmaceutics-12-01049-t003:row21:col1'] |
@@ -225,6 +225,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

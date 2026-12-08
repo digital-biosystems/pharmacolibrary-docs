@@ -31,12 +31,16 @@ Jansen SC, van Lemmen M, Olofsen E, Moss L, Pergolizzi JV, Miller T et al. Rever
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vh_propofol v_propofol cl_propofol tlag_propofol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | VISO2, l | VH | 9.7 | l |
 | VD, l/min | V | 2.6 | l/min |
 | CL | CL | 68.0 | L/h |
 | θ6Lag time (s)* | tlag | 13.7 | s |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_propofol/Propofol_Jansen2024_reference/Propofol_Jansen2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -136,5 +140,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpropofol%5D%20Propofol_Jansen2024_reference&body=Drug%3A%20propofol%0ARecord%3A%20Propofol_Jansen2024_reference%0APaper%3A%20Jansen_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_propofol/Propofol_Jansen2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpropofol%5D%20Propofol_Jansen2024_reference&amp;body=Drug%3A%20propofol%0ARecord%3A%20Propofol_Jansen2024_reference%0APaper%3A%20Jansen_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_propofol%2FPropofol_Jansen2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 02:17 UTC</sub>

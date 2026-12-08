@@ -19,9 +19,9 @@
 
 **Model:** No model was generated from this record.
 
-> Isoprenaline stimulates developed pressure (DP) with an estimated logEC50 of -8.53 ± 0.13 (unit unspecified in excerpt, likely M based on driver unit). The paper describes the model as an Emax family but provides no further mechanism details or distinct rate constants in the available excerpts.
+> Isoprenaline concentrations in molar units stimulate developed pressure (mmHg) according to an Emax model, with the paper not providing a specific mechanistic description beyond the drug's direct effect on the response. The key potency value is a logEC50 of -8.53 ± 0.13 × 10⁻¹ M, but no rate constants (ke0, kout, etc.) or Imax values are stated in the available record.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Bussey_2018`
 - **model family:** `emax`
@@ -57,5 +57,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bisoprenaline%5D%20pd_Bussey_2018_DP&body=Drug%3A%20isoprenaline%0ARecord%3A%20pd_Bussey_2018_DP%0APaper%3A%20Bussey_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_isoprenaline/pd_Bussey_2018_DP%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bisoprenaline%5D%20pd_Bussey_2018_DP&amp;body=Drug%3A%20isoprenaline%0ARecord%3A%20pd_Bussey_2018_DP%0APaper%3A%20Bussey_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_isoprenaline%2Fpd_Bussey_2018_DP%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Isoprenaline](drugs/toxin_isoprenaline/)</sub>

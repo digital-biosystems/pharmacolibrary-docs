@@ -32,11 +32,15 @@ Payan JP, Marty JP, Fabry JP, Beydon D, Boudry I, Ferrari E et al. In vivo and i
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_monobutylphthalate v_monobutylphthalate tlag_monobutylphthalate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | absorption flux (0.5 to 8 h) | Fab | 43 | microg/cm(2)/h |
 | V | V | 1.7 | L/day |
 | BCEP | tlag | 4.37 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_monobutylphthalate/Monobutylphthalate_Payan2001_reference/Monobutylphthalate_Payan2001_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -127,5 +131,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmonobutylphthalate%5D%20Monobutylphthalate_Payan2001_reference&body=Drug%3A%20monobutylphthalate%0ARecord%3A%20Monobutylphthalate_Payan2001_reference%0APaper%3A%20Payan_2001%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_monobutylphthalate/Monobutylphthalate_Payan2001_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmonobutylphthalate%5D%20Monobutylphthalate_Payan2001_reference&amp;body=Drug%3A%20monobutylphthalate%0ARecord%3A%20Monobutylphthalate_Payan2001_reference%0APaper%3A%20Payan_2001%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_monobutylphthalate%2FMonobutylphthalate_Payan2001_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 20:21 UTC</sub>

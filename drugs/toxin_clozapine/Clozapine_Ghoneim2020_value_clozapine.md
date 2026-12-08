@@ -31,6 +31,8 @@ Ghoneim AM, Mansour SM. The Effect of Liver and Kidney Disease on the Pharmacoki
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_clozapine km_clozapine kp_clozapine fu_clozapine vss_clozapine vmax_clozapine cl_f_clozapine v_f_clozapine kabs_clozapine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Physical chemistry and blood binding molecular weight (g/mol) | MW | 326.8 | g/mol |
@@ -42,6 +44,8 @@ Ghoneim AM, Mansour SM. The Effect of Liver and Kidney Disease on the Pharmacoki
 | CLpo, ss(L/h) | CL/F | 1.9 | L/h |
 | V/F (L) | V/F | 140.0 | L |
 | absorption rate median | kabs | 0.69 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_clozapine/Clozapine_Ghoneim2020_value_clozapine/Clozapine_Ghoneim2020_value_clozapine_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -153,5 +157,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bclozapine%5D%20Clozapine_Ghoneim2020_value_clozapine&body=Drug%3A%20clozapine%0ARecord%3A%20Clozapine_Ghoneim2020_value_clozapine%0APaper%3A%20Ghoneim_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_clozapine/Clozapine_Ghoneim2020_value_clozapine%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bclozapine%5D%20Clozapine_Ghoneim2020_value_clozapine&amp;body=Drug%3A%20clozapine%0ARecord%3A%20Clozapine_Ghoneim2020_value_clozapine%0APaper%3A%20Ghoneim_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_clozapine%2FClozapine_Ghoneim2020_value_clozapine%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 20:45 UTC</sub>

@@ -51,7 +51,7 @@ Fornari C, Arrieta A, Bradley JS, Tout M, Magalhaes P, Auriol FK et al. Dose rat
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.444). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by kimi-k3.1-pro (not confirmed, agreement 0.333), gpt-oss-120b (partly confirmed, agreement 0.444). Primary extraction retained.">cross-check: disputed 0/2</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,7 +65,7 @@ Fornari C, Arrieta A, Bradley JS, Tout M, Magalhaes P, Auriol FK et al. Dose rat
 
 The base model was simulated, not the covariate effects the record defines. Extracted — vaborbactam: CL 9.84 L/h, V1 14.4 L, Q 1.96 L/h, V2 2.56 L.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl: this record has 9.84, the second reading none; it also differs on 4 more fields. That field does not shape the model.
+A second, independent reading of the paper (`kimi-k3.1-pro`) disagrees on which compound was dosed: this record has meropenem/vaborbactam, the second reading vaborbactam; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -102,14 +102,15 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  ·  0 of 2 readers agree  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
+| `kimi-k3.1-pro` | not confirmed | 0.333 (3/9 fields) | 6 |
 | `gpt-oss-120b` | partly confirmed | 0.444 (4/9 fields) | 5 |
 
-<details><summary>5 field discrepancies</summary>
+<details><summary>11 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
@@ -118,6 +119,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | `gpt-oss-120b` | `parameters[theta_cl_cr_cl]` | 0.83 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v1]` | 14.4 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v2]` | 2.56 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[cl]` | 9.84 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[q]` | 1.96 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[theta_cl_cr_cl]` | 0.83 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[v1]` | 14.4 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[v2]` | 2.56 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `screen.dose_compound` | meropenem/vaborbactam | vaborbactam | mismatch |
 
 </details>
 
@@ -155,7 +162,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check |  | fail | no second reader contradicts | verdict partial; agreement 0.444 (4 of 9 compared fields agree, 5 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.444 | cross-check agreement 0.444 is below 0.5: verdict partial; agreement 0.444 (4 of 9 compared fields agree, 5 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.333 (7 of 18 compared fields agree, 10 extracted by one reader only); 1 of 2 reader(s) without a contradiction (gpt-oss-120b, kimi-k3.1-pro) | 0.333 | cross-check contradicted by a second reader: verdict disputed; agreement 0.333 (7 of 18 compared fields agree, 10 extracted by one reader only); 1 of 2 reader(s) without a contradiction (gpt-oss-120b, kimi-k3.1-pro) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

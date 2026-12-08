@@ -29,6 +29,8 @@ Storelli F, Desmeules J, Daali Y. Physiologically-Based Pharmacokinetic Modeling
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_duloxetine kp_duloxetine fu_duloxetine fab_duloxetine kabs_duloxetine tlag_duloxetine fg_duloxetine q_duloxetine vss_duloxetine clint_duloxetine cl_duloxetine clr_duloxetine v_duloxetine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | MW (g/mol) | MW | 257.37 | g/mol |
@@ -44,6 +46,8 @@ Storelli F, Desmeules J, Daali Y. Physiologically-Based Pharmacokinetic Modeling
 | CL ((μl/min/mg prot) add, HLM | CL | 119.1 |  |
 | CLR (L/h) | CLR | 0.35 | L/h |
 | volume of distribution | V | 1640.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_duloxetine/Duloxetine_Storelli2019_value/Duloxetine_Storelli2019_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -188,6 +192,7 @@ Without a unit the value cannot be converted, so the model cannot use it. The ch
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -199,5 +204,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bduloxetine%5D%20Duloxetine_Storelli2019_value&body=Drug%3A%20duloxetine%0ARecord%3A%20Duloxetine_Storelli2019_value%0APaper%3A%20Storelli_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_duloxetine/Duloxetine_Storelli2019_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bduloxetine%5D%20Duloxetine_Storelli2019_value&amp;body=Drug%3A%20duloxetine%0ARecord%3A%20Duloxetine_Storelli2019_value%0APaper%3A%20Storelli_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_duloxetine%2FDuloxetine_Storelli2019_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 09:52 UTC</sub>

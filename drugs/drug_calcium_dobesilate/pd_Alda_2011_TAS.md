@@ -89,5 +89,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcalcium_dobesilate%5D%20pd_Alda_2011_TAS&body=Drug%3A%20calcium_dobesilate%0ARecord%3A%20pd_Alda_2011_TAS%0APaper%3A%20Alda_2011%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_calcium_dobesilate/pd_Alda_2011_TAS%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcalcium_dobesilate%5D%20pd_Alda_2011_TAS&amp;body=Drug%3A%20calcium_dobesilate%0ARecord%3A%20pd_Alda_2011_TAS%0APaper%3A%20Alda_2011%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_calcium_dobesilate%2Fpd_Alda_2011_TAS%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [calcium dobesilate](drugs/drug_calcium_dobesilate/)</sub>

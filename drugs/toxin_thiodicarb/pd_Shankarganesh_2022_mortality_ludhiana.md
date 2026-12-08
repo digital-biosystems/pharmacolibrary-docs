@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Thiodicarb concentration (mg L−1) was related to mortality in a probit dose–response assay; the paper does not specify a biological mechanism. For Ludhiana, the record gives a slope of 0.785 ± 0.124, an LC50 of 52.88 mg L−1, and an LC99 of 421.79 mg L−1.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Shankarganesh_2022`
 - **model family:** `categorical`
 - **driver:** `not_resolved`
@@ -54,6 +58,7 @@ Shankarganesh K et al., Field evolved insecticide resistance in…, Scientific r
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01X&quot;,&quot;href&quot;:&quot;atc/L01X.md&quot;},{&quot;label&quot;:&quot;rucaparib&quot;,&quot;href&quot;:&quot;drugs/drug_rucaparib/&quot;},{&quot;label&quot;:&quot;Liao_2022 \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rucaparib_Wang2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wang_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rucaparib/Rucaparib_Wang2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -6,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Only clearance was extracted — no volume.
+> Only clearance was extracted — no volume; parameter(s) whose unit cannot belong to their code left out: 'AUC0–inf (h ng·h/mL)' 59300 h ng·h/mL ≠ Q17.
 
 <div class="pk-model-meta" hidden drug="rucaparib" model-id="Rucaparib_Liao2022_reference" status="needs_review" stale="false" population="patients with cancer" measured-compound="rucaparib" parameterization="mechanistic" topology="1C"></div>
 
@@ -18,7 +19,7 @@ Liao M, Beltman J, Giordano H, Harding TC, Maloney L, Simmons AD et al. Clinical
 
 **Population:** patients with cancer · condition cancer · age group adult.
 
-**Dosing:** 40, 840 mg, oral, multiple.
+**Dosing:** 40, 240, 500, 840 mg, oral, multiple, every 12 h.
 
 ## Model
 
@@ -30,16 +31,16 @@ Liao M, Beltman J, Giordano H, Harding TC, Maloney L, Simmons AD et al. Clinical
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cmax_rucaparib auct_rucaparib auc_rucaparib t1_2z_rucaparib auclast_rucaparib ct_rucaparib cl_rucaparib"></div>
+<div class="pk-prov-rows" hidden data-keys="cmax_rucaparib auct_rucaparib t1_2z_rucaparib auc_rucaparib auc_rucaparib_2 auclast_rucaparib cl_rucaparib"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Cmax (ng/mL) | Cmax | 3.17 | ng/mL | 30 |
-| AUC0–72h (ng·h/mL) | AUCt | 63.0 | ng·h/mL | 61 |
-| AUC0–inf (h ng·h/mL) | AUC∞ | 152000 | h·ng/mL | 76 |
-| t1/2 (h) | t1/2z | 7.8 | h | 78 |
+| AUC0–72h (ng·h/mL) | AUCt | 45.4 | ng·h/mL | 61 |
+| t1/2 (h) | t1/2z | 6.8 | h | 78 |
+| AUC0–96h (h*ng/mL) | AUC | 20300 | h*ng/mL | 26 |
+| AUC0–inf (ng·h/mL) | AUC∞ | 48.0 | ng·h/mL | 123 |
 | AUC0–last (ng·h/mL) | AUClast | 52.9 | ng·h/mL | 57.4 |
-| 480 mg BID | Ct | 1150 | ng/mL |  |
 | The mean (CV%) urinary clearance of total 14C-rucaparib was | CL | 11.4 | L/h |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rucaparib/Rucaparib_Liao2022_reference/Rucaparib_Liao2022_reference_provenance.json" list="off"></dbs-provenance></details>
@@ -56,24 +57,24 @@ Liao M, Beltman J, Giordano H, Harding TC, Maloney L, Simmons AD et al. Clinical
 
 ### Reviewer guidance
 
-**Only clearance was extracted — no volume.**
+**Only clearance was extracted — no volume; parameter(s) whose unit cannot belong to their code left out: 'AUC0–inf (h ng·h/mL)' 59300 h ng·h/mL ≠ Q17.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. A reported unit could not be converted (Cmax, AUCt, AUC∞ and AUClast), so that value has no SI equivalent. Extracted — rucaparib: Cmax 3.17 ng/mL, AUCt 63 ng·h/mL, AUC∞ 1.52e+05 h·ng/mL, t1/2z 7.8 h, AUClast 52.9 ng·h/mL, Ct 1.15e+03 ng/mL, CL 11.4 L/h.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — rucaparib: Cmax 3.17 ng/mL, AUCt 45.4 ng·h/mL, t1/2z 6.8 h, AUC 2.03e+04 h*ng/mL, AUC∞ 48 ng·h/mL, AUClast 52.9 ng·h/mL, CL 11.4 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has rucaparib, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source |
 |---|---|---|---|---|---|---|---|---|---|
-| Cmax (ng/mL) | `Q32` · Cmax | 3.17 | ng/mL |  |  | ng/ml | 30 | exact (1) | Tab2:row3:col2, Tab2:row3:col3, Tab2:row9:col2, Tab2:row9:col3, Tab2:row13:col2, Tab2:row13:col3, Tab2:row19:col2, Tab2:row19:col3, Tab2:row35:col2, Tab2:row41:col2 |
-| AUC0–72h (ng·h/mL) | `Q19` · AUCt | 63.0 | ng·h/mL |  |  | (h·ng)/ml | 61 | llm (0.6) | Tab2:row4:col2, Tab2:row4:col3, Tab2:row14:col2, Tab2:row14:col3, Tab2:row20:col2, Tab2:row20:col3 |
-| AUC0–inf (h ng·h/mL) | `Q17` · AUC∞ | 152000 | h·ng/mL |  |  | h·ng/mL | 76 | exact (1) | Tab2:row5:col2, Tab2:row5:col3 |
-| t1/2 (h) | `Q57` · t1/2z | 7.8 | h | 2.808e+04 | s | h | 78 | exact (1) | Tab2:row6:col2, Tab2:row6:col3, Tab2:row16:col2, Tab2:row16:col3, Tab2:row22:col2, Tab2:row22:col3 |
-| AUC0–last (ng·h/mL) | `Q74` · AUClast | 52.9 | ng·h/mL |  |  | (h·ng)/ml | 57.4 | exact (1) | Tab2:row36:col2, Tab2:row42:col2 |
-| 480 mg BID | `Q75` · Ct | 1150 | ng/mL |  |  | ng/ml |  | llm (0.6) | Liao_2022_table_1:row14:col2, Liao_2022_table_1:row14:col3 |
+| Cmax (ng/mL) | `Q32` · Cmax | 3.17 | ng/mL | 3.17e-06 | kg/m3 | ng/ml | 30 | exact (1) | Tab2:row3:col2, Tab2:row3:col3, Tab2:row9:col2, Tab2:row9:col3, Tab2:row13:col2, Tab2:row13:col3, Tab2:row19:col2, Tab2:row19:col3, Tab2:row35:col2, Tab2:row41:col2 |
+| AUC0–72h (ng·h/mL) | `Q19` · AUCt | 45.4 | ng·h/mL | 0.1634 | kg*s/m3 | (h·ng)/ml | 61 | llm (0.6) | Tab2:row4:col2, Tab2:row4:col3, Tab2:row14:col2, Tab2:row14:col3, Tab2:row20:col2, Tab2:row20:col3 |
+| t1/2 (h) | `Q57` · t1/2z | 6.8 | h | 2.448e+04 | s | h | 78 | half_life_rule (0.95) | Tab2:row6:col2, Tab2:row6:col3, Tab2:row16:col2, Tab2:row16:col3, Tab2:row22:col2, Tab2:row22:col3 |
+| AUC0–96h (h*ng/mL) | `Q88` · AUC | 20300 | h*ng/mL | 73.08 | kg*s/m3 | (h·ng)/ml | 26 | llm (0.6) | Tab2:row10:col2, Tab2:row10:col3 |
+| AUC0–inf (ng·h/mL) | `Q17` · AUC∞ | 48.0 | ng·h/mL | 0.1728 | kg*s/m3 | (h·ng)/ml | 123 | exact (1) | Tab2:row15:col2, Tab2:row15:col3, Tab2:row21:col2, Tab2:row21:col3 |
+| AUC0–last (ng·h/mL) | `Q74` · AUClast | 52.9 | ng·h/mL | 0.1904 | kg*s/m3 | (h·ng)/ml | 57.4 | exact (1) | Tab2:row36:col2, Tab2:row42:col2 |
 | The mean (CV%) urinary clearance of total 14C-rucaparib was | `Q22` · CL | 11.4 | L/h | 3.167e-06 | m3/s | L/h |  | boundary (0.8) | Liao_2022:other_prose |
 
 <details class="legend">
@@ -84,12 +85,11 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 ## Departures & gaps
 
 **Interpretation flags:**
-- unit_dimension_unknown: 'h ng·h/mL' (AUC∞)
+- unit_dimension_mismatch: 'AUC0–inf (h ng·h/mL)' → Q17 (unit '[time] ** 2 * [mass] / [length] ** 3' vs ontology '[mass] * [time] / [length] ** 3') — route to review
+- 'AUC0–inf (h ng·h/mL)' left out of the parameters: its unit 'h ng·h/mL' cannot be Q17 (AUC∞) — see dimension_conflicts
 - dropped value-less row: 'tmax (h)' (captured trailing unit 'h' for child rows)
-- dropped duplicate Q19 ('AUC0–96h (h*ng/mL)', value '30200') — already have one for this compound
-- dropped duplicate Q17 ('AUC0–inf (ng·h/mL)', value '66.5') — already have one for this compound
-- dropped duplicate Q32 ('Cmax (pg/mL)', value '1860') — already have one for this compound
-- dropped duplicate Q19 ('AUC0–72h (pg·h/mL)', value '25900') — already have one for this compound
+- dropped duplicate Q32 ('Cmax (pg/mL)', value '1940') — already have one for this compound
+- dropped duplicate Q19 ('AUC0–72h (pg·h/mL)', value '21500') — already have one for this compound
 - dropped unlinked row (NIL): '40 mg QD' — extend the ontology if this is a real PK parameter (source ['Liao_2022_table_1:row0:col2', 'Liao_2022_table_1:row0:col3'])
 - dropped unlinked row (NIL): '80 mg QD' — extend the ontology if this is a real PK parameter (source ['Liao_2022_table_1:row2:col2', 'Liao_2022_table_1:row2:col3', 'Liao_2022_table_1:row2:col5'])
 - dropped unlinked row (NIL): '160 mg QD' — extend the ontology if this is a real PK parameter (source ['Liao_2022_table_1:row4:col2', 'Liao_2022_table_1:row4:col3', 'Liao_2022_table_1:row4:col5'])
@@ -97,10 +97,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - dropped unlinked row (NIL): '500 mg QD' — extend the ontology if this is a real PK parameter (source ['Liao_2022_table_1:row8:col2', 'Liao_2022_table_1:row8:col3', 'Liao_2022_table_1:row8:col5'])
 - dropped unlinked row (NIL): '240 mg BID' — extend the ontology if this is a real PK parameter (source ['Liao_2022_table_1:row10:col2', 'Liao_2022_table_1:row10:col3'])
 - dropped unlinked row (NIL): '360 mg BID' — extend the ontology if this is a real PK parameter (source ['Liao_2022_table_1:row12:col2', 'Liao_2022_table_1:row12:col3'])
+- dropped unlinked row (NIL): '480 mg BID' — extend the ontology if this is a real PK parameter (source ['Liao_2022_table_1:row14:col2', 'Liao_2022_table_1:row14:col3'])
 - dropped unlinked row (NIL): '600 mg BID' — extend the ontology if this is a real PK parameter (source ['Liao_2022_table_1:row16:col2', 'Liao_2022_table_1:row16:col3'])
 - dropped unlinked row (NIL): '840 mg BID' — extend the ontology if this is a real PK parameter (source ['Liao_2022_table_1:row18:col2', 'Liao_2022_table_1:row18:col3'])
 - salvaged Q22 ('The mean (CV%) urinary clearance of total 14C-rucaparib was'=11.4) from results prose — parameter table was unreadable
-- implicit units: 'AUC0–inf (h ng·h/mL)' → h·ng/mL (from the paper text: "The provided parameters list contains the parenthetical text '(h ng·h/mL)' following the parameter name, which indicates")
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=rucaparib
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
@@ -218,12 +218,12 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 7 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q17 | pass | [mass] * [time] / [length] ** 3 |  | ['Tab2:row5:col2', 'Tab2:row5:col3'] |
+| C5_dimension_Q17 | pass | [mass] * [time] / [length] ** 3 |  | ['Tab2:row15:col2', 'Tab2:row15:col3', 'Tab2:row21:col2', 'Tab2:row21:col3'] |
 | C5_dimension_Q19 | pass | [mass] * [time] / [length] ** 3 |  | ['Tab2:row4:col2', 'Tab2:row4:col3', 'Tab2:row14:col2', 'Tab2:row14:col3', 'Tab2:row20:col2', 'Tab2:row20:col3'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Tab2:row3:col2', 'Tab2:row3:col3', 'Tab2:row9:col2', 'Tab2:row9:col3', 'Tab2:row13:col2', 'Tab2:row13:col3', 'Tab2:row19:col2', 'Tab2:row19:col3', 'Tab2:row35:col2', 'Tab2:row41:col2'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Tab2:row6:col2', 'Tab2:row6:col3', 'Tab2:row16:col2', 'Tab2:row16:col3', 'Tab2:row22:col2', 'Tab2:row22:col3'] |
 | C5_dimension_Q74 | pass | [mass] * [time] / [length] ** 3 |  | ['Tab2:row36:col2', 'Tab2:row42:col2'] |
-| C5_dimension_Q75 | pass | [mass] / [length] ** 3 |  | ['Liao_2022_table_1:row14:col2', 'Liao_2022_table_1:row14:col3'] |
+| C5_dimension_Q88 | pass | [mass] * [time] / [length] ** 3 |  | ['Tab2:row10:col2', 'Tab2:row10:col3'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 11.4 | ['Liao_2022:other_prose'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 11.4 L/h | ['Liao_2022:other_prose'] |
@@ -248,6 +248,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

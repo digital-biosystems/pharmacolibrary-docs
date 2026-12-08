@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper describes rotenone as a ROS inducer that decreases cell viability (measured by ATP-based assay) after a 72-hour exposure, but it does not specify the underlying mechanism of this effect (e.g., production/elimination inhibition or direct Emax) in the provided excerpts. The record identifies a sigmoidal inhibition model with an EC50 of 0.07 µM for the KS NPC cell line, a value not explicitly stated in the provided text.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Balogh_2024`
 - **model family:** `sigmoid_emax`
 - **driver:** `conc_no_pk`
@@ -74,6 +78,7 @@ Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

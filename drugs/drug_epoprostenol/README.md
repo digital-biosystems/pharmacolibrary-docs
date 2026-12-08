@@ -48,7 +48,7 @@ Epoprostenol is a prostaglandin that inhibits platelet activation and dilates bl
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 15:51 | 33:51 | 1/0/0 | 1/0/0 | 0/0/0 | 709,767/80,619 | ollama / qwen3.8:27b-mtp-q8_0 | 39 | 21/22 | 38/1 | 0 |
+| 2026-12-07 10:23 | 0:01 | 1/0/0 | 1/0/0 | 0/0/0 | 3,137/35 | einfracz / qwen3.8-27b | 39 | 21/22 | 38/1 | 0 |
 
 ## Coverage
 

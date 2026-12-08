@@ -21,7 +21,7 @@ Ceftaroline fosamil is a cephalosporin antibiotic used to treat bacterial infect
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| ceftaroline (ceftaroline_fosamil) | parent | 684.67 | C22H21N8O8PS4 | DrugBank | [9852981](https://pubchem.ncbi.nlm.nih.gov/compound/9852981) | Adamiszak_2025 |
+| ceftaroline (ceftaroline_fosamil, ceftaroline fosamil) | parent | 684.67 | C22H21N8O8PS4 | DrugBank | [9852981](https://pubchem.ncbi.nlm.nih.gov/compound/9852981) | Adamiszak_2024_PAGE, Adamiszak_2025, EtgesHelfer_2021_PAGE |
 
 ## Start here
 
@@ -31,7 +31,7 @@ Ceftaroline fosamil is a cephalosporin antibiotic used to treat bacterial infect
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Adamiszak_2025 · V</text><circle cx="209.4" cy="30.0" r="4" fill="#ef6c00"><title>Adamiszak_2025 · V: 1.29 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Adamiszak_2025 · V1</text><circle cx="422.3" cy="46.0" r="4" fill="#ef6c00"><title>Adamiszak_2025 · V1: 21.26 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Adamiszak_2025 · CL</text><circle cx="194.0" cy="30.0" r="4" fill="#ef6c00"><title>Adamiszak_2025 · CL: 10.27 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">EtgesHelfer_2021_PAGE · CL</text><circle cx="239.8" cy="46.0" r="4" fill="#78909c"><title>EtgesHelfer_2021_PAGE · CL: 13.88 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="90" stroke="#ddd"/><text x="365.0" y="104" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Adamiszak_2025 · V</text><circle cx="209.4" cy="30.0" r="4" fill="#ef6c00"><title>Adamiszak_2025 · V: 1.29 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">EtgesHelfer_2021_PAGE · V1</text><circle cx="411.3" cy="46.0" r="4" fill="#78909c"><title>EtgesHelfer_2021_PAGE · V1: 18.38 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Adamiszak_2024_PAGE · V1</text><circle cx="419.7" cy="62.0" r="4" fill="#78909c"><title>Adamiszak_2024_PAGE · V1: 20.55 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Adamiszak_2025 · V1</text><circle cx="422.3" cy="78.0" r="4" fill="#ef6c00"><title>Adamiszak_2025 · V1: 21.26 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -39,6 +39,8 @@ Ceftaroline fosamil is a cephalosporin antibiotic used to treat bacterial infect
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Adamiszak_2024_PAGE_reference](drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_Adamiszak2024_reference.md) | — | 1-compartment (no model) | 6 | Arkadiusz Adamiszak et al., Do critically ill patients undergoing c…, PAGE (2024) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [EtgesHelfer_2021_PAGE_reference](drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_EtgesHelfer2021_reference.md) | — | 1-compartment (no model) | 5 | Victória Etges Helfer et al., Population pharmacokinetic modeling of…, PAGE (2021) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Adamiszak_2025_reference](drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_Adamiszak2025_reference.md) | ▶ model + simulator | 2-compartment, IV | 6 | Adamiszak A et al., Do Critically Ill Patients Undergoing C…, Antibiotics (Basel, Switzer… (2025) | [10.3390/antibiotics14040347](https://doi.org/10.3390/antibiotics14040347) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Le_2017_reference](drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_Le2017_reference.md) | — | 1-compartment (no model) | 0 | Le J et al., Pharmacokinetics of single-dose ceftaro…, Pediatric pulmonology (2017) | [10.1002/ppul.23827](https://doi.org/10.1002/ppul.23827) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Minichmayr_2024_reference](drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_Minichmayr2024_reference.md) | — | 1-compartment (no model) | 0 | Minichmayr IK et al., Impact of Key Components of Intensified…, Clinical pharmacokinetics (2024) | [10.1007/s40262-023-01325-4](https://doi.org/10.1007/s40262-023-01325-4) |
@@ -62,14 +64,24 @@ Ceftaroline fosamil is a cephalosporin antibiotic used to treat bacterial infect
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:06 | 0:00 | 1/2/0 | 2/0/0 | 0/0/0 | 2,065/72 | einfracz / qwen3.8-27b | 7 | 1/6 | 7/0 | 0 |
+| 2026-12-07 19:24 | 0:00 | 3/2/0 | 2/0/0 | 0/0/0 | 1,273/73 | einfracz / qwen3.8-27b | 7 | 1/6 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 59 matched, 20 returned
-- **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
+- **screened:** 5  ·  **relevant:** 5
+- **records:** 5  ·  extracted 2  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Khariton_2014_ACoP.pdf` | Tatiana Khariton et al., Population Pharmacokinetic (PPK) Modeli… (2014) | popPK | 9 |  |  | The study presents a population PK model for ceftaroline fosamil in humans, but the specific quantitative parameter values (CL, V, Q, etc.) are not listed in the abstract evidence provided. |
+
+<sub>queue written 2026-12-07 19:24 UTC</sub>
 
 ## Screened and excluded
 
@@ -85,11 +97,13 @@ Ceftaroline fosamil is a cephalosporin antibiotic used to treat bacterial infect
 | popPK | Deshpande_2017 | irrelevant | 0 | 0 | The study focuses on the efficacy of ceftazidime/avibactam against Mycobacterium avium complex in an in-vitro/in-vitro model (HFS-MAC), not the pharmacokinetics of ceftaroline fosamil; ceftaroline is only a secondary comparator in the initial screening. |
 | popPK | Helfer_2022 | relevant | 10 | 0 | The paper describes a population PK model for ceftaroline with specific covariates and compartment structures, but the actual numeric parameter estimates (CL, V, etc.) are not present in the provided text. |
 | popPK | Helfer_2023 | relevant | 10 | 2 | The paper is a population PK study of ceftaroline in rats, but specific numeric parameter values (CL, V, etc.) are not present in the provided evidence, only derived ratios (Qin/Qout) and simulation results. |
+| popPK | Khariton_2014_ACoP | relevant | 9 | 1 | The study presents a population PK model for ceftaroline fosamil in humans, but the specific quantitative parameter values (CL, V, Q, etc.) are not listed in the abstract evidence provided. |
 | popPK | Kunz_2024 | irrelevant | 0 | 0 | The study is an in vitro and ex vivo microbiology experiment evaluating antimicrobial synergy, not a pharmacokinetic study reporting disposition parameters for ceftaroline_fosamil. |
 | popPK | Morales_2022 | irrelevant | 2 | 0 | This is a scoping review that discusses ceftaroline only in the context of therapeutic drug monitoring targets (e.g., 40% fT&gt;MIC) without reporting specific quantitative population pharmacokinetic parameters (CL, V, Q) or extractable numeric values for the drug. |
 | popPK | Nichols_2018 | irrelevant | 0 | 0 | The paper is a review of PK/PD targets for avibactam (a beta-lactamase inhibitor) and does not report quantitative pharmacokinetic parameters for the subject drug ceftaroline fosamil. |
 | popPK | Principe_2022 | irrelevant | 2 | 2 | The paper is a review of new beta-lactam/beta-lactamase inhibitor combinations (specifically ceftaroline/avibactam) and does not provide population PK parameters for ceftaroline fosamil itself. |
 | popPK | Stein_2015 | irrelevant | 1 | 0 | The study reports PK/PD ratios (CSF:serum penetration) and exposure ratios rather than standard population pharmacokinetic parameters (CL, V, Q, ka), and no numeric values for these parameters are provided in the text. |
+| popPK | VanOs_2023_PAGE | irrelevant | 5 | 1 | The study uses a published PK model for ceftaroline (subject) but provides no original quantitative parameter values in the evidence, focusing instead on PD simulations. |
 | popPK | Wölfl-Duchek_2025 | relevant | 9 | 4 | This is a population PK study for ceftaroline fosamil in humans that reports specific distribution clearance ratios (0.021 L/h) but relies on two-compartment models where standard CL and V values are likely in tables or figures not fully detailed in the provided text. |
 | popPK | van_2024 | irrelevant | 3 | 0 | The study uses a previously published population PK model for ceftaroline (Helfer et al.) rather than estimating new parameters, and the numeric values in the table correspond to the new lefamulin model, not ceftaroline. |
 
@@ -98,4 +112,4 @@ Ceftaroline fosamil is a cephalosporin antibiotic used to treat bacterial infect
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bceftaroline_fosamil%5D&amp;body=Drug%3A%20ceftaroline_fosamil%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ceftaroline_fosamil%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 10:30 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 11:42 UTC</sub>

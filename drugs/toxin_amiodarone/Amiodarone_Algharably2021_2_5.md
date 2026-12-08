@@ -31,12 +31,16 @@ Algharably EAE, Di Consiglio E, Testai E, Kreutz R, Gundert-Remy U. Prediction o
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_amiodarone cl_amiodarone v_amiodarone kabs_amiodarone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC (μg*h/mL) | AUC | 1.99 | μg*h/mL |
 | CLsys | CL | 53.363 | L/h |
 | tvV(L) | V | 30.703 | L |
 | k a3 | kabs | 2.05 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_amiodarone/Amiodarone_Algharably2021_2_5/Amiodarone_Algharably2021_2_5_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -141,5 +145,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bamiodarone%5D%20Amiodarone_Algharably2021_2_5&body=Drug%3A%20amiodarone%0ARecord%3A%20Amiodarone_Algharably2021_2_5%0APaper%3A%20Algharably_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_amiodarone/Amiodarone_Algharably2021_2_5%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bamiodarone%5D%20Amiodarone_Algharably2021_2_5&amp;body=Drug%3A%20amiodarone%0ARecord%3A%20Amiodarone_Algharably2021_2_5%0APaper%3A%20Algharably_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_amiodarone%2FAmiodarone_Algharably2021_2_5%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-12 19:26 UTC</sub>

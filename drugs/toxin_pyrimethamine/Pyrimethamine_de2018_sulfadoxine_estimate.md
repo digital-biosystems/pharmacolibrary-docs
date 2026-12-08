@@ -31,12 +31,16 @@ de Kock M, Tarning J, Workman L, Allen EN, Tekete MM, Djimde AA et al. Populatio
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_sulfadoxine cl_f_sulfadoxine v_f_sulfadoxine kabs_sulfadoxine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | F | Fab | 1 |  |  | 38.4 (12% RSE) |
 | CL/F (liters/h)b | CL/F | 0.0264 | liters/h | 3 |  |
 | V/F (liters)b | V/F | 5.29 | liters | 2 |  |
 | ka (/h) | kabs | 0.521 | /h | 16 | 126 (21% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_pyrimethamine/Pyrimethamine_de2018_sulfadoxine_estimate/Pyrimethamine_de2018_sulfadoxine_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -141,5 +145,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpyrimethamine%5D%20Pyrimethamine_de2018_sulfadoxine_estimate&body=Drug%3A%20pyrimethamine%0ARecord%3A%20Pyrimethamine_de2018_sulfadoxine_estimate%0APaper%3A%20de_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_pyrimethamine/Pyrimethamine_de2018_sulfadoxine_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpyrimethamine%5D%20Pyrimethamine_de2018_sulfadoxine_estimate&amp;body=Drug%3A%20pyrimethamine%0ARecord%3A%20Pyrimethamine_de2018_sulfadoxine_estimate%0APaper%3A%20de_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_pyrimethamine%2FPyrimethamine_de2018_sulfadoxine_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 04:42 UTC</sub>

@@ -33,11 +33,15 @@ Li CH, Pollock BG, Lyketsos CG, Vaidya V, Drye LT, Kirshner M et al. Population 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_sertraline v_sertraline kabs_sertraline"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLsite=C, L/h | CL | 43.8 | L/h | 34 |
 | V, L | V | 6470 | L | 70.5 |
 | Ka, 1/h (fixed) | kabs | 0.5 | 1/h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_sertraline/Sertraline_Li2013_reference/Sertraline_Li2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -143,6 +147,7 @@ The model builder substituted default values for the bioavailability and lag tim
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_sertraline/Sertraline_Li2013_reference/Sertraline_Li2013_reference_matlab_simbio.zip" download>Sertraline_Li2013_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_sertraline/Sertraline_Li2013_reference/Sertraline_Li2013_reference_sbml.zip" download>Sertraline_Li2013_reference_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_sertraline/Sertraline_Li2013_reference/Sertraline_Li2013_reference_cellml.zip" download>Sertraline_Li2013_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -200,5 +205,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsertraline%5D%20Sertraline_Li2013_reference&body=Drug%3A%20sertraline%0ARecord%3A%20Sertraline_Li2013_reference%0APaper%3A%20Li_2013%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_sertraline/Sertraline_Li2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsertraline%5D%20Sertraline_Li2013_reference&amp;body=Drug%3A%20sertraline%0ARecord%3A%20Sertraline_Li2013_reference%0APaper%3A%20Li_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_sertraline%2FSertraline_Li2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 03:23 UTC</sub>

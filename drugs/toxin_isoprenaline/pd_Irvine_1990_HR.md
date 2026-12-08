@@ -17,9 +17,9 @@
 
 **Model:** No model was generated from this record.
 
-> The record indicates that isoprenaline dose acts on heart rate with an inhibitory effect, but the specific pharmacodynamic mechanism (e.g., direct Emax, effect compartment) is unspecified. No potency or rate parameters (such as IC50, EC50, Imax, or rate constants) are provided in the available excerpts.
+> The provided paper excerpts are unavailable, so the specific mechanism, key potency values, and rate constants linking isoprenaline doses to heart rate are not stated in the source material.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Irvine_1990`
 - **model family:** `unknown`
@@ -47,6 +47,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -58,5 +59,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bisoprenaline%5D%20pd_Irvine_1990_HR&body=Drug%3A%20isoprenaline%0ARecord%3A%20pd_Irvine_1990_HR%0APaper%3A%20Irvine_1990%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_isoprenaline/pd_Irvine_1990_HR%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bisoprenaline%5D%20pd_Irvine_1990_HR&amp;body=Drug%3A%20isoprenaline%0ARecord%3A%20pd_Irvine_1990_HR%0APaper%3A%20Irvine_1990%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_isoprenaline%2Fpd_Irvine_1990_HR%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Isoprenaline](drugs/toxin_isoprenaline/)</sub>

@@ -50,6 +50,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -61,5 +62,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpromethazine%5D%20pd_Paalzow_1985_nociception&body=Drug%3A%20promethazine%0ARecord%3A%20pd_Paalzow_1985_nociception%0APaper%3A%20Paalzow_1985%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_promethazine/pd_Paalzow_1985_nociception%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpromethazine%5D%20pd_Paalzow_1985_nociception&amp;body=Drug%3A%20promethazine%0ARecord%3A%20pd_Paalzow_1985_nociception%0APaper%3A%20Paalzow_1985%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_promethazine%2Fpd_Paalzow_1985_nociception%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Promethazine](drugs/toxin_promethazine/)</sub>

@@ -29,6 +29,8 @@ Gatti G, Papa P, Torre D, Andreoni M, Poggio A, Bassetti M et al. Population pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_rifabutin cl_f_rifabutin v1_rifabutin q_rifabutin v2_rifabutin t1_2z_rifabutin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | absorption rate constant | kabs | 0.201 | /h |
@@ -37,6 +39,8 @@ Gatti G, Papa P, Torre D, Andreoni M, Poggio A, Bassetti M et al. Population pha
 | intercompartmental clearance | Q | 60.3 | liters/h |
 | volume of the peripheral compartment/bioavailability (Vp/F) | V2 | 1050 | liters |
 | distribution ... half-lives | t1/2z | 1.24 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_rifabutin/Rifabutin_Gatti1998_reference/Rifabutin_Gatti1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -129,6 +133,7 @@ Without a unit the value cannot be converted, so the model cannot use it. Only t
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -140,5 +145,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brifabutin%5D%20Rifabutin_Gatti1998_reference&body=Drug%3A%20rifabutin%0ARecord%3A%20Rifabutin_Gatti1998_reference%0APaper%3A%20Gatti_1998%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_rifabutin/Rifabutin_Gatti1998_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brifabutin%5D%20Rifabutin_Gatti1998_reference&amp;body=Drug%3A%20rifabutin%0ARecord%3A%20Rifabutin_Gatti1998_reference%0APaper%3A%20Gatti_1998%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_rifabutin%2FRifabutin_Gatti1998_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 08:31 UTC</sub>

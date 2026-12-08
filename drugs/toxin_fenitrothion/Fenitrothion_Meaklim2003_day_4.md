@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Fenitrothion&quot;,&quot;href&quot;:&quot;drugs/toxin_fenitrothion/&quot;},{&quot;label&quot;:&quot;Meaklim_2003 \u00b7 day_4&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fenitrothion_Inoue2008_reference&quot;,&quot;label&quot;:&quot;Inoue_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fenitrothion/Fenitrothion_Inoue2008_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fenitrothion_Inoue2008_reference&quot;,&quot;label&quot;:&quot;Inoue_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fenitrothion/Fenitrothion_Inoue2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record was rejected because the AUC unit ng/hr/mL is dimensionally invalid, and a second reader disagrees with the Cmax, tmax, t1/2z, and AUC values.
 
 <div class="pk-model-meta" hidden drug="Fenitrothion" model-id="Fenitrothion_Meaklim2003_day_4" status="rejected" stale="false" population="human volunteers" measured-compound="Fenitrothion" parameterization="mechanistic" topology="retention"></div>
 
@@ -54,9 +54,13 @@ Meaklim J, Yang J, Drummer OH, Killalea S, Staikos V, Horomidis S et al. Fenitro
 
 ### Reviewer guidance
 
+**The record was rejected because the AUC unit ng/hr/mL is dimensionally invalid, and a second reader disagrees with the Cmax, tmax, t1/2z, and AUC values.**
+
+The reported area under the curve of 30.9 ng/hr/mL for fenitrothion uses an invalid unit dimension for the parameter. A second reader also recorded different values: 2.2 ng/mL for Cmax, 2.5 hours for tmax, 2.5 hours for t1/2z, and 10.2 ng/hr/mL for AUC. Extracted — fenitrothion: Cmax 8.5 ng/mL, tmax 1 hr, AUC 30.9 ng/hr/mL, t1/2z 3.6 hr.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[auc (ng/hr/ml)a].value`: this record has 30.9, the second reading 10.2; it also differs on 3 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

@@ -1,0 +1,51 @@
+{
+ "dose_source": "WHO ATC DDD 800 mg oral (J05AX10)",
+ "model_id": "Maribavir_Sun2025_nlmixr2lib",
+ "molar_masses": {
+  "central.C": 0.37623
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Sun_2025:other_prose",
+    "value_si": 1.2
+   },
+   {
+    "source": "Sun_2025:other_prose",
+    "value_si": 16.0
+   },
+   {
+    "source": "Sun_2025:other_prose",
+    "value_si": 272.65
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 1.0944444444444445e-06,
+  "F": 1.0,
+  "MM": 0.37623,
+  "Tlag": 763.1999999999999,
+  "VdPerKg": 0.00025428571428571427,
+  "VdpPerKg": 0.00010142857142857142,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0008,
+  "k12": 3.4444444444444444e-07,
+  "k21": 3.4444444444444444e-07,
+  "ka": 0.0001936111111111111,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 9116.3169752514
+ },
+ "reference_peaks": {
+  "central.C": 0.02433168333002496
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

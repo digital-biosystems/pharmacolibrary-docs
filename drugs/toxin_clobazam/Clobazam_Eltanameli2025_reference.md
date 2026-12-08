@@ -31,6 +31,8 @@ Eltanameli B, Al Sahlawi S, Cristofoletti R. Physiologically Based Pharmacokinet
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kp_clobazam_clb_and_n_desmethylclobazam_n_clb fu_clobazam_clb_and_n_desmethylclobazam_n_clb fab_clobazam_clb_and_n_desmethylclobazam_n_clb kabs_clobazam_clb_and_n_desmethylclobazam_n_clb vss_clobazam_clb_and_n_desmethylclobazam_n_clb ki0_clobazam_clb_and_n_desmethylclobazam_n_clb theta_q45_cyp1a2_clobazam_clb_and_n_desmethylclobazam_n_clb theta_q45_cyp2c19_clobazam_clb_and_n_desmethylclobazam_n_clb theta_q45_cyp2c9_clobazam_clb_and_n_desmethylclobazam_n_clb theta_q45_cyp2d6_clobazam_clb_and_n_desmethylclobazam_n_clb theta_q45_cyp3a4_clobazam_clb_and_n_desmethylclobazam_n_clb theta_q45_cyp3a5_clobazam_clb_and_n_desmethylclobazam_n_clb theta_ki0_cyp2b6_clobazam_clb_and_n_desmethylclobazam_n_clb theta_q331_cyp2c19_clobazam_clb_and_n_desmethylclobazam_n_clb theta_q322_cyp2c8_clobazam_clb_and_n_desmethylclobazam_n_clb theta_ki0_cyp2c9_clobazam_clb_and_n_desmethylclobazam_n_clb theta_q331_cyp2d6_clobazam_clb_and_n_desmethylclobazam_n_clb theta_ki0_cyp3a4_clobazam_clb_and_n_desmethylclobazam_n_clb cl_clobazam_clb_and_n_desmethylclobazam_n_clb v_clobazam_clb_and_n_desmethylclobazam_n_clb"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | B/P ratio | Kp | 0.58 |  |
@@ -53,6 +55,8 @@ Eltanameli B, Al Sahlawi S, Cristofoletti R. Physiologically Based Pharmacokinet
 | theta_ki0_cyp3a4 | theta_ki0_cyp3a4 | 2.5 |  |
 | CNB clearance decreases at increasing doses from | CL | 1.4 | L/h |
 | distribution volume | V | 77.0 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_clobazam/Clobazam_Eltanameli2025_reference/Clobazam_Eltanameli2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -242,5 +246,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bclobazam%5D%20Clobazam_Eltanameli2025_reference&body=Drug%3A%20clobazam%0ARecord%3A%20Clobazam_Eltanameli2025_reference%0APaper%3A%20Eltanameli_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_clobazam/Clobazam_Eltanameli2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bclobazam%5D%20Clobazam_Eltanameli2025_reference&amp;body=Drug%3A%20clobazam%0ARecord%3A%20Clobazam_Eltanameli2025_reference%0APaper%3A%20Eltanameli_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_clobazam%2FClobazam_Eltanameli2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 13:10 UTC</sub>

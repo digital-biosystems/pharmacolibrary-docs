@@ -1,7 +1,7 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A05A&quot;,&quot;href&quot;:&quot;atc/A05A.md&quot;},{&quot;label&quot;:&quot;chenodeoxycholic acid&quot;,&quot;href&quot;:&quot;drugs/drug_chenodeoxycholic_acid/&quot;},{&quot;label&quot;:&quot;Trottier_2013 \u00b7 PGx UGT2B4&quot;}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
-# UGT2B4 — PGx  <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> <span class="pk-badge pk-badge--neutral" title="glm-5.3-flash, gpt-oss-120b re-read this paper but extracted nothing for this record — no evidence for or against it. Primary extraction retained.">cross-check: no answer</span>
+# UGT2B4 — PGx  <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> <span class="pk-badge pk-badge--red" title="re-read by kimi-k3.1-pro (not confirmed, agreement 0.75), glm-5.3-flash (?, agreement 0.25), gpt-oss-120b (?, agreement 0.25). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -29,15 +29,22 @@ Trottier J et al., Profiling serum bile acid glucuronides…, Clinical pharmacol
   ·  DOI: [10.1038/clpt.2013.122](https://doi.org/10.1038/clpt.2013.122)
 
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--neutral">unchecked</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
+| `kimi-k3.1-pro` | not confirmed | 0.75 (3/4 fields) | 1 |
 | `glm-5.3-flash` | no answer | – | – (extracted nothing for this PGx record) |
 | `gpt-oss-120b` | no answer | – | – (extracted nothing for this PGx record) |
 
-_No second reader extracted anything for this PGx record; it is not cross-checked._
+<details><summary>1 field discrepancy</summary>
+
+| second reader | field | first reading | second reading | agreement |
+|---|---|---|---|---|
+| `kimi-k3.1-pro` | `mechanism` | metabolism | formation | mismatch |
+
+</details>
 
 <details class="legend">
 <summary>Cross-check definitions</summary>
@@ -57,6 +64,7 @@ _No second reader extracted anything for this PGx record; it is not cross-checke
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -68,5 +76,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bchenodeoxycholic_acid%5D%20pgx_Trottier_2013_UGT2B4_Q100&body=Drug%3A%20chenodeoxycholic_acid%0ARecord%3A%20pgx_Trottier_2013_UGT2B4_Q100%0APaper%3A%20Trottier_2013%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_chenodeoxycholic_acid/pgx_Trottier_2013_UGT2B4_Q100%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bchenodeoxycholic_acid%5D%20pgx_Trottier_2013_UGT2B4_Q100&amp;body=Drug%3A%20chenodeoxycholic_acid%0ARecord%3A%20pgx_Trottier_2013_UGT2B4_Q100%0APaper%3A%20Trottier_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_chenodeoxycholic_acid%2Fpgx_Trottier_2013_UGT2B4_Q100%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [chenodeoxycholic acid](drugs/drug_chenodeoxycholic_acid/)</sub>

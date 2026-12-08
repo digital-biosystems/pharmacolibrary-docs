@@ -54,7 +54,7 @@ Levonorgestrel is a synthetic progestin used for hormonal contraception and the 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:43 | 0:01 | 0/1/0 | 2/0/0 | 1/0/2 | 1,435/77 | einfracz / qwen3.8-27b | 16 | 1/15 | 16/0 | 0 |
+| 2026-12-07 19:07 | 0:01 | 0/1/0 | 2/0/0 | 1/0/2 | 4,096/108 | einfracz / qwen3.8-27b | 16 | 1/15 | 16/0 | 0 |
 
 ## Coverage
 
@@ -62,6 +62,16 @@ Levonorgestrel is a synthetic progestin used for hormonal contraception and the 
 - **screened:** 1  ·  **relevant:** 1
 - **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Reinecke_2016_PAGE.pdf` | Isabel Reinecke et al., Changes in endogenous estradiol concent…, PAGE (2016) | popPK | 10 |  |  | The paper describes a population PK model for levonorgestrel in humans, but no numeric parameter values (CL, V, Q, etc.) are provided in the evidence; only qualitative descriptions of the model structure are available. |
+
+<sub>queue written 2026-12-07 19:07 UTC</sub>
 
 ## Screened and excluded
 
@@ -74,6 +84,8 @@ Levonorgestrel is a synthetic progestin used for hormonal contraception and the 
 | PGx | Cherala_2014 | not_relevant | 0 | 0 | The study examines the effect of the drug levonorgestrel on CYP2C9 activity (a drug-drug interaction), rather than the effect of a genetic variant on the PK/PD of levonorgestrel. |
 | PGx | Cicali_2021 | not_relevant | 0 | 0 | The paper focuses on drug-drug interactions (CYP3A4 inhibitors/inducers) and physiological factors (BMI), reporting no pharmacogenomic effects of genetic variants on levonorgestrel PK. |
 | PGx | Cicali_2022 | not_relevant | 0 | 0 | The paper focuses on CYP3A4-mediated drug-drug interactions (DDIs) and physiologically-based pharmacokinetic modeling, not on genetic variants affecting levonorgestrel pharmacokinetics. |
+| popPK | Cicali_2023_PAGE | irrelevant | 1 | 1 | The paper is a PBPK modeling simulation of a subcutaneous implant, providing simulation outputs (mean plasma concentrations) rather than empirically extracted PK parameter values (CL, V, ka) for the drug itself. |
+| PGx | Cicali_2023_PAGE | not_relevant | 0 | 0 | The paper focuses on drug-drug interactions (CYP3A4 induction/inhibition) via rifampin/itraconazole, not pharmacogenomic variants or genotypes. |
 | popPK | Czarny_2019 | irrelevant | 0 | 0 | This is an in-vitro ecotoxicology study measuring the effect of levonorgestrel on algal growth, not a pharmacokinetic study of levonorgestrel disposition in an organism. |
 | popPK | Darwish_2014 | irrelevant | 1 | 0 | The study focuses on the population pharmacokinetic model for ethinyl estradiol (EE), not levonorgestrel, and no numerical PK parameters for levonorgestrel are reported in the evidence. |
 | PGx | Edelman_2012 | not_relevant | 0 | 0 | The paper studies the effect of the drug (COC) on CYP3A4 activity (midazolam clearance) in obese women, but does not report on genetic variants or genotypes affecting levonorgestrel PK/PD. |
@@ -112,8 +124,10 @@ Levonorgestrel is a synthetic progestin used for hormonal contraception and the 
 | PGx | Pinter_2003 | not_relevant | 0 | 0 | The study investigates the effect of VDR genotype on bone metabolism markers, not on the pharmacokinetic or pharmacodynamic parameters of levonorgestrel itself. |
 | PGx | Porsová-Dutoit_2006 | not_relevant | 0 | 0 | The text is a general review of male hormonal contraception principles and methods, containing no data on gene variants or genotypes affecting levonorgestrel pharmacokinetics or pharmacodynamics. |
 | PGx | Purohit_2025 | not_relevant | 0 | 0 | The paper investigates drug-drug interactions of ritlecitinib, not the effect of gene variants or genotypes on levonorgestrel pharmacokinetics. |
+| popPK | Reinecke_2016_PAGE | relevant | 10 | 0 | The paper describes a population PK model for levonorgestrel in humans, but no numeric parameter values (CL, V, Q, etc.) are provided in the evidence; only qualitative descriptions of the model structure are available. |
 | popPK | Reinecke_2017 | relevant | 10 | 0 | The paper describes a population PK analysis for levonorgestrel, but no specific quantitative parameter values (CL, V, etc.) are present in the provided evidence text. |
 | popPK | Reinecke_2018 | relevant | 10 | 3 | The paper describes an integrated population PK analysis for levonorgestrel, but the abstract provided does not list specific numeric parameter values (CL, V, etc.), which are likely in the main text or tables not included in the evidence. |
+| popPK | Reinecke_2019_PAGE | relevant | 9 | 2 | The paper describes an integrated population PK model for levonorgestrel and reports derived exposure metrics (daily doses, serum concentrations), but the specific compartmental PK parameter estimates (CL, V, Q, ka) are not explicitly listed in the provided text. |
 | PGx | Roberts_2021 | not_relevant | 0 | 0 | The paper assesses a drug-drug interaction (pharmacokinetic) involving dolutegravir, not a gene variant/genotype. |
 | PGx | Rordorf_2005 | not_relevant | 0 | 0 | The paper reports the pharmacokinetics of lumiracoxib, not levonorgestrel. |
 | PGx | Sabo_2015 | not_relevant | 0 | 0 | The paper reports a drug-drug interaction (faldaprevir) affecting pharmacokinetics, not a pharmacogenomic effect (gene variant/genotype) on levonorgestrel. |

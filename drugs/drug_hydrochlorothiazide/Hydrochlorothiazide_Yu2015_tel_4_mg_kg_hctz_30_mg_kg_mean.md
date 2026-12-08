@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C03A&quot;,&quot;href&quot;:&quot;atc/C03A.md&quot;},{&quot;label&quot;:&quot;hydrochlorothiazide&quot;,&quot;href&quot;:&quot;drugs/drug_hydrochlorothiazide/&quot;},{&quot;label&quot;:&quot;Yu_2015 \u00b7 tel_4_mg_kg_hctz_30_mg_kg_mean&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Hydrochlorothiazide_Hao2014_tel_8_mg_kg_and_hctz_30_mg_kg_me&quot;,&quot;label&quot;:&quot;Hao_2014_tel_8_mg_kg_and_hctz_30_mg_kg_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Hao2014_tel_8_mg_kg_and_hctz_30_mg_kg_me.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Hydrochlorothiazide_Hao2014_tel_2_mg_kg_and_hctz_7_5_mg_kg_m&quot;,&quot;label&quot;:&quot;Hao_2014_tel_2_mg_kg_and_hctz_7_5_mg_kg_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Hao2014_tel_2_mg_kg_and_hctz_7_5_mg_kg_m.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Hydrochlorothiazide_Hao2014_tel_2_mg_kg_or_hctz_7_5_mg_kg_me&quot;,&quot;label&quot;:&quot;Hao_2014_tel_2_mg_kg_or_hctz_7_5_mg_kg_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Hao2014_tel_2_mg_kg_or_hctz_7_5_mg_kg_me.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Hydrochlorothiazide_Hao2014_tel_8_mg_kg_or_hctz_30_mg_kg_mea&quot;,&quot;label&quot;:&quot;Hao_2014_tel_8_mg_kg_or_hctz_30_mg_kg_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Hao2014_tel_8_mg_kg_or_hctz_30_mg_kg_mea.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Hydrochlorothiazide_Prichard1985_reference&quot;,&quot;label&quot;:&quot;Prichard_1985_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Prichard1985_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hedaya_2015_DBP&quot;,&quot;label&quot;:&quot;Hedaya_2015 \u00b7 DBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_hydrochlorothiazide/pd_Hedaya_2015_DBP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hedaya_2015_SBP&quot;,&quot;label&quot;:&quot;Hedaya_2015 \u00b7 SBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_hydrochlorothiazide/pd_Hedaya_2015_SBP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Hydrochlorothiazide_Hao2014_tel_8_mg_kg_and_hctz_30_mg_kg_me&quot;,&quot;label&quot;:&quot;Hao_2014_tel_8_mg_kg_and_hctz_30_mg_kg_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Hao2014_tel_8_mg_kg_and_hctz_30_mg_kg_me.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Hydrochlorothiazide_Song2013_nlmixr2lib&quot;,&quot;label&quot;:&quot;Song_2013_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Song2013_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Hydrochlorothiazide_Hao2014_tel_2_mg_kg_and_hctz_7_5_mg_kg_m&quot;,&quot;label&quot;:&quot;Hao_2014_tel_2_mg_kg_and_hctz_7_5_mg_kg_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Hao2014_tel_2_mg_kg_and_hctz_7_5_mg_kg_m.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Hydrochlorothiazide_Hao2014_tel_2_mg_kg_or_hctz_7_5_mg_kg_me&quot;,&quot;label&quot;:&quot;Hao_2014_tel_2_mg_kg_or_hctz_7_5_mg_kg_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Hao2014_tel_2_mg_kg_or_hctz_7_5_mg_kg_me.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Hydrochlorothiazide_Hao2014_tel_8_mg_kg_or_hctz_30_mg_kg_mea&quot;,&quot;label&quot;:&quot;Hao_2014_tel_8_mg_kg_or_hctz_30_mg_kg_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Hao2014_tel_8_mg_kg_or_hctz_30_mg_kg_mea.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Hydrochlorothiazide_Prichard1985_reference&quot;,&quot;label&quot;:&quot;Prichard_1985_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Prichard1985_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hedaya_2015_DBP&quot;,&quot;label&quot;:&quot;Hedaya_2015 \u00b7 DBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_hydrochlorothiazide/pd_Hedaya_2015_DBP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hedaya_2015_SBP&quot;,&quot;label&quot;:&quot;Hedaya_2015 \u00b7 SBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_hydrochlorothiazide/pd_Hedaya_2015_SBP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -19,6 +19,8 @@ Yu D, Chen Y, Hao K. The pharmacokinetic-pharmacodynamic model of telmisartan an
 
 **Population:** spontaneously hypertensive rats · condition hypertension · age group adult.
 
+**Dosing:** 140, 280, 560 mg, oral, single.
+
 > **Species: rat.** This record comes from an animal study (rat), not from people. The values, the model and its simulation are shown as the paper reports them — they describe that system, not human pharmacology (read from the LLM relevance screen, p(non-human) 1.00).
 
 ## Model
@@ -31,12 +33,12 @@ Yu D, Chen Y, Hao K. The pharmacokinetic-pharmacodynamic model of telmisartan an
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cmax_hydrochlorothiazide tmax_hydrochlorothiazide cl_hydrochlorothiazide kabs_hydrochlorothiazide tlag_hydrochlorothiazide"></div>
+<div class="pk-prov-rows" hidden data-keys="cmax_hydrochlorothiazide t1_2z_hydrochlorothiazide cl_hydrochlorothiazide kabs_hydrochlorothiazide tlag_hydrochlorothiazide"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| Cmax (ng/mL) | Cmax | 914.8 | ng/mL |
-| T50 (day) | tmax | 2.4 | day |
+| Cmax (ng/mL) | Cmax | 602.1 | ng/mL |
+| T50 (day) | t1/2z | 2.7 | day |
 | mean creatinine clearan | CL | 3.0 | ml/min |
 | Ka (1/h) | kabs | 0.35 | 1/h |
 | mean absorption lag time | tlag | 4.0 | minutes |
@@ -57,7 +59,7 @@ Yu D, Chen Y, Hao K. The pharmacokinetic-pharmacodynamic model of telmisartan an
 
 **This paper's disposition core is incomplete.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Davies_1984, Hao_2014, Sundquist_1979) cannot stand in for this paper's evidence. Extracted — hydrochlorothiazide: Cmax 915 ng/mL, tmax 2.4 day, CL 3 ml/min, kabs 0.35 1/h, tlag 4 minutes.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Davies_1984, Hao_2014, Sundquist_1979) cannot stand in for this paper's evidence. Extracted — hydrochlorothiazide: Cmax 602 ng/mL, t1/2z 2.7 day, CL 3 ml/min, kabs 0.35 1/h, tlag 4 minutes.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of smax: this record has none, the second reading 1.42; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -67,8 +69,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| Cmax (ng/mL) | `Q32` · Cmax | 914.8 | ng/mL | 0.0009148 | kg/m3 | ng/ml | exact (1) | Yu_2015_table_1:row0:col3, Yu_2015_table_1:row0:col7 |
-| T50 (day) | `Q56` · tmax | 2.4 | day | 2.074e+05 | s | d | llm (0.6) | Yu_2015_table_1:row1:col3, Yu_2015_table_1:row1:col7 |
+| Cmax (ng/mL) | `Q32` · Cmax | 602.1 | ng/mL | 0.0006021 | kg/m3 | ng/ml | exact (1) | Yu_2015_table_1:row0:col3, Yu_2015_table_1:row0:col7 |
+| T50 (day) | `Q57` · t1/2z | 2.7 | day | 2.333e+05 | s | d | llm (0.6) | Yu_2015_table_1:row1:col3, Yu_2015_table_1:row1:col7 |
 | mean creatinine clearan | `Q22` · CL | 3.0 | ml/min | 5e-08 | m3/s | L/h | review_gapfill (0.7) | Davies_1984:review |
 | Ka (1/h) | `Q49` · kabs | 0.35 | 1/h | 9.722e-05 | 1/s | 1/h | review_gapfill (0.7) | Hao_2014:review |
 | mean absorption lag time | `Q83` · tlag | 4.0 | minutes | 240 | s | h | review_gapfill (0.7) | Sundquist_1979:review |
@@ -126,11 +128,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 2 |  |
+| C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Davies_1984:review'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Yu_2015_table_1:row0:col3', 'Yu_2015_table_1:row0:col7'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Hao_2014:review'] |
-| C5_dimension_Q56 | pass | [time] |  | ['Yu_2015_table_1:row1:col3', 'Yu_2015_table_1:row1:col7'] |
+| C5_dimension_Q57 | pass | [time] |  | ['Yu_2015_table_1:row1:col3', 'Yu_2015_table_1:row1:col7'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Sundquist_1979:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 3 | ['Davies_1984:review'] |
 | C8_topology | pass |  |  |  |
@@ -156,6 +159,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

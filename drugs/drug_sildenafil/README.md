@@ -21,7 +21,7 @@ Sildenafil is a phosphodiesterase 5 inhibitor prescribed primarily for erectile 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| sildenafil | parent | 474.576 | C22H30N6O4S | DrugBank | [5212](https://pubchem.ncbi.nlm.nih.gov/compound/5212) | Olguín_2017, Rhee_2022, Russo_2019, Yata_2026 |
+| sildenafil | parent | 474.576 | C22H30N6O4S | DrugBank | [5212](https://pubchem.ncbi.nlm.nih.gov/compound/5212) | Lammens_2021_PAGE, Olguín_2017, Rhee_2022, Russo_2019, Yata_2026 |
 | desmethylsildenafil | metabolite | 460.55 | — | the paper | — | Russo_2019 |
 | N-desmethyl sildenafil | metabolite | 460.6 | — | the paper | — | Rhee_2022 |
 
@@ -47,8 +47,16 @@ Sildenafil is a phosphodiesterase 5 inhibitor prescribed primarily for erectile 
 | <span class="pk-rf" hidden data-species="rabbit" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [↳ final_final_model_pregnant_rabbits_rse](drugs/drug_sildenafil/Sildenafil_Russo2019_final_final_model_pregnant_rabbits_rse.md) | — | parent + metabolite (no model) | 2 |  |  |
 | <span class="pk-rf" hidden data-species="dog" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q88 — no SI value to build from</sub> | [Yata_2026_reference](drugs/drug_sildenafil/Sildenafil_Yata2026_reference.md) | — | 1-compartment (no model) | 8 | Yata M et al., Population Pharmacokinetics of Sildenaf…, Journal of veterinary pharm… (2026) | [10.1111/jvp.70057](https://doi.org/10.1111/jvp.70057) |
 | <span class="pk-rf" hidden data-species="sheep" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [De_2021_reference](drugs/drug_sildenafil/Sildenafil_De2021_reference.md) | — | 1-compartment (no model) | 0 | De Bie FR et al., Pharmacokinetics and pharmacodynamics o…, Biomedicine & pharmacothera… (2021) | [10.1016/j.biopha.2021.112161](https://doi.org/10.1016/j.biopha.2021.112161) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Lammens_2021_PAGE_reference](drugs/drug_sildenafil/Sildenafil_Lammens2021_reference.md) | — | 1-compartment (no model) | 3 | Bart Lammens, A Physiologically Based Pharmacokinetic…, PAGE (2021) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Milligan_2002_reference](drugs/drug_sildenafil/Sildenafil_Milligan2002_reference.md) | — | 1-compartment (no model) | 0 | Milligan PA et al., A population pharmacokinetic analysis o…, British journal of clinical… (2002) | [10.1046/j.0306-5251.2001.00032.x](https://doi.org/10.1046/j.0306-5251.2001.00032.x) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Nauwelaerts_2022_PAGE_reference](drugs/drug_sildenafil/Sildenafil_Nauwelaerts2022_reference.md) | — | 1-compartment (no model) | 0 | Nina Nauwelaerts et al., Physiologically-Based Pharmacokinetic (…, PAGE (2022) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Olguín_2017_reference](drugs/drug_sildenafil/Sildenafil_Olgun2017_reference.md) | — | 1-compartment (no model) | 1 | Olguín HJ et al., Pharmacokinetics of sildenafil in child…, World journal of pediatrics… (2017) | [10.1007/s12519-017-0043-4](https://doi.org/10.1007/s12519-017-0043-4) |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Chanu_2013_ACoP_survival](drugs/drug_sildenafil/pd_Chanu_2013_ACoP_survival.md) | Survival ← sildenafil · time-to-event model | — | Pascal Chanu et al., Simulation Study of a Sildenaﬁl Surviva… (2013) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,24 +70,14 @@ Sildenafil is a phosphodiesterase 5 inhibitor prescribed primarily for erectile 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:20 | 0:05 | 5/3/0 | 0/0/0 | 0/0/0 | 11,344/739 | einfracz / qwen3.8-27b | 9 | 3/6 | 9/0 | 0 |
+| 2026-12-07 19:43 | 0:02 | 5/5/0 | 1/0/0 | 0/0/0 | 1,222/76 | einfracz / qwen3.8-27b | 9 | 3/6 | 9/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 88 matched, 20 returned
-- **screened:** 8  ·  **relevant:** 8
-- **records:** 8  ·  extracted 0  ·  needs review 5  ·  rejected 3  ·  stale 0
+- **screened:** 10  ·  **relevant:** 10
+- **records:** 10  ·  extracted 0  ·  needs review 5  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Kolar_2025_PAGE.pdf` | Jakob Kolar et al., Prediction of sildenafil concentrations…, PAGE (2025) | popPK | 6 |  |  | The paper describes a PBPK model for sildenafil based on clinical studies and reports optimized mechanistic parameters (enzyme constants, transport rates) and validation metrics, but does not explicitly list the final population-level PK estimates (CL, V, half-life) in the text. |
-
-<sub>queue written 2026-12-07 03:20 UTC</sub>
 
 ## Screened and excluded
 
@@ -90,9 +88,11 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Dresser_2000 | irrelevant | 0 | 0 | This is a general review of CYP3A4 drug interactions that mentions sildenafil only as an example of a drug causing hypotension when co-administered with inhibitors, without reporting any specific pharmacokinetic parameter values for sildenafil. |
 | popPK | Ehnes_2026 | irrelevant | 0 | 0 | The study investigates the effect of sildenafil on pulmonary diffusing capacity (DLCO) as a physiological response, not on its pharmacokinetic disposition parameters (CL, V, t1/2). |
 | popPK | Gonzalez_2019 | relevant | 10 | 1 | The paper describes a population PK model for sildenafil in premature infants, but specific numeric parameter estimates (CL, V, etc.) are not present in the provided evidence, only qualitative model descriptions and qualitative results. |
+| popPK | Hoeben_2018_PAGE | relevant | 8 | 0 | The study reports a pharmacokinetic model for sildenafil transfer with quantitative parameters (CLcot, kPE, Kppl), but the specific numeric values are not present in the provided abstract text. |
 | popPK | Khan_2004 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic study on myometrial relaxation and does not report pharmacokinetic parameters. |
 | PGx | Kolar_2025_PAGE | not_relevant | 0 | 0 | The paper describes a physiologically based pharmacokinetic (PBPK) model for sildenafil but does not report any analysis of genetic variants, genotypes, or phenotypes affecting PK or PD parameters. |
 | popPK | Kumar_2020 | irrelevant | 0 | 0 | The study is a clinical trial assessing the efficacy of sildenafil for acute kidney injury prevention, reporting clinical outcomes and biomarkers rather than quantitative pharmacokinetic parameters (CL, V, etc.) for sildenafil. |
+| popPK | Lee_2016_PAGE | irrelevant | 1 | 1 | This study reports only in-vitro permeability (Papp) data and does not provide any quantitative systemic pharmacokinetic parameters (such as clearance, volume of distribution, or half-life) for sildenafil. |
 | popPK | Lee_2023 | irrelevant | 1 | 1 | The study focuses on a novel analog (malonyl-sildenafil) and lacks any quantitative PK parameters (CL, V, etc.) for sildenafil itself. |
 | popPK | Läer_2019 | irrelevant | 4 | 0 | The paper is a review or methodological guide using sildenafil as a conceptual example for PBPK simulation in pediatrics, without providing original quantitative PK parameter values in the evidence. |
 | popPK | Medina_2000 | irrelevant | 0 | 0 | This is an in-vitro mechanistic study on isolated blood vessels, not a pharmacokinetic study reporting disposition parameters. |
@@ -105,4 +105,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsildenafil%5D&amp;body=Drug%3A%20sildenafil%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sildenafil%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 09:06 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 12:48 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Hexachlorobenzene&quot;,&quot;href&quot;:&quot;drugs/toxin_hexachlorobenzene/&quot;},{&quot;label&quot;:&quot;Schlechtriem_2017 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Hexachlorobenzene_Verner2008_reference&quot;,&quot;label&quot;:&quot;Verner_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_hexachlorobenzene/Hexachlorobenzene_Verner2008_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Hexachlorobenzene_Verner2008_reference&quot;,&quot;label&quot;:&quot;Verner_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_hexachlorobenzene/Hexachlorobenzene_Verner2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Hexachlorobenzene uptake rate parameter kuptake (8/week) was extracted incorrectly and mislabelled as first-order, while the 1C model lacks a half-life.
 
 <div class="pk-model-meta" hidden drug="Hexachlorobenzene" model-id="Hexachlorobenzene_Schlechtriem2017_reference" status="rejected" stale="false" population="rainbow trout (Oncorhynchus mykiss)" measured-compound="Hexachlorobenzene" parameterization="mechanistic" topology="1C"></div>
 
@@ -52,9 +52,13 @@ Schlechtriem C, Böhm L, Bebon R, Bruckert HJ, Düring RA. Fish bioconcentration
 
 ### Reviewer guidance
 
+**Hexachlorobenzene uptake rate parameter kuptake (8/week) was extracted incorrectly and mislabelled as first-order, while the 1C model lacks a half-life.**
+
+The abstract-only record treats the 'uptake period' of 8 weeks as a first-order rate constant, which creates a dimension mismatch because a period has units of time [T] whereas a first-order constant requires 1/[T]. Additionally, the second reader disagreed with the extracted value of 12040 L/kg for the normalised volume of distribution (Vnorm), recording it as null instead, indicating the value may not be supported by the source text. Extracted — hexachlorobenzene: kuptake 8 week, Vnorm 1.2e+04 L/kg.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of otp (bcf: this record has 12040, the second reading none; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

@@ -37,7 +37,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 21:02 | 0:25 | 0/0/0 | 1/1/0 | 0/0/0 | 43,672/2,446 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 08:19 | 0:01 | 0/0/0 | 1/1/0 | 0/0/0 | 1,675/92 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
@@ -46,11 +46,22 @@ _not available_
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Duong_2023_PAGE.pdf` | Janna K Duong et al., A dermal physiologically-based pharmaco…, PAGE (2023) | popPK | 8 |  |  | The paper describes a PBPK model for clobetasol propionate with quantitative PK implications (AUC, exposure predictions), but specific numeric parameter values (CL, V, ka, etc.) are not listed in the provided evidence text, likely residing in the poster's graphs or supplementary material. |
+
+<sub>queue written 2026-12-07 08:19 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Cechin_2014 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of NF-κB activation inhibition by glucocorticoids, not a pharmacokinetic study reporting disposition parameters. |
+| popPK | Duong_2023_PAGE | relevant | 8 | 2 | The paper describes a PBPK model for clobetasol propionate with quantitative PK implications (AUC, exposure predictions), but specific numeric parameter values (CL, V, ka, etc.) are not listed in the provided evidence text, likely residing in the poster's graphs or supplementary material. |
 | popPK | Rath_2022 | irrelevant | 0 | 0 | The study focuses on pharmacodynamic potency (Emax) via the vasoconstrictor assay, not pharmacokinetic parameters (CL, V, ka). |
 | popPK | Suzuki_2015 | irrelevant | 0 | 0 | The study focuses on environmental monitoring and in vitro receptor agonist potency, not pharmacokinetic disposition parameters. |
 | popPK | Tapfumaneyi_2022 | irrelevant | 0 | 0 | The study focuses on pharmacodynamic potency classification using an Emax model for skin blanching, not pharmacokinetic disposition parameters (CL, V, t1/2) for clobetasol. |
@@ -62,5 +73,5 @@ _not available_
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bclobetasol%5D&body=Drug%3A%20clobetasol%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_clobetasol/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bclobetasol%5D&amp;body=Drug%3A%20clobetasol%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_clobetasol%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

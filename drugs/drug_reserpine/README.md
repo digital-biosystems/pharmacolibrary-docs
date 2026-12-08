@@ -22,6 +22,7 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [ZarzosoFoj_2024_PAGE_2_NT](drugs/drug_reserpine/pd_ZarzosoFoj_2024_PAGE_2_NT.md) | neurotransmitters (NT) ← reserpine · delayed effect through transit (transduction) compartments | — | Javier Zarzoso-Foj et al., Pharmacometric characterization of the…, PAGE (2024) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span> | [Alfosea-Cuadrado_2024_MA](drugs/drug_reserpine/pd_Alfosea_Cuadrado_2024_MA.md) | monoamines (MAs) ← reserpine · indirect response — drug stimulates the loss of monoamines (MAs) | — | Alfosea-Cuadrado GM et al., Population Pharmacokinetic-Pharmacodyna…, Pharmaceutics (2024) | [10.3390/pharmaceutics16081101](https://doi.org/10.3390/pharmaceutics16081101) |
 
 <details class="legend">
@@ -36,7 +37,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 12:49 | 7:00 | 0/0/0 | 0/1/0 | 0/0/0 | 232,750/9,953 | ollama / qwen3.8:27b-mtp-q8_0 | 10 | 3/11 | 10/0 | 0 |
+| 2026-12-07 06:55 | 0:15 | 0/0/0 | 1/1/0 | 0/0/0 | 8,232/2,714 | einfracz / qwen3.8-27b | 10 | 3/11 | 10/0 | 0 |
 
 ## Coverage
 
@@ -47,10 +48,11 @@ _not available_
 
 ## Full-text requests
 
-_25 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_26 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `ZarzosoFoj_2024_PAGE_2.pdf` | Javier Zarzoso-Foj et al., Pharmacometric characterization of the…, PAGE (2024) | popPK | 8 |  |  | The study reports a population PK model for reserpine in rats with numeric values for absorption (ka1, Tk02) and PD parameters, but standard disposition parameters (CL, V) are not explicitly provided in the text. |
 | `Darchen_1989.pdf` | Darchen F et al., Reserpine binding to chromaffin granule…, Biochemistry (1989) | pd | 5 | [10.1021/bi00430a040](https://doi.org/10.1021/bi00430a040) | [2719928](https://www.ncbi.nlm.nih.gov/pubmed/2719928) | metadata signals extractable PD data (EC50) |
 | `Langeloh_1987.pdf` | Langeloh A et al., The mechanism of the 3H-noradrenaline r…, Naunyn-Schmiedeberg's archi… (1987) | pd | 5 | [10.1007/BF00165750](https://doi.org/10.1007/BF00165750) | [3444477](https://www.ncbi.nlm.nih.gov/pubmed/3444477) | metadata signals extractable PD data (IC50) |
 | `Shenker_1983.pdf` | Shenker A et al., Enhanced serotonin-stimulated adenylate…, Life sciences (1983) | pd | 5 | [10.1016/0024-3205(83)90763-4](https://doi.org/10.1016/0024-3205(83)90763-4) | [6573550](https://www.ncbi.nlm.nih.gov/pubmed/6573550) | metadata signals extractable PD data (EC50) |
@@ -77,7 +79,7 @@ _25 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Yabuuchi_1977.pdf` | Yabuuchi Y, The beta-adrenoceptor stimulant propert…, British journal of pharmaco… (1977) | pd | 4 | [10.1111/j.1476-5381.1977.tb07543.x](https://doi.org/10.1111/j.1476-5381.1977.tb07543.x) | [23191](https://www.ncbi.nlm.nih.gov/pubmed/23191) | metadata signals extractable PD data (EC50) |
 | `Wang_2001.pdf` | Wang E et al., Quantitative distinctions of active sit…, Chemical research in toxico… (2001) | pgx | 7 | [10.1021/tx010125x](https://doi.org/10.1021/tx010125x) | [11743742](https://www.ncbi.nlm.nih.gov/pubmed/11743742) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-06 12:45 UTC</sub>
+<sub>queue written 2026-12-07 06:55 UTC</sub>
 
 ## Screened and excluded
 
@@ -274,6 +276,7 @@ _25 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Yabuuchi_1977 | irrelevant | 0 | 0 | no_text gate: only 129 chars of text extracted (&lt; 400) |
 | PD | Yabuuchi_1977 | not_relevant | 0 | 0 | The paper investigates the pharmacological properties of OPC-2009, not reserpine, and does not report any exposure-response or dose-response data for reserpine. |
 | PGx | Yaguchi_2018 | not_relevant | 0 | 0 | The paper investigates the role of the ABCG2 transporter in estrogen-induced cell proliferation in cancer cells, using reserpine as a tool compound, but does not report pharmacogenomic effects on reserpine's PK or PD parameters. |
+| popPK | ZarzosoFoj_2024_PAGE_2 | relevant | 8 | 4 | The study reports a population PK model for reserpine in rats with numeric values for absorption (ka1, Tk02) and PD parameters, but standard disposition parameters (CL, V) are not explicitly provided in the text. |
 | PGx | Zhanel_2003 | not_relevant | 0 | 0 | The paper studies bacterial resistance mechanisms in Streptococcus pneumoniae, not human pharmacogenomics or PK/PD parameters of reserpine. |
 | popPK | Zhang_2018 | irrelevant | 0 | 0 | The study focuses on the PK/PD of danofloxacin in an in vitro model, and reserpine is only mentioned as a negative control for efflux pumps, not as the subject drug. |
 | PD | Zhang_2018 | not_relevant | 0 | 0 | The paper focuses on danofloxacin PK/PD and resistance; reserpine is only mentioned as a negative control for efflux pumps with no PD or exposure-response analysis performed. |
@@ -291,5 +294,5 @@ _25 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Breserpine%5D&body=Drug%3A%20reserpine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_reserpine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Breserpine%5D&amp;body=Drug%3A%20reserpine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_reserpine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01E&quot;,&quot;href&quot;:&quot;atc/L01E.md&quot;},{&quot;label&quot;:&quot;dacomitinib&quot;,&quot;href&quot;:&quot;drugs/drug_dacomitinib/&quot;},{&quot;label&quot;:&quot;Ruiz-Garcia_2020 \u00b7 estimate_rse&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dacomitinib_RuizGarcia2020_estimate_rse&quot;,&quot;label&quot;:&quot;Ruiz-Garcia_2020_estimate_rse&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_estimate_rse.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Dacomitinib_RuizGarcia2020_parameter_estimate&quot;,&quot;label&quot;:&quot;Ruiz-Garcia_2020_parameter_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_parameter_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dacomitinib_Giri2015_reference&quot;,&quot;label&quot;:&quot;Giri_2015_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dacomitinib/Dacomitinib_Giri2015_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -6,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> MTT has no unit.
+> T3_topology_template.
 
 <div class="pk-model-meta" hidden drug="dacomitinib" model-id="Dacomitinib_RuizGarcia2020_estimate_rse" status="needs_review" stale="false" population="healthy volunteers" measured-compound="dacomitinib" parameterization="mechanistic" topology="1C"></div>
 
@@ -22,15 +23,17 @@ Ruiz-Garcia A, Tan W, Li J, Haughey M, Masters J, Hibma J et al. Pharmacokinetic
 
 ## Model
 
-**Structure:** 1-compartment; no model was built for this record.  
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
 **Parameters:** 8 extracted.  
-**Availability:** No model was generated from this record.
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_estimate_rse/Dacomitinib_RuizGarcia2020_estimate_rse.svg" alt="Dacomitinib_RuizGarcia2020_estimate_rse diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_dacomitinib v_dacomitinib q_dacomitinib vss_dacomitinib mtt_dacomitinib kabs_dacomitinib fab_dacomitinib tlag_dacomitinib"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_dacomitinib v_dacomitinib q_dacomitinib vss_dacomitinib mtt_dacomitinib kabs_dacomitinib fab_dacomitinib tlag_dacomitinib equation_variable_dacomitinib"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
@@ -42,6 +45,7 @@ Ruiz-Garcia A, Tan W, Li J, Haughey M, Masters J, Hibma J et al. Pharmacokinetic
 | ka (h−1) | kabs | 0.0246 | h−1 | 12.48 |
 | F | Fab | 1 |  |  |
 | tlag (h) | tlag | 0.749 | h | 8.278 |
+| * F1 | equation variable | 0.455 |  | 2.077 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_estimate_rse/Dacomitinib_RuizGarcia2020_estimate_rse_provenance.json" list="off"></dbs-provenance></details>
 
@@ -57,13 +61,13 @@ Ruiz-Garcia A, Tan W, Li J, Haughey M, Masters J, Hibma J et al. Pharmacokinetic
 
 ### Reviewer guidance
 
-**MTT has no unit.**
+**T3_topology_template.**
 
-Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (MTT), so that value has no SI equivalent. Extracted — dacomitinib: CL 29.2 L/h, V 131 L, Q 19.9 L/h, Vss 2.3e+03 L, MTT 6.91 h, kabs 0.0246 h−1, Fab 1, tlag 0.749 h.
+Extracted — dacomitinib: CL 29.2 L/h, V 131 L, Q 19.9 L/h, Vss 2.3e+03 L, MTT 6.91 h, kabs 0.0246 h−1, Fab 1, tlag 0.749 h.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on `parameters[cl].value`: this record has 29.2, the second reading 28.4; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -73,10 +77,11 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on `paramet
 | V (L) | `Q61` · V | 131 | L | 0.131 | m3 | l | 10.840 | exact (1) | Ruiz-Garcia_2020_table_3:row3:col1, Ruiz-Garcia_2020_table_3:row3:col2, Ruiz-Garcia_2020_table_3:row3:col3, Ruiz-Garcia_2020_table_3:row3:col4, Ruiz-Garcia_2020_table_3:row3:col5 |
 | Q (L/h) | `Q30` · Q | 19.9 | L/h | 5.528e-06 | m3/s | l/h | 16.583 | exact (1) | Ruiz-Garcia_2020_table_3:row4:col1, Ruiz-Garcia_2020_table_3:row4:col2, Ruiz-Garcia_2020_table_3:row4:col3, Ruiz-Garcia_2020_table_3:row4:col4, Ruiz-Garcia_2020_table_3:row4:col5 |
 | Vss (L) | `Q65` · Vss | 2300 | L | 2.3 | m3 | l | 16.783 | exact (1) | Ruiz-Garcia_2020_table_3:row5:col1, Ruiz-Garcia_2020_table_3:row5:col2, Ruiz-Garcia_2020_table_3:row5:col3, Ruiz-Garcia_2020_table_3:row5:col4, Ruiz-Garcia_2020_table_3:row5:col5 |
-| MTT (h) | `Q81` · MTT | 6.91 | h |  |  | h | 5.731 | exact (1) | Ruiz-Garcia_2020_table_3:row6:col1 |
+| MTT (h) | `Q81` · MTT | 6.91 | h | 2.488e+04 | s | h | 5.731 | exact (1) | Ruiz-Garcia_2020_table_3:row6:col1 |
 | ka (h−1) | `Q49` · kabs | 0.0246 | h−1 | 6.833e-06 | 1/s | 1/h | 12.48 | exact (1) | Ruiz-Garcia_2020_table_3:row7:col1, Ruiz-Garcia_2020_table_3:row7:col2, Ruiz-Garcia_2020_table_3:row7:col3, Ruiz-Garcia_2020_table_3:row7:col5 |
 | F | `Q40` · Fab | 1 |  |  |  |  |  | exact (1) | Ruiz-Garcia_2020_table_3:row8:col1, Ruiz-Garcia_2020_table_3:row8:col2, Ruiz-Garcia_2020_table_3:row8:col3, Ruiz-Garcia_2020_table_3:row8:col4, Ruiz-Garcia_2020_table_3:row8:col5 |
 | tlag (h) | `Q83` · tlag | 0.749 | h | 2696 | s | h | 8.278 | exact (1) | Ruiz-Garcia_2020_table_3:row9:col3 |
+| * F1 | `Q900` · equation variable | 0.455 |  | 0.455 |  |  | 2.077 | llm_corrected (0.6) | Ruiz-Garcia_2020_table_3:row11:col4, Ruiz-Garcia_2020_table_3:row11:col5 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -85,10 +90,12 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on `paramet
 
 ## Departures & gaps
 
+**Deviations:**
+- `topology_from_parameters`: topology 1C but the record's peripheral parameters describe 2 compartment(s) — built as 2C
+- `vp_from_vss`: Vdp = Vss − V1 = 2300 − 131 = 2169 L (not reported; derived from the paper's Vss)
+
 **Interpretation flags:**
-- column 'estimate (rse%)' classified 'rse' by the LLM but kept as the estimate: the header names the point value
 - dropped unlinked row (NIL): 'D2 (h)' — extend the ontology if this is a real PK parameter (source ['Ruiz-Garcia_2020_table_3:row10:col4', 'Ruiz-Garcia_2020_table_3:row10:col5'])
-- dropped duplicate Q40 ('* F1', value '0.455') — already have one for this compound
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=dacomitinib
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - population split: 'estimate (rse%)' subgroup of Ruiz-Garcia_2020 (paper reports 2 populations: estimate (rse%), parameter estimate)
@@ -138,13 +145,26 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Ruiz-Garcia_2020_table_3:row7:col1', 'Ruiz-Garcia_2020_table_3:row7:col2', 'Ruiz-Garcia_2020_table_3:row7:col3', 'Ruiz-Garcia_2020_table_3:row7:col5'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Ruiz-Garcia_2020_table_3:row3:col1', 'Ruiz-Garcia_2020_table_3:row3:col2', 'Ruiz-Garcia_2020_table_3:row3:col3', 'Ruiz-Garcia_2020_table_3:row3:col4', 'Ruiz-Garcia_2020_table_3:row3:col5'] |
 | C5_dimension_Q65 | pass | [length] ** 3 |  | ['Ruiz-Garcia_2020_table_3:row5:col1', 'Ruiz-Garcia_2020_table_3:row5:col2', 'Ruiz-Garcia_2020_table_3:row5:col3', 'Ruiz-Garcia_2020_table_3:row5:col4', 'Ruiz-Garcia_2020_table_3:row5:col5'] |
+| C5_dimension_Q81 | pass | [time] |  | ['Ruiz-Garcia_2020_table_3:row6:col1'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Ruiz-Garcia_2020_table_3:row9:col3'] |
-| C5_unit_missing_Q81 | fail | [time] | h | ['Ruiz-Garcia_2020_table_3:row6:col1'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 29.2 | ['Ruiz-Garcia_2020_table_3:row2:col1', 'Ruiz-Garcia_2020_table_3:row2:col2', 'Ruiz-Garcia_2020_table_3:row2:col3', 'Ruiz-Garcia_2020_table_3:row2:col4', 'Ruiz-Garcia_2020_table_3:row2:col5'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 29.2 L/h | ['Ruiz-Garcia_2020_table_3:row2:col1', 'Ruiz-Garcia_2020_table_3:row2:col2', 'Ruiz-Garcia_2020_table_3:row2:col3', 'Ruiz-Garcia_2020_table_3:row2:col4', 'Ruiz-Garcia_2020_table_3:row2:col5'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 131 L | ['Ruiz-Garcia_2020_table_3:row3:col1', 'Ruiz-Garcia_2020_table_3:row3:col2', 'Ruiz-Garcia_2020_table_3:row3:col3', 'Ruiz-Garcia_2020_table_3:row3:col4', 'Ruiz-Garcia_2020_table_3:row3:col5'] |
 | C9_phys_window_Q65 | pass | volume within physiological range | 2.3e+03 L | ['Ruiz-Garcia_2020_table_3:row5:col1', 'Ruiz-Garcia_2020_table_3:row5:col2', 'Ruiz-Garcia_2020_table_3:row5:col3', 'Ruiz-Garcia_2020_table_3:row5:col4', 'Ruiz-Garcia_2020_table_3:row5:col5'] |
+
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | C_central (measured=dacomitinib) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered | all structural parameters accounted for |
+| T3_topology_template |  | fail | 1C → PK_1C* | PK_2C_enteral | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
+| T1_cmax | reference | skipped | 873.5 | 1.887e-05 | unresolved concentration unit (exp '%', sim 'kg/m3') |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -159,20 +179,71 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_estimate_rse/Dacomitinib_RuizGarcia2020_estimate_rse_modelica.zip" download>Dacomitinib_RuizGarcia2020_estimate_rse_modelica.zip</a> <span class="pk-size">(4.5 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_estimate_rse/Dacomitinib_RuizGarcia2020_estimate_rse_fmi.zip" download>Dacomitinib_RuizGarcia2020_estimate_rse_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_estimate_rse/Dacomitinib_RuizGarcia2020_estimate_rse_matlab.zip" download>Dacomitinib_RuizGarcia2020_estimate_rse_matlab.zip</a> <span class="pk-size">(4.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_estimate_rse/Dacomitinib_RuizGarcia2020_estimate_rse_matlab_simbio.zip" download>Dacomitinib_RuizGarcia2020_estimate_rse_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_estimate_rse/Dacomitinib_RuizGarcia2020_estimate_rse_sbml.zip" download>Dacomitinib_RuizGarcia2020_estimate_rse_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_estimate_rse/Dacomitinib_RuizGarcia2020_estimate_rse_cellml.zip" download>Dacomitinib_RuizGarcia2020_estimate_rse_cellml.zip</a> <span class="pk-size">(3.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_estimate_rse/Dacomitinib_RuizGarcia2020_estimate_rse_nlmixr2.zip" download>Dacomitinib_RuizGarcia2020_estimate_rse_nlmixr2.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
-<p>No model archives available.</p>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | compound | `MM` | 0.4699 | kg/mol |
+| input | dosing | `F` | 1 | 1 |
+| input | dosing | `Tlag` | 2696 | s |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 4.5e-05 | kg |
+| input | model | `Cl` | 8.111e-06 | m3/s |
+| input | model | `VdPerKg` | 0.001871 | m3/kg |
+| input | model | `VdpPerKg` | 0.03099 | m3/kg |
+| input | model | `k12` | 5.528e-06 | m3/s |
+| input | model | `k21` | 5.528e-06 | m3/s |
+| input | model | `ka` | 6.833e-06 | 1/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `central.C` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Ruiz-Garcia A, Tan W, Li J, Haughey M, Masters J, Hibma J et al. Pharmacokinetic Models to Characterize the Absorption Phase and the Influence of a Proton Pump Inhibitor on the Overall Exposure of Dacomitinib. Pharmaceutics 12(4) (2020). [doi:10.3390/pharmaceutics12040330](https://doi.org/10.3390/pharmaceutics12040330)
+
+**This record:** Pharmacolibrary, model `Dacomitinib_RuizGarcia2020_estimate_rse`. <https://pharmacolibrary.github.io/#/drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_estimate_rse>
+
+```bibtex
+@misc{pharmacolibrary_DacomitinibRuizGarcia2020estimaterse,
+  title  = {{Pharmacolibrary model Dacomitinib_RuizGarcia2020_estimate_rse}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_estimate_rse},
+  note   = {Parameters from doi:10.3390/pharmaceutics12040330},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 45 mg, single dose, first-order absorption (ka 0.0246 /h, lag 44.9 min, F 1). Dose in the paper: 45 mg.
+
+<dbs-fmusim paramsurl="drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_estimate_rse/Dacomitinib_RuizGarcia2020_estimate_rse_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_estimate_rse/Dacomitinib_RuizGarcia2020_estimate_rse_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `Dacomitinib_RuizGarcia2020_estimate_rse_params.json` · controls `Dacomitinib_RuizGarcia2020_estimate_rse_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

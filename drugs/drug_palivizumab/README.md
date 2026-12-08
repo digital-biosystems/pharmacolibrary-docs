@@ -15,7 +15,7 @@ Palivizumab is a monoclonal antibody used to prevent severe respiratory syncytia
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.001</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">0.01</text><text x="184" y="34.0" font-size="11" text-anchor="end">Basu_2020 · CL</text><circle cx="510.8" cy="30.0" r="4" fill="#ef6c00"><title>Basu_2020 · CL: 0.00825 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Hardiansyah_2018_2 · CL</text><circle cx="510.8" cy="46.0" r="4" fill="#ef6c00"><title>Hardiansyah_2018_2 · CL: 0.00825 L/h</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.001</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">0.01</text><text x="184" y="34.0" font-size="11" text-anchor="end">Basu_2020 · CL</text><circle cx="510.8" cy="30.0" r="4" fill="#ef6c00"><title>Basu_2020 · CL: 0.00825 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Robbie_2012 · CL/F</text><circle cx="428.5" cy="46.0" r="4" fill="#ef6c00"><title>Robbie_2012 · CL/F: 0.004801 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Basu_2020 · V</text><circle cx="454.9" cy="30.0" r="4" fill="#ef6c00"><title>Basu_2020 · V: 5.713 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Robbie_2012 · V1/F</text><circle cx="404.1" cy="46.0" r="4" fill="#ef6c00"><title>Robbie_2012 · V1/F: 4.09 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -24,16 +24,26 @@ Palivizumab is a monoclonal antibody used to prevent severe respiratory syncytia
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Basu_2020_reference](drugs/drug_palivizumab/Palivizumab_Basu2020_reference.md) | — | 1-compartment (no model) | 2 | Basu S et al., Physiologically Based Pharmacokinetic M…, Frontiers in pharmacology (2020) | [10.3389/fphar.2020.00868](https://doi.org/10.3389/fphar.2020.00868) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — no disposition parameter from this paper; review-gap-f…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q99 — no SI value to build from</sub> | [Hardiansyah_2018_2_reference](drugs/drug_palivizumab/Palivizumab_Hardiansyah2018v2_reference.md) | — | 1-compartment (no model) | 2 | Hardiansyah D et al., Two-Pore Minimum Physiologically-based…, Pharmaceutical research (2018) | [10.1007/s11095-017-2292-2](https://doi.org/10.1007/s11095-017-2292-2) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: nonlinear topology</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 44.1%,…</sub> | [Robbie_2012_nlmixr2lib](drugs/drug_palivizumab/Palivizumab_Robbie2012_nlmixr2lib.md) | — | nonlinear / manual (no model) | 5 | Robbie GJ et al., Population pharmacokinetics of palivizu…, Antimicrobial agents and ch… (2012) | [10.1128/AAC.06446-11](https://doi.org/10.1128/AAC.06446-11) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [↳ reference](drugs/drug_palivizumab/Palivizumab_Robbie2012_reference.md) | — | 2-compartment (no model) | 7 (+4 cov.) |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Hardiansyah_2018_2_reference](drugs/drug_palivizumab/Palivizumab_Hardiansyah2018v2_reference.md) | — | 2-compartment (no model) | 4 | Hardiansyah D et al., Two-Pore Minimum Physiologically-based…, Pharmaceutical research (2018) | [10.1007/s11095-017-2292-2](https://doi.org/10.1007/s11095-017-2292-2) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [La_2013_reference](drugs/drug_palivizumab/Palivizumab_La2013_reference.md) | — | 1-compartment (no model) | 0 | La Via WV et al., Three monthly doses of palivizumab are…, Pulmonary pharmacology & th… (2013) | [10.1016/j.pupt.2013.03.007](https://doi.org/10.1016/j.pupt.2013.03.007) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Reuter_2019_reference](drugs/drug_palivizumab/Palivizumab_Reuter2019_reference.md) | — | nonlinear / manual (no model) | 0 | Reuter SE et al., Reducing Palivizumab Dose Requirements…, CPT: pharmacometrics & syst… (2019) | [10.1002/psp4.12364](https://doi.org/10.1002/psp4.12364) |
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Robbie_2012_reference](drugs/drug_palivizumab/Palivizumab_Robbie2012_reference.md) | — | 2-compartment (no model) | 7 (+4 cov.) | Robbie GJ et al., Population pharmacokinetics of palivizu…, Antimicrobial agents and ch… (2012) | [10.1128/AAC.06446-11](https://doi.org/10.1128/AAC.06446-11) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Broadbent_2020_RSV_titer](drugs/drug_palivizumab/pd_Broadbent_2020_RSV_titer.md) | RSV titer ← palivizumab · direct sigmoid Emax (Hill) effect | — | Broadbent L et al., Comparative Therapeutic Potential of AL…, Antimicrobial agents and ch… (2020) | [10.1128/AAC.02034-19](https://doi.org/10.1128/AAC.02034-19) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=palivizumab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: C1QA (activator), C1QB (activator), C1QC (activator), C1R (activator), FCGR1A (binder), FCGR2B (binder), FCGR3A (binder), FCGR3B (binder).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,26 +57,14 @@ Palivizumab is a monoclonal antibody used to prevent severe respiratory syncytia
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 12:07 | 16:15 | 2/3/0 | 1/0/0 | 0/0/0 | 607,793/52,737 | einfracz / qwen3.8-27b | 30 | 17/15 | 15/15 | 1 |
+| 2026-12-07 18:13 | 0:00 | 2/4/0 | 1/0/0 | 0/0/0 | 1,190/67 | einfracz / qwen3.8-27b | 30 | 17/15 | 15/15 | 1 |
 
 ## Coverage
 
 - **PubMed hits:** 94 matched, 82 returned
 - **screened:** 11  ·  **relevant:** 5
-- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
+- **records:** 6  ·  extracted 0  ·  needs review 2  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Gutfraind_2015.pdf` | Gutfraind A et al., Efficacy and optimization of palivizuma…, JAMA pediatrics (2015) | popPK | 8 | [10.1001/jamapediatrics.2014.3804](https://doi.org/10.1001/jamapediatrics.2014.3804) | [25706618](https://pubmed.ncbi.nlm.nih.gov/25706618) | The study involves a mathematical modeling study of the pharmacokinetics of palivizumab, but specific quantitative parameter values (CL, V) are not provided in the extracted evidence text. |
-| `Subramanian_1998.pdf` | Subramanian KN et al., Safety, tolerance and pharmacokinetics…, The Pediatric infectious di… (1998) | popPK | 6 | [10.1097/00006454-199802000-00006](https://doi.org/10.1097/00006454-199802000-00006) | [9493805](https://pubmed.ncbi.nlm.nih.gov/9493805) | The paper reports only concentration-time points and half-life for palivizumab but lacks a full compartmental or population PK parameter set (clearance CL, volume of distribution V). |
-| `Sáez-Llorens_1998.pdf` | Sáez-Llorens X et al., Safety and pharmacokinetics of an intra…, The Pediatric infectious di… (1998) | popPK | 5 | [10.1097/00006454-199809000-00007](https://doi.org/10.1097/00006454-199809000-00007) | [9779762](https://pubmed.ncbi.nlm.nih.gov/9779762) | The paper reports pharmacokinetic data and safety for palivizumab in infants, providing specific serum concentration values (peak and trough), but does not explicitly list derived quantitative disposition parameters like clearance (CL) or volume of distribution (V) in the text. |
-
-<sub>queue written 2026-11-20 11:55 UTC</sub>
 
 ## Screened and excluded
 
@@ -79,6 +77,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Anandhan_2023 | not_relevant | 0 | 0 | The paper focuses on in silico vaccine design and epitope prediction, containing no data on pharmacokinetics, pharmacodynamics, or pharmacogenomic effects of palivizumab. |
 | popPK | Claydon_2017 | irrelevant | 0 | 0 | The study measures neutralizing antibody titers (immunogenicity) rather than pharmacokinetic parameters, and mentions PK only qualitatively. |
 | popPK | Domachowske_2023 | irrelevant | 1 | 0 | The study focuses on the safety and PK of nirsevimab, using palivizumab only as a comparator; no quantitative PK parameters (CL, V, t1/2) for palivizumab are reported in the evidence. |
+| popPK | Fuhrmann_2017_PAGE | irrelevant | 2 | 0 | The paper is a review/comparison of various mAb models that discusses Palivizumab as a specific example but does not report original quantitative PK parameters for it. |
 | popPK | Gaboli_2014 | irrelevant | 0 | 0 | This is a Delphi consensus study on clinical indications for palivizumab use, containing no pharmacokinetic data or parameter values. |
 | PD | Gazumyan_2000 | not_relevant | 0 | 0 | The paper is a review of novel small-molecule RSV inhibitors and does not report pharmacodynamic or exposure-response data for palivizumab. |
 | popPK | Gilbert_2017 | irrelevant | 0 | 0 | The study concerns VRC01 for HIV-1 prevention and does not report pharmacokinetic parameters for palivizumab. |

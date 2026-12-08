@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Cinnamaldehyde&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cinnamaldehyde_Ji2015_reference&quot;,&quot;label&quot;:&quot;Ji_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cinnamaldehyde/Cinnamaldehyde_Ji2015_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cinnamaldehyde_Yuan1992_reference&quot;,&quot;label&quot;:&quot;Yuan_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cinnamaldehyde/Cinnamaldehyde_Yuan1992_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cinnamaldehyde_Yuan1992_reference&quot;,&quot;label&quot;:&quot;Yuan_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cinnamaldehyde/Cinnamaldehyde_Yuan1992_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cinnamaldehyde_Ji2015_reference&quot;,&quot;label&quot;:&quot;Ji_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cinnamaldehyde/Cinnamaldehyde_Ji2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Cinnamaldehyde
 
@@ -32,7 +32,7 @@ Cinnamaldehyde is the aldehyde that gives cinnamon its flavor and odor. Cinnamal
 
 ## Start here
 
-> **Yuan_1992_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> F344 rats. [Run it in the simulator](drugs/toxin_cinnamaldehyde/Cinnamaldehyde_Yuan1992_reference.md?tab=Simulation) · [record](drugs/toxin_cinnamaldehyde/Cinnamaldehyde_Yuan1992_reference.md)
+> **Yuan_1992_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> F344 rats. [Run it in the simulator](drugs/toxin_cinnamaldehyde/Cinnamaldehyde_Yuan1992_reference.md?tab=Simulation) · [record](drugs/toxin_cinnamaldehyde/Cinnamaldehyde_Yuan1992_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -40,8 +40,8 @@ Cinnamaldehyde is the aldehyde that gives cinnamon its flavor and odor. Cinnamal
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Ji_2015_reference](drugs/toxin_cinnamaldehyde/Cinnamaldehyde_Ji2015_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Ji B et al., Simultaneous determination of cinnamald…, Journal of chromatography.… (2015) | [10.1016/j.jchromb.2015.07.049](https://doi.org/10.1016/j.jchromb.2015.07.049) |
-| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Yuan_1992_reference](drugs/toxin_cinnamaldehyde/Cinnamaldehyde_Yuan1992_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Yuan JH et al., Toxicokinetics of cinnamaldehyde in F34…, Food and chemical toxicolog… (1992) | [10.1016/0278-6915(92)90109-x](https://doi.org/10.1016/0278-6915(92)90109-x) |
+| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Yuan_1992_reference](drugs/toxin_cinnamaldehyde/Cinnamaldehyde_Yuan1992_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Yuan JH et al., Toxicokinetics of cinnamaldehyde in F34…, Food and chemical toxicolog… (1992) | [10.1016/0278-6915(92)90109-x](https://doi.org/10.1016/0278-6915(92)90109-x) |
+| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: cross_check_disputed</sub> | [Ji_2015_reference](drugs/toxin_cinnamaldehyde/Cinnamaldehyde_Ji2015_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Ji B et al., Simultaneous determination of cinnamald…, Journal of chromatography.… (2015) | [10.1016/j.jchromb.2015.07.049](https://doi.org/10.1016/j.jchromb.2015.07.049) |
 
 ## Pharmacodynamics (PD)
 
@@ -68,7 +68,7 @@ Cinnamaldehyde is the aldehyde that gives cinnamon its flavor and odor. Cinnamal
 
 - **PubMed hits:** 181 matched, 122 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 2  ·  extracted 2  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

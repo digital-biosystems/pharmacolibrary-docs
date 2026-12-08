@@ -1,5 +1,5 @@
 {
- "dose_source": "library default",
+ "dose_source": "paper",
  "model_id": "Inositol_Phelps2016_reference",
  "molar_masses": {
   "central.C": 0.1801559
@@ -8,23 +8,29 @@
  "observables": [
   "central.C"
  ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  700.0,
+  2800.0,
+  5600.0
+ ],
  "parameters": {
-  "Cl": 1.197777777777778e-06,
+  "Cl": 1.3202777777777777e-06,
   "F": 1.0,
   "MM": 0.1801559,
-  "VdPerKg": 0.0005610000000000001,
+  "VdPerKg": 0.0005115,
   "adminCount": 1.0,
   "adminDuration": 600.0,
-  "adminMass": 1e-05,
+  "adminMass": 0.0007,
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662025
+  "central.C": 660.000000066203
  },
  "reference_peaks": {
-  "central.C": 0.000252331389469703
+  "central.C": 0.01933565765524411
  },
- "stop_time": 115200.0,
+ "stop_time": 97200.0,
  "template": "PK_1C",
  "template_fmu": "PK_1C.fmu"
 }

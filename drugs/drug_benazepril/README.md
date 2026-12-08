@@ -65,7 +65,7 @@ Benazepril is an ACE inhibitor prescribed for hypertension, congestive heart fai
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 23:40 | 0:02 | 0/2/0 | 1/0/0 | 2/0/3 | 4,475/107 | einfracz / qwen3.8-27b | 8 | 8/0 | 1/7 | 0 |
+| 2026-12-07 11:35 | 0:01 | 0/2/0 | 1/0/0 | 2/0/3 | 5,048/112 | einfracz / qwen3.8-27b | 8 | 8/0 | 1/7 | 0 |
 
 ## Coverage
 
@@ -76,10 +76,11 @@ Benazepril is an ACE inhibitor prescribed for hypertension, congestive heart fai
 
 ## Full-text requests
 
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Schneider_2021_PAGE.pdf` | Benjamin K. Schneider et al., A Quantitative Systems Pharmacology Mod…, PAGE (2021) | popPK | 8 |  |  | The study models benazepril pharmacokinetics (via its active metabolite benazeprilat) in dogs, but the specific numeric parameter values (CL, V, ka, etc.) are not listed in the provided evidence text. |
 | `King_1997.pdf` | King JN et al., Pharmacokinetics of the angiotensin-con…, Xenobiotica; the fate of fo… (1997) | pd | 5 | [10.1080/004982597240181](https://doi.org/10.1080/004982597240181) | [9293618](https://www.ncbi.nlm.nih.gov/pubmed/9293618) | metadata signals extractable PD data (Emax) |
 | `King_1999.pdf` | King JN et al., Plasma angiotensin converting enzyme ac…, Journal of veterinary pharm… (1999) | pd | 5 | [10.1046/j.1365-2885.1999.00230.x](https://doi.org/10.1046/j.1365-2885.1999.00230.x) | [10651464](https://www.ncbi.nlm.nih.gov/pubmed/10651464) | metadata signals extractable PD data (Emax) |
 | `Manson_2025.pdf` | Manson E et al., Dose-exposure-response of CARDALIS® (be…, Journal of veterinary inter… (2025) | pd | 5 | [10.1111/jvim.17255](https://doi.org/10.1111/jvim.17255) | [39601373](https://www.ncbi.nlm.nih.gov/pubmed/39601373) | metadata signals extractable PD data (exposure-response) |
@@ -87,7 +88,7 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Serrano-Rodríguez_2017.pdf` | Serrano-Rodríguez JM et al., Pharmacokinetic/pharmacodynamic modelin…, Research in veterinary scie… (2017) | pd | 5 | [10.1016/j.rvsc.2017.03.016](https://doi.org/10.1016/j.rvsc.2017.03.016) | [28371693](https://www.ncbi.nlm.nih.gov/pubmed/28371693) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Toutain_2000.pdf` | Toutain PL et al., Benazeprilat disposition and effect in…, The Journal of pharmacology… (2000) | pd | 5 |  | [10688627](https://www.ncbi.nlm.nih.gov/pubmed/10688627) | metadata signals extractable PD data (pharmacodynamicmodel) |
 
-<sub>queue written 2026-12-06 23:40 UTC</sub>
+<sub>queue written 2026-12-07 11:35 UTC</sub>
 
 ## Screened and excluded
 
@@ -101,6 +102,7 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Manson_2025 | irrelevant | 0 | 0 | no_text gate: only 161 chars of text extracted (&lt; 400) |
 | popPK | Mochel_2015 | irrelevant | 0 | 0 | no_text gate: only 173 chars of text extracted (&lt; 400) |
 | popPK | Reinisch_2023 | relevant | 8 | 0 | The paper describes a PBPK and population PK model for benazepril/benazeprilat, but the specific numeric parameter values are not present in the provided evidence. |
+| popPK | Schneider_2021_PAGE | relevant | 8 | 0 | The study models benazepril pharmacokinetics (via its active metabolite benazeprilat) in dogs, but the specific numeric parameter values (CL, V, ka, etc.) are not listed in the provided evidence text. |
 | popPK | Serrano-Rodríguez_2017 | irrelevant | 0 | 0 | no_text gate: only 154 chars of text extracted (&lt; 400) |
 | popPK | Toutain_2000 | irrelevant | 0 | 0 | no_text gate: only 110 chars of text extracted (&lt; 400) |
 | PGx | Yu_2005 | not_relevant | 0 | 0 | The study reports no association between the gene polymorphisms and the blood pressure response to Benazepril treatment. |

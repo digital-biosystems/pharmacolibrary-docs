@@ -29,6 +29,7 @@ Epoetin alfa is a synthetic hormone that stimulates red blood cell production to
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Keller_2015_erythropoietin_effect](drugs/drug_erythropoietin/pd_Keller_2015_erythropoietin_effect.md) | erythropoietin effect ← darbepoetin · direct sigmoid Emax (Hill) effect | — | Keller F et al., Pharmacokinetic and pharmacodynamic con…, Expert opinion on drug meta… (2015) | [10.1517/17425255.2015.989832](https://doi.org/10.1517/17425255.2015.989832) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Uehlinger_1992_Hct](drugs/drug_erythropoietin/pd_Uehlinger_1992_Hct.md) | hematocrit ← recombinant alpha-human erythropoietin · indirect response — drug stimulates the production of hematocrit | — | Uehlinger DE et al., A pharmacodynamic model of erythropoiet…, Clinical pharmacology and t… (1992) | [10.1038/clpt.1992.10](https://doi.org/10.1038/clpt.1992.10) |
+| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Fan_2023_PAGE_erythropoiesis](drugs/drug_erythropoietin/pd_Fan_2023_PAGE_erythropoiesis.md) | erythropoiesis ← rHuEPO · indirect response — drug stimulates the production of erythropoiesis | — | Xiaoqing Fan et al., Pharmacokinetic and pharmacodynamic mod…, PAGE (2023) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Gaudard_2003_Macro](drugs/drug_erythropoietin/pd_Gaudard_2003_Macro.md) | percentage macrocytes ← serum erythropoietin · direct sigmoid Emax (Hill) effect | — | Gaudard A et al., Pharmacokinetic-pharmacodynamic modelli…, Clinical drug investigation (2003) | [10.2165/00044011-200323030-00003](https://doi.org/10.2165/00044011-200323030-00003) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Gaudard_2003_RetHct](drugs/drug_erythropoietin/pd_Gaudard_2003_RetHct.md) | reticulocyte haematocrit ← serum erythropoietin · direct sigmoid Emax (Hill) effect | — | Gaudard A et al., Pharmacokinetic-pharmacodynamic modelli…, Clinical drug investigation (2003) | [10.2165/00044011-200323030-00003](https://doi.org/10.2165/00044011-200323030-00003) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Gaudard_2003_sTfR](drugs/drug_erythropoietin/pd_Gaudard_2003_sTfR.md) | serum soluble transferrin receptor ← serum erythropoietin · direct sigmoid Emax (Hill) effect | — | Gaudard A et al., Pharmacokinetic-pharmacodynamic modelli…, Clinical drug investigation (2003) | [10.2165/00044011-200323030-00003](https://doi.org/10.2165/00044011-200323030-00003) |
@@ -36,6 +37,7 @@ Epoetin alfa is a synthetic hormone that stimulates red blood cell production to
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Varlet-Marie_2003_reticulocyte_count](drugs/drug_erythropoietin/pd_Varlet_Marie_2003_reticulocyte_count.md) | reticulocyte count ← recombinant human erythropoietin · direct sigmoid Emax (Hill) effect | — | Varlet-Marie E et al., Pharmacokinetic-pharmacodynamic modelli…, International journal of sp… (2003) | [10.1055/s-2003-39506](https://doi.org/10.1055/s-2003-39506) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Varlet-Marie_2003_sTfR](drugs/drug_erythropoietin/pd_Varlet_Marie_2003_sTfR.md) | serum levels of soluble transferrin receptors ← recombinant human erythropoietin · direct sigmoid Emax (Hill) effect | — | Varlet-Marie E et al., Pharmacokinetic-pharmacodynamic modelli…, International journal of sp… (2003) | [10.1055/s-2003-39506](https://doi.org/10.1055/s-2003-39506) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Varlet-Marie_2003_sTfR_SP](drugs/drug_erythropoietin/pd_Varlet_Marie_2003_sTfR_SP.md) | soluble transferrin receptors/serum proteins ratio ← recombinant human erythropoietin · direct sigmoid Emax (Hill) effect | — | Varlet-Marie E et al., Pharmacokinetic-pharmacodynamic modelli…, International journal of sp… (2003) | [10.1055/s-2003-39506](https://doi.org/10.1055/s-2003-39506) |
+| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Zhang_2023_PAGE_2_ERFE](drugs/drug_erythropoietin/pd_Zhang_2023_PAGE_2_ERFE.md) | Erythroferrone ← rHuEPO · indirect response — drug stimulates the production of Erythroferrone | — | Lin Zhang et al., Mechanism-based pharmacokinetic-pharmac…, PAGE (2023) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,7 +51,7 @@ Epoetin alfa is a synthetic hormone that stimulates red blood cell production to
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 21:18 | 13:55 | 2/3/0 | 2/7/0 | 0/0/0 | 215,184/45,624 | ollama / qwen3.8:27b-mtp-q8_0 | 10 | 3/7 | 9/1 | 0 |
+| 2026-12-07 12:01 | 0:01 | 2/3/0 | 2/9/0 | 0/0/0 | 2,903/28 | einfracz / qwen3.8-27b | 10 | 3/7 | 9/1 | 0 |
 
 ## Coverage
 
@@ -60,22 +62,14 @@ Epoetin alfa is a synthetic hormone that stimulates red blood cell production to
 
 ## Full-text requests
 
-_10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Chakraborty_2005.pdf` | Chakraborty A et al., Population pharmacokinetics of erythrop…, Journal of clinical pharmac… (2005) | popPK | 10 | [10.1177/0091270004269520](https://doi.org/10.1177/0091270004269520) | [15647412](https://pubmed.ncbi.nlm.nih.gov/15647412) | The paper reports a population PK model for erythropoietin with specific numeric values for clearance (1.86 L/h) and volume of distribution (27.8 L) in the text. |
-| `Gaudard_2003.pdf` | Gaudard A et al., Pharmacokinetic-pharmacodynamic modelli…, Clinical drug investigation (2003) | popPK | 10 | [10.2165/00044011-200323030-00003](https://doi.org/10.2165/00044011-200323030-00003) | [23340923](https://pubmed.ncbi.nlm.nih.gov/23340923) | The study reports quantitative population PK parameters for erythropoietin in humans, including half-lives (5.2 h, 35.8 h) and clearance (4.33 L/h), directly in the abstract. |
-| `Jolling_2004.pdf` | Jolling K et al., Population pharmacokinetic analysis of…, Journal of pharmaceutical s… (2004) | popPK | 10 | [10.1002/jps.20200](https://doi.org/10.1002/jps.20200) | [15503315](https://pubmed.ncbi.nlm.nih.gov/15503315) | The paper reports a population pharmacokinetic model for pegylated erythropoietin in rats with all numeric parameter values (CL, Vc, Q, Vp, Ka, Tlag, F) explicitly provided in the abstract. |
-| `Krzyzanski_2005.pdf` | Krzyzanski W et al., Pharmacokinetic and pharmacodynamic mod…, European journal of pharmac… (2005) | popPK | 10 | [10.1016/j.ejps.2005.06.010](https://doi.org/10.1016/j.ejps.2005.06.010) | [16102948](https://pubmed.ncbi.nlm.nih.gov/16102948) | The study reports quantitative PK parameters for erythropoietin in humans, including specific values for absorption rate (ka) and elimination rate (CL/Vd). |
-| `Olsson-Gisleskog_2007.pdf` | Olsson-Gisleskog P et al., Population pharmacokinetics meta-analys…, Clinical pharmacokinetics (2007) | popPK | 10 | [10.2165/00003088-200746020-00004](https://doi.org/10.2165/00003088-200746020-00004) | [17253886](https://pubmed.ncbi.nlm.nih.gov/17253886) | The paper reports a population PK model for erythropoietin with specific quantitative parameters (V=6L, CL 0.3-0.9 L/h, bioavailability 30-71%) directly in the abstract. |
-| `Woo_2007.pdf` | Woo S et al., Target-mediated pharmacokinetic and pha…, Journal of pharmacokinetics… (2007) | popPK | 10 | [10.1007/s10928-007-9074-0](https://doi.org/10.1007/s10928-007-9074-0) | [17943422](https://pubmed.ncbi.nlm.nih.gov/17943422) | The paper describes a target-mediated PK model for erythropoietin in rats, monkeys, and humans, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract text. |
-| `Reynaldo-Fernández_2018.pdf` | Reynaldo-Fernández G et al., Semi-mechanistic Pharmacokinetic/Pharma…, European journal of pharmac… (2018) | popPK | 9 | [10.1016/j.ejps.2018.04.047](https://doi.org/10.1016/j.ejps.2018.04.047) | [29729414](https://pubmed.ncbi.nlm.nih.gov/29729414) | The study reports a population PK model for erythropoietin in rabbits, but the specific numeric parameter values (CL, V, Q, etc.) are not present in the provided evidence text. |
-| `Varlet-Marie_2003.pdf` | Varlet-Marie E et al., Pharmacokinetic-pharmacodynamic modelli…, International journal of sp… (2003) | popPK | 9 | [10.1055/s-2003-39506](https://doi.org/10.1055/s-2003-39506) | [12784166](https://pubmed.ncbi.nlm.nih.gov/12784166) | The study reports quantitative PK parameters (clearance, half-life) for recombinant human erythropoietin in human athletes. |
 | `Keller_2015.pdf` | Keller F et al., Pharmacokinetic and pharmacodynamic con…, Expert opinion on drug meta… (2015) | pd | 5 | [10.1517/17425255.2015.989832](https://doi.org/10.1517/17425255.2015.989832) | [25466552](https://www.ncbi.nlm.nih.gov/pubmed/25466552) | metadata signals extractable PD data (sigmoid) |
 | `Marathe_2024.pdf` | Marathe DD et al., Exposure-Response Analyses for Belzutif…, Journal of clinical pharmac… (2024) | pd | 5 | [10.1002/jcph.2459](https://doi.org/10.1002/jcph.2459) | [38752556](https://www.ncbi.nlm.nih.gov/pubmed/38752556) | metadata signals extractable PD data (Exposure-Response) |
 
-<sub>queue written 2026-10-05 21:05 UTC</sub>
+<sub>queue written 2026-12-07 08:45 UTC</sub>
 
 ## Screened and excluded
 
@@ -96,6 +90,7 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Ellis_2026 | not_relevant | 0 | 0 | The paper is a general review of Polycythemia Vera pathophysiology and management, not a study on the pharmacogenomics of erythropoietin. |
 | PGx | Erbayraktar_2003 | not_relevant | 0 | 0 | The paper describes a structural modification of the drug (asialoerythropoietin) and its pharmacological effects, but does not report any pharmacogenomic effects (gene variants) on PK or PD parameters. |
 | PGx | Faisal_2014 | not_relevant | 0 | 0 | The paper reports clinical outcomes and drug-drug interactions for HCV therapy, with no analysis of genetic variants affecting erythropoietin pharmacokinetics or pharmacodynamics. |
+| popPK | Fan_2023_PAGE | irrelevant | 2 | 0 | The evidence reports pharmacodynamic parameters (SC50, Smax) for erythropoietin but does not provide the specific numeric values for pharmacokinetic parameters (CL, V, Q) required for extraction. |
 | PGx | Gaur_2020 | not_relevant | 0 | 0 | The paper reports clinical outcomes for sofosbuvir-velpatasvir in HCV patients and does not involve erythropoietin or pharmacogenomic analysis. |
 | PGx | Ghasemi_2025 | not_relevant | 0 | 0 | The paper reports the PK/PD of casdatifan in healthy participants but does not investigate or report any pharmacogenomic effects (gene variants) on these parameters. |
 | PGx | Gordon_2015 | not_relevant | 0 | 0 | The paper reports safety outcomes and predictors of anemia in HCV patients but does not investigate the effect of gene variants on the pharmacokinetics or pharmacodynamics of erythropoietin. |
@@ -128,6 +123,7 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Uehlinger_1992 | irrelevant | 2 | 0 | The study reports pharmacodynamic parameters (hematocrit, RBC lifespan) rather than pharmacokinetic disposition parameters (CL, V, t1/2) for erythropoietin. |
 | popPK | Woo_2007 | relevant | 10 | 2 | The paper describes a target-mediated PK model for erythropoietin in rats, monkeys, and humans, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract text. |
 | popPK | Zhang_2013 | irrelevant | 2 | 1 | The study focuses on the structural design and biological activity of an antibody-erythropoietin fusion protein, reporting only a qualitative half-life comparison in mice without providing quantitative compartmental PK parameters (CL, V, Q) for erythropoietin itself. |
+| popPK | Zhang_2023_PAGE_2 | relevant | 4 | 2 | The study models rHuEPO pharmacokinetics in rats with a two-compartment model, but specific numeric PK parameter values (CL, V, ka) are not explicitly listed in the text, only PKPD parameters for ERFE are provided. |
 | PGx | Zheng_2021 | not_relevant | 0 | 0 | The study investigates the effect of an EPO gene variant on the efficacy and toxicity of platinum-based chemotherapy, not on the pharmacokinetics or pharmacodynamics of erythropoietin itself. |
 | PGx | van_2021 | not_relevant | 0 | 0 | The paper investigates a drug-drug interaction (atazanavir inhibiting UGT1A1-mediated metabolism of molidustat), not a pharmacogenomic effect of a gene variant on erythropoietin PK/PD. |
 
@@ -135,5 +131,5 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Berythropoietin%5D&body=Drug%3A%20erythropoietin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_erythropoietin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Berythropoietin%5D&amp;body=Drug%3A%20erythropoietin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_erythropoietin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-05 21:06 UTC</sub>

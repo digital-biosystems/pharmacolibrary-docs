@@ -52,7 +52,7 @@ Dasabuvir is a direct-acting antiviral agent used to treat chronic hepatitis C. 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 21:27 | 0:04 | 2/3/0 | 0/0/0 | 0/0/0 | 4,208/151 | einfracz / qwen3.8-27b | 16 | 3/13 | 15/1 | 0 |
+| 2026-12-07 19:26 | 0:00 | 2/3/0 | 0/0/0 | 0/0/0 | 2,846/30 | einfracz / qwen3.8-27b | 16 | 3/13 | 15/1 | 0 |
 
 ## Coverage
 
@@ -60,6 +60,16 @@ Dasabuvir is a direct-acting antiviral agent used to treat chronic hepatitis C. 
 - **screened:** 4  ·  **relevant:** 3
 - **records:** 5  ·  extracted 1  ·  needs review 1  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Mensing_2014_ACoP.pdf` | Sven Mensing et al., Population Pharmacokinetics of ABT-450,… (2014) | popPK | 9 |  |  | The paper presents a population PK model for dasabuvir but the specific numeric parameter values are located in Table 1, which is not included in the provided evidence. |
+
+<sub>queue written 2026-12-07 19:26 UTC</sub>
 
 ## Screened and excluded
 
@@ -127,6 +137,7 @@ Dasabuvir is a direct-acting antiviral agent used to treat chronic hepatitis C. 
 | PGx | Loo_2019 | not_relevant | 0 | 0 | Clinical efficacy/safety study of OBV/PTV/r + DSV; no pharmacogenomic effects on dasabuvir PK/PD parameters reported. |
 | popPK | Mantry_2016 | irrelevant | 0 | 0 | The paper is a narrative review focusing on clinical efficacy, safety, and mechanism of action for dasabuvir, and does not report any quantitative pharmacokinetic parameters (such as clearance, volume, or half-life) or PK models. |
 | PGx | Mantry_2016 | not_relevant | 0 | 0 | The paper is a general clinical review of dasabuvir's efficacy and safety and does not report any specific pharmacogenomic variants affecting PK or PD parameters. |
+| popPK | Mensing_2014_ACoP | relevant | 9 | 2 | The paper presents a population PK model for dasabuvir but the specific numeric parameter values are located in Table 1, which is not included in the provided evidence. |
 | PGx | Mensing_2016 | not_relevant | 2 | 1 | The paper evaluates standard clinical covariates (age, weight, race) and drug-drug interactions, but does not report any effects of specific gene variants, genotypes, or pharmacogenomic phenotypes on dasabuvir's pharmacokinetics. |
 | popPK | Mensing_2017 | relevant | 10 | 0 | The paper is a population PK study for dasabuvir, but the provided evidence consists only of the abstract and does not contain the specific numeric parameter estimates (CL, V, Q) which are likely in the full text or tables not included here. |
 | PGx | Mensing_2017 | not_relevant | 0 | 0 | The study analyzes population pharmacokinetics based on clinical/demographic covariates (age, weight, genotype 1 infection, etc.) and does not investigate pharmacogenomic effects (gene variants/genotypes) on dasabuvir. |

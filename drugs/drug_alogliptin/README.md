@@ -44,6 +44,7 @@ Alogliptin is a dipeptidyl peptidase-4 inhibitor used to treat type 2 diabetes. 
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q19 — no SI value to build from</sub><br><sub>blocking: C2_base_Q44 failed (ratio 1.153)</sub> | [↳ alo_12_5_mg](drugs/drug_alogliptin/Alogliptin_Dudkowski2017_alo_12_5_mg.md) | — | 2-compartment (no model) | 9 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q19 — no SI value to build from</sub><br><sub>blocking: C2_base_Q44 failed (ratio 1.1822)</sub> | [↳ alo_25_mg](drugs/drug_alogliptin/Alogliptin_Dudkowski2017_alo_25_mg.md) | — | 2-compartment (no model) | 9 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [↳ final_parameter_estimate](drugs/drug_alogliptin/Alogliptin_Dudkowski2017_final_parameter_estimate.md) | ▶ model + simulator | 2-compartment, oral | 5 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: units not convertible (time 'h', dosing 'mg',…</sub> | [↳ nlmixr2lib](drugs/drug_alogliptin/Alogliptin_Dudkowski2017_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -52,6 +53,20 @@ Alogliptin is a dipeptidyl peptidase-4 inhibitor used to treat type 2 diabetes. 
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Dudkowski_2017_DPP_4_inhibition](drugs/drug_alogliptin/pd_Dudkowski_2017_DPP_4_inhibition.md) | DPP-4 inhibition ← alogliptin · direct sigmoid Emax (Hill) effect | — | Dudkowski C et al., The pharmacokinetics and pharmacodynami…, European journal of clinica… (2017) | [10.1007/s00228-016-2175-1](https://doi.org/10.1007/s00228-016-2175-1) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Langford_2018_HbA1c](drugs/drug_alogliptin/pd_Langford_2018_HbA1c.md) | HbA1c ← alogliptin · direct Emax (saturable) effect | — | Langford O et al., Methods for meta-analysis of pharmacody…, Statistical methods in medi… (2018) | [10.1177/0962280216637093](https://doi.org/10.1177/0962280216637093) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Lee_2008_DPP_4](drugs/drug_alogliptin/pd_Lee_2008_DPP_4.md) | plasma DPP-4 inhibition ← alogliptin · direct Emax (saturable) effect | — | Lee B et al., Pharmacokinetic, pharmacodynamic, and e…, European journal of pharmac… (2008) | [10.1016/j.ejphar.2008.04.047](https://doi.org/10.1016/j.ejphar.2008.04.047) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=alogliptin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | brain | `CYP2D6` substrate | DrugBank actor |
+| metabolism | liver | `CYP2D6` substrate, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: DPP4 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,28 +80,26 @@ Alogliptin is a dipeptidyl peptidase-4 inhibitor used to treat type 2 diabetes. 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 22:18 | 9:01 | 5/0/0 | 3/0/0 | 0/0/0 | 216,848/27,308 | ollama / qwen3.8:27b-mtp-q8_0 | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 05:29 | 0:01 | 6/0/0 | 3/0/0 | 0/0/0 | 4,565/106 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 16 matched, 16 returned
 - **screened:** 12  ·  **relevant:** 1
-- **records:** 5  ·  extracted 0  ·  needs review 5  ·  rejected 0  ·  stale 0
+- **records:** 6  ·  extracted 0  ·  needs review 6  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Naik_2016.pdf` | Naik H et al., Application of pharmacometric approache…, British journal of clinical… (2016) | popPK | 10 | [10.1111/bcp.12853](https://doi.org/10.1111/bcp.12853) | [26617339](https://pubmed.ncbi.nlm.nih.gov/26617339) | The paper describes a population PK model for alogliptin, but the specific numeric parameter values (CL, V, Q, ka) are not present in the provided abstract text, only relative changes and qualitative descriptions. |
-| `Covington_2008.pdf` | Covington P et al., Pharmacokinetic, pharmacodynamic, and t…, Clinical therapeutics (2008) | popPK | 8 | [10.1016/j.clinthera.2008.03.004](https://doi.org/10.1016/j.clinthera.2008.03.004) | [18405788](https://pubmed.ncbi.nlm.nih.gov/18405788) | The study reports PK parameters for alogliptin in humans, including half-life (12.5-21.1 h) and renal excretion fraction, but lacks specific values for clearance (CL) or volume of distribution (V). |
 | `Liu_2016.pdf` | Liu D et al., Quantitative prediction of human pharma…, European journal of pharmac… (2016) | pd | 5 | [10.1016/j.ejps.2016.04.020](https://doi.org/10.1016/j.ejps.2016.04.020) | [27108678](https://www.ncbi.nlm.nih.gov/pubmed/27108678) | metadata signals extractable PD data (PK/PD) |
 | `Chen_2015.pdf` | Chen XW et al., An update on the clinical pharmacology…, Clinical and experimental p… (2015) | pgx | 7 | [10.1111/1440-1681.12469](https://doi.org/10.1111/1440-1681.12469) | [26218204](https://www.ncbi.nlm.nih.gov/pubmed/26218204) | metadata signals extractable PGX data (CYP2D6, PK/PD-context) |
 | `Golightly_2012.pdf` | Golightly LK et al., Comparative clinical pharmacokinetics o…, Clinical pharmacokinetics (2012) | pgx | 7 | [10.1007/BF03261927](https://doi.org/10.1007/BF03261927) | [22686547](https://www.ncbi.nlm.nih.gov/pubmed/22686547) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-04 22:09 UTC</sub>
+<sub>queue written 2026-12-07 05:29 UTC</sub>
 
 ## Screened and excluded
 
@@ -104,10 +117,11 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Liu_2016 | not_relevant | 0 | 0 | The paper focuses on imigliptin, not alogliptin, and does not report PD parameters for the target drug. |
 | popPK | Naik_2016 | relevant | 10 | 2 | The paper describes a population PK model for alogliptin, but the specific numeric parameter values (CL, V, Q, ka) are not present in the provided abstract text, only relative changes and qualitative descriptions. |
 | PGx | Scheen_2010 | not_relevant | 0 | 0 | The paper reviews drug-drug interactions for DPP-4 inhibitors, not pharmacogenomic effects of gene variants on alogliptin PK/PD. |
+| popPK | Shen_2024_PAGE | irrelevant | 3 | 2 | This is a PB-QSP modeling study focused on pharmacodynamic outcomes (glucose, hormone levels) rather than reporting original quantitative disposition parameters (CL, V, ka, Q) for alogliptin. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Balogliptin%5D&body=Drug%3A%20alogliptin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_alogliptin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Balogliptin%5D&amp;body=Drug%3A%20alogliptin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_alogliptin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-04 22:10 UTC</sub>

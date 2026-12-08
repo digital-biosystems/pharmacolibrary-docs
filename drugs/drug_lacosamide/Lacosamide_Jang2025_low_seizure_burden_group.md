@@ -207,5 +207,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blacosamide%5D%20Lacosamide_Jang2025_low_seizure_burden_group&body=Drug%3A%20lacosamide%0ARecord%3A%20Lacosamide_Jang2025_low_seizure_burden_group%0APaper%3A%20Jang_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_lacosamide/Lacosamide_Jang2025_low_seizure_burden_group%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blacosamide%5D%20Lacosamide_Jang2025_low_seizure_burden_group&amp;body=Drug%3A%20lacosamide%0ARecord%3A%20Lacosamide_Jang2025_low_seizure_burden_group%0APaper%3A%20Jang_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lacosamide%2FLacosamide_Jang2025_low_seizure_burden_group%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 06:56 UTC</sub>

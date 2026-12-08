@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> Linezolid plasma concentrations act on bacterial load in the lungs via an effect compartment model, where drug equilibration into the effect site is governed by a rate constant of 0.0129 h-1. The model incorporates a 0.303 change in the maximum effect (Emax) parameter when translating from in vitro to in vivo conditions, with a 70%–75% reduction in killing rate estimated for in vivo data compared to in vitro.
+> Linezolid concentrations act on bacterial load in the lungs via an effect compartment model with proportional inhibition, where the drug equilibrates from plasma to the effect site with a rate constant (ke0) of 0.0129 h-1. The model includes an adjustment of 0.303 for the change in Emax from the in vitro parameters to account for in vivo data.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Vera-Yunca_2025`
 - **model family:** `effect_compartment`
@@ -58,6 +58,7 @@ Vera-Yunca D et al., Model-based translation of the PKPD-rel…, The Journal of 
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -69,5 +70,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blinezolid%5D%20pd_Vera_Yunca_2025_B_2&body=Drug%3A%20linezolid%0ARecord%3A%20pd_Vera_Yunca_2025_B_2%0APaper%3A%20Vera-Yunca_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_linezolid/pd_Vera_Yunca_2025_B_2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blinezolid%5D%20pd_Vera_Yunca_2025_B_2&amp;body=Drug%3A%20linezolid%0ARecord%3A%20pd_Vera_Yunca_2025_B_2%0APaper%3A%20Vera-Yunca_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_linezolid%2Fpd_Vera_Yunca_2025_B_2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Linezolid](drugs/toxin_linezolid/)</sub>

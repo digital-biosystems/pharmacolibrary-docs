@@ -21,6 +21,7 @@ Rifabutin is a rifamycin antibiotic used to treat tuberculosis and Mycobacterium
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
 | rifabutin | parent | 847.005 | C46H62N4O11 | DrugBank | [6323490](https://pubchem.ncbi.nlm.nih.gov/compound/6323490) | Gatti_1998, Semere_2024 |
+| 25-desacetyl-rifabutin | metabolite | — (mass units only) | — | — | — | — |
 | 25-O-desacetyl rifabutin | metabolite | — (mass units only) | — | — | — | — |
 | des-rifabutin | metabolite | 805 | — | the paper | — | Semere_2024 |
 
@@ -32,6 +33,7 @@ Rifabutin is a rifamycin antibiotic used to treat tuberculosis and Mycobacterium
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Semere_2024_reference](drugs/drug_rifabutin/Rifabutin_Semere2024_reference.md) | — | parent + metabolite (no model) | 1 | Semere Gebreyesus M et al., Population pharmacokinetics of rifabuti…, Antimicrobial agents and ch… (2024) | [10.1128/aac.00354-24](https://doi.org/10.1128/aac.00354-24) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Hennig_2016_reference](drugs/drug_rifabutin/Rifabutin_Hennig2016_reference.md) | — | parent + metabolite (no model) | 0 | Hennig S et al., Population pharmacokinetic drug-drug in…, The Journal of antimicrobia… (2016) | [10.1093/jac/dkv470](https://doi.org/10.1093/jac/dkv470) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Li_1996_reference](drugs/drug_rifabutin/Rifabutin_Li1996_reference.md) | — | 1-compartment (no model) | 0 | Li RC et al., A model based assessment of redistribut…, Biopharmaceutics & drug dis… (1996) | [10.1002/(SICI)1099-081X(199604)17:3&lt;223::AID-BDD954&gt;3.0.CO;2-S](https://doi.org/10.1002/(SICI)1099-081X(199604)17:3&lt;223::AID-BDD954&gt;3.0.CO;2-S) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [SemereGebreyesus_2023_PAGE_reference](drugs/drug_rifabutin/Rifabutin_SemereGebreyesus2023_reference.md) | — | parent + metabolite (no model) | 0 | Manna Semere Gebreyesus et al., Population pharmacokinetics of rifabuti…, PAGE (2023) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -59,13 +61,13 @@ Rifabutin is a rifamycin antibiotic used to treat tuberculosis and Mycobacterium
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:09 | 0:02 | 2/2/0 | 9/0/0 | 0/0/0 | 3,183/145 | einfracz / qwen3.8-27b | 31 | 4/31 | 31/0 | 0 |
+| 2026-12-07 12:42 | 0:00 | 2/3/0 | 9/0/0 | 0/0/0 | 2,049/72 | einfracz / qwen3.8-27b | 31 | 4/31 | 31/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 259 matched, 104 returned
-- **screened:** 6  ·  **relevant:** 5
-- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
+- **screened:** 7  ·  **relevant:** 6
+- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -92,7 +94,7 @@ _17 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Yee_2021.pdf` | Yee KL et al., Physiologically Based Pharmacokinetic M…, Journal of clinical pharmac… (2021) | pgx | 7 | [10.1002/jcph.1747](https://doi.org/10.1002/jcph.1747) | [32989795](https://www.ncbi.nlm.nih.gov/pubmed/32989795) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `von_1995.pdf` | von Rosensteil NA et al., Macrolide antibacterials. Drug interact…, Drug safety (1995) | pgx | 7 | [10.2165/00002018-199513020-00005](https://doi.org/10.2165/00002018-199513020-00005) | [7576262](https://www.ncbi.nlm.nih.gov/pubmed/7576262) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-12-07 03:09 UTC</sub>
+<sub>queue written 2026-12-07 12:42 UTC</sub>
 
 ## Screened and excluded
 
@@ -109,6 +111,7 @@ _17 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Bentley_2021 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of posaconazole, not rifabutin (which is only mentioned as a potential interacting drug). |
 | PD | Bentley_2021 | not_relevant | 0 | 0 | The paper reports population pharmacokinetics (PK) and dose simulations for posaconazole, but contains no pharmacodynamic (PD) or exposure-response analysis for rifabutin or any other drug. |
 | PGx | Bettonte_2023 | not_relevant | 0 | 0 | The paper reports on drug-drug interactions (enzyme induction) using PBPK modeling, not pharmacogenomic effects of gene variants on rifabutin PK/PD. |
+| popPK | Bettonte_2023_PAGE | irrelevant | 1 | 0 | The paper is a PBPK simulation of enzyme induction kinetics, not a study reporting quantitative disposition parameters (CL, V, etc.) for rifabutin. |
 | popPK | Boulanger_2009 | relevant | 10 | 2 | The study reports population pharmacokinetic parameters for rifabutin in humans, but the specific numeric values are not present in the provided abstract text. |
 | PGx | Boyle_2019 | not_relevant | 0 | 0 | The paper discusses the pharmacokinetics of doravirine and its interaction with rifabutin, but does not report pharmacogenomic effects on rifabutin's PK or PD parameters. |
 | popPK | Bustamante_2019 | irrelevant | 0 | 0 | no_text gate: only 140 chars of text extracted (&lt; 400) |
@@ -136,6 +139,7 @@ _17 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Gillum_1996 | not_relevant | 0 | 0 | The study investigates drug-drug interactions (induction of theophylline clearance by rifabutin) in a general population, not the effect of a specific gene variant or genotype on rifabutin's PK/PD. |
 | popPK | Goutelle_2025 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for rifampicin (RIF) and its metabolite 25-deacetylrifampicin, not rifabutin. |
 | PD | Goutelle_2025 | not_relevant | 0 | 0 | The paper reports a population pharmacokinetic (PK) model for rifampicin and its metabolite, including auto-induction, but does not model or report any pharmacodynamic (PD) or exposure-response relationship (e.g., efficacy, biomarkers, or concentration-effect curves). |
+| popPK | GrañanaCastillo_2022_PAGE | irrelevant | 1 | 0 | Rifabutin is a perpetrator/comparator drug in a PBPK model primarily focused on the pharmacokinetics of cabotegravir and rilpivirine, and specific quantitative PK parameters (CL, V, etc.) for rifabutin itself are not provided in the evidence. |
 | PD | Grewal_2018 | not_relevant | 3 | 2 | The paper reports PK parameters and PK/PD indices (Cmax/MIC, AUC/MIC) but does not provide a concentration-effect curve, Emax, EC50, or other numeric PD parameters describing the dose-response relationship. |
 | popPK | Hennig_2016_2 | relevant | 10 | 0 | The study reports a population PK model for rifabutin, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
 | popPK | Ho_2022 | irrelevant | 0 | 0 | The paper is a systematic review of antibiotic resistance rates in H. pylori, not a pharmacokinetic study of rifabutin. |
@@ -149,6 +153,7 @@ _17 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Iskandar_2025 | irrelevant | 0 | 0 | The study is a computational drug repurposing study targeting Ag85 proteins and does not report pharmacokinetic parameters for rifabutin. |
 | PD | Iskandar_2025 | not_relevant | 0 | 0 | The paper is a computational study on drug repurposing for tuberculosis targeting Ag85 proteins and does not involve rifabutin or report any pharmacodynamic or exposure-response data. |
 | PGx | Katoh_2005 | not_relevant | 0 | 0 | The study investigates the induction of CYP3A4 by rifabutin in a chimeric mouse model, not the effect of a human gene variant on rifabutin's PK or PD parameters. |
+| popPK | Kawuma_2021_PAGE | irrelevant | 0 | 0 | The study models the pharmacokinetics of dolutegravir (DTG), with rifabutin serving only as a co-administered covariate/modifier, not the subject drug. |
 | popPK | Kawuma_2022 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of dolutegravir, with rifampicin (not rifabutin) as the interacting drug. |
 | PD | Kawuma_2022 | not_relevant | 0 | 0 | The paper focuses on the population pharmacokinetics of dolutegravir and its interaction with rifampicin, providing no pharmacodynamic or exposure-response analysis for rifabutin. |
 | popPK | Kawuma_2023 | irrelevant | 1 | 0 | The study models the pharmacokinetics of dolutegravir (the subject drug) in the presence of rifabutin (the interacting agent), not the pharmacokinetics of rifabutin itself. |
@@ -172,6 +177,7 @@ _17 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Sanders_2026 | irrelevant | 0 | 0 | no_text gate: only 95 chars of text extracted (&lt; 400) |
 | PD | Sanders_2026 | not_relevant | 0 | 0 | The paper evaluates a drug-drug interaction (PK interaction) between rifabutin and ETI, reporting PK parameter changes (AUC, Cmax) but does not report a pharmacodynamic (exposure-response or dose-response) relationship or numeric PD parameters for rifabutin. |
 | PGx | Sanders_2026 | not_relevant | 0 | 0 | The paper evaluates a drug-drug interaction (rifabutin and ETI), not a pharmacogenomic effect (gene variant/genotype) on PK/PD parameters. |
+| PGx | SemereGebreyesus_2023_PAGE | not_relevant | 0 | 0 | The study focuses on the pharmacokinetic impact of a drug-drug interaction (Lopinavir/Ritonavir) on Rifabutin, rather than the influence of genetic variants or genotypes. |
 | PD | Semere_2024 | not_relevant | 0 | 0 | The paper reports a population pharmacokinetic (PK) model for rifabutin and its metabolite, including dose optimization via simulation, but it does not include a pharmacodynamic (PD) model or report any exposure-response or dose-response parameters (e.g., Emax, EC50) for efficacy or toxicity. |
 | PGx | Shehu_2021 | not_relevant | 0 | 0 | The paper investigates drug-drug interactions and receptor mechanisms (PXR/CAR) affecting cobicistat hepatotoxicity, not the effect of a specific gene variant on rifabutin PK/PD. |
 | popPK | Shivarov_2026 | irrelevant | 0 | 0 | The study is a FAERS pharmacovigilance analysis of ibrutinib and does not report pharmacokinetic parameters for rifabutin. |
@@ -197,4 +203,4 @@ _17 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brifabutin%5D&amp;body=Drug%3A%20rifabutin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rifabutin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-04 11:47 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 09:24 UTC</sub>

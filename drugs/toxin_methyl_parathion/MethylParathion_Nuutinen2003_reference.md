@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Methyl parathion&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_parathion/&quot;},{&quot;label&quot;:&quot;Nuutinen_2003 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;MethylParathion_AbuQare2000_reference&quot;,&quot;label&quot;:&quot;Abu-Qare_2000_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_parathion/MethylParathion_AbuQare2000_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;MethylParathion_Kramer2002_reference&quot;,&quot;label&quot;:&quot;Kramer_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_parathion/MethylParathion_Kramer2002_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;MethylParathion_Kramer2002v2_reference&quot;,&quot;label&quot;:&quot;Kramer_2002_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_parathion/MethylParathion_Kramer2002v2_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Glover_2022_DBP&quot;,&quot;label&quot;:&quot;Glover_2022 \u00b7 DBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_parathion/pd_Glover_2022_DBP.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Glover_2022_SBP&quot;,&quot;label&quot;:&quot;Glover_2022 \u00b7 SBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_parathion/pd_Glover_2022_SBP.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;MethylParathion_Kramer2002_reference&quot;,&quot;label&quot;:&quot;Kramer_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_parathion/MethylParathion_Kramer2002_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;MethylParathion_AbuQare2000_reference&quot;,&quot;label&quot;:&quot;Abu-Qare_2000_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_parathion/MethylParathion_AbuQare2000_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;MethylParathion_Kramer2002v2_reference&quot;,&quot;label&quot;:&quot;Kramer_2002_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_parathion/MethylParathion_Kramer2002v2_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Glover_2022_DBP&quot;,&quot;label&quot;:&quot;Glover_2022 \u00b7 DBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_parathion/pd_Glover_2022_DBP.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Glover_2022_SBP&quot;,&quot;label&quot;:&quot;Glover_2022 \u00b7 SBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_methyl_parathion/pd_Glover_2022_SBP.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The elimination rate constant for methyl parathion carries a volume-based unit, conflicting with the required time dimension, causing the record's rejection.
 
 <div class="pk-model-meta" hidden drug="Methyl parathion" model-id="MethylParathion_Nuutinen2003_reference" status="rejected" stale="false" population="juvenile Hyalella azteca" measured-compound="Methyl parathion" parameterization="mechanistic" topology="retention"></div>
 
@@ -51,9 +51,13 @@ Nuutinen S, Landrum PF, Schuler LJ, Kukkonen JV, Lydy MJ. Toxicokinetics of orga
 
 ### Reviewer guidance
 
+**The elimination rate constant for methyl parathion carries a volume-based unit, conflicting with the required time dimension, causing the record's rejection.**
+
+The parameter labeled k(u) is assigned a value of 25.7 with units of ml g(-1) h(-1), which is dimensionally incompatible with a rate constant requiring 1 / [time]. Additionally, the record relies on abstract-only data, meaning the reported summary statistics substitute for actual fitted model parameters. A second reader identified discrepancies in parameter values and structural mapping, further undermining the record's validity. Extracted — methyl parathion: kel 25.7 ml g(-1) h(-1).
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[k].value`: this record has 25.7, the second reading 0.403; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

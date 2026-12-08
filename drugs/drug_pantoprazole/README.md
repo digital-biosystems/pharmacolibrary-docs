@@ -68,7 +68,7 @@ Pantoprazole is a proton pump inhibitor medication used to treat stomach ulcers,
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 11:15 | 16:06 | 6/3/0 | 2/0/0 | 0/0/0 | 203,711/56,086 | ollama / qwen3.8:27b-mtp-q8_0 | 19 | 3/4 | 7/0 | 0 |
+| 2026-12-07 12:36 | 0:02 | 6/3/0 | 2/0/0 | 0/0/0 | 2,748/148 | einfracz / qwen3.8-27b | 19 | 3/4 | 7/0 | 0 |
 
 ## Coverage
 
@@ -79,15 +79,13 @@ Pantoprazole is a proton pump inhibitor medication used to treat stomach ulcers,
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Fadel_2024.pdf` | Fadel C et al., Comparative pharmacokinetics of intrave…, Veterinary journal (London,… (2024) | popPK | 10 | [10.1016/j.tvjl.2024.106138](https://doi.org/10.1016/j.tvjl.2024.106138) | [38761957](https://pubmed.ncbi.nlm.nih.gov/38761957) | The study reports quantitative PK parameters (Cl, Vd, t1/2) for pantoprazole in sheep and goats, but the specific numeric values are not present in the provided abstract text. |
-| `Knebel_2011.pdf` | Knebel W et al., Population pharmacokinetic modeling of…, Journal of clinical pharmac… (2011) | popPK | 10 | [10.1177/0091270010366146](https://doi.org/10.1177/0091270010366146) | [20484619](https://pubmed.ncbi.nlm.nih.gov/20484619) | The abstract provides specific quantitative values for the typical clearance (CL) and confidence intervals from a population PK model. |
-| `Ferron_2001.pdf` | Ferron GM et al., Pharmacodynamic modeling of pantoprazol…, Journal of clinical pharmac… (2001) | popPK | 8 | [10.1177/00912700122009953](https://doi.org/10.1177/00912700122009953) | [11210394](https://pubmed.ncbi.nlm.nih.gov/11210394) | The study reports pantoprazole pharmacokinetics in humans and rats, but the evidence only provides half-lives (0.5 h in rats, 0.8 h in humans) and pharmacodynamic rate constants, lacking explicit clearance, volume, or compartmental model parameters. |
+| `VanOs_2021_PAGE.pdf` | Wisse van Os et al., Targeted temperature management reduces…, PAGE (2021) | popPK | 9 |  |  | The paper describes a population PK model for pantoprazole in humans, but the evidence text only reports relative percentage changes in parameters, not the absolute numeric values (typical CL, V, etc.). |
 
-<sub>queue written 2026-10-04 11:00 UTC</sub>
+<sub>queue written 2026-12-07 12:36 UTC</sub>
 
 ## Screened and excluded
 
@@ -104,6 +102,8 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Prinz_1994 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of gastrin effects on rat ECL cells, where pantoprazole is used only as a negative control and no pharmacokinetic parameters are reported. |
 | PD | Prinz_1994 | not_relevant | 0 | 0 | The study reports that pantoprazole did not affect BrdU incorporation in isolated ECL cells, providing no numeric PD parameters or exposure-response relationship for the drug. |
 | popPK | Simon_2015 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics and pharmacodynamics of clopidogrel, with pantoprazole serving only as a co-administered comparator agent rather than the subject drug. |
+| popPK | VanOs_2021_PAGE | relevant | 9 | 1 | The paper describes a population PK model for pantoprazole in humans, but the evidence text only reports relative percentage changes in parameters, not the absolute numeric values (typical CL, V, etc.). |
+| PGx | VanOs_2021_PAGE | not_relevant | 0 | 0 | The study investigates the effect of targeted temperature management (hypothermia) and inflammation on pantoprazole pharmacokinetics, not the effect of genetic variants (e.g., CYP2C19 genotype) on drug response. |
 
 
 </details>

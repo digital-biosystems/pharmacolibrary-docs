@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's time of the peak (tmax) (paper 1, model 0.183); the model does not reproduce the paper's peak concentration (Cmax) (paper 0.00267, model 0.000411) (+3 more).
+> The model does not reproduce the paper's time of the peak (tmax) (paper 1, model 0.183); the model does not reproduce the paper's peak concentration (Cmax) (paper 0.00267, model 0.00056) (+2 more).
 
 <div class="pk-model-meta" hidden drug="bendamustine" model-id="Bendamustine_Kim2018_reference" status="needs_review" stale="false" population="primary central nervous system lymphoma" measured-compound="bendamustine" parameterization="mechanistic" topology="2C"></div>
 
@@ -19,13 +19,13 @@ Kim T, Choi HY, Lee HS, Jung SH, Ahn JS, Kim HJ et al. Clinical response and pha
 
 **Population:** primary central nervous system lymphoma · condition primary central nervous system lymphoma · age group adult.
 
-**Dosing:** 75 mg/m2, iv, multiple, every 24 h.
+**Dosing:** 56.25, 75 mg/m2, intravenously, multiple, every 24 h.
 
 ## Model
 
 **Structure:** 3-compartment, IV mammillary model — template `PK_3C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 7 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_bendamustine/Bendamustine_Kim2018_reference/Bendamustine_Kim2018_reference.svg" alt="Bendamustine_Kim2018_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -33,16 +33,17 @@ Kim T, Choi HY, Lee HS, Jung SH, Ahn JS, Kim HJ et al. Clinical response and pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v1_bendamustine cl_bendamustine v2_bendamustine q_bendamustine v3_bendamustine q3_bendamustine"></div>
+<div class="pk-prov-rows" hidden data-keys="v1_bendamustine cl_bendamustine v2_bendamustine q_bendamustine v3_bendamustine q2_bendamustine q3_bendamustine"></div>
 
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
-| V1 | V1 | 20.7 | L | 19.2 | 0.480 (42.9% RSE) |
-| CL | CL | 39.2 | L/h | 10.5 | 0.190 (39.9% RSE) |
-| V2 | V2 | 0.846 | L | 14.4 |  |
-| Q1 | Q | 0.660 | L/h | 15.3 |  |
-| V3 | V3 | 0.442 | L | 9.8 |  |
-| Q3 | Q3 | 1.360 | L/h | 16.8 |  |
+| V1 | V1 | 14.9 | L | 19.2 | 0.230 (42.9% RSE) |
+| CL | CL | 32.5 | L/h | 10.5 | 0.089 (39.9% RSE) |
+| V2 | V2 | 0.508 | L | 14.4 |  |
+| Q1 | Q | 0.238 | L/h | 15.3 |  |
+| V3 | V3 | 0.323 | L | 9.8 |  |
+| Q2 | Q2 | 0.569 | L/h | 15.8 |  |
+| Q3 | Q3 | 0.793 | L/h | 16.8 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bendamustine/Bendamustine_Kim2018_reference/Bendamustine_Kim2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -52,15 +53,15 @@ Kim T, Choi HY, Lee HS, Jung SH, Ahn JS, Kim HJ et al. Clinical response and pha
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
-<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated (param-derived)</span></td><td>A model built from values the paper reported (a non-compartmental analysis, a review's typical values), not one it fitted: it runs and no check contradicts it, but it is not the paper's model. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax) (paper 1, model 0.183); the model does not reproduce the paper's peak concentration (Cmax) (paper 0.00267, model 0.000411) (+3 more).**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 1, model 0.183); the model does not reproduce the paper's peak concentration (Cmax) (paper 0.00267, model 0.00056) (+2 more).**
 
-Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — bendamustine: V1 20.7 L, CL 39.2 L/h, V2 0.846 L, Q 0.66 L/h, V3 0.442 L, Q3 1.36 L/h.
+Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — bendamustine: V1 14.9 L, CL 32.5 L/h, V2 0.508 L, Q 0.238 L/h, V3 0.323 L, Q2 0.569 L/h, Q3 0.793 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl].value`: this record has 39.2, the second reading 32.5; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -70,12 +71,13 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source | IIV |
 |---|---|---|---|---|---|---|---|---|---|---|
-| V1 | `Q63` · V1 | 20.7 | L | 0.0207 | m3 | L | 19.2 | exact (1) | Tab2:row2:col1, Tab2:row2:col2, Tab2:row2:col3, Tab2:row2:col4, Tab2:row2:col5 | 0.480 (42.9% RSE) |
-| CL | `Q22` · CL | 39.2 | L/h | 1.089e-05 | m3/s | L/h | 10.5 | exact (1) | Tab2:row3:col1, Tab2:row3:col2, Tab2:row3:col3, Tab2:row3:col4, Tab2:row3:col5 | 0.190 (39.9% RSE) |
-| V2 | `Q64` · V2 | 0.846 | L | 0.000846 | m3 | L | 14.4 | exact (1) | Tab2:row4:col1, Tab2:row4:col2, Tab2:row4:col3, Tab2:row4:col4, Tab2:row4:col5 |  |
-| Q1 | `Q30` · Q | 0.660 | L/h | 1.833e-07 | m3/s | L/h | 15.3 | exact (1) | Tab2:row5:col1, Tab2:row5:col2, Tab2:row5:col3, Tab2:row5:col4, Tab2:row5:col5 |  |
-| V3 | `Q77` · V3 | 0.442 | L | 0.000442 | m3 | L | 9.8 | exact (1) | Tab2:row6:col1, Tab2:row6:col2, Tab2:row6:col3, Tab2:row6:col4, Tab2:row6:col5 |  |
-| Q3 | `Q308` · Q3 | 1.360 | L/h | 3.778e-07 | m3/s | L/h | 16.8 | exact (1) | Tab2:row9:col1, Tab2:row9:col2, Tab2:row9:col3, Tab2:row9:col4, Tab2:row9:col5 |  |
+| V1 | `Q63` · V1 | 14.9 | L | 0.0149 | m3 | L | 19.2 | exact (1) | Tab2:row2:col1, Tab2:row2:col2, Tab2:row2:col3, Tab2:row2:col4, Tab2:row2:col5 | 0.230 (42.9% RSE) |
+| CL | `Q22` · CL | 32.5 | L/h | 9.028e-06 | m3/s | L/h | 10.5 | exact (1) | Tab2:row3:col1, Tab2:row3:col2, Tab2:row3:col3, Tab2:row3:col4, Tab2:row3:col5 | 0.089 (39.9% RSE) |
+| V2 | `Q64` · V2 | 0.508 | L | 0.000508 | m3 | L | 14.4 | exact (1) | Tab2:row4:col1, Tab2:row4:col2, Tab2:row4:col3, Tab2:row4:col4, Tab2:row4:col5 |  |
+| Q1 | `Q30` · Q | 0.238 | L/h | 6.611e-08 | m3/s | L/h | 15.3 | exact (1) | Tab2:row5:col1, Tab2:row5:col2, Tab2:row5:col3, Tab2:row5:col4, Tab2:row5:col5 |  |
+| V3 | `Q77` · V3 | 0.323 | L | 0.000323 | m3 | L | 9.8 | exact (1) | Tab2:row6:col1, Tab2:row6:col2, Tab2:row6:col3, Tab2:row6:col4, Tab2:row6:col5 |  |
+| Q2 | `Q99` · Q2 | 0.569 | L/h | 1.581e-07 | m3/s | L/h | 15.8 | second_intercompartmental (0.9) | Tab2:row7:col1, Tab2:row7:col2, Tab2:row7:col3, Tab2:row7:col4, Tab2:row7:col5 |  |
+| Q3 | `Q308` · Q3 | 0.793 | L/h | 2.203e-07 | m3/s | L/h | 16.8 | exact (1) | Tab2:row9:col1, Tab2:row9:col2, Tab2:row9:col3, Tab2:row9:col4, Tab2:row9:col5 |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -88,16 +90,17 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - `topology_from_parameters`: topology 2C but the record's peripheral parameters describe 3 compartment(s) — built as 3C
 
 **Interpretation flags:**
-- dropped duplicate Q30 ('Q2', value '0.836') — already have one for this compound
-- dropped duplicate Q77 ('V4', value '0.041') — already have one for this compound
-- dropped duplicate Q22 ('CLcsf', value '0.140') — already have one for this compound
-- dropped unlinked row (NIL): 'RV' — extend the ontology if this is a real PK parameter (source ['Tab2:row13:col1', 'Tab2:row13:col2', 'Tab2:row13:col3', 'Tab2:row13:col4', 'Tab2:row13:col5'])
-- implicit units: 'V1' → L (from the paper text: 'The text states: "The overall volume of distribution in plasma (Vplasma = V1 + V2 = 19.7 L)".')
-- implicit units: 'CL' → L/h (from the paper text: 'The text states: "elimination clearance from the central plasma compartment (32.5 L/hr. for patient with BSA = 1.675)".')
-- implicit units: 'V2' → L (from the popPK convention: 'V2 is a volume of distribution. The text establishes the scale for plasma volumes in Liters (V1+V2=19.7 L), and 0.846 is')
-- implicit units: 'Q1' → L/h (from the popPK convention: 'Q1 is an intercompartmental clearance. By convention in population PK, clearances are expressed in L/h, and the magnitud')
-- implicit units: 'V3' → L (from the popPK convention: 'V3 is a volume of distribution (biophase/CSF compartment). Volumes are conventionally in L, and the magnitude is consist')
-- implicit units: 'Q3' → L/h (from the popPK convention: 'Q3 is an intercompartmental clearance. By convention in population PK, clearances are expressed in L/h.')
+- column 'bootstrap replicates' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- 'Q2' linked to Q99: a second intercompartmental clearance beside the Q30 already present
+- dropped duplicate Q77 ('V4', value '0.032') — already have one for this compound
+- dropped duplicate Q22 ('CLcsf', value '0.075') — already have one for this compound
+- implicit units: 'V1' → L (from the paper text: "The text states: 'The overall volume of distribution in plasma (Vplasma = V1 + V2 = 19.7 L)'")
+- implicit units: 'CL' → L/h (from the paper text: "The text states: '...as was elimination clearance from the central plasma compartment (32.5 L/hr. ...)'")
+- implicit units: 'V2' → L (from the popPK convention: 'V2 is a volume of distribution; V1 is identified as 14.9 L in the text, and Vplasma (V1+V2) is 19.7 L, implying V2 is in')
+- implicit units: 'Q1' → L/h (from the popPK convention: 'Q1 is an intercompartmental clearance, which is standardly expressed in L/h in population PK models.')
+- implicit units: 'V3' → L (from the popPK convention: "V3 is described in the text as a 'biophase (V3) ... volume of distribution', which is standardly expressed in Liters.")
+- implicit units: 'Q2' → L/h (from the popPK convention: "Q2 is described in the text as an 'inter-compartmental clearance', which is standardly expressed in L/h.")
+- implicit units: 'Q3' → L/h (from the popPK convention: "Q3 is described in the text as an 'inter-compartmental clearance', which is standardly expressed in L/h.")
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=bendamustine
 - structure disagreement: deterministic 2C vs LLM 3C — review compartment count
 
@@ -138,7 +141,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 6 |  |
+| C0_has_structural_params | pass |  | 7 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Tab2:row3:col1', 'Tab2:row3:col2', 'Tab2:row3:col3', 'Tab2:row3:col4', 'Tab2:row3:col5'] |
@@ -147,11 +150,12 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Tab2:row2:col1', 'Tab2:row2:col2', 'Tab2:row2:col3', 'Tab2:row2:col4', 'Tab2:row2:col5'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Tab2:row4:col1', 'Tab2:row4:col2', 'Tab2:row4:col3', 'Tab2:row4:col4', 'Tab2:row4:col5'] |
 | C5_dimension_Q77 | pass | [length] ** 3 |  | ['Tab2:row6:col1', 'Tab2:row6:col2', 'Tab2:row6:col3', 'Tab2:row6:col4', 'Tab2:row6:col5'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 39.2 | ['Tab2:row3:col1', 'Tab2:row3:col2', 'Tab2:row3:col3', 'Tab2:row3:col4', 'Tab2:row3:col5'] |
+| C5_dimension_Q99 | pass | [length] ** 3 / [time] |  | ['Tab2:row7:col1', 'Tab2:row7:col2', 'Tab2:row7:col3', 'Tab2:row7:col4', 'Tab2:row7:col5'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 32.5 | ['Tab2:row3:col1', 'Tab2:row3:col2', 'Tab2:row3:col3', 'Tab2:row3:col4', 'Tab2:row3:col5'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 39.2 L/h | ['Tab2:row3:col1', 'Tab2:row3:col2', 'Tab2:row3:col3', 'Tab2:row3:col4', 'Tab2:row3:col5'] |
-| C9_phys_window_Q63 | pass | volume within physiological range | 20.7 L | ['Tab2:row2:col1', 'Tab2:row2:col2', 'Tab2:row2:col3', 'Tab2:row2:col4', 'Tab2:row2:col5'] |
-| C9_phys_window_Q64 | pass | volume within physiological range | 0.846 L | ['Tab2:row4:col1', 'Tab2:row4:col2', 'Tab2:row4:col3', 'Tab2:row4:col4', 'Tab2:row4:col5'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 32.5 L/h | ['Tab2:row3:col1', 'Tab2:row3:col2', 'Tab2:row3:col3', 'Tab2:row3:col4', 'Tab2:row3:col5'] |
+| C9_phys_window_Q63 | pass | volume within physiological range | 14.9 L | ['Tab2:row2:col1', 'Tab2:row2:col2', 'Tab2:row2:col3', 'Tab2:row2:col4', 'Tab2:row2:col5'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 0.508 L | ['Tab2:row4:col1', 'Tab2:row4:col2', 'Tab2:row4:col3', 'Tab2:row4:col4', 'Tab2:row4:col5'] |
 
 **Reviewer per-scenario checks:**
 
@@ -160,13 +164,13 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable |  | pass | C_central (measured=bendamustine) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | fail | 2C → PK_2C* | PK_3C |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.556 (10 of 18 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.556 | cross-check contradicted by a second reader: verdict disputed; agreement 0.556 (10 of 18 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_cmax | reference | fail | 0.002669 | 0.0004115 | 0.1542 | reported 2669.0 ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.97e-07 | 0.0004115 | 1036 | reported 0.397 ng/mL→SI vs simulated kg/m3 |
-| T1_t_half_beta | reference | fail | 0.3 | 0.6088 | 2.029 | reported 0.3 h→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 0.002669 | 0.0005605 | 0.21 | reported 2669.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.97e-07 | 0.0005605 | 1412 | reported 0.397 ng/mL→SI vs simulated kg/m3 |
+| T1_t_half_beta | reference | fail | 0.3 | 1.466 | 4.887 | reported 0.3 h→SI vs simulated h |
 | T1_tmax | reference | fail | 1 | 0.1833 | 0.1833 | reported 1.0 h→SI vs simulated h |
 | T1_tmax | reference | fail | 1.5 | 0.1833 | 0.1222 | reported 1.5 h→SI vs simulated h |
 
@@ -184,16 +188,17 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_bendamustine/Bendamustine_Kim2018_reference/Bendamustine_Kim2018_reference_modelica.zip" download>Bendamustine_Kim2018_reference_modelica.zip</a> <span class="pk-size">(4.8 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_bendamustine/Bendamustine_Kim2018_reference/Bendamustine_Kim2018_reference_modelica.zip" download>Bendamustine_Kim2018_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_bendamustine/Bendamustine_Kim2018_reference/Bendamustine_Kim2018_reference_fmi.zip" download>Bendamustine_Kim2018_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_3C.fmu" download>PK_3C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_bendamustine/Bendamustine_Kim2018_reference/Bendamustine_Kim2018_reference_matlab.zip" download>Bendamustine_Kim2018_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_bendamustine/Bendamustine_Kim2018_reference/Bendamustine_Kim2018_reference_matlab_simbio.zip" download>Bendamustine_Kim2018_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_bendamustine/Bendamustine_Kim2018_reference/Bendamustine_Kim2018_reference_sbml.zip" download>Bendamustine_Kim2018_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_bendamustine/Bendamustine_Kim2018_reference/Bendamustine_Kim2018_reference_cellml.zip" download>Bendamustine_Kim2018_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_bendamustine/Bendamustine_Kim2018_reference/Bendamustine_Kim2018_reference_nlmixr2.zip" download>Bendamustine_Kim2018_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_3C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -207,14 +212,14 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 1e-05 | kg |
-| input | model | `Cl` | 1.089e-05 | m3/s |
-| input | model | `VdPerKg` | 0.0002957 | m3/kg |
-| input | model | `Vdp2PerKg` | 6.314e-06 | m3/kg |
-| input | model | `VdpPerKg` | 1.209e-05 | m3/kg |
-| input | model | `k12` | 1.833e-07 | m3/s |
-| input | model | `k13` | 3.778e-07 | m3/s |
-| input | model | `k21` | 1.833e-07 | m3/s |
-| input | model | `k31` | 3.778e-07 | m3/s |
+| input | model | `Cl` | 9.028e-06 | m3/s |
+| input | model | `VdPerKg` | 0.0002129 | m3/kg |
+| input | model | `Vdp2PerKg` | 4.614e-06 | m3/kg |
+| input | model | `VdpPerKg` | 7.257e-06 | m3/kg |
+| input | model | `k12` | 6.611e-08 | m3/s |
+| input | model | `k13` | 1.581e-07 | m3/s |
+| input | model | `k21` | 6.611e-08 | m3/s |
+| input | model | `k31` | 1.581e-07 | m3/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 

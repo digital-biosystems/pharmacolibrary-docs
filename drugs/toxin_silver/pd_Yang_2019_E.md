@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> Silver dose acts on neutrophil increment through a sigmoid Emax stimulation mechanism with reported EC50 values of 8.73 mg (Hill = 2.80) and 16.88 mg (Hill = 4.11). The provided excerpts describe a physiologically based alveolar deposition model for lung burden but do not explicitly state the PD mechanism, relying on the record's specification of a Hill-based exposure-response relationship.
+> The model describes a dose-dependent stimulation of neutrophil increment (in -fold) by silver (in mg) using a sigmoidal Emax relationship derived from Hill-based exposure-response data. The paper states two sets of potency parameters (EC50 of 8.73 mg and 16.88 mg with Hill coefficients of 2.80 and 4.11, respectively) but does not specify the underlying mechanistic mode of action (e.g., production vs. elimination).
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Yang_2019`
 - **model family:** `sigmoid_emax`
@@ -58,6 +58,7 @@ Yang YF et al., Assessing human exposure risk and lung…, International journal
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -69,5 +70,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsilver%5D%20pd_Yang_2019_E&body=Drug%3A%20silver%0ARecord%3A%20pd_Yang_2019_E%0APaper%3A%20Yang_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_silver/pd_Yang_2019_E%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsilver%5D%20pd_Yang_2019_E&amp;body=Drug%3A%20silver%0ARecord%3A%20pd_Yang_2019_E%0APaper%3A%20Yang_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_silver%2Fpd_Yang_2019_E%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Silver](drugs/toxin_silver/)</sub>

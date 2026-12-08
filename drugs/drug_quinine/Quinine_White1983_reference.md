@@ -44,7 +44,7 @@ White NJ, Chanthavanich P, Krishna S, Bunch C, Silamut K. Quinine disposition ki
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.7). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.727). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -90,18 +90,18 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
+Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.7 (7/10 fields) | 3 |
+| `gpt-oss-120b` | not confirmed | 0.727 (8/11 fields) | 3 |
 
 <details><summary>3 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[distribution half-time].parameter_id` | Q57 | Q59 | mismatch |
-| `gpt-oss-120b` | `parameters[elimination half-time]` |  | 11.1 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[apparent volume of the central compartment].parameter_id` | Q76 | Q290 | mismatch |
+| `gpt-oss-120b` | `parameters[total apparent volume of distribution].parameter_id` | Q353 | Q76 | mismatch |
 | `gpt-oss-120b` | `screen.dose_compound` | quinine dihydrochloride | quinine | mismatch |
 
 </details>

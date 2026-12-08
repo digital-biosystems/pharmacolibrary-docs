@@ -19,7 +19,7 @@ Papathanasiou T, Kaullen J, Polireddy K, Chen X, Ho YL, Taylor A et al. Populati
 
 **Population:** patients with relapsed/refractory multiple myeloma · condition relapsed/refractory multiple myeloma · age group adult · n = 977.
 
-**Dosing:** 175 mg, iv, multiple, every 504 h.
+**Dosing:** 175 mg, iv, multiple, every 168 h.
 
 **Dosed compound ≠ measured compound:** dosed belantamab_mafodotin, measured belantamab_mafodotin ADC and cys-mcMMAF.
 
@@ -27,26 +27,22 @@ Papathanasiou T, Kaullen J, Polireddy K, Chen X, Ho YL, Taylor A et al. Populati
 
 **Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted, plus 6 covariate effects.  
+**Parameters:** 3 extracted, plus 3 covariate effects.  
 **Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v_cys_mcmmaf kfm_cys_mcmmaf kel_cys_mcmmaf equation_variable_cys_mcmmaf theta_q319_weight_cys_mcmmaf theta_v1_albumin_cys_mcmmaf theta_v1_weight_cys_mcmmaf theta_v1_race_cys_mcmmaf theta_v1_race_cys_mcmmaf_2 theta_v1_bmi_cys_mcmmaf clmmaf_cys_mcmmaf"></div>
+<div class="pk-prov-rows" hidden data-keys="v_cys_mcmmaf kcomp_cys_mcmmaf kfm_cys_mcmmaf theta_v1_weight_cys_mcmmaf theta_v1_race_cys_mcmmaf theta_q319_bmi_cys_mcmmaf clmmaf_cys_mcmmaf"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | cys-mcMMAF Vc (L) | V | 12.3 | L |
-| K34 (1/day) | kfm | 186 | 1/day |
-| K43 (1/day) | kel | 5.97 | 1/day |
-| sBCMABL on CLMMAF (θCL_SBCMABL) | equation variable | 33.9 | θCL_SBCMABL |
-| theta_q319_weight | theta_q319_weight | 0.701 |  |
-| theta_v1_albumin | theta_v1_albumin | 28.8 |  |
+| K34 (1/day) | kcomp | 186 | 1/day |
+| RATE-DAR (1/day) | kfm | 0.0381 | 1/day |
 | theta_v1_weight | theta_v1_weight | 1.24 |  |
-| theta_v1_race | theta_v1_race | 0.816 |  |
 | theta_v1_race | theta_v1_race | 0.746 |  |
-| theta_v1_bmi | theta_v1_bmi | 23.8 |  |
+| theta_q319_bmi | theta_q319_bmi | 23.8 |  |
 | CLMMAF | CLMMAF | 642 | L/day |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Papathanasiou2025_final_cys_mcmmaf_final/BelantamabMafodotin_Papathanasiou2025_final_cys_mcmmaf_final_provenance.json" list="off"></dbs-provenance></details>
@@ -69,7 +65,7 @@ Papathanasiou T, Kaullen J, Polireddy K, Chen X, Ho YL, Taylor A et al. Populati
 
 **No value for belantamab mafodotin's clearance and volume of distribution — all 3 extracted parameters describe cys-mcMMAF, not belantamab mafodotin; the covariate scenarios were not simulated (+3 more).**
 
-The model was built, but belantamab mafodotin's clearance and volume of distribution had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. The base model was simulated, not the covariate effects the record defines. A reported unit could not be converted (equation variable), so that value has no SI equivalent. Extracted — cys-mcMMAF: V 12.3 L, kfm 186 1/day, kel 5.97 1/day.
+The model was built, but belantamab mafodotin's clearance and volume of distribution had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. The base model was simulated, not the covariate effects the record defines. Extracted — cys-mcMMAF: V 12.3 L, kcomp 186 1/day, kfm 0.0381 1/day.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which molecule was measured: this record has belantamab_mafodotin ADC and cys-mcMMAF, the second reading belantamab_mafodotin; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -80,15 +76,11 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which mo
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | cys-mcMMAF Vc (L) | `Q61` · V | 12.3 | L | 0.0123 | m3 | l | exact (1) | Papathanasiou_2025_table_3:row3:col1, Papathanasiou_2025_table_3:row3:col2 |
-| K34 (1/day) | `Q305` · kfm | 186 | 1/day | 0.002153 | 1/s | 1/h | exact (1) | Papathanasiou_2025_table_3:row4:col1, Papathanasiou_2025_table_3:row4:col2 |
-| K43 (1/day) | `Q47` · kel | 5.97 | 1/day | 6.91e-05 | 1/s | 1/h | exact (1) | Papathanasiou_2025_table_3:row5:col1, Papathanasiou_2025_table_3:row5:col2 |
-| sBCMABL on CLMMAF (θCL_SBCMABL) | `Q900` · equation variable | 33.9 | θCL_SBCMABL |  |  | s·bcmabl·θcl_ | llm (0.6) | Papathanasiou_2025_table_3:row8:col2 |
-| theta_q319_weight | `Q900` · theta_q319_weight | 0.701 |  |  |  |  |  | Papathanasiou_2025_table_3:row9:col1, Papathanasiou_2025_table_3:row9:col2 |
-| theta_v1_albumin | `Q900` · theta_v1_albumin | 28.8 |  |  |  |  |  | Papathanasiou_2025_table_3:row10:col2 |
+| K34 (1/day) | `Q48` · kcomp | 186 | 1/day | 0.002153 | 1/s | 1/d | exact (1) | Papathanasiou_2025_table_3:row4:col1, Papathanasiou_2025_table_3:row4:col2 |
+| RATE-DAR (1/day) | `Q305` · kfm | 0.0381 | 1/day | 4.41e-07 | 1/s | 1/d | exact (1) | Papathanasiou_2025_table_3:row6:col1, Papathanasiou_2025_table_3:row6:col2 |
 | theta_v1_weight | `Q900` · theta_v1_weight | 1.24 |  |  |  |  |  | Papathanasiou_2025_table_3:row13:col1, Papathanasiou_2025_table_3:row13:col2 |
-| theta_v1_race | `Q900` · theta_v1_race | 0.816 |  |  |  |  |  | Papathanasiou_2025_table_3:row14:col1, Papathanasiou_2025_table_3:row14:col2 |
 | theta_v1_race | `Q900` · theta_v1_race | 0.746 |  |  |  |  |  | Papathanasiou_2025_table_3:row15:col1, Papathanasiou_2025_table_3:row15:col2 |
-| theta_v1_bmi | `Q900` · theta_v1_bmi | 23.8 |  |  |  |  |  | Papathanasiou_2025_table_3:row16:col2 |
+| theta_q319_bmi | `Q900` · theta_q319_bmi | 23.8 |  |  |  |  |  | Papathanasiou_2025_table_3:row16:col2 |
 | CLMMAF | `Q900` · CLMMAF | 642 | L/day | 7.431e-06 | m3/s |  |  | Papathanasiou_2025_table_3:row2:col1, Papathanasiou_2025_table_3:row2:col2 |
 
 <details class="legend">
@@ -101,7 +93,9 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which mo
 | label (paper) | Q-code | link |
 |---|---|---|
 | CLMMAF (L/day) | Q22 | exact |
-| IMAXi | Q323 | boundary |
+| CLi = θCLMMAF · (SBCMABL/50)θCL_SBCMABL· (WTBL/75)θCL_WTBL · exp(ηCLMMAF+ κCLMMAF, j) | Q900 | llm |
+| Qi | Q30 | theta_prefix |
+| IMAXi | Q323 | theta_prefix |
 
 ## Departures & gaps
 
@@ -115,41 +109,45 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which mo
 - table section iov: 'On IOV cys-mcMMAF Vc' routed out of structural estimates ('Inter-patient and inter-occasion variability CV%')
 - table section residual_error: 'Proportional error CV%' routed out of structural estimates ('Residual error')
 - table section residual_error: 'Y = IPRED + IPRED · ε1 + ε2' routed out of structural estimates ('Residual error')
-- dropped duplicate Q305 ('RATE-DAR (1/day)', value '0.0381') — already have one for this compound
-- unit_dimension_unknown: 'θCL_SBCMABL' (equation variable)
+- 'K34 (1/day)' kept its own link Q48 (kcomp) over the row role 'kel': the label names a specific parameter
+- 'K43 (1/day)' kept its own link Q48 (kcomp) over the row role 'kel': the label names a specific parameter
+- dropped duplicate Q48 ('K43 (1/day)', value '5.97') — already have one for this compound
+- dropped unlinked row (NIL): 'sBCMABL on CLMMAF (θCL_SBCMABL)' — extend the ontology if this is a real PK parameter (source ['Papathanasiou_2025_table_3:row8:col2'])
+- dropped unlinked row (NIL): 'Weight on CLMMAF (θCL_WTBL)' — extend the ontology if this is a real PK parameter (source ['Papathanasiou_2025_table_3:row9:col1', 'Papathanasiou_2025_table_3:row9:col2'])
+- dropped unlinked row (NIL): 'Albumin on cys-mcMMAF Vc (θcys-mcMMAF Vc_ ALBBL)' — extend the ontology if this is a real PK parameter (source ['Papathanasiou_2025_table_3:row10:col2'])
 - unit_dimension_unknown: 'θcys-mcMMAF Vc_IGGBL' (V1)
 - dropped duplicate Q63 ('IgG on cys-mcMMAF Vc (θcys-mcMMAF Vc_IGGBL)', value '0.184') — already have one for this compound
 - unit_dimension_unknown: 'θcys-mcMMAF Vc_SBCMABL' (V1)
 - dropped duplicate Q63 ('sBCMABL on cys-mcMMAF Vc (θcys-mcMMAF Vc_SBCMABL)', value '0.107') — already have one for this compound
-- unit_dimension_unknown: 'ηCLMMAF+ κCLMMAF, j' (CL)
-- dropped duplicate Q22 ('CLi = θCLMMAF · (SBCMABL/50)θCL_SBCMABL· (WTBL/75)θCL_WTBL · exp(ηCLMMAF+ κCLMMAF, j)', value None) — already have one for this compound
-- unit_dimension_unknown: 'ηcys-mcMMAF Vc + κcys-mcMMAF Vc, j' (V1)
-- dropped duplicate Q63 ('cys-mcMMAF Vci = θcys-mcMMAF Vc · (SBCMABL/50)θcys-mcMMAF Vc_SBCMABL · (IGGBL/15)θcys-mcMMAF Vc_IGGBL · (ALBBL/40)θcys-mcMMAF Vc_ALBBL · (WTBL/75)θcys-mcMMAF Vc_WTBL · (IBMIBL/27)θcys-mcMMAF Vc_IBMIBL · (θCLMMAF_RACEA) [if Asian] · (θCLMMAF_RACEB) [if AA] · exp(ηcys-mcMMAF Vc + κcys-mcMMAF Vc, j)', value None) — already have one for this compound
-- unit_dimension_unknown: 'ηK43' (kel)
-- dropped duplicate Q47 ('K43 = θK43·exp(ηK43)', value None) — already have one for this compound
+- dropped unlinked row (NIL): 'Asian race on cys-mcMMAF Vc (θcys-mcMMAF Vc__RACEA)' — extend the ontology if this is a real PK parameter (source ['Papathanasiou_2025_table_3:row14:col1', 'Papathanasiou_2025_table_3:row14:col2'])
+- unit_dimension_unknown: 'ηCLMMAF+ κCLMMAF, j' (equation variable)
+- unit_dimension_unknown: 'ηcys-mcMMAF Vc + κcys-mcMMAF Vc, j' (equation variable)
+- dropped duplicate Q900 ('cys-mcMMAF Vci = θcys-mcMMAF Vc · (SBCMABL/50)θcys-mcMMAF Vc_SBCMABL · (IGGBL/15)θcys-mcMMAF Vc_IGGBL · (ALBBL/40)θcys-mcMMAF Vc_ALBBL · (WTBL/75)θcys-mcMMAF Vc_WTBL · (IBMIBL/27)θcys-mcMMAF Vc_IBMIBL · (θCLMMAF_RACEA) [if Asian] · (θCLMMAF_RACEB) [if AA] · exp(ηcys-mcMMAF Vc + κcys-mcMMAF Vc, j)', value None) — already have one for this compound
+- unit_dimension_unknown: 'ηK43' (equation variable)
+- dropped duplicate Q900 ('K43 = θK43·exp(ηK43)', value None) — already have one for this compound
 - routed 'Log-normal distribution CV% = SQRT(exp(Ω) − 1) · 100' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
 - covariate effect for Q319 has no base parameter row (kept as unattached equation-variable)
-- implicit units: 'K34 (1/day)' → 1/day (from the paper text: 'The parameter is identified as “K34 (1/day)” in the supplied parameter information.')
-- implicit units: 'K43 (1/day)' → 1/day (from the paper text: 'The parameter is identified as “K43 (1/day)” in the supplied parameter information.')
 - metabolite volume: 'cys-mcMMAF Vc (L)' Q63→Q61 for cys-mcMMAF — it is 1-compartment, so its central volume is its only volume
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=belantamab_mafodotin ADC and cys-mcMMAF
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - template fit: none — only the metabolite is modelled — no parent compartment
 - bound model equation to Q22 (CL): CLi = θCL*exp(CL,Time)*(ALBBL/40)^θCL_ALBBL * (SBCMABL/50)^θCL_SBCMABL * (IGGBL/15)^θCL_IGGBL
-- model equation 'Qi = θQ * (WTBL/75)^θCL_WTBL * exp(ηQ)' not bound — neither LHS nor base term 'θQ' linked to an ontology parameter
+- bound model equation to Q30 (Q): Qi = θQ * (WTBL/75)^θCL_WTBL * exp(ηQ)
 - bound model equation to Q323 (Imax): IMAXi = θIMAX * (θIMAX_COMBO) [if not monotherapy] * (IGGBL/15)^θIMAX_IGGBL * (SBCMABL/50)^θIMAX_SBCMABL + (ηIMAX)
 - model equation 'TI50i = θTI50 * (IGGBL/15)^θΤΙ50_IGGBL * exp(ηTI50)' not bound — neither LHS nor base term 'θTI50' linked to an ontology parameter
 - Q22 (CL) is equation-defined: value moved to equation-variable 'CLMMAF (L/day)'; equation kept verbatim
+- Q30 (Q) is equation-defined: value moved to equation-variable 'Qi'; equation kept verbatim
 - Q323 (Imax) is equation-defined: value moved to equation-variable 'IMAXi'; equation kept verbatim
 - status held at "Needs review" — not promoted
-- model-stage split: 'cys-mcmmaf final model' is the final model of Papathanasiou_2025 (paper reports 5 stages: adc final model, adc, % changeb, covariate valuesa, cys-mcmmaf final model, cys-mcmmaf, % changeb); same population, different model-building step
-- row roles (LLM): model_class=compartmental; 75/75 row label(s) assigned, 54 linked by role; re-tagged belantamab_mafodotin ADC→cys-mcMMAF ×63
-- molar mass: no plausible PubChem entry for 'belantamab_mafodotin ADC' ('belantamab mafodotin antibody-drug conjugate') — left in mass units
-- molar mass: no plausible PubChem entry for 'belantamab_mafodotin ADC and cys-mcMMAF' ('belantamab mafodotin antibody-drug conjugate and cysteine maleimidocaproyl monomethyl auristatin F') — left in mass units
+- model-stage split: 'cys-mcmmaf final model' is the final model of Papathanasiou_2025 (paper reports 2 stages: adc final model, cys-mcmmaf final model); same population, different model-building step
+- row roles: 3 per-group rows of belantamab_mafodotin ADC covariate_effect but 0 reference group(s) — kept as printed
+- row roles: 2 per-group rows of cys-mcMMAF covariate_effect but 0 reference group(s) — kept as printed
+- row roles (LLM): model_class=compartmental; 75/75 row label(s) assigned, 18 linked by role; re-tagged belantamab_mafodotin ADC→cys-mcMMAF ×63
+- molar mass: no plausible PubChem entry for 'belantamab_mafodotin ADC' ('belantamab mafodotin') — left in mass units
+- molar mass: no plausible PubChem entry for 'belantamab_mafodotin ADC and cys-mcMMAF' ('belantamab mafodotin') — left in mass units
 - molar mass: none found for 'belantamab_mafodotin ADC' — its concentrations stay mass-only
 - molar mass: none found for 'belantamab_mafodotin ADC and cys-mcMMAF' — its concentrations stay mass-only
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
-- skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
@@ -290,36 +288,36 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |
+| C0_has_structural_params | pass |  | 6 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Papathanasiou_2025_table_3:row2:col1', 'Papathanasiou_2025_table_3:row2:col2'] |
-| C5_dimension_Q305 | pass | 1 / [time] |  | ['Papathanasiou_2025_table_3:row4:col1', 'Papathanasiou_2025_table_3:row4:col2'] |
-| C5_dimension_Q47 | pass | 1 / [time] |  | ['Papathanasiou_2025_table_3:row5:col1', 'Papathanasiou_2025_table_3:row5:col2'] |
+| C5_dimension_Q305 | pass | 1 / [time] |  | ['Papathanasiou_2025_table_3:row6:col1', 'Papathanasiou_2025_table_3:row6:col2'] |
+| C5_dimension_Q48 | pass | 1 / [time] |  | ['Papathanasiou_2025_table_3:row4:col1', 'Papathanasiou_2025_table_3:row4:col2'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Papathanasiou_2025_table_3:row3:col1', 'Papathanasiou_2025_table_3:row3:col2'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q61 | pass | volume within physiological range | 12.3 L | ['Papathanasiou_2025_table_3:row3:col1', 'Papathanasiou_2025_table_3:row3:col2'] |
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|---|
-| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
-| T3_rate_constant_conversion |  | pass | none (rate_constant) → CL = k·V | no explicit k·V edge found in model |  | rate constant must not be used raw as a clearance |
-| T3_topology_template |  | fail | parent_metabolite → PK_3M_9C* | PK_1C |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.455 (10 of 22 compared fields agree, 6 extracted by one reader only); 0 of 1 reader(s) without a contradiction (qwen3.8-27b) | 0.455 | cross-check contradicted by a second reader: verdict disputed; agreement 0.455 (10 of 22 compared fields agree, 6 extracted by one reader only); 0 of 1 reader(s) without a contradiction (qwen3.8-27b) |
-| T1_cmax | reference | skipped | 43.7 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_cmax | reference | skipped | 0.498 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_cmax | reference | skipped | 0.976 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_cmax | reference | skipped | 22.9 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_beta | reference | skipped | 13 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_beta | reference | skipped | 16.8 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_beta | reference | skipped | 19.1 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_beta | reference | skipped | 13.2 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_beta | reference | skipped | 17 |  |  | no simulated metric for this quantity (single reference sim) |
+| check | scenario | status | expected | obtained | note |
+|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_param_coverage |  | fail | 2 scholar param(s) emitted or defaulted | 1 covered | neither emitted nor in defaulted[]: ['kcomp'] |
+| T3_rate_constant_conversion |  | pass | none (rate_constant) → CL = k·V | no explicit k·V edge found in model | rate constant must not be used raw as a clearance |
+| T3_topology_template |  | fail | parent_metabolite → PK_3M_9C* | PK_1C | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
+| T1_cmax | reference | skipped | 43.7 |  | no simulated metric for this quantity (single reference sim) |
+| T1_cmax | reference | skipped | 0.498 |  | no simulated metric for this quantity (single reference sim) |
+| T1_cmax | reference | skipped | 0.976 |  | no simulated metric for this quantity (single reference sim) |
+| T1_cmax | reference | skipped | 22.9 |  | no simulated metric for this quantity (single reference sim) |
+| T1_t_half_beta | reference | skipped | 13 |  | no simulated metric for this quantity (single reference sim) |
+| T1_t_half_beta | reference | skipped | 16.8 |  | no simulated metric for this quantity (single reference sim) |
+| T1_t_half_beta | reference | skipped | 19.1 |  | no simulated metric for this quantity (single reference sim) |
+| T1_t_half_beta | reference | skipped | 13.2 |  | no simulated metric for this quantity (single reference sim) |
+| T1_t_half_beta | reference | skipped | 17 |  | no simulated metric for this quantity (single reference sim) |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -341,6 +339,7 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> No model or mechanism details are provided in the record or available excerpts, which only list metolachlor as the driver for mortality (LD50) with no quantitative parameters or rate constants.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Park_2005`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

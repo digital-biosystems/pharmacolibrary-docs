@@ -102,6 +102,7 @@ The paper subject is identified as hexachlorophene-14C, a specific metabolite, r
 |---|---|---|---|---|
 | T0_analyte_identity | fail | carbon_14 (or metabolite) | paper about another drug | paper subject is not carbon_14: the screen says the paper does not model this drug: The paper reports quantitative kinetic parameters (10 hr half-life, % dose excretion) for the metabolite hexachlorophene-14C in rats, consti |
 | T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_output_variable | pass | retainedFraction (measured=Carbon-14) | retainedFraction | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
 | T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |

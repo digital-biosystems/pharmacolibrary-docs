@@ -1,10 +1,15 @@
 {
-  "file": "knowledge-04c8ff1a9d.sqlite",
-  "bytes": 93253632,
-  "passages": 69768,
-  "drugs": 3219,
-  "drugbank": 21506,
-  "guideline": 3985,
-  "clinical": 2864,
-  "abstract": 41413
+  "file": "knowledge-d45046bf38.sqlite",
+  "parts": [
+    "knowledge-d45046bf38.sqlite.001",
+    "knowledge-d45046bf38.sqlite.002",
+    "knowledge-d45046bf38.sqlite.003"
+  ],
+  "bytes": 111689728,
+  "passages": 81490,
+  "drugs": 3837,
+  "drugbank": 22472,
+  "guideline": 4052,
+  "clinical": 2929,
+  "abstract": 52037
 }

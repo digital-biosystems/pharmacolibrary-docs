@@ -11,7 +11,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: C7 apparent-parameter coherence violated (double correction)</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Henninger_2026_PAGE_reference](drugs/drug_dndi_6174/Dndi6174_Henninger2026_reference.md) | — | 1-compartment (no model) | 3 | Rasmus Henninger et al., Semi-mechanistic translational PK/PD mo…, PAGE (2026) | — |
+| <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Henninger_2026_PAGE_reference](drugs/drug_dndi_6174/Dndi6174_Henninger2026_reference.md) | — | 1-compartment (no model) | 2 | Rasmus Henninger et al., Semi-mechanistic translational PK/PD mo…, PAGE (2026) | — |
 
 ## Pharmacodynamics (PD)
 

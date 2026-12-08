@@ -43,7 +43,7 @@ Vree TB, Verwey-van Wissen CP. Pharmacokinetics and metabolism of codeine in hum
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.111). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.3). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,7 +57,7 @@ Vree TB, Verwey-van Wissen CP. Pharmacokinetics and metabolism of codeine in hum
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Guay_1987, Persson_1992) cannot stand in for this paper's evidence. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — codeine: CL 2.28e+03 ml/min, V 6 L/kg, tlag 2.35 (h).
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has codeine, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has codeine → codeine-6-glucuronide (metabolism); codeine → norcodeine (metabolism); codeine → morphine (metabolism) …, the second reading codeine → codeine-6-glucuronide (metabolism); codeine → norcodeine (metabolism); codeine → morphine (metabolism) …; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -105,20 +105,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.111 (1/9 fields) | 8 |
+| `gpt-oss-120b` | not confirmed | 0.3 (3/10 fields) | 7 |
 
-<details><summary>8 field discrepancies</summary>
+<details><summary>7 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['codeine', 'codeine-6-glucuronide', 'metabolism'], ['codeine', 'norcodeine', 'metabolism'], ['codeine', 'morphine', 'metabolism'], ['morphine', 'morphine-3-glucuronide', 'metabolism'], ['morphine', 'morphine-6-glucuronide', 'metabolism']] | [['codeine', 'codeine-6-glucuronide', 'metabolism'], ['codeine', 'norcodeine', 'metabolism'], ['codeine', 'morphine', 'metabolism'], ['codeine', 'morphine-3-glucuronide', 'metabolism'], ['codeine', 'morphine-6-glucuronide', 'metabolism'], ['codeine', 'normorphine', 'metabolism']] | mismatch |
-| `gpt-oss-120b` | `parameters[mean residence times]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `model.links` | [['codeine', 'codeine-6-glucuronide', 'metabolism'], ['codeine', 'norcodeine', 'metabolism'], ['codeine', 'morphine', 'metabolism'], ['morphine', 'morphine-3-glucuronide', 'metabolism'], ['morphine', 'morphine-6-glucuronide', 'metabolism']] | [['codeine', 'codeine-6-glucuronide', 'metabolism'], ['codeine', 'norcodeine', 'metabolism'], ['codeine', 'morphine', 'metabolism'], ['codeine', 'normorphine', 'metabolism'], ['morphine', 'morphine-3-glucuronide', 'metabolism'], ['morphine', 'morphine-6-glucuronide', 'metabolism']] | mismatch |
+| `gpt-oss-120b` | `parameters[intrinsic mrt]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[mean volume of distribution]` | 6.0 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[renal clearance values of codeine and codeine-6-glucuronide]` |  | 100 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[steady state volume of distribution vss]` |  |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[systemic clearance]` | 2280 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[total body clearance]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | codeine | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | codeine | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[tlapo]` | 2.35 |  | only_one_extracted |
 
 </details>
 
@@ -163,6 +162,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

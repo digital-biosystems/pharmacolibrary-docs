@@ -31,12 +31,16 @@ Jeong HC, Chae YJ, Lee S, Kang W, Yun HY, Shin KH. Prediction of Fluoxetine and 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_ratio_fluoxetine_and_norfluoxetine auc_ratio_fluoxetine_and_norfluoxetine cl_ratio_fluoxetine_and_norfluoxetine kabs_fluoxetine_and_norfluoxetine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean ratio (simulated/observed) maximum plasma concentration, fluoxetine | Cmax_ratio | 1.12 |  |
 | mean ratio (simulated/observed) area under the plasma concentration-time curve, fluoxetine | AUC ratio | 1.08 |  |
 | mean ratio (simulated/observed) apparent clearance, fluoxetine | CL_ratio | 0.93 |  |
 | ka | kabs | 0.3 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_fluoxetine/Fluoxetine_Jeong2021_reference/Fluoxetine_Jeong2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -157,5 +161,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfluoxetine%5D%20Fluoxetine_Jeong2021_reference&body=Drug%3A%20fluoxetine%0ARecord%3A%20Fluoxetine_Jeong2021_reference%0APaper%3A%20Jeong_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_fluoxetine/Fluoxetine_Jeong2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluoxetine%5D%20Fluoxetine_Jeong2021_reference&amp;body=Drug%3A%20fluoxetine%0ARecord%3A%20Fluoxetine_Jeong2021_reference%0APaper%3A%20Jeong_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_fluoxetine%2FFluoxetine_Jeong2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 08:29 UTC</sub>

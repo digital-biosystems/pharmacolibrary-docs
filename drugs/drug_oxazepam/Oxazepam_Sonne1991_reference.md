@@ -98,8 +98,8 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[clearance of unbound oxazepam]` | 13.8 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[clearance of unbound oxazepam]` |  | 13.8 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[elimination half-life]` |  | 8.1 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[elimination half-lives]` | 8.1 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[elimination half-lives]` |  | 8.1 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[total oxazepam clearance]` | 1.24 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[total oxazepam clearance]` |  | 1.24 | only_one_extracted |
 | `gpt-oss-120b` | `screen.dose_compound` | oxazepam | unknown | mismatch |

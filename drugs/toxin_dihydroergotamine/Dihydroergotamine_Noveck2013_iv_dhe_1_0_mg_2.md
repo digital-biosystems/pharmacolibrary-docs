@@ -31,12 +31,16 @@ Noveck RJ, Douglas PS, Chow SC, Mangum B, Kori S, Kellerman DJ. Assessing acute 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_dihydroergotamine tmax_dihydroergotamine auct_dihydroergotamine auc_dihydroergotamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean (standard deviation) / Cmax (pg/mL) | Cmax | 58321.0 | pg/mL |
 | Mean (standard deviation) / Tmax (minutes) | tmax | 3.1 | minutes |
 | Mean (standard deviation) / AUC0–2h (pg*hour/mL) | AUCt | 8018.5 | pg*hour/mL |
 | Mean (standard deviation) / AUC0–4h (pg*hour/mL) | AUC | 9020.1 | pg*hour/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_dihydroergotamine/Dihydroergotamine_Noveck2013_iv_dhe_1_0_mg_2/Dihydroergotamine_Noveck2013_iv_dhe_1_0_mg_2_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -125,5 +129,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdihydroergotamine%5D%20Dihydroergotamine_Noveck2013_iv_dhe_1_0_mg_2&body=Drug%3A%20dihydroergotamine%0ARecord%3A%20Dihydroergotamine_Noveck2013_iv_dhe_1_0_mg_2%0APaper%3A%20Noveck_2013%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_dihydroergotamine/Dihydroergotamine_Noveck2013_iv_dhe_1_0_mg_2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdihydroergotamine%5D%20Dihydroergotamine_Noveck2013_iv_dhe_1_0_mg_2&amp;body=Drug%3A%20dihydroergotamine%0ARecord%3A%20Dihydroergotamine_Noveck2013_iv_dhe_1_0_mg_2%0APaper%3A%20Noveck_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_dihydroergotamine%2FDihydroergotamine_Noveck2013_iv_dhe_1_0_mg_2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 15:13 UTC</sub>

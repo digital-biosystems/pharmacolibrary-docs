@@ -40,7 +40,7 @@ Being bifunctional, chloroacetaldehyde is a versatile precursor to many heterocy
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Mohrmann_1995_Na_H_activity](drugs/toxin_chloroacetaldehyde/pd_Mohrmann_1995_Na_H_activity.md) | Na/H exchanger activity ← chloroacetaldehyde · inhibition effect | — | Mohrmann M et al., Ifosfamide and mesna: effects on the Na…, Renal physiology and bioche… (1995) | [10.1159/000173909](https://doi.org/10.1159/000173909) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">in vitro</span> | [Mohrmann_1995_Na_H_activity](drugs/toxin_chloroacetaldehyde/pd_Mohrmann_1995_Na_H_activity.md) | Na/H exchanger activity ← chloroacetaldehyde · inhibition effect | — | Mohrmann M et al., Ifosfamide and mesna: effects on the Na…, Renal physiology and bioche… (1995) | [10.1159/000173909](https://doi.org/10.1159/000173909) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

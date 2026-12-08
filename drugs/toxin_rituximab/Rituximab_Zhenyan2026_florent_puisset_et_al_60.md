@@ -29,12 +29,16 @@ Zhenyan B, Huang L, Lu J, Chen Z, Jiang Z, Zeng L et al. The pharmacokinetics an
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_rituximab_biosimilars v1_rituximab_biosimilars v2_rituximab_biosimilars q_rituximab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL(mL/h) | CL | 2.48 | mL/h |
 | Vc(L) | V1 | 2.54 | L |
 | Vp(L) | V2 | 39.18 | L |
 | Q (ml/h) Q = θ3 θ3 | Q | 7.5 | ml/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_rituximab/Rituximab_Zhenyan2026_florent_puisset_et_al_60/Rituximab_Zhenyan2026_florent_puisset_et_al_60_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -185,6 +189,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -196,5 +201,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brituximab%5D%20Rituximab_Zhenyan2026_florent_puisset_et_al_60&body=Drug%3A%20rituximab%0ARecord%3A%20Rituximab_Zhenyan2026_florent_puisset_et_al_60%0APaper%3A%20Zhenyan_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_rituximab/Rituximab_Zhenyan2026_florent_puisset_et_al_60%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brituximab%5D%20Rituximab_Zhenyan2026_florent_puisset_et_al_60&amp;body=Drug%3A%20rituximab%0ARecord%3A%20Rituximab_Zhenyan2026_florent_puisset_et_al_60%0APaper%3A%20Zhenyan_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_rituximab%2FRituximab_Zhenyan2026_florent_puisset_et_al_60%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-11 14:57 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;2-Biphenylol&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_2Biphenylol_Timchalk1998_reference&quot;,&quot;label&quot;:&quot;Timchalk_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2_biphenylol/D_2Biphenylol_Timchalk1998_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_2Biphenylol_Timchalk1998_reference&quot;,&quot;label&quot;:&quot;Timchalk_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2_biphenylol/D_2Biphenylol_Timchalk1998_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # 2-Biphenylol
 
@@ -30,7 +30,7 @@
 
 ## Start here
 
-> **Timchalk_1998_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> six human male volunteers, n = 6. [Run it in the simulator](drugs/toxin_2_biphenylol/D_2Biphenylol_Timchalk1998_reference.md?tab=Simulation) · [record](drugs/toxin_2_biphenylol/D_2Biphenylol_Timchalk1998_reference.md)
+> **Timchalk_1998_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> six human male volunteers, n = 6. [Run it in the simulator](drugs/toxin_2_biphenylol/D_2Biphenylol_Timchalk1998_reference.md?tab=Simulation) · [record](drugs/toxin_2_biphenylol/D_2Biphenylol_Timchalk1998_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -38,7 +38,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Timchalk_1998_reference](drugs/toxin_2_biphenylol/D_2Biphenylol_Timchalk1998_reference.md) | ▶ model + simulator | retention, 1 pool | 3 | Timchalk C et al., The pharmacokinetics and metabolism of…, Human & experimental toxico… (1998) | [10.1177/096032719801700801](https://doi.org/10.1177/096032719801700801) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Timchalk_1998_reference](drugs/toxin_2_biphenylol/D_2Biphenylol_Timchalk1998_reference.md) | ▶ model + simulator | retention, 1 pool | 3 | Timchalk C et al., The pharmacokinetics and metabolism of…, Human & experimental toxico… (1998) | [10.1177/096032719801700801](https://doi.org/10.1177/096032719801700801) |
 | <span class="pk-rf" hidden data-species="pig" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Nixon_2017_reference](drugs/toxin_2_biphenylol/D_2Biphenylol_Nixon2017_reference.md) | held back | 1-compartment, IV | 3 | Nixon E et al., Pharmacokinetics of 14 C-ortho-phenylph…, Journal of applied toxicolo… (2017) | [10.1002/jat.3380](https://doi.org/10.1002/jat.3380) |
 
 <details class="legend">

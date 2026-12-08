@@ -54,6 +54,7 @@ Epirubicin is an anthracycline antibiotic used to treat breast cancer, gastric a
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Bozza_2021_CI](drugs/drug_epirubicin/pd_Bozza_2021_CI.md) | cellular index ← epirubicin · direct sigmoid Emax (Hill) effect | — | Bozza WP et al., Anthracycline-Induced Cardiotoxicity: M…, The AAPS journal (2021) | [10.1208/s12248-021-00576-y](https://doi.org/10.1208/s12248-021-00576-y) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [DeVriesSchultink_2017_PAGE_TnT](drugs/drug_epirubicin/pd_DeVriesSchultink_2017_PAGE_TnT.md) | Troponine-T (TnT) ← epirubicin · indirect response — drug stimulates the production of Troponine-T (TnT) | — | Aurelia H.M. de Vries Schultink et al., Modeling of cardiac biomarkers in breas…, PAGE (2017) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Tavener_2021_cell_viability](drugs/drug_epirubicin/pd_Tavener_2021_cell_viability.md) | cell viability ← epirubicin · inhibition effect | — | Tavener AM et al., Anthracycline-induced cytotoxicity in t…, Molecular biology reports (2021) | [10.1007/s11033-020-06109-8](https://doi.org/10.1007/s11033-020-06109-8) |
 
 <details class="legend">
@@ -68,7 +69,7 @@ Epirubicin is an anthracycline antibiotic used to treat breast cancer, gastric a
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 22:55 | 0:07 | 3/5/0 | 2/0/0 | 0/0/0 | 4,355/166 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 0 |
+| 2026-12-07 17:48 | 0:14 | 3/5/0 | 3/0/0 | 0/0/0 | 5,707/1,552 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 0 |
 
 ## Coverage
 
@@ -76,6 +77,16 @@ Epirubicin is an anthracycline antibiotic used to treat breast cancer, gastric a
 - **screened:** 9  ·  **relevant:** 8
 - **records:** 8  ·  extracted 1  ·  needs review 2  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Janssen_2019_PAGE.pdf` | J.M. Janssen et al., A semi-physiological framework to predi…, PAGE (2019) | popPK | 9 |  |  | The paper uses a semi-physiological model to predict PK parameters for epirubicin in pregnant women, but only reports relative percentage changes (e.g., 14.2% for CL) rather than the absolute numeric values for CL, V, or Q which are required for extraction. |
+
+<sub>queue written 2026-12-07 14:09 UTC</sub>
 
 ## Screened and excluded
 
@@ -91,6 +102,7 @@ Epirubicin is an anthracycline antibiotic used to treat breast cancer, gastric a
 | PGx | Fogli_2002 | not_relevant | 0 | 0 | The study evaluates drug-drug interactions (paclitaxel/gemcitabine vs. epirubicin) and does not report any effects of gene variants/genotypes on pharmacokinetic or pharmacodynamic parameters. |
 | popPK | Hénin_2016 | irrelevant | 2 | 0 | The paper is a clinical trial report focusing on dosing regimen optimization and toxicity using PK/PD models, but it does not report specific quantitative pharmacokinetic parameter values (CL, V, etc.) for epirubicin. |
 | PGx | Hénin_2016 | not_relevant | 0 | 0 | The study reports population PK/PD modeling and dose optimization for docetaxel and epirubicin but does not investigate the impact of gene variants or genotypes on these parameters. |
+| popPK | Janssen_2019_PAGE | relevant | 9 | 2 | The paper uses a semi-physiological model to predict PK parameters for epirubicin in pregnant women, but only reports relative percentage changes (e.g., 14.2% for CL) rather than the absolute numeric values for CL, V, or Q which are required for extraction. |
 | popPK | Meille_2016 | irrelevant | 0 | 0 | The paper describes a mathematical modeling framework for dose optimization using docetaxel and epirubicin, but it does not report specific quantitative pharmacokinetic parameters (CL, V, ka, etc.) for epirubicin. |
 | PGx | Meille_2016 | not_relevant | 0 | 0 | The paper describes mathematical modeling for dosing optimization in a docetaxel/epirubicin combination but does not report any pharmacogenomic effects or gene variant analysis. |
 | popPK | Prado_2011 | relevant | 8 | 2 | The study describes a population PK analysis of epirubicin in humans and discusses clearance, but specific numeric parameter values (CL, V) are not explicitly listed in the provided abstract text. |

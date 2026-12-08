@@ -22,7 +22,21 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Moj_2017_PAGE_HDAC](drugs/drug_vorinostat/pd_Moj_2017_PAGE_HDAC.md) | HDAC-activity biomarker turnover ← vorinostat | — | Daniel Moj et al., Application of a physiologically-based…, PAGE (2017) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Moj_2017_PAGE_thrombocyte_count](drugs/drug_vorinostat/pd_Moj_2017_PAGE_thrombocyte_count.md) | thrombocyte count biomarker turnover ← vorinostat | — | Daniel Moj et al., Application of a physiologically-based…, PAGE (2017) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 0.98).">in vitro</span> | [Wen_2014_Antiproliferative_activity](drugs/drug_vorinostat/pd_Wen_2014_Antiproliferative_activity.md) | Antiproliferative activity ← Vorinostat · inhibition effect | — | Wen JC et al., [Synthesis and antitumor activity of S-…, Yao xue xue bao = Acta phar… (2014) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=vorinostat).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: HDAC1 (inhibitor), HDAC2 (inhibitor), HDAC3 (inhibitor), HDAC6 (inhibitor), HDAC8 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -36,7 +50,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 22:26 | 28:20 | 0/0/0 | 0/1/0 | 0/0/0 | 1,066,057/10,022 | einfracz / qwen3.8-27b | 59 | 6/44 | 57/2 | 0 |
+| 2026-12-07 23:30 | 0:02 | 0/0/0 | 2/1/0 | 0/0/0 | 3,856/117 | einfracz / qwen3.8-27b | 59 | 6/44 | 57/2 | 0 |
 
 ## Coverage
 
@@ -47,14 +61,13 @@ _not available_
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Moj_2017.pdf` | Moj D et al., A physiologically based pharmacokinetic…, Cancer chemotherapy and pha… (2017) | popPK | 10 | [10.1007/s00280-017-3447-x](https://doi.org/10.1007/s00280-017-3447-x) | [28988277](https://pubmed.ncbi.nlm.nih.gov/28988277) | The study describes a PBPK/PD model for vorinostat, but specific numeric parameter values are not provided in the text. |
-| `Muscal_2013.pdf` | Muscal JA et al., A phase I trial of vorinostat and borte…, Pediatric blood & cancer (2013) | popPK | 9 | [10.1002/pbc.24271](https://doi.org/10.1002/pbc.24271) | [22887890](https://pubmed.ncbi.nlm.nih.gov/22887890) | The study reports pharmacokinetics for vorinostat in humans and notes wide interpatient variability, but specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract text. |
+| `Nanavati_2015_ACoP.pdf` | Charvi Nanavati et al., Pharmacodynamic Model of Vorinostat Eff… (2015) | popPK | 5 |  |  | The paper describes PK modeling (two-compartment) for vorinostat, but no numeric parameter values (CL, V, etc.) are present in the evidence, and the data are from in vitro/xenograft studies rather than a primary human PK study. |
 
-<sub>queue written 2026-10-06 22:23 UTC</sub>
+<sub>queue written 2026-12-07 23:30 UTC</sub>
 
 ## Screened and excluded
 
@@ -105,8 +118,10 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | McGee-Lawrence_2018 | not_relevant | 0 | 0 | The paper investigates the effect of the HDAC inhibitor vorinostat on osteoprotegerin expression in mice, but does not report any pharmacogenomic effect (gene variant altering PK/PD) on vorinostat. |
 | popPK | Mejia_2014 | irrelevant | 0 | 0 | The study is an in-vitro screening for HIV-1 latency reversal agents and uses vorinostat (SAHA) only as a positive control, reporting no pharmacokinetic or disposition parameters for the drug. |
 | popPK | Moj_2017 | relevant | 10 | 0 | The study describes a PBPK/PD model for vorinostat, but specific numeric parameter values are not provided in the text. |
+| popPK | Moj_2017_PAGE | relevant | 9 | 2 | The paper describes a PBPK model for vorinostat in humans, but the specific quantitative parameter values (CL, V, etc.) are not listed in the text, only prediction performance ratios and simulated outcomes. |
 | popPK | Muscal_2013 | relevant | 9 | 2 | The study reports pharmacokinetics for vorinostat in humans and notes wide interpatient variability, but specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract text. |
 | popPK | Naeem_2026 | irrelevant | 0 | 0 | The paper is a review of Terminalia arjuna for ulcerative colitis and does not contain any pharmacokinetic data for vorinostat. |
+| popPK | Nanavati_2015_ACoP | relevant | 5 | 0 | The paper describes PK modeling (two-compartment) for vorinostat, but no numeric parameter values (CL, V, etc.) are present in the evidence, and the data are from in vitro/xenograft studies rather than a primary human PK study. |
 | PGx | Neumann_2016 | not_relevant | 1 | 0 | The paper reports age-dependent changes in UGT activity and vorinostat glucuronidation, but does not report a pharmacogenomic effect (gene variant/genotype) on a PK or PD parameter. |
 | PGx | Orfanos_2000 | not_relevant | 0 | 0 | The paper discusses a clinical syndrome involving androgens, unrelated to vorinostat pharmacogenomics. |
 | popPK | Oyebade_2026 | irrelevant | 0 | 0 | The paper describes the synthesis and in vitro cytotoxicity of a nanomedicine containing a generic macrocyclic HDAC inhibitor and an NIR dye, not a pharmacokinetic study of vorinostat. |
@@ -154,5 +169,5 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvorinostat%5D&body=Drug%3A%20vorinostat%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_vorinostat/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvorinostat%5D&amp;body=Drug%3A%20vorinostat%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vorinostat%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

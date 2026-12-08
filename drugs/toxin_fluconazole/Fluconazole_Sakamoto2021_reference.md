@@ -31,6 +31,8 @@ Sakamoto Y, Isono H, Enoki Y, Taguchi K, Miyazaki T, Kunimoto H et al. Populatio
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fluconazole q2_fluconazole v_fluconazole v1_fluconazole kabs_fluconazole v2_fluconazole q_fluconazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ₁ (L/h) | CL | 1.03 | L/h |
@@ -40,6 +42,8 @@ Sakamoto Y, Isono H, Enoki Y, Taguchi K, Miyazaki T, Kunimoto H et al. Populatio
 | ka (/h) | kabs | 0.34 | L |
 | θ₂ | V2 | 1.05 | L/h |
 | Q | Q | 38.8 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_fluconazole/Fluconazole_Sakamoto2021_reference/Fluconazole_Sakamoto2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -148,5 +152,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfluconazole%5D%20Fluconazole_Sakamoto2021_reference&body=Drug%3A%20fluconazole%0ARecord%3A%20Fluconazole_Sakamoto2021_reference%0APaper%3A%20Sakamoto_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_fluconazole/Fluconazole_Sakamoto2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluconazole%5D%20Fluconazole_Sakamoto2021_reference&amp;body=Drug%3A%20fluconazole%0ARecord%3A%20Fluconazole_Sakamoto2021_reference%0APaper%3A%20Sakamoto_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_fluconazole%2FFluconazole_Sakamoto2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 21:10 UTC</sub>

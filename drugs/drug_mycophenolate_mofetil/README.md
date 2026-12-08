@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;mycophenolate mofetil&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;MycophenolateMofetil_Wei2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wei_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mycophenolate_mofetil/MycophenolateMofetil_Wei2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated \u00b7 stale&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
 
 # mycophenolate mofetil
 
@@ -24,13 +25,60 @@ Previously, mycophenolic acid (MPA) was administered to individuals with autoimm
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| mycophenolic acid | metabolite | — (mass units only) | — | — | — | — |
+| mycophenolate mofetil (mycophenolate_mofetil) | parent | 433.495 | C23H31NO7 | DrugBank | [5281078](https://pubchem.ncbi.nlm.nih.gov/compound/5281078) | Chupradit_2026_PAGE, Heida_2024, Heida_2024_PAGE, Leber_2023, Li_2017_ACoP_2, Ling_2014_ACoP, Okour_2014_ACoP, Wang_2014_ACoP, Wang_2015_ACoP, Wei_2022 |
+| AcMPAG | metabolite | — (mass units only) | — | — | — | — |
+| acyl-MPAG | metabolite | — (mass units only) | — | — | — | — |
+| MPAG | metabolite | 496.465 | C23H28O12 | PubChem | [6442661](https://pubchem.ncbi.nlm.nih.gov/compound/6442661) | Ling_2014_ACoP, Okour_2014_ACoP, Wang_2015_ACoP |
+| mycophenolic acid (mycophenolic_acid) | metabolite | 320.341 | C17H20O6 | PubChem | [446541](https://pubchem.ncbi.nlm.nih.gov/compound/446541) | Chupradit_2026_PAGE, Heida_2024_PAGE, Ling_2014_ACoP, Okour_2014_ACoP, Wang_2014_ACoP, Wang_2015_ACoP |
+
+## Start here
+
+> **Wei_2022_nlmixr2lib** — <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--stale">stale</span> Pediatric first liver transplant recipients (16 liver cirrhosis after Kasai operation, 1 each biliary atresia, liver failure, hepatoblastoma and glycogen storage disease); 11 living and 9 deceased donors. Post-operative day at sampling 12 (IQR 10-14, range 4-39)., n = 20. [Run it in the simulator](drugs/drug_mycophenolate_mofetil/MycophenolateMofetil_Wei2022_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_mycophenolate_mofetil/MycophenolateMofetil_Wei2022_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Wei_2022 · V1/F</text><circle cx="326.3" cy="30.0" r="4" fill="#78909c"><title>Wei_2022 · V1/F: 6.01 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Heida_2024_PAGE · V1/F</text><circle cx="434.3" cy="46.0" r="4" fill="#ef6c00"><title>Heida_2024_PAGE · V1/F: 24.9 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Chupradit_2026_PAGE_reference](drugs/drug_mycophenolate_mofetil/MycophenolateMofetil_Chupradit2026_reference.md) | — | 1-compartment (no model) | 0 | Suthunya Chupradit et al., POPULATION PHARMACOKINETICS OF MYCOPHEN…, PAGE (2026) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--stale">stale</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>stale — current check: Not simulated</sub> | [Wei_2022_nlmixr2lib](drugs/drug_mycophenolate_mofetil/MycophenolateMofetil_Wei2022_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 5 | Wei (2022) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Chupradit_2026_PAGE_reference](drugs/drug_mycophenolate_mofetil/MycophenolateMofetil_Chupradit2026_reference.md) | — | 1-compartment (no model) | 1 | Suthunya Chupradit et al., POPULATION PHARMACOKINETICS OF MYCOPHEN…, PAGE (2026) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span><br><sub>stale — current check: Needs review</sub><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1</sub> | [Heida_2024_nlmixr2lib](drugs/drug_mycophenolate_mofetil/MycophenolateMofetil_Heida2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Heida (2024) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl</sub> | [Heida_2024_PAGE_reference](drugs/drug_mycophenolate_mofetil/MycophenolateMofetil_Heida2024_reference.md) | held back | 2-compartment, oral | 5 | Astrid Heida et al., Model-informed dose optimization of myc…, PAGE (2024) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states adsorbed</sub> | [Leber_2023_nlmixr2lib_sheep](drugs/drug_mycophenolate_mofetil/MycophenolateMofetil_Leber2023_nlmixr2lib_sheep.md) | — | nonlinear / manual (no model) | 0 | Leber (2023) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="" data-sim="no"></span><span class="pk-badge pk-badge--neutral">None</span> <span class="pk-badge pk-badge--stale">stale</span><br><sub>stale — current check: </sub> | [↳ nlmixr2lib_mycophenolatemofetil_sheep](drugs/drug_mycophenolate_mofetil/MycophenolateMofetil_Leber2023_nlmixr2lib_mycophenolatemofet.md) | — | — (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints pa…</sub><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Li_2017_ACoP_2_reference](drugs/drug_mycophenolate_mofetil/MycophenolateMofetil_Li2017_reference.md) | — | general linear (no model) | 3 | Yangbing Li et al., Population Pharmacokinetics of Mycophen… (2017) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints pa…</sub><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Ling_2014_ACoP_reference](drugs/drug_mycophenolate_mofetil/MycophenolateMofetil_Ling2014_reference.md) | — | general linear (no model) | 2 | Jing Ling et al., Population Pharmacokinetics of Mycophen… (2014) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints pa…</sub> | [Okour_2014_ACoP_reference](drugs/drug_mycophenolate_mofetil/MycophenolateMofetil_Okour2014_reference.md) | — | general linear (no model) | 11 | Malek Okour et al., Simultaneous Population Pharmacokinetic… (2014) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints pa…</sub> | [Wang_2014_ACoP_reference](drugs/drug_mycophenolate_mofetil/MycophenolateMofetil_Wang2014_reference.md) | — | 1-compartment (no model) | 3 | Xiaoxing Wang et al., Population Pharmacokinetic Model with S… (2014) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Wang_2015_ACoP_reference](drugs/drug_mycophenolate_mofetil/MycophenolateMofetil_Wang2015_reference.md) | — | parent + metabolite (no model) | 3 | Xiao-Xing Wang et al., Population Pharmacokinetics of Mycophen… (2015) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=mycophenolate_mofetil).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` substrate, `ABCC2` unknown, `ABCG2` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` substrate, `UGT1A9` substrate, `UGT2B7` substrate | DrugBank actor |
+| metabolism | liver | `CES1` substrate, `CES2` substrate, `CYP2C8` substrate, `CYP3A4` substrate, `CYP3A5` substrate, `SLCO1B1` substrate, `SLCO1B3` substrate, `UGT1A1` substrate, `UGT1A6` substrate, `UGT1A9` substrate, `UGT2B7` substrate | DrugBank actor |
+| metabolism | small intestine | `CES2` substrate, `CYP3A4` substrate, `CYP3A5` substrate, `UGT1A1` substrate, `UGT1A6` substrate, `UGT2B7` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate, `ABCC2` unknown | DrugBank actor |
+| excretion | liver | `ABCB1` substrate, `ABCC2` unknown, `ABCG2` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: IMPDH1 (inducer), IMPDH1 (inhibitor), IMPDH2 (inhibitor), PTGER2 (modulator), PTS (inhibitor), UGT1A10 (substrate), UGT1A7 (substrate), UGT1A8 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -44,13 +92,13 @@ Previously, mycophenolic acid (MPA) was administered to individuals with autoimm
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:57 | 0:00 | 0/1/0 | 0/0/0 | 0/0/0 | 2,507/76 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-08 03:34 | 4:53 | 10/0/1 | 0/0/0 | 0/0/0 | 11,243/37,862 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **screened:** 7  ·  **relevant:** 7
+- **records:** 11  ·  extracted 1  ·  needs review 9  ·  rejected 0  ·  stale 3
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -59,14 +107,16 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Tsyplakova_2025_PAGE.pdf` | Anastasia Tsyplakova et al., Optimizing Mycophenolate Therapy in Ren…, PAGE (2025) | popPK | 5 |  |  | The paper describes a population PK study for mycophenolate mofetil/MPA in humans, but the specific numeric parameter values (clearance, volume, etc.) are not provided in the text. |
+| `Li_2017_ACoP_2.pdf` | Yangbing Li et al., Population Pharmacokinetics of Mycophen… (2017) | popPK | 10 |  |  | The paper reports a population PK model for mycophenolate mofetil (via its active metabolite MPA) with explicit quantitative clearance values in the abstract. |
 
-<sub>queue written 2026-12-07 02:57 UTC</sub>
+<sub>queue written 2026-12-08 03:30 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Chan_2017_ACoP | relevant | 9 | 0 | The paper describes a population PK model for mycophenolate mofetil (via its metabolite MPA) in humans, but the specific numeric parameter values are not listed in the provided text, only the reference to the source model (Staatz 2005) and general validation metrics. |
+| popPK | Comets_2014_PAGE | relevant | 8 | 0 | The paper describes a population PK model for mycophenolate acid (MPA) following mycophenolate mofetil administration in humans, but no specific numeric parameter values (CL, V, ka) are provided in the evidence, only qualitative descriptions of variability and model structure. |
 | popPK | Tsyplakova_2025_PAGE | relevant | 5 | 0 | The paper describes a population PK study for mycophenolate mofetil/MPA in humans, but the specific numeric parameter values (clearance, volume, etc.) are not provided in the text. |
 
 
@@ -74,4 +124,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmycophenolate_mofetil%5D&amp;body=Drug%3A%20mycophenolate_mofetil%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mycophenolate_mofetil%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-07 00:31 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 03:31 UTC</sub>

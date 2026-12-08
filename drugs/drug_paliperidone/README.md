@@ -52,12 +52,13 @@ Paliperidone is an atypical antipsychotic used to treat schizophrenia, schizoaff
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Chain_2019_PAGE_PANSS](drugs/drug_paliperidone/pd_Chain_2019_PAGE_PANSS.md) | total positive and negative symptom score (PANSS) ← paliperidone · direct Emax (saturable) effect | — | Anne Chain et al., A Model Based Meta-Analysis of second g…, PAGE (2019) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Kozielska_2012_5_HT2A_RO](drugs/drug_paliperidone/pd_Kozielska_2012_5_HT2A_RO.md) | 5-HT2A receptor occupancy ← paliperidone (and risperidone, competing for the same receptors) · target-mediated drug disposition | — | Kozielska M et al., Pharmacokinetic-pharmacodynamic modelin…, Pharmaceutical research (2012) | [10.1007/s11095-012-0722-8](https://doi.org/10.1007/s11095-012-0722-8) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Kozielska_2012_D2_RO](drugs/drug_paliperidone/pd_Kozielska_2012_D2_RO.md) | D2 receptor occupancy ← paliperidone (and risperidone, competing for the same receptors) · target-mediated drug disposition | — | Kozielska M et al., Pharmacokinetic-pharmacodynamic modelin…, Pharmaceutical research (2012) | [10.1007/s11095-012-0722-8](https://doi.org/10.1007/s11095-012-0722-8) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lee_1999_EEG_effect](drugs/drug_paliperidone/pd_Lee_1999_EEG_effect.md) | absolute power in the delta frequency band for the F3 lead ← risperidone · delayed effect through an effect compartment | — | Lee DY et al., Pharmacokinetic-pharmacodynamic modelin…, Psychopharmacology (1999) | [10.1007/s002130051003](https://doi.org/10.1007/s002130051003) |
 | <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span> | [Mun_2023_Kv_current](drugs/drug_paliperidone/pd_Mun_2023_Kv_current.md) | voltage-dependent K+ channel activity biomarker turnover ← paliperidone | — | Mun SY et al., Inhibition of voltage-dependent K, Journal of applied toxicolo… (2023) | [10.1002/jat.4528](https://doi.org/10.1002/jat.4528) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Ortega_2010_PANSS](drugs/drug_paliperidone/pd_Ortega_2010_PANSS.md) | Positive and Negative Syndrome Scale (PANSS) score ← paliperidone ER · indirect response — drug inhibits the production of Positive and Negative Syndrome Scale (PANSS) score | — | Ortega I et al., Modeling the effectiveness of paliperid…, Journal of clinical pharmac… (2010) | [10.1177/0091270009346057](https://doi.org/10.1177/0091270009346057) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Russu_2019_relapse](drugs/drug_paliperidone/pd_Russu_2019_relapse.md) | risk of relapse of schizophrenia symptoms ← paliperidone · time-to-event model | — | Russu A et al., Pharmacokinetic-Pharmacodynamic Charact…, Journal of clinical psychop… (2019) | [10.1097/JCP.0000000000001137](https://doi.org/10.1097/JCP.0000000000001137) |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Ortega_2010_PANSS](drugs/drug_paliperidone/pd_Ortega_2010_PANSS.md) | Positive and Negative Syndrome Scale (PANSS) score ← paliperidone ER · indirect response — drug inhibits the production of Positive and Negative Syndrome Scale (PANSS) score | — | Ortega I et al., Modeling the effectiveness of paliperid…, Journal of clinical pharmac… (2010) | [10.1177/0091270009346057](https://doi.org/10.1177/0091270009346057) |
 
 ## Pharmacogenomics (PGx)
 
@@ -84,7 +85,7 @@ Paliperidone is an atypical antipsychotic used to treat schizophrenia, schizoaff
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:00 | 0:01 | 4/3/0 | 5/1/0 | 0/0/1 | 1,886/78 | einfracz / qwen3.8-27b | 8 | 2/6 | 7/1 | 0 |
+| 2026-12-07 19:27 | 0:00 | 4/3/0 | 7/0/0 | 0/0/1 | 1,486/84 | einfracz / qwen3.8-27b | 8 | 2/6 | 7/1 | 0 |
 
 ## Coverage
 
@@ -92,16 +93,6 @@ Paliperidone is an atypical antipsychotic used to treat schizophrenia, schizoaff
 - **screened:** 5  ·  **relevant:** 4
 - **records:** 7  ·  extracted 0  ·  needs review 4  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Craig_2025_PAGE.pdf` | James Craig et al., Pirana–Simcyp Virtual Bioequivalence (V…, PAGE (2025) | popPK | 5 |  |  | The paper describes a PBPK simulation study for paliperidone palmitate which implies the use of population PK parameters, but the specific numeric values for clearance or volume are not explicitly listed in the provided text or tables. |
-
-<sub>queue written 2026-12-07 03:00 UTC</sub>
 
 ## Screened and excluded
 
@@ -128,6 +119,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Perlstein_2025 | relevant | 6 | 3 | A popPK simulation study of paliperidone palmitate (PP1m) in humans, but the actual CL/V/ka parameter values live in the cited published models (Samtani 2009 etc.) and supplementary material; only simulated exposure concentrations (Cmax/Cmin/Cavg) appear here. |
 | popPK | Pilla_2013 | irrelevant | 4 | 2 | The study is a PKPD model focusing on pharmacodynamic effects (PANSS scores) and receptor occupancy, with no quantitative population pharmacokinetic parameters (CL, V, etc.) for paliperidone reported in the provided evidence. |
 | PGx | Pilla_2013 | not_relevant | 0 | 0 | The paper focuses on PKPD modeling of PANSS subscales and receptor occupancy for multiple antipsychotics (including paliperidone) but does not investigate or report the impact of specific gene variants or genotypes on PK or PD parameters. |
+| popPK | Russu_2017_PAGE_2 | irrelevant | 2 | 0 | The paper reports dose-conversion factors derived from PK simulations rather than estimating new quantitative PK parameters (CL, V, etc.) for paliperidone, and no specific numeric PK values are provided in the evidence. |
 | popPK | Russu_2019 | irrelevant | 2 | 0 | The study reports qualitative PK/PD relationships regarding relapse risk and does not provide quantitative disposition parameters (CL, V, ka) for paliperidone. |
 | PGx | Russu_2019 | not_relevant | 0 | 0 | The paper describes a population PK/PD model using demographic and clinical covariates (age, sex, race, illness history) but does not analyze the impact of specific genetic variants or genotypes on pharmacokinetic or pharmacodynamic parameters. |
 | PGx | Samtani_2011 | not_relevant | 1 | 2 | The paper focuses on dosing simulations and population PK for paliperidone palmitate (age, renal function, dosing intervals) and does not report any gene variant or genotype affecting PK/PD parameters. |
@@ -136,6 +128,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Shimizu_2020 | not_relevant | 0 | 0 | The paper focuses on population pharmacokinetics and ethnic comparisons (BMI, demographics) rather than genetic variants or pharmacogenomics. |
 | popPK | Taneja_2016 | relevant | 6 | 2 | The study reports population PK-PD modeling of paliperidone in rats, providing mechanistic parameters like EC50 and KI, but does not provide the explicit numeric values for primary disposition parameters like clearance or volume in the extracted text. |
 | PGx | Taneja_2016 | not_relevant | 0 | 0 | The study focuses on semi-mechanistic PK/PD modeling in rats and does not investigate the impact of human gene variants or genotypes on paliperidone pharmacokinetics or pharmacodynamics. |
+| popPK | VanSchaick_2018_PAGE | relevant | 9 | 2 | The study reports quantitative disposition kinetics for paliperidone in rats using a mechanistic model, but specific PK parameter values (CL, V, etc.) are not explicitly listed in the text, likely residing in figures or supplementary data. |
+| popPK | VanValkengoed_2024_PAGE | irrelevant | 2 | 0 | The study is a mechanistic PBPK modeling investigation focused on P-gp transport parameters (CLpgp, Papp) and in vitro-in vivo scaling, not a primary source of standard disposition parameters (CL, V, ka) for paliperidone; the validation data (brain ECF concentrations) are cited from literature rather than reported as new numeric PK parameters for paliperidone in this text. |
+| popPK | Yamamoto_2016_PAGE | irrelevant | 0 | 0 | The study focuses on brain distribution parameters (BBB clearance/diffusion) for a multi-drug panel in rats, not standard systemic disposition parameters for paliperidone, and no specific numeric values for paliperidone are provided in the text. |
 
 
 </details>

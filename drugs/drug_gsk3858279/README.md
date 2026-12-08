@@ -11,7 +11,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Panoilia_2025_PAGE_reference](drugs/drug_gsk3858279/Gsk3858279_Panoilia2025_reference.md) | — | 1-compartment (no model) | 0 | Eirini Panoilia et al., Pharmacokinetic-target engagement model…, PAGE (2025) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'Vmax' 55.3 nmol/…</sub> | [Panoilia_2025_PAGE_reference](drugs/drug_gsk3858279/Gsk3858279_Panoilia2025_reference.md) | — | 1-compartment (no model) | 4 | Eirini Panoilia et al., Pharmacokinetic-target engagement model…, PAGE (2025) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -25,13 +25,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:26 | 0:27 | 0/1/0 | 0/0/0 | 0/0/0 | 12,581/5,112 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 02:26 | 0:27 | 1/0/0 | 0/0/0 | 0/0/0 | 12,581/5,112 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

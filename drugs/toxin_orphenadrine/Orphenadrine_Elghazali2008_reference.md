@@ -33,6 +33,8 @@ Elghazali M, Wasfi IA, Abdel Hadi AA, Latum AM. Pharmacokinetic, metabolism and 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_orphenadrine t1_2_orphenadrine_2 auc_orphenadrine vss_orphenadrine v_orphenadrine clnorm_orphenadrine d1_orphenadrine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | distribution half-life (t(1/2)(alpha)) | t1/2α | 0.5 | h |
@@ -42,6 +44,8 @@ Elghazali M, Wasfi IA, Abdel Hadi AA, Latum AM. Pharmacokinetic, metabolism and 
 | volume of the central compartment of the two compartment pharmacokinetic model (V(c)) | V | 0.87 | lkg(-1) |
 | total body clearance (Cl(T)) | CLnorm | 0.6 | l/hkg(-1) |
 | single dose of orphenadrine aspartate | D1 | 350 | mg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_orphenadrine/Orphenadrine_Elghazali2008_reference/Orphenadrine_Elghazali2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -179,5 +183,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Borphenadrine%5D%20Orphenadrine_Elghazali2008_reference&body=Drug%3A%20orphenadrine%0ARecord%3A%20Orphenadrine_Elghazali2008_reference%0APaper%3A%20Elghazali_2008%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_orphenadrine/Orphenadrine_Elghazali2008_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Borphenadrine%5D%20Orphenadrine_Elghazali2008_reference&amp;body=Drug%3A%20orphenadrine%0ARecord%3A%20Orphenadrine_Elghazali2008_reference%0APaper%3A%20Elghazali_2008%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_orphenadrine%2FOrphenadrine_Elghazali2008_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 10:20 UTC</sub>

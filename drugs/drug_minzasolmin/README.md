@@ -22,11 +22,11 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Coello_2025_PAGE_DaT_SPECT_change](drugs/drug_minzasolmin/pd_Coello_2025_PAGE_DaT_SPECT_change.md) | changes in the DaT-SPECT mean striatum specific binding ratio ← minzasolmin · direct linear effect | — | Neva Coello et al., Exposure-response analysis of minzasolm…, PAGE (2025) | — |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Coello_2025_PAGE_MDS_UPDRS_Part_III](drugs/drug_minzasolmin/pd_Coello_2025_PAGE_MDS_UPDRS_Part_III.md) | MDS-UPDRS part III sub-scale ← minzasolmin · direct linear effect | — | Neva Coello et al., Exposure-response analysis of minzasolm…, PAGE (2025) | — |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Coello_2025_PAGE_MDS_UPDRS_total](drugs/drug_minzasolmin/pd_Coello_2025_PAGE_MDS_UPDRS_total.md) | MDS-UPDRS total score ← minzasolmin · direct linear effect | — | Neva Coello et al., Exposure-response analysis of minzasolm…, PAGE (2025) | — |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Coello_2025_PAGE_time_to_initiation_of_symptomatic_therapy](drugs/drug_minzasolmin/pd_Coello_2025_PAGE_time_to_initiation_of_symptomatic_therapy.md) | time to initiation of symptomatic therapy ← minzasolmin · direct linear effect | — | Neva Coello et al., Exposure-response analysis of minzasolm…, PAGE (2025) | — |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Coello_2025_PAGE_time_to_worsening_MDS_UPDRS](drugs/drug_minzasolmin/pd_Coello_2025_PAGE_time_to_worsening_MDS_UPDRS.md) | time to worsening of the MDS-UPDRS score ← minzasolmin · direct linear effect | — | Neva Coello et al., Exposure-response analysis of minzasolm…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Coello_2025_PAGE_DaT_SPECT_change](drugs/drug_minzasolmin/pd_Coello_2025_PAGE_DaT_SPECT_change.md) | changes in the DaT-SPECT mean striatum specific binding ratio ← minzasolmin · direct linear effect | — | Neva Coello et al., Exposure-response analysis of minzasolm…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Coello_2025_PAGE_MDS_UPDRS_Part_III](drugs/drug_minzasolmin/pd_Coello_2025_PAGE_MDS_UPDRS_Part_III.md) | MDS-UPDRS part III sub-scale ← minzasolmin · direct linear effect | — | Neva Coello et al., Exposure-response analysis of minzasolm…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Coello_2025_PAGE_MDS_UPDRS_total](drugs/drug_minzasolmin/pd_Coello_2025_PAGE_MDS_UPDRS_total.md) | MDS-UPDRS total score ← minzasolmin · direct linear effect | — | Neva Coello et al., Exposure-response analysis of minzasolm…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Coello_2025_PAGE_time_to_initiation_of_symptomatic_therapy](drugs/drug_minzasolmin/pd_Coello_2025_PAGE_time_to_initiation_of_symptomatic_therapy.md) | time to initiation of symptomatic therapy ← minzasolmin · direct linear effect | — | Neva Coello et al., Exposure-response analysis of minzasolm…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Coello_2025_PAGE_time_to_worsening_MDS_UPDRS](drugs/drug_minzasolmin/pd_Coello_2025_PAGE_time_to_worsening_MDS_UPDRS.md) | time to worsening of the MDS-UPDRS score ← minzasolmin · direct linear effect | — | Neva Coello et al., Exposure-response analysis of minzasolm…, PAGE (2025) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -40,7 +40,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:55 | 0:11 | 0/0/0 | 0/5/0 | 0/0/0 | 6,772/2,556 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 02:55 | 0:11 | 0/0/0 | 5/0/0 | 0/0/0 | 6,772/2,556 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 

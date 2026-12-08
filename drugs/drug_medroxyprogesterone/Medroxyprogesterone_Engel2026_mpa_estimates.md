@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;G03A&quot;,&quot;href&quot;:&quot;atc/G03A.md&quot;},{&quot;label&quot;:&quot;medroxyprogesterone&quot;,&quot;href&quot;:&quot;drugs/drug_medroxyprogesterone/&quot;},{&quot;label&quot;:&quot;Engel_2026 \u00b7 mpa_estimates&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Medroxyprogesterone_Francis2021_reference&quot;,&quot;label&quot;:&quot;Francis_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_medroxyprogesterone/Medroxyprogesterone_Francis2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Medroxyprogesterone_Engel2026_cab_estimates&quot;,&quot;label&quot;:&quot;Engel_2026_cab_estimates&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_medroxyprogesterone/Medroxyprogesterone_Engel2026_cab_estimates.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Medroxyprogesterone_Engel2026_mpa_estimates&quot;,&quot;label&quot;:&quot;Engel_2026_mpa_estimates&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_medroxyprogesterone/Medroxyprogesterone_Engel2026_mpa_estimates.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Medroxyprogesterone_Francis2021_reference&quot;,&quot;label&quot;:&quot;Francis_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_medroxyprogesterone/Medroxyprogesterone_Francis2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # medroxyprogesterone — `Medroxyprogesterone_Engel2026_mpa_estimates`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q67 unit h−1 (1 / [time]) vs 1 / [time].
+> The model does not reproduce the paper's time of the peak (tmax) (paper 6, model 0.0481).
 
-<div class="pk-model-meta" hidden drug="medroxyprogesterone" model-id="Medroxyprogesterone_Engel2026_mpa_estimates" status="rejected" stale="false" population="female BALB/c mice" measured-compound="medroxyprogesterone acetate, cabotegravir" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="medroxyprogesterone" model-id="Medroxyprogesterone_Engel2026_mpa_estimates" status="needs_review" stale="false" population="female BALB/c mice" measured-compound="medroxyprogesterone acetate" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Engel N, Oliveira D, Sykes C, Schauer AP, King JL, Le T et al. Intravenous and Subcutaneous Pharmacokinetic Modeling to Support the Development of Long-Acting Multipurpose Prevention Technology for HIV and Pregnancy. Biomedicines 14(4) (2026).
@@ -19,35 +19,35 @@ Engel N, Oliveira D, Sykes C, Schauer AP, King JL, Le T et al. Intravenous and S
 
 **Population:** female BALB/c mice · condition healthy.
 
-**Dosing:** 0.06, 0.065, 0.066 mg, mixed, single.
+**Dosing:** 0.06, 0.065, 0.066 mg, iv, sc, single.
 
-**Dosed compound ≠ measured compound:** dosed cabotegravir, medroxyprogesterone acetate, measured medroxyprogesterone acetate, cabotegravir.
+**Dosed compound ≠ measured compound:** dosed cabotegravir, medroxyprogesterone acetate, measured medroxyprogesterone acetate.
 
 > **Species: mouse.** This record comes from an animal study (mouse), not from people. The values, the model and its simulation are shown as the paper reports them — they describe that system, not human pharmacology (read from the LLM relevance screen, p(non-human) 1.00).
 
 ## Model
 
-**Structure:** 1-compartment; no model was built for this record.  
+**Structure:** whole-body retention function, 1 exponential pool (burden and retained fraction; no volume) — template `TK_Retention`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
-**Availability:** No model was generated from this record.
+**Parameters:** 3 extracted.  
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="equation_variable_medroxyprogesterone_acetate_cabotegravir 1_medroxyprogesterone_acetate_cabotegravir kel_medroxyprogesterone_acetate_cabotegravir"></div>
+<div class="pk-prov-rows" hidden data-keys="a1_medroxyprogesterone_acetate 1_medroxyprogesterone_acetate kel_medroxyprogesterone_acetate"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| A (ng/mL) | equation variable | 21 | ng/mL |
-| α (h−1) | λ1 | 23 | h−1 |
-| β (h−1) | kel | 6.3 | h−1 |
+| A (ng/mL) | A1 | 2506 | ng/mL |
+| α (h−1) | λ1 | 10.5 | h−1 |
+| β (h−1) | kel | 0.65 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_medroxyprogesterone/Medroxyprogesterone_Engel2026_mpa_estimates/Medroxyprogesterone_Engel2026_mpa_estimates_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.571). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.571). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,21 +57,21 @@ Engel N, Oliveira D, Sykes C, Schauer AP, King JL, Le T et al. Intravenous and S
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q67 unit h−1 (1 / [time]) vs 1 / [time].**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 6, model 0.0481).**
 
-A reported unit could not be converted (equation variable and λ1), so that value has no SI equivalent. Extracted — medroxyprogesterone: λ1 23 h−1, kel 6.3 h−1.
+Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (A1), so that value has no SI equivalent. Extracted — medroxyprogesterone: A1 2.51e+03 ng/mL, λ1 10.5 h−1, kel 0.65 h−1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has cabotegravir, medroxyprogesterone acetate, the second reading medroxyprogesterone acetate (MPA), cabotegravir (CAB); it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| A (ng/mL) | `Q900` · equation variable | 21 | ng/mL |  |  | ng/ml | llm (0.6) | biomedicines-14-00873-t002:row2:col1, biomedicines-14-00873-t002:row2:col2 |
-| α (h−1) | `Q67` · λ1 | 23 | h−1 |  |  | 1/h | exact (1) | biomedicines-14-00873-t002:row4:col1, biomedicines-14-00873-t002:row4:col2 |
-| β (h−1) | `Q47` · kel | 6.3 | h−1 | 0.00175 | 1/s | 1/h | exact (1) | biomedicines-14-00873-t002:row5:col1, biomedicines-14-00873-t002:row5:col2 |
+| A (ng/mL) | `Q415` · A1 | 2506 | ng/mL |  |  | ng/ml | llm (0.6) | biomedicines-14-00873-t002:row2:col1, biomedicines-14-00873-t002:row2:col2 |
+| α (h−1) | `Q67` · λ1 | 10.5 | h−1 | 0.002917 | 1/s | 1/h | exact (1) | biomedicines-14-00873-t002:row4:col1, biomedicines-14-00873-t002:row4:col2 |
+| β (h−1) | `Q47` · kel | 0.65 | h−1 | 0.0001806 | 1/s | 1/h | exact (1) | biomedicines-14-00873-t002:row5:col1, biomedicines-14-00873-t002:row5:col2 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -80,18 +80,16 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Departures & gaps
 
+**Deviations:**
+- `retention_function`: 1 pool(s); shares: coefficients in ng/mL normalised to their sum — the pools describe the measured curve's shape, C(t)/C(0), not a share of the intake; half-times: pool 1 from α (h−1) (Q67)
+
 **Interpretation flags:**
-- dropped duplicate Q900 ('B (ng/mL)', value '11') — already have one for this compound
-- unit_dimension_mismatch: 'α (h−1)' → Q67 (unit '1 / [time]' vs ontology '[mass] / [time]') — route to review
-- apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=medroxyprogesterone acetate, cabotegravir
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- structure disagreement: deterministic 1C vs LLM 2C — review compartment count
-- status held at "Needs review" — not promoted
+- dropped unlinked row (NIL): 'B (ng/mL)' — extend the ontology if this is a real PK parameter (source ['biomedicines-14-00873-t002:row3:col1', 'biomedicines-14-00873-t002:row3:col2'])
+- apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=medroxyprogesterone acetate
+- topology: phase rates/half-lives with no volume or clearance — a retention function (TK_Retention)
 - population split: 'mpa estimates' subgroup of Engel_2026 (paper reports 2 populations: cab estimates, mpa estimates)
-- molar mass: no plausible PubChem entry for 'medroxyprogesterone acetate, cabotegravir' ('medroxyprogesterone acetate, cabotegravir') — left in mass units
-- molar mass: none found for 'medroxyprogesterone acetate, cabotegravir' — its concentrations stay mass-only
 - skipped review gap-fill of CL: primary's parameterization (rate-constant / ka-only) does not use it
-- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of V2: primary is RETENTION (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
@@ -134,12 +132,26 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 2 |  |
+| C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | fail |  |  |  |
+| C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q47 | pass | 1 / [time] |  | ['biomedicines-14-00873-t002:row5:col1', 'biomedicines-14-00873-t002:row5:col2'] |
-| C5_dimension_Q67 | fail | 1 / [time] | h−1 (1 / [time]) | ['biomedicines-14-00873-t002:row4:col1', 'biomedicines-14-00873-t002:row4:col2'] |
+| C5_dimension_Q67 | pass | 1 / [time] |  | ['biomedicines-14-00873-t002:row4:col1', 'biomedicines-14-00873-t002:row4:col2'] |
 | C8_topology | pass |  |  |  |
+
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | retainedFraction (measured=medroxyprogesterone acetate) | retainedFraction |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_tmax | reference | fail | 6 | 0.0481 | 0.008 | reported 6.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1 | 0.0481 | 0.0481 | reported 1.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -151,13 +163,65 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_medroxyprogesterone/Medroxyprogesterone_Engel2026_mpa_estimates/Medroxyprogesterone_Engel2026_mpa_estimates_modelica.zip" download>Medroxyprogesterone_Engel2026_mpa_estimates_modelica.zip</a> <span class="pk-size">(4.8 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_medroxyprogesterone/Medroxyprogesterone_Engel2026_mpa_estimates/Medroxyprogesterone_Engel2026_mpa_estimates_fmi.zip" download>Medroxyprogesterone_Engel2026_mpa_estimates_fmi.zip</a> <span class="pk-size">(4.5 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_medroxyprogesterone/Medroxyprogesterone_Engel2026_mpa_estimates/Medroxyprogesterone_Engel2026_mpa_estimates_matlab.zip" download>Medroxyprogesterone_Engel2026_mpa_estimates_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-fail" title="Cmax and AUC against the .mo run in OpenModelica, tolerance 2 %">FAIL</span> <span class="pk-check-why">Cmax −52.8 %, AUC −40.2 %</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_medroxyprogesterone/Medroxyprogesterone_Engel2026_mpa_estimates/Medroxyprogesterone_Engel2026_mpa_estimates_sbml.zip" download>Medroxyprogesterone_Engel2026_mpa_estimates_sbml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-fail" title="Cmax and AUC against the .mo run in OpenModelica, tolerance 2 %">FAIL</span> <span class="pk-check-why">Cmax −52.8 %, AUC −40.2 %</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_medroxyprogesterone/Medroxyprogesterone_Engel2026_mpa_estimates/Medroxyprogesterone_Engel2026_mpa_estimates_cellml.zip" download>Medroxyprogesterone_Engel2026_mpa_estimates_cellml.zip</a> <span class="pk-size">(3.9 kB)</span></td><td><span class="pk-check pk-check-fail" title="Cmax and AUC against the .mo run in OpenModelica, tolerance 2 %">FAIL</span> <span class="pk-check-why">Cmax −52.8 %, AUC −40.2 %</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_medroxyprogesterone/Medroxyprogesterone_Engel2026_mpa_estimates/Medroxyprogesterone_Engel2026_mpa_estimates_nlmixr2.zip" download>Medroxyprogesterone_Engel2026_mpa_estimates_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-fail" title="Cmax and AUC against the .mo run in OpenModelica, tolerance 2 %">FAIL</span> <span class="pk-check-why">Cmax −52.8 %, AUC −40.2 %</span></td></tr>
+</tbody></table>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
+</div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | compound | `MM` | 0.3865 | kg/mol |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 6e-08 | kg |
+| input | model | `A[1]` | 1 |  |
+| input | model | `Tb[1]` | 237.7 |  |
+| output | concentration | `retainedFraction` |  | kg/m3 |
+
+## Tested with
+
+- Template `TK_Retention_1`, compiled by OpenModelica Compiler OpenModelica 1.26.3.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Engel N, Oliveira D, Sykes C, Schauer AP, King JL, Le T et al. Intravenous and Subcutaneous Pharmacokinetic Modeling to Support the Development of Long-Acting Multipurpose Prevention Technology for HIV and Pregnancy. Biomedicines 14(4) (2026). [doi:10.3390/biomedicines14040873](https://doi.org/10.3390/biomedicines14040873)
+
+**This record:** Pharmacolibrary, model `Medroxyprogesterone_Engel2026_mpa_estimates`. <https://pharmacolibrary.github.io/#/drugs/drug_medroxyprogesterone/Medroxyprogesterone_Engel2026_mpa_estimates>
+
+```bibtex
+@misc{pharmacolibrary_MedroxyprogesteroneEngel2026mpaestimates,
+  title  = {{Pharmacolibrary model Medroxyprogesterone_Engel2026_mpa_estimates}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_medroxyprogesterone/Medroxyprogesterone_Engel2026_mpa_estimates},
+  note   = {Parameters from doi:10.3390/biomedicines14040873},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+<dbs-fmusim paramsurl="drugs/drug_medroxyprogesterone/Medroxyprogesterone_Engel2026_mpa_estimates/Medroxyprogesterone_Engel2026_mpa_estimates_params.json" metaurl="assets/fmu/TK_Retention_1.vr.json" wasmurl="assets/fmu/TK_Retention_1.js" controlsurl="drugs/drug_medroxyprogesterone/Medroxyprogesterone_Engel2026_mpa_estimates/Medroxyprogesterone_Engel2026_mpa_estimates_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `TK_Retention_1` · parameters `Medroxyprogesterone_Engel2026_mpa_estimates_params.json` · controls `Medroxyprogesterone_Engel2026_mpa_estimates_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

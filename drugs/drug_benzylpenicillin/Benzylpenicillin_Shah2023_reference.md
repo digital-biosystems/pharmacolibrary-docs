@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> param_derived: model built from a non-compartmental / descriptive PK analysis, not a model the paper fitted.
+> cross_check_disputed; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="benzylpenicillin" model-id="Benzylpenicillin_Shah2023_reference" status="needs_review" stale="false" population="" measured-compound="benzylpenicillin" parameterization="mechanistic" topology="2C"></div>
 
@@ -44,7 +44,7 @@ Shah RV, Kipper K, Baker EH, Barker CIS, Oldfield I, Philips BJ et al. Populatio
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.4). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.357). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,7 +54,7 @@ Shah RV, Kipper K, Baker EH, Barker CIS, Oldfield I, Philips BJ et al. Populatio
 
 ### Reviewer guidance
 
-**param_derived: model built from a non-compartmental / descriptive PK analysis, not a model the paper fitted.**
+**cross_check_disputed; x1_cross_check.**
 
 Extracted — benzylpenicillin: CL 24 L/h/70 kg, V1 15.1 L/70 kg, V2/F 9.8 L/70 kg, Q 11.1 L/h/70 kg.
 
@@ -85,11 +85,11 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.4 (6/15 fields) | 9 |
+| `gpt-oss-120b` | not confirmed | 0.357 (5/14 fields) | 9 |
 
 <details><summary>9 field discrepancies</summary>
 
@@ -97,10 +97,10 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 |---|---|---|---|---|
 | `gpt-oss-120b` | `values[Q22]` | 24.0 | 23.1 | mismatch |
 | `gpt-oss-120b` | `values[Q302]` | 42.0 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q312]` |  | 22.6 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q314]` | 22.6 | 42.0 | mismatch |
-| `gpt-oss-120b` | `values[Q315]` | 0.006 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q317]` |  | 0.006 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q312]` |  | 42.0 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q314]` | 22.6 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q315]` | 0.006 | 0.021 | mismatch |
+| `gpt-oss-120b` | `values[Q316]` | 0.021 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q354]` | 23.1 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q64]` |  | 9.8 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q82]` | 9.8 |  | only_one_extracted |
@@ -132,15 +132,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=benzylpenicillin) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 2C → PK_2C* | PK_2C | engineer template must match the scholar topology |
-| T6_deviations | pass |  |  | no engineer deviations to adjudicate |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=benzylpenicillin) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.357 (5 of 14 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.357 | cross-check contradicted by a second reader: verdict disputed; agreement 0.357 (5 of 14 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

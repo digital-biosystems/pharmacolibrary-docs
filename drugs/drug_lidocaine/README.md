@@ -20,7 +20,7 @@ Lidocaine is a local anesthetic and antiarrhythmic drug used to treat pain, burn
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| lidocaine | parent | 234.337 | C14H22N2O | DrugBank | [3676](https://pubchem.ncbi.nlm.nih.gov/compound/3676) | Bursi_2017, De_2021, He_2025, Kim_2021 |
+| lidocaine | parent | 234.337 | C14H22N2O | DrugBank | [3676](https://pubchem.ncbi.nlm.nih.gov/compound/3676) | Bursi_2017, Choquette_2017, De_2021, Favie_2020, He_2025, Kim_2021, NA_NA_lidocaine, Osborne_2025, Riff_2016_PAGE |
 | 2,6-xylidine | metabolite | 121.183 | C8H11N | PubChem | [6896](https://pubchem.ncbi.nlm.nih.gov/compound/6896) | Bursi_2017 |
 | glycinexylidide (GX, glycylxylidide) | metabolite | 178.235 | C10H14N2O | PubChem | [87833](https://pubchem.ncbi.nlm.nih.gov/compound/87833) | Bursi_2017, He_2025, Kim_2021 |
 | monoethylglycinexylidide (MEGX, monoethylglycylxylidide) | metabolite | 206.289 | C12H18N2O | PubChem | [24415](https://pubchem.ncbi.nlm.nih.gov/compound/24415) | Bursi_2017, He_2025, Kim_2021 |
@@ -29,10 +29,17 @@ Lidocaine is a local anesthetic and antiarrhythmic drug used to treat pain, burn
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Riff_2016_PAGE_reference](drugs/drug_lidocaine/Lidocaine_Riff2016_reference.md) | — | 1-compartment (no model) | 3 | C. Riff et al., First population pharmacokinetic model…, PAGE (2016) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_megx, central_gx, central_xyl</sub> | [Bursi_2017_nlmixr2lib](drugs/drug_lidocaine/Lidocaine_Bursi2017_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Bursi R et al., Evaluation of the Population Pharmacoki…, European journal of drug me… (2017) | [10.1007/s13318-017-0400-7](https://doi.org/10.1007/s13318-017-0400-7) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [↳ reference](drugs/drug_lidocaine/Lidocaine_Bursi2017_reference.md) | — | general linear (no model) | 5 (+4 cov.) |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2</sub> | [Choquette_2017_nlmixr2lib_dog](drugs/drug_lidocaine/Lidocaine_Choquette2017_nlmixr2lib_dog.md) | — | nonlinear / manual (no model) | 0 | Choquette (2017) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_megx</sub> | [Favie_2020_nlmixr2lib](drugs/drug_lidocaine/Lidocaine_Favie2020_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Favie (2020) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_megx, central_gx</sub> | [He_2025_nlmixr2lib](drugs/drug_lidocaine/Lidocaine_He2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | He C et al., Optimizing Lidocaine Dosing in Hepatect…, Drug design, development an… (2025) | [10.2147/DDDT.S485389](https://doi.org/10.2147/DDDT.S485389) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ reference](drugs/drug_lidocaine/Lidocaine_He2025_reference.md) | — | general linear (no model) | 1 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_megx, central_gx, central_xyl</sub> | [NA_NA_lidocaine_nlmixr2lib](drugs/drug_lidocaine/Lidocaine_NANAlidocaine_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | NA_NA_lidocaine | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot_ip, aag</sub> | [Osborne_2025_nlmixr2lib](drugs/drug_lidocaine/Lidocaine_Osborne2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Osborne (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22 — no SI value to build from</sub> | [Reichel_1998_reference](drugs/drug_lidocaine/Lidocaine_Reichel1998_reference.md) | — | parent + metabolite (no model) | 1 | Reichel C et al., The lignocaine metabolite (MEGX) liver…, British journal of clinical… (1998) | [10.1046/j.1365-2125.1998.00829.x](https://doi.org/10.1046/j.1365-2125.1998.00829.x) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Bursi_2017_reference](drugs/drug_lidocaine/Lidocaine_Bursi2017_reference.md) | — | general linear (no model) | 5 (+4 cov.) | Bursi R et al., Evaluation of the Population Pharmacoki…, European journal of drug me… (2017) | [10.1007/s13318-017-0400-7](https://doi.org/10.1007/s13318-017-0400-7) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [De_2021_reference](drugs/drug_lidocaine/Lidocaine_De2021_reference.md) | — | 1-compartment (no model) | 2 | De Cassai A et al., Pharmacokinetics of lidocaine after bil…, Regional anesthesia and pai… (2021) | [10.1136/rapm-2020-101718](https://doi.org/10.1136/rapm-2020-101718) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [He_2025_reference](drugs/drug_lidocaine/Lidocaine_He2025_reference.md) | — | general linear (no model) | 1 | He C et al., Optimizing Lidocaine Dosing in Hepatect…, Drug design, development an… (2025) | [10.2147/DDDT.S485389](https://doi.org/10.2147/DDDT.S485389) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Kim_2021_0_3_solution_iv](drugs/drug_lidocaine/Lidocaine_Kim2021_0_3_solution_iv.md) | — | general linear (no model) | 4 | Kim JH et al., Evaluation of Lidocaine and Metabolite…, Pharmaceutics (2021) | [10.3390/pharmaceutics13020203](https://doi.org/10.3390/pharmaceutics13020203) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ 0_3_solution_sc](drugs/drug_lidocaine/Lidocaine_Kim2021_0_3_solution_sc.md) | — | general linear (no model) | 4 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [↳ estimate](drugs/drug_lidocaine/Lidocaine_Kim2021_estimate.md) | — | general linear (no model) | 13 |  |  |
@@ -45,6 +52,7 @@ Lidocaine is a local anesthetic and antiarrhythmic drug used to treat pain, burn
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ lha_0_3_sc](drugs/drug_lidocaine/Lidocaine_Kim2021_lha_0_3_sc.md) | — | general linear (no model) | 4 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ lha_1_sc](drugs/drug_lidocaine/Lidocaine_Kim2021_lha_1_sc.md) | — | general linear (no model) | 4 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ lha_3_sc](drugs/drug_lidocaine/Lidocaine_Kim2021_lha_3_sc.md) | — | general linear (no model) | 4 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [VandenBroek_2010_PAGE_reference](drugs/drug_lidocaine/Lidocaine_VandenBroek2010_reference.md) | — | 1-compartment (no model) | 0 | Marcel PH van den Broek et al., Optimal dosing of lidocaine for seizure…, PAGE (2010) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -72,6 +80,31 @@ Lidocaine is a local anesthetic and antiarrhythmic drug used to treat pain, burn
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=lidocaine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | brain | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | placenta | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | skin | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` inhibitor, `SLC22A5` inhibitor | DrugBank actor |
+| distribution | blood | `ORM1` unknown, `ORM2` unknown | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | skeletal muscle | `SLC22A5` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor/substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` inhibitor/substrate, `CYP2A6` substrate, `CYP2B6` substrate, `CYP2C8` substrate, `CYP2C9` substrate, `CYP2D6` inhibitor/substrate, `CYP3A4` metabolism/substrate, `CYP3A5` substrate, `CYP3A7` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` metabolism/substrate, `CYP3A5` substrate | DrugBank actor |
+| excretion | kidney | `ABCB1` inhibitor, `SLC22A5` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: EGFR (target), SCN10A (inhibitor), SCN11A (blocker), SCN4A (unknown), SCN5A (inhibitor), SCN5A (target), SCN9A (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -84,25 +117,26 @@ Lidocaine is a local anesthetic and antiarrhythmic drug used to treat pain, burn
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-08 19:47 | 35:15 | 1/15/0 | 7/0/0 | 0/0/2 | 392,381/119,817 | ollama / qwen3.8:27b-mtp-q8_0 | 42 | 28/14 | 18/24 | 0 |
+| 2026-12-08 03:34 | 0:36 | 8/16/0 | 7/0/0 | 0/0/2 | 10,886/2,720 | einfracz / qwen3.8-27b | 42 | 28/14 | 18/24 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 364 matched, 71 returned
-- **screened:** 34  ·  **relevant:** 5
-- **records:** 16  ·  extracted 0  ·  needs review 1  ·  rejected 15  ·  stale 0
+- **screened:** 36  ·  **relevant:** 7
+- **records:** 24  ·  extracted 1  ·  needs review 7  ·  rejected 16  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `VandenBroek_2010_PAGE.pdf` | Marcel PH van den Broek et al., Optimal dosing of lidocaine for seizure…, PAGE (2010) | popPK | 10 |  |  | The paper reports a population PK model for lidocaine with explicit numeric values for clearance and volume of distribution in the results section. |
 | `Ha_1996.pdf` | Ha HR et al., Interaction between amiodarone and lido…, Journal of cardiovascular p… (1996) | pgx | 7 | [10.1097/00005344-199610000-00009](https://doi.org/10.1097/00005344-199610000-00009) | [8891878](https://www.ncbi.nlm.nih.gov/pubmed/8891878) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Afzal_2025.pdf` | Afzal A et al., Impact of CYP3A4 single nucleotide poly…, JPMA. The Journal of the Pa… (2025) | pgx | 5 | [10.47391/JPMA.20095](https://doi.org/10.47391/JPMA.20095) | [40698460](https://www.ncbi.nlm.nih.gov/pubmed/40698460) | metadata signals extractable PGX data (CYP3A4) |
 
-<sub>queue written 2026-10-08 19:25 UTC</sub>
+<sub>queue written 2026-12-08 03:34 UTC</sub>
 
 ## Screened and excluded
 
@@ -137,6 +171,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Moisés_2008 | not_relevant | 0 | 0 | The study investigates the effect of gestational diabetes mellitus (a disease state) on lidocaine pharmacokinetics, not a gene variant or genotype. |
 | popPK | Moreira-Junior_2024 | irrelevant | 0 | 0 | The study is an in-vitro electrophysiology investigation of ion channel inhibition mechanisms, not a pharmacokinetic study, and reports no disposition parameters (CL, V, ka, etc.) for lidocaine. |
 | PGx | Mustajoki_1994 | not_relevant | 0 | 0 | The study investigates the effect of heme arginate (a drug) on lidocaine metabolism, not the effect of a genetic variant or genotype. |
+| popPK | Musther_2015_PAGE | irrelevant | 2 | 0 | This is a methodological validation poster for a PBPK peripheral sampling model that does not report original quantitative PK parameters (CL, V, ka) for lidocaine, only citing external studies for Cmax comparison. |
 | PGx | Oztekin_2005 | not_relevant | 0 | 0 | The study investigates the effects of gender and menopause (phenotypic factors) on lidocaine pharmacokinetics, not the effects of specific gene variants or genotypes. |
 | popPK | Perez-Castro_2009 | irrelevant | 0 | 0 | The study is an in-vitro cytotoxicity assay measuring cell viability and apoptosis, not a pharmacokinetic study reporting disposition parameters like clearance or volume. |
 | PGx | Peyronneau_1992 | not_relevant | 0 | 0 | The paper describes the optimization of a yeast expression system for CYP3A4 activity, not the effect of human genetic variants on lidocaine pharmacokinetics or pharmacodynamics. |
@@ -144,7 +179,10 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Ross_2024 | irrelevant | 4 | 2 | The study reports local tissue concentrations and pharmacodynamic EC50 values for lidocaine in lambs, but does not provide systemic population pharmacokinetic parameters (CL, V, Q, ka) or a compartmental model. |
 | popPK | Ross_2024_2 | irrelevant | 2 | 2 | The study reports tissue concentrations and effective concentrations (EC50/EC95) for local anesthesia in calves, but does not provide systemic pharmacokinetic parameters (CL, V, ka, t1/2) or a compartmental model. |
 | PGx | Sarapa_2005 | not_relevant | 0 | 0 | The paper investigates the pharmacokinetics of valdecoxib in hepatic impairment, not the pharmacogenomics of lidocaine. |
+| popPK | Schmulenson_2017_ACoP | irrelevant | 2 | 0 | The paper describes a PBPK framework using lidocaine only as an external qualification case for CKD, without reporting original quantitative population-PK parameters or numeric values in the provided evidence. |
+| popPK | Schneider_2018_PAGE | relevant | 5 | 0 | The paper describes a PBPK model for lidocaine and its metabolites, which is a PK modeling study, but specific quantitative parameter values (like CL, V) are not explicitly listed in the provided text, only model validation metrics (GMFE, % within 2-fold range). |
 | popPK | Simpson_1978 | irrelevant | 2 | 0 | The study focuses on the pharmacokinetics of althesin (alphaxalone), with lignocaine (lidocaine) serving only as a comparator, and no specific quantitative PK parameters for lidocaine are provided in the evidence. |
+| popPK | Solms_2011_PAGE | irrelevant | 0 | 0 | The paper is a methodological study on PBPK model construction for lidocaine that reports qualitative comparisons (e.g., "good agreement") but contains no quantitative PK parameter values (CL, V, Q) in the provided evidence. |
 | PGx | Sotaniemi_1995 | not_relevant | 0 | 0 | The study investigates the impact of liver and kidney disease on lidocaine metabolism, not the effect of specific gene variants or genotypes. |
 | PGx | Sotaniemi_1996 | not_relevant | 0 | 0 | The study investigates the effect of age on drug metabolism, not the effect of a specific gene variant or genotype. |
 | PGx | Swart_2002 | not_relevant | 0 | 0 | The study investigates the correlation between drug clearances and the effect of a CYP3A4 inhibitor (erythromycin) on pharmacokinetics, but it does not report any pharmacogenomic effects (gene variants/genotypes) on lidocaine PK or PD parameters. |
@@ -162,4 +200,4 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blidocaine%5D&amp;body=Drug%3A%20lidocaine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lidocaine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-08 19:14 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 03:34 UTC</sub>

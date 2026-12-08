@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;1,2,6,7-Tetrachlorodibenzofuran&quot;,&quot;href&quot;:&quot;drugs/toxin_1267_tetrachlorodibenzofuran/&quot;},{&quot;label&quot;:&quot;Ioannou_1983 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_1267Tetrachlorodibenzofuran_Ioannou1983_reference&quot;,&quot;label&quot;:&quot;Ioannou_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_1267_tetrachlorodibenzofuran/D_1267Tetrachlorodibenzofuran_Ioannou1983_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_1267Tetrachlorodibenzofuran_Ioannou1983_reference&quot;,&quot;label&quot;:&quot;Ioannou_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_1267_tetrachlorodibenzofuran/D_1267Tetrachlorodibenzofuran_Ioannou1983_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # 1,2,6,7-Tetrachlorodibenzofuran — `D_1267Tetrachlorodibenzofuran_Ioannou1983_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> The record was rejected because the paper's subject is 2,3,7,8-tetrachlorodibenzofuran, not 1,2,6,7-tetrachlorodibenzofuran, making the 40-day half-life inapplicable.
 
-<div class="pk-model-meta" hidden drug="1,2,6,7-Tetrachlorodibenzofuran" model-id="D_1267Tetrachlorodibenzofuran_Ioannou1983_reference" status="extracted" stale="false" population="male Hartley guinea pigs" measured-compound="2" parameterization="mechanistic" topology="retention"></div>
+<div class="pk-model-meta" hidden drug="1,2,6,7-Tetrachlorodibenzofuran" model-id="D_1267Tetrachlorodibenzofuran_Ioannou1983_reference" status="rejected" stale="false" population="male Hartley guinea pigs" measured-compound="2" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Ioannou YM, Birnbaum LS, Matthews HB. Toxicity and distribution of 2,3,7,8-tetrachlorodibenzofuran in male guinea pigs. Journal of toxicology and environmental health 12(4-6):541–553 (1983).
@@ -31,6 +31,8 @@ Ioannou YM, Birnbaum LS, Matthews HB. Toxicity and distribution of 2,3,7,8-tetra
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_2"></div>
 
 | label | parameter | value | unit |
@@ -41,7 +43,7 @@ Ioannou YM, Birnbaum LS, Matthews HB. Toxicity and distribution of 2,3,7,8-tetra
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,9 +53,13 @@ Ioannou YM, Birnbaum LS, Matthews HB. Toxicity and distribution of 2,3,7,8-tetra
 
 ### Reviewer guidance
 
+**The record was rejected because the paper's subject is 2,3,7,8-tetrachlorodibenzofuran, not 1,2,6,7-tetrachlorodibenzofuran, making the 40-day half-life inapplicable.**
+
+The recorded molecule is 1,2,6,7-tetrachlorodibenzofuran, but the second reader identified the paper's actual analyte as 2,3,7,8-tetrachlorodibenzofuran. The extracted terminal half-life of 40 days corresponds to the wrong isomer. Additionally, the model is abstract-only, using summary statistics rather than fitted parameters. Extracted — 2: t1/2z 40 d.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has 2, the second reading 2,3,7,8-tetrachlorodibenzofuran; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 
@@ -117,6 +123,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q57 | pass | [time] |  | ['Ioannou_1983:abstract'] |
 | C8_topology | pass |  |  |  |
 
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | fail | 1267_tetrachlorodibenzofuran (or metabolite) | paper about another drug | paper subject is not 1267_tetrachlorodibenzofuran: the screen says the paper does not model this drug: The paper explicitly reports the whole-body half-life of TCDF in guinea pigs as approximately 40 days, a key quantitative toxicokinetic para |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_output_variable | pass | retainedFraction (measured=2) | retainedFraction | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template | pass | retention → TK_Retention* | TK_Retention | engineer template must match the scholar topology |
+| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -127,56 +145,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_1267_tetrachlorodibenzofuran/D_1267Tetrachlorodibenzofuran_Ioannou1983_reference/D_1267Tetrachlorodibenzofuran_Ioannou1983_reference_modelica.zip" download>D_1267Tetrachlorodibenzofuran_Ioannou1983_reference_modelica.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_1267_tetrachlorodibenzofuran/D_1267Tetrachlorodibenzofuran_Ioannou1983_reference/D_1267Tetrachlorodibenzofuran_Ioannou1983_reference_fmi.zip" download>D_1267Tetrachlorodibenzofuran_Ioannou1983_reference_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/TK_Retention_1.fmu" download>TK_Retention_1.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_1267_tetrachlorodibenzofuran/D_1267Tetrachlorodibenzofuran_Ioannou1983_reference/D_1267Tetrachlorodibenzofuran_Ioannou1983_reference_matlab.zip" download>D_1267Tetrachlorodibenzofuran_Ioannou1983_reference_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_1267_tetrachlorodibenzofuran/D_1267Tetrachlorodibenzofuran_Ioannou1983_reference/D_1267Tetrachlorodibenzofuran_Ioannou1983_reference_sbml.zip" download>D_1267Tetrachlorodibenzofuran_Ioannou1983_reference_sbml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_1267_tetrachlorodibenzofuran/D_1267Tetrachlorodibenzofuran_Ioannou1983_reference/D_1267Tetrachlorodibenzofuran_Ioannou1983_reference_cellml.zip" download>D_1267Tetrachlorodibenzofuran_Ioannou1983_reference_cellml.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
-</tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-</div></div>
-
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 1e-05 | kg |
-| input | model | `A[1]` | 1 |  |
-| input | model | `Tb[1]` | 3.456e+06 |  |
-| output | concentration | `retainedFraction` |  | kg/m3 |
-
-## Tested with
-
-- Template `TK_Retention_1`, compiled by OpenModelica Compiler OpenModelica 1.26.3.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
-
-## How to cite
-
-**Source paper** (the parameters are its): Ioannou YM, Birnbaum LS, Matthews HB. Toxicity and distribution of 2,3,7,8-tetrachlorodibenzofuran in male guinea pigs. Journal of toxicology and environmental health 12(4-6):541–553 (1983). [doi:10.1080/15287398309530448](https://doi.org/10.1080/15287398309530448)
-
-**This record:** Pharmacolibrary, model `D_1267Tetrachlorodibenzofuran_Ioannou1983_reference`. <https://pharmacolibrary.github.io/#/drugs/toxin_1267_tetrachlorodibenzofuran/D_1267Tetrachlorodibenzofuran_Ioannou1983_reference>
-
-```bibtex
-@misc{pharmacolibrary_D1267TetrachlorodibenzofuranIoannou1983reference,
-  title  = {{Pharmacolibrary model D_1267Tetrachlorodibenzofuran_Ioannou1983_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/toxin_1267_tetrachlorodibenzofuran/D_1267Tetrachlorodibenzofuran_Ioannou1983_reference},
-  note   = {Parameters from doi:10.1080/15287398309530448},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

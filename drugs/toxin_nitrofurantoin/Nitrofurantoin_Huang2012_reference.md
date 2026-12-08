@@ -31,11 +31,15 @@ Huang L, Be X, Tchaparian EH, Colletti AE, Roberts J, Langley M et al. Deletion 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clr_nitrofurantoin auc_ratio_nitrofurantoin frel_nitrofurantoin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | renal clearance of sulfasalazine | CLR | 90 |  |
 | oral exposure of sulfasalazine | AUC ratio | 33 | fold |
 | oral exposure of compound A | Frel | 11 | fold |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_nitrofurantoin/Nitrofurantoin_Huang2012_reference/Nitrofurantoin_Huang2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -152,5 +156,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnitrofurantoin%5D%20Nitrofurantoin_Huang2012_reference&body=Drug%3A%20nitrofurantoin%0ARecord%3A%20Nitrofurantoin_Huang2012_reference%0APaper%3A%20Huang_2012%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_nitrofurantoin/Nitrofurantoin_Huang2012_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnitrofurantoin%5D%20Nitrofurantoin_Huang2012_reference&amp;body=Drug%3A%20nitrofurantoin%0ARecord%3A%20Nitrofurantoin_Huang2012_reference%0APaper%3A%20Huang_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_nitrofurantoin%2FNitrofurantoin_Huang2012_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 08:29 UTC</sub>

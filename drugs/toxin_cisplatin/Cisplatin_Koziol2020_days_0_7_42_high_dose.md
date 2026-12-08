@@ -33,6 +33,8 @@ Koziol JA, Falls TJ, Schnitzer JE. Impact of Cisplatin Dosing Regimens on Mammar
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_cisplatin t1_2z_cisplatin cl_cisplatin v_cisplatin kabs_cisplatin tlag_cisplatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC | AUC | 2.280 |  |
@@ -41,6 +43,8 @@ Koziol JA, Falls TJ, Schnitzer JE. Impact of Cisplatin Dosing Regimens on Mammar
 | V(mL) | V | 10.0 | mL |
 | typical value of ka | kabs | 9.37 | hours−1 |
 | tlag | tlag | 0.48 | hour |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_cisplatin/Cisplatin_Koziol2020_days_0_7_42_high_dose/Cisplatin_Koziol2020_days_0_7_42_high_dose_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -157,5 +161,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcisplatin%5D%20Cisplatin_Koziol2020_days_0_7_42_high_dose&body=Drug%3A%20cisplatin%0ARecord%3A%20Cisplatin_Koziol2020_days_0_7_42_high_dose%0APaper%3A%20Koziol_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_cisplatin/Cisplatin_Koziol2020_days_0_7_42_high_dose%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcisplatin%5D%20Cisplatin_Koziol2020_days_0_7_42_high_dose&amp;body=Drug%3A%20cisplatin%0ARecord%3A%20Cisplatin_Koziol2020_days_0_7_42_high_dose%0APaper%3A%20Koziol_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_cisplatin%2FCisplatin_Koziol2020_days_0_7_42_high_dose%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 09:51 UTC</sub>

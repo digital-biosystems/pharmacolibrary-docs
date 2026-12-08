@@ -29,6 +29,8 @@ Chetty M, Rose RH, Abduljalil K, Patel N, Lu G, Cain T et al. Applications of li
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_zolpidem fu_zolpidem fab_zolpidem kabs_zolpidem vss_zolpidem clr_zolpidem kd_zolpidem auc_zolpidem tmax_zolpidem cmax_zolpidem cl_f_zolpidem theta_q1_cyp3a4_zolpidem theta_q66_cyp3a4_zolpidem theta_q1_cyp3a4_zolpidem_2 theta_q66_cyp3a4_zolpidem_2 theta_q1_cyp1a2_zolpidem theta_q66_cyp1a2_zolpidem theta_q1_cyp2d6_zolpidem theta_q66_cyp2d6_zolpidem theta_q1_cyp2c9_zolpidem theta_q66_cyp2c9_zolpidem theta_q320_em_zolpidem theta_q3_cyp2d6_zolpidem theta_q3_cyp2d6_zolpidem_2 theta_q3_cyp3a4_zolpidem theta_q3_cyp3a4_zolpidem_2 theta_q1_cyp3a4_zolpidem_3 theta_q66_cyp3a4_zolpidem_3 theta_q1_cyp3a5_zolpidem theta_q66_cyp3a5_zolpidem theta_q329_category_zolpidem theta_q330_category_zolpidem theta_q1_cyp3a4_zolpidem_4 theta_q66_cyp3a4_zolpidem_4 theta_q1_cyp3a5_zolpidem_2 theta_q66_cyp3a5_zolpidem_2 theta_q1_cyp3a4_zolpidem_5 theta_q66_cyp3a4_zolpidem_5 theta_q1_cyp3a5_zolpidem_3 theta_q66_cyp3a5_zolpidem_3 v_f_zolpidem"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Molecular weight | MW | 343.2 | g/mol |
@@ -72,6 +74,8 @@ Chetty M, Rose RH, Abduljalil K, Patel N, Lu G, Cain T et al. Applications of li
 | theta_q1_cyp3a5 | theta_q1_cyp3a5 | 142.0 |  |
 | theta_q66_cyp3a5 | theta_q66_cyp3a5 | 12.5 |  |
 | Vd/F Male Original (N = 15) | V/F | 74.8 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_zolpidem/Zolpidem_Chetty2014_reference/Zolpidem_Chetty2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -289,5 +293,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bzolpidem%5D%20Zolpidem_Chetty2014_reference&body=Drug%3A%20zolpidem%0ARecord%3A%20Zolpidem_Chetty2014_reference%0APaper%3A%20Chetty_2014%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_zolpidem/Zolpidem_Chetty2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bzolpidem%5D%20Zolpidem_Chetty2014_reference&amp;body=Drug%3A%20zolpidem%0ARecord%3A%20Zolpidem_Chetty2014_reference%0APaper%3A%20Chetty_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_zolpidem%2FZolpidem_Chetty2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 02:09 UTC</sub>

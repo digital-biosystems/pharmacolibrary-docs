@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Ethofumesate&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ethofumesate_Xu2014_reference&quot;,&quot;label&quot;:&quot;Xu_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ethofumesate/Ethofumesate_Xu2014_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ethofumesate_Xu2014_reference&quot;,&quot;label&quot;:&quot;Xu_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ethofumesate/Ethofumesate_Xu2014_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Ethofumesate
 
@@ -27,7 +27,7 @@ Ethofumesate is a pre- and post-emergence herbicide for grasses and broad-leaved
 
 ## Start here
 
-> **Xu_2014_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> Eisenia fetida. [Run it in the simulator](drugs/toxin_ethofumesate/Ethofumesate_Xu2014_reference.md?tab=Simulation) · [record](drugs/toxin_ethofumesate/Ethofumesate_Xu2014_reference.md)
+> **Xu_2014_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> Eisenia fetida. [Run it in the simulator](drugs/toxin_ethofumesate/Ethofumesate_Xu2014_reference.md?tab=Simulation) · [record](drugs/toxin_ethofumesate/Ethofumesate_Xu2014_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -35,7 +35,7 @@ Ethofumesate is a pre- and post-emergence herbicide for grasses and broad-leaved
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="other animal" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span> | [Xu_2014_reference](drugs/toxin_ethofumesate/Ethofumesate_Xu2014_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Xu P et al., Toxicity and bioaccumulation of ethofum…, Chemosphere (2014) | [10.1016/j.chemosphere.2014.03.120](https://doi.org/10.1016/j.chemosphere.2014.03.120) |
+| <span class="pk-rf" hidden data-species="other animal" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span> | [Xu_2014_reference](drugs/toxin_ethofumesate/Ethofumesate_Xu2014_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Xu P et al., Toxicity and bioaccumulation of ethofum…, Chemosphere (2014) | [10.1016/j.chemosphere.2014.03.120](https://doi.org/10.1016/j.chemosphere.2014.03.120) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

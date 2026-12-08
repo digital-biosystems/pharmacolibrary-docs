@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Thiamethoxam&quot;,&quot;href&quot;:&quot;drugs/toxin_thiamethoxam/&quot;},{&quot;label&quot;:&quot;Zhou_2025 \u00b7 PD total difficulties&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Thiamethoxam_Bednarska2013_reference&quot;,&quot;label&quot;:&quot;Bednarska_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiamethoxam/Thiamethoxam_Bednarska2013_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Thiamethoxam_Bednarska2013_reference&quot;,&quot;label&quot;:&quot;Bednarska_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_thiamethoxam/Thiamethoxam_Bednarska2013_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # total difficulties — PD  <span class="pk-badge pk-badge--red">Rejected</span>
@@ -17,6 +17,10 @@
 **As extracted:** Thiamethoxam (THM) drives total difficulties: direct log-linear effect.
 
 **Model:** No model was generated from this record.
+
+> Thiamethoxam exposure (NTHM; recorded in μg/g Cr) was positively associated with SDQ total difficulties in the total population and boys (β = 0.793, 95% CI: 0.276–1.309). The paper does not specify a pharmacodynamic mechanism or give potency or response-rate parameters.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
 
 - **paper:** `Zhou_2025`
 - **model family:** `log_linear`

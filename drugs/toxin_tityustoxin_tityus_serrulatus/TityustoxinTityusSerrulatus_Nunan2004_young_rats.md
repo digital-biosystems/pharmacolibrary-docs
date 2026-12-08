@@ -32,6 +32,8 @@ Nunan EA, Arya V, Hochhaus G, Cardoso VN, Moraes-Santos T. Age effects on the ph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_tityustoxin t1_2_tityustoxin auc_tityustoxin mrt_tityustoxin cmax_tityustoxin tmax_tityustoxin cl_f_tityustoxin v_f_tityustoxin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | K (h -1 ) | kel | 0.16 | h -1 |
@@ -42,6 +44,8 @@ Nunan EA, Arya V, Hochhaus G, Cardoso VN, Moraes-Santos T. Age effects on the ph
 | T max (h) | tmax | 0.64 | h |
 | CL/F (l h -1 kg -1 ) | CL/F | 0.02 | l h -1 kg -1 |
 | Vd/F (l/kg) | V/F | 0.15 | l/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_tityustoxin_tityus_serrulatus/TityustoxinTityusSerrulatus_Nunan2004_young_rats/TityustoxinTityusSerrulatus_Nunan2004_young_rats_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -142,5 +146,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btityustoxin_tityus_serrulatus%5D%20TityustoxinTityusSerrulatus_Nunan2004_young_rats&body=Drug%3A%20tityustoxin_tityus_serrulatus%0ARecord%3A%20TityustoxinTityusSerrulatus_Nunan2004_young_rats%0APaper%3A%20Nunan_2004%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_tityustoxin_tityus_serrulatus/TityustoxinTityusSerrulatus_Nunan2004_young_rats%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btityustoxin_tityus_serrulatus%5D%20TityustoxinTityusSerrulatus_Nunan2004_young_rats&amp;body=Drug%3A%20tityustoxin_tityus_serrulatus%0ARecord%3A%20TityustoxinTityusSerrulatus_Nunan2004_young_rats%0APaper%3A%20Nunan_2004%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_tityustoxin_tityus_serrulatus%2FTityustoxinTityusSerrulatus_Nunan2004_young_rats%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-11 03:57 UTC</sub>

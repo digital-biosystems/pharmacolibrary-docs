@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;cis-1,3-Dichloropropene&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cis13Dichloropropene_Fisher1989_reference&quot;,&quot;label&quot;:&quot;Fisher_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Fisher1989_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cis13Dichloropropene_Bartels2004_reference&quot;,&quot;label&quot;:&quot;Bartels_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Bartels2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cis13Dichloropropene_Bartels2004_reference&quot;,&quot;label&quot;:&quot;Bartels_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Bartels2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cis13Dichloropropene_Fisher1989_reference&quot;,&quot;label&quot;:&quot;Fisher_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Fisher1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # cis-1,3-Dichloropropene
 
@@ -38,7 +38,7 @@ Chronic Inhalation: 0.007 ppm (Rabbit)
 
 ## Start here
 
-> **Fisher_1989_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> rats. [Run it in the simulator](drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Fisher1989_reference.md?tab=Simulation) · [record](drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Fisher1989_reference.md)
+> **Bartels_2004_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> male F344 rat and B6C3F1 mouse. [Run it in the simulator](drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Bartels2004_reference.md?tab=Simulation) · [record](drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Bartels2004_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -46,8 +46,8 @@ Chronic Inhalation: 0.007 ppm (Rabbit)
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Fisher_1989_reference](drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Fisher1989_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Fisher GD et al., Pharmacokinetics of S-[3-chloroprop-2-e…, Xenobiotica; the fate of fo… (1989) | [10.3109/00498258909042272](https://doi.org/10.3109/00498258909042272) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: a value printed only as a range — the record carries its midpoint</sub> | [Bartels_2004_reference](drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Bartels2004_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Bartels MJ et al., Pharmacokinetics and metabolism of 14C-…, Xenobiotica; the fate of fo… (2004) | [10.1080/00498250310001636859](https://doi.org/10.1080/00498250310001636859) |
+| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: cross_check_disputed</sub> | [Fisher_1989_reference](drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Fisher1989_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Fisher GD et al., Pharmacokinetics of S-[3-chloroprop-2-e…, Xenobiotica; the fate of fo… (1989) | [10.3109/00498258909042272](https://doi.org/10.3109/00498258909042272) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Stott_1986_reference](drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Stott1986_reference.md) | — | 1-compartment (no model) | 0 | Stott WT et al., Inhalation pharmacokinetics of technica…, Toxicology and applied phar… (1986) | [10.1016/0041-008x(86)90340-6](https://doi.org/10.1016/0041-008x(86)90340-6) |
 
 <details class="legend">
@@ -68,7 +68,7 @@ Chronic Inhalation: 0.007 ppm (Rabbit)
 
 - **PubMed hits:** 7 matched, 7 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 1  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

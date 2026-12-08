@@ -31,6 +31,8 @@ Kengo A, Nabeemeeah F, Denti P, Sabet R, Okyere-Manu G, Abraham P et al. Assessi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_linezolid cl_levofloxacin cl_isoniazid v1_isoniazid v1_linezolid v1_levofloxacin q_isoniazid v2_isoniazid fab_linezolid fab_levofloxacin kabs_linezolid kabs_levofloxacin mtt_linezolid mtt_levofloxacin n_transit_linezolid n_transit_levofloxacin qh_isoniazid fu_isoniazid qd_isoniazid"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Clearance (L/h)a | CL | 3.04 | L/h | 16.2 (None% RSE) |
@@ -52,6 +54,8 @@ Kengo A, Nabeemeeah F, Denti P, Sabet R, Okyere-Manu G, Abraham P et al. Assessi
 | Hepatic blood flow rate, QH (L/h)a,f | QH | 72.4 | L/h |  |
 | Unbound fraction, fu (%)f | fu | 95 |  |  |
 | BVV in clearance | Qd | 18.4 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_isoniazid/Isoniazid_Kengo2024_reference/Isoniazid_Kengo2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -175,5 +179,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bisoniazid%5D%20Isoniazid_Kengo2024_reference&body=Drug%3A%20isoniazid%0ARecord%3A%20Isoniazid_Kengo2024_reference%0APaper%3A%20Kengo_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_isoniazid/Isoniazid_Kengo2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bisoniazid%5D%20Isoniazid_Kengo2024_reference&amp;body=Drug%3A%20isoniazid%0ARecord%3A%20Isoniazid_Kengo2024_reference%0APaper%3A%20Kengo_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_isoniazid%2FIsoniazid_Kengo2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-19 01:04 UTC</sub>

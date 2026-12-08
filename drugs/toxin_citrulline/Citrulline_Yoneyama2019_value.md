@@ -35,6 +35,8 @@ Yoneyama T, Abdul-Hadi K, Brown A, Guan E, Wagoner M, Zhu AZX. A Citrulline-Base
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vmax_citrulline cl_citrulline v_citrulline clm_f_citrulline fm_sn_38 kabs_sn_38"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Vmax | Vmax | 20.6 | nmol/hour/kg | 23.3 | 36.8 (None% RSE) |
@@ -43,6 +45,8 @@ Yoneyama T, Abdul-Hadi K, Brown A, Guan E, Wagoner M, Zhu AZX. A Citrulline-Base
 | CLm | CLm/F | 0.464 | L/hour/kg | 4.6 | 45.2 (None% RSE) |
 | — | fm | 30.6 | feedback Parameter to stem cells |  |  |
 | 1/hour | kabs | 18.0 | Absorption rate constant of SN‐38 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_citrulline/Citrulline_Yoneyama2019_value/Citrulline_Yoneyama2019_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -167,5 +171,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcitrulline%5D%20Citrulline_Yoneyama2019_value&body=Drug%3A%20citrulline%0ARecord%3A%20Citrulline_Yoneyama2019_value%0APaper%3A%20Yoneyama_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_citrulline/Citrulline_Yoneyama2019_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcitrulline%5D%20Citrulline_Yoneyama2019_value&amp;body=Drug%3A%20citrulline%0ARecord%3A%20Citrulline_Yoneyama2019_value%0APaper%3A%20Yoneyama_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_citrulline%2FCitrulline_Yoneyama2019_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-10 07:40 UTC</sub>

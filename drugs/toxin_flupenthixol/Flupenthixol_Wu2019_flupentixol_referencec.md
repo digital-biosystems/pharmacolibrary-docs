@@ -31,6 +31,8 @@ Wu L, Xu C, Wu G, Zhou H, Lv D, Zhai Y et al. Bioequivalence Study Of A Fixed-Do
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_flupentixol cmax_flupentixol auct_flupentixol auc_flupentixol t1_2_flupentixol cl_f_flupentixol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tmax, ha | tmax | 12.000 | ha |
@@ -39,6 +41,8 @@ Wu L, Xu C, Wu G, Zhou H, Lv D, Zhai Y et al. Bioequivalence Study Of A Fixed-Do
 | AUC0-∞, ng·h/mLb | AUC∞ | 14.4999 |  |
 | t½, hb | t1/2β | 53.2729 | hb |
 | CL/F, L/hb | CL/F | 35.8621 | L/hb |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_flupenthixol/Flupenthixol_Wu2019_flupentixol_referencec/Flupenthixol_Wu2019_flupentixol_referencec_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -178,5 +182,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bflupenthixol%5D%20Flupenthixol_Wu2019_flupentixol_referencec&body=Drug%3A%20flupenthixol%0ARecord%3A%20Flupenthixol_Wu2019_flupentixol_referencec%0APaper%3A%20Wu_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_flupenthixol/Flupenthixol_Wu2019_flupentixol_referencec%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bflupenthixol%5D%20Flupenthixol_Wu2019_flupentixol_referencec&amp;body=Drug%3A%20flupenthixol%0ARecord%3A%20Flupenthixol_Wu2019_flupentixol_referencec%0APaper%3A%20Wu_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_flupenthixol%2FFlupenthixol_Wu2019_flupentixol_referencec%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 09:00 UTC</sub>

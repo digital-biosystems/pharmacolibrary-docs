@@ -37,6 +37,7 @@ Nadroparin is an anticoagulant used to treat blood clots. It is given by subcuta
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ base](drugs/drug_nadroparin/Nadroparin_Mast2023_base.md) | — | 1-compartment (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Diepstraten_2023_reference](drugs/drug_nadroparin/Nadroparin_Diepstraten2023_reference.md) | — | 1-compartment (no model) | 3 | Diepstraten J et al., Low and Highly Variable Exposure to Pro…, Clinical pharmacokinetics (2023) | [10.1007/s40262-022-01202-6](https://doi.org/10.1007/s40262-022-01202-6) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Laporte_1999_reference](drugs/drug_nadroparin/Nadroparin_Laporte1999_reference.md) | — | 1-compartment (no model) | 0 | Laporte S et al., Population pharmacokinetic of nadropari…, European journal of pharmac… (1999) | [10.1016/s0928-0987(98)00064-5](https://doi.org/10.1016/s0928-0987(98)00064-5) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Romano_2022_PAGE_2_reference](drugs/drug_nadroparin/Nadroparin_Romano2022_reference.md) | — | 1-compartment (no model) | 0 | L.G.R. Romano et al., Population pharmacokinetics of nadropar…, PAGE (2022) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,13 +51,13 @@ Nadroparin is an anticoagulant used to treat blood clots. It is given by subcuta
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 18:14 | 2:32 | 4/3/0 | 0/0/0 | 0/0/0 | 151,357/7,329 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
+| 2026-12-07 10:47 | 0:21 | 4/4/0 | 0/0/0 | 0/0/0 | 8,533/3,859 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 10 matched, 10 returned
-- **screened:** 8  ·  **relevant:** 6
-- **records:** 7  ·  extracted 1  ·  needs review 3  ·  rejected 3  ·  stale 0
+- **screened:** 9  ·  **relevant:** 7
+- **records:** 8  ·  extracted 1  ·  needs review 3  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -65,9 +66,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Laporte_1999.pdf` | Laporte S et al., Population pharmacokinetic of nadropari…, European journal of pharmac… (1999) | popPK | 10 | [10.1016/s0928-0987(98)00064-5](https://doi.org/10.1016/s0928-0987(98)00064-5) | [10210734](https://pubmed.ncbi.nlm.nih.gov/10210734) | The paper reports a population PK model with specific numeric formulas for clearance and volume of distribution for nadroparin in children. |
+| `Romano_2022_PAGE_2.pdf` | L.G.R. Romano et al., Population pharmacokinetics of nadropar…, PAGE (2022) | popPK | 10 |  |  | The paper reports a population pharmacokinetic model for nadroparin in humans with explicit numeric values for absorption rate, volume of distribution, and clearance. |
 
-<sub>queue written 2026-10-07 18:12 UTC</sub>
+<sub>queue written 2026-12-07 10:46 UTC</sub>
 
 ## Screened and excluded
 
@@ -81,4 +82,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnadroparin%5D&amp;body=Drug%3A%20nadroparin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nadroparin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 18:12 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 10:46 UTC</sub>

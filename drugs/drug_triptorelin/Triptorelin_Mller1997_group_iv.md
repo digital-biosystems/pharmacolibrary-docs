@@ -203,5 +203,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btriptorelin%5D%20Triptorelin_Mller1997_group_iv&body=Drug%3A%20triptorelin%0ARecord%3A%20Triptorelin_Mller1997_group_iv%0APaper%3A%20M%C3%BCller_1997%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_triptorelin/Triptorelin_Mller1997_group_iv%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btriptorelin%5D%20Triptorelin_Mller1997_group_iv&amp;body=Drug%3A%20triptorelin%0ARecord%3A%20Triptorelin_Mller1997_group_iv%0APaper%3A%20M%C3%BCller_1997%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_triptorelin%2FTriptorelin_Mller1997_group_iv%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 22:08 UTC</sub>

@@ -76,7 +76,7 @@ It is usually taken as an oral capsule, but an intravenous injection is also ava
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:57 | 0:20 | 3/2/0 | 0/0/0 | 0/0/7 | 11,270/3,779 | einfracz / qwen3.8-27b | 17 | 4/13 | 15/2 | 0 |
+| 2026-12-07 09:35 | 0:02 | 3/2/0 | 0/0/0 | 0/0/7 | 5,067/111 | einfracz / qwen3.8-27b | 17 | 4/13 | 15/2 | 0 |
 
 ## Coverage
 
@@ -87,17 +87,16 @@ It is usually taken as an oral capsule, but an intravenous injection is also ava
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Crowley_2026_PAGE.pdf` | Darren Crowley et al., THE EFFECT OF COVARIATES ON TEMOZOLOMID…, PAGE (2026) | popPK | 10 |  |  | The paper reports a population PK analysis for temozolomide with explicit numeric values for Ka, Vd, and Cl. |
 | `Singh_2019.pdf` | Singh R et al., Population pharmacokinetics and exposur…, Cancer chemotherapy and pha… (2019) | pd | 5 | [10.1007/s00280-018-3731-4](https://doi.org/10.1007/s00280-018-3731-4) | [30456480](https://www.ncbi.nlm.nih.gov/pubmed/30456480) | metadata signals extractable PD data (exposure-response) |
 | `Reardon_2008.pdf` | Reardon DA et al., Safety and pharmacokinetics of dose-int…, Neuro-oncology (2008) | pgx | 7 | [10.1215/15228517-2008-003](https://doi.org/10.1215/15228517-2008-003) | [18359865](https://www.ncbi.nlm.nih.gov/pubmed/18359865) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Song_2022.pdf` | Song YK et al., Role of the efflux transporters Abcb1 a…, European journal of pharmac… (2022) | pgx | 7 | [10.1016/j.ejps.2022.106177](https://doi.org/10.1016/j.ejps.2022.106177) | [35341895](https://www.ncbi.nlm.nih.gov/pubmed/35341895) | metadata signals extractable PGX data (Abcb1, PK/PD-context) |
 | `Malmström_2020.pdf` | Malmström A et al., ABCB1 single-nucleotide variants and su…, The pharmacogenomics journal (2020) | pgx | 5 | [10.1038/s41397-019-0107-z](https://doi.org/10.1038/s41397-019-0107-z) | [31624332](https://www.ncbi.nlm.nih.gov/pubmed/31624332) | metadata signals extractable PGX data (ABCB1) |
 
-<sub>queue written 2026-12-07 00:56 UTC</sub>
+<sub>queue written 2026-12-07 09:35 UTC</sub>
 
 ## Screened and excluded
 
@@ -113,6 +112,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Chen_2026 | not_relevant | 3 | 1 | The paper describes a simulation framework using literature-derived parameters for temozolomide but does not report new experimental data or specific numeric PD parameters (e.g., Emax, EC50) for temozolomide in the provided text. |
 | popPK | Clarion_2012 | irrelevant | 0 | 0 | The paper focuses on the in-vitro antiproliferative activity of a new compound (3.1a) compared to temozolomide, with no pharmacokinetic parameters reported. |
 | PD | Clarion_2012 | not_relevant | 1 | 1 | The paper reports an EC50 for a new compound (3.1a) and qualitatively compares its potency to temozolomide, but does not provide a PD model, exposure-response relationship, or numeric PD parameters for temozolomide itself. |
+| popPK | Corridore_2023_PAGE | irrelevant | 1 | 0 | The study focuses on an in vitro QSP model of temozolomide PK-PD in human cell lines for drug combination optimization, not population PK disposition parameters, and no specific numeric PK values are reported in the text. |
 | PGx | Dellinger_2012 | not_relevant | 0 | 0 | The paper investigates UGT enzyme expression changes induced by anti-cancer drugs but does not report genetic variants altering the PK/PD of temozolomide. |
 | PGx | Dréan_2018 | not_relevant | 0 | 0 | The paper discusses ABC transporter expression in glioblastoma but does not report any pharmacogenomic effects on the PK or PD parameters of temozolomide. |
 | popPK | Gowda_2017 | irrelevant | 0 | 0 | The paper studies honokiol's effect on DNA polymerases and cytotoxicity of bleomycin/temozolomide combinations in cancer cells, containing no PK disposition parameters. |

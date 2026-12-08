@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> param_derived: model built from a descriptive PD paper's PK values, not a model the paper fitted.
+> cross_check_disputed; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="cannabinoids" model-id="Cannabinoids_McGilveray2005_reference" status="needs_review" stale="false" population="healthy adults" measured-compound="cannabinoids" parameterization="mechanistic" topology="1C"></div>
 
@@ -44,7 +44,7 @@ McGilveray IJ. Pharmacokinetics of cannabinoids. Pain research & management 10 S
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.0). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.583). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,11 +54,11 @@ McGilveray IJ. Pharmacokinetics of cannabinoids. Pain research & management 10 S
 
 ### Reviewer guidance
 
-**param_derived: model built from a descriptive PD paper's PK values, not a model the paper fitted.**
+**cross_check_disputed; x1_cross_check.**
 
 Extracted — cannabinoids: CL 0.2 L/kg⋅h, V/F 10 L/kg.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of CL: this record has 0.2, the second reading none; it also differs on 9 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q21: this record has none, the second reading 5; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -82,26 +82,21 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.0 (0/10 fields) | 10 |
+| `gpt-oss-120b` | not confirmed | 0.583 (7/12 fields) | 5 |
 
-<details><summary>10 field discrepancies</summary>
+<details><summary>5 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `values[Q22]` | 0.2 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q325]` |  | 12 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q32]` | 2.1 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q40]` | 30 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q57]` | 2 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q59]` | 4 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q21]` |  | 5 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q32]` | 2.1 | 7.5 | mismatch |
 | `gpt-oss-120b` | `values[Q60]` | 25 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q75]` |  | 90.4 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q76]` | 10 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q88]` | 20 |  | only_one_extracted |
 
 </details>
@@ -128,15 +123,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=cannabinoids) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
-| T6_deviations | pass |  |  | no engineer deviations to adjudicate |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=cannabinoids) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.583 (7 of 12 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.583 | cross-check contradicted by a second reader: verdict disputed; agreement 0.583 (7 of 12 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

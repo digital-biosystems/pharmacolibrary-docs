@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The record identifies propoxur concentration in ppb i.a. as the driver for larval mortality in Aedes aegypti, but the paper does not provide a full text to specify the mechanism or potency values.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Campos_2001`
 - **model family:** `linear`
 - **driver:** `not_resolved`

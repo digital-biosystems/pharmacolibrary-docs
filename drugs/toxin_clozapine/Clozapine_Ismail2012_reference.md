@@ -29,11 +29,15 @@ Ismail Z, Wessels AM, Uchida H, Ng W, Mamo DC, Rajji TK et al. Age and sex impac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_norclozapine v_clozapine kabs_clozapine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | For norclozapine, clearance in males | CL | 63.1 | L/h |
 | volume of distribution (Vd) median | V | 508.0 | L |
 | absorption rate median | kabs | 0.69 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_clozapine/Clozapine_Ismail2012_reference/Clozapine_Ismail2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -136,6 +140,7 @@ A volume and a clearance/elimination estimate from this paper are needed to buil
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -147,5 +152,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bclozapine%5D%20Clozapine_Ismail2012_reference&body=Drug%3A%20clozapine%0ARecord%3A%20Clozapine_Ismail2012_reference%0APaper%3A%20Ismail_2012%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_clozapine/Clozapine_Ismail2012_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bclozapine%5D%20Clozapine_Ismail2012_reference&amp;body=Drug%3A%20clozapine%0ARecord%3A%20Clozapine_Ismail2012_reference%0APaper%3A%20Ismail_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_clozapine%2FClozapine_Ismail2012_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 20:46 UTC</sub>

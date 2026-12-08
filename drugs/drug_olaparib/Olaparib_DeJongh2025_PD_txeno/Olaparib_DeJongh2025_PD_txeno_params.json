@@ -6,13 +6,13 @@
  ],
  "parameters": {
   "E0": 0.0,
-  "exposure_per_s": 1.0,
-  "slope": 15400.0
+  "exposure_per_s": 0.001,
+  "slope": 15.4
  },
  "reference_peaks": {},
  "reference_points": {
   "0": 0.0,
-  "1.0": 15400.0
+  "0.0009999999999999998": 0.0154
  },
  "stop_time": 1000.0,
  "subtitle": "Tumor volume (TXeno) against olaparib concentration",
@@ -21,24 +21,24 @@
  "title": "Exposure–response simulated by the PD model",
  "units": {
   "exposure": {
-   "display_only": true,
+   "display_only": false,
    "display_unit": "uM",
-   "factor": 1.0,
-   "si_unit": "1"
+   "factor": 0.0009999999999999998,
+   "si_unit": "mol/m3"
   },
   "response_unit": "cm3",
   "slope": {
    "display_only": false,
    "display_unit": "uM−1",
-   "factor": 1000000.0,
-   "si_unit": "1 / meter"
+   "factor": 1000.0000000000002,
+   "si_unit": "(1)/(mol/m3)"
   }
  },
  "x_axis": {
   "display_unit": "uM",
-  "factor": 1.0,
+  "factor": 0.0009999999999999998,
   "label": "olaparib concentration",
-  "per_s": 1.0,
+  "per_s": 0.001,
   "variable": "exposure"
  },
  "y_axis": {

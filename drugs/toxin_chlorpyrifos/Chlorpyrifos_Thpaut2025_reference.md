@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Chlorpyrifos&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpyrifos/&quot;},{&quot;label&quot;:&quot;Th\u00e9paut_2025 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chlorpyrifos_Smith2010_reference&quot;,&quot;label&quot;:&quot;Smith_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpyrifos/Chlorpyrifos_Smith2010_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chlorpyrifos_Smith2010_reference&quot;,&quot;label&quot;:&quot;Smith_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpyrifos/Chlorpyrifos_Smith2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record was rejected due to a unit dimension conflict for the Michaelis constant and an unreachable metabolite.
 
 <div class="pk-model-meta" hidden drug="Chlorpyrifos" model-id="Chlorpyrifos_Thpaut2025_reference" status="rejected" stale="false" population="pregnant women from the Elfe cohort" measured-compound="Chlorpyrifos" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -56,9 +56,13 @@ Thépaut E, Tebby C, Bisson M, Brochot C, Ratier A, Zaros C et al. Prenatal expo
 
 ### Reviewer guidance
 
+**The record was rejected due to a unit dimension conflict for the Michaelis constant and an unreachable metabolite.**
+
+The Km parameter for chlorpyrifos is reported as 29.77 μM, which creates a dimension mismatch between substance concentration and mass per volume. The model structure includes metabolites chlorpyrifos-oxon, DEP, and DETP that are linked as orphans without valid elimination paths. Additionally, the elimination rate constant of 0.199 h-1 for DEP is disputed as null by a second reader, indicating inconsistent parameter extraction. Extracted — chlorpyrifos: VH 119 L/kg, V2 3.3 L/kg, Vmax 514 μmol.h-1.kg of tissue-1, Km 29.8 μM, fe 0.462, kel 0.019 h-1, V 15 L; DEP (Diethyl phenylphosphate): kel 0.199 h-1.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has chlorpyrifos → chlorpyrifos-oxon (metabolism); chlorpyrifos → dep (metabolism); chlorpyrifos → detp (metabolism), the second reading chlorpyrifos → chlorpyrifos-oxon (oxidation); chlorpyrifos → diethyl phosphate (dep) (metabolic conversion); chlorpyrifos → diethyl thiophosphate (detp) (metabolic conversion); it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

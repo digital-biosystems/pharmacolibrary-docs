@@ -21,13 +21,14 @@ Atovaquone is an naphthoquinone antiprotozoal medication used to prevent and tre
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| atovaquone | parent | 366.837 | C22H19ClO3 | DrugBank | [74989](https://pubchem.ncbi.nlm.nih.gov/compound/74989) | Hussein_1997, McGready_2003 |
+| atovaquone | parent | 366.837 | C22H19ClO3 | DrugBank | [74989](https://pubchem.ncbi.nlm.nih.gov/compound/74989) | Hussein_1997, McGready_2003, Pfaffendorf_2022_PAGE |
 | cycloguanil | metabolite | — (mass units only) | — | — | — | — |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Pfaffendorf_2022_PAGE_reference](drugs/drug_atovaquone/Atovaquone_Pfaffendorf2022_reference.md) | — | 1-compartment (no model) | 4 | Christoph Pfaffendorf et al., Population pharmacokinetic model of ato…, PAGE (2022) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Hussein_1997_reference](drugs/drug_atovaquone/Atovaquone_Hussein1997_reference.md) | — | 1-compartment (no model) | 0 | Hussein Z et al., Population pharmacokinetics of atovaquo…, Clinical pharmacology and t… (1997) | [10.1016/S0009-9236(97)90132-6](https://doi.org/10.1016/S0009-9236(97)90132-6) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T3_topology_template</sub> | [McGready_2003_reference](drugs/drug_atovaquone/Atovaquone_McGready2003_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | McGready R et al., The pharmacokinetics of atovaquone and…, European journal of clinica… (2003) | [10.1007/s00228-003-0652-9](https://doi.org/10.1007/s00228-003-0652-9) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Na-Bangchang_2005_reference](drugs/drug_atovaquone/Atovaquone_NaBangchang2005_reference.md) | — | parent + metabolite (no model) | 0 | Na-Bangchang K et al., The pharmacokinetics and pharmacodynami…, European journal of clinica… (2005) | [10.1007/s00228-005-0969-7](https://doi.org/10.1007/s00228-005-0969-7) |
@@ -45,7 +46,7 @@ Atovaquone is an naphthoquinone antiprotozoal medication used to prevent and tre
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
-<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated (param-derived)</span></td><td>A model built from values the paper reported (a non-compartmental analysis, a review's typical values), not one it fitted: it runs and no check contradicts it, but it is not the paper's model. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
@@ -55,20 +56,22 @@ Atovaquone is an naphthoquinone antiprotozoal medication used to prevent and tre
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 19:04 | 0:06 | 0/3/0 | 6/0/0 | 0/0/0 | 3,940/181 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
+| 2026-12-07 15:46 | 0:00 | 1/3/0 | 6/0/0 | 0/0/0 | 1,451/86 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 31 matched, 17 returned
-- **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 0  ·  needs review 0  ·  rejected 3  ·  stale 0
+- **screened:** 4  ·  **relevant:** 4
+- **records:** 4  ·  extracted 1  ·  needs review 0  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Abla_2018_PAGE | irrelevant | 4 | 0 | The paper describes the development of a PBPK model for atovaquone but does not report specific quantitative disposition parameters (CL, V, etc.) in the provided text, and the numerical values are likely contained in the software model or supplementary materials not included here. |
 | popPK | Batiha_2019 | irrelevant | 0 | 0 | This is an in-vitro/in-vivo efficacy study of ivermectin against Babesia/Theileria; atovaquone is only a comparator drug with IC50 values, no PK disposition parameters. |
+| popPK | Butler_2024_PAGE_2 | irrelevant | 0 | 0 | The study uses pharmacokinetic properties to predict milk-to-plasma ratios (partitioning) rather than reporting systemic disposition parameters (CL, V, etc.) for atovaquone. |
 | popPK | Cella_2012_2 | irrelevant | 2 | 0 | The provided evidence describes a model-based simulation study but does not contain any specific quantitative PK parameter values for atovaquone. |
 | PGx | Cella_2012_2 | not_relevant | 1 | 0 | The paper discusses population PK and covariates like ethnicity and body weight, but does not report specific gene variants or genotypes affecting PK/PD parameters. |
 | popPK | Cherkaoui-Rbati_2023 | irrelevant | 0 | 0 | The PK/PD model and parameters (CL, Q1, EC50) all pertain to DSM265, not atovaquone, which is only mentioned as a comparator prophylactic. |
@@ -84,6 +87,7 @@ Atovaquone is an naphthoquinone antiprotozoal medication used to prevent and tre
 | PGx | McGready_2006 | not_relevant | 0 | 0 | The paper reports the pharmacokinetics of dihydroartemisinin (DHA) in pregnant women and does not investigate the effects of gene variants or genotypes on atovaquone. |
 | PGx | Na-Bangchang_2005 | not_relevant | 0 | 0 | The study investigates the impact of pregnancy status on pharmacokinetics, not the effect of gene variants or genotypes. |
 | popPK | Niu_2024 | irrelevant | 0 | 0 | This is a natural-product/malaria transmission study; atovaquone is only mentioned as a comparator for EC50, with no PK parameters for atovaquone. |
+| popPK | Rajoli_2019_PAGE | irrelevant | 2 | 0 | The study is a simulation (PBPK modelling) of a theoretical long-acting injectable formulation and does not report empirical compartmental PK parameters (CL, V, ka) or population PK estimates for atovaquone. |
 | popPK | Smith_2023 | irrelevant | 0 | 0 | The paper is an in vitro pharmacodynamic study measuring Toxoplasma bradyzoite viability using a luciferase assay, and atovaquone is used only as a test compound to validate the assay, with no PK parameters reported. |
 | PGx | Smith_2023 | not_relevant | 0 | 0 | The paper describes a cell-based assay for Toxoplasma gondii bradyzoite viability and does not investigate human pharmacogenomics or pharmacokinetics/pharmacodynamics. |
 | popPK | Stevens_2019 | irrelevant | 1 | 0 | The paper describes in vitro efficacy and mechanism of action in AML cell lines and xenograft models without reporting quantitative PK parameters for atovaquone. |
@@ -100,4 +104,4 @@ Atovaquone is an naphthoquinone antiprotozoal medication used to prevent and tre
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Batovaquone%5D&amp;body=Drug%3A%20atovaquone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_atovaquone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-23 18:59 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 10:03 UTC</sub>

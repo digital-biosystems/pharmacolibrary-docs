@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Body_burden has no unit.
 
 <div class="pk-model-meta" hidden drug="Tributyltin" model-id="Tributyltin_Bartlett2004_reference" status="needs_review" stale="false" population="Hyalella azteca freshwater amphipods" measured-compound="Tributyltin (TBT)" parameterization="mechanistic" topology="retention"></div>
 
@@ -51,7 +51,13 @@ Bartlett AJ, Borgmann U, Dixon DG, Batchelor SP, Maguire RJ. Tributyltin uptake 
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**Body_burden has no unit.**
+
+Without a unit the value cannot be converted, so the model cannot use it. Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is tributyltin's own; they describe Tributyltin (TBT). Extracted — Tributyltin (TBT): tss 14 d, t1/2α 24 h, body_burden 30.
+
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -122,6 +128,7 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_tributyltin/Tributyltin_Bartlett2004_reference/Tributyltin_Bartlett2004_reference_sbml.zip" download>Tributyltin_Bartlett2004_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_tributyltin/Tributyltin_Bartlett2004_reference/Tributyltin_Bartlett2004_reference_cellml.zip" download>Tributyltin_Bartlett2004_reference_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

@@ -20,6 +20,7 @@ Tenofovir disoproxil is a nucleoside reverse transcriptase inhibitor used to tre
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
+| tenofovir disoproxil | parent | 519.448 | C19H30N5O10P | DrugBank | [5481350](https://pubchem.ncbi.nlm.nih.gov/compound/5481350) | Dumond_2017, Madrasi_2014 |
 | tenofovir disoproxil fumarate (tenofovir_disoproxil) | parent | 519.448 | C19H30N5O10P | DrugBank | [5481350](https://pubchem.ncbi.nlm.nih.gov/compound/5481350) | Bouazza_2011, Mugwanya_2025, Rungtivasuwan_2017, Scott_2023 |
 | tenofovir | metabolite | 288.1 | — | the paper | — | Burns_2015, Rungtivasuwan_2017 |
 | tenofovir (TFV) | metabolite | 287.216 | C9H14N5O4P | PubChem | [464205](https://pubchem.ncbi.nlm.nih.gov/compound/464205) | Scott_2023 |
@@ -31,6 +32,8 @@ Tenofovir disoproxil is a nucleoside reverse transcriptase inhibitor used to tre
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states pbmc_tfvdp</sub> | [Dumond_2017_nlmixr2lib](drugs/drug_tenofovir_disoproxil/TenofovirDisoproxil_Dumond2017_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Dumond (2017) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states pbmc, pbmc_tfvmp, pbmc_tfvdp</sub> | [Madrasi_2014_nlmixr2lib_qsp](drugs/drug_tenofovir_disoproxil/TenofovirDisoproxil_Madrasi2014_nlmixr2lib_qsp.md) | — | nonlinear / manual (no model) | 0 | Madrasi (2014) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Mugwanya_2025_reference](drugs/drug_tenofovir_disoproxil/TenofovirDisoproxil_Mugwanya2025_reference.md) | — | 1-compartment (no model) | 1 | Mugwanya KK et al., Adherence thresholds for emtricitabine-…, PLoS medicine (2025) | [10.1371/journal.pmed.1004732](https://doi.org/10.1371/journal.pmed.1004732) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Bouazza_2011_reference](drugs/drug_tenofovir_disoproxil/TenofovirDisoproxil_Bouazza2011_reference.md) | — | 1-compartment (no model) | 4 | Bouazza N et al., Population pharmacokinetics of tenofovi…, Journal of acquired immune… (2011) | [10.1097/QAI.0b013e3182302ea8](https://doi.org/10.1097/QAI.0b013e3182302ea8) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Burns_2015_base](drugs/drug_tenofovir_disoproxil/TenofovirDisoproxil_Burns2015_base.md) | — | general linear (no model) | 8 | Burns RN et al., Population pharmacokinetics of tenofovi…, Journal of clinical pharmac… (2015) | [10.1002/jcph.461](https://doi.org/10.1002/jcph.461) |
@@ -44,9 +47,25 @@ Tenofovir disoproxil is a nucleoside reverse transcriptase inhibitor used to tre
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Nicol_2015_explants_2](drugs/drug_tenofovir_disoproxil/pd_Nicol_2015_explants_2.md) | HIV-1 viral replication (vaginal tissue explants) ← tenofovir diphosphate · direct Emax (saturable) effect | — | Nicol MR et al., Models for predicting effective HIV che…, Journal of acquired immune… (2015) | [10.1097/QAI.0000000000000472](https://doi.org/10.1097/QAI.0000000000000472) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Duwal_2015_PAGE_HIV_1](drugs/drug_tenofovir_disoproxil/pd_Duwal_2015_PAGE_HIV_1.md) | HIV-1 viral load ← tenofovir disoproxil fumarate · direct Emax (saturable) effect | — | Sulav Duwal et al., Systematic in silico analysis of the ef…, PAGE (2015) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Nicol_2015_TZM_bl](drugs/drug_tenofovir_disoproxil/pd_Nicol_2015_TZM_bl.md) | HIV-1 viral replication (TZM-bl cells) ← TFV · direct Emax (saturable) effect | — | Nicol MR et al., Models for predicting effective HIV che…, Journal of acquired immune… (2015) | [10.1097/QAI.0000000000000472](https://doi.org/10.1097/QAI.0000000000000472) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Nicol_2015_explants](drugs/drug_tenofovir_disoproxil/pd_Nicol_2015_explants.md) | HIV-1 viral replication (vaginal tissue explants) ← TFV · direct Emax (saturable) effect | — | Nicol MR et al., Models for predicting effective HIV che…, Journal of acquired immune… (2015) | [10.1097/QAI.0000000000000472](https://doi.org/10.1097/QAI.0000000000000472) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Jayachandran_2021_p24](drugs/drug_tenofovir_disoproxil/pd_Jayachandran_2021_p24.md) | cumulative p24 antigen expression (ex vivo HIV-1 infection of rectal explants) ← tenofovir-diphosphate (TFVdp) in rectal mononuclear cells (MMCs) · direct linear effect | — | Jayachandran P et al., A Mechanistic In Vivo/Ex Vivo Pharmacok…, CPT: pharmacometrics & syst… (2021) | [10.1002/psp4.12583](https://doi.org/10.1002/psp4.12583) |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Nicol_2015_TZM_bl](drugs/drug_tenofovir_disoproxil/pd_Nicol_2015_TZM_bl.md) | HIV-1 viral replication (TZM-bl cells) ← TFV · direct Emax (saturable) effect | — | Nicol MR et al., Models for predicting effective HIV che…, Journal of acquired immune… (2015) | [10.1097/QAI.0000000000000472](https://doi.org/10.1097/QAI.0000000000000472) |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Nicol_2015_explants](drugs/drug_tenofovir_disoproxil/pd_Nicol_2015_explants.md) | HIV-1 viral replication (vaginal tissue explants) ← TFV · direct Emax (saturable) effect | — | Nicol MR et al., Models for predicting effective HIV che…, Journal of acquired immune… (2015) | [10.1097/QAI.0000000000000472](https://doi.org/10.1097/QAI.0000000000000472) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=tenofovir_disoproxil).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `ABCC2` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate | DrugBank actor |
+| excretion | kidney | `ABCB1` inhibitor/substrate, `ABCC2` substrate, `ABCC4` substrate, `SLC22A6` substrate, `SLC22A8` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCC2` substrate, `ABCC4` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ABCC10 (substrate), AK2 (substrate), AK4 (substrate), CKB (inducer), CKB (substrate), NME1 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,13 +79,13 @@ Tenofovir disoproxil is a nucleoside reverse transcriptase inhibitor used to tre
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 05:53 | 0:04 | 1/6/0 | 1/3/0 | 0/0/0 | 3,943/185 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
+| 2026-12-08 01:43 | 0:02 | 3/6/0 | 4/1/0 | 0/0/0 | 3,883/108 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 119 matched, 20 returned
 - **screened:** 6  ·  **relevant:** 5
-- **records:** 7  ·  extracted 0  ·  needs review 1  ·  rejected 6  ·  stale 0
+- **records:** 9  ·  extracted 0  ·  needs review 3  ·  rejected 6  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -81,6 +100,10 @@ Tenofovir disoproxil is a nucleoside reverse transcriptase inhibitor used to tre
 | PGx | Bierhoff_2019 | not_relevant | 0 | 0 | The paper investigates pharmacokinetics of tenofovir in pregnancy and lactation, but does not report any effects of gene variants or genotypes. |
 | PGx | Bouazza_2011 | not_relevant | 0 | 0 | The study investigates the effect of covariates like body weight and drug-drug interactions, but does not report on pharmacogenomic factors (gene variants or genotypes). |
 | PGx | Burns_2015 | not_relevant | 0 | 0 | The paper describes population pharmacokinetics using clinical covariates (weight, race) but does not analyze gene variants or genotypes. |
+| popPK | Collins_2016_ACoP | irrelevant | 6 | 0 | The paper uses a reference four-compartment model to simulate tissue data for a methodology comparison and does not report the specific numeric PK parameters (CL, V, Q, ka) for tenofovir disoproxil in the provided text. |
+| popPK | DeSousaMendes_2015_PAGE | irrelevant | 0 | 0 | The study uses tenofovir disoproxil fumarate (TDF) as a validation case for a physiological model but does not report primary population PK parameters (CL, V, etc.) for TDF itself in a dedicated PK study. |
+| popPK | Duwal_2012_PAGE | irrelevant | 4 | 0 | The paper describes a PK-PD model for TDF but the provided evidence is an abstract that reports no quantitative PK parameter values (CL, V, etc.), which likely reside in the full model or supplementary data. |
+| popPK | Duwal_2015_PAGE | irrelevant | 4 | 1 | The paper describes an in silico PK-PD modeling study and does not contain specific numeric disposition parameters for tenofovir disoproxil fumarate within the provided text. |
 | popPK | Garrett_2018 | relevant | 9 | 2 | The paper describes a population PK model for TDF, but specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
 | PGx | Garrett_2018 | not_relevant | 0 | 0 | The paper reports pharmacokinetic/pharmacodynamic modeling for TDF/TAF but does not report any pharmacogenomic effects or gene variant impacts on these parameters. |
 | popPK | Ibrahim_2020 | irrelevant | 0 | 0 | The study reports estimated glomerular filtration rate (eGFR) slopes as a renal safety endpoint, not pharmacokinetic disposition parameters (CL, V, ka) for tenofovir disoproxil. |

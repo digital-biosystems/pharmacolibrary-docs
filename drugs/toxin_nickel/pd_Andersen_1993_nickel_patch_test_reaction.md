@@ -48,5 +48,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnickel%5D%20pd_Andersen_1993_nickel_patch_test_reaction&body=Drug%3A%20nickel%0ARecord%3A%20pd_Andersen_1993_nickel_patch_test_reaction%0APaper%3A%20Andersen_1993%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_nickel/pd_Andersen_1993_nickel_patch_test_reaction%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnickel%5D%20pd_Andersen_1993_nickel_patch_test_reaction&amp;body=Drug%3A%20nickel%0ARecord%3A%20pd_Andersen_1993_nickel_patch_test_reaction%0APaper%3A%20Andersen_1993%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_nickel%2Fpd_Andersen_1993_nickel_patch_test_reaction%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Nickel](drugs/toxin_nickel/)</sub>

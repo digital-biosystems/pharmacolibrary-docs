@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Fenitrothion&quot;,&quot;href&quot;:&quot;drugs/toxin_fenitrothion/&quot;},{&quot;label&quot;:&quot;Meaklim_2003 \u00b7 day_1&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fenitrothion_Inoue2008_reference&quot;,&quot;label&quot;:&quot;Inoue_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fenitrothion/Fenitrothion_Inoue2008_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fenitrothion_Inoue2008_reference&quot;,&quot;label&quot;:&quot;Inoue_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fenitrothion/Fenitrothion_Inoue2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Fenitrothion AUC value 10.2 in ng/hr/mL was rejected for dimension mismatch against required mass*time/length^3.
 
 <div class="pk-model-meta" hidden drug="Fenitrothion" model-id="Fenitrothion_Meaklim2003_day_1" status="rejected" stale="false" population="human volunteers" measured-compound="Fenitrothion" parameterization="mechanistic" topology="retention"></div>
 
@@ -54,9 +54,13 @@ Meaklim J, Yang J, Drummer OH, Killalea S, Staikos V, Horomidis S et al. Fenitro
 
 ### Reviewer guidance
 
+**Fenitrothion AUC value 10.2 in ng/hr/mL was rejected for dimension mismatch against required mass*time/length^3.**
+
+The record lists the area under the fenitrothion concentration-time curve as 10.2 with units of ng/hr/mL. This unit dimension conflicts with the expected dimensions for an area-under-the-curve parameter. Because the specific unit combination was unavailable for standard conversion, the parameter could not be validated numerically. Extracted — fenitrothion: Cmax 2.2 ng/mL, tmax 2.5 hr, AUC 10.2 ng/hr/mL, t1/2z 2.5 hr.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

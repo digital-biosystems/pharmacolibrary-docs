@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The source material does not specify the pharmacodynamic mechanism, model family, or effect form linking lorazepam dose to the BFCRS response. Consequently, no potency or rate parameters (such as Imax, IC50, or ke0) are reported.
+> The paper describes a relationship between lorazepam doses (mg/day) and the BFCRS response (points), but the provided record does not specify the underlying pharmacodynamic mechanism. No potency or rate parameters are reported in the available data.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Bot_2026`
 - **model family:** `unknown`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blorazepam%5D%20pd_Bot_2026_BFCRS&body=Drug%3A%20lorazepam%0ARecord%3A%20pd_Bot_2026_BFCRS%0APaper%3A%20Bot_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_lorazepam/pd_Bot_2026_BFCRS%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blorazepam%5D%20pd_Bot_2026_BFCRS&amp;body=Drug%3A%20lorazepam%0ARecord%3A%20pd_Bot_2026_BFCRS%0APaper%3A%20Bot_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_lorazepam%2Fpd_Bot_2026_BFCRS%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Lorazepam](drugs/toxin_lorazepam/)</sub>

@@ -156,24 +156,24 @@ _All readers agree on the compared fields of this record._
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates |  | skipped |  |  | no covariate effects in record |
-| T3_derived_parameters |  | pass | 1 deterministic parameter derivation(s) emitted | derived values and bindings match the report | rate-derived clearance must be the value the Modelica model uses |
-| T3_output_variable |  | pass | C_central (measured=simvastatin) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered | all structural parameters accounted for |
-| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
-| X1_cross_check |  | skipped |  |  | no second reading of this record |
-| T1_cmax | reference | skipped |  | 4.542e-06 | the transcribed record carries no number for this value |
-| T1_cmax | reference | skipped |  | 4.542e-06 | the transcribed record carries no number for this value |
-| T1_cmax | reference | skipped | 2.3 | 4.542e-06 | unresolved concentration unit (exp 'folds', sim 'kg/m3') |
-| T1_cmax | reference | skipped | 2.47 | 4.542e-06 | unresolved concentration unit (exp 'ng.mL -1', sim 'kg/m3') |
-| T1_cmax | reference | skipped | 5.66 | 4.542e-06 | unresolved concentration unit (exp 'ng.mL -1', sim 'kg/m3') |
-| T1_cmax | reference | skipped | 23.4 | 4.542e-06 | unresolved concentration unit (exp 'ng.mL -1', sim 'kg/m3') |
-| T1_cmax | reference | skipped | 4.16 | 4.542e-06 | unresolved concentration unit (exp 'ng.mL -1', sim 'kg/m3') |
-| T1_t_half_beta | reference | skipped |  | 1.672 | the transcribed record carries no number for this value |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_derived_parameters |  | pass | 1 deterministic parameter derivation(s) emitted | derived values and bindings match the report |  | rate-derived clearance must be the value the Modelica model uses |
+| T3_output_variable |  | pass | C_central (measured=simvastatin) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (14 of 14 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
+| T1_cmax | reference | skipped |  | 4.542e-06 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 4.542e-06 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped | 2.3 | 4.542e-06 |  | unresolved concentration unit (exp 'folds', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 2.47 | 4.542e-06 |  | unresolved concentration unit (exp 'ng.mL -1', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 5.66 | 4.542e-06 |  | unresolved concentration unit (exp 'ng.mL -1', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 23.4 | 4.542e-06 |  | unresolved concentration unit (exp 'ng.mL -1', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 4.16 | 4.542e-06 |  | unresolved concentration unit (exp 'ng.mL -1', sim 'kg/m3') |
+| T1_t_half_beta | reference | skipped |  | 1.672 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>

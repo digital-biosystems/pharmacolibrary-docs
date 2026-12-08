@@ -31,6 +31,8 @@ Adachi K, Beppu S, Nishiyama K, Shimizu M, Yamazaki H. Pharmacokinetics of dulox
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_duloxetine mw_flunitrazepam mw_quetiapine mw_trazodone kp_duloxetine kp_flunitrazepam kp_quetiapine fu_duloxetine fu_flunitrazepam fu_quetiapine fu_trazodone kp_trazodone fab_duloxetine fab_flunitrazepam fab_quetiapine fab_trazodone kabs_flunitrazepam kabs_quetiapine kabs_trazodone kcomp_flunitrazepam v_flunitrazepam vss_quetiapine v_trazodone clint_flunitrazepam clint_quetiapine clint_trazodone clh_duloxetine clh_flunitrazepam clh_quetiapine clh_trazodone clr_duloxetine clr_flunitrazepam clr_quetiapine clr_trazodone cmax_flunitrazepam cmax_quetiapine cmax_trazodone auc_duloxetine auc_flunitrazepam auc_quetiapine auc_trazodone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Molecular weight | MW | 297 | g/mol |
@@ -74,6 +76,8 @@ Adachi K, Beppu S, Nishiyama K, Shimizu M, Yamazaki H. Pharmacokinetics of dulox
 | AUC in plasma | AUC | 52.1 | ng*h/mL |
 | AUC in plasma | AUC | 172 | ng*h/mL |
 | AUC in plasma | AUC | 3610 | ng*h/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_duloxetine/Duloxetine_Adachi2021_reference/Duloxetine_Adachi2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -268,5 +272,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bduloxetine%5D%20Duloxetine_Adachi2021_reference&body=Drug%3A%20duloxetine%0ARecord%3A%20Duloxetine_Adachi2021_reference%0APaper%3A%20Adachi_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_duloxetine/Duloxetine_Adachi2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bduloxetine%5D%20Duloxetine_Adachi2021_reference&amp;body=Drug%3A%20duloxetine%0ARecord%3A%20Duloxetine_Adachi2021_reference%0APaper%3A%20Adachi_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_duloxetine%2FDuloxetine_Adachi2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 09:52 UTC</sub>

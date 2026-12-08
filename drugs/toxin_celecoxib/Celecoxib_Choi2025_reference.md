@@ -33,6 +33,8 @@ Choi SC, Kim J, Lim HS. Evaluation of drug-drug interaction potentials between J
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_zastaprazan_jp_1366 fu_zastaprazan_jp_1366 clint_zastaprazan_jp_1366 equation_variable_zastaprazan_jp_1366 kp_zastaprazan_jp_1366 t1_2z_zastaprazan_jp_1366 clr_zastaprazan_jp_1366 fu_tissue_zastaprazan_jp_1366 theta_q322_cyp2c9_zastaprazan_jp_1366 theta_q327_cyp2d6_zastaprazan_jp_1366 theta_q373_cyp3a4_zastaprazan_jp_1366 theta_q320_cyp3a4_zastaprazan_jp_1366 theta_q321_cyp3a4_zastaprazan_jp_1366 theta_q66_cyp3a4_zastaprazan_jp_1366 theta_q1_cyp3a4_zastaprazan_jp_1366 theta_q66_cyp2c9_zastaprazan_jp_1366 theta_q1_cyp2c9_zastaprazan_jp_1366 v_celecoxib kabs_celecoxib"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | MW (g/mol) | MW | 381.40 | g/mol |
@@ -54,6 +56,8 @@ Choi SC, Kim J, Lim HS. Evaluation of drug-drug interaction potentials between J
 | theta_q1_cyp2c9 | theta_q1_cyp2c9 | 3.30 |  |
 | volume of distribution | V | 9.97 | ml/kg |
 | ka | kabs | 0.02 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_celecoxib/Celecoxib_Choi2025_reference/Celecoxib_Choi2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -245,5 +249,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcelecoxib%5D%20Celecoxib_Choi2025_reference&body=Drug%3A%20celecoxib%0ARecord%3A%20Celecoxib_Choi2025_reference%0APaper%3A%20Choi_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_celecoxib/Celecoxib_Choi2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcelecoxib%5D%20Celecoxib_Choi2025_reference&amp;body=Drug%3A%20celecoxib%0ARecord%3A%20Celecoxib_Choi2025_reference%0APaper%3A%20Choi_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_celecoxib%2FCelecoxib_Choi2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 03:33 UTC</sub>

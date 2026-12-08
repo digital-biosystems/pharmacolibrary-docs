@@ -47,7 +47,7 @@ Ursodeoxycholic acid is a bile acid used to treat conditions such as primary bil
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 14:44 | 3:09 | 0/1/0 | 0/0/0 | 0/0/3 | 74,230/6,087 | ollama / qwen3.8:27b-mtp-q8_0 | 10 | 1/9 | 10/0 | 0 |
+| 2026-12-07 15:29 | 0:00 | 0/1/0 | 0/0/0 | 0/0/3 | 3,160/35 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
 
 ## Coverage
 

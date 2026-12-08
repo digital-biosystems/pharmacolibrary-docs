@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Tmax has no unit.
+> parameter(s) whose unit cannot belong to their code left out: 'Steady‐state constant (KSS ) (nmol/L)' 0.712 nmol/L ≠ Q34.
 
 <div class="pk-model-meta" hidden drug="anifrolumab" model-id="Anifrolumab_Almquist2022_reference" status="needs_review" stale="false" population="healthy volunteers and patients with systemic lupus erythematosus" measured-compound="anifrolumab" parameterization="mechanistic" topology="2C"></div>
 
@@ -24,13 +24,13 @@ Almquist J, Kuruvilla D, Mai T, Tummala R, White WI, Tang W et al. Nonlinear Pop
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_anifrolumab v1_anifrolumab q_anifrolumab v2_anifrolumab kint_anifrolumab allometric_exponent_anifrolumab tmax_anifrolumab"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_anifrolumab v1_anifrolumab q_anifrolumab v2_anifrolumab kint_anifrolumab"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -39,8 +39,6 @@ Almquist J, Kuruvilla D, Mai T, Tummala R, White WI, Tang W et al. Nonlinear Pop
 | Intercompartmental clearance (Q) (L/day) | Q | 0.937 | L/day |
 | Volume of distribution, peripheral (Vp ) (L) | V2 | 3.30 | L |
 | Internalization rate constant (kint ) (day−1) | kint | 77.4 | day−1 |
-| BW on CL (θCL,BW) | allometric_exponent | 0.601 | θCL,BW |
-| Maximal possible change in the log of clearance (T max ) | tmax | -0.155 | T max |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_anifrolumab/Anifrolumab_Almquist2022_reference/Anifrolumab_Almquist2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -56,13 +54,13 @@ Almquist J, Kuruvilla D, Mai T, Tummala R, White WI, Tang W et al. Nonlinear Pop
 
 ### Reviewer guidance
 
-**Tmax has no unit.**
+**parameter(s) whose unit cannot belong to their code left out: 'Steady‐state constant (KSS ) (nmol/L)' 0.712 nmol/L ≠ Q34.**
 
-Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (allometric_exponent and tmax), so that value has no SI equivalent. Extracted — anifrolumab: CL 0.193 L/day, V1 2.93 L, Q 0.937 L/day, V2 3.3 L, kint 77.4 day−1, allometric_exponent 0.601 θCL,BW, tmax -0.155 T max.
+Extracted — anifrolumab: CL 0.193 L/day, V1 2.93 L, Q 0.937 L/day, V2 3.3 L, kint 77.4 day−1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of bw on cl: this record has 0.601, the second reading none; it also differs on 3 more fields. That field does not shape the model.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -73,8 +71,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | Intercompartmental clearance (Q) (L/day) | `Q30` · Q | 0.937 | L/day | 1.084e-08 | m3/s | l/d | llm_confirmed (0.6) | jcph2055-tbl-0001:row3:col1 |
 | Volume of distribution, peripheral (Vp ) (L) | `Q64` · V2 | 3.30 | L | 0.0033 | m3 | l | boundary_compartment (0.9) | jcph2055-tbl-0001:row4:col1 |
 | Internalization rate constant (kint ) (day−1) | `Q334` · kint | 77.4 | day−1 | 0.0008958 | 1/s | 1/d | llm_confirmed (0.6) | jcph2055-tbl-0001:row7:col1, jcph2055-tbl-0001:row7:col2 |
-| BW on CL (θCL,BW) | `Q319` · allometric_exponent | 0.601 | θCL,BW |  |  | θcl | llm_corrected (0.6) | jcph2055-tbl-0001:row9:col1 |
-| Maximal possible change in the log of clearance (T max ) | `Q56` · tmax | -0.155 | T max |  |  | tmax | llm_corrected (0.6) | jcph2055-tbl-0001:row11:col1 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -84,25 +80,19 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 ## Departures & gaps
 
 **Interpretation flags:**
-- dropped unlinked row (NIL): 'Steady‐state constant (KSS ) (nmol/L)' — extend the ontology if this is a real PK parameter (source ['jcph2055-tbl-0001:row5:col1'])
+- unit_dimension_mismatch: 'Steady‐state constant (KSS ) (nmol/L)' → Q34 (unit '[substance] / [length] ** 3' vs ontology '[mass] / [length] ** 3') — route to review
+- 'Steady‐state constant (KSS ) (nmol/L)' left out of the parameters: its unit 'nmol/L' cannot be Q34 (Css) — see dimension_conflicts
 - dropped PD-category row 'Baseline IFNAR1 level (R0 ) (nmol/L)' → Q336 (R0, category G13) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['jcph2055-tbl-0001:row6:col1'])
 - dropped unlinked row (NIL): 'Baseline IFNGS on CL: Factor for IFNGS low (FIFNGS‐low )' — extend the ontology if this is a real PK parameter (source ['jcph2055-tbl-0001:row8:col1'])
-- unit_dimension_unknown: 'θCL,BW' (allometric_exponent)
-- unit_dimension_unknown: 'θVc,BW' (allometric_exponent)
-- dropped duplicate Q319 ('BW on Vc (θVc,BW)', value '0.764') — already have one for this compound
-- unit_dimension_unknown: 'T max' (tmax)
-- dropped PD-category row 'Time to reach half the maximal change in log clearance (TC 50)' → Q321 (EC50, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['jcph2055-tbl-0001:row12:col1'])
+- dropped unlinked row (NIL): 'BW on CL (θCL,BW)' — extend the ontology if this is a real PK parameter (source ['jcph2055-tbl-0001:row9:col1'])
+- dropped unlinked row (NIL): 'BW on Vc (θVc,BW)' — extend the ontology if this is a real PK parameter (source ['jcph2055-tbl-0001:row10:col1'])
+- dropped 'Maximal possible change in the log of clearance (T max )' → Q22 = -0.155: a clearance of -0.155 is not a parameter value (source ['jcph2055-tbl-0001:row11:col1'])
+- dropped unlinked row (NIL): 'Time to reach half the maximal change in log clearance (TC 50)' — extend the ontology if this is a real PK parameter (source ['jcph2055-tbl-0001:row12:col1'])
 - routed 'Variance (ηCL)' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
 - routed 'Variance (ηVc)' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
 - routed 'Variance (ηR0)' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
-- unit_dimension_unknown: 'ηTmax' (tmax)
-- dropped duplicate Q56 ('Variance (ηTmax)', value None) — already have one for this compound
-- routed 'Standard deviation of additive error' → Q317 (add_error) to residual_error — variability estimate, not a structural parameter
-- routed 'Standard deviation of proportional error' → Q316 (prop_error) to residual_error — variability estimate, not a structural parameter
-- implicit units: 'Maximal possible change in the log of clearance (T max )' — the LLM proposed '1/h', whose dimension does not fit Q56; left unset
+- routed 'Variance (ηTmax)' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=anifrolumab
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- status held at "Needs review" — not promoted
 - molar mass: none found for 'anifrolumab' — its concentrations stay mass-only
 
 **Extraction notes:**
@@ -155,7 +145,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 7 |  |
+| C0_has_structural_params | pass |  | 5 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['jcph2055-tbl-0001:row1:col1'] |
@@ -163,7 +153,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q334 | pass | 1 / [time] |  | ['jcph2055-tbl-0001:row7:col1', 'jcph2055-tbl-0001:row7:col2'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['jcph2055-tbl-0001:row2:col1'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['jcph2055-tbl-0001:row4:col1'] |
-| C5_unit_missing_Q56 | fail | [time] | T max | ['jcph2055-tbl-0001:row11:col1'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.193 | ['jcph2055-tbl-0001:row1:col1'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 0.00804 L/h | ['jcph2055-tbl-0001:row1:col1'] |
@@ -190,6 +179,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

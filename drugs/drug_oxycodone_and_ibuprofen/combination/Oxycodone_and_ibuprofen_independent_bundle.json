@@ -1,0 +1,70 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Oxycodone_and_ibuprofen_independent",
+ "combination": "drug_oxycodone_and_ibuprofen",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 2,
+   "dose_mg": 30.0,
+   "dose_note": "WHO ATC DDD 30 mg parenteral (N02AA05)",
+   "dose_source": "component_ddd",
+   "drug_dir": "drug_oxycodone",
+   "drugbank_id": "DB00497",
+   "metaurl": "assets/fmu/PK_1C.vr.json",
+   "model_id": "Oxycodone_Shi2026_reference",
+   "molar_mass_kg_per_mol": 0.3153636,
+   "name": "oxycodone",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_oxycodone/Oxycodone_Shi2026_reference",
+   "paramsurl": "drugs/drug_oxycodone_and_ibuprofen/combination/Oxycodone_Shi2026_reference_params.json",
+   "population": "review reference",
+   "record_key": "Shi_2026::reference",
+   "review_status": "needs_review",
+   "route": "iv",
+   "runner_up": "Oxycodone_Morse2021_reference",
+   "selection_reason": "ranked first: needs_review, review reference, iv",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_1C",
+   "template_fmu": "PK_1C.fmu",
+   "wasmurl": "assets/fmu/PK_1C.js"
+  }
+ ],
+ "generic_name": "oxycodone and ibuprofen",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "CYP3A4",
+    "drug_a": "ibuprofen",
+    "drug_b": "oxycodone",
+    "kind": "shared_substrate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "provisional",
+ "route": "iv",
+ "schema": 1,
+ "stop_time_s": 86400.0,
+ "warnings": [
+  "doses not from the product label: oxycodone component_ddd, ibuprofen component_ddd",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): CYP3A4",
+  "needs review: oxycodone"
+ ],
+ "weight_kg": 70.0
+}

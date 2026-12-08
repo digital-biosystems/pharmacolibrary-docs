@@ -35,6 +35,8 @@ Choi SY, Yang E, Shin KH. Optimizing Venlafaxine Therapy in Pregnancy: A Materna
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_venlafaxine fu_venlafaxine fab_venlafaxine kabs_venlafaxine tlag_venlafaxine vss_venlafaxine kp_venlafaxine clr_venlafaxine q3_venlafaxine cl_venlafaxine clmp_venlafaxine v_venlafaxine_and_o_desmethylvenlafaxine_odv"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mol. weight (g/mol) | MW | 277.4 | g/mol |
@@ -49,6 +51,8 @@ Choi SY, Yang E, Shin KH. Optimizing Venlafaxine Therapy in Pregnancy: A Materna
 | Fetal CL swallowing(L/h/kg fetal weight) | CL | 0.00844 | L/h/kg fetal weight |
 | Maternal-placental barrier (CLPDM), placenta-fetal barrier (CLPDF) | CLmp | 0.466 | CLPDF |
 | population-predicted volume of distribution for VEN | V | 628.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_venlafaxine/Venlafaxine_Choi2025_venlafaxine_value/Venlafaxine_Choi2025_venlafaxine_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -202,6 +206,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -213,5 +218,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvenlafaxine%5D%20Venlafaxine_Choi2025_venlafaxine_value&body=Drug%3A%20venlafaxine%0ARecord%3A%20Venlafaxine_Choi2025_venlafaxine_value%0APaper%3A%20Choi_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_venlafaxine/Venlafaxine_Choi2025_venlafaxine_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvenlafaxine%5D%20Venlafaxine_Choi2025_venlafaxine_value&amp;body=Drug%3A%20venlafaxine%0ARecord%3A%20Venlafaxine_Choi2025_venlafaxine_value%0APaper%3A%20Choi_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_venlafaxine%2FVenlafaxine_Choi2025_venlafaxine_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 20:29 UTC</sub>

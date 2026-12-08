@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;N-Heptane&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;NHeptane_Rossbach2018_reference&quot;,&quot;label&quot;:&quot;Rossbach_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_n_heptane/NHeptane_Rossbach2018_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;NHeptane_Rossbach2018_reference&quot;,&quot;label&quot;:&quot;Rossbach_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_n_heptane/NHeptane_Rossbach2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # N-Heptane
 
@@ -33,7 +33,7 @@ N-Heptane is found in cardamom. Heptane is an alkane hydrocarbon with the chemic
 
 ## Start here
 
-> **Rossbach_2018_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> healthy non-smoking male volunteers, n = 20. [Run it in the simulator](drugs/toxin_n_heptane/NHeptane_Rossbach2018_reference.md?tab=Simulation) · [record](drugs/toxin_n_heptane/NHeptane_Rossbach2018_reference.md)
+> **Rossbach_2018_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy non-smoking male volunteers, n = 20. [Run it in the simulator](drugs/toxin_n_heptane/NHeptane_Rossbach2018_reference.md?tab=Simulation) · [record](drugs/toxin_n_heptane/NHeptane_Rossbach2018_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -41,7 +41,7 @@ N-Heptane is found in cardamom. Heptane is an alkane hydrocarbon with the chemic
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Rossbach_2018_reference](drugs/toxin_n_heptane/NHeptane_Rossbach2018_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | Rossbach B et al., Urinary excretion of heptanones, heptan…, Toxicology letters (2018) | [10.1016/j.toxlet.2018.03.031](https://doi.org/10.1016/j.toxlet.2018.03.031) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Rossbach_2018_reference](drugs/toxin_n_heptane/NHeptane_Rossbach2018_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | Rossbach B et al., Urinary excretion of heptanones, heptan…, Toxicology letters (2018) | [10.1016/j.toxlet.2018.03.031](https://doi.org/10.1016/j.toxlet.2018.03.031) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 0.90).">rat</span><br><sub>blocking: no kinetic quantity — no half-life, rate constant, volume or clearance (exposur…</sub> | [Yoshida_2010_reference](drugs/toxin_n_heptane/NHeptane_Yoshida2010_reference.md) | — | 1-compartment (no model) | 4 | Yoshida T, Approach to estimation of absorption of…, Journal of applied toxicolo… (2010) | [10.1002/jat.1470](https://doi.org/10.1002/jat.1470) |
 
 <details class="legend">
@@ -62,7 +62,7 @@ N-Heptane is found in cardamom. Heptane is an alkane hydrocarbon with the chemic
 
 - **PubMed hits:** 154 matched, 152 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 1  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

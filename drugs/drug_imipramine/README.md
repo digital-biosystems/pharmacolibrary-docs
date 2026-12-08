@@ -57,7 +57,7 @@ Imipramine is a tricyclic antidepressant used primarily to treat depression and 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 01:27 | 0:07 | 0/1/0 | 12/0/0 | 0/0/0 | 4,752/165 | einfracz / qwen3.8-27b | 18 | 4/2 | 6/0 | 0 |
+| 2026-12-07 17:59 | 0:02 | 0/1/0 | 12/0/0 | 0/0/0 | 2,219/139 | einfracz / qwen3.8-27b | 18 | 4/2 | 6/0 | 0 |
 
 ## Coverage
 
@@ -93,6 +93,7 @@ Imipramine is a tricyclic antidepressant used primarily to treat depression and 
 | popPK | Duan_2012 | irrelevant | 1 | 0 | Imipramine is used only as a benchmark drug to validate a liver partition coefficient prediction model, with no quantitative PK parameters (CL, V, half-life) reported for it in this study. |
 | PD | Duan_2012 | not_relevant | 0 | 0 | Imipramine is used only as a benchmark drug to validate the liver partition coefficient prediction model; the paper does not report a pharmacodynamic or exposure-response relationship for imipramine itself. |
 | PGx | Duan_2012 | not_relevant | 0 | 0 | The paper investigates PK-PD relationships for Hepatitis C drugs and uses imipramine only as a benchmark drug to validate a liver partition coefficient prediction model; it does not report any effect of genetic variants on imipramine's PK or PD parameters. |
+| popPK | Feng_2017_PAGE | irrelevant | 0 | 0 | The study uses imipramine only as a conceptual example of a CYP2D6 substrate in the context of a methodology poster for subpopulation classification, without reporting any specific quantitative pharmacokinetic parameters (CL, V, etc.) for the drug itself. |
 | popPK | Fernandez_1989 | relevant | 6 | 0 | The study discusses population pharmacokinetic parameters for imipramine, but no numeric values for clearance, volume, or half-life are provided in the extracted text. |
 | PGx | Fernandez_1989 | not_relevant | 0 | 0 | The paper discusses pharmacokinetic monitoring methods based on observed serum concentrations and age groups, but does not analyze the impact of genetic variants or genotypes on imipramine PK/PD. |
 | popPK | Frizelle_2000 | irrelevant | 0 | 0 | The study is an in vitro electrophysiological investigation of synaptic transmission, not a pharmacokinetic study, and contains no PK parameters for imipramine. |

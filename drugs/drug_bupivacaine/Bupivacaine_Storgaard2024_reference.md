@@ -1,5 +1,5 @@
-<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N01B&quot;,&quot;href&quot;:&quot;atc/N01B.md&quot;},{&quot;label&quot;:&quot;bupivacaine&quot;,&quot;href&quot;:&quot;drugs/drug_bupivacaine/&quot;},{&quot;label&quot;:&quot;Storgaard_2024 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bupivacaine_Venkatachalam2022_reference&quot;,&quot;label&quot;:&quot;Venkatachalam_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_bupivacaine/Bupivacaine_Venkatachalam2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Storgaard_2024_WDT&quot;,&quot;label&quot;:&quot;Storgaard_2024 \u00b7 WDT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_bupivacaine/pd_Storgaard_2024_WDT.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N01B&quot;,&quot;href&quot;:&quot;atc/N01B.md&quot;},{&quot;label&quot;:&quot;bupivacaine&quot;,&quot;href&quot;:&quot;drugs/drug_bupivacaine/&quot;},{&quot;label&quot;:&quot;Storgaard_2024_PAGE \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bupivacaine_Venkatachalam2022_reference&quot;,&quot;label&quot;:&quot;Venkatachalam_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_bupivacaine/Bupivacaine_Venkatachalam2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Storgaard_2024_WDT&quot;,&quot;label&quot;:&quot;Storgaard_2024 \u00b7 WDT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_bupivacaine/pd_Storgaard_2024_WDT.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Storgaard_2024_PAGE_WDT&quot;,&quot;label&quot;:&quot;Storgaard_2024_PAGE \u00b7 WDT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_bupivacaine/pd_Storgaard_2024_PAGE_WDT.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,35 +7,38 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The paper reports none of the model's key parameters.
+> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="bupivacaine" model-id="Bupivacaine_Storgaard2024_reference" status="rejected" stale="false" population="healthy adult males" measured-compound="bupivacaine" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="bupivacaine" model-id="Bupivacaine_Storgaard2024_reference" status="rejected" stale="false" population="healthy adult males" measured-compound="bupivacaine" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
-Storgaard IK, Jensen EK, Bøgevig S, Balchen T, Springborg AH, Royal MA et al. Population pharmacokinetic-pharmacodynamic model of subcutaneous bupivacaine in a novel extended-release microparticle formulation. Basic & clinical pharmacology & toxicology 134(5):676–685 (2024).
-  ·  DOI: [10.1111/bcpt.14004](https://doi.org/10.1111/bcpt.14004)
+Ida Klitzing Storgaard, Elisabeth Kjær Jensen, Mads Utke Werner, Trine Meldgaard Lund. Population pharmacokinetic-pharmacodynamic model of subcutaneous bupivacaine in a novel extended-release microparticle formulation. PAGE 32 (2024) (2024).
 
 ## Population and dosing
 
 **Population:** healthy adult males · condition healthy · age group adult.
 
-**Dosing:** 150, 225, 300, 450, 600 mg, sc, single.
-
 ## Model
 
 **Structure:** 1-compartment; no model was built for this record.  
-**Parameterization:** CL/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 0 extracted.  
+**Parameterization:** mechanistic.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+<div class="pk-prov-rows" hidden data-keys="ktr_bupivacaine"></div>
+
+| label | parameter | value | unit |
+|---|---|---|---|
+| transit rate constant describing the slow absorption process | ktr | 0.117 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bupivacaine/Bupivacaine_Storgaard2024_reference/Bupivacaine_Storgaard2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.933). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -45,72 +48,43 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters.**
+Independently confirmed by `gpt-oss-120b`.
 
-No clearance, volume or rate constant of the model is reported in it. No parameter values were extracted.
+_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of k0/d [h-1]: this record has none, the second reading none. That field does not shape the model.
+### All parameter columns
 
-<sub>reviewed by rule template (no LLM)</sub>
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
+|---|---|---|---|---|---|---|---|---|
+| transit rate constant describing the slow absorption process | `Q306` · ktr | 0.117 | h-1 | 3.25e-05 | 1/s | 1/h | pd_twin_relink (0.6) | Storgaard_2024_PAGE:abstract |
 
-### Unresolved rows _(no Q-code or no value — not parameters)_
-
-| label (paper) | Q-code | link |
-|---|---|---|
-| ktr a [h-1] | Q306 | llm_confirmed |
-| Fr | Q43 | exact |
-| CL/F a [L/h] | Q27 | llm_confirmed |
-| MTT [h] | Q81 | llm_confirmed |
-| t1/2 [h] | Q57 | llm_confirmed |
+<details class="legend">
+<summary>Parameter definitions</summary>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+</details>
 
 ## Departures & gaps
 
 **Interpretation flags:**
-- table section iiv: 'ktr a [h-1]' routed out of structural estimates ('IIV[%] (CV%)')
-- table section iiv: 'τ0 [h]' routed out of structural estimates ('IIV[%] (CV%)')
-- table section iiv: 'Fr' routed out of structural estimates ('IIV[%] (CV%)')
-- table section iiv: 'CL/F a [L/h]' routed out of structural estimates ('IIV[%] (CV%)')
-- table section iiv: 'SL [°C·L·μg-1]' routed out of structural estimates ('IIV[%] (CV%)')
-- column 'description' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
-- dropped value-less row: 'τ0 [h]' (captured trailing unit 'h' for child rows)
-- dropped value-less row: 'Q/F [L/h]' (captured trailing unit 'L/h' for child rows)
-- dropped value-less row: 'V/F [L]' (captured trailing unit 'L' for child rows)
-- dropped value-less row: 'V2/F [L]' (captured trailing unit 'L' for child rows)
-- dropped value-less row: 'ktr CL/Dose a'
-- dropped value-less row: 'BL [°C]' (captured trailing unit '°C' for child rows)
-- dropped value-less row: 'SL [°C·L·μg-1]' (captured trailing unit '°C·L·μg-1' for child rows)
-- dropped value-less row: 'ERRc'
-- dropped value-less row: 'ERRE'
-- dropped value-less row: 'ke [h-1]' (captured trailing unit 'h-1' for child rows)
-- dropped duplicate Q306 ('k0/D [h-1]', value None) — already have one for this compound
-- apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=bupivacaine
-- review gap-fill skipped: this record carries no value of its own, and a model assembled entirely from other papers is not this paper's model
+- dropped unlinked row (NIL): 'lowest dose' — extend the ontology if this is a real PK parameter (source ['Storgaard_2024_PAGE:abstract', 'Storgaard_2024_PAGE:abstract'])
+- covariate category for CL from footnote/prose kept as documentation only (['Storgaard_2024_PAGE:abstract', 'Storgaard_2024_PAGE:abstract'])
+- relinked 'transit rate constant describing the slow absorption process' Q338 → Q306 — same-named PK parameter preferred over the PD code in a popPK record
+- apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=bupivacaine
+- abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
 **Extraction notes:**
-- no TEI final-model table id; trying text-pointer table recovery
-- unparsed cell Storgaard_2024_table_p7_1:row0:col5 = '9.7%'
-- unparsed cell Storgaard_2024_table_p7_1:row1:col1 = 'Duration of 0-order absorption process'
-- unparsed cell Storgaard_2024_table_p7_1:row1:col5 = '6.4%'
-- unparsed cell Storgaard_2024_table_p7_1:row2:col5 = '0.99%'
-- unparsed cell Storgaard_2024_table_p7_1:row3:col5 = '3.3%'
-- unparsed cell Storgaard_2024_table_p7_1:row9:col5 = '3.5%'
+- no GROBID TEI available — transcribed from abstract in Storgaard_2024_PAGE_metadata.yaml (5 record(s)); values are summary statistics, not a fitted model
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.933 (14/15 fields) | 1 |
+| `gpt-oss-120b` | confirmed | 1.0 (4/4 fields) | none |
 
-<details><summary>1 field discrepancy</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[k0/d [h-1]]` |  |  | only_one_extracted |
-
-</details>
+_All readers agree on the compared fields of this record._
 
 <details class="legend">
 <summary>Cross-check definitions</summary>
@@ -122,12 +96,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | fail |  | 0 |  |
+| C0_has_structural_params | pass |  | 1 |  |
 | C0b_disposition_core | fail |  |  |  |
-| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Storgaard_2024_table_p7_1:row3:col1', 'Storgaard_2024_table_p7_1:row3:col2', 'Storgaard_2024_table_p7_1:row3:col3'] |
-| C5_dimension_Q306 | pass | 1 / [time] |  | ['Storgaard_2024_table_p7_1:row0:col1', 'Storgaard_2024_table_p7_1:row0:col2', 'Storgaard_2024_table_p7_1:row0:col3'] |
-| C5_dimension_Q57 | pass | [time] |  | ['Storgaard_2024_table_p7_1:row15:col1', 'Storgaard_2024_table_p7_1:row15:col3'] |
-| C7_apparent_coherence | pass |  |  |  |
+| C5_dimension_Q306 | pass | 1 / [time] |  | ['Storgaard_2024_PAGE:abstract'] |
 | C8_topology | pass |  |  |  |
 
 <details class="legend">
@@ -151,5 +122,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbupivacaine%5D%20Bupivacaine_Storgaard2024_reference&amp;body=Drug%3A%20bupivacaine%0ARecord%3A%20Bupivacaine_Storgaard2024_reference%0APaper%3A%20Storgaard_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bupivacaine%2FBupivacaine_Storgaard2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 03:55 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbupivacaine%5D%20Bupivacaine_Storgaard2024_reference&amp;body=Drug%3A%20bupivacaine%0ARecord%3A%20Bupivacaine_Storgaard2024_reference%0APaper%3A%20Storgaard_2024_PAGE%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bupivacaine%2FBupivacaine_Storgaard2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · extracted 2026-12-07 05:46 UTC</sub>

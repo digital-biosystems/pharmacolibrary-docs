@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01X&quot;,&quot;href&quot;:&quot;atc/L01X.md&quot;},{&quot;label&quot;:&quot;pamiparib&quot;,&quot;href&quot;:&quot;drugs/drug_pamiparib/&quot;},{&quot;label&quot;:&quot;Wickramasinghe_2025 \u00b7 total_pamiparib&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pamiparib_Wickramasinghe2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wickramasinghe_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pamiparib/Pamiparib_Wickramasinghe2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pamiparib_Wickramasinghe2025_nlmixr2lib_unbound&quot;,&quot;label&quot;:&quot;Wickramasinghe_2025_nlmixr2lib_unbound&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pamiparib/Pamiparib_Wickramasinghe2025_nlmixr2lib_unbound.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -6,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q86 unit PCC ([length] ** 3) vs [mass] * [time] / [length] ** 3; c8 unreachable/orphan compartment or unlinked metabolite.
+> C8 unreachable/orphan compartment or unlinked metabolite; parameter(s) whose unit cannot belong to their code left out: 'β1 (PCC)' 0.0094 PCC ≠ Q67.
 
 <div class="pk-model-meta" hidden drug="pamiparib" model-id="Pamiparib_Wickramasinghe2025_total_pamiparib" status="rejected" stale="false" population="glioblastoma patients" measured-compound="pamiparib" parameterization="apparent" topology="2C"></div>
 
@@ -23,24 +24,26 @@ Wickramasinghe C, Kim S, Jiang Y, Bao X, Yue Y, Jiang J et al. Population Pharma
 ## Model
 
 **Structure:** 2-compartment; no model was built for this record.  
-**Parameterization:** CL/F, V/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 7 extracted, plus 1 covariate effect.  
+**Parameterization:** CL/F, V/F, V2/F, Vm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 8 extracted, plus 2 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_pamiparib v2_f_pamiparib cl_f_pamiparib fu_pamiparib c0_pamiparib vmax_pamiparib v_f_pamiparib theta_q319_age_pamiparib"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_pamiparib v_f_pamiparib cl_f_pamiparib fu_pamiparib t1_2ka_pamiparib vm_f_pamiparib fh_pamiparib v2_f_pamiparib theta_q900_age_2_pamiparib theta_q319_age_pamiparib"></div>
 
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
-| θ1 (Ka) (h−1) | kabs | 1.71 | h−1 | 410 (None% RSE) |
-| θ2 (V/F) (L) | V2/F | 17 | L |  |
-| θ3 (CL/F) (L/h) | CL/F | 7.76 | L/h | 50 (None% RSE) |
+| θ1 (Ka) (h−1) | kabs | 1.58 | h−1 | 397 (None% RSE) |
+| θ2 (V/F) (L) | V/F | 15 | L | 53 (None% RSE) |
+| θ3 (CL/F) (L/h) | CL/F | 6.76 | L/h | 53 (None% RSE) |
 | θ4 (Fu) | fu | 0.041 | Fu | 12 (None% RSE) |
-| β1 (PCC) | C0 | 0.0089 | PCC |  |
-| V/F_SD | Vmax | 0.35 |  |  |
-| TV_V/F (L) | V/F | 44 | L | 41 (None% RSE) |
+| Ka_SD | t1/2ka | 1.7 |  |  |
+| V/F_SD | Vm/F | 0.39 |  |  |
+| Fu_SD | FH | 0.12 |  |  |
+| θ2 (V/F) | V2/F | 44 | L |  |
+| theta_q900_age_2 | theta_q900_age_2 | -0.016 |  |  |
 | theta_q319_age | theta_q319_age | -0.016 |  |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pamiparib/Pamiparib_Wickramasinghe2025_total_pamiparib/Pamiparib_Wickramasinghe2025_total_pamiparib_provenance.json" list="off"></dbs-provenance></details>
@@ -57,9 +60,9 @@ Wickramasinghe C, Kim S, Jiang Y, Bao X, Yue Y, Jiang J et al. Population Pharma
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q86 unit PCC ([length] ** 3) vs [mass] * [time] / [length] ** 3; c8 unreachable/orphan compartment or unlinked metabolite.**
+**C8 unreachable/orphan compartment or unlinked metabolite; parameter(s) whose unit cannot belong to their code left out: 'β1 (PCC)' 0.0094 PCC ≠ Q67.**
 
-A reported unit could not be converted (fu and C0), so that value has no SI equivalent. Extracted — pamiparib: kabs 1.71 h−1, V2/F 17 L, CL/F 7.76 L/h, fu 0.041 Fu, C0 0.0089 PCC, Vmax 0.35, V/F 44 L.
+A reported unit could not be converted (fu), so that value has no SI equivalent. Extracted — pamiparib: kabs 1.58 h−1, V/F 15 L, CL/F 6.76 L/h, fu 0.041 Fu, t1/2ka 1.7, Vm/F 0.39, FH 0.12, V2/F 44 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has pamiparib, the second reading unknown; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -69,13 +72,15 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source | IIV |
 |---|---|---|---|---|---|---|---|---|---|
-| θ1 (Ka) (h−1) | `Q49` · kabs | 1.71 | h−1 | 0.000475 | 1/s | 1/h | llm_confirmed (0.6) | pharmaceutics-17-00524-t003:row2:col1, pharmaceutics-17-00524-t003:row2:col2 | 410 (None% RSE) |
-| θ2 (V/F) (L) | `Q82` · V2/F | 17 | L | 0.017 | m3 | l | llm_corrected (0.6) | pharmaceutics-17-00524-t003:row3:col1, pharmaceutics-17-00524-t003:row3:col2 |  |
-| θ3 (CL/F) (L/h) | `Q27` · CL/F | 7.76 | L/h | 2.156e-06 | m3/s | l/h | llm_confirmed (0.6) | pharmaceutics-17-00524-t003:row4:col1, pharmaceutics-17-00524-t003:row4:col2 | 50 (None% RSE) |
+| θ1 (Ka) (h−1) | `Q49` · kabs | 1.58 | h−1 | 0.0004389 | 1/s | 1/h | llm_confirmed (0.6) | pharmaceutics-17-00524-t003:row2:col1, pharmaceutics-17-00524-t003:row2:col2 | 397 (None% RSE) |
+| θ2 (V/F) (L) | `Q76` · V/F | 15 | L | 0.015 | m3 | l | llm_confirmed (0.6) | pharmaceutics-17-00524-t003:row3:col1, pharmaceutics-17-00524-t003:row3:col2 | 53 (None% RSE) |
+| θ3 (CL/F) (L/h) | `Q27` · CL/F | 6.76 | L/h | 1.878e-06 | m3/s | l/h | llm_confirmed (0.6) | pharmaceutics-17-00524-t003:row4:col1, pharmaceutics-17-00524-t003:row4:col2 | 53 (None% RSE) |
 | θ4 (Fu) | `Q46` · fu | 0.041 | Fu |  |  | fu | llm (0.6) | pharmaceutics-17-00524-t003:row5:col1, pharmaceutics-17-00524-t003:row5:col2, Wickramasinghe_2025_table_2:row9:col1, Wickramasinghe_2025_table_2:row9:col2 | 12 (None% RSE) |
-| β1 (PCC) | `Q86` · C0 | 0.0089 | PCC |  |  | pcc | llm (0.6) | pharmaceutics-17-00524-t003:row6:col1, pharmaceutics-17-00524-t003:row6:col2 |  |
-| V/F_SD | `Q66` · Vmax | 0.35 |  |  |  |  | llm (0.6) | pharmaceutics-17-00524-t003:row9:col1, pharmaceutics-17-00524-t003:row9:col2 |  |
-| TV_V/F (L) | `Q76` · V/F | 44 | L | 0.044 | m3 | l | tv_prefix (0.95) | Wickramasinghe_2025_table_2:row3:col1, Wickramasinghe_2025_table_2:row3:col2 | 41 (None% RSE) |
+| Ka_SD | `Q95` · t1/2ka | 1.7 |  |  |  |  | llm (0.6) | pharmaceutics-17-00524-t003:row8:col1, pharmaceutics-17-00524-t003:row8:col2 |  |
+| V/F_SD | `Q367` · Vm/F | 0.39 |  |  |  |  | llm (0.6) | pharmaceutics-17-00524-t003:row9:col1, pharmaceutics-17-00524-t003:row9:col2 |  |
+| Fu_SD | `Q42` · FH | 0.12 |  | 0.12 |  |  | llm (0.6) | pharmaceutics-17-00524-t003:row11:col1, pharmaceutics-17-00524-t003:row11:col2 |  |
+| θ2 (V/F) | `Q82` · V2/F | 44 | L | 0.044 | m3 | L | llm (0.6) | Wickramasinghe_2025_table_2:row7:col1, Wickramasinghe_2025_table_2:row7:col2 |  |
+| theta_q900_age_2 | `Q900` · theta_q900_age_2 | -0.016 |  |  |  |  |  | pharmaceutics-17-00524-t003:row7:col1, pharmaceutics-17-00524-t003:row7:col2 |  |
 | theta_q319_age | `Q900` · theta_q319_age | -0.016 |  |  |  |  |  | Wickramasinghe_2025_table_2:row11:col2 |  |
 
 <details class="legend">
@@ -86,28 +91,24 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 ## Departures & gaps
 
 **Interpretation flags:**
-- unit_dimension_mismatch: 'β1 (PCC)' → Q86 (unit '[length] ** 3' vs ontology '[mass] * [time] / [length] ** 3') — route to review
-- dropped unlinked row (NIL): 'β2 (Age)' — extend the ontology if this is a real PK parameter (source ['pharmaceutics-17-00524-t003:row7:col1', 'pharmaceutics-17-00524-t003:row7:col2'])
-- dropped duplicate Q49 ('Ka_SD', value '1.6') — already have one for this compound
-- dropped duplicate Q27 ('CL/F_SD', value '0.46') — already have one for this compound
-- dropped unlinked row (NIL): 'Fu_SD' — extend the ontology if this is a real PK parameter (source ['pharmaceutics-17-00524-t003:row11:col1', 'pharmaceutics-17-00524-t003:row11:col2'])
+- unit_dimension_mismatch: 'β1 (PCC)' → Q67 (unit '[length] ** 3' vs ontology '1 / [time]') — route to review
+- 'β1 (PCC)' left out of the parameters: its unit 'PCC' cannot be Q67 (λ1) — see dimension_conflicts
+- dropped duplicate Q27 ('CL/F_SD', value '0.47') — already have one for this compound
 - dropped unlinked row (NIL): 'OFV' — extend the ontology if this is a real PK parameter (source ['Wickramasinghe_2025_table_2:row1:col1', 'Wickramasinghe_2025_table_2:row1:col2'])
-- dropped duplicate Q49 ('TV_KA (h−1)', value '1.58') — already have one for this compound
-- dropped duplicate Q27 ('TV_CL/F (L/h)', value '2.59') — already have one for this compound
-- dropped duplicate Q46 ('TV_Fu', value '0.041') — already have one for this compound
-- unit_dimension_mismatch: 'θ1 (Ka)' → Q49 (unit '[time]' vs ontology '1 / [time]') — route to review
-- dropped duplicate Q49 ('θ1 (Ka)', value '1.58') — already have one for this compound
-- unit_dimension_unknown: 'V/F' (V/F)
-- dropped duplicate Q76 ('θ2 (V/F)', value '15') — already have one for this compound
-- unit_dimension_unknown: 'CL/F' (CL/F)
-- dropped duplicate Q27 ('θ3 (CL/F)', value '6.76') — already have one for this compound
-- dropped unlinked row (NIL): 'β1 (PCC on V/F)' — extend the ontology if this is a real PK parameter (source ['Wickramasinghe_2025_table_2:row10:col2'])
+- dropped duplicate Q49 ('TV_KA (h−1)', value '1.64') — already have one for this compound
+- dropped duplicate Q76 ('TV_V/F (L)', value '44') — already have one for this compound
+- dropped duplicate Q27 ('TV_CL/F (L/h)', value '2.73') — already have one for this compound
+- dropped duplicate Q46 ('TV_Fu', value '0.042') — already have one for this compound
+- dropped duplicate Q95 ('θ1 (Ka)', value '1.64') — already have one for this compound
+- 'θ2 (V/F)': unit 'V/F' is a parameter symbol — dropped
+- 'θ3 (CL/F)': unit 'CL/F' is a parameter symbol — dropped
+- dropped duplicate Q27 ('θ3 (CL/F)', value '2.73') — already have one for this compound
+- unit_dimension_unknown: 'PCC on V/F' (V/F)
+- dropped duplicate Q76 ('β1 (PCC on V/F)', value '0.0094') — already have one for this compound
+- covariate effect for Q900 has no base parameter row (kept as unattached equation-variable)
 - covariate effect for Q319 has no base parameter row (kept as unattached equation-variable)
-- implicit units: 'V/F_SD' — the LLM proposed '1', whose dimension does not fit Q66; left unset
+- implicit units: 'θ2 (V/F)' → L (from the paper text: "The text explicitly states: 'The estimated population mean V/F for total pamiparib was 44 L'.")
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=pamiparib
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- structure disagreement: deterministic 2C vs LLM 1C — review compartment count
-- status held at "Needs review" — not promoted
 - population split: 'total pamiparib' subgroup of Wickramasinghe_2025 (paper reports 2 populations: total pamiparib, unbound pamiparib)
 
 **Extraction notes:**
@@ -172,20 +173,20 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 7 |  |
+| C0_has_structural_params | pass |  | 8 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['pharmaceutics-17-00524-t003:row4:col1', 'pharmaceutics-17-00524-t003:row4:col2'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['pharmaceutics-17-00524-t003:row2:col1', 'pharmaceutics-17-00524-t003:row2:col2'] |
-| C5_dimension_Q76 | pass | [length] ** 3 |  | ['Wickramasinghe_2025_table_2:row3:col1', 'Wickramasinghe_2025_table_2:row3:col2'] |
-| C5_dimension_Q82 | pass | [length] ** 3 |  | ['pharmaceutics-17-00524-t003:row3:col1', 'pharmaceutics-17-00524-t003:row3:col2'] |
-| C5_dimension_Q86 | fail | [mass] * [time] / [length] ** 3 | PCC ([length] ** 3) | ['pharmaceutics-17-00524-t003:row6:col1', 'pharmaceutics-17-00524-t003:row6:col2'] |
-| C5_unit_missing_Q66 | fail | [mass] / [time] |  | ['pharmaceutics-17-00524-t003:row9:col1', 'pharmaceutics-17-00524-t003:row9:col2'] |
+| C5_dimension_Q76 | pass | [length] ** 3 |  | ['pharmaceutics-17-00524-t003:row3:col1', 'pharmaceutics-17-00524-t003:row3:col2'] |
+| C5_dimension_Q82 | pass | [length] ** 3 |  | ['Wickramasinghe_2025_table_2:row7:col1', 'Wickramasinghe_2025_table_2:row7:col2'] |
+| C5_unit_missing_Q367 | fail | [length] ** 3 |  | ['pharmaceutics-17-00524-t003:row9:col1', 'pharmaceutics-17-00524-t003:row9:col2'] |
+| C5_unit_missing_Q95 | fail | [time] |  | ['pharmaceutics-17-00524-t003:row8:col1', 'pharmaceutics-17-00524-t003:row8:col2'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | fail |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 7.76 L/h | ['pharmaceutics-17-00524-t003:row4:col1', 'pharmaceutics-17-00524-t003:row4:col2'] |
-| C9_phys_window_Q76 | pass | volume within physiological range | 44 L | ['Wickramasinghe_2025_table_2:row3:col1', 'Wickramasinghe_2025_table_2:row3:col2'] |
-| C9_phys_window_Q82 | pass | volume within physiological range | 17 L | ['pharmaceutics-17-00524-t003:row3:col1', 'pharmaceutics-17-00524-t003:row3:col2'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 6.76 L/h | ['pharmaceutics-17-00524-t003:row4:col1', 'pharmaceutics-17-00524-t003:row4:col2'] |
+| C9_phys_window_Q76 | pass | volume within physiological range | 15 L | ['pharmaceutics-17-00524-t003:row3:col1', 'pharmaceutics-17-00524-t003:row3:col2'] |
+| C9_phys_window_Q82 | pass | volume within physiological range | 44 L | ['Wickramasinghe_2025_table_2:row7:col1', 'Wickramasinghe_2025_table_2:row7:col2'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -208,5 +209,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpamiparib%5D%20Pamiparib_Wickramasinghe2025_total_pamiparib&body=Drug%3A%20pamiparib%0ARecord%3A%20Pamiparib_Wickramasinghe2025_total_pamiparib%0APaper%3A%20Wickramasinghe_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_pamiparib/Pamiparib_Wickramasinghe2025_total_pamiparib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpamiparib%5D%20Pamiparib_Wickramasinghe2025_total_pamiparib&amp;body=Drug%3A%20pamiparib%0ARecord%3A%20Pamiparib_Wickramasinghe2025_total_pamiparib%0APaper%3A%20Wickramasinghe_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pamiparib%2FPamiparib_Wickramasinghe2025_total_pamiparib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 22:35 UTC</sub>

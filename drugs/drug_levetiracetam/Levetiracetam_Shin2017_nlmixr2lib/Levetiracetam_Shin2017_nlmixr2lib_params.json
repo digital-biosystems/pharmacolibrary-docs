@@ -1,0 +1,30 @@
+{
+ "dose_source": "WHO ATC DDD 1500 mg parenteral (N03AX14)",
+ "model_id": "Levetiracetam_Shin2017_nlmixr2lib",
+ "molar_masses": {
+  "central.C": 0.170212
+ },
+ "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 9.913888888888888e-08,
+  "F": 1.0,
+  "MM": 0.170212,
+  "VdPerKg": 7.064285714285716e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0015,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.000000066211
+ },
+ "reference_peaks": {
+  "central.C": 0.3015195801743542
+ },
+ "stop_time": 259200.0,
+ "template": "PK_1C",
+ "template_fmu": "PK_1C.fmu"
+}

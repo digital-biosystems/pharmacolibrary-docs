@@ -48,10 +48,19 @@ Tributyltin is an organotin compound. Tributyltins are the main active ingredien
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Aleksić_2026_mortality](drugs/toxin_tributyltin/pd_Aleksi_2026_mortality.md) | mortality ← tributyltin chloride · stimulation effect | — | Aleksić JĐ et al., Acute toxicity and genotoxicity assessm…, Arhiv za higijenu rada i to… (2026) | [10.2478/aiht-2026-77-4111](https://doi.org/10.2478/aiht-2026-77-4111) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from keyword rules on the title and abstract — no LLM answer yet).">fish</span> | [Martínez_2020_transcriptomic_effects](drugs/toxin_tributyltin/pd_Mart_nez_2020_transcriptomic_effects.md) | transcriptomic effects ← TBT · model not identified | — | Martínez R et al., Transcriptomic effects of tributyltin (…, Journal of hazardous materi… (2020) | [10.1016/j.jhazmat.2020.122881](https://doi.org/10.1016/j.jhazmat.2020.122881) |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Tang_2009_lethality](drugs/toxin_tributyltin/pd_Tang_2009_lethality.md) | lethality ← TBT · stimulation effect | — | Tang CH et al., Characterization of the planktonic shri…, Journal of environmental mo… (2009) | [10.1039/b807864e](https://doi.org/10.1039/b807864e) |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Viyanant_1982_mortality](drugs/toxin_tributyltin/pd_Viyanant_1982_mortality.md) | mortality ← tributyltin fluoride (CBL-9B) · stimulation effect | — | Viyanant V et al., The effect of controlled release copper…, Journal of helminthology (1982) | [10.1017/s0022149x00034271](https://doi.org/10.1017/s0022149x00034271) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">other animal</span> | [Aleksić_2026_mortality](drugs/toxin_tributyltin/pd_Aleksi_2026_mortality.md) | mortality ← tributyltin chloride · stimulation effect | — | Aleksić JĐ et al., Acute toxicity and genotoxicity assessm…, Arhiv za higijenu rada i to… (2026) | [10.2478/aiht-2026-77-4111](https://doi.org/10.2478/aiht-2026-77-4111) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">fish</span> | [Martínez_2020_transcriptomic_effects](drugs/toxin_tributyltin/pd_Mart_nez_2020_transcriptomic_effects.md) | transcriptomic effects ← TBT · model not identified | — | Martínez R et al., Transcriptomic effects of tributyltin (…, Journal of hazardous materi… (2020) | [10.1016/j.jhazmat.2020.122881](https://doi.org/10.1016/j.jhazmat.2020.122881) |
+| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">other animal</span> | [Tang_2009_lethality](drugs/toxin_tributyltin/pd_Tang_2009_lethality.md) | lethality ← TBT · stimulation effect | — | Tang CH et al., Characterization of the planktonic shri…, Journal of environmental mo… (2009) | [10.1039/b807864e](https://doi.org/10.1039/b807864e) |
+| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">other animal</span> | [Viyanant_1982_mortality](drugs/toxin_tributyltin/pd_Viyanant_1982_mortality.md) | mortality ← tributyltin fluoride (CBL-9B) · stimulation effect | — | Viyanant V et al., The effect of controlled release copper…, Journal of helminthology (1982) | [10.1017/s0022149x00034271](https://doi.org/10.1017/s0022149x00034271) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=tributyltin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: NCOA2 (unknown), RXRA (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

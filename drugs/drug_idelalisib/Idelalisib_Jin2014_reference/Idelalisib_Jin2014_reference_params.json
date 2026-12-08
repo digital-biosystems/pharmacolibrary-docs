@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 300 mg oral (L01EM01)",
+ "model_id": "Idelalisib_Jin2014_reference",
+ "molar_masses": {
+  "C_central": 0.415432
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 4.133333333333333e-06,
+  "F": 1.0,
+  "MM": 0.415432,
+  "Tlag": 0.0,
+  "VdPerKg": 0.00032357142857142855,
+  "VdpPerKg": 0.0010424285714285715,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0003,
+  "k12": 3.2833333333333334e-06,
+  "k21": 3.2833333333333334e-06,
+  "ka": 0.00013388888888888888,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 5291.70653823416
+ },
+ "reference_peaks": {
+  "C_central": 0.002996435707478436
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

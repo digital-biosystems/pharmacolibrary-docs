@@ -20,9 +20,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> A multi-linear regression model evaluated Levetiracetam plasma exposure (AUC) and sex as predictors for Amer3 expression in Log2 intensity units, yielding an AUC beta of -0.006 and a Sex beta of 0.014. The paper does not specify a mechanistic PD structure such as an Emax or indirect response model, describing the relationship only as a statistical association.
+> Levetiracetam plasma AUC is associated with the inhibition of Amer3 expression (measured in Log2 intensity) via a multi-linear regression model, with a reported AUC beta of -0.006. The paper does not specify the underlying pharmacodynamic mechanism, such as Emax or rate constants.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Burton_2023`
 - **model family:** `linear`
@@ -91,6 +91,7 @@ Advisory:
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_levetiracetam/Levetiracetam_Burton2023_PD_amer3/Levetiracetam_Burton2023_PD_amer3_sbml.zip" download>Levetiracetam_Burton2023_PD_amer3_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_levetiracetam/Levetiracetam_Burton2023_PD_amer3/Levetiracetam_Burton2023_PD_amer3_cellml.zip" download>Levetiracetam_Burton2023_PD_amer3_cellml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -116,5 +117,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevetiracetam%5D%20pd_Burton_2023_Amer3&body=Drug%3A%20levetiracetam%0ARecord%3A%20pd_Burton_2023_Amer3%0APaper%3A%20Burton_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_levetiracetam/pd_Burton_2023_Amer3%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevetiracetam%5D%20pd_Burton_2023_Amer3&amp;body=Drug%3A%20levetiracetam%0ARecord%3A%20pd_Burton_2023_Amer3%0APaper%3A%20Burton_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_levetiracetam%2Fpd_Burton_2023_Amer3%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Levetiracetam](drugs/toxin_levetiracetam/)</sub>

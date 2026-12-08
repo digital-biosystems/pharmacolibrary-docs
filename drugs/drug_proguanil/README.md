@@ -21,9 +21,9 @@ Proguanil is a biguanide antimalarial used to treat and prevent Plasmodium falci
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| proguanil | parent | 253.731 | C11H16ClN5 | DrugBank | [4923](https://pubchem.ncbi.nlm.nih.gov/compound/4923) | Hussein_1996, Khwarg_2024, McGready_2003, Na-Bangchang_2005 |
+| proguanil | parent | 253.731 | C11H16ClN5 | DrugBank | [4923](https://pubchem.ncbi.nlm.nih.gov/compound/4923) | Hussein_1996, Khwarg_2024, McGready_2003, Na-Bangchang_2005, Pfaffendorf_2023_PAGE |
 | chlorcycloguanil | metabolite | — (mass units only) | — | — | — | — |
-| cycloguanil | metabolite | 288.17 | — | the paper | — | Khwarg_2024, Na-Bangchang_2005 |
+| cycloguanil | metabolite | 288.17 | — | the paper | — | Khwarg_2024, Na-Bangchang_2005, Pfaffendorf_2023_PAGE |
 
 ## popPK records
 
@@ -35,6 +35,7 @@ Proguanil is a biguanide antimalarial used to treat and prevent Plasmodium falci
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ final_model_estimate](drugs/drug_proguanil/Proguanil_Khwarg2024_final_model_estimate.md) | — | parent + metabolite (no model) | 8 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T3_topology_template</sub> | [McGready_2003_reference](drugs/drug_proguanil/Proguanil_McGready2003_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | McGready R et al., The pharmacokinetics of atovaquone and…, European journal of clinica… (2003) | [10.1007/s00228-003-0652-9](https://doi.org/10.1007/s00228-003-0652-9) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Na-Bangchang_2005_reference](drugs/drug_proguanil/Proguanil_NaBangchang2005_reference.md) | — | parent + metabolite (no model) | 0 | Na-Bangchang K et al., The pharmacokinetics and pharmacodynami…, European journal of clinica… (2005) | [10.1007/s00228-005-0969-7](https://doi.org/10.1007/s00228-005-0969-7) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Pfaffendorf_2023_PAGE_reference](drugs/drug_proguanil/Proguanil_Pfaffendorf2023_reference.md) | — | parent + metabolite (no model) | 9 | Christoph Pfaffendorf et al., A combined population pharmacokinetic m…, PAGE (2023) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Watkins_1987_reference](drugs/drug_proguanil/Proguanil_Watkins1987_reference.md) | — | general linear (no model) | 0 | Watkins WM et al., A preliminary pharmacokinetic study of…, The Journal of pharmacy and… (1987) | [10.1111/j.2042-7158.1987.tb06263.x](https://doi.org/10.1111/j.2042-7158.1987.tb06263.x) |
 
 ## Pharmacodynamics (PD)
@@ -68,29 +69,20 @@ Proguanil is a biguanide antimalarial used to treat and prevent Plasmodium falci
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 04:53 | 0:26 | 3/4/0 | 1/0/0 | 1/0/0 | 7,574/2,778 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 16:55 | 0:00 | 3/5/0 | 1/0/0 | 1/0/0 | 1,443/83 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 13 matched, 13 returned
-- **screened:** 5  ·  **relevant:** 5
-- **records:** 7  ·  extracted 0  ·  needs review 3  ·  rejected 4  ·  stale 0
+- **screened:** 6  ·  **relevant:** 6
+- **records:** 8  ·  extracted 0  ·  needs review 3  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Watkins_1987.pdf` | Watkins WM et al., A preliminary pharmacokinetic study of…, The Journal of pharmacy and… (1987) | popPK | 9 | [10.1111/j.2042-7158.1987.tb06263.x](https://doi.org/10.1111/j.2042-7158.1987.tb06263.x) | [2884288](https://pubmed.ncbi.nlm.nih.gov/2884288) | Reports quantitative PK parameters (elimination rate constants, availability) for proguanil's active metabolite cycloguanil in humans. |
-
-<sub>queue written 2026-11-24 04:53 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Abla_2018_PAGE | relevant | 4 | 0 | The paper describes the development of a PBPK model for proguanil, which is a relevant PK study type, but it is a conference abstract that does not report any quantitative disposition parameters (CL, V, Q, etc.) in the text. |
 | popPK | Cella_2012 | relevant | 10 | 0 | The paper describes a population PK model for proguanil in humans, but the provided evidence (abstract) does not contain the specific numeric parameter values (CL, V, etc.), which are likely in the full text or tables not included. |
 | PGx | Cella_2012 | not_relevant | 0 | 0 | The paper focuses on population PK modeling and covariates like body weight and ethnicity, but does not report the effect of specific gene variants or genotypes on proguanil PK/PD parameters. |
 | popPK | Cherkaoui-Rbati_2023 | irrelevant | 0 | 0 | The paper models DSM265 PK/PD; proguanil is only mentioned as part of atovaquone–proguanil prophylaxis, with no proguanil parameters. |
@@ -115,4 +107,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bproguanil%5D&amp;body=Drug%3A%20proguanil%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_proguanil%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-24 04:53 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 09:21 UTC</sub>

@@ -4,11 +4,11 @@
 
 # TBAJ-876 — `Tbaj876_CalderinMiranda2025_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
 > The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="TBAJ-876" model-id="Tbaj876_CalderinMiranda2025_reference" status="rejected" stale="false" population="healthy volunteers" measured-compound="tbaj_876" parameterization="mechanistic" topology="parent_metabolite"></div>
+<div class="pk-model-meta" hidden drug="TBAJ-876" model-id="Tbaj876_CalderinMiranda2025_reference" status="needs_review" stale="false" population="healthy volunteers" measured-compound="tbaj_876" parameterization="mechanistic" topology="parent_metabolite"></div>
 
 ## Citation
 Jose Miguel Calderin Miranda, Jerry Nedelman, David H Salinger, Thanakorn Vongjarudech, Paolo Denti, Elin M Svensson. Semi-mechanistic population pharmacokinetic modelling of the novel antituberculosis drug TBAJ-876 and its metabolite M3 in healthy volunteers. PAGE 33 (2025) (2025).
@@ -21,25 +21,24 @@ Jose Miguel Calderin Miranda, Jerry Nedelman, David H Salinger, Thanakorn Vongja
 
 **Structure:** parent + metabolite; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_tbaj_876 kabs_tbaj_876 fab_tbaj_876"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_tbaj_876 fab_tbaj_876"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | typical clearance values | CL | 5.1 | L/h |
-| absorption rate constant | kabs | 0.14 | h?¹ |
 | bioavailability | Fab | 51.8 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tbaj_876/Tbaj876_CalderinMiranda2025_reference/Tbaj876_CalderinMiranda2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,7 +57,6 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | typical clearance values | `Q22` · CL | 5.1 | L/h | 1.417e-06 | m3/s | l/h | llm_confirmed (0.6) | CalderinMiranda_2025_PAGE:abstract, CalderinMiranda_2025_PAGE:abstract |
-| absorption rate constant | `Q49` · kabs | 0.14 | h?¹ |  |  | h?1 | exact (1) | CalderinMiranda_2025_PAGE:abstract |
 | bioavailability | `Q40` · Fab | 51.8 |  |  |  |  | exact (1) | CalderinMiranda_2025_PAGE:abstract |
 
 <details class="legend">
@@ -70,11 +68,10 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 
 **Interpretation flags:**
 - unit_dimension_mismatch: 'absorption rate constant' → Q49 (unit '[time]' vs ontology '1 / [time]') — route to review
+- 'absorption rate constant' left out of the parameters: its unit 'h?¹' cannot be Q49 (kabs) — see dimension_conflicts
 - dropped unlinked row (NIL): 'model' — extend the ontology if this is a real PK parameter (source ['CalderinMiranda_2025_PAGE:abstract'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=tbaj_876
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - template fit: none — only the metabolite is modelled — no parent compartment
-- status held at "Needs review" — not promoted
 - row roles (LLM): model_class=compartmental; 4/4 row label(s) assigned, 3 linked by role; re-tagged tbaj_876→parent ×4
 - molar mass: no plausible PubChem entry for 'M3' ('no full name in the paper') — left in mass units
 - molar mass: none found for 'M3' — its concentrations stay mass-only
@@ -117,11 +114,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 3 |  |
+| C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['CalderinMiranda_2025_PAGE:abstract', 'CalderinMiranda_2025_PAGE:abstract'] |
-| C5_dimension_Q49 | fail | 1 / [time] | h?¹ ([time]) | ['CalderinMiranda_2025_PAGE:abstract'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 5.1 | ['CalderinMiranda_2025_PAGE:abstract', 'CalderinMiranda_2025_PAGE:abstract'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 5.1 L/h | ['CalderinMiranda_2025_PAGE:abstract', 'CalderinMiranda_2025_PAGE:abstract'] |
@@ -136,9 +132,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

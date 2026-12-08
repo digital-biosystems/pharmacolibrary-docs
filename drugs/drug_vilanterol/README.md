@@ -58,7 +58,7 @@ Vilanterol is an ultra-long-acting beta-2 adrenergic agonist used to treat chron
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 12:52 | 9:21 | 3/1/0 | 2/2/0 | 0/0/0 | 147,504/36,989 | ollama / qwen3.8:27b-mtp-q8_0 | 19 | 0/19 | 19/0 | 1 |
+| 2026-12-07 07:33 | 0:01 | 3/1/0 | 2/2/0 | 0/0/0 | 3,120/36 | einfracz / qwen3.8-27b | 19 | 0/19 | 19/0 | 1 |
 
 ## Coverage
 

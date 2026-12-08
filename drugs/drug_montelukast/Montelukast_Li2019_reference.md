@@ -35,7 +35,7 @@ Li Q, Wang K, Shi HY, Wu YE, Zhou Y, Kan M et al. Developmental Pharmacogenetics
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| Montelukast clearance (L/h) | CL | 0.83 | L/h |
+| Montelukast clearance (L/h) | CL | 0.87 | L/h |
 | cyp2c8_1b_g._271cgt_a | cyp2c8_1b_g._271cgt_a | 46 |  |
 | slco2b1_c.935ggt_a | slco2b1_c.935ggt_a | 21 |  |
 
@@ -43,7 +43,7 @@ Li Q, Wang K, Shi HY, Wu YE, Zhou Y, Kan M et al. Developmental Pharmacogenetics
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.778). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.7). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,9 +55,9 @@ Li Q, Wang K, Shi HY, Wu YE, Zhou Y, Kan M et al. Developmental Pharmacogenetics
 
 **Only clearance was extracted — no volume.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — montelukast: CL 0.83 L/h.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — montelukast: CL 0.87 L/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[montelukast clearance].value`: this record has 0.83, the second reading 0.87; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of gender: this record has none, the second reading none; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -65,7 +65,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| Montelukast clearance (L/h) | `Q22` · CL | 0.83 | L/h | 2.306e-07 | m3/s | l/h | llm_confirmed (0.6) | Li_2019_table_1:row6:col2, Li_2019_table_1:row6:col3 |
+| Montelukast clearance (L/h) | `Q22` · CL | 0.87 | L/h | 2.417e-07 | m3/s | l/h | llm_confirmed (0.6) | Li_2019_table_1:row6:col2, Li_2019_table_1:row6:col3 |
 | cyp2c8_1b_g._271cgt_a | `Q900` · cyp2c8_1b_g._271cgt_a | 46 |  |  |  |  |  | Li_2019_table_1:row8:col2, Li_2019_table_1:row8:col3 |
 | slco2b1_c.935ggt_a | `Q900` · slco2b1_c.935ggt_a | 21 |  |  |  |  |  | Li_2019_table_1:row11:col2, Li_2019_table_1:row11:col3 |
 
@@ -110,14 +110,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.778 (7/9 fields) | 2 |
+| `gpt-oss-120b` | not confirmed | 0.7 (7/10 fields) | 3 |
 
-<details><summary>2 field discrepancies</summary>
+<details><summary>3 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[montelukast clearance].value` | 0.83 | 0.87 | mismatch |
-| `gpt-oss-120b` | `parameters[montelukast concentrations]` |  | 181.7 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[gender]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[montelukast clearance].covariate_forms` | ['linear_fractional', 'linear_fractional'] | [] | mismatch |
+| `gpt-oss-120b` | `parameters[montelukast concentrations]` |  | 123.3 | only_one_extracted |
 
 </details>
 
@@ -136,9 +137,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0c_disposition_complete | fail |  |  |  |
 | C2_reference | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Li_2019_table_1:row6:col2', 'Li_2019_table_1:row6:col3'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.83 | ['Li_2019_table_1:row6:col2', 'Li_2019_table_1:row6:col3'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.87 | ['Li_2019_table_1:row6:col2', 'Li_2019_table_1:row6:col3'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.83 L/h | ['Li_2019_table_1:row6:col2', 'Li_2019_table_1:row6:col3'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.87 L/h | ['Li_2019_table_1:row6:col2', 'Li_2019_table_1:row6:col3'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -160,6 +161,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

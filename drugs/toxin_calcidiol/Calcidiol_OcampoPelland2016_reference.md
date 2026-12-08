@@ -31,6 +31,8 @@ Ocampo-Pelland AS, Gastonguay MR, French JF, Riggs MM. Model-based meta-analysis
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vmax_25ohd3_calcidiol km_25ohd3_calcidiol v1_25ohd3_calcidiol q_25ohd3_calcidiol v2_25ohd3_calcidiol c0_25ohd3_calcidiol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | maximum rate of metabolism ([Formula: see text] | Vmax | 1.62 | nmol/h |
@@ -39,6 +41,8 @@ Ocampo-Pelland AS, Gastonguay MR, French JF, Riggs MM. Model-based meta-analysis
 | intercompartmental clearance ([Formula: see text] | Q | 0.185 | L/h |
 | peripheral volume of distribution ([Formula: see text] | V2 | 2333 | L/h |
 | baseline concentration ([Formula: see text] | C0 | 3.75 | nmol/L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_calcidiol/Calcidiol_OcampoPelland2016_reference/Calcidiol_OcampoPelland2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -176,5 +180,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcalcidiol%5D%20Calcidiol_OcampoPelland2016_reference&body=Drug%3A%20calcidiol%0ARecord%3A%20Calcidiol_OcampoPelland2016_reference%0APaper%3A%20Ocampo-Pelland_2016%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_calcidiol/Calcidiol_OcampoPelland2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcalcidiol%5D%20Calcidiol_OcampoPelland2016_reference&amp;body=Drug%3A%20calcidiol%0ARecord%3A%20Calcidiol_OcampoPelland2016_reference%0APaper%3A%20Ocampo-Pelland_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_calcidiol%2FCalcidiol_OcampoPelland2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 23:04 UTC</sub>

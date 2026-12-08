@@ -1,14 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;mycophenolate mofetil&quot;,&quot;href&quot;:&quot;drugs/drug_mycophenolate_mofetil/&quot;},{&quot;label&quot;:&quot;Chupradit_2026_PAGE \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;MycophenolateMofetil_Wei2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wei_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mycophenolate_mofetil/MycophenolateMofetil_Wei2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated \u00b7 stale&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # mycophenolate mofetil — `MycophenolateMofetil_Chupradit2026_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Only volume was extracted — no clearance.
 
-<div class="pk-model-meta" hidden drug="mycophenolate mofetil" model-id="MycophenolateMofetil_Chupradit2026_reference" status="rejected" stale="false" population="patients with high-grade locally advanced or metastatic osteosarcoma and healthy volunteers" measured-compound="mycophenolic acid" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="mycophenolate mofetil" model-id="MycophenolateMofetil_Chupradit2026_reference" status="needs_review" stale="false" population="patients with high-grade locally advanced or metastatic osteosarcoma and healthy volunteers" measured-compound="mycophenolic acid" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Suthunya Chupradit, Thanakorn Vongjarudech, Nut Koonrungsesomboon, Dumnoensun Pruksakorn, Nahathai Dukaew, Parunya Chaiyawat et al. POPULATION PHARMACOKINETICS OF MYCOPHENOLIC ACID IN PATIENTS WITH HIGH-GRADE LOCALLY ADVANCED OR METASTATIC OSTEOSARCOMA. PAGE 34 (2026) (2026).
@@ -22,18 +23,24 @@ Suthunya Chupradit, Thanakorn Vongjarudech, Nut Koonrungsesomboon, Dumnoensun Pr
 ## Model
 
 **Structure:** 1-compartment; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameterization:** CLm/F, Vm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+<div class="pk-prov-rows" hidden data-keys="vm_f_mycophenolic_acid"></div>
+
+| label | parameter | value | unit |
+|---|---|---|---|
+| typical Vc/F | Vm/F | 25.8 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mycophenolate_mofetil/MycophenolateMofetil_Chupradit2026_reference/MycophenolateMofetil_Chupradit2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -43,22 +50,43 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
+**Only volume was extracted — no clearance.**
+
+A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — mycophenolate mofetil: Vm/F 25.8 L.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has mycophenolate_mofetil, the second reading mycophenolate mofetil; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
+
+### All parameter columns
+
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
+|---|---|---|---|---|---|---|---|---|
+| typical Vc/F | `Q367` · Vm/F | 25.8 | L | 0.0258 | m3 | l | llm_confirmed (0.6) | Chupradit_2026_PAGE:abstract |
+
+<details class="legend">
+<summary>Parameter definitions</summary>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+</details>
+
+### Unresolved rows _(no Q-code or no value — not parameters)_
+
+| label (paper) | Q-code | link |
+|---|---|---|
+| apparent clearance (CL/F) | Q351 | exact |
+| central volume of distribution (Vc/F) | Q367 | boundary_compartment |
 
 ## Departures & gaps
 
 **Interpretation flags:**
-- table section iiv: 'apparent clearance (CL/F)' routed out of structural estimates ('The typical CL/F was estimated to be 19.1 L/h (23.6% RSE) with an inter-individual variability (IIV) of 48.0% CV (27.8% RSE).')
-- table section iiv: 'central volume of distribution (Vc/F)' routed out of structural estimates ('The typical CL/F was estimated to be 19.1 L/h (23.6% RSE) with an inter-individual variability (IIV) of 48.0% CV (27.8% RSE).')
-- table section iiv: 'typical CL/F' routed out of structural estimates ('The typical CL/F was estimated to be 19.1 L/h (23.6% RSE) with an inter-individual variability (IIV) of 48.0% CV (27.8% RSE).')
-- table section iiv: 'inter-individual variability (IIV)' routed out of structural estimates ('The typical CL/F was estimated to be 19.1 L/h (23.6% RSE) with an inter-individual variability (IIV) of 48.0% CV (27.8% RSE).')
-- table section iiv: 'typical Vc/F' routed out of structural estimates ('The typical CL/F was estimated to be 19.1 L/h (23.6% RSE) with an inter-individual variability (IIV) of 48.0% CV (27.8% RSE).')
-- table section iiv: 'IIV' routed out of structural estimates ('The typical CL/F was estimated to be 19.1 L/h (23.6% RSE) with an inter-individual variability (IIV) of 48.0% CV (27.8% RSE).')
-- apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=mycophenolic acid
-- template fit: none — noncompartmental model — not a compartmental parent–metabolite model
-- row roles (LLM): model_class=noncompartmental; 6/6 row label(s) assigned, 2 linked by role
+- dropped duplicate Q27 ('typical CL/F', value 19.1) — already have one for this compound
+- metabolite mycophenolic acid: Q27→Q351 — only the metabolite is measured and fm is not identifiable, so its CL/V are apparent (fm-divided)
+- metabolite mycophenolic acid: Q63→Q367 — only the metabolite is measured and fm is not identifiable, so its CL/V are apparent (fm-divided)
+- metabolite mycophenolic acid: Q290→Q367 — only the metabolite is measured and fm is not identifiable, so its CL/V are apparent (fm-divided)
+- apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=mycophenolic acid
+- template fit: PK_3M_9C — formed from central; parent 1, metabolites [0]
+- structure disagreement: deterministic 1C vs LLM 2C — review compartment count
+- row roles (LLM): model_class=compartmental; 6/6 row label(s) assigned, 4 linked by role; re-tagged mycophenolic acid→parent ×6
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
 **Extraction notes:**
@@ -90,11 +118,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Scholar closed-form checks:**
 
-| check | status | obtained |
-|---|---|---|
-| C0_has_structural_params | fail | 0 |
-| C0b_disposition_core | fail |  |
-| C8_topology | pass |  |
+| check | status | expected | obtained | source |
+|---|---|---|---|---|
+| C0_has_structural_params | pass |  | 1 |  |
+| C0b_disposition_core | pass |  |  |  |
+| C0c_disposition_complete | fail |  |  |  |
+| C5_dimension_Q351 | pass | [length] ** 3 / [time] |  | ['Chupradit_2026_PAGE:abstract'] |
+| C5_dimension_Q367 | pass | [length] ** 3 |  | ['Chupradit_2026_PAGE:abstract'] |
+| C5_dimension_Q367 | pass | [length] ** 3 |  | ['Chupradit_2026_PAGE:abstract'] |
+| C7_apparent_coherence | pass |  |  |  |
+| C8_topology | pass |  |  |  |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -106,9 +139,20 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

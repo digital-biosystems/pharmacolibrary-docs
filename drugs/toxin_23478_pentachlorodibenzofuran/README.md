@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;2,3,4,7,8-Pentachlorodibenzofuran&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_23478Pentachlorodibenzofuran_Brewster1987_reference&quot;,&quot;label&quot;:&quot;Brewster_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_23478_pentachlorodibenzofuran/D_23478Pentachlorodibenzofuran_Brewster1987_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_23478Pentachlorodibenzofuran_Brewster1987_reference&quot;,&quot;label&quot;:&quot;Brewster_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_23478_pentachlorodibenzofuran/D_23478Pentachlorodibenzofuran_Brewster1987_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # 2,3,4,7,8-Pentachlorodibenzofuran
 
@@ -31,7 +31,7 @@ Chlorinated dibenzofurans (CDFs) are a family of chemical that contain one to ei
 
 ## Start here
 
-> **Brewster_1987_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> male Fischer rats. [Run it in the simulator](drugs/toxin_23478_pentachlorodibenzofuran/D_23478Pentachlorodibenzofuran_Brewster1987_reference.md?tab=Simulation) · [record](drugs/toxin_23478_pentachlorodibenzofuran/D_23478Pentachlorodibenzofuran_Brewster1987_reference.md)
+> **Brewster_1987_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> male Fischer rats. [Run it in the simulator](drugs/toxin_23478_pentachlorodibenzofuran/D_23478Pentachlorodibenzofuran_Brewster1987_reference.md?tab=Simulation) · [record](drugs/toxin_23478_pentachlorodibenzofuran/D_23478Pentachlorodibenzofuran_Brewster1987_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -39,7 +39,7 @@ Chlorinated dibenzofurans (CDFs) are a family of chemical that contain one to ei
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Brewster_1987_reference](drugs/toxin_23478_pentachlorodibenzofuran/D_23478Pentachlorodibenzofuran_Brewster1987_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Brewster DW et al., Disposition and excretion of 2,3,4,7,8-…, Toxicology and applied phar… (1987) | [10.1016/0041-008x(87)90332-2](https://doi.org/10.1016/0041-008x(87)90332-2) |
+| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Brewster_1987_reference](drugs/toxin_23478_pentachlorodibenzofuran/D_23478Pentachlorodibenzofuran_Brewster1987_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Brewster DW et al., Disposition and excretion of 2,3,4,7,8-…, Toxicology and applied phar… (1987) | [10.1016/0041-008x(87)90332-2](https://doi.org/10.1016/0041-008x(87)90332-2) |
 | <span class="pk-rf" hidden data-species="other animal" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Zwiernik_2008_reference](drugs/toxin_23478_pentachlorodibenzofuran/D_23478Pentachlorodibenzofuran_Zwiernik2008_reference.md) | — | 1-compartment (no model) | 0 | Zwiernik MJ et al., Toxicokinetics of 2,3,7,8-TCDF and 2,3,…, Toxicological sciences : an… (2008) | [10.1093/toxsci/kfn118](https://doi.org/10.1093/toxsci/kfn118) |
 
 ## Pharmacodynamics (PD)

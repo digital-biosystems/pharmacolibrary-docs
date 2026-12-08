@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Thiodicarb concentration was related to mortality in a probit dose–response analysis; the paper reports LC50 values of 0.0018–0.0043 mg L−1 across field populations. The paper does not specify a biological mechanism of action on mortality.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Shankarganesh_2022`
 - **model family:** `categorical`
 - **driver:** `not_resolved`
@@ -54,6 +58,7 @@ Shankarganesh K et al., Field evolved insecticide resistance in…, Scientific r
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

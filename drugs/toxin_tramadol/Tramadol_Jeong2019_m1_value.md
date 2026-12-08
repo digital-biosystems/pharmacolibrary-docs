@@ -31,6 +31,8 @@ Jeong HC, Bae SH, Bae JW, Lee S, Kim A, Jang Y et al. Evaluation of the Effect o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_tramadol fu_tramadol kp_tramadol vss_tramadol clr_tramadol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Molecular weight (g/mol) | MW | 249.354 | g/mol |
@@ -38,6 +40,8 @@ Jeong HC, Bae SH, Bae JW, Lee S, Kim A, Jang Y et al. Evaluation of the Effect o
 | Kp scalar | Kp | 0.107 |  |
 | Vss (L/kg) | Vss | 0.628 | L/kg |
 | CLR | CLR | 0.481 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_tramadol/Tramadol_Jeong2019_m1_value/Tramadol_Jeong2019_m1_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -125,6 +129,7 @@ A model needs both clearance and volume; without the clearance it could only be 
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -136,5 +141,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btramadol%5D%20Tramadol_Jeong2019_m1_value&body=Drug%3A%20tramadol%0ARecord%3A%20Tramadol_Jeong2019_m1_value%0APaper%3A%20Jeong_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_tramadol/Tramadol_Jeong2019_m1_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btramadol%5D%20Tramadol_Jeong2019_m1_value&amp;body=Drug%3A%20tramadol%0ARecord%3A%20Tramadol_Jeong2019_m1_value%0APaper%3A%20Jeong_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_tramadol%2FTramadol_Jeong2019_m1_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 04:52 UTC</sub>

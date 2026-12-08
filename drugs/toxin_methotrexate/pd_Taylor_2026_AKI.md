@@ -18,9 +18,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> The study models the relationship between estimated 4-hour post-infusion methotrexate concentrations (µmol/L) and the binary occurrence of any-stage acute kidney injury using a logistic regression framework. The paper does not provide a mechanistic pharmacodynamic model (e.g., Emax, Imax, or IC50), instead reporting a hazard-based Odds Ratio of 1.02 per µmol/L for MTX exposure.
+> The paper describes a logistic regression model where the 4-hour post-infusion serum methotrexate concentration is associated with the probability of any-stage acute kidney injury, with an odds ratio of 1.02 per µmol/L and a threshold of 160 µmol/L. The text does not specify the pharmacodynamic mechanism (e.g., inhibition of elimination or direct effect) underlying this association.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Taylor_2026`
 - **model family:** `log_linear`
@@ -90,6 +90,7 @@ Advisory:
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_methotrexate/Methotrexate_Taylor2026_PD_aki/Methotrexate_Taylor2026_PD_aki_sbml.zip" download>Methotrexate_Taylor2026_PD_aki_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_methotrexate/Methotrexate_Taylor2026_PD_aki/Methotrexate_Taylor2026_PD_aki_cellml.zip" download>Methotrexate_Taylor2026_PD_aki_cellml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -115,5 +116,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmethotrexate%5D%20pd_Taylor_2026_AKI&body=Drug%3A%20methotrexate%0ARecord%3A%20pd_Taylor_2026_AKI%0APaper%3A%20Taylor_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_methotrexate/pd_Taylor_2026_AKI%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmethotrexate%5D%20pd_Taylor_2026_AKI&amp;body=Drug%3A%20methotrexate%0ARecord%3A%20pd_Taylor_2026_AKI%0APaper%3A%20Taylor_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_methotrexate%2Fpd_Taylor_2026_AKI%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Methotrexate](drugs/toxin_methotrexate/)</sub>

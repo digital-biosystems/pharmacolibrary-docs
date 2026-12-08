@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Nitrite&quot;,&quot;href&quot;:&quot;drugs/toxin_nitrite/&quot;},{&quot;label&quot;:&quot;Koenigsberg_2023 \u00b7 PD GrimAgeAccel&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nitrite_Feng2026_reference&quot;,&quot;label&quot;:&quot;Feng_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nitrite/Nitrite_Feng2026_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Evangelopoulos_2021_PEF&quot;,&quot;label&quot;:&quot;Evangelopoulos_2021 \u00b7 PEF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_nitrite/pd_Evangelopoulos_2021_PEF.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nitrite_Feng2026_reference&quot;,&quot;label&quot;:&quot;Feng_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nitrite/Nitrite_Feng2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Evangelopoulos_2021_PEF&quot;,&quot;label&quot;:&quot;Evangelopoulos_2021 \u00b7 PEF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_nitrite/pd_Evangelopoulos_2021_PEF.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # GrimAgeAccel — PD  <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--neutral" title="gpt-oss-120b re-read this paper but extracted nothing for this record — no evidence for or against it. Primary extraction retained.">cross-check: no answer</span>
@@ -17,6 +17,10 @@
 **As extracted:** NO2 drives GrimAgeAccel (in years): direct linear effect.
 
 **Model:** No model was generated from this record.
+
+> The paper models the linear association between ambient NO2 concentration (ppb) and GrimAgeAccel (years) in Black women, reporting a positive association but not providing specific potency parameters (e.g., EC50, IC50) or mechanistic rate constants. The specific magnitude of the effect for NO2 is not quantified in the provided excerpts, which only detail an effect of 0.42 years per IQR for PM10.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Koenigsberg_2023`
 - **model family:** `linear`

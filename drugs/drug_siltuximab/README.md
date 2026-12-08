@@ -35,7 +35,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 00:33 | 0:28 | 0/0/0 | 0/1/0 | 0/0/0 | 6,374/481 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 20:03 | 0:01 | 0/0/0 | 0/1/0 | 0/0/0 | 3,746/114 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -44,30 +44,20 @@ _not available_
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Nikanjam_2019.pdf` | Nikanjam M et al., Population pharmacokinetics of siltuxim…, Cancer chemotherapy and pha… (2019) | popPK | 10 | [10.1007/s00280-019-03939-7](https://doi.org/10.1007/s00280-019-03939-7) | [31482226](https://pubmed.ncbi.nlm.nih.gov/31482226) | The paper reports a population PK model for siltuximab with specific quantitative values for half-life and qualitative ranges for clearance covariates, but specific numeric values for CL, V, and Q are not explicitly listed in the provided abstract text. |
-| `Mayer_2015.pdf` | Mayer CL et al., Dose selection of siltuximab for multic…, Cancer chemotherapy and pha… (2015) | popPK | 9 | [10.1007/s00280-015-2720-0](https://doi.org/10.1007/s00280-015-2720-0) | [25784388](https://pubmed.ncbi.nlm.nih.gov/25784388) | The study reports a two-compartment PK model for siltuximab, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-| `Puchalski_2010.pdf` | Puchalski T et al., Pharmacokinetic and pharmacodynamic mod…, Clinical cancer research :… (2010) | popPK | 9 | [10.1158/1078-0432.CCR-09-2581](https://doi.org/10.1158/1078-0432.CCR-09-2581) | [20179212](https://pubmed.ncbi.nlm.nih.gov/20179212) | The study reports a two-compartment PK model for siltuximab, but specific numeric parameter values are not provided in the extracted text. |
-
-<sub>queue written 2026-10-07 00:33 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Grandoni_2021_PAGE | irrelevant | 2 | 0 | The study is a clinical trial simulation (CTS) for therapeutic effect in COVID-19/MIS-C using a pre-existing PK model, and it does not report new quantitative disposition parameter values (CL, V, etc.) for siltuximab in the provided evidence. |
 | popPK | Mayer_2015 | relevant | 9 | 0 | The study reports a two-compartment PK model for siltuximab, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
 | popPK | Nikanjam_2019 | relevant | 10 | 4 | The paper reports a population PK model for siltuximab with specific quantitative values for half-life and qualitative ranges for clearance covariates, but specific numeric values for CL, V, and Q are not explicitly listed in the provided abstract text. |
 | popPK | Puchalski_2010 | relevant | 9 | 1 | The study reports a two-compartment PK model for siltuximab, but specific numeric parameter values are not provided in the extracted text. |
 | popPK | Vernon_2016 | irrelevant | 0 | 0 | The paper focuses on health utility values and QALYs (health economics) rather than pharmacokinetic parameters such as clearance or volume of distribution. |
+| popPK | Zheng_2014_ACoP | irrelevant | 1 | 0 | The study is a methodological assessment of parameter identifiability in a target-mediated drug disposition model using data from a previous monkey study, and no numeric PK parameter values for siltuximab are reported in the text. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsiltuximab%5D&body=Drug%3A%20siltuximab%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_siltuximab/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsiltuximab%5D&amp;body=Drug%3A%20siltuximab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_siltuximab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

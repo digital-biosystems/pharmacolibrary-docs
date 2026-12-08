@@ -31,11 +31,15 @@ Goullé JP, Saussereau E, Grosjean J, Doche C, Mahieu L, Thouret JM et al. Accid
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clr_chromium_total ct_chromium_total equation_variable_chromium_total"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cr P | CLR | 2088 | μg/L |
 | Cr RBC | Ct | 631 | μg/L |
 | Cr hair | equation variable | 3512 | μg/g |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_potassium_dichromate/PotassiumDichromate_Goull2012_reference/PotassiumDichromate_Goull2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -153,5 +157,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpotassium_dichromate%5D%20PotassiumDichromate_Goull2012_reference&body=Drug%3A%20potassium_dichromate%0ARecord%3A%20PotassiumDichromate_Goull2012_reference%0APaper%3A%20Goull%C3%A9_2012%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_potassium_dichromate/PotassiumDichromate_Goull2012_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpotassium_dichromate%5D%20PotassiumDichromate_Goull2012_reference&amp;body=Drug%3A%20potassium_dichromate%0ARecord%3A%20PotassiumDichromate_Goull2012_reference%0APaper%3A%20Goull%C3%A9_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_potassium_dichromate%2FPotassiumDichromate_Goull2012_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 16:22 UTC</sub>

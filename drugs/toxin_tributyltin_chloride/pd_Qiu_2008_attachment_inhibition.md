@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Tributyltin chloride concentration inhibits attachment, with an EC50 of 22 microg l(-1). The paper does not state the mechanism.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Qiu_2008`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

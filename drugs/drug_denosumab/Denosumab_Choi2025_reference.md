@@ -1,5 +1,5 @@
-<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;M05B&quot;,&quot;href&quot;:&quot;atc/M05B.md&quot;},{&quot;label&quot;:&quot;denosumab&quot;,&quot;href&quot;:&quot;drugs/drug_denosumab/&quot;},{&quot;label&quot;:&quot;Choi_2025 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Denosumab_Ding2023_reference&quot;,&quot;label&quot;:&quot;Ding_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_denosumab/Denosumab_Ding2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Denosumab_Sutjandra2011_reference&quot;,&quot;label&quot;:&quot;Sutjandra_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_denosumab/Denosumab_Sutjandra2011_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;M05B&quot;,&quot;href&quot;:&quot;atc/M05B.md&quot;},{&quot;label&quot;:&quot;denosumab&quot;,&quot;href&quot;:&quot;drugs/drug_denosumab/&quot;},{&quot;label&quot;:&quot;Choi_2025_PAGE \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Denosumab_Choi2025_reference&quot;,&quot;label&quot;:&quot;Choi_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_denosumab/Denosumab_Choi2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Denosumab_Choi2025_reference&quot;,&quot;label&quot;:&quot;Choi_2025_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_denosumab/Denosumab_Choi2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Denosumab_Ding2023_reference&quot;,&quot;label&quot;:&quot;Ding_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_denosumab/Denosumab_Ding2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Denosumab_Sutjandra2011_reference&quot;,&quot;label&quot;:&quot;Sutjandra_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_denosumab/Denosumab_Sutjandra2011_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,46 +7,41 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete.
+> cross_check_disputed; x1_cross_check.
 
-<div class="pk-model-meta" hidden drug="denosumab" model-id="Denosumab_Choi2025_reference" status="needs_review" stale="false" population="healthy adults and postmenopausal women with osteoporosis" measured-compound="denosumab" parameterization="apparent" topology="3C"></div>
+<div class="pk-model-meta" hidden drug="denosumab" model-id="Denosumab_Choi2025_reference" status="needs_review" stale="false" population="healthy men and postmenopausal women with osteoporosis" measured-compound="denosumab" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
-Choi S, Park S, Jung J, Baek S, Lim HS. Population pharmacokinetics/pharmacodynamics analysis confirming biosimilarity of SB16 to reference denosumab. Frontiers in pharmacology 16:1631034 (2025).
-  ·  DOI: [10.3389/fphar.2025.1631034](https://doi.org/10.3389/fphar.2025.1631034)
+Seung Chan Choi, Langdahl Bente, Eastell Richard, Siook Baek, Jinah Jung, Yoon-Sok Chung et al. Demonstrating Similarity of Denosumab Biosimilar SB16 to Reference Denosumab Using Population PK-PD Modeling. PAGE 33 (2025) (2025).
 
 ## Population and dosing
 
-**Population:** healthy adults and postmenopausal women with osteoporosis · condition healthy and osteoporosis · age group adult · n = 624.
-
-**Dosing:** 60 mg, subcutaneous, multiple, every 4380 h.
+**Population:** healthy men and postmenopausal women with osteoporosis · condition healthy; osteoporosis · age group mixed.
 
 ## Model
 
-**Structure:** 3-compartment; no model was built for this record.  
-**Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted, plus 3 covariate effects.  
-**Availability:** No model was generated from this record.
+**Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
+**Parameterization:** mechanistic.  
+**Parameters:** 2 extracted.  
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_denosumab/Denosumab_Choi2025_reference/Denosumab_Choi2025_reference.svg" alt="Denosumab_Choi2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_denosumab q_f_denosumab v1_f_denosumab v2_f_denosumab v_denosumab cl_f_denosumab"></div>
+<div class="pk-prov-rows" hidden data-keys="v_denosumab cl_denosumab"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| ka | kabs | 0.014 | h-1 |
-| Q/F | Q/F | 1.13 | L/h |
-| VC/F | V1/F | 1.58 | L |
-| VP/F | V2/F | 6.06 | L |
-| steady-state volume of distribution | V | 7.64 | L |
-| CL/F | CL/F | 247.79 | mL/day |
+| Vd (volume of distribution) | V | 1.79 | L |
+| CL | CL | 0.006 | L/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_denosumab/Denosumab_Choi2025_reference/Denosumab_Choi2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.529). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,85 +51,53 @@ Choi S, Park S, Jung J, Baek S, Lim HS. Population pharmacokinetics/pharmacodyna
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**cross_check_disputed; x1_cross_check.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Ding_2023) cannot stand in for this paper's evidence. Extracted — denosumab: kabs 0.014 h-1, Q/F 1.13 L/h, V1/F 1.58 L, V2/F 6.06 L, V 7.64 L, CL/F 248 mL/day.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — denosumab: V 1.79 L, CL 0.006 L/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of theta_q27_body_weight: this record has none, the second reading none; it also differs on 7 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl].value`: this record has 0.006, the second reading 0.0061; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| ka | `Q49` · kabs | 0.014 | h-1 | 3.889e-06 | 1/s | 1/h | exact (1) | Choi_2025:discussion_prose |
-| Q/F | `Q69` · Q/F | 1.13 | L/h | 3.139e-07 | m3/s | L/h | exact (1) | Choi_2025:discussion_prose |
-| VC/F | `Q290` · V1/F | 1.58 | L | 0.00158 | m3 | L | exact (1) | Choi_2025:discussion_prose |
-| VP/F | `Q82` · V2/F | 6.06 | L | 0.00606 | m3 | L | exact (1) | Choi_2025:discussion_prose |
-| steady-state volume of distribution | `Q61` · V | 7.64 | L | 0.00764 | m3 | L | boundary (0.8) | Choi_2025:discussion_prose |
-| CL/F | `Q27` · CL/F | 247.79 | mL/day | 2.868e-09 | m3/s | L/h | review_gapfill (0.7) | Ding_2023:review |
+| Vd (volume of distribution) | `Q61` · V | 1.79 | L | 0.00179 | m3 | l | exact (1) | Choi_2025_PAGE:abstract |
+| CL | `Q22` · CL | 0.006 | L/h | 1.667e-09 | m3/s | l/h | exact (1) | Choi_2025_PAGE:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
-### Unresolved rows _(no Q-code or no value — not parameters)_
-
-| label (paper) | Q-code |
-|---|---|
-| theta_q352_body_weight | Q900 |
-| theta_q900_body_weight | Q900 |
-| theta_q314_body_weight | Q900 |
-
 ## Departures & gaps
 
 **Interpretation flags:**
-- column 'definition' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
-- covariate effect for Q352 has no base parameter row (kept as unattached equation-variable)
-- covariate effect for Q900 has no base parameter row (kept as unattached equation-variable)
-- covariate effect for Q314 has no base parameter row (kept as unattached equation-variable)
-- salvaged Q49 ('ka'=0.014) from results prose — parameter table was unreadable
-- salvaged Q69 ('Q/F'=1.13) from results prose — parameter table was unreadable
-- salvaged Q290 ('VC/F'=1.58) from results prose — parameter table was unreadable
-- salvaged Q82 ('VP/F'=6.06) from results prose — parameter table was unreadable
-- salvaged Q61 ('steady-state volume of distribution'=7.64) from results prose — parameter table was unreadable
-- apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=denosumab
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- structure disagreement: deterministic 3C vs LLM 2C — review compartment count
-- status held at "Needs review" — not promoted
+- dropped value-less row: 'CL (clearance)' (captured trailing unit 'clearance' for child rows)
+- dropped value-less row: 'ka (absorption rate constant)'
+- apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=denosumab
 - molar mass: none found for 'denosumab' — its concentrations stay mass-only
-- gap-filled Q27 (CL/F) from Ding_2023's review values (primary lacked it)
-- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
+- abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
 **Extraction notes:**
-- unparsed cell T3:row4:col2 = '1.50 [13.78]'
-- unparsed cell T3:row6:col2 = '0.52 [11.25]'
-- unparsed cell T3:row15:col2 = '0.93 [7.98]'
-- LLM selected parameter table(s) 3
+- no GROBID TEI available — transcribed from abstract in Choi_2025_PAGE_metadata.yaml (4 record(s)); values are summary statistics, not a fitted model
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.529 (9/17 fields) | 8 |
+| `gpt-oss-120b` | not confirmed | 0.667 (4/6 fields) | 2 |
 
-<details><summary>8 field discrepancies</summary>
+<details><summary>2 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cl/f ratio of sb16 to den]` |  | 0.9982 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl/f]` | 247.79 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q27_body_weight]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q290_body_weight]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q314_body_weight]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q352_body_weight]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q82_body_weight]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q900_body_weight]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl].value` | 0.006 | 0.0061 | mismatch |
+| `gpt-oss-120b` | `parameters[vd]` | 1.79 |  | only_one_extracted |
 
 </details>
 
@@ -148,16 +111,27 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |
+| C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Ding_2023:review'] |
-| C7_apparent_coherence | pass |  |  |  |
+| C0c_disposition_complete | pass |  |  |  |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Choi_2025_PAGE:abstract'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Choi_2025_PAGE:abstract'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.006 | ['Choi_2025_PAGE:abstract'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 0.0103 L/h | ['Ding_2023:review'] |
-| C9_phys_window_Q290 | pass | volume within physiological range | 1.58 L | ['Choi_2025:discussion_prose'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 7.64 L | ['Choi_2025:discussion_prose'] |
-| C9_phys_window_Q82 | pass | volume within physiological range | 6.06 L | ['Choi_2025:discussion_prose'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.006 L/h | ['Choi_2025_PAGE:abstract'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 1.79 L | ['Choi_2025_PAGE:abstract'] |
+
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=denosumab) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.667 (4 of 6 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.667 | cross-check contradicted by a second reader: verdict disputed; agreement 0.667 (4 of 6 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -173,22 +147,65 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_denosumab/Denosumab_Choi2025_reference/Denosumab_Choi2025_reference_modelica.zip" download>Denosumab_Choi2025_reference_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_denosumab/Denosumab_Choi2025_reference/Denosumab_Choi2025_reference_fmi.zip" download>Denosumab_Choi2025_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_denosumab/Denosumab_Choi2025_reference/Denosumab_Choi2025_reference_matlab.zip" download>Denosumab_Choi2025_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_denosumab/Denosumab_Choi2025_reference/Denosumab_Choi2025_reference_matlab_simbio.zip" download>Denosumab_Choi2025_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_denosumab/Denosumab_Choi2025_reference/Denosumab_Choi2025_reference_sbml.zip" download>Denosumab_Choi2025_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_denosumab/Denosumab_Choi2025_reference/Denosumab_Choi2025_reference_cellml.zip" download>Denosumab_Choi2025_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_denosumab/Denosumab_Choi2025_reference/Denosumab_Choi2025_reference_nlmixr2.zip" download>Denosumab_Choi2025_reference_nlmixr2.zip</a> <span class="pk-size">(2.1 kB)</span></td></tr>
 </tbody></table>
-<p>No model archives available.</p>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | dosing | `F` | 1 | 1 |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 3.3e-07 | kg |
+| input | model | `Cl` | 1.667e-09 | m3/s |
+| input | model | `VdPerKg` | 2.557e-05 | m3/kg |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `C_central` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_1C`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Seung Chan Choi, Langdahl Bente, Eastell Richard, Siook Baek, Jinah Jung, Yoon-Sok Chung et al. Demonstrating Similarity of Denosumab Biosimilar SB16 to Reference Denosumab Using Population PK-PD Modeling. PAGE 33 (2025) (2025).
+
+**This record:** Pharmacolibrary, model `Denosumab_Choi2025_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_denosumab/Denosumab_Choi2025_reference>
+
+```bibtex
+@misc{pharmacolibrary_DenosumabChoi2025reference,
+  title  = {{Pharmacolibrary model Denosumab_Choi2025_reference}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_denosumab/Denosumab_Choi2025_reference},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: intravenous** — 0.33 mg infusion over 10 min, single dose. _The paper's dose was not captured; the default is the WHO ATC DDD 0.33 mg parenteral (M05BX04) (defined daily dose)._
+
+<dbs-fmusim paramsurl="drugs/drug_denosumab/Denosumab_Choi2025_reference/Denosumab_Choi2025_reference_params.json" metaurl="assets/fmu/PK_1C.vr.json" wasmurl="assets/fmu/PK_1C.js" controlsurl="drugs/drug_denosumab/Denosumab_Choi2025_reference/Denosumab_Choi2025_reference_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_1C` · parameters `Denosumab_Choi2025_reference_params.json` · controls `Denosumab_Choi2025_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdenosumab%5D%20Denosumab_Choi2025_reference&amp;body=Drug%3A%20denosumab%0ARecord%3A%20Denosumab_Choi2025_reference%0APaper%3A%20Choi_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_denosumab%2FDenosumab_Choi2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 03:16 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdenosumab%5D%20Denosumab_Choi2025_reference&amp;body=Drug%3A%20denosumab%0ARecord%3A%20Denosumab_Choi2025_reference%0APaper%3A%20Choi_2025_PAGE%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_denosumab%2FDenosumab_Choi2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · extracted 2026-12-07 02:12 UTC</sub>

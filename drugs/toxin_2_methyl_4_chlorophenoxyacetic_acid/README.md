@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;2-Methyl-4-chlorophenoxyacetic acid&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_2Methyl4ChlorophenoxyaceticAcid_Gledhill2022_reference&quot;,&quot;label&quot;:&quot;Gledhill_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2_methyl_4_chlorophenoxyacetic_acid/D_2Methyl4ChlorophenoxyaceticAcid_Gledhill2022_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_2Methyl4ChlorophenoxyaceticAcid_Gledhill2022_reference&quot;,&quot;label&quot;:&quot;Gledhill_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2_methyl_4_chlorophenoxyacetic_acid/D_2Methyl4ChlorophenoxyaceticAcid_Gledhill2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # 2-Methyl-4-chlorophenoxyacetic acid
 
@@ -31,7 +31,7 @@
 
 ## Start here
 
-> **Gledhill_2022_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> rat, dog, and human. [Run it in the simulator](drugs/toxin_2_methyl_4_chlorophenoxyacetic_acid/D_2Methyl4ChlorophenoxyaceticAcid_Gledhill2022_reference.md?tab=Simulation) · [record](drugs/toxin_2_methyl_4_chlorophenoxyacetic_acid/D_2Methyl4ChlorophenoxyaceticAcid_Gledhill2022_reference.md)
+> **Gledhill_2022_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> rat, dog, and human. [Run it in the simulator](drugs/toxin_2_methyl_4_chlorophenoxyacetic_acid/D_2Methyl4ChlorophenoxyaceticAcid_Gledhill2022_reference.md?tab=Simulation) · [record](drugs/toxin_2_methyl_4_chlorophenoxyacetic_acid/D_2Methyl4ChlorophenoxyaceticAcid_Gledhill2022_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -39,7 +39,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human + animal" data-age="unknown" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.20).">human + animal</span> | [Gledhill_2022_reference](drugs/toxin_2_methyl_4_chlorophenoxyacetic_acid/D_2Methyl4ChlorophenoxyaceticAcid_Gledhill2022_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Gledhill A et al., The chlorophenoxy herbicide MCPA: a mec…, Xenobiotica; the fate of fo… (2022) | [10.1080/00498254.2022.2100842](https://doi.org/10.1080/00498254.2022.2100842) |
+| <span class="pk-rf" hidden data-species="human + animal" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.20).">human + animal</span> | [Gledhill_2022_reference](drugs/toxin_2_methyl_4_chlorophenoxyacetic_acid/D_2Methyl4ChlorophenoxyaceticAcid_Gledhill2022_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Gledhill A et al., The chlorophenoxy herbicide MCPA: a mec…, Xenobiotica; the fate of fo… (2022) | [10.1080/00498254.2022.2100842](https://doi.org/10.1080/00498254.2022.2100842) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

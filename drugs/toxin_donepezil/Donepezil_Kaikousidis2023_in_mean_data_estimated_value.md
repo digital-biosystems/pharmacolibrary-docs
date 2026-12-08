@@ -33,6 +33,8 @@ Kaikousidis C, Papakyriakopoulou P, Dokoumetzidis A, Valsami G. Donepezil Brain 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_donepezil mtt_donepezil ktr_donepezil v1_donepezil v2_donepezil equation_variable_donepezil q_donepezil kabs_donepezil ki0_donepezil cl_donepezil"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Tlag (min) | tlag | 3.72 | min | 9.97 |
@@ -45,6 +47,8 @@ Kaikousidis C, Papakyriakopoulou P, Dokoumetzidis A, Valsami G. Donepezil Brain 
 | ka (1/min) | kabs | 0.566 | 1/min | 22.61 |
 | k20 (1/min) | ki0 | 0.05 | 1/min | 42.69 |
 | CL (L/h) | CL | 10.0 | L/h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_donepezil/Donepezil_Kaikousidis2023_in_mean_data_estimated_value/Donepezil_Kaikousidis2023_in_mean_data_estimated_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -171,6 +175,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -182,5 +187,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdonepezil%5D%20Donepezil_Kaikousidis2023_in_mean_data_estimated_value&body=Drug%3A%20donepezil%0ARecord%3A%20Donepezil_Kaikousidis2023_in_mean_data_estimated_value%0APaper%3A%20Kaikousidis_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_donepezil/Donepezil_Kaikousidis2023_in_mean_data_estimated_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdonepezil%5D%20Donepezil_Kaikousidis2023_in_mean_data_estimated_value&amp;body=Drug%3A%20donepezil%0ARecord%3A%20Donepezil_Kaikousidis2023_in_mean_data_estimated_value%0APaper%3A%20Kaikousidis_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_donepezil%2FDonepezil_Kaikousidis2023_in_mean_data_estimated_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 03:40 UTC</sub>

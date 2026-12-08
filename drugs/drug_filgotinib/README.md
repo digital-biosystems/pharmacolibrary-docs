@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L04A&quot;,&quot;href&quot;:&quot;atc/L04A.md&quot;},{&quot;label&quot;:&quot;filgotinib&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Filgotinib_Sharma2016_reference&quot;,&quot;label&quot;:&quot;Sharma_2016_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_filgotinib/Filgotinib_Sharma2016_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Meng_2017_ACoP_CDAI&quot;,&quot;label&quot;:&quot;Meng_2017_ACoP \u00b7 CDAI&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_filgotinib/pd_Meng_2017_ACoP_CDAI.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # filgotinib
 
@@ -20,7 +21,7 @@ Filgotinib is a JAK inhibitor used to treat rheumatoid arthritis and ulcerative 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| filgotinib | parent | 425.51 | C21H23N5O3S | DrugBank | — | Namour_2015 |
+| filgotinib | parent | 425.51 | C21H23N5O3S | DrugBank | — | Namour_2015, Sharma_2016_ACoP |
 | active metabolite | metabolite | 357.432 | C17H19N5O2S | PubChem | [67479440](https://pubchem.ncbi.nlm.nih.gov/compound/67479440) | Namour_2015 |
 
 ## popPK records
@@ -32,13 +33,34 @@ Filgotinib is a JAK inhibitor used to treat rheumatoid arthritis and ulcerative 
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q17, Q19 — no SI value to build from</sub> | [↳ anovaa_p_value_tukey_s_test](drugs/drug_filgotinib/Filgotinib_Namour2015_anovaa_p_value_tukey_s_test.md) | — | parent + metabolite (no model) | 5 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [↳ filgotinib](drugs/drug_filgotinib/Filgotinib_Namour2015_filgotinib.md) | — | parent + metabolite (no model) | 5 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q17, Q19 — no SI value to build from</sub> | [↳ metabolite](drugs/drug_filgotinib/Filgotinib_Namour2015_metabolite.md) | — | parent + metabolite (no model) | 5 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_metab</sub> | [↳ nlmixr2lib](drugs/drug_filgotinib/Filgotinib_Namour2015_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C7 apparent-parameter coherence violated (double correction)</sub> | [↳ estimate_rse](drugs/drug_filgotinib/Filgotinib_Namour2015_estimate_rse.md) | — | parent + metabolite (no model) | 12 (+2 cov.) |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T3_topology_template</sub> | [Sharma_2016_ACoP_reference](drugs/drug_filgotinib/Filgotinib_Sharma2016_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Shringi Sharma et al., Population pharmacokinetics and exposur… (2016) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Meng_2017_ACoP_CDAI](drugs/drug_filgotinib/pd_Meng_2017_ACoP_CDAI.md) | Crohn’s Disease Activity Index (CDAI) score ← filgotinib · disease-progression model | ▶ model + simulator | Amy Meng et al., Population PK/PD Modeling for Evaluatio… (2017) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Namour_2015_pSTAT1](drugs/drug_filgotinib/pd_Namour_2015_pSTAT1.md) | pSTAT1-positive cells biomarker turnover ← filgotinib and metabolite | — | Namour F et al., Pharmacokinetics and Pharmacokinetic/Ph…, Clinical pharmacokinetics (2015) | [10.1007/s40262-015-0240-z](https://doi.org/10.1007/s40262-015-0240-z) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=filgotinib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate | DrugBank actor |
+| metabolism | liver | `CES1` metabolizer, `CES2` metabolizer | DrugBank actor |
+| metabolism | small intestine | `CES2` metabolizer | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: JAK1 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,13 +74,13 @@ Filgotinib is a JAK inhibitor used to treat rheumatoid arthritis and ulcerative 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 00:03 | 3:02 | 5/1/0 | 1/0/0 | 0/0/0 | 262,949/13,995 | einfracz / qwen3.8-27b | 9 | 0/9 | 9/0 | 0 |
+| 2026-12-08 03:07 | 0:16 | 6/2/0 | 2/0/0 | 0/0/0 | 6,209/2,609 | einfracz / qwen3.8-27b | 9 | 0/9 | 9/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 14 matched, 14 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 6  ·  extracted 0  ·  needs review 5  ·  rejected 1  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 8  ·  extracted 0  ·  needs review 6  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -68,6 +90,7 @@ Filgotinib is a JAK inhibitor used to treat rheumatoid arthritis and ulcerative 
 | popPK | Adami_2025 | irrelevant | 0 | 0 | The paper is a clinical pharmacodynamic analysis of glucocorticoid sparing effects in rheumatoid arthritis and does not report any pharmacokinetic parameters for filgotinib. |
 | popPK | Chandran_2023 | irrelevant | 0 | 0 | The paper is a pharmacodynamic and biomarker study of filgotinib in psoriatic arthritis and does not report pharmacokinetic disposition parameters. |
 | popPK | Ma_2025 | irrelevant | 0 | 0 | This is a post-hoc efficacy analysis of filgotinib in Crohn's disease reporting clinical and endoscopic response rates, not a pharmacokinetic study. |
+| popPK | Meng_2017_ACoP | irrelevant | 0 | 0 | The study focuses on population PD modeling of CDAI scores and explicitly states that the population PK of filgotinib was characterized previously, without reporting original quantitative PK parameters in this abstract. |
 | popPK | Meng_2022 | relevant | 9 | 2 | This is a relevant population PK study for filgotinib, but the specific numeric parameter values (CL, V, ka) are in Supporting Information Tables S3/S4 which are not included in the provided evidence. |
 | popPK | Namour_2015_2 | relevant | 8 | 2 | The text is an author's reply to a PK modeling study containing specific numeric values for model comparison (OFV) and ratio estimates, but it lacks the core population PK parameter values (CL, V, Q) which are likely in the original publication or figures not provided. |
 | popPK | Qtaishat_2026 | irrelevant | 0 | 0 | The paper is a systematic review and network meta-analysis of efficacy and safety in Crohn's disease, containing no pharmacokinetic data or disposition parameters for filgotinib. |
@@ -82,4 +105,4 @@ Filgotinib is a JAK inhibitor used to treat rheumatoid arthritis and ulcerative 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfilgotinib%5D&amp;body=Drug%3A%20filgotinib%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_filgotinib%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 00:01 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 00:37 UTC</sub>

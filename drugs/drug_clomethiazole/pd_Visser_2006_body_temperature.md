@@ -91,5 +91,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bclomethiazole%5D%20pd_Visser_2006_body_temperature&body=Drug%3A%20clomethiazole%0ARecord%3A%20pd_Visser_2006_body_temperature%0APaper%3A%20Visser_2006%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_clomethiazole/pd_Visser_2006_body_temperature%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bclomethiazole%5D%20pd_Visser_2006_body_temperature&amp;body=Drug%3A%20clomethiazole%0ARecord%3A%20pd_Visser_2006_body_temperature%0APaper%3A%20Visser_2006%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_clomethiazole%2Fpd_Visser_2006_body_temperature%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [clomethiazole](drugs/drug_clomethiazole/)</sub>

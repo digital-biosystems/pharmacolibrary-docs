@@ -12,6 +12,18 @@
  "paper_doses_mg": [
   3500.0
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Wu_2017:other_prose",
+    "value_si": 0.000171
+   },
+   {
+    "source": "Wu_2017:other_prose",
+    "value_si": 0.000785
+   }
+  ]
+ },
  "parameters": {
   "A[1]": 1.0,
   "MM": 0.284267,

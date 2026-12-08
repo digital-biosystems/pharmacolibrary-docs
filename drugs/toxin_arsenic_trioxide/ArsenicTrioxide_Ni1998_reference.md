@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Arsenic trioxide&quot;,&quot;href&quot;:&quot;drugs/toxin_arsenic_trioxide/&quot;},{&quot;label&quot;:&quot;Ni_1998 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;ArsenicTrioxide_Ni1998_reference&quot;,&quot;label&quot;:&quot;Ni_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_arsenic_trioxide/ArsenicTrioxide_Ni1998_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;ArsenicTrioxide_Ravandi2020_reference&quot;,&quot;label&quot;:&quot;Ravandi_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_arsenic_trioxide/ArsenicTrioxide_Ravandi2020_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ArsenicTrioxide_Ravandi2025_ato_iv_treatment_median&quot;,&quot;label&quot;:&quot;Ravandi_2025_ato_iv_treatment_median&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_arsenic_trioxide/ArsenicTrioxide_Ravandi2025_ato_iv_treatment_median.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ArsenicTrioxide_Ravandi2025_sy_2101_oral_fasted_treatment_n&quot;,&quot;label&quot;:&quot;Ravandi_2025_sy_2101_oral_fasted_treatment_n&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_arsenic_trioxide/ArsenicTrioxide_Ravandi2025_sy_2101_oral_fasted_treatment_n.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ArsenicTrioxide_Ravandi2025_sy_2101_oral_fed_treatment_media&quot;,&quot;label&quot;:&quot;Ravandi_2025_sy_2101_oral_fed_treatment_median&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_arsenic_trioxide/ArsenicTrioxide_Ravandi2025_sy_2101_oral_fed_treatment_media.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ArsenicTrioxide_Wang2020_reference&quot;,&quot;label&quot;:&quot;Wang_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_arsenic_trioxide/ArsenicTrioxide_Wang2020_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;ArsenicTrioxide_Ni1998_reference&quot;,&quot;label&quot;:&quot;Ni_1998_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_arsenic_trioxide/ArsenicTrioxide_Ni1998_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;ArsenicTrioxide_Ravandi2025_sy_2101_oral_fasted_treatment_n&quot;,&quot;label&quot;:&quot;Ravandi_2025_sy_2101_oral_fasted_treatment_n&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_arsenic_trioxide/ArsenicTrioxide_Ravandi2025_sy_2101_oral_fasted_treatment_n.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ArsenicTrioxide_Ravandi2020_reference&quot;,&quot;label&quot;:&quot;Ravandi_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_arsenic_trioxide/ArsenicTrioxide_Ravandi2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ArsenicTrioxide_Ravandi2025_ato_iv_treatment_median&quot;,&quot;label&quot;:&quot;Ravandi_2025_ato_iv_treatment_median&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_arsenic_trioxide/ArsenicTrioxide_Ravandi2025_ato_iv_treatment_median.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ArsenicTrioxide_Ravandi2025_sy_2101_oral_fed_treatment_media&quot;,&quot;label&quot;:&quot;Ravandi_2025_sy_2101_oral_fed_treatment_median&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_arsenic_trioxide/ArsenicTrioxide_Ravandi2025_sy_2101_oral_fed_treatment_media.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ArsenicTrioxide_Wang2020_reference&quot;,&quot;label&quot;:&quot;Wang_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_arsenic_trioxide/ArsenicTrioxide_Wang2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Arsenic trioxide — `ArsenicTrioxide_Ni1998_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span>
+> ## <span class="pk-badge pk-badge--blue">Simulated</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
-
-<div class="pk-model-meta" hidden drug="Arsenic trioxide" model-id="ArsenicTrioxide_Ni1998_reference" status="extracted" stale="false" population="relapsed acute promyelocytic leukemia (APL) patients" measured-compound="Arsenic" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Arsenic trioxide" model-id="ArsenicTrioxide_Ni1998_reference" status="simulated" stale="false" population="relapsed acute promyelocytic leukemia (APL) patients" measured-compound="Arsenic" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Ni J, Chen G, Shen Z, Li X, Liu H, Huang Y et al. Pharmacokinetics of intravenous arsenic trioxide in the treatment of acute promyelocytic leukemia. Chinese medical journal 111(12):1107–1110 (1998).
@@ -45,7 +43,7 @@ Ni J, Chen G, Shen Z, Li X, Liu H, Huang Y et al. Pharmacokinetics of intravenou
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.909). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.909). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,9 +53,13 @@ Ni J, Chen G, Shen Z, Li X, Liu H, Huang Y et al. Pharmacokinetics of intravenou
 
 ### Reviewer guidance
 
+**Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is arsenic trioxide's own; they describe Arsenic.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of tp: this record has none, the second reading 4. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -137,6 +139,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C9_phys_window_Q22 | pass | clearance within physiological range | 1.43 L/h | ['Ni_1998:abstract'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 3.83 L | ['Ni_1998:abstract'] |
 
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=Arsenic) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check | pass |  | verdict partial; agreement 0.909 (10 of 11 compared fields agree, 1 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.909 | a second reader did not contradict the extraction |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -157,6 +171,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_arsenic_trioxide/ArsenicTrioxide_Ni1998_reference/ArsenicTrioxide_Ni1998_reference_matlab_simbio.zip" download>ArsenicTrioxide_Ni1998_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_arsenic_trioxide/ArsenicTrioxide_Ni1998_reference/ArsenicTrioxide_Ni1998_reference_sbml.zip" download>ArsenicTrioxide_Ni1998_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_arsenic_trioxide/ArsenicTrioxide_Ni1998_reference/ArsenicTrioxide_Ni1998_reference_cellml.zip" download>ArsenicTrioxide_Ni1998_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

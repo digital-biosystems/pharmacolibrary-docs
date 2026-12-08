@@ -31,12 +31,16 @@ Park S, Song SS, Jung W, Yun HY, Lee S, Kang SW et al. Mechanistic &lt;i&gt;in v
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vmax_diclofenac equation_variable_diclofenac 1_diclofenac v_diclofenac"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | vmax_p | Vmax | 0.0631 | h−1 | 20 |
 | beta_p | equation variable | -3.3 | - |  |
 | alpha | λ1 | 1.565 | h−1 |  |
 | each | V | 10.0 | L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_diclofenac/Diclofenac_Park2025_final_estimate/Diclofenac_Park2025_final_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -151,5 +155,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdiclofenac%5D%20Diclofenac_Park2025_final_estimate&body=Drug%3A%20diclofenac%0ARecord%3A%20Diclofenac_Park2025_final_estimate%0APaper%3A%20Park_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_diclofenac/Diclofenac_Park2025_final_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdiclofenac%5D%20Diclofenac_Park2025_final_estimate&amp;body=Drug%3A%20diclofenac%0ARecord%3A%20Diclofenac_Park2025_final_estimate%0APaper%3A%20Park_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_diclofenac%2FDiclofenac_Park2025_final_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 13:08 UTC</sub>

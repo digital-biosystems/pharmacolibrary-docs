@@ -13,9 +13,25 @@ Bulevirtide is a synthetic peptide antiviral medication used to treat chronic he
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q98139660](https://www.wikidata.org/wiki/Q98139660), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| bulevirtide | parent | 5398.95 | C248H355N65O72 | PubChem | [134687648](https://pubchem.ncbi.nlm.nih.gov/compound/134687648) | VelezdeMendizabal_2024_PAGE |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [VelezdeMendizabal_2024_PAGE_reference](drugs/drug_bulevirtide/Bulevirtide_VelezdeMendizabal2024_reference.md) | — | 1-compartment (no model) | 1 | Nieves Velez de Mendizabal et al., A circular PK/PD/PK model explains the…, PAGE (2024) | — |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [VelezdeMendizabal_2024_PAGE_bile_salts](drugs/drug_bulevirtide/pd_VelezdeMendizabal_2024_PAGE_bile_salts.md) | bile salts ← bulevirtide · indirect response — drug inhibits the loss of bile salts | — | Nieves Velez de Mendizabal et al., A circular PK/PD/PK model explains the…, PAGE (2024) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -29,14 +45,24 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 17:23 | 0:03 | 0/0/0 | 0/0/0 | 0/0/0 | 4,677/152 | einfracz / qwen3.8-27b | 2 | 2/0 | 2/0 | 0 |
+| 2026-12-07 05:46 | 0:00 | 1/0/0 | 1/0/0 | 0/0/0 | 3,580/34 | einfracz / qwen3.8-27b | 2 | 2/0 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 3 matched, 3 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 1  ·  **relevant:** 1
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `VelezdeMendizabal_2024_PAGE.pdf` | Nieves Velez de Mendizabal et al., A circular PK/PD/PK model explains the…, PAGE (2024) | popPK | 10 |  |  | The study reports a population PK model for bulevirtide in humans with specific numeric values for linear clearance (0.905 L/h) and model parameters, though full volume and non-linear clearance estimates are not explicitly listed in the text. |
+
+<sub>queue written 2026-12-07 05:46 UTC</sub>
 
 ## Screened and excluded
 
@@ -52,4 +78,4 @@ _not available_
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbulevirtide%5D&amp;body=Drug%3A%20bulevirtide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bulevirtide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 05:46 UTC</sub>

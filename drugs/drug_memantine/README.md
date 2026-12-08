@@ -39,7 +39,7 @@ Memantine is an anti-dementia medication used to treat moderate-to-severe Alzhei
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 13:48 | 0:51 | 0/2/0 | 1/0/0 | 0/0/0 | 43,922/5,860 | einfracz / qwen3.8-27b | 9 | 2/7 | 8/1 | 0 |
+| 2026-12-07 19:33 | 0:00 | 0/2/0 | 1/0/0 | 0/0/0 | 1,193/71 | einfracz / qwen3.8-27b | 9 | 2/7 | 8/1 | 0 |
 
 ## Coverage
 
@@ -50,20 +50,19 @@ Memantine is an anti-dementia medication used to treat moderate-to-severe Alzhei
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Kornhuber_2007.pdf` | Kornhuber J et al., Memantine pharmacotherapy: a naturalist…, Clinical pharmacokinetics (2007) | popPK | 10 | [10.2165/00003088-200746070-00005](https://doi.org/10.2165/00003088-200746070-00005) | [17596105](https://pubmed.ncbi.nlm.nih.gov/17596105) | Population PK (NONMEM two-compartment) study in memantine patients with the final CL/F regression equation given numerically in the abstract; other parameters (V, ka) not shown but CL values are present. |
-| `Noetzli_2013.pdf` | Noetzli M et al., Population pharmacokinetic study of mem…, Clinical pharmacokinetics (2013) | popPK | 10 | [10.1007/s40262-013-0032-2](https://doi.org/10.1007/s40262-013-0032-2) | [23371894](https://pubmed.ncbi.nlm.nih.gov/23371894) | Population PK model of memantine in 108 patients with CL reported (5.2 L/h, 27% IIV); other parameters (V, covariate model coefficients) not shown in the abstract. |
-| `Prieto_2014.pdf` | Prieto E et al., Vitreous pharmacokinetics and bioavaila…, Journal of ocular pharmacol… (2014) | popPK | 8 | [10.1089/jop.2013.0193](https://doi.org/10.1089/jop.2013.0193) | [24597794](https://pubmed.ncbi.nlm.nih.gov/24597794) | PK study of memantine in rabbits with compartmental model, but numeric parameters (half-life, etc.) are not given in the evidence beyond bioavailability values. |
+| `Carrothers_2014_ACoP.pdf` | Timothy J Carrothers et al., A Population Pharmacokinetic (PPK) Mode… (2014) | popPK | 10 |  |  | The abstract describes a population PK model but provides no numeric parameter values (CL, V, ka), stating only that weight was the covariate without listing the specific coefficients or central estimates. |
 
-<sub>queue written 2026-10-13 13:47 UTC</sub>
+<sub>queue written 2026-12-07 19:33 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Carrothers_2014_ACoP | relevant | 10 | 2 | The abstract describes a population PK model but provides no numeric parameter values (CL, V, ka), stating only that weight was the covariate without listing the specific coefficients or central estimates. |
 | popPK | Chapp_2019 | irrelevant | 0 | 0 | In-vitro cell study where memantine is only a co-applied NMDAR blocker; no PK parameters reported. |
 | popPK | Chayrov_2022 | irrelevant | 0 | 0 | This is a synthesis/neuroprotection/solubility study of memantine derivatives with no PK disposition parameters (no CL, V, half-life, or PK model) reported. |
 | popPK | Chen_2025 | irrelevant | 0 | 0 | This is an observational registry study of cognitive trajectories (MMSE) with memantine as treatment, not a PK study; no disposition parameters are reported. |
@@ -86,5 +85,5 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmemantine%5D&body=Drug%3A%20memantine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_memantine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmemantine%5D&amp;body=Drug%3A%20memantine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_memantine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 03:01 UTC</sub>

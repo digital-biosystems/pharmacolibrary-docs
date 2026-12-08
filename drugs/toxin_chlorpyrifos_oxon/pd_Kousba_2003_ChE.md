@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The model describes a TMDD mechanism where chlorpyrifos_oxon inhibits BuChE activity via an inhibitory rate constant of 9 nM(-1) h(-1) and a reactivation rate constant of 0.070 h(-1), with a total BuChE active site concentration of 1.20 fmol ml(-1) saliva.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Kousba_2003`
 - **model family:** `tmdd`
 - **driver:** `not_resolved`

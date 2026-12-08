@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Pyriproxyfen concentrations applied to papers reduce adult emergence (EI) in female Aedes aegypti mosquitoes, with the paper describing a concentration-dependent inhibition where the EI50 is 0.0001% and the Hill slope is 0.20. The paper does not specify the underlying pharmacodynamic mechanism (e.g., inhibition of production vs. elimination), only reporting the empirical concentration-response relationship.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Yadav_2019`
 - **model family:** `linear`
 - **driver:** `not_resolved`

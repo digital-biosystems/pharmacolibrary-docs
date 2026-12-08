@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Bifenthrin&quot;,&quot;href&quot;:&quot;drugs/toxin_bifenthrin/&quot;},{&quot;label&quot;:&quot;Akyeampong_2022 \u00b7 PD Acute lower respiratory infection (ALRI)&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bifenthrin_Mohd2018_reference&quot;,&quot;label&quot;:&quot;Mohd_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bifenthrin/Bifenthrin_Mohd2018_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Akyeampong_2022_ALRI&quot;,&quot;label&quot;:&quot;Akyeampong_2022 \u00b7 ALRI&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_bifenthrin/pd_Akyeampong_2022_ALRI.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Akyeampong_2022_URI&quot;,&quot;label&quot;:&quot;Akyeampong_2022 \u00b7 URI&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_bifenthrin/pd_Akyeampong_2022_URI.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bifenthrin_Mohd2018_reference&quot;,&quot;label&quot;:&quot;Mohd_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_bifenthrin/Bifenthrin_Mohd2018_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Akyeampong_2022_ALRI&quot;,&quot;label&quot;:&quot;Akyeampong_2022 \u00b7 ALRI&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_bifenthrin/pd_Akyeampong_2022_ALRI.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Akyeampong_2022_URI&quot;,&quot;label&quot;:&quot;Akyeampong_2022 \u00b7 URI&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_bifenthrin/pd_Akyeampong_2022_URI.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Acute lower respiratory infection (ALRI) — PD  <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.4). Primary extraction retained.">cross-check: disputed</span>
@@ -17,6 +17,10 @@
 **As extracted:** Bifenthrin (concentrations from the PK model of Gammon_2015) drives Acute lower respiratory infection (ALRI): direct linear effect.
 
 **Model:** Model and browser simulation available in **Models** and **Simulation**.
+
+> The paper reports that a binary exposure to bifenthrin concentrations greater than 0.5 µg/L in urine is associated with an increased risk of acute lower respiratory infection (ALRI), but it does not describe a pharmacodynamic mechanism (e.g., Emax, inhibitory effect) or provide specific potency parameters like IC50 or EC50.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Akyeampong_2022`
 - **model family:** `linear`
@@ -108,6 +112,7 @@ Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_bifenthrin/Bifenthrin_Akyeampong2022_PD_alri/Bifenthrin_Akyeampong2022_PD_alri_sbml.zip" download>Bifenthrin_Akyeampong2022_PD_alri_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_bifenthrin/Bifenthrin_Akyeampong2022_PD_alri/Bifenthrin_Akyeampong2022_PD_alri_cellml.zip" download>Bifenthrin_Akyeampong2022_PD_alri_cellml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PD_LinearSweep.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

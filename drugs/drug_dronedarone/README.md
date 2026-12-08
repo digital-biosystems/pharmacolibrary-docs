@@ -56,7 +56,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-08 17:49 | 10:58 | 0/0/0 | 5/2/0 | 0/0/2 | 186,622/13,354 | ollama / qwen3.8:27b-mtp-q8_0 | 29 | 22/11 | 11/18 | 0 |
+| 2026-12-07 18:51 | 0:00 | 0/0/0 | 5/2/0 | 0/0/2 | 1,157/74 | einfracz / qwen3.8-27b | 29 | 22/11 | 11/18 | 0 |
 
 ## Coverage
 
@@ -67,15 +67,16 @@ _not available_
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Britz_2016_PAGE.pdf` | Hannah Britz et al., Physiologically-Based Pharmacokinetic (…, PAGE (2016) | popPK | 10 |  |  | The paper describes a quantitative PBPK model of dronedarone's pharmacokinetics, but specific numeric parameter values (CL, V, ka, etc.) are not provided in the abstract text. |
 | `de_2022.pdf` | de Souza TG et al., Effects of amiodarone, amioder, and dro…, Parasitology research (2022) | pd | 4 | [10.1007/s00436-022-07521-8](https://doi.org/10.1007/s00436-022-07521-8) | [35435511](https://www.ncbi.nlm.nih.gov/pubmed/35435511) | metadata signals extractable PD data (IC50) |
 | `Wang_2022.pdf` | Wang CC et al., Functional Analysis of Wild-Type and 27…, Current drug metabolism (2022) | pgx | 8 | [10.2174/1389200223666220613153917](https://doi.org/10.2174/1389200223666220613153917) | [35702776](https://www.ncbi.nlm.nih.gov/pubmed/35702776) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Wen_2022.pdf` | Wen HN et al., Predicting drug-drug interactions with…, Thrombosis research (2022) | pgx | 7 | [10.1016/j.thromres.2022.08.007](https://doi.org/10.1016/j.thromres.2022.08.007) | [35985100](https://www.ncbi.nlm.nih.gov/pubmed/35985100) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-08 17:47 UTC</sub>
+<sub>queue written 2026-12-07 18:51 UTC</sub>
 
 ## Screened and excluded
 
@@ -89,6 +90,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Baek_2019 | not_relevant | 0 | 0 | The study focuses exclusively on pharmacokinetics (PK) and dose proportionality in rats, with no pharmacodynamic (PD) or exposure-response data reported. |
 | PGx | Bai_2020 | not_relevant | 0 | 0 | The study investigates the effect of flavonoids on CYP3A4 activity and dronedarone PK in animals, but does not report any pharmacogenomic effects (gene variants/genotypes) on PK or PD parameters. |
 | popPK | Bogdan_2011 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of ion channel effects and does not report pharmacokinetic parameters. |
+| popPK | Britz_2016_PAGE | relevant | 10 | 0 | The paper describes a quantitative PBPK model of dronedarone's pharmacokinetics, but specific numeric parameter values (CL, V, ka, etc.) are not provided in the abstract text. |
 | PGx | Chen_2018 | not_relevant | 0 | 0 | The study investigates the role of CYP enzymes in dronedarone metabolism and toxicity in cell lines, but does not report pharmacogenomic effects of specific gene variants on PK or PD parameters in humans. |
 | PGx | Chen_2021 | not_relevant | 0 | 0 | The paper characterizes CYP-overexpressing cell lines and tests their stability using dronedarone as a toxicity probe, but does not report pharmacogenomic effects of human gene variants on dronedarone PK/PD parameters. |
 | popPK | Chen_2021_2 | irrelevant | 0 | 0 | The paper is a mechanistic study on NLRP3 inhibition and does not report any pharmacokinetic parameters for dronedarone. |
@@ -161,5 +163,5 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdronedarone%5D&body=Drug%3A%20dronedarone%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_dronedarone/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdronedarone%5D&amp;body=Drug%3A%20dronedarone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dronedarone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

@@ -16,9 +16,26 @@
 
 <p><small>Source: <a href="https://go.drugbank.com/drugs/DB01005">DrugBank DB01005</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| hydroxyurea | parent | 76.0547 | CH4N2O2 | DrugBank | [3657](https://pubchem.ncbi.nlm.nih.gov/compound/3657) | Lezzar_2017_PAGE |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lezzar_2017_PAGE_reference](drugs/drug_hydroxyurea/Hydroxyurea_Lezzar2017_reference.md) | — | 2-compartment (no model) | 5 | Lezzar S. et al., Population pharmacokinetics and pharmac…, PAGE (2017) | — |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lezzar_2017_PAGE_HbF](drugs/drug_hydroxyurea/pd_Lezzar_2017_PAGE_HbF.md) | HbF% ← hydroxyurea · indirect response — drug stimulates the production of HbF% | — | Lezzar S. et al., Population pharmacokinetics and pharmac…, PAGE (2017) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lezzar_2017_PAGE_MCV](drugs/drug_hydroxyurea/pd_Lezzar_2017_PAGE_MCV.md) | mean corpuscular volume ← hydroxyurea · indirect response — drug inhibits the loss of mean corpuscular volume | — | Lezzar S. et al., Population pharmacokinetics and pharmac…, PAGE (2017) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -32,13 +49,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:12 | 0:00 | 0/0/0 | 0/0/0 | 0/0/0 | 1,866/70 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 17:59 | 0:49 | 1/0/0 | 2/0/0 | 0/0/0 | 16,052/6,871 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 49 matched, 10 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -47,9 +64,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Mwesigwa_2026_PAGE.pdf` | Neville Mwesigwa et al., Prediction of Hydroxyurea Pharmacokinet…, PAGE (2026) | popPK | 6 |  |  | The paper is a PBPK simulation that reports exposure (AUC) for hydroxyurea, which supports but does not explicitly provide standard disposition parameter values like CL or Vd. |
+| `Lezzar_2017_PAGE.pdf` | Lezzar S. et al., Population pharmacokinetics and pharmac…, PAGE (2017) | popPK | 10 |  |  | The paper provides a complete population PK model for hydroxyurea in humans with all quantitative parameters (CL/F, V2/F, Q, V3/F, Ka) explicitly stated in the results. |
 
-<sub>queue written 2026-12-07 00:12 UTC</sub>
+<sub>queue written 2026-12-07 17:58 UTC</sub>
 
 ## Screened and excluded
 
@@ -62,4 +79,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bhydroxyurea%5D&amp;body=Drug%3A%20hydroxyurea%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_hydroxyurea%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 17:58 UTC</sub>

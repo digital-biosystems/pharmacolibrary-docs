@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01A&quot;,&quot;href&quot;:&quot;atc/J01A.md&quot;},{&quot;label&quot;:&quot;tigecycline&quot;,&quot;href&quot;:&quot;drugs/drug_tigecycline/&quot;},{&quot;label&quot;:&quot;Luo_2023 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tigecycline_Song2024_crrt&quot;,&quot;label&quot;:&quot;Song_2024_crrt&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tigecycline/Tigecycline_Song2024_crrt.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tigecycline_Song2024_non_crrt&quot;,&quot;label&quot;:&quot;Song_2024_non_crrt&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tigecycline/Tigecycline_Song2024_non_crrt.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Deshpande_2025_bacterial_burden&quot;,&quot;label&quot;:&quot;Deshpande_2025 \u00b7 bacterial burden&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_tigecycline/pd_Deshpande_2025_bacterial_burden.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Deshpande_2025_bacterial_burden_2&quot;,&quot;label&quot;:&quot;Deshpande_2025 \u00b7 bacterial burden&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_tigecycline/pd_Deshpande_2025_bacterial_burden_2.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tigecycline_BorsukDeMoor2018_nlmixr2lib&quot;,&quot;label&quot;:&quot;BorsukDeMoor_2018_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tigecycline/Tigecycline_BorsukDeMoor2018_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tigecycline_Luo2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Luo_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tigecycline/Tigecycline_Luo2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tigecycline_Song2024_crrt&quot;,&quot;label&quot;:&quot;Song_2024_crrt&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tigecycline/Tigecycline_Song2024_crrt.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tigecycline_Song2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Song_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tigecycline/Tigecycline_Song2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tigecycline_Song2024_non_crrt&quot;,&quot;label&quot;:&quot;Song_2024_non_crrt&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tigecycline/Tigecycline_Song2024_non_crrt.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tigecycline_Yang2021_nlmixr2lib&quot;,&quot;label&quot;:&quot;Yang_2021_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tigecycline/Tigecycline_Yang2021_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tigecycline_Borsuk2017_reference&quot;,&quot;label&quot;:&quot;Borsuk_2017_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tigecycline/Tigecycline_Borsuk2017_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Deshpande_2025_bacterial_burden&quot;,&quot;label&quot;:&quot;Deshpande_2025 \u00b7 bacterial burden&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_tigecycline/pd_Deshpande_2025_bacterial_burden.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Deshpande_2025_bacterial_burden_2&quot;,&quot;label&quot;:&quot;Deshpande_2025 \u00b7 bacterial burden&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_tigecycline/pd_Deshpande_2025_bacterial_burden_2.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -33,12 +33,12 @@ Luo X, Wang S, Li D, Wen J, Sun N, Fan G. Population pharmacokinetics of tigecyc
 
 <div class="pk-prov-rows" hidden data-keys="cl_tigecycline q2_tigecycline equation_variable_tigecycline v_tigecycline"></div>
 
-| label | parameter | value | unit |
-|---|---|---|---|
-| Theta1 | CL | 8.75 | L/h |
-| Theta2 | Q2 | 54.7 | L/h |
-| Theta4 | equation variable | 0.0033 |  |
-| volume | V | 364.0 | mL |
+| label | parameter | value | unit | RSE% |
+|---|---|---|---|---|
+| Theta1 | CL | 11.30 | L/h | 3.54 |
+| Theta2 | Q2 | 105.00 |  | 4.47 |
+| Theta3 | equation variable | 0.14 |  | 7.14 |
+| volume | V | 364.0 | mL |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tigecycline/Tigecycline_Luo2023_reference/Tigecycline_Luo2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -56,7 +56,7 @@ Luo X, Wang S, Li D, Wen J, Sun N, Fan G. Population pharmacokinetics of tigecyc
 
 **C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-Extracted — tigecycline: CL 8.75 L/h, Q2 54.7 L/h, V 364 mL.
+Extracted — tigecycline: CL 11.3 L/h, Q2 105, V 364 mL.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[theta1].value`: this record has 8.75, the second reading 11.30; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -64,25 +64,24 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
-|---|---|---|---|---|---|---|---|---|
-| Theta1 | `Q22` · CL | 8.75 | L/h | 2.431e-06 | m3/s | L/h | llm (0.6) | T2:row2:col1, T2:row2:col2, T2:row2:col3, T2:row2:col4 |
-| Theta2 | `Q99` · Q2 | 54.7 | L/h | 1.519e-05 | m3/s | L/h | llm (0.6) | T2:row3:col1, T2:row3:col2, T2:row3:col3, T2:row3:col4 |
-| Theta4 | `Q900` · equation variable | 0.0033 |  |  |  |  | llm (0.6) | T2:row5:col1, T2:row5:col2, T2:row5:col3, T2:row5:col4 |
-| volume | `Q61` · V | 364.0 | mL | 0.000364 | m3 | L | review_gapfill (0.7) | Deshpande_2025:review |
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source |
+|---|---|---|---|---|---|---|---|---|---|
+| Theta1 | `Q22` · CL | 11.30 | L/h | 3.139e-06 | m3/s | L/h | 3.54 | llm_confirmed (0.6) | T2:row2:col1, T2:row2:col2, T2:row2:col3, T2:row2:col4 |
+| Theta2 | `Q99` · Q2 | 105.00 |  |  |  |  | 4.47 | llm (0.6) | T2:row3:col1, T2:row3:col2, T2:row3:col3, T2:row3:col4 |
+| Theta3 | `Q900` · equation variable | 0.14 |  | 0.14 |  |  | 7.14 | llm_corrected (0.6) | T2:row4:col1, T2:row4:col2, T2:row4:col3, T2:row4:col4 |
+| volume | `Q61` · V | 364.0 | mL | 0.000364 | m3 | L |  | review_gapfill (0.7) | Deshpande_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>RSE%</code></td><td>Reported relative standard error (%).</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ## Departures & gaps
 
 **Interpretation flags:**
-- column 'relative bias(%)' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
-- dropped unlinked row (NIL): 'Theta3' — extend the ontology if this is a real PK parameter (source ['T2:row4:col1', 'T2:row4:col2', 'T2:row4:col3', 'T2:row4:col4'])
-- implicit units: 'Theta1' → L/h (from the paper text: "The abstract states: 'The population-typical values of CL and Vd in the final model were 11.30 ± 3.54 L/h and 105.00 ± 4")
-- implicit units: 'Theta2' → L/h (from the popPK convention: "The text describes the final model as a 'one-compartment linear model'. Theta2 is defined in the table caption as 'distr")
+- dropped unlinked row (NIL): 'Theta4' — extend the ontology if this is a real PK parameter (source ['T2:row5:col1', 'T2:row5:col2', 'T2:row5:col3', 'T2:row5:col4'])
+- implicit units: 'Theta1' → L/h (from the paper text: "The text states: 'The population-typical values of CL and Vd in the final model were 11.30 ± 3.54 L/h and 105.00 ± 4.47 ")
+- implicit units: 'Theta2' — the LLM proposed 'L', whose dimension does not fit Q99; left unset
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=tigecycline
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - gap-filled Q61 (V) from Deshpande_2025's review values (primary lacked it)
@@ -128,10 +127,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['T2:row2:col1', 'T2:row2:col2', 'T2:row2:col3', 'T2:row2:col4'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Deshpande_2025:review'] |
-| C5_dimension_Q99 | pass | [length] ** 3 / [time] |  | ['T2:row3:col1', 'T2:row3:col2', 'T2:row3:col3', 'T2:row3:col4'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 8.75 | ['T2:row2:col1', 'T2:row2:col2', 'T2:row2:col3', 'T2:row2:col4'] |
+| C5_unit_missing_Q99 | fail | [length] ** 3 / [time] |  | ['T2:row3:col1', 'T2:row3:col2', 'T2:row3:col3', 'T2:row3:col4'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 11.3 | ['T2:row2:col1', 'T2:row2:col2', 'T2:row2:col3', 'T2:row2:col4'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 8.75 L/h | ['T2:row2:col1', 'T2:row2:col2', 'T2:row2:col3', 'T2:row2:col4'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 11.3 L/h | ['T2:row2:col1', 'T2:row2:col2', 'T2:row2:col3', 'T2:row2:col4'] |
 | C9_phys_window_Q61 | fail | volume within physiological range | 0.364 L | ['Deshpande_2025:review'] |
 
 <details class="legend">

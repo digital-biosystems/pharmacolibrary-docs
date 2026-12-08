@@ -38,7 +38,7 @@ Kabasakal L, Atay S, Vural VA, Ozker K, Sönmezoglu K, Demir M et al. Evaluation
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.222). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,7 +52,7 @@ Kabasakal L, Atay S, Vural VA, Ozker K, Sönmezoglu K, Demir M et al. Evaluation
 
 A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — technetium 99mtc ethylenedicysteine: t1/2z 98 min, fu 62.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has technetium_99mtc_ethylenedicysteine, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has technetium_99mtc_ethylenedicysteine, the second reading technetium-99m-ethylenedicysteine; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -93,20 +93,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.2 (2/10 fields) | 8 |
+| `gpt-oss-120b` | not confirmed | 0.222 (2/9 fields) | 7 |
 
-<details><summary>8 field discrepancies</summary>
+<details><summary>7 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[200 mbq 99mtc-ec]` |  | 200 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[60 min]` |  | 60 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[clearance half-life of 99mtc-ec]` |  | 98 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[clearance half-lives of 99mtc-ec]` | 98 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[protein binding of 99mtc-ec]` |  | 33 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[protein binding of oih]` | 62 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | technetium_99mtc_ethylenedicysteine | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | technetium_99mtc_ethylenedicysteine | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[r]` |  | 0.93 | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | technetium_99mtc_ethylenedicysteine | technetium-99m-ethylenedicysteine | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | technetium_99mtc_ethylenedicysteine | technetium-99m-ethylenedicysteine | mismatch |
 
 </details>
 
@@ -157,5 +156,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btechnetium_99mtc_ethylenedicysteine%5D%20Technetium99mtcEthylenedicysteine_Kabasakal1995_reference&body=Drug%3A%20technetium_99mtc_ethylenedicysteine%0ARecord%3A%20Technetium99mtcEthylenedicysteine_Kabasakal1995_reference%0APaper%3A%20Kabasakal_1995%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_technetium_99mtc_ethylenedicysteine/Technetium99mtcEthylenedicysteine_Kabasakal1995_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btechnetium_99mtc_ethylenedicysteine%5D%20Technetium99mtcEthylenedicysteine_Kabasakal1995_reference&amp;body=Drug%3A%20technetium_99mtc_ethylenedicysteine%0ARecord%3A%20Technetium99mtcEthylenedicysteine_Kabasakal1995_reference%0APaper%3A%20Kabasakal_1995%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_technetium_99mtc_ethylenedicysteine%2FTechnetium99mtcEthylenedicysteine_Kabasakal1995_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 07:24 UTC</sub>

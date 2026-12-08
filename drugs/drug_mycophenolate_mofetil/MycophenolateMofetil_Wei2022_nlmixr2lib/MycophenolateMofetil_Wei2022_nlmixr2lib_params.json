@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "MycophenolateMofetil_Wei2022_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.4334947
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 4.111111111111111e-06,
+  "F": 1.0,
+  "MM": 0.4334947,
+  "Tlag": 0.0,
+  "VdPerKg": 8.585714285714285e-05,
+  "VdpPerKg": 0.003842857142857143,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 4.277777777777778e-06,
+  "k21": 4.277777777777778e-06,
+  "ka": 0.0005611111111111111,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 1487.830803071206
+ },
+ "reference_peaks": {
+  "C_central": 0.003593266184883686
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

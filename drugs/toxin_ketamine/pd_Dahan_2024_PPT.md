@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> S- and R-ketamine, along with S- and R-norketamine, increase pain pressure threshold (PPT) via an effect compartment mechanism with a blood effect-site equilibration half-life of 13.2 min. The model uses proportional stimulation with a shape factor of 2.4, where S-ketamine increases PPT by 100% at 0.47 nmol/mL and S-norketamine at 0.25 nmol/mL, while R-isomers have a potency factor of 0.52 relative to the S-isomers.
+> S-ketamine, R-ketamine, S-norketamine, and R-norketamine concentrations (in nmol/mL) drive Pain Pressure Threshold (PPT, in N) through an effect-compartment model with a blood-to-effect-site equilibration half-life of 13.2 min. The mechanism is a proportional stimulation effect where the total effect is the sum of individual sigmoidal terms (shape factor γ = 2.4) with C100 values of 0.47 nmol/mL for S-ketamine and 0.25 nmol/mL for S-norketamine, assuming a potency factor of 0.52 for the R-isomers relative to the S-isomers.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Dahan_2024`
 - **model family:** `effect_compartment`
@@ -63,6 +63,7 @@ Dahan A et al., Nitric Oxide Donor Sodium Nitroprusside…, ACS pharmacology & t
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -74,5 +75,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bketamine%5D%20pd_Dahan_2024_PPT&body=Drug%3A%20ketamine%0ARecord%3A%20pd_Dahan_2024_PPT%0APaper%3A%20Dahan_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ketamine/pd_Dahan_2024_PPT%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bketamine%5D%20pd_Dahan_2024_PPT&amp;body=Drug%3A%20ketamine%0ARecord%3A%20pd_Dahan_2024_PPT%0APaper%3A%20Dahan_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ketamine%2Fpd_Dahan_2024_PPT%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Ketamine](drugs/toxin_ketamine/)</sub>

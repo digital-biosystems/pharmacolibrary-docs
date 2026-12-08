@@ -29,6 +29,8 @@ Zhou L, Yamamoto PA, Walker M, Conchon Costa AC, Lauretti GR, Dach F et al. Gaba
 <figure class="pk-models-diagram"><img src="drugs/toxin_gabapentin/Gabapentin_Zhou2026_reference/Gabapentin_Zhou2026_reference.svg" alt="Gabapentin_Zhou2026_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="tlag_gabapentin kabs_gabapentin cl_f_gabapentin v1_f_gabapentin q_gabapentin v2_f_gabapentin theta_cl_f_egfr_power_gabapentin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | tlag (h) | tlag | 0.34 | h | 8.03 | 0.52 (14.23% RSE) |
@@ -38,6 +40,8 @@ Zhou L, Yamamoto PA, Walker M, Conchon Costa AC, Lauretti GR, Dach F et al. Gaba
 | Q (L/h) | Q | 6.58 | L/h | 18.68 | 0.64 (16.19% RSE) |
 | V2/F (L) | V2/F | 357.67 | L | 31.27 |  |
 | theta_cl_f_egfr_power | theta_cl_f_egfr_power | 1.34 |  | 24.38 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_gabapentin/Gabapentin_Zhou2026_reference/Gabapentin_Zhou2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 
@@ -198,6 +202,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_gabapentin/Gabapentin_Zhou2026_reference/Gabapentin_Zhou2026_reference_matlab_simbio.zip" download>Gabapentin_Zhou2026_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_gabapentin/Gabapentin_Zhou2026_reference/Gabapentin_Zhou2026_reference_sbml.zip" download>Gabapentin_Zhou2026_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_gabapentin/Gabapentin_Zhou2026_reference/Gabapentin_Zhou2026_reference_cellml.zip" download>Gabapentin_Zhou2026_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -217,8 +222,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 0.0002 | kg |
 | input | model | `Cl` | 2.822e-06 | m3/s |
 | input | model | `VdPerKg` | 0.0002594 | m3/kg |
-| input | model | `k12` | 0.0001006 | 1/s |
-| input | model | `k21` | 5.11e-06 | 1/s |
+| input | model | `k12` | 0.0001006 | m3/s |
+| input | model | `k21` | 5.11e-06 | m3/s |
 | input | model | `ka` | 3.889e-05 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
@@ -257,5 +262,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bgabapentin%5D%20Gabapentin_Zhou2026_reference&body=Drug%3A%20gabapentin%0ARecord%3A%20Gabapentin_Zhou2026_reference%0APaper%3A%20Zhou_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_gabapentin/Gabapentin_Zhou2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgabapentin%5D%20Gabapentin_Zhou2026_reference&amp;body=Drug%3A%20gabapentin%0ARecord%3A%20Gabapentin_Zhou2026_reference%0APaper%3A%20Zhou_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_gabapentin%2FGabapentin_Zhou2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 11:59 UTC</sub>

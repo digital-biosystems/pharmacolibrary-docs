@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The sum trough concentrations of risperidone and 9-hydroxyrisperidone (μg/L) are associated with a binary sedation response (defined as an ESS score ≥1) via an unspecified mechanism in the provided text. The study confirms this positive association through statistical modeling but does not report specific pharmacodynamic parameters such as IC50, EC50, or rate constants.
+> The paper reports that the sum trough concentration of risperidone and 9-hydroxyrisperpiderone (in μg/L) significantly predicts the binary response of sedation (defined as an ESS score of 1 or higher). No specific pharmacodynamic model, mechanism, or potency parameters (such as EC50 or Emax) are provided for this relationship.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Kloosterboer_2021`
 - **model family:** `unknown`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brisperidone%5D%20pd_Kloosterboer_2021_Sedation&body=Drug%3A%20risperidone%0ARecord%3A%20pd_Kloosterboer_2021_Sedation%0APaper%3A%20Kloosterboer_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_risperidone/pd_Kloosterboer_2021_Sedation%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brisperidone%5D%20pd_Kloosterboer_2021_Sedation&amp;body=Drug%3A%20risperidone%0ARecord%3A%20pd_Kloosterboer_2021_Sedation%0APaper%3A%20Kloosterboer_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_risperidone%2Fpd_Kloosterboer_2021_Sedation%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Risperidone](drugs/toxin_risperidone/)</sub>

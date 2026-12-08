@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 8000 mg parenteral (J01XX01)",
+ "model_id": "Fosfomycin_OrtizZacarias2018_nlmixr2lib_iv",
+ "molar_masses": {
+  "central.C": 0.138059
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 1.6133333333333333e-06,
+  "F": 1.0,
+  "MM": 0.138059,
+  "VdPerKg": 0.00014428571428571428,
+  "VdpPerKg": 0.00014000000000000001,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.008,
+  "k12": 4.266666666666667e-06,
+  "k21": 4.266666666666667e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.0000000662078
+ },
+ "reference_peaks": {
+  "central.C": 0.675446309213822
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

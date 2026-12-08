@@ -33,6 +33,8 @@ Gayrard V, Moreau J, Picard-Hagen N, Helies V, Marchand P, Antignac JP et al. Us
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_2_2_4_4_tetrabromodiphenyl_ether_bde_47 kel_2_2_4_4_tetrabromodiphenyl_ether_bde_47 q_2_2_4_4_tetrabromodiphenyl_ether_bde_47 kabs_2_2_4_4_tetrabromodiphenyl_ether_bde_47 fab_2_2_4_4_tetrabromodiphenyl_ether_bde_47"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | tvVc (L/kg) | V | 2.820971 | L/kg |
@@ -40,6 +42,8 @@ Gayrard V, Moreau J, Picard-Hagen N, Helies V, Marchand P, Antignac JP et al. Us
 | tvK12 (1/h) | Q | 0.083525 | 1/h |
 | tvKabs (1/h) | kabs | 0.019943 | 1/h |
 | tvf | Fab | 0.948991 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_tetrabromodiphenyl_ethers/TetrabromodiphenylEthers_Gayrard2021_reference/TetrabromodiphenylEthers_Gayrard2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -148,5 +152,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btetrabromodiphenyl_ethers%5D%20TetrabromodiphenylEthers_Gayrard2021_reference&body=Drug%3A%20tetrabromodiphenyl_ethers%0ARecord%3A%20TetrabromodiphenylEthers_Gayrard2021_reference%0APaper%3A%20Gayrard_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_tetrabromodiphenyl_ethers/TetrabromodiphenylEthers_Gayrard2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btetrabromodiphenyl_ethers%5D%20TetrabromodiphenylEthers_Gayrard2021_reference&amp;body=Drug%3A%20tetrabromodiphenyl_ethers%0ARecord%3A%20TetrabromodiphenylEthers_Gayrard2021_reference%0APaper%3A%20Gayrard_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_tetrabromodiphenyl_ethers%2FTetrabromodiphenylEthers_Gayrard2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 06:27 UTC</sub>

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> param_derived: model built from a non-compartmental / descriptive PK analysis, not a model the paper fitted.
+> cross_check_disputed; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="gliclazide" model-id="Gliclazide_Mim2023_reference" status="needs_review" stale="false" population="" measured-compound="gliclazide" parameterization="apparent" topology="2C"></div>
 
@@ -45,7 +45,7 @@ Mim SR, Hussein H, Vidadi S, Leisegang R, Karamchand S, Rambiritch V et al. Opti
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.72). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.64). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,11 +55,11 @@ Mim SR, Hussein H, Vidadi S, Leisegang R, Karamchand S, Rambiritch V et al. Opti
 
 ### Reviewer guidance
 
-**param_derived: model built from a non-compartmental / descriptive PK analysis, not a model the paper fitted.**
+**cross_check_disputed; x1_cross_check.**
 
 Extracted — gliclazide: CL/F 1.08 L/h, V/F 19.6 L, V2 8.78 L, Q 26.1 L/h, kabs 1.4 /h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q312: this record has none, the second reading 80.7; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q312: this record has none, the second reading 28.4; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -91,23 +91,25 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.72 (18/25 fields) | 7 |
+| `gpt-oss-120b` | not confirmed | 0.64 (16/25 fields) | 9 |
 
-<details><summary>7 field discrepancies</summary>
+<details><summary>9 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `values[Q312]` |  | 80.7 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q314]` |  | 13.5 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q312]` |  | 28.4 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q315]` |  | 11.9 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q316]` | 11.9 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q320]` |  | 0.591 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q321]` | 1.92 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q322]` |  | 1.92 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q325]` | 1.13 | 1.62 | mismatch |
 | `gpt-oss-120b` | `values[Q48]` |  | 0.965 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q87]` | 0.997 |  | only_one_extracted |
 
 </details>
 
@@ -137,16 +139,16 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
-| T3_output_variable | pass | C_central (measured=gliclazide) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 5 scholar param(s) emitted or defaulted | 5 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable | pass | C_central (measured=gliclazide) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.64 (16 of 25 compared fields agree, 8 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.64 | cross-check contradicted by a second reader: verdict disputed; agreement 0.64 (16 of 25 compared fields agree, 8 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

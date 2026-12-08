@@ -8,6 +8,14 @@
  "observables": [
   "central.C"
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Adehin_2019:discussion_prose",
+    "value_si": 0.005200000000000001
+   }
+  ]
+ },
  "parameters": {
   "Cl": 1.4180000000000002e-06,
   "F": 0.9,

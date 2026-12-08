@@ -6,15 +6,15 @@
  ],
  "parameters": {
   "E0": 0.0,
-  "EC50": 1.2,
+  "EC50": 0.0012,
   "Emax": 1.0,
-  "exposure_per_s": 1.0,
+  "exposure_per_s": 0.001,
   "gamma": 1.0
  },
  "reference_peaks": {},
  "reference_points": {
   "0": 0.0,
-  "1.2": 0.5
+  "0.0011999999999999997": 0.5
  },
  "stop_time": 12.0,
  "subtitle": "late I_Na (late I Na) against telmisartan concentration",
@@ -23,10 +23,10 @@
  "title": "Concentration–response simulated by the PD model",
  "units": {
   "EC50": {
-   "display_only": true,
+   "display_only": false,
    "display_unit": "μM",
-   "factor": 1.0,
-   "si_unit": "1"
+   "factor": 0.0009999999999999998,
+   "si_unit": "mol/m3"
   },
   "Emax": {
    "display_only": false,
@@ -35,18 +35,18 @@
    "si_unit": "1"
   },
   "exposure": {
-   "display_only": true,
+   "display_only": false,
    "display_unit": "μM",
-   "factor": 1.0,
-   "si_unit": "1"
+   "factor": 0.0009999999999999998,
+   "si_unit": "mol/m3"
   },
   "response_unit": "pA"
  },
  "x_axis": {
   "display_unit": "μM",
-  "factor": 1.0,
+  "factor": 0.0009999999999999998,
   "label": "telmisartan concentration",
-  "per_s": 1.0,
+  "per_s": 0.001,
   "variable": "exposure"
  },
  "y_axis": {

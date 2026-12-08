@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper does not describe a mechanistic pharmacodynamic model (e.g., Emax, effect compartment) but rather employs the pharmacokinetic/pharmacodynamic index fT&gt;MIC, which represents the fraction of time imipenem free concentrations exceed the minimum inhibitory concentration (MIC).
+> The paper describes a population PK model for imipenem and uses Monte Carlo simulations to determine the probability of target attainment (PTA) for the PK/PD index fT&gt;MIC (40% target), rather than fitting a specific PD mechanism or estimating potency parameters like EC50 or ke0. The study identifies renal function as the primary covariate affecting clearance and recommends dosing regimens (e.g., 1 g q6h or 1 g q8h) to achieve the fT&gt;MIC target.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Nguyen_2021`
 - **model family:** `unknown`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bimipenem%5D%20pd_Nguyen_2021_fT_MIC&body=Drug%3A%20imipenem%0ARecord%3A%20pd_Nguyen_2021_fT_MIC%0APaper%3A%20Nguyen_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_imipenem/pd_Nguyen_2021_fT_MIC%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bimipenem%5D%20pd_Nguyen_2021_fT_MIC&amp;body=Drug%3A%20imipenem%0ARecord%3A%20pd_Nguyen_2021_fT_MIC%0APaper%3A%20Nguyen_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_imipenem%2Fpd_Nguyen_2021_fT_MIC%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Imipenem](drugs/toxin_imipenem/)</sub>

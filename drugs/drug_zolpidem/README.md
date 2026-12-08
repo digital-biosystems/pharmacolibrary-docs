@@ -49,6 +49,8 @@ Zolpidem is a nonbenzodiazepine hypnotic used for the short-term treatment of in
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Byeon_2021_PAGE_DSST](drugs/drug_zolpidem/pd_Byeon_2021_PAGE_DSST.md) | Digital Symbol Substitution Test ← zolpidem · direct sigmoid Emax (Hill) effect | — | Ji-yeong Byeon et al., Population PK-PD modeling and simulatio…, PAGE (2021) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Byeon_2021_PAGE_VAS](drugs/drug_zolpidem/pd_Byeon_2021_PAGE_VAS.md) | Visual Analogue Scale of sleepiness ← zolpidem · direct sigmoid Emax (Hill) effect | — | Ji-yeong Byeon et al., Population PK-PD modeling and simulatio…, PAGE (2021) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kim_2025_PAGE_CRT](drugs/drug_zolpidem/pd_Kim_2025_PAGE_CRT.md) | choice reaction test time ← zolpidem · direct sigmoid Emax (Hill) effect | — | Hyun Chul Kim et al., Population pharmacokinetic-pharmacodyna…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kim_2025_PAGE_DSST](drugs/drug_zolpidem/pd_Kim_2025_PAGE_DSST.md) | digital symbol substitution test score ← zolpidem · direct sigmoid Emax (Hill) effect | — | Hyun Chul Kim et al., Population pharmacokinetic-pharmacodyna…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kim_2025_PAGE_VAS](drugs/drug_zolpidem/pd_Kim_2025_PAGE_VAS.md) | sedation visual analogue scale score ← zolpidem · direct sigmoid Emax (Hill) effect | — | Hyun Chul Kim et al., Population pharmacokinetic-pharmacodyna…, PAGE (2025) | — |
@@ -70,7 +72,7 @@ Zolpidem is a nonbenzodiazepine hypnotic used for the short-term treatment of in
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:34 | 3:12 | 5/0/0 | 8/0/0 | 0/0/0 | 32,939/8,860 | einfracz / qwen3.8-27b | 6 | 3/3 | 6/0 | 0 |
+| 2026-12-07 13:03 | 0:11 | 5/0/0 | 10/0/0 | 0/0/0 | 7,462/1,401 | einfracz / qwen3.8-27b | 6 | 3/3 | 6/0 | 0 |
 
 ## Coverage
 
@@ -85,14 +87,15 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Kim_2025_PAGE.pdf` | Hyun Chul Kim et al., Population pharmacokinetic-pharmacodyna…, PAGE (2025) | popPK | 10 |  |  | The study is a population PK/PD analysis of zolpidem in humans, and the specific numeric parameter values (CL, V, ka, etc.) are explicitly stated in the text. |
+| `Byeon_2021_PAGE.pdf` | Ji-yeong Byeon et al., Population PK-PD modeling and simulatio…, PAGE (2021) | popPK | 8 |  |  | The paper reports a population PK model for zolpidem, but specific parameter estimates (CL, V, ka) are not listed in the text, only Cmax and AUC. |
 
-<sub>queue written 2026-12-07 03:31 UTC</sub>
+<sub>queue written 2026-12-07 13:03 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Byeon_2021_PAGE | relevant | 8 | 2 | The paper reports a population PK model for zolpidem, but specific parameter estimates (CL, V, ka) are not listed in the text, only Cmax and AUC. |
 | popPK | Danielak_2026_PAGE | irrelevant | 2 | 0 | The paper uses zolpidem only as a case study to demonstrate PBPK bioequivalence simulation software for dissolution safe spaces, without reporting original population-PK parameter estimates for the drug. |
 | popPK | Drover_2000 | relevant | 8 | 3 | The study reports zolpidem pharmacokinetics (half-life) but uses a noncompartmental method and lacks detailed volume/clearance values in the provided evidence. |
 | PGx | Drover_2000 | not_relevant | 0 | 0 | The study compares the PK/PD of two drugs (zaleplon vs zolpidem) in healthy volunteers and does not involve genetic variants or pharmacogenomics. |

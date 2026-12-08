@@ -31,6 +31,8 @@ Hu OY, Wu CY, Chan WK, Wu FY, Whang-Peng J. A pharmacokinetic study with the hig
 <figure class="pk-models-diagram"><img src="drugs/toxin_menadione/Menadione_Hu1996_reference/Menadione_Hu1996_reference.svg" alt="Menadione_Hu1996_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_menadione clm_f_menadione clr_menadione vm_f_menadione kfm_menadione"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean elimination t1/2 values of menadione in plasma | t1/2z | 27.17 | min |
@@ -38,6 +40,8 @@ Hu OY, Wu CY, Chan WK, Wu FY, Whang-Peng J. A pharmacokinetic study with the hig
 | systemic clearance in RBCs | CLR | 0.407 | L min-1 |
 | apparent volume of distribution (Vd/F) in plasma | Vm/F | 30.833 | L |
 | formation rate constant (kf) of menadione in plasma | kfm | 0.589 | min-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_menadione/Menadione_Hu1996_reference/Menadione_Hu1996_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -156,6 +160,7 @@ Only the abstract was available, so reported summary statistics stand in for a f
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -213,5 +218,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmenadione%5D%20Menadione_Hu1996_reference&body=Drug%3A%20menadione%0ARecord%3A%20Menadione_Hu1996_reference%0APaper%3A%20Hu_1996%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_menadione/Menadione_Hu1996_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmenadione%5D%20Menadione_Hu1996_reference&amp;body=Drug%3A%20menadione%0ARecord%3A%20Menadione_Hu1996_reference%0APaper%3A%20Hu_1996%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_menadione%2FMenadione_Hu1996_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-18 12:25 UTC</sub>

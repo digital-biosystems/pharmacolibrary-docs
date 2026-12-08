@@ -34,7 +34,7 @@ DDD, O,P'- is an isomer of dichlorodiphenyldichloroethane, an organochlorine ins
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Haider_2021 · CL</text><circle cx="418.6" cy="30.0" r="4" fill="#78909c"><title>Haider_2021 · CL: 45 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Haider_2021 · CL/F</text><circle cx="222.9" cy="46.0" r="4" fill="#78909c"><title>Haider_2021 · CL/F: 12.42 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1000</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">10000</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Haider_2021 · V ·/kg</text><circle cx="374.1" cy="30.0" r="4" fill="#78909c"><title>Haider_2021 · V ·/kg: 1.127e+04 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Haider_2021 · V1</text><circle cx="327.3" cy="46.0" r="4" fill="#78909c"><title>Haider_2021 · V1: 6086 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Haider_2021 · V1/F</text><circle cx="328.8" cy="62.0" r="4" fill="#78909c"><title>Haider_2021 · V1/F: 6210 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Haider_2021 · CL</text><circle cx="418.6" cy="30.0" r="4" fill="#ef6c00"><title>Haider_2021 · CL: 45 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Haider_2021 · CL/F</text><circle cx="222.9" cy="46.0" r="4" fill="#ef6c00"><title>Haider_2021 · CL/F: 12.42 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1000</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">10000</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Haider_2021 · V ·/kg</text><circle cx="374.1" cy="30.0" r="4" fill="#ef6c00"><title>Haider_2021 · V ·/kg: 1.127e+04 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Haider_2021 · V1</text><circle cx="327.3" cy="46.0" r="4" fill="#ef6c00"><title>Haider_2021 · V1: 6086 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Haider_2021 · V1/F</text><circle cx="328.8" cy="62.0" r="4" fill="#ef6c00"><title>Haider_2021 · V1/F: 6210 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -42,8 +42,30 @@ DDD, O,P'- is an isomer of dichlorodiphenyldichloroethane, an organochlorine ins
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Haider_2021_reference](drugs/toxin_op_ddd/OPDdd_Haider2021_reference.md) | — | 3-compartment (no model) | 5 | Haider MS et al., The Challenging Pharmacokinetics of Mit…, European journal of drug me… (2021) | [10.1007/s13318-021-00700-5](https://doi.org/10.1007/s13318-021-00700-5) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: the record is a 3C model but reports no peripheral parameter…</sub> | [Haider_2021_reference](drugs/toxin_op_ddd/OPDdd_Haider2021_reference.md) | — | 3-compartment (no model) | 5 | Haider MS et al., The Challenging Pharmacokinetics of Mit…, European journal of drug me… (2021) | [10.1007/s13318-021-00700-5](https://doi.org/10.1007/s13318-021-00700-5) |
 | <span class="pk-rf" hidden data-species="pig" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Hermansson_2008_reference](drugs/toxin_op_ddd/OPDdd_Hermansson2008_reference.md) | — | 1-compartment (no model) | 0 | Hermansson V et al., Pharmacokinetics of the adrenocorticoly…, Cancer chemotherapy and pha… (2008) | [10.1007/s00280-007-0468-x](https://doi.org/10.1007/s00280-007-0468-x) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=op_ddd).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor | DrugBank actor |
+| metabolism | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | kidney | `CYP3A5` inducer | DrugBank actor |
+| metabolism | liver | `CYP3A4` inducer, `CYP3A5` inducer, `CYP3A7` inducer | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inducer, `CYP3A5` inducer | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor | DrugBank actor |
+| — | adrenal gland | `CYP11B1` inducer | DrugBank actor |
+| — | prostate gland | `AR` target | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ESR1 (binder), FDX1 (unknown), PGR (target), SERPINA6 (upregulator), SERPINA7 (upregulator), SHBG (upregulator).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,7 +85,7 @@ DDD, O,P'- is an isomer of dichlorodiphenyldichloroethane, an organochlorine ins
 
 - **PubMed hits:** 73 matched, 73 returned
 - **screened:** 5  ·  **relevant:** 5
-- **records:** 2  ·  extracted 1  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

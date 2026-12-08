@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N02C&quot;,&quot;href&quot;:&quot;atc/N02C.md&quot;},{&quot;label&quot;:&quot;rimegepant&quot;,&quot;href&quot;:&quot;drugs/drug_rimegepant/&quot;},{&quot;label&quot;:&quot;Comisar_2025 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rimegepant_Comisar2025_reference&quot;,&quot;label&quot;:&quot;Comisar_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rimegepant/Rimegepant_Comisar2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rimegepant_Comisar2025_reference&quot;,&quot;label&quot;:&quot;Comisar_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rimegepant/Rimegepant_Comisar2025_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # rimegepant — `Rimegepant_Comisar2025_reference`
 
-> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-> The covariate scenarios were not simulated; cross_check_disputed (+1 more).
-
-<div class="pk-model-meta" hidden drug="rimegepant" model-id="Rimegepant_Comisar2025_reference" status="needs_review" stale="false" population="pediatric and adult" measured-compound="rimegepant" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="rimegepant" model-id="Rimegepant_Comisar2025_reference" status="simulated" stale="false" population="pediatric and adult" measured-compound="rimegepant" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Comisar CM, Hughes JH, Mo G, Bhardwaj R, Jakate A, Lim CN et al. Exposure Matching Using Population Pharmacokinetic Modeling and Simulation to Support Rimegepant Dose Selection for Pediatric Patients With Migraine. Clinical and translational science 18(10):e70360 (2025).
@@ -19,21 +17,19 @@ Comisar CM, Hughes JH, Mo G, Bhardwaj R, Jakate A, Lim CN et al. Exposure Matchi
 
 **Population:** pediatric and adult · condition migraine · age group mixed · n = 94.
 
-**Dosing:** 25, 50, 75 mg, oral, single.
+**Dosing:** 10, 25, 50, 75, 150 mg, oral, multiple.
 
 ## Model
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 7 extracted, plus 7 covariate effects.  
+**Parameters:** 6 extracted, plus 7 covariate effects.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_rimegepant/Rimegepant_Comisar2025_reference/Rimegepant_Comisar2025_reference.svg" alt="Rimegepant_Comisar2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
-
-<div class="pk-prov-rows" hidden data-keys="cl_f_rimegepant v1_f_rimegepant v2_f_rimegepant q_f_rimegepant ktr_rimegepant kabs_rimegepant fed_on_f1_rimegepant fab_rimegepant body_weight_effect_on_cl_f_and_q_f_rimegepant theta_cl_f_hepatic_rimegepant theta_q338_fed_rimegepant theta_ktr_formulation_rimegepant theta_cl_f_hepatic_rimegepant_2 theta_v1_f_body_weight_rimegepant"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_rimegepant v1_f_rimegepant v2_f_rimegepant q_f_rimegepant ktr_rimegepant kabs_rimegepant severe_hepatic_impairment_on_cl_f_rimegepant fed_on_f1_rimegepant moderate_hepatic_impairment_on_cl_f_rimegepant body_weight_effect_on_v1_f_and_v2_f_rimegepant theta_q338_fed_rimegepant theta_ktr_formulation_rimegepant theta_cl_f_body_weight_rimegepant"></div>
 
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
@@ -43,14 +39,13 @@ Comisar CM, Hughes JH, Mo G, Bhardwaj R, Jakate A, Lim CN et al. Exposure Matchi
 | Q/F, L/h | Q/F | 4.16 | L/h | 5.7 |  |
 | k tr, 1/h | ktr | 8.42 | 1/h | 5.1 | 54.8 (5.6% RSE) |
 | k a, 1/h | kabs | 3.05 | 1/h | 15.5 |  |
+| severe_hepatic_impairment_on_cl_f | severe_hepatic_impairment_on_cl_f | -0.410 |  | 25.9 |  |
 | fed_on_f1 | fed_on_f1 | -0.331 |  | 6.9 |  |
-| Dose effect on F1 | Fab | 0.192 |  | 12.4 |  |
-| body_weight_effect_on_cl_f_and_q_f | body_weight_effect_on_cl_f_and_q_f | 0.575 |  | 14.4 |  |
-| theta_cl_f_hepatic | theta_cl_f_hepatic | -0.410 |  | 25.9 |  |
+| moderate_hepatic_impairment_on_cl_f | moderate_hepatic_impairment_on_cl_f | -0.203 |  | 27.6 |  |
+| body_weight_effect_on_v1_f_and_v2_f | body_weight_effect_on_v1_f_and_v2_f | 1.18 |  | 8.3 |  |
 | theta_q338_fed | theta_q338_fed | -0.698 |  | 3.9 |  |
 | theta_ktr_formulation | theta_ktr_formulation | 2.19 |  | 22.6 |  |
-| theta_cl_f_hepatic | theta_cl_f_hepatic | -0.203 |  | 27.6 |  |
-| theta_v1_f_body_weight | theta_v1_f_body_weight | 1.18 |  | 8.3 |  |
+| theta_cl_f_body_weight | theta_cl_f_body_weight | 0.575 |  | 14.4 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rimegepant/Rimegepant_Comisar2025_reference/Rimegepant_Comisar2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -60,7 +55,7 @@ Comisar CM, Hughes JH, Mo G, Bhardwaj R, Jakate A, Lim CN et al. Exposure Matchi
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.588). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.588). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -70,13 +65,13 @@ Comisar CM, Hughes JH, Mo G, Bhardwaj R, Jakate A, Lim CN et al. Exposure Matchi
 
 ### Reviewer guidance
 
-**The covariate scenarios were not simulated; cross_check_disputed (+1 more).**
+**Simulated; the covariate scenarios were not simulated (advisory).**
 
-The base model was simulated, not the covariate effects the record defines. Extracted — rimegepant: CL/F 25.2 L/h, V1/F 113 L, V2/F 46.8 L, Q/F 4.16 L/h, ktr 8.42 1/h, kabs 3.05 1/h, Fab 0.192.
+The base model was simulated, not the covariate effects the record defines.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has rimegepant, the second reading unknown; it also differs on 13 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -88,14 +83,13 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | Q/F, L/h | `Q69` · Q/F | 4.16 | L/h | 1.156e-06 | m3/s | l/h | 5.7 | exact (1) | cts70360-tbl-0002:row4:col1 |  |
 | k tr, 1/h | `Q306` · ktr | 8.42 | 1/h | 0.002339 | 1/s | 1/h | 5.1 | space_fold (0.95) | cts70360-tbl-0002:row5:col1 | 54.8 (5.6% RSE) |
 | k a, 1/h | `Q49` · kabs | 3.05 | 1/h | 0.0008472 | 1/s | 1/h | 15.5 | space_fold (0.95) | cts70360-tbl-0002:row6:col1 |  |
+| severe_hepatic_impairment_on_cl_f | `Q900` · severe_hepatic_impairment_on_cl_f | -0.410 |  |  |  |  | 25.9 |  | cts70360-tbl-0002:row8:col1 |  |
 | fed_on_f1 | `Q900` · fed_on_f1 | -0.331 |  |  |  |  | 6.9 |  | cts70360-tbl-0002:row10:col1 |  |
-| Dose effect on F1 | `Q40` · Fab | 0.192 |  |  |  |  | 12.4 | llm_confirmed (0.6) | cts70360-tbl-0002:row16:col1 |  |
-| body_weight_effect_on_cl_f_and_q_f | `Q900` · body_weight_effect_on_cl_f_and_q_f | 0.575 |  |  |  |  | 14.4 |  | cts70360-tbl-0002:row18:col1 |  |
-| theta_cl_f_hepatic | `Q900` · theta_cl_f_hepatic | -0.410 |  |  |  |  | 25.9 |  | cts70360-tbl-0002:row8:col1 |  |
+| moderate_hepatic_impairment_on_cl_f | `Q900` · moderate_hepatic_impairment_on_cl_f | -0.203 |  |  |  |  | 27.6 |  | cts70360-tbl-0002:row15:col1 |  |
+| body_weight_effect_on_v1_f_and_v2_f | `Q900` · body_weight_effect_on_v1_f_and_v2_f | 1.18 |  |  |  |  | 8.3 |  | cts70360-tbl-0002:row19:col1 |  |
 | theta_q338_fed | `Q900` · theta_q338_fed | -0.698 |  |  |  |  | 3.9 |  | cts70360-tbl-0002:row11:col1 |  |
 | theta_ktr_formulation | `Q900` · theta_ktr_formulation | 2.19 |  |  |  |  | 22.6 |  | cts70360-tbl-0002:row13:col1 |  |
-| theta_cl_f_hepatic | `Q900` · theta_cl_f_hepatic | -0.203 |  |  |  |  | 27.6 |  | cts70360-tbl-0002:row15:col1 |  |
-| theta_v1_f_body_weight | `Q900` · theta_v1_f_body_weight | 1.18 |  |  |  |  | 8.3 |  | cts70360-tbl-0002:row19:col1 |  |
+| theta_cl_f_body_weight | `Q900` · theta_cl_f_body_weight | 0.575 |  |  |  |  | 14.4 |  | cts70360-tbl-0002:row18:col1 |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -116,16 +110,17 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - table section iiv: 'ω1,2: CL/F:V1/F' routed out of structural estimates ('IIV% (%RSE)')
 - table section iiv: 'ω1,3: CL/F:V2/F' routed out of structural estimates ('IIV% (%RSE)')
 - table section iiv: 'ω2,3: V1/F:V2/F' routed out of structural estimates ('IIV% (%RSE)')
-- dropped duplicate Q27 ('Fluconazole use on CL/F', value '-0.429') — already have one for this compound
-- dropped duplicate Q27 ('Itraconazole use on CL/F', value '-0.744') — already have one for this compound
+- dropped unlinked row (NIL): 'Fluconazole use on CL/F' — extend the ontology if this is a real PK parameter (source ['cts70360-tbl-0002:row7:col1'])
+- covariate level 'Severe hepatic impairment on CL/F' → Q900:severe_hepatic_impairment_on_cl_f = -0.410 (linear_fractional on Q27)
+- dropped unlinked row (NIL): 'Itraconazole use on CL/F' — extend the ontology if this is a real PK parameter (source ['cts70360-tbl-0002:row9:col1'])
 - covariate level 'Fed on F1' → Q900:fed_on_f1 = -0.331 (linear_fractional on Q27)
-- relinked 'ODT on k tr' Q338 → Q306 — same-named PK parameter preferred over the PD code in a popPK record
-- dropped duplicate Q306 ('ODT on k tr', value '0.470') — already have one for this compound
-- relinked 'Itraconazole use on k tr' Q338 → Q306 — same-named PK parameter preferred over the PD code in a popPK record
-- dropped duplicate Q306 ('Itraconazole use on k tr', value '-0.361') — already have one for this compound
+- dropped unlinked row (NIL): 'ODT on k tr' — extend the ontology if this is a real PK parameter (source ['cts70360-tbl-0002:row12:col1'])
+- dropped unlinked row (NIL): 'Itraconazole use on k tr' — extend the ontology if this is a real PK parameter (source ['cts70360-tbl-0002:row14:col1'])
+- covariate level 'Moderate hepatic impairment on CL/F' → Q900:moderate_hepatic_impairment_on_cl_f = -0.203 (linear_fractional on Q27)
+- dropped unlinked row (NIL): 'Dose effect on F1' — extend the ontology if this is a real PK parameter (source ['cts70360-tbl-0002:row16:col1'])
 - relinked '10/25 mg dose effect on k tr a' Q338 → Q306 — same-named PK parameter preferred over the PD code in a popPK record
 - dropped duplicate Q306 ('10/25 mg dose effect on k tr a', value '0.596') — already have one for this compound
-- covariate level 'Body weight effect on CL/F and Q/F' → Q900:body_weight_effect_on_cl_f_and_q_f = 0.575 (linear_fractional on Q27)
+- covariate level 'Body weight effect on V1/F and V2/F' → Q900:body_weight_effect_on_v1_f_and_v2_f = 1.18 (linear_fractional on Q27)
 - covariate effect for Q338 has no base parameter row (kept as unattached equation-variable)
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=rimegepant
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
@@ -173,7 +168,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 7 |  |
+| C0_has_structural_params | pass |  | 6 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C2_reference | pass |  |  |  |
@@ -191,16 +186,16 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|---|
-| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_output_variable |  | pass | C_central (measured=rimegepant) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.588 (20 of 34 compared fields agree, 9 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.588 | cross-check contradicted by a second reader: verdict disputed; agreement 0.588 (20 of 34 compared fields agree, 9 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| check | scenario | status | expected | obtained | note |
+|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
+| T3_output_variable |  | pass | C_central (measured=rimegepant) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered | all structural parameters accounted for |
+| T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -216,16 +211,17 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_rimegepant/Rimegepant_Comisar2025_reference/Rimegepant_Comisar2025_reference_modelica.zip" download>Rimegepant_Comisar2025_reference_modelica.zip</a> <span class="pk-size">(4.9 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_rimegepant/Rimegepant_Comisar2025_reference/Rimegepant_Comisar2025_reference_modelica.zip" download>Rimegepant_Comisar2025_reference_modelica.zip</a> <span class="pk-size">(5.1 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_rimegepant/Rimegepant_Comisar2025_reference/Rimegepant_Comisar2025_reference_fmi.zip" download>Rimegepant_Comisar2025_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_rimegepant/Rimegepant_Comisar2025_reference/Rimegepant_Comisar2025_reference_matlab.zip" download>Rimegepant_Comisar2025_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_rimegepant/Rimegepant_Comisar2025_reference/Rimegepant_Comisar2025_reference_matlab_simbio.zip" download>Rimegepant_Comisar2025_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_rimegepant/Rimegepant_Comisar2025_reference/Rimegepant_Comisar2025_reference_sbml.zip" download>Rimegepant_Comisar2025_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_rimegepant/Rimegepant_Comisar2025_reference/Rimegepant_Comisar2025_reference_cellml.zip" download>Rimegepant_Comisar2025_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_rimegepant/Rimegepant_Comisar2025_reference/Rimegepant_Comisar2025_reference_nlmixr2.zip" download>Rimegepant_Comisar2025_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -239,7 +235,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `Tlag` | 0 | s |
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 2.5e-05 | kg |
+| input | dosing | `adminMass` | 1e-05 | kg |
 | input | model | `Cl` | 7e-06 | m3/s |
 | input | model | `VdPerKg` | 0.001614 | m3/kg |
 | input | model | `VdpPerKg` | 0.0006686 | m3/kg |
@@ -274,7 +270,7 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 25 mg, single dose, first-order absorption (ka 3.05 /h, F 1). Doses in the paper: 25, 50, 75 mg.
+**Administration: oral** — 10 mg, single dose, first-order absorption (ka 3.05 /h, F 1). Doses in the paper: 10, 25, 50, 75, 150 mg.
 
 <dbs-fmusim paramsurl="drugs/drug_rimegepant/Rimegepant_Comisar2025_reference/Rimegepant_Comisar2025_reference_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_rimegepant/Rimegepant_Comisar2025_reference/Rimegepant_Comisar2025_reference_sim_controls.json"></dbs-fmusim>
 

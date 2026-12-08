@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit ng/g (dimensionless) vs [mass] / [length] ** 3; Q19 unit h*ng/g ([time]) vs [mass] * [time] / [length] ** 3; Q17 unit h*ng/g ([time]) vs [mass] * [time] / [length] ** 3; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
+> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error); parameter(s) whose unit cannot belong to their code left out: 'Cmax (ng/mL, ng/g)' 1964 ng/g ≠ Q32; 'AUC0-24h (h*ng/mL, h*ng/g)' 7225 h*ng/g ≠ Q19; 'AUC0-∞ (h*ng/mL, h*ng/g)' 8839 h*ng/g ≠ Q17.
 
 <div class="pk-model-meta" hidden drug="brinzolamide" model-id="Brinzolamide_Naageshwaran2021_iris_ciliary_body" status="rejected" stale="false" population="New Zealand White rabbits" measured-compound="brinzolamide" parameterization="apparent" topology="2C"></div>
 
@@ -18,7 +18,7 @@ Naageshwaran V, Ranta VP, Gum G, Bhoopathy S, Urtti A, Del Amo EM. Comprehensive
 
 **Population:** New Zealand White rabbits · condition healthy · age group adult.
 
-**Dosing:** 0.75, 4.5, 500 mixed (µg, µg, mg/kg), mixed (intracameral, topical, iv), single.
+**Dosing:** 0.75, 4.5, 500 mixed, mixed, single.
 
 > **Species: rabbit.** This record comes from an animal study (rabbit), not from people. The values, the model and its simulation are shown as the paper reports them — they describe that system, not human pharmacology (read from the LLM relevance screen, p(non-human) 1.00).
 
@@ -26,21 +26,18 @@ Naageshwaran V, Ranta VP, Gum G, Bhoopathy S, Urtti A, Del Amo EM. Comprehensive
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 9 extracted.  
+**Parameters:** 6 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cmax_brinzolamide tmax_brinzolamide t1_2z_brinzolamide auct_brinzolamide auc_brinzolamide auc_dose_brinzolamide cl_brinzolamide v_f_brinzolamide v_brinzolamide"></div>
+<div class="pk-prov-rows" hidden data-keys="tmax_brinzolamide t1_2z_brinzolamide auc_dose_brinzolamide cl_brinzolamide v_f_brinzolamide v_brinzolamide"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| Cmax (ng/mL, ng/g) | Cmax | 1964 | ng/g |
 | tmax (h) | tmax | 0.5 | h |
 | Terminal t1/2 (h) | t1/2z | 13 | h |
-| AUC0-24h (h*ng/mL, h*ng/g) | AUCt | 7225 | h*ng/g |
-| AUC0-∞ (h*ng/mL, h*ng/g) | AUC∞ | 8839 | h*ng/g |
 | Dose-normalized AUC0-∞ (h* /mL, h* /g) | AUC/dose | 2 | h* /g |
 | The estimated clearance after intracameral injection | CL | 4.12 | µL/min |
 | apparent volume of distribution at steady-state | V/F | 673 | µL |
@@ -60,9 +57,9 @@ Naageshwaran V, Ranta VP, Gum G, Bhoopathy S, Urtti A, Del Amo EM. Comprehensive
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit ng/g (dimensionless) vs [mass] / [length] ** 3; Q19 unit h*ng/g ([time]) vs [mass] * [time] / [length] ** 3; Q17 unit h*ng/g ([time]) vs [mass] * [time] / [length] ** 3; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
+**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error); parameter(s) whose unit cannot belong to their code left out: 'Cmax (ng/mL, ng/g)' 1964 ng/g ≠ Q32; 'AUC0-24h (h*ng/mL, h*ng/g)' 7225 h*ng/g ≠ Q19; 'AUC0-∞ (h*ng/mL, h*ng/g)' 8839 h*ng/g ≠ Q17.**
 
-A reported unit could not be converted (Cmax, AUCt, AUC∞ and AUC/dose), so that value has no SI equivalent. Extracted — brinzolamide: Cmax 1.96e+03 ng/g, tmax 0.5 h, t1/2z 13 h, AUCt 7.22e+03 h*ng/g, AUC∞ 8.84e+03 h*ng/g, AUC/dose 2 h* /g, CL 4.12 µL/min, V/F 673 µL, … (+1).
+A reported unit could not be converted (AUC/dose), so that value has no SI equivalent. Extracted — brinzolamide: tmax 0.5 h, t1/2z 13 h, AUC/dose 2 h* /g, CL 4.12 µL/min, V/F 673 µL, V 687 µl.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has brinzolamide, the second reading unknown; it also differs on 13 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -72,11 +69,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| Cmax (ng/mL, ng/g) | `Q32` · Cmax | 1964 | ng/g |  |  | ng/g | exact (1) | Naageshwaran_2021_table_1:row0:col2, Naageshwaran_2021_table_1:row0:col4 |
 | tmax (h) | `Q56` · tmax | 0.5 | h | 1800 | s | h | exact (1) | Naageshwaran_2021_table_1:row1:col2, Naageshwaran_2021_table_1:row1:col4 |
-| Terminal t1/2 (h) | `Q57` · t1/2z | 13 | h | 4.68e+04 | s | h | exact (1) | Naageshwaran_2021_table_1:row2:col2, Naageshwaran_2021_table_1:row2:col4 |
-| AUC0-24h (h*ng/mL, h*ng/g) | `Q19` · AUCt | 7225 | h*ng/g |  |  | (h·ng)/g | llm (0.6) | Naageshwaran_2021_table_1:row3:col2, Naageshwaran_2021_table_1:row3:col4 |
-| AUC0-∞ (h*ng/mL, h*ng/g) | `Q17` · AUC∞ | 8839 | h*ng/g |  |  | (h·ng)/g | exact (1) | Naageshwaran_2021_table_1:row4:col2, Naageshwaran_2021_table_1:row4:col4 |
+| Terminal t1/2 (h) | `Q57` · t1/2z | 13 | h | 4.68e+04 | s | h | half_life_rule (0.95) | Naageshwaran_2021_table_1:row2:col2, Naageshwaran_2021_table_1:row2:col4 |
 | Dose-normalized AUC0-∞ (h* /mL, h* /g) | `Q189` · AUC/dose | 2 | h* /g |  |  | h/g | llm_corrected (0.6) | Naageshwaran_2021_table_1:row5:col2, Naageshwaran_2021_table_1:row5:col4 |
 | The estimated clearance after intracameral injection | `Q22` · CL | 4.12 | µL/min | 6.867e-11 | m3/s | L/h | boundary (0.8) | Naageshwaran_2021:other_prose |
 | apparent volume of distribution at steady-state | `Q76` · V/F | 673 | µL | 6.73e-07 | m3 | L | boundary (0.8) | Naageshwaran_2021:other_prose |
@@ -91,13 +85,16 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 **Interpretation flags:**
 - unit_dimension_mismatch: 'Cmax (ng/mL, ng/g)' → Q32 (unit 'dimensionless' vs ontology '[mass] / [length] ** 3') — route to review
+- 'Cmax (ng/mL, ng/g)' left out of the parameters: its unit 'ng/g' cannot be Q32 (Cmax) — see dimension_conflicts
 - unit_dimension_mismatch: 'AUC0-24h (h*ng/mL, h*ng/g)' → Q19 (unit '[time]' vs ontology '[mass] * [time] / [length] ** 3') — route to review
+- 'AUC0-24h (h*ng/mL, h*ng/g)' left out of the parameters: its unit 'h*ng/g' cannot be Q19 (AUCt) — see dimension_conflicts
 - unit_dimension_mismatch: 'AUC0-∞ (h*ng/mL, h*ng/g)' → Q17 (unit '[time]' vs ontology '[mass] * [time] / [length] ** 3') — route to review
+- 'AUC0-∞ (h*ng/mL, h*ng/g)' left out of the parameters: its unit 'h*ng/g' cannot be Q17 (AUC∞) — see dimension_conflicts
 - unit_dimension_unknown: 'h* /g' (AUC/dose)
 - salvaged Q22 ('The estimated clearance after intracameral injection'=4.12) from results prose — parameter table was unreadable
 - salvaged Q76 ('apparent volume of distribution at steady-state'=673) from results prose — parameter table was unreadable
 - salvaged Q61 ('volume of distribution'=687) from results prose — parameter table was unreadable
-- implicit units: 'Dose-normalized AUC0-∞ (h* /mL, h* /g)' — the LLM proposed 'h*ng/µg', whose dimension does not fit Q189; left unset
+- implicit units: 'Dose-normalized AUC0-∞ (h* /mL, h* /g)' — the LLM proposed 'h·µg/mL/µg', whose dimension does not fit Q189; left unset
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=brinzolamide
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - structure disagreement: deterministic 2C vs LLM 1C — review compartment count
@@ -149,12 +146,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 9 |  |
+| C0_has_structural_params | pass |  | 6 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q17 | fail | [mass] * [time] / [length] ** 3 | h*ng/g ([time]) | ['Naageshwaran_2021_table_1:row4:col2', 'Naageshwaran_2021_table_1:row4:col4'] |
-| C5_dimension_Q19 | fail | [mass] * [time] / [length] ** 3 | h*ng/g ([time]) | ['Naageshwaran_2021_table_1:row3:col2', 'Naageshwaran_2021_table_1:row3:col4'] |
-| C5_dimension_Q32 | fail | [mass] / [length] ** 3 | ng/g (dimensionless) | ['Naageshwaran_2021_table_1:row0:col2', 'Naageshwaran_2021_table_1:row0:col4'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Naageshwaran_2021_table_1:row1:col2', 'Naageshwaran_2021_table_1:row1:col4'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Naageshwaran_2021_table_1:row2:col2', 'Naageshwaran_2021_table_1:row2:col4'] |
 | C5_unit_missing_Q189 | fail | [mass] * [time] / [length] ** 3 | h* /g | ['Naageshwaran_2021_table_1:row5:col2', 'Naageshwaran_2021_table_1:row5:col4'] |
@@ -185,5 +179,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbrinzolamide%5D%20Brinzolamide_Naageshwaran2021_iris_ciliary_body&body=Drug%3A%20brinzolamide%0ARecord%3A%20Brinzolamide_Naageshwaran2021_iris_ciliary_body%0APaper%3A%20Naageshwaran_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_brinzolamide/Brinzolamide_Naageshwaran2021_iris_ciliary_body%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbrinzolamide%5D%20Brinzolamide_Naageshwaran2021_iris_ciliary_body&amp;body=Drug%3A%20brinzolamide%0ARecord%3A%20Brinzolamide_Naageshwaran2021_iris_ciliary_body%0APaper%3A%20Naageshwaran_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_brinzolamide%2FBrinzolamide_Naageshwaran2021_iris_ciliary_body%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 19:00 UTC</sub>

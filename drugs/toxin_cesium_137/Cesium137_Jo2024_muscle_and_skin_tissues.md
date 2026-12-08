@@ -33,6 +33,8 @@ Jo J, Ishii Y, Saito R, Tanaka A, Hayashi S. Evaluation of bioavailable 137Cs tr
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="a1_137cs 1_137cs a2_137cs 2_137cs t1_2_137cs t1_2_137cs_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A1 (Bq/g-dry) | A1 | 0.30 | Bq/g-dry |
@@ -41,6 +43,8 @@ Jo J, Ishii Y, Saito R, Tanaka A, Hayashi S. Evaluation of bioavailable 137Cs tr
 | λ2 | λ2 | 0.11 | 1/d |
 | Tb1 (day) | t1/2α | 0.30 | day |
 | Tb2 (day) | t1/2β | 6.54 | day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_cesium_137/Cesium137_Jo2024_muscle_and_skin_tissues/Cesium137_Jo2024_muscle_and_skin_tissues_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -150,6 +154,7 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_cesium_137/Cesium137_Jo2024_muscle_and_skin_tissues/Cesium137_Jo2024_muscle_and_skin_tissues_sbml.zip" download>Cesium137_Jo2024_muscle_and_skin_tissues_sbml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_cesium_137/Cesium137_Jo2024_muscle_and_skin_tissues/Cesium137_Jo2024_muscle_and_skin_tissues_cellml.zip" download>Cesium137_Jo2024_muscle_and_skin_tissues_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_2.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -203,5 +208,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcesium_137%5D%20Cesium137_Jo2024_muscle_and_skin_tissues&body=Drug%3A%20cesium_137%0ARecord%3A%20Cesium137_Jo2024_muscle_and_skin_tissues%0APaper%3A%20Jo_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_cesium_137/Cesium137_Jo2024_muscle_and_skin_tissues%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcesium_137%5D%20Cesium137_Jo2024_muscle_and_skin_tissues&amp;body=Drug%3A%20cesium_137%0ARecord%3A%20Cesium137_Jo2024_muscle_and_skin_tissues%0APaper%3A%20Jo_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_cesium_137%2FCesium137_Jo2024_muscle_and_skin_tissues%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-09 09:20 UTC</sub>

@@ -29,12 +29,16 @@ Janssen JM, Damoiseaux D, van Hasselt JGC, Amant FCH, van Calsteren K, Beijnen J
 <figure class="pk-models-diagram"><img src="drugs/toxin_epirubicin/Epirubicin_Janssen2023_reference/Epirubicin_Janssen2023_reference.svg" alt="Epirubicin_Janssen2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_epirubicin v1_epirubicin v2_epirubicin q_epirubicin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 10.4 | L/h |
 | V1 (L) | V1 | 4.26 | L |
 | V2 (L) | V2 | 4.63 | L |
 | Q1 | Q | 6.1 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_epirubicin/Epirubicin_Janssen2023_reference/Epirubicin_Janssen2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -149,6 +153,7 @@ Janssen JM, Damoiseaux D, van Hasselt JGC, Amant FCH, van Calsteren K, Beijnen J
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_epirubicin/Epirubicin_Janssen2023_reference/Epirubicin_Janssen2023_reference_matlab_simbio.zip" download>Epirubicin_Janssen2023_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_epirubicin/Epirubicin_Janssen2023_reference/Epirubicin_Janssen2023_reference_sbml.zip" download>Epirubicin_Janssen2023_reference_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_epirubicin/Epirubicin_Janssen2023_reference/Epirubicin_Janssen2023_reference_cellml.zip" download>Epirubicin_Janssen2023_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -167,8 +172,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 1e-05 | kg |
 | input | model | `Cl` | 2.889e-06 | m3/s |
 | input | model | `VdPerKg` | 6.086e-05 | m3/kg |
-| input | model | `k12` | 0.0003978 | 1/s |
-| input | model | `k21` | 0.000366 | 1/s |
+| input | model | `k12` | 0.0003978 | m3/s |
+| input | model | `k21` | 0.000366 | m3/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -206,5 +211,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bepirubicin%5D%20Epirubicin_Janssen2023_reference&body=Drug%3A%20epirubicin%0ARecord%3A%20Epirubicin_Janssen2023_reference%0APaper%3A%20Janssen_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_epirubicin/Epirubicin_Janssen2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bepirubicin%5D%20Epirubicin_Janssen2023_reference&amp;body=Drug%3A%20epirubicin%0ARecord%3A%20Epirubicin_Janssen2023_reference%0APaper%3A%20Janssen_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_epirubicin%2FEpirubicin_Janssen2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 13:06 UTC</sub>

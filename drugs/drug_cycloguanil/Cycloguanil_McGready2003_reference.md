@@ -40,7 +40,7 @@ McGready R, Stepniewska K, Edstein MD, Cho T, Gilveray G, Looareesuwan S et al. 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.3). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,7 +54,7 @@ McGready R, Stepniewska K, Edstein MD, Cho T, Gilveray G, Looareesuwan S et al. 
 
 A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — cycloguanil: t1/2z 29.1 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has cycloguanil, the second reading proguanil; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has proguanil, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -96,9 +96,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.3 (3/10 fields) | 7 |
+| `gpt-oss-120b` | not confirmed | 0.2 (2/10 fields) | 8 |
 
-<details><summary>7 field discrepancies</summary>
+<details><summary>8 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
@@ -108,7 +108,8 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | `gpt-oss-120b` | `parameters[terminal elimination half-life]` |  | 29.1 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[total apparent volume of distribution]` |  |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[total apparent volume of distribution]` |  | 13.0 | only_one_extracted |
-| `gpt-oss-120b` | `screen.primary_analyte` | cycloguanil | proguanil | mismatch |
+| `gpt-oss-120b` | `screen.dose_compound` | proguanil | unknown | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | cycloguanil | unknown | mismatch |
 
 </details>
 

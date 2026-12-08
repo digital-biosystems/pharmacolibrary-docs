@@ -22,8 +22,8 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Yang_2026_PAGE_4_HbA1c](drugs/drug_enavogliflozin/pd_Yang_2026_PAGE_4_HbA1c.md) | change in HbA1c from baseline ← enavogliflozin · direct Emax (saturable) effect | — | Eunsol Yang et al., INTEGRATED POPULATION PHARMACOKINETIC-P…, PAGE (2026) | — |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Yang_2026_PAGE_4_UGE24h](drugs/drug_enavogliflozin/pd_Yang_2026_PAGE_4_UGE24h.md) | change in UGE over 24 hours from baseline ← enavogliflozin · direct sigmoid Emax (Hill) effect | — | Eunsol Yang et al., INTEGRATED POPULATION PHARMACOKINETIC-P…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Yang_2026_PAGE_4_HbA1c](drugs/drug_enavogliflozin/pd_Yang_2026_PAGE_4_HbA1c.md) | change in HbA1c from baseline ← enavogliflozin · direct Emax (saturable) effect | — | Eunsol Yang et al., INTEGRATED POPULATION PHARMACOKINETIC-P…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Yang_2026_PAGE_4_UGE24h](drugs/drug_enavogliflozin/pd_Yang_2026_PAGE_4_UGE24h.md) | change in UGE over 24 hours from baseline ← enavogliflozin · direct sigmoid Emax (Hill) effect | — | Eunsol Yang et al., INTEGRATED POPULATION PHARMACOKINETIC-P…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -37,7 +37,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:19 | 0:00 | 0/0/0 | 0/2/0 | 0/0/0 | 1,383/85 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 02:19 | 0:00 | 0/0/0 | 2/0/0 | 0/0/0 | 1,383/85 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 

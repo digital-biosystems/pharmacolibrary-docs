@@ -42,7 +42,7 @@ Kirchheiner J, Meineke I, Müller G, Roots I, Brockmöller J. Contributions of C
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.111). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.143). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,7 +56,7 @@ Kirchheiner J, Meineke I, Müller G, Roots I, Brockmöller J. Contributions of C
 
 Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is doxepin's own; they describe E-doxepin. Extracted — E-doxepin: CL 406 l h(-1), CL/F 238 l h(-1), AUCt 5.28 nmol l h(-1).
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has E-doxepin, the second reading doxepin; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has E-doxepin, the second reading doxepin; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -96,18 +96,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.111 (1/9 fields) | 8 |
+| `gpt-oss-120b` | not confirmed | 0.143 (1/7 fields) | 6 |
 
-<details><summary>8 field discrepancies</summary>
+<details><summary>6 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `model.links` | [['e-doxepin', 'nortriptyline', 'metabolism']] | [] | mismatch |
 | `gpt-oss-120b` | `model.parameterization` | apparent | mechanistic | mismatch |
-| `gpt-oss-120b` | `parameters[2.5-fold differences in oral clearances]` |  | 2.5 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[e-doxepin oral clearance]` | 238 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[mean e-doxepin clearance]` | 406 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[mean e-doxepin clearance]` |  | 406 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[the area under the curve (0-48 h) of the active metabolite -desmethyldoxepin]` | 5.28 |  | only_one_extracted |
 | `gpt-oss-120b` | `screen.primary_analyte` | E-doxepin | doxepin | mismatch |
 

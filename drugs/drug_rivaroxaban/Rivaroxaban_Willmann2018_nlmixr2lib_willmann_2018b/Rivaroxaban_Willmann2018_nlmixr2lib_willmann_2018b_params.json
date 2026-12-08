@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 20 mg oral (B01AF01)",
+ "model_id": "Rivaroxaban_Willmann2018_nlmixr2lib_willmann_2018b",
+ "molar_masses": {
+  "C_central": 0.43588099999999996
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.0166666666666667e-06,
+  "F": 1.0,
+  "MM": 0.43588099999999996,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0007271428571428572,
+  "VdpPerKg": 0.00019285714285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 2e-05,
+  "k12": 2.577777777777778e-07,
+  "k21": 2.577777777777778e-07,
+  "ka": 0.00019916666666666667,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 10144.67712711311
+ },
+ "reference_peaks": {
+  "C_central": 0.0002555530007683799
+ },
+ "stop_time": 104400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

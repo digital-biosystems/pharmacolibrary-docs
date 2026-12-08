@@ -35,6 +35,8 @@ Hirata M, Tanaka A, Hisanaga A, Ishinishi N. Effects of glutathione depletion on
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_inorganic_arsenic 1_inorganic_arsenic kel_inorganic_arsenic t1_2_inorganic_arsenic t1_2_inorganic_arsenic_2 k12_inorganic_arsenic k21_inorganic_arsenic km_inorganic_arsenic"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A (μg As/ml) | equation variable | 2.12 | μg As/ml |
@@ -45,6 +47,8 @@ Hirata M, Tanaka A, Hisanaga A, Ishinishi N. Effects of glutathione depletion on
 | k₁₂ (hr⁻¹) | k12 | 0.739 | hr⁻¹ |
 | k₂₁ (hr⁻¹) | k21 | 0.392 | hr⁻¹ |
 | km (hr⁻¹) | Km | 0.148 | hr⁻¹ |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_sodium_arsenite/SodiumArsenite_Hirata1990_control/SodiumArsenite_Hirata1990_control_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -140,5 +144,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsodium_arsenite%5D%20SodiumArsenite_Hirata1990_control&body=Drug%3A%20sodium_arsenite%0ARecord%3A%20SodiumArsenite_Hirata1990_control%0APaper%3A%20Hirata_1990%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_sodium_arsenite/SodiumArsenite_Hirata1990_control%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsodium_arsenite%5D%20SodiumArsenite_Hirata1990_control&amp;body=Drug%3A%20sodium_arsenite%0ARecord%3A%20SodiumArsenite_Hirata1990_control%0APaper%3A%20Hirata_1990%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_sodium_arsenite%2FSodiumArsenite_Hirata1990_control%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-08 23:37 UTC</sub>

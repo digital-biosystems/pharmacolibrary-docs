@@ -33,6 +33,8 @@ Wang R, Jin Y, Zou B, Ding L. Preclinical pharmacokinetic characterization of (R
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_ketamine tmax_ketamine auclast_ketamine auc_ketamine t1_2z_ketamine mrt_ketamine v_ketamine cl_ketamine kabs_ketamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 8060 | ng/mL |
@@ -44,6 +46,8 @@ Wang R, Jin Y, Zou B, Ding L. Preclinical pharmacokinetic characterization of (R
 | Vz_obs | V | 6567 | L/kg |
 | Cl_obs | CL | 6993 | mL/h/kg |
 | k a,TIC | kabs | 3.3 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_ketamine/Ketamine_Wang2025_25_mg_kg_day_1/Ketamine_Wang2025_25_mg_kg_day_1_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -167,5 +171,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bketamine%5D%20Ketamine_Wang2025_25_mg_kg_day_1&body=Drug%3A%20ketamine%0ARecord%3A%20Ketamine_Wang2025_25_mg_kg_day_1%0APaper%3A%20Wang_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ketamine/Ketamine_Wang2025_25_mg_kg_day_1%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bketamine%5D%20Ketamine_Wang2025_25_mg_kg_day_1&amp;body=Drug%3A%20ketamine%0ARecord%3A%20Ketamine_Wang2025_25_mg_kg_day_1%0APaper%3A%20Wang_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ketamine%2FKetamine_Wang2025_25_mg_kg_day_1%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 04:07 UTC</sub>

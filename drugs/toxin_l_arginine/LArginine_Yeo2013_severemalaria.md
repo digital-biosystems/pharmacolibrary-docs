@@ -31,12 +31,16 @@ Yeo TW, Lampah DA, Rooslamiati I, Gitawati R, Tjitra E, Kenangalem E et al. A ra
 <figure class="pk-models-diagram"><img src="drugs/toxin_l_arginine/LArginine_Yeo2013_severemalaria/LArginine_Yeo2013_severemalaria.svg" alt="LArginine_Yeo2013_severemalaria diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_l_arginine v1_l_arginine v2_l_arginine q_l_arginine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL (L/h) | CL | 61.8 | L/h | 0.116 (None% RSE) |
 | V1 (L) | V1 | 115 | L | 0.0103 (None% RSE) |
 | V2 (L) | V2 | 70.9 | L |  |
 | Q (L/h) | Q | 21.4 | L/h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_l_arginine/LArginine_Yeo2013_severemalaria/LArginine_Yeo2013_severemalaria_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -132,6 +136,7 @@ Yeo TW, Lampah DA, Rooslamiati I, Gitawati R, Tjitra E, Kenangalem E et al. A ra
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_l_arginine/LArginine_Yeo2013_severemalaria/LArginine_Yeo2013_severemalaria_matlab_simbio.zip" download>LArginine_Yeo2013_severemalaria_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_l_arginine/LArginine_Yeo2013_severemalaria/LArginine_Yeo2013_severemalaria_sbml.zip" download>LArginine_Yeo2013_severemalaria_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_l_arginine/LArginine_Yeo2013_severemalaria/LArginine_Yeo2013_severemalaria_cellml.zip" download>LArginine_Yeo2013_severemalaria_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -150,8 +155,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 0.012 | kg |
 | input | model | `Cl` | 1.717e-05 | m3/s |
 | input | model | `VdPerKg` | 0.001643 | m3/kg |
-| input | model | `k12` | 5.169e-05 | 1/s |
-| input | model | `k21` | 8.384e-05 | 1/s |
+| input | model | `k12` | 5.169e-05 | m3/s |
+| input | model | `k21` | 8.384e-05 | m3/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -189,5 +194,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bl_arginine%5D%20LArginine_Yeo2013_severemalaria&body=Drug%3A%20l_arginine%0ARecord%3A%20LArginine_Yeo2013_severemalaria%0APaper%3A%20Yeo_2013%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_l_arginine/LArginine_Yeo2013_severemalaria%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bl_arginine%5D%20LArginine_Yeo2013_severemalaria&amp;body=Drug%3A%20l_arginine%0ARecord%3A%20LArginine_Yeo2013_severemalaria%0APaper%3A%20Yeo_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_l_arginine%2FLArginine_Yeo2013_severemalaria%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-10 08:45 UTC</sub>

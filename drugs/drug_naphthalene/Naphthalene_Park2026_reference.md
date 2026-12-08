@@ -4,11 +4,11 @@
 
 # naphthalene — `Naphthalene_Park2026_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
 > The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="naphthalene" model-id="Naphthalene_Park2026_reference" status="rejected" stale="false" population="zebrafish embryos" measured-compound="naphthalene" parameterization="mechanistic" topology="general_linear"></div>
+<div class="pk-model-meta" hidden drug="naphthalene" model-id="Naphthalene_Park2026_reference" status="needs_review" stale="false" population="zebrafish embryos" measured-compound="naphthalene" parameterization="mechanistic" topology="general_linear"></div>
 
 ## Citation
 Seongwon Park, Chang Seon Ryu, Sangwoo Lee, Woo-Keun Kim, Soyoung Lee, Hwi-yeol Yun et al. QUANTITATIVE MAPPING OF FUNCTIONAL CYTOCHROME P450 ACTIVITIES IN ZEBRAFISH EMBRYOS: INTEGRATING PARENT-METABOLITE DATA VIA TOXICOKINETIC MODELING IN NAMS. PAGE 34 (2026) (2026).
@@ -27,7 +27,7 @@ Seongwon Park, Chang Seon Ryu, Sangwoo Lee, Woo-Keun Kim, Soyoung Lee, Hwi-yeol 
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="kmet_naphthalene"></div>
 
@@ -39,7 +39,7 @@ Seongwon Park, Chang Seon Ryu, Sangwoo Lee, Woo-Keun Kim, Soyoung Lee, Hwi-yeol 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.8). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.8). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -69,13 +69,15 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 **Interpretation flags:**
 - unit_dimension_unknown: '10^-5 h^-1' (kmet)
 - dropped duplicate Q51 ('estimated metabolic rate constants', value 0.2) — already have one for this compound
-- implicit units: 'estimated metabolic rate constant' → 1/h (from the popPK convention: "The parameter is identified as an elimination rate constant ('kmet'). In population pharmacokinetics, first-order elimin")
+- implicit units: 'estimated metabolic rate constant' → 1/h (from the popPK convention: 'No unit was provided in the paper text or table captions. A metabolic rate constant (kmet) is a first-order rate constan')
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=naphthalene
 - topology: 5 first-order transfer(s) across 10 compounds → general_linear
 - template fit: none — other model — not a compartmental parent–metabolite model
 - row roles (LLM): model_class=other; 2/2 row label(s) assigned, 0 linked by role
 - molar mass: no plausible PubChem entry for 'DEHP' ('DEHP') — left in mass units
+- molar mass: none of 1 PubChem candidate(s) is 'MEHP' (LLM) — left in mass units
 - molar mass: none found for 'DEHP' — its concentrations stay mass-only
+- molar mass: none found for 'MEHP' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
 **Extraction notes:**
@@ -124,9 +126,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

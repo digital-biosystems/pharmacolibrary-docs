@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N02A&quot;,&quot;href&quot;:&quot;atc/N02A.md&quot;},{&quot;label&quot;:&quot;tapentadol&quot;,&quot;href&quot;:&quot;drugs/drug_tapentadol/&quot;},{&quot;label&quot;:&quot;Khalil_2020 \u00b7 final&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tapentadol_Khalil2020_final&quot;,&quot;label&quot;:&quot;Khalil_2020_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tapentadol/Tapentadol_Khalil2020_final.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Tapentadol_Watson2019_reference&quot;,&quot;label&quot;:&quot;Watson_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tapentadol/Tapentadol_Watson2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tapentadol_Khalil2020_final&quot;,&quot;label&quot;:&quot;Khalil_2020_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tapentadol/Tapentadol_Khalil2020_final.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Tapentadol_Watson2019_nlmixr2lib&quot;,&quot;label&quot;:&quot;Watson_2019_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tapentadol/Tapentadol_Watson2019_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tapentadol_Watson2019_reference&quot;,&quot;label&quot;:&quot;Watson_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tapentadol/Tapentadol_Watson2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -17,7 +17,7 @@ Khalil F, Choi SL, Watson E, Tzschentke TM, Lefeber C, Eerdekens M et al. Popula
 
 **Population:** children from birth to &lt;18 years old with acute pain · condition acute pain · age group mixed · n = 148.
 
-**Dosing:** 21, 35, 42, 52.5, 70, 87.5 mg, oral, single.
+**Dosing:** 21, 28, 35, 42, 52.5, 70, 87.5 mg, oral, iv, single.
 
 ## Model
 
@@ -31,17 +31,17 @@ Khalil F, Choi SL, Watson E, Tzschentke TM, Lefeber C, Eerdekens M et al. Popula
 ## Parameters
 <div class="pk-prov-rows" hidden data-keys="cl_tapentadol v_tapentadol kabs_tapentadol fab_tapentadol tlag_tapentadol kel_tapentadol theta_q325_weight_power_tapentadol theta_q319_wt_power_tapentadol theta_q319_wt_power_tapentadol_2"></div>
 
-| label | parameter | value | unit | IIV |
-|---|---|---|---|---|
-| CL (L/h) | CL | 45.9 | L/h | 0.053 (None% RSE) |
-| V (L) | V | 188 | L | 0.039 (None% RSE) |
-| Ka (h−1) | kabs | 1.64 | h−1 | 1.020 (None% RSE) |
-| F | Fab | 0.195 |  |  |
-| TLAG (h) | tlag | 0.257 | h |  |
-| k (wks −1) | kel | 0.013 | 1/week |  |
-| theta_q325_weight_power | theta_q325_weight_power | 1 |  |  |
-| theta_q319_wt_power | theta_q319_wt_power | 0.42 |  |  |
-| theta_q319_wt_power | theta_q319_wt_power | 0.68 |  |  |
+| label | parameter | value | unit |
+|---|---|---|---|
+| CL (L/h) | CL | 64.7 | L/h |
+| V (L) | V | 270 | L |
+| Ka (h−1) | kabs | 2.16 | h−1 |
+| F | Fab | 0.265 |  |
+| TLAG (h) | tlag | 0.266 | h |
+| k (wks −1) | kel | 0.0599 | wks −1 |
+| theta_q325_weight_power | theta_q325_weight_power | 1 |  |
+| theta_q319_wt_power | theta_q319_wt_power | 0.603 |  |
+| theta_q319_wt_power | theta_q319_wt_power | 0.82 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tapentadol/Tapentadol_Khalil2020_final/Tapentadol_Khalil2020_final_provenance.json" list="off"></dbs-provenance></details>
 
@@ -63,7 +63,7 @@ Khalil F, Choi SL, Watson E, Tzschentke TM, Lefeber C, Eerdekens M et al. Popula
 
 **Simulated; the covariate scenarios were not simulated (advisory).**
 
-The base model was simulated, not the covariate effects the record defines. A reported unit could not be converted (kel), so that value has no SI equivalent.
+The base model was simulated, not the covariate effects the record defines.
 
 Independently confirmed by `gpt-oss-120b`.
 
@@ -71,21 +71,21 @@ Independently confirmed by `gpt-oss-120b`.
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source | IIV |
-|---|---|---|---|---|---|---|---|---|---|
-| CL (L/h) | `Q22` · CL | 45.9 | L/h | 1.275e-05 | m3/s | l/h | exact (1) | t0003:row2:col4, t0003:row2:col5, t0003:row2:col6 | 0.053 (None% RSE) |
-| V (L) | `Q61` · V | 188 | L | 0.188 | m3 | l | exact (1) | t0003:row3:col4, t0003:row3:col5, t0003:row3:col6 | 0.039 (None% RSE) |
-| Ka (h−1) | `Q49` · kabs | 1.64 | h−1 | 0.0004556 | 1/s | 1/h | exact (1) | t0003:row4:col4, t0003:row4:col5, t0003:row4:col6 | 1.020 (None% RSE) |
-| F | `Q40` · Fab | 0.195 |  |  |  |  | exact (1) | t0003:row5:col4, t0003:row5:col5, t0003:row5:col6 |  |
-| TLAG (h) | `Q83` · tlag | 0.257 | h | 925.2 | s | h | exact (1) | t0003:row6:col4, t0003:row6:col5, t0003:row6:col6 |  |
-| k (wks −1) | `Q47` · kel | 0.013 | 1/week |  |  | 1/week | exact (1) | t0003:row9:col4, t0003:row9:col5, t0003:row9:col6 |  |
-| theta_q325_weight_power | `Q900` · theta_q325_weight_power | 1 |  |  |  |  |  | t0003:row8:col4 |  |
-| theta_q319_wt_power | `Q900` · theta_q319_wt_power | 0.42 |  |  |  |  |  | t0003:row10:col4, t0003:row10:col5, t0003:row10:col6 |  |
-| theta_q319_wt_power | `Q900` · theta_q319_wt_power | 0.68 |  |  |  |  |  | t0003:row11:col4, t0003:row11:col5, t0003:row11:col6 |  |
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
+|---|---|---|---|---|---|---|---|---|
+| CL (L/h) | `Q22` · CL | 64.7 | L/h | 1.797e-05 | m3/s | l/h | exact (1) | t0003:row2:col4, t0003:row2:col5, t0003:row2:col6 |
+| V (L) | `Q61` · V | 270 | L | 0.27 | m3 | l | exact (1) | t0003:row3:col4, t0003:row3:col5, t0003:row3:col6 |
+| Ka (h−1) | `Q49` · kabs | 2.16 | h−1 | 0.0006 | 1/s | 1/h | exact (1) | t0003:row4:col4, t0003:row4:col5, t0003:row4:col6 |
+| F | `Q40` · Fab | 0.265 |  |  |  |  | exact (1) | t0003:row5:col4, t0003:row5:col5, t0003:row5:col6 |
+| TLAG (h) | `Q83` · tlag | 0.266 | h | 957.6 | s | h | exact (1) | t0003:row6:col4, t0003:row6:col5, t0003:row6:col6 |
+| k (wks −1) | `Q47` · kel | 0.0599 | wks −1 | 9.904e-08 | 1/s | 1/week | exact (1) | t0003:row9:col4, t0003:row9:col5, t0003:row9:col6 |
+| theta_q325_weight_power | `Q900` · theta_q325_weight_power | 1 |  |  |  |  |  | t0003:row8:col4 |
+| theta_q319_wt_power | `Q900` · theta_q319_wt_power | 0.603 |  |  |  |  |  | t0003:row10:col4, t0003:row10:col5, t0003:row10:col6 |
+| theta_q319_wt_power | `Q900` · theta_q319_wt_power | 0.82 |  |  |  |  |  | t0003:row11:col4, t0003:row11:col5, t0003:row11:col6 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><td><code>IIV</code></td><td>Reported interindividual variability.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ## Departures & gaps
@@ -93,13 +93,11 @@ Independently confirmed by `gpt-oss-120b`.
 **Interpretation flags:**
 - dropped unlinked row (NIL): 'Pop. Estimate' — extend the ontology if this is a real PK parameter (source ['t0003:row1:col5'])
 - dropped unlinked row (NIL): 'PMA50 (wks)' — extend the ontology if this is a real PK parameter (source ['t0003:row7:col4', 't0003:row7:col5', 't0003:row7:col6'])
-- unit_dimension_unknown: 'wks −1' (kel)
-- dropped duplicate Q22 ('Cov CL-V', value '0.031') — already have one for this compound
+- routed 'Cov CL-V' → Q314 (omega_cov) to covariance — variability estimate, not a structural parameter
 - covariate effect for Q325 has no base parameter row (kept as unattached equation-variable)
 - covariate effect for Q319 has no base parameter row (kept as unattached equation-variable)
-- implicit units: 'k (wks −1)' → 1/week (from the paper text: "The parameter string provided in the input is 'k (wks −1) = 0.013', which explicitly states the unit as 'wks −1' (invers")
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=tapentadol
-- structure disagreement: deterministic 1C vs LLM 2C — review compartment count
+- structure disagreement: deterministic 1C vs LLM 3C — review compartment count
 - model-stage split: 'final model with estimated exponents' is the final model of Khalil_2020 (paper reports 2 stages: final model with estimated exponents, final model with fixed exponents); same population, different model-building step
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
@@ -142,22 +140,22 @@ _All readers agree on the compared fields of this record._
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['t0003:row4:col4', 't0003:row4:col5', 't0003:row4:col6'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['t0003:row3:col4', 't0003:row3:col5', 't0003:row3:col6'] |
 | C5_dimension_Q83 | pass | [time] |  | ['t0003:row6:col4', 't0003:row6:col5', 't0003:row6:col6'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 45.9 | ['t0003:row2:col4', 't0003:row2:col5', 't0003:row2:col6'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 64.7 | ['t0003:row2:col4', 't0003:row2:col5', 't0003:row2:col6'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 45.9 L/h | ['t0003:row2:col4', 't0003:row2:col5', 't0003:row2:col6'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 188 L | ['t0003:row3:col4', 't0003:row3:col5', 't0003:row3:col6'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 64.7 L/h | ['t0003:row2:col4', 't0003:row2:col5', 't0003:row2:col6'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 270 L | ['t0003:row3:col4', 't0003:row3:col5', 't0003:row3:col6'] |
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|---|
-| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_output_variable |  | pass | C_central (measured=tapentadol) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (13 of 13 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
+| check | scenario | status | expected | obtained | note |
+|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_output_variable |  | pass | C_central (measured=tapentadol) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  |  | no engineer deviations to adjudicate |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -173,16 +171,17 @@ _All readers agree on the compared fields of this record._
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_tapentadol/Tapentadol_Khalil2020_final/Tapentadol_Khalil2020_final_modelica.zip" download>Tapentadol_Khalil2020_final_modelica.zip</a> <span class="pk-size">(4.7 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_tapentadol/Tapentadol_Khalil2020_final/Tapentadol_Khalil2020_final_fmi.zip" download>Tapentadol_Khalil2020_final_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_tapentadol/Tapentadol_Khalil2020_final/Tapentadol_Khalil2020_final_modelica.zip" download>Tapentadol_Khalil2020_final_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_tapentadol/Tapentadol_Khalil2020_final/Tapentadol_Khalil2020_final_fmi.zip" download>Tapentadol_Khalil2020_final_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_tapentadol/Tapentadol_Khalil2020_final/Tapentadol_Khalil2020_final_matlab.zip" download>Tapentadol_Khalil2020_final_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_tapentadol/Tapentadol_Khalil2020_final/Tapentadol_Khalil2020_final_matlab_simbio.zip" download>Tapentadol_Khalil2020_final_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_tapentadol/Tapentadol_Khalil2020_final/Tapentadol_Khalil2020_final_sbml.zip" download>Tapentadol_Khalil2020_final_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_tapentadol/Tapentadol_Khalil2020_final/Tapentadol_Khalil2020_final_cellml.zip" download>Tapentadol_Khalil2020_final_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_tapentadol/Tapentadol_Khalil2020_final/Tapentadol_Khalil2020_final_cellml.zip" download>Tapentadol_Khalil2020_final_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_tapentadol/Tapentadol_Khalil2020_final/Tapentadol_Khalil2020_final_nlmixr2.zip" download>Tapentadol_Khalil2020_final_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -192,14 +191,14 @@ The parameters this record sets on the template, in the template's SI units, and
 | direction | role | name | value | unit (SI) |
 |---|---|---|---|---|
 | input | compound | `MM` | 0.2213 | kg/mol |
-| input | dosing | `F` | 0.195 | 1 |
-| input | dosing | `Tlag` | 925.2 | s |
+| input | dosing | `F` | 0.265 | 1 |
+| input | dosing | `Tlag` | 957.6 | s |
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 2.1e-05 | kg |
-| input | model | `Cl` | 1.275e-05 | m3/s |
-| input | model | `VdPerKg` | 0.002686 | m3/kg |
-| input | model | `ka` | 0.0004556 | 1/s |
+| input | model | `Cl` | 1.797e-05 | m3/s |
+| input | model | `VdPerKg` | 0.003857 | m3/kg |
+| input | model | `ka` | 0.0006 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -228,7 +227,7 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 21 mg, single dose, first-order absorption (ka 1.64 /h, lag 15.4 min, F 0.195). Doses in the paper: 21, 35, 42, 52.5, 70, 87.5 mg.
+**Administration: oral** — 21 mg, single dose, first-order absorption (ka 2.16 /h, lag 16 min, F 0.265). Doses in the paper: 21, 28, 35, 42, 52.5, 70, 87.5 mg.
 
 <dbs-fmusim paramsurl="drugs/drug_tapentadol/Tapentadol_Khalil2020_final/Tapentadol_Khalil2020_final_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_tapentadol/Tapentadol_Khalil2020_final/Tapentadol_Khalil2020_final_sim_controls.json"></dbs-fmusim>
 

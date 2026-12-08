@@ -1,4 +1,4 @@
-<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01F&quot;,&quot;href&quot;:&quot;atc/L01F.md&quot;},{&quot;label&quot;:&quot;cetuximab&quot;,&quot;href&quot;:&quot;drugs/drug_cetuximab/&quot;},{&quot;label&quot;:&quot;Lobet_2023 \u00b7 reference&quot;}]"></div>
+<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01F&quot;,&quot;href&quot;:&quot;atc/L01F.md&quot;},{&quot;label&quot;:&quot;cetuximab&quot;,&quot;href&quot;:&quot;drugs/drug_cetuximab/&quot;},{&quot;label&quot;:&quot;Lobet_2023_PAGE \u00b7 reference&quot;}]"></div>
 <div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cetuximab_Azzopardi2011_reference&quot;,&quot;label&quot;:&quot;Azzopardi_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cetuximab/Cetuximab_Azzopardi2011_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cetuximab_Grisic2020_tvarcl&quot;,&quot;label&quot;:&quot;Grisic_2020_tvarcl&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cetuximab/Cetuximab_Grisic2020_tvarcl.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cetuximab_Pointreau2016_reference&quot;,&quot;label&quot;:&quot;Pointreau_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cetuximab/Cetuximab_Pointreau2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
@@ -7,41 +7,40 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Only clearance was extracted — no volume.
+> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="cetuximab" model-id="Cetuximab_Lobet2023_reference" status="needs_review" stale="false" population="patients with metastatic colorectal cancer" measured-compound="cetuximab" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="cetuximab" model-id="Cetuximab_Lobet2023_reference" status="needs_review" stale="false" population="patients with metastatic colorectal cancer" measured-compound="cetuximab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
-Lobet S, Paintaud G, Azzopardi N, Passot C, Caulet M, Chautard R et al. Relationship Between Cetuximab Target-Mediated Pharmacokinetics and Progression-Free Survival in Metastatic Colorectal Cancer Patients. Clinical pharmacokinetics 62(9):1263–1274 (2023).
-  ·  DOI: [10.1007/s40262-023-01270-2](https://doi.org/10.1007/s40262-023-01270-2)
+Sarah Lobet, Adeline Dolly, Romain Chautard, Morgane Caulet, Mathilde Cancel, Celine Desvignes et al. Influence of body composition on the pharmacokinetics of monoclonal antibodies : example of cetuximab and bevacizumab. PAGE 31 (2023) (2023).
 
 ## Population and dosing
 
-**Population:** patients with metastatic colorectal cancer · condition metastatic colorectal cancer · n = 91.
+**Population:** patients with metastatic colorectal cancer · age group adult.
 
 ## Model
 
-**Structure:** 1-compartment; no model was built for this record.  
+**Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kint_cetuximab cl_cetuximab equation_variable_cetuximab"></div>
+<div class="pk-prov-rows" hidden data-keys="v1_cetuximab v2_cetuximab cl_cetuximab"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| kint | kint | 0.95 | day-1 |
-| CL0 | CL | 0.38 | L/h |
-| kdes | equation variable | 0.049 | day-1 |
+| V1 | V1 | 3.1 | L |
+| V2 | V2 | 4.2 | L |
+| CL | CL | 0.4 | L/d |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cetuximab/Cetuximab_Lobet2023_reference/Cetuximab_Lobet2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by qwen3.8-27b (partly confirmed, agreement 0.364). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.714). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,21 +50,17 @@ Lobet S, Paintaud G, Azzopardi N, Passot C, Caulet M, Chautard R et al. Relation
 
 ### Reviewer guidance
 
-**Only clearance was extracted — no volume.**
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has cetuximab, the second reading unknown; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — cetuximab: kint 0.95 day-1, CL 0.38 L/h.
-
-A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of cl0: this record has 0.38, the second reading none; it also differs on 6 more fields. That field does not shape the model.
-
-<sub>reviewed by rule template (no LLM)</sub>
+_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| kint | `Q334` · kint | 0.95 | day-1 | 1.1e-05 | 1/s | 1/d | exact (1) | Lobet_2023:abstract |
-| CL0 | `Q22` · CL | 0.38 | L/h | 1.056e-07 | m3/s | L/h | llm (0.6) | Lobet_2023:abstract |
-| kdes | `Q900` · equation variable | 0.049 | day-1 |  |  | 1/d | llm (0.6) | Lobet_2023:abstract |
+| V1 | `Q63` · V1 | 3.1 | L | 0.0031 | m3 | l | exact (1) | Lobet_2023_PAGE:abstract, Lobet_2023_PAGE:abstract |
+| V2 | `Q64` · V2 | 4.2 | L | 0.0042 | m3 | l | exact (1) | Lobet_2023_PAGE:abstract |
+| CL | `Q22` · CL | 0.4 | L/d | 4.63e-09 | m3/s | l/d | exact (1) | Lobet_2023_PAGE:abstract, Lobet_2023_PAGE:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -75,39 +70,29 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 ## Departures & gaps
 
 **Interpretation flags:**
-- dropped PD-category row 'R0' → Q336 (R0, category G13) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Lobet_2023:abstract'])
-- unit_dimension_unknown: 'L/day-1' (CL)
-- dropped duplicate Q22 ('CL1', value 0.058) — already have one for this compound
-- implicit units: 'CL0' → L/h (from the popPK convention: 'No unit is stated in the provided paper text or table notes. CL is clearance, conventionally expressed in L/h; 0.38 is c')
+- dropped PD-category row 'R0' → Q336 (R0, category G13) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Lobet_2023_PAGE:abstract', 'Lobet_2023_PAGE:abstract'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=cetuximab
 - molar mass: none found for 'cetuximab' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
-- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
 **Extraction notes:**
-- no GROBID TEI available — transcribed from abstract in Lobet_2023_metadata.yaml (5 record(s)); values are summary statistics, not a fitted model
+- no GROBID TEI available — transcribed from abstract in Lobet_2023_PAGE_metadata.yaml (7 record(s)); values are summary statistics, not a fitted model
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `qwen3.8-27b` | partly confirmed | 0.364 (4/11 fields) | 7 |
+| `gpt-oss-120b` | not confirmed | 0.714 (5/7 fields) | 2 |
 
-<details><summary>7 field discrepancies</summary>
+<details><summary>2 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `qwen3.8-27b` | `parameters[cl0]` | 0.38 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[complex elimination rate constant (kint]` |  | 0.95 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[first-order rate of cl1 decreasing over time (kdes]` |  | 0.049 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[kdes]` | 0.049 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[kint]` | 0.95 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[time-invariant component of cl (cl0]` |  | 0.38 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[vz]` | 6.313 |  | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | cetuximab | unknown | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | cetuximab | unknown | mismatch |
 
 </details>
 
@@ -121,14 +106,17 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 2 |  |
+| C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Lobet_2023:abstract'] |
-| C5_dimension_Q334 | pass | 1 / [time] |  | ['Lobet_2023:abstract'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.38 | ['Lobet_2023:abstract'] |
-| C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.38 L/h | ['Lobet_2023:abstract'] |
+| C0c_disposition_complete | pass |  |  |  |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Lobet_2023_PAGE:abstract', 'Lobet_2023_PAGE:abstract'] |
+| C5_dimension_Q63 | pass | [length] ** 3 |  | ['Lobet_2023_PAGE:abstract', 'Lobet_2023_PAGE:abstract'] |
+| C5_dimension_Q64 | pass | [length] ** 3 |  | ['Lobet_2023_PAGE:abstract'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.4 | ['Lobet_2023_PAGE:abstract', 'Lobet_2023_PAGE:abstract'] |
+| C8_topology | fail |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.0167 L/h | ['Lobet_2023_PAGE:abstract', 'Lobet_2023_PAGE:abstract'] |
+| C9_phys_window_Q63 | pass | volume within physiological range | 3.1 L | ['Lobet_2023_PAGE:abstract', 'Lobet_2023_PAGE:abstract'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 4.2 L | ['Lobet_2023_PAGE:abstract'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -150,6 +138,7 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -161,5 +150,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcetuximab%5D%20Cetuximab_Lobet2023_reference&amp;body=Drug%3A%20cetuximab%0ARecord%3A%20Cetuximab_Lobet2023_reference%0APaper%3A%20Lobet_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cetuximab%2FCetuximab_Lobet2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 11:26 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcetuximab%5D%20Cetuximab_Lobet2023_reference&amp;body=Drug%3A%20cetuximab%0ARecord%3A%20Cetuximab_Lobet2023_reference%0APaper%3A%20Lobet_2023_PAGE%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cetuximab%2FCetuximab_Lobet2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · extracted 2026-12-07 08:16 UTC</sub>

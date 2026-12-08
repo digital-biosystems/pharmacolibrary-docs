@@ -27,6 +27,8 @@ Romiplostim is a fusion protein analog of thrombopoietin used to treat thrombocy
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span> | [Fan_2023_PLT](drugs/drug_romiplostim/pd_Fan_2023_PLT.md) | platelet ← romiplostim · indirect response — drug stimulates the production of platelet | — | Fan X et al., Novel Combination of Erythropoietin and…, ACS pharmacology & translat… (2023) | [10.1021/acsptsci.3c00194](https://doi.org/10.1021/acsptsci.3c00194) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span> | [Fan_2023_RBC](drugs/drug_romiplostim/pd_Fan_2023_RBC.md) | red blood cells ← romiplostim · indirect response — drug stimulates the production of red blood cells | — | Fan X et al., Novel Combination of Erythropoietin and…, ACS pharmacology & translat… (2023) | [10.1021/acsptsci.3c00194](https://doi.org/10.1021/acsptsci.3c00194) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">human + animal</span> | [Fan_2023_2_PLT](drugs/drug_romiplostim/pd_Fan_2023_2_PLT.md) | platelets ← romiplostim · indirect response — drug stimulates the production of platelets | — | Fan X et al., Scaling Pharmacodynamics from Rats to H…, Pharmaceutics (2023) | [10.3390/pharmaceutics15020344](https://doi.org/10.3390/pharmaceutics15020344) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Fan_2023_PAGE_PLT](drugs/drug_romiplostim/pd_Fan_2023_PAGE_PLT.md) | platelet count ← romiplostim · indirect response — drug stimulates the production of platelet count | — | Xiaoqing Fan et al., Pharmacokinetic and pharmacodynamic mod…, PAGE (2023) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Fan_2023_PAGE_megakaryopoiesis](drugs/drug_romiplostim/pd_Fan_2023_PAGE_megakaryopoiesis.md) | megakaryopoiesis ← romiplostim · indirect response — drug stimulates the production of megakaryopoiesis | — | Xiaoqing Fan et al., Pharmacokinetic and pharmacodynamic mod…, PAGE (2023) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 1.00).">human + animal</span> | [Krzyzanski_2013_PLT](drugs/drug_romiplostim/pd_Krzyzanski_2013_PLT.md) | platelet count ← romiplostim · disease-progression model | — | Krzyzanski W et al., Pharmacokinetic and pharmacodynamic mod…, Pharmaceutical research (2013) | [10.1007/s11095-012-0894-2](https://doi.org/10.1007/s11095-012-0894-2) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Perez-Ruixo_2012_PLT](drugs/drug_romiplostim/pd_Perez_Ruixo_2012_PLT.md) | platelet counts ← romiplostim · delayed effect through transit (transduction) compartments | — | Perez-Ruixo JJ et al., Romiplostim dose response in patients w…, Journal of clinical pharmac… (2012) | [10.1177/0091270011420843](https://doi.org/10.1177/0091270011420843) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Perez_2013_Circ](drugs/drug_romiplostim/pd_Perez_2013_Circ.md) | platelet count ← romiplostim · indirect response — drug stimulates the production of platelet count | — | Perez Ruixo JJ et al., Romiplostim dose-response in patients w…, British journal of clinical… (2013) | [10.1111/bcp.12041](https://doi.org/10.1111/bcp.12041) |
@@ -44,7 +46,7 @@ Romiplostim is a fusion protein analog of thrombopoietin used to treat thrombocy
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 19:33 | 10:52 | 0/1/0 | 8/0/0 | 0/0/0 | 257,857/26,658 | ollama / qwen3.8:27b-mtp-q8_0 | 10 | 1/10 | 10/0 | 0 |
+| 2026-12-07 09:29 | 0:20 | 0/1/0 | 10/0/0 | 0/0/0 | 8,273/3,636 | einfracz / qwen3.8-27b | 10 | 1/10 | 10/0 | 0 |
 
 ## Coverage
 
@@ -55,17 +57,14 @@ Romiplostim is a fusion protein analog of thrombopoietin used to treat thrombocy
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Makarenko_2024.pdf` | Makarenko I et al., Population Pharmacokinetic and Pharmaco…, Clinical pharmacology in dr… (2024) | popPK | 10 | [10.1002/cpdd.1367](https://doi.org/10.1002/cpdd.1367) | [38168134](https://pubmed.ncbi.nlm.nih.gov/38168134) | The study reports a population PK model for romiplostim, but the specific numeric parameter values are not present in the provided abstract text. |
-| `Krzyzanski_2013.pdf` | Krzyzanski W et al., Pharmacokinetic and pharmacodynamic mod…, Pharmaceutical research (2013) | popPK | 9 | [10.1007/s11095-012-0894-2](https://doi.org/10.1007/s11095-012-0894-2) | [23250851](https://pubmed.ncbi.nlm.nih.gov/23250851) | The paper reports a population PK/PD model for romiplostim in animals, but the specific numeric values for clearance, volume, or half-life are not present in the provided evidence, only potency parameters (RO, KD). |
-| `Wang_2010.pdf` | Wang YM et al., Pharmacodynamics-mediated drug disposit…, The AAPS journal (2010) | popPK | 9 | [10.1208/s12248-010-9234-9](https://doi.org/10.1208/s12248-010-9234-9) | [20963535](https://pubmed.ncbi.nlm.nih.gov/20963535) | The study reports a mechanistic PK-PD model for romiplostim in humans, but the specific quantitative disposition parameters (CL, V, Q) are not explicitly listed in the provided text, only receptor and PD parameters. |
 | `Fan_2022.pdf` | Fan X et al., Fate Determination Role of Erythropoiet…, The Journal of pharmacology… (2022) | pd | 5 | [10.1124/jpet.122.001130](https://doi.org/10.1124/jpet.122.001130) | [35489782](https://www.ncbi.nlm.nih.gov/pubmed/35489782) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Perez-Ruixo_2012.pdf` | Perez-Ruixo JJ et al., Romiplostim dose response in patients w…, Journal of clinical pharmac… (2012) | pd | 4 | [10.1177/0091270011420843](https://doi.org/10.1177/0091270011420843) | [22167563](https://www.ncbi.nlm.nih.gov/pubmed/22167563) | metadata signals extractable PD data (pharmacodynamicmodel) |
 
-<sub>queue written 2026-10-05 19:24 UTC</sub>
+<sub>queue written 2026-12-07 09:28 UTC</sub>
 
 ## Screened and excluded
 
@@ -78,6 +77,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Dai_2025 | not_relevant | 0 | 0 | The paper reports a pharmacogenomic effect (CYP3A5 genotype) on the pharmacokinetics of cisplatin, not romiplostim. |
 | popPK | Dua_2015 | irrelevant | 0 | 0 | The paper is a general tutorial on Target-Mediated Drug Disposition (TMDD) models and does not report specific pharmacokinetic parameters for romiplostim. |
 | PD | Dua_2015 | not_relevant | 1 | 0 | The paper is a theoretical tutorial on TMDD models and does not report specific numeric PD parameters or exposure-response data for romiplostim. |
+| popPK | Fan_2023_PAGE | irrelevant | 1 | 0 | The paper reports PK parameters for erythropoietin but only provides pharmacodynamic (PD) parameters for romiplostim (SC50, Smax), with no quantitative PK disposition values (CL, V, t1/2) present in the evidence. |
 | PD | González-Porras_2019 | not_relevant | 1 | 0 | The paper is a clinical review discussing switching strategies between TPO-RAs and mentions distinct pharmacodynamic properties qualitatively, but it does not report any numeric PD parameters, concentration-effect curves, or dose-response models for romiplostim. |
 | PGx | Hernández-Sánchez_2020 | not_relevant | 0 | 0 | The paper analyzes transcriptomic changes in patients treated with eltrombopag, not romiplostim, and does not report pharmacogenomic effects on PK/PD parameters. |
 | popPK | Krzyzanski_2013 | relevant | 9 | 2 | The paper reports a population PK/PD model for romiplostim in animals, but the specific numeric values for clearance, volume, or half-life are not present in the provided evidence, only potency parameters (RO, KD). |
@@ -113,5 +113,5 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bromiplostim%5D&body=Drug%3A%20romiplostim%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_romiplostim/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bromiplostim%5D&amp;body=Drug%3A%20romiplostim%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_romiplostim%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-05 19:24 UTC</sub>

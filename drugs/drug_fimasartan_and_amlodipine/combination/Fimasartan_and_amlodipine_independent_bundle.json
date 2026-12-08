@@ -1,0 +1,56 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Fimasartan_and_amlodipine_independent",
+ "combination": "drug_fimasartan_and_amlodipine",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 120.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_fimasartan",
+   "drugbank_id": "DB09279",
+   "metaurl": "assets/fmu/PK_2C_enteral.vr.json",
+   "model_id": "Fimasartan_Kim2014v2_estimate",
+   "molar_mass_kg_per_mol": 0.5016499999999999,
+   "name": "fimasartan",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_fimasartan/Fimasartan_Kim2014v2_estimate",
+   "paramsurl": "drugs/drug_fimasartan_and_amlodipine/combination/Fimasartan_Kim2014v2_estimate_params.json",
+   "population": "patients with renal impairment and healthy volunteers",
+   "record_key": "Kim_2014_2::estimate",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, patients with renal impairment and healthy volunteers, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_2C_enteral",
+   "template_fmu": "PK_2C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_2C_enteral.js"
+  }
+ ],
+ "generic_name": "fimasartan and amlodipine",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "none_recorded"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 86400.0,
+ "warnings": [
+  "population differs: patients with renal impairment and healthy volunteers vs virtual healthy adults",
+  "doses not from the product label: fimasartan paper, amlodipine paper",
+  "needs review: fimasartan"
+ ],
+ "weight_kg": 70.0
+}

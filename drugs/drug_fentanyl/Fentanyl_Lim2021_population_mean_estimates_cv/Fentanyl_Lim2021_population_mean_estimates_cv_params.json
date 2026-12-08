@@ -1,0 +1,33 @@
+{
+ "dose_source": "library default",
+ "model_id": "Fentanyl_Lim2021_population_mean_estimates_cv",
+ "molar_masses": {
+  "central.C": 0.3364705
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 2.4944444444444447e-05,
+  "F": 1.0,
+  "MM": 0.3364705,
+  "VdPerKg": 0.006971428571428571,
+  "VdpPerKg": 0.011122857142857144,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 0.00011316666666666666,
+  "k21": 0.00011316666666666666,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.0000000662062
+ },
+ "reference_peaks": {
+  "central.C": 1.888401453533052e-05
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Riboflavin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Riboflavin_Zempleni1996v2_reference&quot;,&quot;label&quot;:&quot;Zempleni_1996_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_riboflavin/Riboflavin_Zempleni1996v2_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Riboflavin_Miller1981_reference&quot;,&quot;label&quot;:&quot;Miller_1981_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_riboflavin/Riboflavin_Miller1981_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Riboflavin_Zempleni1996v2_reference&quot;,&quot;label&quot;:&quot;Zempleni_1996_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_riboflavin/Riboflavin_Zempleni1996v2_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Riboflavin_Miller1981_reference&quot;,&quot;label&quot;:&quot;Miller_1981_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_riboflavin/Riboflavin_Miller1981_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Riboflavin
 
@@ -31,7 +31,7 @@ Nutritional factor found in milk, eggs, malted barley, liver, kidney, heart, and
 
 ## Start here
 
-> **Zempleni_1996_2_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> female patients with liver cirrhosis, n = 5. [Run it in the simulator](drugs/toxin_riboflavin/Riboflavin_Zempleni1996v2_reference.md?tab=Simulation) · [record](drugs/toxin_riboflavin/Riboflavin_Zempleni1996v2_reference.md)
+> **Zempleni_1996_2_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> female patients with liver cirrhosis, n = 5. [Run it in the simulator](drugs/toxin_riboflavin/Riboflavin_Zempleni1996v2_reference.md?tab=Simulation) · [record](drugs/toxin_riboflavin/Riboflavin_Zempleni1996v2_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -39,7 +39,7 @@ Nutritional factor found in milk, eggs, malted barley, liver, kidney, heart, and
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zempleni_1996_2_reference](drugs/toxin_riboflavin/Riboflavin_Zempleni1996v2_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | Zempleni J et al., The metabolism of riboflavin in female…, International journal for v… (1996) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Zempleni_1996_2_reference](drugs/toxin_riboflavin/Riboflavin_Zempleni1996v2_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | Zempleni J et al., The metabolism of riboflavin in female…, International journal for v… (1996) | — |
 | <span class="pk-rf" hidden data-species="bird" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q306 — no SI value to build from</sub> | [Miller_1981_reference](drugs/toxin_riboflavin/Riboflavin_Miller1981_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | Miller MS et al., The role of oligosaccharide in transpor…, Biochimica et biophysica ac… (1981) | [10.1016/0304-4165(81)90089-1](https://doi.org/10.1016/0304-4165(81)90089-1) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Akiyama_1998_reference](drugs/toxin_riboflavin/Riboflavin_Akiyama1998_reference.md) | — | 1-compartment (no model) | 0 | Akiyama Y et al., Evaluation of oral mucoadhesive microsp…, The Journal of pharmacy and… (1998) | [10.1111/j.2042-7158.1998.tb06171.x](https://doi.org/10.1111/j.2042-7158.1998.tb06171.x) |
 | <span class="pk-rf" hidden data-species="in vitro" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Console_2022_reference](drugs/toxin_riboflavin/Riboflavin_Console2022_reference.md) | — | 1-compartment (no model) | 0 | Console L et al., Impact of natural mutations on the ribo…, IUBMB life (2022) | [10.1002/iub.2541](https://doi.org/10.1002/iub.2541) |
@@ -70,6 +70,24 @@ Nutritional factor found in milk, eggs, malted barley, liver, kidney, heart, and
 <summary>PGx field definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=riboflavin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCG2` transport | PGx paper |
+| distribution | blood-brain barrier | `ABCG2` transport | PGx paper |
+| distribution | mammary gland | `ABCG2` transport | PGx paper |
+| distribution | testis | `ABCG2` transport | PGx paper |
+| metabolism | brain | `MAOA` cofactor | DrugBank actor |
+| metabolism | liver | `MAOA` cofactor | DrugBank actor |
+| metabolism | small intestine | `MAOA` cofactor | DrugBank actor |
+| excretion | kidney | `SLC22A6` inhibitor | DrugBank actor |
+| excretion | liver | `ABCG2` transport | PGx paper |
+
+<sub>Actors without a tissue in the table: ACAD9 (target), BLVRB (product), ETFDH (target), FADS (formation), MPO (modulator), MTHFR (cofactor), MTHFR (safety_allele), RFK (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

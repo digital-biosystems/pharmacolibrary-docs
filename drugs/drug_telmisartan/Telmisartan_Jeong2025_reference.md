@@ -48,7 +48,7 @@ Jeong IH, Ryu S, Han N, Staatz CE, Baek IH. Population Pharmacokinetics of Telmi
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.833). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.692). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,7 +62,7 @@ Jeong IH, Ryu S, Han N, Staatz CE, Baek IH. Population Pharmacokinetics of Telmi
 
 A reported unit could not be converted (Cmax/dose, AUCt and AUC/dose), so that value has no SI equivalent. Extracted — telmisartan: Cmax/dose 4 ng/mL/mg, AUCt 30.4 ng•h/mL/mg, AUC/dose 40.3 ng•h/mL/mg, t1/2z 20.9 h, CL/F 552 mL/min, V/F 1.33e+03 L, kabs 4.53 /h, tlag 0.25 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[dose-normalized auc inf].parameter_id`: this record has Q189, the second reading Q17; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of dose-normalized auc inf: this record has 40.26, the second reading none; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -112,14 +112,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.833 (10/12 fields) | 2 |
+| `gpt-oss-120b` | not confirmed | 0.692 (9/13 fields) | 4 |
 
-<details><summary>2 field discrepancies</summary>
+<details><summary>4 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[dose-normalized auc inf].parameter_id` | Q189 | Q17 | mismatch |
+| `gpt-oss-120b` | `parameters[dose-normalized auc inf]` | 40.26 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[dose-normalized auc t].parameter_id` | Q19 | Q189 | mismatch |
+| `gpt-oss-120b` | `parameters[ka]` | 4.53 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[tlag]` | 0.25 |  | only_one_extracted |
 
 </details>
 

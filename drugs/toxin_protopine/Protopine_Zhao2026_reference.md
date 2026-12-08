@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Protopine&quot;,&quot;href&quot;:&quot;drugs/toxin_protopine/&quot;},{&quot;label&quot;:&quot;Zhao_2026 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Protopine_Wang2019_reference&quot;,&quot;label&quot;:&quot;Wang_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_protopine/Protopine_Wang2019_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Protopine_Wang2019_reference&quot;,&quot;label&quot;:&quot;Wang_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_protopine/Protopine_Wang2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 0.90).">in vitro</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q1 unit μM ([substance] / [length] ** 3) vs [mass] / [length] ** 3; Q66 unit nmol/min/mg ([substance] / [mass] / [time]) vs [mass] / [time].
 
 <div class="pk-model-meta" hidden drug="Protopine" model-id="Protopine_Zhao2026_reference" status="rejected" stale="false" population="human liver microsomes (in vitro)" measured-compound="Protopine" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -53,9 +53,13 @@ Zhao J, He X, Feng S, Cao S. Inhibition of human liver cytochrome P450 2D6 (CYP6
 
 ### Reviewer guidance
 
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q1 unit μM ([substance] / [length] ** 3) vs [mass] / [length] ** 3; Q66 unit nmol/min/mg ([substance] / [mass] / [time]) vs [mass] / [time].**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — protopine: Km 7.62 μM, Vmax 0.071 nmol/min/mg, CLint 9.27 L/min/mg.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has protopine → oxidative metabolites (metabolism), the second reading none; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

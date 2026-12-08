@@ -12,6 +12,30 @@
  "paper_doses_mg": [
   14000.0
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Moriki_2025:other_prose",
+    "value_si": 5e-05
+   },
+   {
+    "source": "Moriki_2025:other_prose",
+    "value_si": 0.01497
+   },
+   {
+    "source": "Moriki_2025:other_prose",
+    "value_si": 0.21
+   },
+   {
+    "source": "Moriki_2025:discussion_prose",
+    "value_si": 5e-05
+   },
+   {
+    "source": "Moriki_2025:discussion_prose",
+    "value_si": 0.01497
+   }
+  ]
+ },
  "parameters": {
   "A[1]": 1.0,
   "MM": 0.15425299999999997,

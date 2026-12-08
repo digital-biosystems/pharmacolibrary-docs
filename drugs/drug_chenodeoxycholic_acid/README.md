@@ -41,6 +41,21 @@ _not available_
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=chenodeoxycholic_acid).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | kidney | `UGT2B7` inhibitor/metabolism | DrugBank actor |
+| metabolism | liver | `CYP3A4` substrate, `UGT1A3` metabolism, `UGT2B7` inhibitor/metabolism | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `UGT2B7` inhibitor/metabolism | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: AKR1C2 (substrate), CYP27A1 (substrate), GPBAR1 (target), NR1H4 (target), NR1I2 (target), UGT2B4 (metabolism).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -53,7 +68,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 14:20 | 7:07 | 0/0/0 | 0/3/0 | 0/0/3 | 233,257/10,546 | ollama / qwen3.8:27b-mtp-q8_0 | 18 | 3/37 | 17/1 | 0 |
+| 2026-12-08 02:43 | 0:01 | 0/0/0 | 0/3/0 | 0/0/3 | 1,291/89 | einfracz / qwen3.8-27b | 18 | 3/37 | 17/1 | 0 |
 
 ## Coverage
 
@@ -64,11 +79,10 @@ _not available_
 
 ## Full-text requests
 
-_14 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_13 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Molino_1986.pdf` | Molino G et al., Simulation of the metabolism and entero…, European journal of clinica… (1986) | popPK | 8 | [10.1111/j.1365-2362.1986.tb01015.x](https://doi.org/10.1111/j.1365-2362.1986.tb01015.x) | [3100308](https://pubmed.ncbi.nlm.nih.gov/3100308) | The paper describes a physiological pharmacokinetic model for chenodeoxycholic acid in humans, but the specific numeric parameter values (transfer coefficients, clearances) are not present in the provided evidence text. |
 | `Arteaga_2005.pdf` | Arteaga S et al., Effect of Larrea tridentata (creosote b…, The Journal of pharmacy and… (2005) | pd | 4 | [10.1211/jpp.57.9.0004](https://doi.org/10.1211/jpp.57.9.0004) | [16105230](https://www.ncbi.nlm.nih.gov/pubmed/16105230) | metadata signals extractable PD data (EC50) |
 | `Bhattacharjee_2015.pdf` | Bhattacharjee D et al., Reexamining the Germination Phenotypes…, Journal of bacteriology (2015) | pd | 4 | [10.1128/JB.00908-15](https://doi.org/10.1128/JB.00908-15) | [26668265](https://www.ncbi.nlm.nih.gov/pubmed/26668265) | metadata signals extractable PD data (EC50) |
 | `Chothe_2021.pdf` | Chothe PP et al., Function and Expression of Bile Salt Ex…, Drug metabolism and disposi… (2021) | pd | 4 | [10.1124/dmd.120.000057](https://doi.org/10.1124/dmd.120.000057) | [33472814](https://www.ncbi.nlm.nih.gov/pubmed/33472814) | metadata signals extractable PD data (IC50) |
@@ -83,7 +97,7 @@ _14 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Karadag_2025.pdf` | Karadag M et al., Cerebrotendinous Xanthomatosis Disease…, Molecular syndromology (2025) | pgx | 5 | [10.1159/000542453](https://doi.org/10.1159/000542453) | [40771189](https://www.ncbi.nlm.nih.gov/pubmed/40771189) | metadata signals extractable PGX data (CYP27A1) |
 | `Stelten_2018.pdf` | Stelten BML et al., Autism spectrum disorder: an early and…, Journal of inherited metabo… (2018) | pgx | 5 | [10.1007/s10545-017-0086-7](https://doi.org/10.1007/s10545-017-0086-7) | [28894950](https://www.ncbi.nlm.nih.gov/pubmed/28894950) | metadata signals extractable PGX data (CYP27A1) |
 
-<sub>queue written 2026-10-04 14:15 UTC</sub>
+<sub>queue written 2026-12-08 02:43 UTC</sub>
 
 ## Screened and excluded
 
@@ -117,6 +131,7 @@ _14 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Gradinaru_2015 | not_relevant | 0 | 0 | The paper describes an in vitro method for UGT inhibition screening using chenodeoxycholic acid as a substrate, but does not report any pharmacogenomic effects (gene variants) on its PK or PD parameters. |
 | popPK | Guiastrennec_2018 | irrelevant | 0 | 0 | The study models total bile acids (TBAs) generally, not chenodeoxycholic acid specifically, and does not report specific PK parameters for chenodeoxycholic acid. |
 | PD | Guiastrennec_2018 | not_relevant | 0 | 0 | The paper models the enterohepatic circulation and pharmacokinetics of total bile acids, not the pharmacodynamic effects of chenodeoxycholic acid; no exposure-response or dose-response relationship for CDCA is reported. |
+| popPK | Guo_2017_ACoP | irrelevant | 0 | 0 | The study is an in-vitro mechanistic pharmacokinetic modeling study using deuterated taurocholate as the subject drug, with chenodeoxycholic acid acting only as a treatment agent (FXR agonist) and not as the drug being modeled. |
 | PGx | Hanson_2026 | not_relevant | 0 | 0 | The paper discusses the genetics of Cerebrotendinous Xanthomatosis (CTX) and the use of chenodeoxycholic acid as a therapy, but it does not report pharmacogenomic effects of gene variants on the pharmacokinetic or pharmacodynamic parameters of chenodeoxycholic acid itself. |
 | popPK | Hernández_2020 | irrelevant | 0 | 0 | The paper is a review on imaging methods for hepatic transporters and does not report pharmacokinetic parameters for chenodeoxycholic acid. |
 | PD | Hernández_2020 | not_relevant | 0 | 0 | The paper is a review on imaging methods for hepatic transporters and does not report any pharmacodynamic or exposure-response data for chenodeoxycholic acid. |
@@ -241,5 +256,5 @@ _14 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bchenodeoxycholic_acid%5D&body=Drug%3A%20chenodeoxycholic_acid%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_chenodeoxycholic_acid/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bchenodeoxycholic_acid%5D&amp;body=Drug%3A%20chenodeoxycholic_acid%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_chenodeoxycholic_acid%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

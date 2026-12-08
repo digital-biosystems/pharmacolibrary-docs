@@ -35,7 +35,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:16 | 0:09 | 0/0/0 | 1/0/0 | 0/0/0 | 7,731/1,576 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 10:23 | 0:00 | 0/0/0 | 1/0/0 | 0/0/0 | 2,544/88 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -50,14 +50,15 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Park_2025_PAGE_3.pdf` | Seohyeon Park et al., Population Pharmacokinetic and Pharmaco…, PAGE (2025) | popPK | 10 |  |  | The paper describes a population PK-PD model for efineptakin alfa in humans, but specific numeric PK parameter values (e.g., CL, V) are not listed in the text, only model structure and EC50 are provided. |
+| `Jung_2022_PAGE.pdf` | Heeyoon Jung et al., rhIL-7-hyFc dose optimization for chemo…, PAGE (2022) | popPK | 9 |  |  | The paper describes a population PK model for efineptakin alfa in humans, but the specific numeric parameter values (CL, V, Q, etc.) are not provided in the text or tables, appearing only as qualitative results or within the non-provided simulation context. |
 
-<sub>queue written 2026-12-07 02:16 UTC</sub>
+<sub>queue written 2026-12-07 10:23 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Jung_2022_PAGE | relevant | 9 | 2 | The paper describes a population PK model for efineptakin alfa in humans, but the specific numeric parameter values (CL, V, Q, etc.) are not provided in the text or tables, appearing only as qualitative results or within the non-provided simulation context. |
 | popPK | Park_2025_PAGE_3 | relevant | 10 | 3 | The paper describes a population PK-PD model for efineptakin alfa in humans, but specific numeric PK parameter values (e.g., CL, V) are not listed in the text, only model structure and EC50 are provided. |
 
 

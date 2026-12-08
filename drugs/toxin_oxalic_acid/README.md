@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Oxalic acid&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;OxalicAcid_Carstens2003_reference&quot;,&quot;label&quot;:&quot;Carstens_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_oxalic_acid/OxalicAcid_Carstens2003_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;OxalicAcid_Carstens2003_reference&quot;,&quot;label&quot;:&quot;Carstens_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_oxalic_acid/OxalicAcid_Carstens2003_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # Oxalic acid
 
@@ -34,20 +34,26 @@ Oxalic acid is a dicarboxylic acid. It is a colorless crystalline solid that dis
 | oxalic acid (13C2-OA) | metabolite | — (mass units only) | — | — | — | — |
 | oxalic_acid (oxalate) | metabolite | 90.034 | C2H2O4 | PubChem | [971](https://pubchem.ncbi.nlm.nih.gov/compound/971) | Carstens_2003, Prenen_1981, Tang_2014 |
 
-## Start here
-
-> **Carstens_2003_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> healthy male adult volunteers, n = 2. [Run it in the simulator](drugs/toxin_oxalic_acid/OxalicAcid_Carstens2003_reference.md?tab=Simulation) · [record](drugs/toxin_oxalic_acid/OxalicAcid_Carstens2003_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Carstens_2003_reference](drugs/toxin_oxalic_acid/OxalicAcid_Carstens2003_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Carstens J et al., Human inhalation exposure to ethylene g…, Archives of toxicology (2003) | [10.1007/s00204-003-0468-5](https://doi.org/10.1007/s00204-003-0468-5) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Carstens_2003_reference](drugs/toxin_oxalic_acid/OxalicAcid_Carstens2003_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Carstens J et al., Human inhalation exposure to ethylene g…, Archives of toxicology (2003) | [10.1007/s00204-003-0468-5](https://doi.org/10.1007/s00204-003-0468-5) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Prenen_1981_reference](drugs/toxin_oxalic_acid/OxalicAcid_Prenen1981_reference.md) | — | retention function (no model) | 2 | Prenen JA et al., Determination of oxalic acid clearance…, Acta medica Scandinavica (1981) | [10.1111/j.0954-6820.1981.tb11557.x](https://doi.org/10.1111/j.0954-6820.1981.tb11557.x) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no kinetic quantity — no half-life, rate constant, volume or clearance (exposur…</sub> | [Tang_2014_reference](drugs/toxin_oxalic_acid/OxalicAcid_Tang2014_reference.md) | — | 1-compartment (no model) | 1 | Tang X et al., Oxalate quantification in hemodialysate…, American journal of nephrol… (2014) | [10.1159/000360624](https://doi.org/10.1159/000360624) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Upadhyay_2008_reference](drugs/toxin_oxalic_acid/OxalicAcid_Upadhyay2008_reference.md) | — | 1-compartment (no model) | 0 | Upadhyay S et al., Inhalation and epidermal exposure of vo…, Toxicology letters (2008) | [10.1016/j.toxlet.2008.02.010](https://doi.org/10.1016/j.toxlet.2008.02.010) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=oxalic_acid).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `SLCO2B1` inhibitor | DrugBank actor |
+| metabolism | liver | `SLCO2B1` inhibitor | DrugBank actor |
+| excretion | kidney | `SLC22A8` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: SRC (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,13 +67,13 @@ Oxalic acid is a dicarboxylic acid. It is a colorless crystalline solid that dis
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-05 22:30 | 17:45 | 1/3/0 | 0/0/0 | 0/0/0 | 411,673/40,964 | ollama / glm-5.3-flash | 32 | 7/20 | 32/0 | 0 |
+| 2026-12-05 22:30 | 17:45 | 0/4/0 | 0/0/0 | 0/0/0 | 411,673/40,964 | ollama / glm-5.3-flash | 32 | 7/20 | 32/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 370 matched, 112 returned
 - **screened:** 5  ·  **relevant:** 5
-- **records:** 4  ·  extracted 1  ·  needs review 0  ·  rejected 3  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 0  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

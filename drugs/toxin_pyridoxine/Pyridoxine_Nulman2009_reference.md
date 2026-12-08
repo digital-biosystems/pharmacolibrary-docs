@@ -31,6 +31,8 @@ Nulman I, Koren G. Pharmacokinetic comparison of a delayed-release combination o
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_doxylamine auc_doxylamine auct_pyridoxine auc_pyridoxine auc_pyridoxal kabs_pyridoxine tlag_pyridoxine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC 0-t (ng.h/mL) | AUCt | 80.57 | ng.h/mL |
@@ -40,6 +42,8 @@ Nulman I, Koren G. Pharmacokinetic comparison of a delayed-release combination o
 | AUC₀₋∞ (ng.h/mL) | AUC∞ | 102.45 | ng.h/mL |
 | first-order absorption rate constant (Ka,AM) | kabs | 0.397 | h−1 |
 | absorption lag time (LAGAM) | tlag | 0.825 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_pyridoxine/Pyridoxine_Nulman2009_reference/Pyridoxine_Nulman2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -158,5 +162,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpyridoxine%5D%20Pyridoxine_Nulman2009_reference&body=Drug%3A%20pyridoxine%0ARecord%3A%20Pyridoxine_Nulman2009_reference%0APaper%3A%20Nulman_2009%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_pyridoxine/Pyridoxine_Nulman2009_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpyridoxine%5D%20Pyridoxine_Nulman2009_reference&amp;body=Drug%3A%20pyridoxine%0ARecord%3A%20Pyridoxine_Nulman2009_reference%0APaper%3A%20Nulman_2009%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_pyridoxine%2FPyridoxine_Nulman2009_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 22:57 UTC</sub>

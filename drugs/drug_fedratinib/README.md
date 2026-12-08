@@ -59,7 +59,7 @@ Fedratinib is a Janus kinase inhibitor used to treat myeloproliferative diseases
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 21:06 | 0:14 | 1/0/0 | 7/0/0 | 0/0/0 | 5,780/1,227 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 19:27 | 0:01 | 1/0/0 | 7/0/0 | 0/0/0 | 3,859/105 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
@@ -67,16 +67,6 @@ Fedratinib is a Janus kinase inhibitor used to treat myeloproliferative diseases
 - **screened:** 1  ·  **relevant:** 1
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Zhang_2014.pdf` | Zhang M et al., A randomized, placebo-controlled study…, Journal of clinical pharmac… (2014) | popPK | 6 | [10.1002/jcph.218](https://doi.org/10.1002/jcph.218) | [24165976](https://pubmed.ncbi.nlm.nih.gov/24165976) | The abstract reports pharmacokinetic parameters (half-life, Tmax) for fedratinib, but specific compartmental values like clearance or volume are not explicitly provided in the text. |
-
-<sub>queue written 2026-11-23 21:06 UTC</sub>
 
 ## Screened and excluded
 
@@ -86,7 +76,10 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Chen_2025 | not_relevant | 0 | 0 | The paper analyzes exposure-response relationships for efficacy and safety but does not investigate gene variants or genotypes affecting fedratinib PK/PD. |
 | popPK | Hao_2014 | irrelevant | 1 | 0 | The study focuses on pharmacodynamic efficacy and tumor growth inhibition in vitro and in mouse xenografts, without reporting quantitative population pharmacokinetic parameters for fedratinib. |
 | PGx | Hao_2014 | not_relevant | 2 | 8 | The paper reports correlation between JAK2 copy number and drug potency (EC50) in preclinical models, but not a change in a specific pharmacokinetic or pharmacodynamic parameter attributable to a genetic variant in a pharmacogenomic context. |
+| popPK | Liu_2014_ACoP_2 | irrelevant | 1 | 0 | The study focuses on PK-PD modeling for dose selection and efficacy prediction, referencing a population PK model but not reporting numeric disposition parameters (CL, V, Q, etc.) in the provided text. |
+| popPK | Su_2014_ACoP | relevant | 10 | 3 | The paper describes a population PK model for fedratinib in humans, but the specific numeric parameter estimates (CL, V, Ka) are not provided in the evidence, only the impacts of covariates on them. |
 | popPK | Tachet_2025 | irrelevant | 2 | 0 | This is a human study protocol with no reported fedratinib disposition parameter values; the cited prior models provide no values here. |
+| popPK | Xu_2014_ACoP | relevant | 8 | 2 | The paper presents a PBPK model for fedratinib and discusses PK profiles, but specific quantitative disposition parameters (CL, V, Q, ka) are not listed in the provided text; only fold-changes and specific interaction ratios are reported. |
 | popPK | Zhang_2014 | relevant | 6 | 4 | The abstract reports pharmacokinetic parameters (half-life, Tmax) for fedratinib, but specific compartmental values like clearance or volume are not explicitly provided in the text. |
 | PGx | Zhang_2014 | not_relevant | 0 | 0 | The study is a Phase 1 trial in healthy volunteers assessing PK/PD and tolerability without reporting any genetic variants or pharmacogenomic data. |
 

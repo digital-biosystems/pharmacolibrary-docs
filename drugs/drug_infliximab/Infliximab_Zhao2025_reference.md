@@ -22,13 +22,19 @@ Qiaolin Zhao, Myrthe Jongsma, Stephanie Vuijk, Brenda de Winter, Tim Preijers, L
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+<div class="pk-prov-rows" hidden data-keys="ctrough_infliximab"></div>
+
+| label | parameter | value | unit |
+|---|---|---|---|
+| trough levels | Ctrough | 5 | mg/L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_infliximab/Infliximab_Zhao2025_reference/Infliximab_Zhao2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,15 +52,26 @@ Independently confirmed by `gpt-oss-120b`.
 
 _No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
 
+### All parameter columns
+
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
+|---|---|---|---|---|---|---|---|---|
+| trough levels | `Q37` · Ctrough | 5 | mg/L | 0.005 | kg/m3 | mg/l | llm_confirmed (0.6) | Zhao_2025_PAGE:abstract |
+
+<details class="legend">
+<summary>Parameter definitions</summary>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+</details>
+
 ## Departures & gaps
 
 **Interpretation flags:**
-- table section iiv: 'typical values (min-max) for clearance (CL)' routed out of structural estimates ('Both albumin and C-reactive protein (CRP) allowed to explain the inter-individual variability obtained in CL.')
-- table section iiv: 'albumin' routed out of structural estimates ('Both albumin and C-reactive protein (CRP) allowed to explain the inter-individual variability obtained in CL.')
-- table section iiv: 'C-reactive protein (CRP)' routed out of structural estimates ('Both albumin and C-reactive protein (CRP) allowed to explain the inter-individual variability obtained in CL.')
-- table section iiv: 'target' routed out of structural estimates ('Both albumin and C-reactive protein (CRP) allowed to explain the inter-individual variability obtained in CL.')
-- table section iiv: 'trough levels' routed out of structural estimates ('Both albumin and C-reactive protein (CRP) allowed to explain the inter-individual variability obtained in CL.')
+- dropped value-less row: 'typical values (min-max) for clearance (CL)' (captured trailing unit 'CL' for child rows)
+- dropped value-less row: 'albumin'
+- dropped value-less row: 'C-reactive protein (CRP)' (captured trailing unit 'CRP' for child rows)
+- dropped unlinked row (NIL): 'target' — extend the ontology if this is a real PK parameter (source ['Zhao_2025_PAGE:abstract'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=infliximab
+- molar mass: none found for 'infliximab' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
 **Extraction notes:**
@@ -79,11 +96,12 @@ _All readers agree on the compared fields of this record._
 
 **Scholar closed-form checks:**
 
-| check | status | obtained |
-|---|---|---|
-| C0_has_structural_params | fail | 0 |
-| C0b_disposition_core | fail |  |
-| C8_topology | pass |  |
+| check | status | expected | obtained | source |
+|---|---|---|---|---|
+| C0_has_structural_params | pass |  | 1 |  |
+| C0b_disposition_core | fail |  |  |  |
+| C5_dimension_Q37 | pass | [mass] / [length] ** 3 |  | ['Zhao_2025_PAGE:abstract'] |
+| C8_topology | pass |  |  |  |
 
 <details class="legend">
 <summary>Validation definitions</summary>

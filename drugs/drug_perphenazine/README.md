@@ -46,7 +46,7 @@ Perphenazine is a typical antipsychotic drug used to treat schizophrenia and oth
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 02:48 | 0:04 | 1/0/0 | 1/0/0 | 0/0/0 | 4,291/170 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
+| 2026-12-07 19:57 | 0:01 | 1/0/0 | 1/0/0 | 0/0/0 | 1,275/62 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
@@ -74,6 +74,7 @@ Perphenazine is a typical antipsychotic drug used to treat schizophrenia and oth
 | PGx | Overo_1977 | not_relevant | 0 | 0 | The paper describes a drug-drug interaction (perphenazine affecting nortriptyline kinetics), not a pharmacogenomic effect on perphenazine's own PK/PD. |
 | popPK | Perera_2014 | relevant | 7 | 1 | The study is a pharmacometric model for perphenazine but does not list the specific quantitative parameter values (CL, V, etc.) for perphenazine, only CV% and sampling windows. |
 | PGx | Perera_2014 | not_relevant | 0 | 0 | The paper describes optimal sampling strategies for PK parameter estimation and does not report the effect of any gene variant or genotype on the pharmacokinetics or pharmacodynamics of perphenazine. |
+| popPK | Sherer_2014_ACoP | irrelevant | 1 | 0 | The paper is a methodological comparison of model selection algorithms that cites existing studies but does not report original numeric PK parameter values for perphenazine. |
 | popPK | Yukawa_2002 | irrelevant | 0 | 0 | The study reports population PK parameters for haloperidol, while perphenazine is only mentioned as a co-administered CYP2D6 substrate whose inclusion did not improve the model. |
 | PGx | Yukawa_2002 | not_relevant | 0 | 0 | The paper analyzes the population pharmacokinetics of haloperidol and does not report pharmacogenomic effects or PK/PD parameters for perphenazine. |
 | popPK | Zang_2021 | irrelevant | 0 | 0 | The study reports population pharmacokinetic parameters for olanzapine, while perphenazine is only mentioned as a comedication affecting olanzapine clearance, not as the subject drug. |

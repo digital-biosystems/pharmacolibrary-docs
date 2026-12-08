@@ -6,9 +6,9 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> T1/2ka  has no unit.
+> Only volume was extracted — no clearance; t1/2ka  and V have no unit (+1 more).
 
-<div class="pk-model-meta" hidden drug="daridorexant" model-id="Daridorexant_Krause2023_phase_i_data_intense_pk_estimate" status="needs_review" stale="false" population="healthy adults and patients with insomnia" measured-compound="daridorexant" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="daridorexant" model-id="Daridorexant_Krause2023_phase_i_data_intense_pk_estimate" status="needs_review" stale="false" population="healthy adults and patients with insomnia" measured-compound="daridorexant" parameterization="mechanistic" topology="3C"></div>
 
 ## Citation
 Krause A, Lott D, Brussee JM, Muehlan C, Dingemanse J. Population pharmacokinetic modeling of daridorexant, a novel dual orexin receptor antagonist. CPT: pharmacometrics & systems pharmacology 12(1):74–86 (2023).
@@ -22,7 +22,7 @@ Krause A, Lott D, Brussee JM, Muehlan C, Dingemanse J. Population pharmacokineti
 
 ## Model
 
-**Structure:** 2-compartment; no model was built for this record.  
+**Structure:** 3-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
 **Parameters:** 9 extracted.  
 **Availability:** No model was generated from this record.
@@ -30,7 +30,7 @@ Krause A, Lott D, Brussee JM, Muehlan C, Dingemanse J. Population pharmacokineti
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="fab_daridorexant tlag_daridorexant kabs_daridorexant v1_daridorexant v2_daridorexant q_daridorexant vmax_daridorexant km_daridorexant t1_2ka_daridorexant"></div>
+<div class="pk-prov-rows" hidden data-keys="fab_daridorexant tlag_daridorexant kabs_daridorexant v1_daridorexant v2_daridorexant q_daridorexant km_daridorexant t1_2ka_daridorexant v_daridorexant"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
@@ -40,9 +40,9 @@ Krause A, Lott D, Brussee JM, Muehlan C, Dingemanse J. Population pharmacokineti
 | V_c (L) | V1 | 24.40 | L | 2.51 |
 | V_p (L) | V2 | 19.40 | L | 4.75 |
 | Q (L/h) | Q | 3.96 | L/h | 0.09 |
-| V_m (mg/h) | Vmax | 4.81 | mg/h | 6.91 |
 | K_m (μg/ml) | Km | 0.96 | μg/ml | 0.00 |
 | SD(k_a) | t1/2ka | 1.35 | k_a | 7.92 |
+| SD(V_c) | V | 0.31 | V_c | 9.56 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_daridorexant/Daridorexant_Krause2023_phase_i_data_intense_pk_estimate/Daridorexant_Krause2023_phase_i_data_intense_pk_estimate_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,13 +58,13 @@ Krause A, Lott D, Brussee JM, Muehlan C, Dingemanse J. Population pharmacokineti
 
 ### Reviewer guidance
 
-**T1/2ka  has no unit.**
+**Only volume was extracted — no clearance; t1/2ka  and V have no unit (+1 more).**
 
-Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (t1/2ka ), so that value has no SI equivalent. Extracted — daridorexant: Fab 0.53, tlag 0.29 h, kabs 5.28 1/h, V1 24.4 L, V2 19.4 L, Q 3.96 L/h, Vmax 4.81 mg/h, Km 0.96 μg/ml, … (+1).
+A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (t1/2ka  and V), so that value has no SI equivalent. Extracted — daridorexant: Fab 0.53, tlag 0.29 h, kabs 5.28 1/h, V1 24.4 L, V2 19.4 L, Q 3.96 L/h, Km 0.96 μg/ml, t1/2ka 1.35 k_a, … (+1).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[sd].parameter_id`: this record has Q95, the second reading Q87; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -76,9 +76,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 | V_c (L) | `Q63` · V1 | 24.40 | L | 0.0244 | m3 | l | 2.51 | exact (1) | Krause_2023_table_2:row9:col1 |
 | V_p (L) | `Q64` · V2 | 19.40 | L | 0.0194 | m3 | l | 4.75 | exact (1) | Krause_2023_table_2:row11:col1 |
 | Q (L/h) | `Q30` · Q | 3.96 | L/h | 1.1e-06 | m3/s | l/h | 0.09 | exact (1) | Krause_2023_table_2:row13:col1 |
-| V_m (mg/h) | `Q66` · Vmax | 4.81 | mg/h | 1.336e-09 | kg/s | mg/h | 6.91 | llm (0.6) | Krause_2023_table_2:row15:col1 |
 | K_m (μg/ml) | `Q1` · Km | 0.96 | μg/ml | 0.00096 | kg/m3 | µg/ml | 0.00 | exact (1) | Krause_2023_table_2:row16:col1 |
 | SD(k_a) | `Q95` · t1/2ka | 1.35 | k_a |  |  | a·k_ | 7.92 | llm (0.6) | Krause_2023_table_2:row24:col1 |
+| SD(V_c) | `Q61` · V | 0.31 | V_c |  |  | c·v_ | 9.56 | llm (0.6) | Krause_2023_table_2:row25:col1 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -89,22 +89,26 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 **Interpretation flags:**
 - dropped unlinked row (NIL): 'Dose' — extend the ontology if this is a real PK parameter (source ['Krause_2023_table_2:row1:col1'])
+- unit_dimension_mismatch: 'V_m (mg/h)' → Q1 (unit '[mass] / [time]' vs ontology '[mass] / [length] ** 3') — route to review
+- 'V_m (mg/h)' left out of the parameters: its unit 'mg/h' cannot be Q1 (Km) — see dimension_conflicts
 - 'SD(F)': unit 'F' is a parameter symbol — dropped
 - dropped unlinked row (NIL): 'SD(F)' — extend the ontology if this is a real PK parameter (source ['Krause_2023_table_2:row22:col1'])
 - dropped duplicate Q83 ('SD(t_lag)', value '0.23') — already have one for this compound
 - unit_dimension_unknown: 'k_a' (t1/2ka )
-- unit_dimension_unknown: 'V_c' (Km)
-- dropped duplicate Q1 ('SD(V_c)', value '0.31') — already have one for this compound
-- routed 'SD(V_p)' → Q317 (add_error) to residual_error — variability estimate, not a structural parameter
-- dropped duplicate Q30 ('SD(Q)', value '0.55') — already have one for this compound
-- unit_dimension_unknown: 'V_m' (Km)
-- dropped duplicate Q1 ('SD(V_m)', value '0.27') — already have one for this compound
+- unit_dimension_unknown: 'V_c' (V)
+- unit_dimension_unknown: 'V_p' (V)
+- dropped duplicate Q61 ('SD(V_p)', value '0.32') — already have one for this compound
+- dropped unlinked row (NIL): 'SD(Q)' — extend the ontology if this is a real PK parameter (source ['Krause_2023_table_2:row27:col1'])
+- unit_dimension_unknown: 'V_m' (V)
+- dropped duplicate Q61 ('SD(V_m)', value '0.27') — already have one for this compound
 - unit_dimension_unknown: 'K_m' (Km)
 - dropped duplicate Q1 ('SD(K_m)', value '0.28') — already have one for this compound
-- dropped unlinked row (NIL): 'Multiplicative error' — extend the ontology if this is a real PK parameter (source ['Krause_2023_table_2:row35:col1'])
-- implicit units: 'SD(k_a)' — the LLM proposed '1/h', whose dimension does not fit Q95; left unset
+- routed 'Multiplicative error' → Q315 (sigma) to residual_error — variability estimate, not a structural parameter
+- implicit units: 'SD(k_a)' — the LLM proposed 'dimensionless', whose dimension does not fit Q95; left unset
+- implicit units: 'SD(V_c)' — the LLM proposed 'dimensionless', whose dimension does not fit Q61; left unset
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=daridorexant
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
+- structure disagreement: deterministic 3C vs LLM 2C — review compartment count
 - status held at "Needs review" — not promoted
 - population split: 'phase i data (intense pk) estimate' subgroup of Krause_2023 (paper reports 4 populations: all data, final model estimate, all phase i data estimate, food, phase i data (intense pk) estimate)
 
@@ -142,14 +146,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 9 |  |
 | C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | pass |  |  |  |
+| C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q1 | pass | [mass] / [length] ** 3 |  | ['Krause_2023_table_2:row16:col1'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Krause_2023_table_2:row13:col1'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Krause_2023_table_2:row5:col1'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Krause_2023_table_2:row9:col1'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Krause_2023_table_2:row11:col1'] |
-| C5_dimension_Q66 | pass | [mass] / [time] |  | ['Krause_2023_table_2:row15:col1'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Krause_2023_table_2:row2:col1'] |
+| C5_unit_missing_Q61 | fail | [length] ** 3 | V_c | ['Krause_2023_table_2:row25:col1'] |
 | C5_unit_missing_Q95 | fail | [time] | k_a | ['Krause_2023_table_2:row24:col1'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q63 | pass | volume within physiological range | 24.4 L | ['Krause_2023_table_2:row9:col1'] |
@@ -175,6 +179,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -186,5 +191,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdaridorexant%5D%20Daridorexant_Krause2023_phase_i_data_intense_pk_estimate&body=Drug%3A%20daridorexant%0ARecord%3A%20Daridorexant_Krause2023_phase_i_data_intense_pk_estimate%0APaper%3A%20Krause_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_daridorexant/Daridorexant_Krause2023_phase_i_data_intense_pk_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdaridorexant%5D%20Daridorexant_Krause2023_phase_i_data_intense_pk_estimate&amp;body=Drug%3A%20daridorexant%0ARecord%3A%20Daridorexant_Krause2023_phase_i_data_intense_pk_estimate%0APaper%3A%20Krause_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_daridorexant%2FDaridorexant_Krause2023_phase_i_data_intense_pk_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 12:26 UTC</sub>

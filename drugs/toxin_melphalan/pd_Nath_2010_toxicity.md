@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The provided data indicates that melphalan, driven by exposure in mg l(-1) h, is associated with oral mucositis (&gt;=grade 3) and long hospital admissions as binary toxicity endpoints. The paper excerpts are unavailable, so the specific pharmacodynamic mechanism, such as inhibition kinetics or effect compartment parameters, and any key potency or rate values are not described.
+> The record links the cumulative exposure (mg l(-1) h) of melphalan to binary outcomes of oral mucositis and hospital admissions, but the effect form and direction are recorded as unknown. As no full text is available, the specific mechanism and key potency or rate values are not provided.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Nath_2010`
 - **model family:** `unknown`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmelphalan%5D%20pd_Nath_2010_toxicity&body=Drug%3A%20melphalan%0ARecord%3A%20pd_Nath_2010_toxicity%0APaper%3A%20Nath_2010%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_melphalan/pd_Nath_2010_toxicity%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmelphalan%5D%20pd_Nath_2010_toxicity&amp;body=Drug%3A%20melphalan%0ARecord%3A%20pd_Nath_2010_toxicity%0APaper%3A%20Nath_2010%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_melphalan%2Fpd_Nath_2010_toxicity%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Melphalan](drugs/toxin_melphalan/)</sub>

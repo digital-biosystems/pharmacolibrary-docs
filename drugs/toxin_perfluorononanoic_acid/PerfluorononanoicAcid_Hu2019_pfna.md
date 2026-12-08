@@ -1,0 +1,175 @@
+<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pollutants&quot;,&quot;href&quot;:&quot;toxins/POLL.md&quot;},{&quot;label&quot;:&quot;Perfluorononanoic acid&quot;,&quot;href&quot;:&quot;drugs/toxin_perfluorononanoic_acid/&quot;},{&quot;label&quot;:&quot;Hu_2019 \u00b7 pfna&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;PerfluorononanoicAcid_Ohmori2003_reference&quot;,&quot;label&quot;:&quot;Ohmori_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_perfluorononanoic_acid/PerfluorononanoicAcid_Ohmori2003_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PerfluorononanoicAcid_Bertin2016_reference&quot;,&quot;label&quot;:&quot;Bertin_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_perfluorononanoic_acid/PerfluorononanoicAcid_Bertin2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PerfluorononanoicAcid_Hu2019_brpfos&quot;,&quot;label&quot;:&quot;Hu_2019_brpfos&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_perfluorononanoic_acid/PerfluorononanoicAcid_Hu2019_brpfos.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PerfluorononanoicAcid_Hu2019_npfos&quot;,&quot;label&quot;:&quot;Hu_2019_npfos&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_perfluorononanoic_acid/PerfluorononanoicAcid_Hu2019_npfos.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PerfluorononanoicAcid_Hu2019_pfhxs&quot;,&quot;label&quot;:&quot;Hu_2019_pfhxs&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_perfluorononanoic_acid/PerfluorononanoicAcid_Hu2019_pfhxs.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PerfluorononanoicAcid_Hu2019_pfoa_2&quot;,&quot;label&quot;:&quot;Hu_2019_pfoa_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_perfluorononanoic_acid/PerfluorononanoicAcid_Hu2019_pfoa_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PerfluorononanoicAcid_TatumGibbs2011_reference&quot;,&quot;label&quot;:&quot;Tatum-Gibbs_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_perfluorononanoic_acid/PerfluorononanoicAcid_TatumGibbs2011_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PerfluorononanoicAcid_Yao2023_wuhan_shijiazhuang_handan&quot;,&quot;label&quot;:&quot;Yao_2023_wuhan_shijiazhuang_handan&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_perfluorononanoic_acid/PerfluorononanoicAcid_Yao2023_wuhan_shijiazhuang_handan.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PerfluorononanoicAcid_Yao2023_wuhan_wuhan_yantai&quot;,&quot;label&quot;:&quot;Yao_2023_wuhan_wuhan_yantai&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_perfluorononanoic_acid/PerfluorononanoicAcid_Yao2023_wuhan_wuhan_yantai.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PerfluorononanoicAcid_Yao2023_wuhan_yingcheng&quot;,&quot;label&quot;:&quot;Yao_2023_wuhan_yingcheng&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_perfluorononanoic_acid/PerfluorononanoicAcid_Yao2023_wuhan_yingcheng.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PerfluorononanoicAcid_Yu2021_reference&quot;,&quot;label&quot;:&quot;Yu_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_perfluorononanoic_acid/PerfluorononanoicAcid_Yu2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jensen_2022_FT4&quot;,&quot;label&quot;:&quot;Jensen_2022 \u00b7 FT4&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_perfluorononanoic_acid/pd_Jensen_2022_FT4.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Tian_2024_FPG&quot;,&quot;label&quot;:&quot;Tian_2024 \u00b7 FPG&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_perfluorononanoic_acid/pd_Tian_2024_FPG.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Tian_2024_HOMA_IR&quot;,&quot;label&quot;:&quot;Tian_2024 \u00b7 HOMA-IR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_perfluorononanoic_acid/pd_Tian_2024_HOMA_IR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Tian_2024_Insulin&quot;,&quot;label&quot;:&quot;Tian_2024 \u00b7 Insulin&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_perfluorononanoic_acid/pd_Tian_2024_Insulin.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+
+<div class="pk-tab-mark" data-tab="Information"></div>
+
+# Perfluorononanoic acid — `PerfluorononanoicAcid_Hu2019_pfna`
+
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+
+> T1/2z of PFNA is 60 without a unit, preventing conversion and model building.
+
+<div class="pk-model-meta" hidden drug="Perfluorononanoic acid" model-id="PerfluorononanoicAcid_Hu2019_pfna" status="needs_review" stale="false" population="U.S. women (Nurses&#39; Health Study participants)" measured-compound="Perfluorononanoic acid (PFNA)" parameterization="mechanistic" topology="retention"></div>
+
+## Citation
+Hu XC, Tokranov AK, Liddie J, Zhang X, Grandjean P, Hart JE et al. Tap Water Contributions to Plasma Concentrations of Poly- and Perfluoroalkyl Substances (PFAS) in a Nationwide Prospective Cohort of U.S. Women. Environmental health perspectives 127(6):67006 (2019).
+  ·  DOI: [10.1289/EHP4093](https://doi.org/10.1289/EHP4093)
+
+## Population and dosing
+
+**Population:** U.S. women (Nurses' Health Study participants) · condition chronic dietary exposure · age group adult · n = 225.
+
+**Dosed compound ≠ measured compound:** dosed Tap water containing multiple PFAS (including PFNA, PFOA, PFOS, PFHxS), measured Perfluorononanoic acid (PFNA).
+
+## Model
+
+**Structure:** whole-body retention function, 1 exponential pool (burden and retained fraction; no volume) — template `TK_Retention`.  
+**Parameterization:** mechanistic.  
+**Parameters:** 2 extracted.  
+**Availability:** Model withheld: a core parameter is unspecified.
+
+## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
+<div class="pk-prov-rows" hidden data-keys="t1_2z_perfluorononanoic_acid_pfna kabs_perfluorononanoic_acid_pfna"></div>
+
+| label | parameter | value | unit |
+|---|---|---|---|
+| uncertainty in the chemical half-life | t1/2z | 60 |  |
+| k01 (1/h) | kabs | 0.075 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_perfluorononanoic_acid/PerfluorononanoicAcid_Hu2019_pfna/PerfluorononanoicAcid_Hu2019_pfna_provenance.json" list="off"></dbs-provenance></details>
+
+<details class="pk-evidence"><summary>Evidence &amp; review</summary>
+
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span>
+
+<details class="legend">
+<summary>Status and cross-check definitions</summary>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
+</details>
+
+### Reviewer guidance
+
+**T1/2z of PFNA is 60 without a unit, preventing conversion and model building.**
+
+The parameter for terminal elimination half-life, t1/2z, has a value of 60 but lacks a unit. Because no unit is provided, the value cannot be converted to SI units for the model. Additionally, the retention model is incomplete due to missing half-life information. Extracted — Perfluorononanoic acid (PFNA): t1/2z 60, kabs 0.075 1/h.
+
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Tap water containing multiple PFAS (including PFNA, PFOA, PFOS, PFHxS), the second reading Perfluorononanoic acid; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
+
+<sub>reviewed by qwen3.8-27b</sub>
+
+### All parameter columns
+
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
+|---|---|---|---|---|---|---|---|---|
+| uncertainty in the chemical half-life | `Q57` · t1/2z | 60 |  |  |  | h | toxin_unit_relink (0.85) | Hu_2019:prose |
+| k01 (1/h) | `Q49` · kabs | 0.075 | 1/h | 2.083e-05 | 1/s | 1/h | review_gapfill (0.7) | Bil_2022:review |
+
+<details class="legend">
+<summary>Parameter definitions</summary>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+</details>
+
+## Departures & gaps
+
+**Interpretation flags:**
+- transposed table Hu_2019_table_4: rows are variants (PFOA, PFOAᶜ, PFNA, nPFOSᵈ, brPFOS, PFHxS), the parameters are the column headers (Exposure changeᵇ ng/L) — read one record per variant
+- column 'pfna' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- dropped unlinked row (NIL): 'Exposure changeᵇ ng/L' — extend the ontology if this is a real PK parameter (source ['Hu_2019_table_4:row2:col1'])
+- dropped value-less row: 'PFOA'
+- dropped value-less row: 'PFOS'
+- dropped value-less row: 'age'
+- dropped value-less row: 'race/ethnicity'
+- dropped value-less row: 'body weight'
+- dropped value-less row: 'menstruation status'
+- dropped value-less row: 'parity'
+- dropped value-less row: 'breastfeeding history'
+- dropped value-less row: 'years residing at current address'
+- dropped value-less row: 'seafood consumption'
+- dropped value-less row: 'popcorn consumption'
+- salvaged Q57 ('uncertainty in the chemical half-life'=60) from results prose — parameter table was unreadable
+- apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=Perfluorononanoic acid (PFNA)
+- topology: phase rates/half-lives with no volume or clearance — a retention function (TK_Retention)
+- estimate-method split: 'PFNA' is one of 6 estimates of Hu_2019's substance matrix (PFOA, PFOAᶜ, PFNA, nPFOSᵈ, brPFOS, PFHxS); same population, different estimation method
+- skipped review gap-fill of V2: primary is RETENTION (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is RETENTION (peripheral family needs ≥2C)
+- gap-filled Q49 (kabs) from Bil_2022's review values (primary lacked it)
+
+**Extraction notes:**
+- table Hu_2019_table_4: unknown_column_role
+- table Hu_2019_table_4: ragged_grid
+- toxin: the located table(s) gave no kinetic value — 6 record(s) read from the paper's prose
+
+## Validation
+
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
+
+| second reader | verdict | agreement | disagreements |
+|---|---|---|---|
+| `gpt-oss-120b` | not confirmed | 0.333 (2/6 fields) | 4 |
+
+<details><summary>4 field discrepancies</summary>
+
+| second reader | field | first reading | second reading | agreement |
+|---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[exposure changeb]` |  | 20.0 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[uncertainty in the chemical half-life]` | 60 |  | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | Tap water containing multiple PFAS (including PFNA, PFOA, PFOS, PFHxS) | Perfluorononanoic acid | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | Perfluorononanoic acid (PFNA) | Perfluorononanoic acid | mismatch |
+
+</details>
+
+<details class="legend">
+<summary>Cross-check definitions</summary>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
+</details>
+
+
+**Scholar closed-form checks:**
+
+| check | status | expected | obtained | source |
+|---|---|---|---|---|
+| C0_has_structural_params | pass |  | 1 |  |
+| C0b_disposition_core | pass |  |  |  |
+| C0c_disposition_complete | fail |  |  |  |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Bil_2022:review'] |
+| C5_unit_missing_Q57 | fail | [time] |  | ['Hu_2019:prose'] |
+| C8_topology | pass |  |  |  |
+
+<details class="legend">
+<summary>Validation definitions</summary>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+</details>
+
+
+</details>
+
+<div class="pk-tab-mark" data-tab="Models"></div>
+
+## Model downloads
+
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
+
+<div class="pk-tab-mark" data-tab="Simulation"></div>
+
+_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+
+<div class="pk-tab-end"></div>
+
+---
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bperfluorononanoic_acid%5D%20PerfluorononanoicAcid_Hu2019_pfna&amp;body=Drug%3A%20perfluorononanoic_acid%0ARecord%3A%20PerfluorononanoicAcid_Hu2019_pfna%0APaper%3A%20Hu_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_perfluorononanoic_acid%2FPerfluorononanoicAcid_Hu2019_pfna%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · extracted 2026-12-07 08:41 UTC</sub>

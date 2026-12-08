@@ -41,7 +41,7 @@ It is given orally in forms such as granules, tablets, pellets, or powder. It is
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 11:54 | 20:31 | 0/1/0 | 0/0/0 | 0/0/0 | 420,213/51,117 | ollama / qwen3.8:27b-mtp-q8_0 | 15 | 2/13 | 15/0 | 0 |
+| 2026-12-07 12:49 | 0:01 | 0/1/0 | 0/0/0 | 0/0/0 | 4,364/104 | einfracz / qwen3.8-27b | 15 | 2/13 | 15/0 | 0 |
 
 ## Coverage
 
@@ -50,24 +50,13 @@ It is given orally in forms such as granules, tablets, pellets, or powder. It is
 - **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
-## Full-text requests
-
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Monteleone_2013.pdf` | Monteleone JP et al., Population pharmacokinetic modeling and…, Journal of clinical pharmac… (2013) | popPK | 10 | [10.1002/jcph.92](https://doi.org/10.1002/jcph.92) | [23775211](https://pubmed.ncbi.nlm.nih.gov/23775211) | The paper describes a population PK model for sodium phenylbutyrate, but the specific numeric parameter values are not present in the provided evidence text. |
-| `Piscitelli_1995.pdf` | Piscitelli SC et al., Disposition of phenylbutyrate and its m…, Journal of clinical pharmac… (1995) | popPK | 9 | [10.1002/j.1552-4604.1995.tb04075.x](https://doi.org/10.1002/j.1552-4604.1995.tb04075.x) | [7650225](https://pubmed.ncbi.nlm.nih.gov/7650225) | The study reports quantitative pharmacokinetic parameters (saturable elimination Km and Vmax) for phenylbutyrate in humans, with values explicitly stated in the abstract. |
-| `Palla_2026.pdf` | Palla T et al., QbD-based, greenness and whiteness-asse…, Journal of pharmacological… (2026) | popPK | 8 | [10.1016/j.vascn.2026.108417](https://doi.org/10.1016/j.vascn.2026.108417) | [41730326](https://pubmed.ncbi.nlm.nih.gov/41730326) | The paper describes a pharmacokinetic study in rats for sodium phenylbutyrate, but the specific quantitative PK parameter values (CL, V, etc.) are not present in the provided evidence. |
-
-<sub>queue written 2026-10-05 11:36 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | PD | Al-Keilani_2018 | not_relevant | 2 | 5 | In vitro cell-line MTT study reporting only IC50 values and synergy ratios; no in vivo exposure- or dose-response PD relationship for NaPB. |
 | popPK | Anderson_2019 | irrelevant | 0 | 0 | The study focuses on a novel phenylbutyrate-based integrin inhibitor (compound 39) for pulmonary fibrosis, not the pharmacokinetics of the drug sodium phenylbutyrate itself. |
+| popPK | Baillie_2021_PAGE | irrelevant | 2 | 0 | The paper reports modeling outcomes (bioavailability increase) rather than original quantitative disposition parameters (CL, V, etc.), and the source values are cited from an external publication not provided in the evidence. |
 | PD | Begum_2025 | not_relevant | 1 | 0 | Pharmacovigilance/ADR database study with physicochemical and in-vitro IC50 comparisons; no concentration-effect or dose-response PD analysis or PD parameters for sodium phenylbutyrate. |
 | popPK | Bekele_2018 | irrelevant | 0 | 0 | The study is a clinical trial evaluating the therapeutic efficacy of phenylbutyrate in tuberculosis and does not report any pharmacokinetic parameters (CL, V, ka, etc.). |
 | popPK | Berry_2018 | irrelevant | 0 | 0 | The study investigates glycerol phenylbutyrate (GPB), not sodium phenylbutyrate, and reports PK parameters for its metabolites (PBA, PAA, PAGN) rather than the target drug. |

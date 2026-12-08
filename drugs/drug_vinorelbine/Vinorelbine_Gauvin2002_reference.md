@@ -40,7 +40,7 @@ Gauvin A, Pinguet F, Culine S, Astre C, Cupissol D, Bressolle F. Blood and plasm
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.444). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.364). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,7 +54,7 @@ Gauvin A, Pinguet F, Culine S, Astre C, Cupissol D, Bressolle F. Blood and plasm
 
 A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — vinorelbine: CL 0.71 l/h/kg, AUC ratio 1.7 P.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of auc(b)/auc(p) ratio: this record has none, the second reading 1.7; it also differs on 4 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of auc(b)/auc(p) ratio: this record has none, the second reading 1.7; it also differs on 6 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -93,14 +93,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.444 (4/9 fields) | 5 |
+| `gpt-oss-120b` | partly confirmed | 0.364 (4/11 fields) | 7 |
 
-<details><summary>5 field discrepancies</summary>
+<details><summary>7 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[auc(b)/auc(p) ratio]` |  | 1.7 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[blood/plasma ratio]` |  | 1.6 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[elimination half‐life variability]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[mean total clearance from blood]` |  | 0.45 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[mean total clearance from plasma]` |  | 0.71 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[mean total clearances]` | 0.71 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[ratio auc(b)/auc]` | 1.7 |  | only_one_extracted |

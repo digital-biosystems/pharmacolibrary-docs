@@ -49,7 +49,7 @@ Dipyridamole is an antiplatelet drug that inhibits blood clot formation. It is u
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:14 | 0:02 | 0/2/0 | 3/0/0 | 0/0/0 | 2,369/83 | einfracz / qwen3.8-27b | 6 | 3/3 | 6/0 | 0 |
+| 2026-12-07 08:27 | 0:01 | 0/2/0 | 3/0/0 | 0/0/0 | 1,919/86 | einfracz / qwen3.8-27b | 6 | 3/3 | 6/0 | 0 |
 
 ## Coverage
 
@@ -72,13 +72,15 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Keyany_2026.pdf` | Keyany A et al., Impact of CYP2C19 genotyping on clopido…, European journal of hospita… (2026) | pgx | 5 | [10.1136/ejhpharm-2025-004727](https://doi.org/10.1136/ejhpharm-2025-004727) | [41791861](https://www.ncbi.nlm.nih.gov/pubmed/41791861) | metadata signals extractable PGX data (CYP2C19) |
 | `Wright_2023.pdf` | Wright S et al., Development of a point-of-care genetic…, Wellcome open research (2023) | pgx | 5 | [10.12688/wellcomeopenres.19202.1](https://doi.org/10.12688/wellcomeopenres.19202.1) | [37869733](https://www.ncbi.nlm.nih.gov/pubmed/37869733) | metadata signals extractable PGX data (CYP2C19) |
 
-<sub>queue written 2026-12-07 02:14 UTC</sub>
+<sub>queue written 2026-12-07 08:27 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | PGx | Adema_2012 | not_relevant | 0 | 0 | The paper investigates the metabolism of elacytarabine and CP-4126, using dipyridamole only as a transporter inhibitor control, and does not report pharmacogenomic effects on dipyridamole's PK or PD. |
+| popPK | Alimpertis_2023_PAGE | irrelevant | 1 | 0 | The paper is a methodological conference abstract regarding a new absorption concept (F.A.T.), and dipyridamole is mentioned only as a specific example among many drugs for which data were retrieved from other publications, with no numeric PK parameters provided in this text. |
+| popPK | Alimpertis_2024_PAGE | irrelevant | 3 | 0 | Dipyridamole is used only as one of several drugs in a methodological comparison to demonstrate a new finite absorption time concept, and no quantitative disposition parameters (CL, V, etc.) for dipyridamole are provided in the evidence. |
 | PGx | Allon_2012 | not_relevant | 0 | 0 | The paper reports an association between a Factor V polymorphism and graft failure (clinical outcome), not a change in the pharmacokinetic or pharmacodynamic parameters of dipyridamole. |
 | PGx | Badruddin_2009 | not_relevant | 0 | 0 | The paper discusses pharmacogenomics for clopidogrel (CYP2C19) but provides no pharmacokinetic or pharmacodynamic data for dipyridamole. |
 | popPK | Candenas_1992 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological investigation of contractile effects on guinea-pig trachea, not a pharmacokinetic study, and dipyridamole is used only as a modulator/comparator. |
@@ -101,6 +103,7 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Keyany_2026 | not_relevant | 0 | 0 | The paper focuses on CYP2C19 genotyping for clopidogrel therapy adjustments, not on the pharmacokinetics or pharmacodynamics of dipyridamole. |
 | popPK | Klabunde_1983 | irrelevant | 0 | 0 | The study investigates the hemodynamic and pharmacodynamic effects of dipyridamole on vasodilation and adenosine levels in dog muscle, not its pharmacokinetic disposition parameters. |
 | popPK | Kleppe_2018 | irrelevant | 0 | 0 | The paper is a mathematical modeling study of platelet signaling pathways where dipyridamole is mentioned only as a pharmacological inhibitor/comparator, with no pharmacokinetic parameters reported. |
+| popPK | Krollik_2023_PAGE | irrelevant | 2 | 1 | The study focuses on in vitro precipitation kinetics and absorption fraction (Fa) modeling, not on quantitative disposition parameters like clearance or volume. |
 | PGx | Kuczek_1992 | not_relevant | 0 | 0 | The paper discusses tumor resistance mechanisms and mentions dipyridamole only in the context of synergy with PALA, without reporting any pharmacogenomic effects on dipyridamole's PK or PD parameters. |
 | PGx | Kwan_2009 | not_relevant | 0 | 0 | The paper investigates the effect of dipyridamole as a transporter inhibitor on darunavir accumulation, not the effect of a gene variant on dipyridamole's PK/PD. |
 | PGx | Li_2020 | not_relevant | 0 | 0 | The paper investigates the metabolism of corylifol A, not dipyridamole; dipyridamole is only used as a transporter inhibitor. |

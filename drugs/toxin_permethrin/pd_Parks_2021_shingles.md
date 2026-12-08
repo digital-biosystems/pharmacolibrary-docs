@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Permethrin&quot;,&quot;href&quot;:&quot;drugs/toxin_permethrin/&quot;},{&quot;label&quot;:&quot;Parks_2021 \u00b7 PD shingles&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Permethrin_Personne2021_gd15_aucest&quot;,&quot;label&quot;:&quot;Personne_2021_gd15_aucest&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_permethrin/Permethrin_Personne2021_gd15_aucest.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Permethrin_Personne2021_gd1_aucobs&quot;,&quot;label&quot;:&quot;Personne_2021_gd1_aucobs&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_permethrin/Permethrin_Personne2021_gd1_aucobs.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Permethrin_Personne2021_reference&quot;,&quot;label&quot;:&quot;Personne_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_permethrin/Permethrin_Personne2021_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Permethrin_Personne2021_gd15_aucest&quot;,&quot;label&quot;:&quot;Personne_2021_gd15_aucest&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_permethrin/Permethrin_Personne2021_gd15_aucest.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Permethrin_Personne2021_gd1_aucobs&quot;,&quot;label&quot;:&quot;Personne_2021_gd1_aucobs&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_permethrin/Permethrin_Personne2021_gd1_aucobs.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Permethrin_Personne2021_reference&quot;,&quot;label&quot;:&quot;Personne_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_permethrin/Permethrin_Personne2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # shingles — PD  <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span>
@@ -17,6 +17,10 @@
 **As extracted:** Permethrin (the dose) drives shingles (the model form was not identified).
 
 **Model:** No model was generated from this record.
+
+> The paper describes a statistical association between cumulative permethrin exposure (measured in intensity-weighted lifetime days, IWLDs) and an increased hazard of incident shingles (time-to-event), but does not specify the pharmacodynamic mechanism or provide potency values like IC50 or Emax. A Cox proportional hazard model yielded a hazard ratio (HR) of 1.25 (95% CI 0.97–1.60) for this exposure-response relationship.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Parks_2021`
 - **model family:** `unknown`
@@ -75,6 +79,7 @@ Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -37,7 +37,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 22:43 | 0:21 | 0/0/0 | 1/1/0 | 0/0/0 | 6,369/2,104 | einfracz / qwen3.8-27b | 1 | 1/0 | 0/1 | 0 |
+| 2026-12-07 06:07 | 0:02 | 0/0/0 | 1/1/0 | 0/0/0 | 4,844/91 | einfracz / qwen3.8-27b | 1 | 1/0 | 0/1 | 0 |
 
 ## Coverage
 
@@ -45,6 +45,16 @@ _not available_
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Ozbey_2024_PAGE.pdf` | Agustos C. Ozbey et al., PBPK modeling based clinical dose adapt…, PAGE (2024) | popPK | 5 |  |  | The paper reports a PBPK model and clinical PK findings for entrectinib in human subjects, but specific quantitative parameter values (CL, V, etc.) are not provided in the text. |
+
+<sub>queue written 2026-12-07 06:07 UTC</sub>
 
 ## Screened and excluded
 
@@ -56,10 +66,11 @@ _not available_
 | PGx | González-Sales_2021 | not_relevant | 0 | 0 | The text only describes a blood sampling scheme for PK assessment and contains no data linking genetic variants to entrectinib PK or PD parameters. |
 | popPK | Mercier_2022 | irrelevant | 2 | 0 | The study uses PK parameters from a "previously described population PK model" for exposure-response analysis, and does not report original quantitative PK parameter values (CL, V, etc.) in the provided evidence. |
 | PGx | Mercier_2022 | not_relevant | 0 | 0 | The study reports exposure-response analyses for efficacy and safety but does not assess pharmacogenomic effects (gene variants) on PK or PD parameters. |
+| popPK | Ozbey_2024_PAGE | relevant | 5 | 0 | The paper reports a PBPK model and clinical PK findings for entrectinib in human subjects, but specific quantitative parameter values (CL, V, etc.) are not provided in the text. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bentrectinib%5D&body=Drug%3A%20entrectinib%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_entrectinib/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bentrectinib%5D&amp;body=Drug%3A%20entrectinib%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_entrectinib%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

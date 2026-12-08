@@ -8,6 +8,18 @@
  "observables": [
   "central.C"
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Luo_2023:other_prose",
+    "value_si": 0.00012973
+   },
+   {
+    "source": "Luo_2023:other_prose",
+    "value_si": 0.00013277999999999999
+   }
+  ]
+ },
  "parameters": {
   "Cl": 1.1472222222222223e-05,
   "F": 1.0,

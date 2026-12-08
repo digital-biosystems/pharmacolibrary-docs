@@ -48,7 +48,7 @@ Soria-Chacartegui P, Würthwein G, Zubiaur P, Almenara S, Ochoa D, Abad-Santos F
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.464). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,7 +62,7 @@ Soria-Chacartegui P, Würthwein G, Zubiaur P, Almenara S, Ochoa D, Abad-Santos F
 
 Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (MTT, theta_cl_cyp2d6 and theta_v1_weight), so that value has no SI equivalent. Extracted — tramadol: CL 51.1 L/h, V1 126 L, kabs 3.09 h−1, MTT 0.24 h, Q 175 L/h, V2 171 L.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of auc0-24: this record has 2.43, the second reading none; it also differs on 14 more fields. That field shapes the model, so the record is marked disputed.
+Independently confirmed by `gpt-oss-120b`.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -119,34 +119,14 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.464 (13/28 fields) | 15 |
+| `gpt-oss-120b` | confirmed | 1.0 (22/22 fields) | none |
 
-<details><summary>15 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[auc0-24]` | 2.43 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[auc0-inf]` | 2.14 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl].rse_percent` | 6.5 | 2.67 | mismatch |
-| `gpt-oss-120b` | `parameters[cl].value` | 2.67 | 44.8 | mismatch |
-| `gpt-oss-120b` | `parameters[cmax]` | 3.24 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka].value` | 3.09 | 2.07 | mismatch |
-| `gpt-oss-120b` | `parameters[mtt].value` | 0.24 | 0.21 | mismatch |
-| `gpt-oss-120b` | `parameters[q].value` | 175 | 133 | mismatch |
-| `gpt-oss-120b` | `parameters[t1/2]` | 8.05 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_cyp2d6].value` | -0.198 | -0.205 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_v1_weight].value` | 0.0311 | 0.0081 | mismatch |
-| `gpt-oss-120b` | `parameters[tmax]` | 8.00 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc].value` | 126 | 84.0 | mismatch |
-| `gpt-oss-120b` | `parameters[vd]` | 6.36 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vp].value` | 171 | 141 | mismatch |
-
-</details>
+_All readers agree on the compared fields of this record._
 
 <details class="legend">
 <summary>Cross-check definitions</summary>

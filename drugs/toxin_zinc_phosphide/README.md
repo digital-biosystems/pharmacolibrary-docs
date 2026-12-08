@@ -32,7 +32,7 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--orange">Needs review</span> | [Witmer_2010_mortality](drugs/toxin_zinc_phosphide/pd_Witmer_2010_mortality.md) | mortality ← zinc phosphide · categorical (graded) response model | — | Witmer GW et al., Assessing potential risk to alligators,…, Bulletin of environmental c… (2010) | [10.1007/s00128-010-9974-3](https://doi.org/10.1007/s00128-010-9974-3) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">other animal</span> | [Witmer_2010_mortality](drugs/toxin_zinc_phosphide/pd_Witmer_2010_mortality.md) | mortality ← zinc phosphide · categorical (graded) response model | — | Witmer GW et al., Assessing potential risk to alligators,…, Bulletin of environmental c… (2010) | [10.1007/s00128-010-9974-3](https://doi.org/10.1007/s00128-010-9974-3) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

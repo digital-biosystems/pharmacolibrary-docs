@@ -22,8 +22,8 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Albitar_2026_PAGE_IL_1](drugs/drug_selnoflast/pd_Albitar_2026_PAGE_IL_1.md) | ex-vivo stimulated IL-1β release inhibition ← Selnoflast · direct Emax (saturable) effect | — | Orwa Albitar et al., PopPK and PKPD Modeling of Oral NLRP3 I…, PAGE (2026) | — |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Albitar_2026_PAGE_hsCRP](drugs/drug_selnoflast/pd_Albitar_2026_PAGE_hsCRP.md) | high-sensitivity C-reactive protein ← Selnoflast · indirect response — drug inhibits the loss of high-sensitivity C-reactive protein | — | Orwa Albitar et al., PopPK and PKPD Modeling of Oral NLRP3 I…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Albitar_2026_PAGE_IL_1](drugs/drug_selnoflast/pd_Albitar_2026_PAGE_IL_1.md) | ex-vivo stimulated IL-1β release inhibition ← Selnoflast · direct Emax (saturable) effect | — | Orwa Albitar et al., PopPK and PKPD Modeling of Oral NLRP3 I…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Albitar_2026_PAGE_hsCRP](drugs/drug_selnoflast/pd_Albitar_2026_PAGE_hsCRP.md) | high-sensitivity C-reactive protein ← Selnoflast · indirect response — drug inhibits the loss of high-sensitivity C-reactive protein | — | Orwa Albitar et al., PopPK and PKPD Modeling of Oral NLRP3 I…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -37,7 +37,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:51 | 0:10 | 0/0/0 | 0/2/0 | 0/0/0 | 7,707/2,031 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 00:51 | 0:10 | 0/0/0 | 2/0/0 | 0/0/0 | 7,707/2,031 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01E&quot;,&quot;href&quot;:&quot;atc/J01E.md&quot;},{&quot;label&quot;:&quot;trimethoprim&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/&quot;},{&quot;label&quot;:&quot;Chen_2025 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Trimethoprim_Boulanger2024_reference&quot;,&quot;label&quot;:&quot;Boulanger_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trimethoprim_Tu1989_reference&quot;,&quot;label&quot;:&quot;Tu_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/Trimethoprim_Tu1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Mead_2026_CFU_mL_1&quot;,&quot;label&quot;:&quot;Mead_2026 \u00b7 CFU mL -1&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/pd_Mead_2026_CFU_mL_1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Trimethoprim_Chen2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Chen_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/Trimethoprim_Chen2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trimethoprim_Leegwater2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Leegwater_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/Trimethoprim_Leegwater2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trimethoprim_Boulanger2024_reference&quot;,&quot;label&quot;:&quot;Boulanger_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trimethoprim_Tu1989_reference&quot;,&quot;label&quot;:&quot;Tu_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/Trimethoprim_Tu1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trimethoprim_Leegwater2025_reference&quot;,&quot;label&quot;:&quot;Leegwater_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/Trimethoprim_Leegwater2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Mead_2026_CFU_mL_1&quot;,&quot;label&quot;:&quot;Mead_2026 \u00b7 CFU mL -1&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/pd_Mead_2026_CFU_mL_1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -35,9 +35,9 @@ Chen B, Chen Y, Chen M, Mao Y, Huang Y, Zhou L et al. Population pharmacokinetic
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| tv V (L/kg) | Vnorm | 0.30 | L/kg |
-| tv CL (L/kg/h) | CL | 0.18 | L/kg/h |
-| dCLdCRRT | CL_CRRT | 0.41 | L/h |
+| tv V (L/kg) | Vnorm | 8.22 | L/kg |
+| tv CL (L/kg/h) | CL | 0.11 | L/kg/h |
+| dCLdCRRT | CL_CRRT | 0.59 | L/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trimethoprim/Trimethoprim_Chen2025_reference/Trimethoprim_Chen2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -55,7 +55,7 @@ Chen B, Chen Y, Chen M, Mao Y, Huang Y, Zhou L et al. Population pharmacokinetic
 
 **Only clearance was extracted — no volume.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — trimethoprim: Vnorm 0.3 L/kg, CL 0.18 L/kg/h, CL_CRRT 0.41 L/h.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — trimethoprim: Vnorm 8.22 L/kg, CL 0.11 L/kg/h, CL_CRRT 0.59 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has trimethoprim-sulfamethoxazole, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -65,9 +65,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| tv V (L/kg) | `Q352` · Vnorm | 0.30 | L/kg | 0.021 | m3 | l/kg | llm (0.6) | T6:row2:col1, T6:row2:col2, T6:row2:col3, T6:row2:col4, Chen_2025_table_5:row1:col1, Chen_2025_table_5:row1:col2, Chen_2025_table_5:row1:col3, Chen_2025_table_5:row1:col4 |
-| tv CL (L/kg/h) | `Q22` · CL | 0.18 | L/kg/h | 3.5e-06 | m3/s | l/(h·kg) | llm_confirmed (0.6) | T6:row3:col1, T6:row3:col2, T6:row3:col3, T6:row3:col4, Chen_2025_table_5:row2:col1, Chen_2025_table_5:row2:col2, Chen_2025_table_5:row2:col3, Chen_2025_table_5:row2:col4 |
-| dCLdCRRT | `Q357` · CL_CRRT | 0.41 | L/h | 1.139e-07 | m3/s | L/h | llm (0.6) | Chen_2025_table_5:row4:col1, Chen_2025_table_5:row4:col2, Chen_2025_table_5:row4:col3, Chen_2025_table_5:row4:col4 |
+| tv V (L/kg) | `Q352` · Vnorm | 8.22 | L/kg | 0.5754 | m3 | l/kg | llm (0.6) | T6:row2:col1, T6:row2:col2, T6:row2:col3, T6:row2:col4, Chen_2025_table_5:row1:col1, Chen_2025_table_5:row1:col2, Chen_2025_table_5:row1:col3, Chen_2025_table_5:row1:col4 |
+| tv CL (L/kg/h) | `Q22` · CL | 0.11 | L/kg/h | 2.139e-06 | m3/s | l/(h·kg) | llm_confirmed (0.6) | T6:row3:col1, T6:row3:col2, T6:row3:col3, T6:row3:col4, Chen_2025_table_5:row2:col1, Chen_2025_table_5:row2:col2, Chen_2025_table_5:row2:col3, Chen_2025_table_5:row2:col4 |
+| dCLdCRRT | `Q357` · CL_CRRT | 0.59 | L/h | 1.639e-07 | m3/s | L/h | llm (0.6) | Chen_2025_table_5:row4:col1, Chen_2025_table_5:row4:col2, Chen_2025_table_5:row4:col3, Chen_2025_table_5:row4:col4 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -80,8 +80,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - table section iiv: 'ω2 V' routed out of structural estimates ('Interindividual variability')
 - table section iiv: 'ω2 CL' routed out of structural estimates ('Interindividual variability')
 - table section residual_error: 'Proportional error' routed out of structural estimates ('Residual variability')
-- dropped unlinked row (NIL): 'dCLdCrCL' — extend the ontology if this is a real PK parameter (source ['T6:row4:col1', 'T6:row4:col2', 'T6:row4:col3', 'T6:row4:col4', 'Chen_2025_table_5:row3:col1', 'Chen_2025_table_5:row3:col2', 'Chen_2025_table_5:row3:col3', 'Chen_2025_table_5:row3:col4'])
-- implicit units: 'dCLdCRRT' → L/h (from the paper text: "The caption for Table 3 states: 'CL, clearance (L/h)'. Since dCLdCRRT is a component of the total clearance (CL) for SMX")
+- dropped duplicate Q22 ('dCLdCrCL', value '0.29') — already have one for this compound
+- implicit units: 'dCLdCRRT' → L/h (from the paper text: "TABLE 3 footnote states: 'a CL, clearance (L/h)'. Since CL_CRRT is a clearance parameter, it shares this unit.")
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=trimethoprim
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
@@ -130,9 +130,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['T6:row3:col1', 'T6:row3:col2', 'T6:row3:col3', 'T6:row3:col4', 'Chen_2025_table_5:row2:col1', 'Chen_2025_table_5:row2:col2', 'Chen_2025_table_5:row2:col3', 'Chen_2025_table_5:row2:col4'] |
 | C5_dimension_Q352 | pass | [length] ** 3 |  | ['T6:row2:col1', 'T6:row2:col2', 'T6:row2:col3', 'T6:row2:col4', 'Chen_2025_table_5:row1:col1', 'Chen_2025_table_5:row1:col2', 'Chen_2025_table_5:row1:col3', 'Chen_2025_table_5:row1:col4'] |
 | C5_dimension_Q357 | pass | [length] ** 3 / [time] |  | ['Chen_2025_table_5:row4:col1', 'Chen_2025_table_5:row4:col2', 'Chen_2025_table_5:row4:col3', 'Chen_2025_table_5:row4:col4'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.18 | ['T6:row3:col1', 'T6:row3:col2', 'T6:row3:col3', 'T6:row3:col4', 'Chen_2025_table_5:row2:col1', 'Chen_2025_table_5:row2:col2', 'Chen_2025_table_5:row2:col3', 'Chen_2025_table_5:row2:col4'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.11 | ['T6:row3:col1', 'T6:row3:col2', 'T6:row3:col3', 'T6:row3:col4', 'Chen_2025_table_5:row2:col1', 'Chen_2025_table_5:row2:col2', 'Chen_2025_table_5:row2:col3', 'Chen_2025_table_5:row2:col4'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 12.6 L/h | ['T6:row3:col1', 'T6:row3:col2', 'T6:row3:col3', 'T6:row3:col4', 'Chen_2025_table_5:row2:col1', 'Chen_2025_table_5:row2:col2', 'Chen_2025_table_5:row2:col3', 'Chen_2025_table_5:row2:col4'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 7.7 L/h | ['T6:row3:col1', 'T6:row3:col2', 'T6:row3:col3', 'T6:row3:col4', 'Chen_2025_table_5:row2:col1', 'Chen_2025_table_5:row2:col2', 'Chen_2025_table_5:row2:col3', 'Chen_2025_table_5:row2:col4'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -154,6 +154,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

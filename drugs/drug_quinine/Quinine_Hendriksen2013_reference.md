@@ -55,7 +55,7 @@ Hendriksen IC, Maiga D, Lemnge MM, Mtove G, Gesase S, Reyburn H et al. Populatio
 
 Only the abstract was available, so reported summary statistics stand in for a fitted model.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 18% less exposure: this record has none, the second reading 18. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of less exposure over 24 h: this record has 18, the second reading none. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -87,7 +87,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
+Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
@@ -97,7 +97,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[18% less exposure]` |  | 18 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[less exposure over 24 h]` | 18 |  | only_one_extracted |
 
 </details>
 

@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;letermovir&quot;,&quot;href&quot;:&quot;drugs/drug_letermovir/&quot;},{&quot;label&quot;:&quot;Tahtsidou_2025_PAGE \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Letermovir_Prohn2021_nlmixr2lib_hsct&quot;,&quot;label&quot;:&quot;Prohn_2021_nlmixr2lib_hsct&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_letermovir/Letermovir_Prohn2021_nlmixr2lib_hsct.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Letermovir_Royston2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Royston_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_letermovir/Letermovir_Royston2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -6,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="letermovir" model-id="Letermovir_Tahtsidou2025_reference" status="needs_review" stale="false" population="allogeneic hematopoietic cell transplantation recipients" measured-compound="letermovir" parameterization="apparent" topology="1C"></div>
 
@@ -21,17 +22,19 @@ Chrisoula Tahtsidou, Sabrina Kraus, Hartwig Klinker, Nora Isberner, Oliver Scher
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** CL/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 1 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_letermovir"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_letermovir kabs_letermovir tlag_letermovir"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 23.3 | L/h |
+| Ka | kabs | 0.15 | h − 1 |
+| Alag | tlag | 0.674 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_letermovir/Letermovir_Tahtsidou2025_reference/Letermovir_Tahtsidou2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -47,15 +50,21 @@ Chrisoula Tahtsidou, Sabrina Kraus, Hartwig Klinker, Nora Isberner, Oliver Scher
 
 ### Reviewer guidance
 
+**Only clearance was extracted — no volume.**
+
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — letermovir: CL/F 23.3 L/h, kabs 0.15 h − 1, tlag 0.674 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl/f: this record has 23.3, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | CL/F | `Q27` · CL/F | 23.3 | L/h | 6.472e-06 | m3/s | L/h | exact (1) | Tahtsidou_2025_PAGE:abstract |
+| Ka | `Q49` · kabs | 0.15 | h − 1 | 4.167e-05 | 1/s | 1/h | review_gapfill (0.7) | Fromage_2025:review |
+| Alag | `Q83` · tlag | 0.674 | h | 2426 | s | h | review_gapfill (0.7) | Fromage_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -71,6 +80,10 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 - implicit units: 'CL/F' → L/h (from the popPK convention: 'CL/F represents apparent total clearance. In population PK modeling, clearance is conventionally expressed in L/h (or mL')
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=letermovir
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
+- gap-filled Q49 (kabs) from Fromage_2025's review values (primary lacked it)
+- gap-filled Q83 (tlag) from Fromage_2025's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Tahtsidou_2025_PAGE_metadata.yaml (4 record(s)); values are summary statistics, not a fitted model
@@ -107,6 +120,8 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Tahtsidou_2025_PAGE:abstract'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Fromage_2025:review'] |
+| C5_dimension_Q83 | pass | [time] |  | ['Fromage_2025:review'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 23.3 L/h | ['Tahtsidou_2025_PAGE:abstract'] |
@@ -131,6 +146,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

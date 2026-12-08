@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C07A&quot;,&quot;href&quot;:&quot;atc/C07A.md&quot;},{&quot;label&quot;:&quot;atenolol&quot;,&quot;href&quot;:&quot;drugs/drug_atenolol/&quot;},{&quot;label&quot;:&quot;Kir_2025 \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;pd_van_2007_HR&quot;,&quot;label&quot;:&quot;van_2007 \u00b7 HR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_atenolol/pd_van_2007_HR.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_van_2007_HR_2&quot;,&quot;label&quot;:&quot;van_2007 \u00b7 HR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_atenolol/pd_van_2007_HR_2.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Baek_2008_DBP&quot;,&quot;label&quot;:&quot;Baek_2008 \u00b7 DBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_atenolol/pd_Baek_2008_DBP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Fu_2021_PAGE_CTRM&quot;,&quot;label&quot;:&quot;Fu_2021_PAGE \u00b7 CTRM&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_atenolol/pd_Fu_2021_PAGE_CTRM.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Fu_2021_PAGE_HR&quot;,&quot;label&quot;:&quot;Fu_2021_PAGE \u00b7 HR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_atenolol/pd_Fu_2021_PAGE_HR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_McCoy_1994_HR&quot;,&quot;label&quot;:&quot;McCoy_1994 \u00b7 HR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_atenolol/pd_McCoy_1994_HR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Baek_2008_SBP&quot;,&quot;label&quot;:&quot;Baek_2008 \u00b7 SBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_atenolol/pd_Baek_2008_SBP.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -6,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q49 unit mg/min/kg ([mass] / [time]) vs 1 / [time]; Q303 unit mg/min/kg ([mass] / [time]) vs 1 / [time]; Q3 unit mL/min/kg ([length] ** 3 / [time]) vs [length] ** 3 / [mass] / [time].
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q49 unit mg/min/kg ([mass] / [time]) vs 1 / [time]; Q303 unit mg/min/kg ([mass] / [time]) vs 1 / [time]; Q3 unit mL/min/kg ([length] ** 3 / [time]) vs [length] ** 3 / [time] / [mass].
 
 <div class="pk-model-meta" hidden drug="atenolol" model-id="Atenolol_Kir2025_reference" status="rejected" stale="false" population="malnourished rats" measured-compound="atenolol" parameterization="mechanistic" topology="1C"></div>
 
@@ -58,7 +59,7 @@ Kir F, Sahin S, Jusko WJ. Minimal Physiologically-Based Pharmacokinetic Modeling
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q49 unit mg/min/kg ([mass] / [time]) vs 1 / [time]; Q303 unit mg/min/kg ([mass] / [time]) vs 1 / [time]; Q3 unit mL/min/kg ([length] ** 3 / [time]) vs [length] ** 3 / [mass] / [time].**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q49 unit mg/min/kg ([mass] / [time]) vs 1 / [time]; Q303 unit mg/min/kg ([mass] / [time]) vs 1 / [time]; Q3 unit mL/min/kg ([length] ** 3 / [time]) vs [length] ** 3 / [time] / [mass].**
 
 A reported unit could not be converted (kabs, k13 and CLint), so that value has no SI equivalent. Extracted — atenolol: CL 16 mL/min/kg, kabs 1.19 mg/min/kg, k13 0 mg/min/kg, Vss 1.41 L/kg, Kp 4.03, CLint 148 mL/min/kg, fm 0.839.
 
@@ -164,7 +165,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Tab2:row5:col2', 'Tab2:row5:col3', 'Tab2:row5:col4'] |
-| C5_dimension_Q3 | fail | [length] ** 3 / [mass] / [time] | mL/min/kg ([length] ** 3 / [time]) | ['Kir_2025_table_3:row4:col2', 'Kir_2025_table_3:row4:col3', 'Kir_2025_table_3:row4:col4'] |
+| C5_dimension_Q3 | fail | [length] ** 3 / [time] / [mass] | mL/min/kg ([length] ** 3 / [time]) | ['Kir_2025_table_3:row4:col2', 'Kir_2025_table_3:row4:col3', 'Kir_2025_table_3:row4:col4'] |
 | C5_dimension_Q303 | fail | 1 / [time] | mg/min/kg ([mass] / [time]) | ['Tab2:row10:col1', 'Tab2:row10:col2'] |
 | C5_dimension_Q49 | fail | 1 / [time] | mg/min/kg ([mass] / [time]) | ['Tab2:row6:col1', 'Tab2:row6:col2', 'Tab2:row6:col3', 'Tab2:row6:col4', 'Kir_2025_table_3:row5:col1', 'Kir_2025_table_3:row5:col3', 'Kir_2025_table_3:row5:col4'] |
 | C5_dimension_Q65 | pass | [length] ** 3 |  | ['Tab2:row12:col2'] |

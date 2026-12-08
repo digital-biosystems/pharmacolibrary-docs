@@ -41,7 +41,7 @@ Preijers T, van Moort I, Fijnvandraat K, Leebeek FWG, Cnossen MH, Mathôt RAA. C
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.286). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,7 +55,7 @@ Preijers T, van Moort I, Fijnvandraat K, Leebeek FWG, Cnossen MH, Mathôt RAA. C
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Delavenne_2020) cannot stand in for this paper's evidence. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — coagulation factor viii: t1/2z 12.6 hours, CL 200 L/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has recombinant FVIII, the second reading recombinant factor VIII (Advate/Kogenate); it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has recombinant FVIII, the second reading recombinant FVIII (Advate/Kogenate); it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -94,16 +94,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.333 (2/6 fields) | 4 |
+| `gpt-oss-120b` | not confirmed | 0.286 (2/7 fields) | 5 |
 
-<details><summary>4 field discrepancies</summary>
+<details><summary>5 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[cl]` | 200.0 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[half-life]` | 12.6 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[half-life]` |  | 12.6 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | recombinant FVIII | recombinant factor VIII (Advate/Kogenate) | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | FVIII | factor VIII activity | mismatch |
+| `gpt-oss-120b` | `screen.dose_compound` | recombinant FVIII | recombinant FVIII (Advate/Kogenate) | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | FVIII | recombinant FVIII (Advate/Kogenate) | mismatch |
 
 </details>
 
@@ -146,6 +147,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

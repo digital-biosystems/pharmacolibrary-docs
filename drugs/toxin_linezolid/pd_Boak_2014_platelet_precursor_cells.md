@@ -18,9 +18,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> Linezolid concentrations (mg/liter) inhibit the production of platelet precursor cells via an indirect response model (Type I). The model estimates an IC50 of 8.06 mg/liter.
+> The model describes linezolid concentrations in mg/L inhibiting the production of platelet precursor cells via an indirect response model, with an IC50 of 8.06 mg/L. The paper does not provide full text to confirm the specific effect form or other rate parameters such as kout.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Boak_2014`
 - **model family:** `indirect_response_i`
@@ -90,6 +90,7 @@ Advisory:
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_linezolid/Linezolid_Boak2014_PD_platelet_precursor_cells/Linezolid_Boak2014_PD_platelet_precursor_cells_sbml.zip" download>Linezolid_Boak2014_PD_platelet_precursor_cells_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_linezolid/Linezolid_Boak2014_PD_platelet_precursor_cells/Linezolid_Boak2014_PD_platelet_precursor_cells_cellml.zip" download>Linezolid_Boak2014_PD_platelet_precursor_cells_cellml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -115,5 +116,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blinezolid%5D%20pd_Boak_2014_platelet_precursor_cells&body=Drug%3A%20linezolid%0ARecord%3A%20pd_Boak_2014_platelet_precursor_cells%0APaper%3A%20Boak_2014%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_linezolid/pd_Boak_2014_platelet_precursor_cells%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blinezolid%5D%20pd_Boak_2014_platelet_precursor_cells&amp;body=Drug%3A%20linezolid%0ARecord%3A%20pd_Boak_2014_platelet_precursor_cells%0APaper%3A%20Boak_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_linezolid%2Fpd_Boak_2014_platelet_precursor_cells%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Linezolid](drugs/toxin_linezolid/)</sub>

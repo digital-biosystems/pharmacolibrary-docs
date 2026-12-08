@@ -33,10 +33,14 @@ Jeon S, Lee WS, Song KS, Jeong J, Lee S, Kim S et al. Differential particle and 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_silver_nanoparticles_particulate_form t1_2_silver_nanoparticles_particulate_form_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | fast-clearing early phase (0 -6 h; particle T1/2 | t1/2α | 4.8 | h |
 | slow-clearing late phase (1 -14 days; particle T1/2 | t1/2β | 13.20 | days |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_silver_sulfide/SilverSulfide_Jeon2023_reference/SilverSulfide_Jeon2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -129,6 +133,7 @@ The record attempts to describe the disposition of silver nanoparticles in mice 
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_silver_sulfide/SilverSulfide_Jeon2023_reference/SilverSulfide_Jeon2023_reference_sbml.zip" download>SilverSulfide_Jeon2023_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_silver_sulfide/SilverSulfide_Jeon2023_reference/SilverSulfide_Jeon2023_reference_cellml.zip" download>SilverSulfide_Jeon2023_reference_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -157,5 +162,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsilver_sulfide%5D%20SilverSulfide_Jeon2023_reference&body=Drug%3A%20silver_sulfide%0ARecord%3A%20SilverSulfide_Jeon2023_reference%0APaper%3A%20Jeon_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_silver_sulfide/SilverSulfide_Jeon2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsilver_sulfide%5D%20SilverSulfide_Jeon2023_reference&amp;body=Drug%3A%20silver_sulfide%0ARecord%3A%20SilverSulfide_Jeon2023_reference%0APaper%3A%20Jeon_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_silver_sulfide%2FSilverSulfide_Jeon2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-19 14:20 UTC</sub>

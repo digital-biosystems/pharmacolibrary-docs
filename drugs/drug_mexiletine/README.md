@@ -79,7 +79,7 @@ Mexiletine is a Class IB antiarrhythmic agent and voltage-gated sodium channel b
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-08 20:16 | 25:00 | 0/8/0 | 2/0/0 | 0/0/13 | 406,218/74,551 | ollama / qwen3.8:27b-mtp-q8_0 | 33 | 20/11 | 17/16 | 0 |
+| 2026-12-07 12:27 | 0:01 | 0/8/0 | 2/0/0 | 0/0/13 | 2,985/171 | einfracz / qwen3.8-27b | 33 | 20/11 | 17/16 | 0 |
 
 ## Coverage
 
@@ -90,15 +90,14 @@ Mexiletine is a Class IB antiarrhythmic agent and voltage-gated sodium channel b
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Ohashi_1984.pdf` | Ohashi K et al., Pharmacokinetics and the antiarrhythmic…, Arzneimittel-Forschung (1984) | popPK | 10 |  | [6540110](https://pubmed.ncbi.nlm.nih.gov/6540110) | The abstract explicitly reports quantitative pharmacokinetic parameters (half-life, volume of distribution, clearance) for mexiletine in humans. |
 | `Yonezawa_2002.pdf` | Yonezawa E et al., Lack of interaction between amiodarone…, Journal of clinical pharmac… (2002) | pgx | 7 | [10.1177/00912700222011265](https://doi.org/10.1177/00912700222011265) | [11865972](https://www.ncbi.nlm.nih.gov/pubmed/11865972) | metadata signals extractable PGX data (CYP2D6, PK/PD-context) |
 | `Brugnoni_2025.pdf` | Brugnoni R et al., Pharmacogenetic pilot study of CYP2D6 a…, Gene (2025) | pgx | 5 | [10.1016/j.gene.2025.149536](https://doi.org/10.1016/j.gene.2025.149536) | [40324568](https://www.ncbi.nlm.nih.gov/pubmed/40324568) | metadata signals extractable PGX data (CYP2D6) |
 
-<sub>queue written 2026-10-08 20:11 UTC</sub>
+<sub>queue written 2026-12-07 12:27 UTC</sub>
 
 ## Screened and excluded
 
@@ -113,9 +112,12 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Hara_2005 | not_relevant | 0 | 0 | The study investigates drug-drug interactions (inhibition by psychotropic drugs) in human liver microsomes, not the effect of genetic variants (pharmacogenomics) on mexiletine PK/PD. |
 | popPK | Hong_1984 | irrelevant | 0 | 0 | The study measures sperm immobilizing activity (EC50) as a pharmacological screening test for local anesthetic effects, not pharmacokinetic disposition parameters. |
 | PGx | Kanacher_2020 | not_relevant | 5 | 5 | The paper focuses on drug-drug interactions (DDI) and PBPK modeling; while it mentions validation in patients with genetic polymorphisms, it does not report specific pharmacogenomic effect sizes or fitted parameters for mexiletine. |
+| popPK | Kanacher_2021_PAGE | irrelevant | 2 | 0 | The paper describes a PBPK model network for drug-drug interactions where mexiletine is used as a probe substrate or inhibitor, but the evidence provided contains no explicit numeric PK parameters (CL, V, etc.) for mexiletine itself. |
+| PGx | Kanacher_2021_PAGE | not_relevant | 0 | 0 | The paper focuses on CYP2C19 polymorphisms and their effects on omeprazole/S-mephenytoin, whereas mexiletine is treated solely as a CYP1A2 inhibitor/substrate with no gene variant analysis for mexiletine reported. |
 | popPK | Kohjitani_2003 | irrelevant | 0 | 0 | The study is a mechanistic investigation of mexiletine's effect on esophageal sphincter relaxation in rabbits, reporting pharmacodynamic EC50 values rather than pharmacokinetic disposition parameters. |
 | PGx | Konishi_1999 | not_relevant | 0 | 0 | The paper investigates the in vitro inhibitory effects of mexiletine on CYP1A enzymes, not the effect of a gene variant on mexiletine's PK or PD. |
 | PGx | Kusumoto_2001 | not_relevant | 0 | 0 | The study investigates a drug-drug interaction (fluvoxamine) rather than a pharmacogenomic effect (gene variant/genotype). |
+| popPK | Loer_2024_PAGE | irrelevant | 2 | 0 | This is a PBPK interaction study where mexiletine is one of many substrates, and specific quantitative PK parameters for mexiletine are not reported in the text. |
 | PGx | Lonsdale_2016 | not_relevant | 0 | 0 | The paper reports a computational QM/MM study of the metabolic mechanism of mexiletine by CYP1A2, not a pharmacogenomic study linking genetic variants to PK/PD parameters. |
 | PGx | Michaud_2021 | not_relevant | 2 | 0 | The paper is a mini-review discussing the concept of phenoconversion and mentions mexiletine only as a historical case example without providing specific pharmacogenomic data or quantitative PK/PD parameters. |
 | PGx | Modoni_2020 | not_relevant | 0 | 0 | The paper reports clinical safety and efficacy outcomes of mexiletine in myotonia patients but does not analyze how specific gene variants affect the drug's pharmacokinetic or pharmacodynamic parameters. |

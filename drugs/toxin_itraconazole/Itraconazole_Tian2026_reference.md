@@ -4,11 +4,11 @@
 
 # Itraconazole — `Itraconazole_Tian2026_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--stale">stale</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> This record was reviewed on 2026-12-05 12:56 UTC (Rejected), but the paper was screened again on 2026-12-05 12:50 UTC, so that review may no longer match the record. Until it is reviewed again, the status shown comes from the automatic checks. C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q66 unit L/h ([length] ** 3 / [time]) vs [mass] / [time]; c8 unreachable/orphan compartment or unlinked metabolite.
 
-<div class="pk-model-meta" hidden drug="Itraconazole" model-id="Itraconazole_Tian2026_reference" status="rejected" stale="false" population="healthy male volunteers" measured-compound="Itraconazole" parameterization="mechanistic" topology="general_linear"></div>
+<div class="pk-model-meta" hidden drug="Itraconazole" model-id="Itraconazole_Tian2026_reference" status="rejected" stale="true" population="healthy male volunteers" measured-compound="Itraconazole" parameterization="mechanistic" topology="general_linear"></div>
 
 ## Citation
 Tian G, Chen T, Li L, Wang Z, Yang H, Juan J et al. A Physiologically Based Pharmacokinetic Model to Predict Potential Drug-Drug Interactions of TPN171, a Novel Phosphodiesterase Type 5 Inhibitor. CPT: pharmacometrics & systems pharmacology 15(8):e70298 (2026).
@@ -24,13 +24,13 @@ Tian G, Chen T, Li L, Wang Z, Yang H, Juan J et al. A Physiologically Based Phar
 
 **Structure:** general linear; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted, plus 2 covariate effects.  
+**Parameters:** 9 extracted, plus 2 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="mw_tpn171 fu_tpn171 fm_itraconazole km_tpn171 vmax_tpn171 equation_variable_itraconazole fu_tissue_tpn171 fu_itraconazole theta_km_cyp3a4_tpn171 theta_vmax_cyp3a4_tpn171"></div>
+<div class="pk-prov-rows" hidden data-keys="mw_tpn171 fu_tpn171 fm_itraconazole km_tpn171 vmax_tpn171 equation_variable_itraconazole fu_tissue_tpn171 fu_itraconazole theta_km_cyp3a4_tpn171 theta_vmax_cyp3a4_tpn171 v_itraconazole kabs_itraconazole"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -44,12 +44,14 @@ Tian G, Chen T, Li L, Wang Z, Yang H, Juan J et al. A Physiologically Based Phar
 | Plasma protein binding (Fup) | fu | 2.74 | Fup |
 | theta_km_cyp3a4 | theta_km_cyp3a4 | 36.1 |  |
 | theta_vmax_cyp3a4 | theta_vmax_cyp3a4 | 12.56 |  |
+| volume of distribution (Vd) | V | 0.7 | L/kg |
+| rate of oral bioavailability (Ka) | kabs | 0.538 | h-1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_itraconazole/Itraconazole_Tian2026_reference/Itraconazole_Tian2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.545). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--stale">stale</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.545). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,9 +61,13 @@ Tian G, Chen T, Li L, Wang Z, Yang H, Juan J et al. A Physiologically Based Phar
 
 ### Reviewer guidance
 
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q66 unit L/h ([length] ** 3 / [time]) vs [mass] / [time]; c8 unreachable/orphan compartment or unlinked metabolite.**
+
+A reported unit could not be converted (fm, Vmax, equation variable and fu_tissue), so that value has no SI equivalent. Extracted — TPN171: MW 478 g/mol, fu 6.4 Fup, Km 3.02 mg/L, Vmax 1.1 L/h, fu_tissue 31.8 fu,ent; itraconazole: fm 0.658 h, fu 2.74 Fup.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Itraconazole, the second reading TPN171; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -77,6 +83,8 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 | Plasma protein binding (Fup) | `Q46` · fu | 2.74 | Fup |  |  | fup | llm_confirmed (0.6) | Tian_2026_table_S3:row8:col1, Tian_2026_table_S4:row8:col1 |
 | theta_km_cyp3a4 | `Q900` · theta_km_cyp3a4 | 36.1 |  |  |  |  |  | psp470298-tbl-0001:row17:col1 |
 | theta_vmax_cyp3a4 | `Q900` · theta_vmax_cyp3a4 | 12.56 |  |  |  |  |  | psp470298-tbl-0001:row18:col1 |
+| volume of distribution (Vd) | `Q61` · V | 0.7 | L/kg | 0.049 | m3 | L | review_gapfill (0.7) | Bury_2021:review |
+| rate of oral bioavailability (Ka) | `Q49` · kabs | 0.538 | h-1 | 0.0001494 | 1/s | 1/h | review_gapfill (0.7) | Bury_2021:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -140,6 +148,10 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 - row roles (LLM): model_class=pbpk; 42/42 row label(s) assigned, 2 linked by role; re-tagged parent→TPN171 ×41, parent→Hydroxy-Itraconazole ×1, parent→Keto-Itraconazole ×1, parent→N-desalkyl-Itraconazole ×1, parent→Rifampin ×2
 - molar mass: no plausible PubChem entry for 'N-desalkyl-Itraconazole' ('N-desalkyl-Itraconazole') — left in mass units
 - molar mass: none found for 'N-desalkyl-Itraconazole' — its concentrations stay mass-only
+- gap-filled Q61 (V) from Bury_2021's review values (primary lacked it)
+- skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
+- gap-filled Q49 (kabs) from Bury_2021's review values (primary lacked it)
 
 **Extraction notes:**
 - table psp470298-tbl-0001: unparsed_numeric_cell
@@ -198,8 +210,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q1 | pass | [mass] / [length] ** 3 |  | ['psp470298-tbl-0001:row20:col1'] |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['psp470298-tbl-0001:row23:col1', 'psp470298-tbl-0001:row23:col2'] |
 | C5_dimension_Q374 | pass | [mass] / [substance] |  | ['psp470298-tbl-0001:row1:col1'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Bury_2021:review'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Bury_2021:review'] |
 | C5_dimension_Q66 | fail | [mass] / [time] | L/h ([length] ** 3 / [time]) | ['psp470298-tbl-0001:row21:col1'] |
 | C8_topology | fail | ontology-linked transfer parameter on every edge | ['CYP3A4', 'CYP3A4', 'CYP3A4'] |  |
+| C9_phys_window_Q61 | pass | volume within physiological range | 49 L | ['Bury_2021:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -69,7 +69,7 @@ Doxycycline is a tetracycline antibiotic used to treat various bacterial and par
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:16 | 0:01 | 8/1/0 | 3/0/0 | 0/0/0 | 4,434/73 | einfracz / qwen3.8-27b | 30 | 4/27 | 30/0 | 0 |
+| 2026-12-07 16:08 | 0:00 | 8/1/0 | 3/0/0 | 0/0/0 | 1,459/74 | einfracz / qwen3.8-27b | 30 | 4/27 | 30/0 | 0 |
 
 ## Coverage
 
@@ -78,20 +78,11 @@ Doxycycline is a tetracycline antibiotic used to treat various bacterial and par
 - **records:** 9  ·  extracted 0  ·  needs review 8  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Alimpertis_2025_PAGE_2.pdf` | Nikolaos Alimpertis et al., The Finite Absorption Time (F.A.T.) Con…, PAGE (2025) | popPK | 6 |  |  | Doxycycline is used as a case study to validate a PK model, providing a specific absorption duration (0.44h) but lacking other core disposition parameters like clearance or volume. |
-
-<sub>queue written 2026-12-07 02:16 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Abla_2018_PAGE | irrelevant | 0 | 0 | The paper describes the development of PBPK models for antimalarials, but does not report quantitative PK parameter values (CL, V, etc.) for doxycycline in the provided text. |
 | popPK | Alimpertis_2025_PAGE_2 | relevant | 6 | 2 | Doxycycline is used as a case study to validate a PK model, providing a specific absorption duration (0.44h) but lacking other core disposition parameters like clearance or volume. |
 | PD | Altan_2024 | not_relevant | 3 | 2 | The study performs PK/PD integration using static indices (AUC/MIC) to assess target attainment, but does not report a dynamic concentration-effect model or numeric PD parameters like Emax or EC50. |
 | popPK | Alves_2025 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of doxycycline's neuroprotective effects in mouse midbrain cultures, not a pharmacokinetic study, and reports no disposition parameters. |
@@ -101,6 +92,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Amrane_2020 | not_relevant | 0 | 0 | The paper is a medicinal chemistry study on quinazoline derivatives; doxycycline is used only as a reference drug for in vitro activity comparison, with no PK/PD modeling or exposure-response analysis. |
 | PGx | Atigari_2013 | not_relevant | 2 | 0 | The paper reports a case series of psychiatric adverse events (suicidality) and mentions a CYP2C19 genotype in one patient, but it does not report quantitative changes in pharmacokinetic or pharmacodynamic parameters of doxycycline. |
 | PGx | Bai_2022 | not_relevant | 0 | 0 | The paper uses doxycycline as an inducer for CYP3A4 expression in a cell line to study aflatoxin B1 toxicity, rather than investigating the pharmacokinetics or pharmacodynamics of doxycycline itself. |
+| popPK | Butler_2024_PAGE_2 | irrelevant | 0 | 0 | The study is a theoretical modeling of breastmilk partitioning (M/P ratios) for 19 drugs, not a pharmacokinetic study reporting clearance, volume, or half-life for doxycycline. |
 | PGx | Cadenas_2012 | not_relevant | 0 | 0 | The paper uses doxycycline as an inducer for gene expression in a cell model to study lipid metabolism in senescence, not to analyze the pharmacokinetics or pharmacodynamics of doxycycline itself. |
 | PGx | Chakkalakal_2025 | not_relevant | 0 | 0 | The paper describes a mouse model for fibrodysplasia ossificans progressiva where doxycycline is used as an inducer for gene expression, not as a therapeutic drug being studied for pharmacokinetic or pharmacodynamic effects. |
 | PGx | Chen_2019 | not_relevant | 0 | 0 | The paper studies fungal virulence and immune response in Candida albicans, using doxycycline only as a tool to repress gene expression, not as a drug for pharmacokinetic or pharmacodynamic analysis. |

@@ -1,36 +1,91 @@
 <div class="pk-crumbs" data-crumbs='[{"label":"Curator queue","href":"review/README.md"},{"label":"Disputed by a second reader"}]'></div>
 
 
-## Disputed by a second reader (4855) · rows 1–1200 of 4855
+## Disputed by a second reader (5472) · rows 1–1200 of 5472
 
 An independent second reading of the paper disagrees on a structural parameter.
 
 | Drug | Record | Status | Second reading |
 |---|---|---|---|
-| [1,4-Dioxane](/drugs/toxin_14_dioxane/) | [Göen_2016 · reference](/drugs/toxin_14_dioxane/D_14Dioxane_Gen2016_reference.md) | needs_review | disputed |
+| [(-)-Gossypol](/drugs/toxin_gossypol/) | [Lin_1991 · reference](/drugs/toxin_gossypol/Gossypol_Lin1991_reference.md) | simulated | disputed |
+| [(-)-Gossypol](/drugs/toxin_gossypol/) | [Abou-Donia_1989 · reference](/drugs/toxin_gossypol/Gossypol_AbouDonia1989_reference.md) | needs_review | disputed |
+| [(-)-Gossypol](/drugs/toxin_gossypol/) | [Othman_1988 · reference](/drugs/toxin_gossypol/Gossypol_Othman1988_reference.md) | needs_review | disputed |
+| [(-)-Gossypol](/drugs/toxin_gossypol/) | [Wu_1986 · reference](/drugs/toxin_gossypol/Gossypol_Wu1986_reference.md) | needs_review | disputed |
+| [(-)-Gossypol](/drugs/toxin_gossypol/) | [Liu_2014 · reference](/drugs/toxin_gossypol/Gossypol_Liu2014_reference.md) | rejected | disputed |
+| [(E)-Monocrotophos](/drugs/toxin_e_monocrotophos/) | [Jose_2015 · reference](/drugs/toxin_e_monocrotophos/EMonocrotophos_Jose2015_reference.md) | needs_review | disputed |
+| [(R)-lipoic acid](/drugs/toxin_r_lipoic_acid/) | [Ikuta_2016 · r_la](/drugs/toxin_r_lipoic_acid/RLipoicAcid_Ikuta2016_r_la.md) | needs_review | disputed |
+| [(R)-lipoic acid](/drugs/toxin_r_lipoic_acid/) | [Ikuta_2016 · r_la_cd](/drugs/toxin_r_lipoic_acid/RLipoicAcid_Ikuta2016_r_la_cd.md) | needs_review | disputed |
+| [(R)-lipoic acid](/drugs/toxin_r_lipoic_acid/) | [Ikuta_2016 · reference](/drugs/toxin_r_lipoic_acid/RLipoicAcid_Ikuta2016_reference.md) | needs_review | disputed |
+| [(R)-lipoic acid](/drugs/toxin_r_lipoic_acid/) | [Bittner_2017 · reference](/drugs/toxin_r_lipoic_acid/RLipoicAcid_Bittner2017_reference.md) | rejected | disputed |
+| [(R)-lipoic acid](/drugs/toxin_r_lipoic_acid/) | [Evans_2002 · reference](/drugs/toxin_r_lipoic_acid/RLipoicAcid_Evans2002_reference.md) | rejected | disputed |
+| [(R)-lipoic acid](/drugs/toxin_r_lipoic_acid/) | [Hermann_2014 · t_600](/drugs/toxin_r_lipoic_acid/RLipoicAcid_Hermann2014_t_600.md) | rejected | disputed |
+| [(R)-lipoic acid](/drugs/toxin_r_lipoic_acid/) | [Robb_2025 · reference](/drugs/toxin_r_lipoic_acid/RLipoicAcid_Robb2025_reference.md) | rejected | disputed |
+| [(R)-lipoic acid](/drugs/toxin_r_lipoic_acid/) | [Teichert_1998 · reference](/drugs/toxin_r_lipoic_acid/RLipoicAcid_Teichert1998_reference.md) | rejected | disputed |
+| [(R)-lipoic acid](/drugs/toxin_r_lipoic_acid/) | [Teichert_2005 · reference](/drugs/toxin_r_lipoic_acid/RLipoicAcid_Teichert2005_reference.md) | rejected | disputed |
+| [(R)-lipoic acid](/drugs/toxin_r_lipoic_acid/) | [Uchida_2016 · reference](/drugs/toxin_r_lipoic_acid/RLipoicAcid_Uchida2016_reference.md) | rejected | disputed |
+| [(R)-lipoic acid](/drugs/toxin_r_lipoic_acid/) | [Zárate_2025_2 · reference](/drugs/toxin_r_lipoic_acid/RLipoicAcid_Zrate20252_reference.md) | rejected | disputed |
+| [(±)-Methamidophos](/drugs/toxin_methamidophos/) | [Eigenberg_1983 · reference](/drugs/toxin_methamidophos/Methamidophos_Eigenberg1983_reference.md) | needs_review | disputed |
+| [1,2,3,4,6,7,8-Heptachlorodibenzo-p-dioxin](/drugs/toxin_1234678_heptachlorodibenzo_p_dioxin/) | [Pirard_2006 · reference](/drugs/toxin_1234678_heptachlorodibenzo_p_dioxin/D_1234678HeptachlorodibenzoPDioxin_Pirard2006_reference.md) | rejected | disputed |
+| [1,2,3,4,6,8-Hexachlorodibenzofuran](/drugs/toxin_123468_hexachlorodibenzofuran/) | [Ryan_1993 · reference](/drugs/toxin_123468_hexachlorodibenzofuran/D_123468Hexachlorodibenzofuran_Ryan1993_reference.md) | needs_review | disputed |
+| [1,2,3,4,7,8-Hexachlorodibenzo-p-dioxin](/drugs/toxin_123478_hexachlorodibenzo_p_dioxin/) | [Aylward_2013 · reference](/drugs/toxin_123478_hexachlorodibenzo_p_dioxin/D_123478HexachlorodibenzoPDioxin_Aylward2013_reference.md) | rejected | disputed |
+| [1,2,3,4,7,8-Hexachlorodibenzofuran](/drugs/toxin_123478_hexachlorodibenzofuran/) | [Ryan_1993 · reference](/drugs/toxin_123478_hexachlorodibenzofuran/D_123478Hexachlorodibenzofuran_Ryan1993_reference.md) | needs_review | disputed |
+| [1,2,3,6,9-Pentachlorodibenzo-p-dioxin](/drugs/toxin_12369_pentachlorodibenzo_p_dioxin/) | [Aylward_2013 · reference](/drugs/toxin_12369_pentachlorodibenzo_p_dioxin/D_12369PentachlorodibenzoPDioxin_Aylward2013_reference.md) | rejected | disputed |
+| [1,2,3,6,9-Pentachlorodibenzo-p-dioxin](/drugs/toxin_12369_pentachlorodibenzo_p_dioxin/) | [Notenboom_2023 · reference](/drugs/toxin_12369_pentachlorodibenzo_p_dioxin/D_12369PentachlorodibenzoPDioxin_Notenboom2023_reference.md) | rejected | disputed |
+| [1,2,3,7,8-Pentachlorodibenzo-p-dioxin](/drugs/toxin_12378_pentachlorodibenzo_p_dioxin/) | [van_1998 · reference](/drugs/toxin_12378_pentachlorodibenzo_p_dioxin/D_12378PentachlorodibenzoPDioxin_van1998_reference.md) | rejected | disputed |
+| [1,2,3,8,9-Pentachlorodibenzo-p-dioxin](/drugs/toxin_12389_pentachlorodibenzo_p_dioxin/) | [Aylward_2013 · reference](/drugs/toxin_12389_pentachlorodibenzo_p_dioxin/D_12389PentachlorodibenzoPDioxin_Aylward2013_reference.md) | rejected | disputed |
+| [1,2,3,8-Tetrachlorodibenzo-p-dioxin](/drugs/toxin_1238_tetrachlorodibenzo_p_dioxin/) | [Philips_2006 · reference](/drugs/toxin_1238_tetrachlorodibenzo_p_dioxin/D_1238TetrachlorodibenzoPDioxin_Philips2006_reference.md) | needs_review | disputed |
+| [1,2,3,9-Tetrachlorodibenzo-p-dioxin](/drugs/toxin_1239_tetrachlorodibenzo_p_dioxin/) | [Michalek_1996 · reference](/drugs/toxin_1239_tetrachlorodibenzo_p_dioxin/D_1239TetrachlorodibenzoPDioxin_Michalek1996_reference.md) | needs_review | disputed |
+| [1,2,3-Trichlorodibenzofuran](/drugs/toxin_123_trichlorodibenzofuran/) | [Olson_1994 · reference](/drugs/toxin_123_trichlorodibenzofuran/D_123Trichlorodibenzofuran_Olson1994_reference.md) | rejected | disputed |
+| [1,2,4,6,7-Pentachlorodibenzo-p-dioxin](/drugs/toxin_12467_pentachlorodibenzo_p_dioxin/) | [Notenboom_2023 · reference](/drugs/toxin_12467_pentachlorodibenzo_p_dioxin/D_12467PentachlorodibenzoPDioxin_Notenboom2023_reference.md) | rejected | disputed |
+| [1,2,4,6,8-Pentachlorodibenzo-p-dioxin](/drugs/toxin_12468_pentachlorodibenzo_p_dioxin/) | [Notenboom_2023 · reference](/drugs/toxin_12468_pentachlorodibenzo_p_dioxin/D_12468PentachlorodibenzoPDioxin_Notenboom2023_reference.md) | rejected | disputed |
+| [1,2,4,7,8-Pentachlorodibenzo-p-dioxin](/drugs/toxin_12478_pentachlorodibenzo_p_dioxin/) | [Notenboom_2023 · reference](/drugs/toxin_12478_pentachlorodibenzo_p_dioxin/D_12478PentachlorodibenzoPDioxin_Notenboom2023_reference.md) | rejected | disputed |
+| [1,2,4,7,8-Pentachlorodibenzofuran](/drugs/toxin_12478_pentachlorodibenzofuran/) | [Ryan_1993 · reference](/drugs/toxin_12478_pentachlorodibenzofuran/D_12478Pentachlorodibenzofuran_Ryan1993_reference.md) | rejected | disputed |
+| [1,2,4,7-Tetrachlorodibenzofuran](/drugs/toxin_1247_tetrachlorodibenzofuran/) | [Zwiernik_2008 · reference](/drugs/toxin_1247_tetrachlorodibenzofuran/D_1247Tetrachlorodibenzofuran_Zwiernik2008_reference.md) | rejected | disputed |
+| [1,2,4,8-Tetrachlorodibenzofuran](/drugs/toxin_1248_tetrachlorodibenzofuran/) | [DeVito_1995 · reference](/drugs/toxin_1248_tetrachlorodibenzofuran/D_1248Tetrachlorodibenzofuran_DeVito1995_reference.md) | rejected | disputed |
+| [1,2,4,8-Tetrachlorodibenzofuran](/drugs/toxin_1248_tetrachlorodibenzofuran/) | [Olson_1994 · reference](/drugs/toxin_1248_tetrachlorodibenzofuran/D_1248Tetrachlorodibenzofuran_Olson1994_reference.md) | rejected | disputed |
+| [1,2,6,7-Tetrachlorodibenzofuran](/drugs/toxin_1267_tetrachlorodibenzofuran/) | [Ioannou_1983 · reference](/drugs/toxin_1267_tetrachlorodibenzofuran/D_1267Tetrachlorodibenzofuran_Ioannou1983_reference.md) | rejected | disputed |
+| [1,2,6,8-Tetrachlorodibenzofuran](/drugs/toxin_1268_tetrachlorodibenzofuran/) | [Notenboom_2023 · reference](/drugs/toxin_1268_tetrachlorodibenzofuran/D_1268Tetrachlorodibenzofuran_Notenboom2023_reference.md) | rejected | disputed |
+| [1,2,6,9-Tetrachlorodibenzofuran](/drugs/toxin_1269_tetrachlorodibenzofuran/) | [DeVito_1995 · reference](/drugs/toxin_1269_tetrachlorodibenzofuran/D_1269Tetrachlorodibenzofuran_DeVito1995_reference.md) | rejected | disputed |
+| [1,2,7,8-Tetrachlorodibenzofuran](/drugs/toxin_1278_tetrachlorodibenzofuran/) | [Notenboom_2023 · reference](/drugs/toxin_1278_tetrachlorodibenzofuran/D_1278Tetrachlorodibenzofuran_Notenboom2023_reference.md) | rejected | disputed |
+| [1,2,8,9-Tetrachlorodibenzo-p-dioxin](/drugs/toxin_1289_tetrachlorodibenzo_p_dioxin/) | [Abraham_1988 · reference](/drugs/toxin_1289_tetrachlorodibenzo_p_dioxin/D_1289TetrachlorodibenzoPDioxin_Abraham1988_reference.md) | rejected | disputed |
+| [1,3,4,6,7,8-Hexachlorodibenzofuran](/drugs/toxin_134678_hexachlorodibenzofuran/) | [Ryan_1993 · reference](/drugs/toxin_134678_hexachlorodibenzofuran/D_134678Hexachlorodibenzofuran_Ryan1993_reference.md) | rejected | disputed |
+| [1,3,6,9-Tetrachlorodibenzofuran](/drugs/toxin_1369_tetrachlorodibenzofuran/) | [DeVito_1995 · reference](/drugs/toxin_1369_tetrachlorodibenzofuran/D_1369Tetrachlorodibenzofuran_DeVito1995_reference.md) | rejected | disputed |
+| [1,3,7,8-Tetrachlorodibenzo-p-dioxin](/drugs/toxin_1378_tetrachlorodibenzo_p_dioxin/) | [Michalek_1999 · reference](/drugs/toxin_1378_tetrachlorodibenzo_p_dioxin/D_1378TetrachlorodibenzoPDioxin_Michalek1999_reference.md) | needs_review | disputed |
+| [1,3,7,8-Tetrachlorodibenzo-p-dioxin](/drugs/toxin_1378_tetrachlorodibenzo_p_dioxin/) | [Philips_2006 · reference](/drugs/toxin_1378_tetrachlorodibenzo_p_dioxin/D_1378TetrachlorodibenzoPDioxin_Philips2006_reference.md) | needs_review | disputed |
 | [1,4-Dioxane](/drugs/toxin_14_dioxane/) | [Young_1978_2 · reference](/drugs/toxin_14_dioxane/D_14Dioxane_Young1978v2_reference.md) | rejected | disputed |
 | [1-Methyl-2-pyrrolidone](/drugs/toxin_1_methyl_2_pyrrolidone/) | [Akesson_1997 · reference](/drugs/toxin_1_methyl_2_pyrrolidone/D_1Methyl2Pyrrolidone_Akesson1997_reference.md) | simulated | disputed |
-| [1-Methyl-2-pyrrolidone](/drugs/toxin_1_methyl_2_pyrrolidone/) | [Galettis_2023 · mon_04](/drugs/toxin_1_methyl_2_pyrrolidone/D_1Methyl2Pyrrolidone_Galettis2023_mon_04.md) | model_quarantined | disputed |
-| [1-Methyl-2-pyrrolidone](/drugs/toxin_1_methyl_2_pyrrolidone/) | [Galettis_2023 · mon_06](/drugs/toxin_1_methyl_2_pyrrolidone/D_1Methyl2Pyrrolidone_Galettis2023_mon_06.md) | model_quarantined | disputed |
-| [1-Methyl-2-pyrrolidone](/drugs/toxin_1_methyl_2_pyrrolidone/) | [Galettis_2023 · mon_07](/drugs/toxin_1_methyl_2_pyrrolidone/D_1Methyl2Pyrrolidone_Galettis2023_mon_07.md) | model_quarantined | disputed |
-| [1-Methyl-2-pyrrolidone](/drugs/toxin_1_methyl_2_pyrrolidone/) | [Galettis_2023 · mon_10](/drugs/toxin_1_methyl_2_pyrrolidone/D_1Methyl2Pyrrolidone_Galettis2023_mon_10.md) | model_quarantined | disputed |
-| [1-Methyl-2-pyrrolidone](/drugs/toxin_1_methyl_2_pyrrolidone/) | [Galettis_2023 · mon_11](/drugs/toxin_1_methyl_2_pyrrolidone/D_1Methyl2Pyrrolidone_Galettis2023_mon_11.md) | model_quarantined | disputed |
-| [1-Methyl-2-pyrrolidone](/drugs/toxin_1_methyl_2_pyrrolidone/) | [Galettis_2023 · mon_12](/drugs/toxin_1_methyl_2_pyrrolidone/D_1Methyl2Pyrrolidone_Galettis2023_mon_12.md) | model_quarantined | disputed |
-| [1-Methyl-2-pyrrolidone](/drugs/toxin_1_methyl_2_pyrrolidone/) | [Galettis_2023 · overall](/drugs/toxin_1_methyl_2_pyrrolidone/D_1Methyl2Pyrrolidone_Galettis2023_overall.md) | model_quarantined | disputed |
-| [1-Methyl-2-pyrrolidone](/drugs/toxin_1_methyl_2_pyrrolidone/) | [Galettis_2023 · pmc_03](/drugs/toxin_1_methyl_2_pyrrolidone/D_1Methyl2Pyrrolidone_Galettis2023_pmc_03.md) | model_quarantined | disputed |
-| [1-Methyl-2-pyrrolidone](/drugs/toxin_1_methyl_2_pyrrolidone/) | [Galettis_2023 · pmc_05](/drugs/toxin_1_methyl_2_pyrrolidone/D_1Methyl2Pyrrolidone_Galettis2023_pmc_05.md) | model_quarantined | disputed |
-| [1-Methyl-2-pyrrolidone](/drugs/toxin_1_methyl_2_pyrrolidone/) | [Galettis_2023 · pmc_08](/drugs/toxin_1_methyl_2_pyrrolidone/D_1Methyl2Pyrrolidone_Galettis2023_pmc_08.md) | model_quarantined | disputed |
-| [1-Methyl-2-pyrrolidone](/drugs/toxin_1_methyl_2_pyrrolidone/) | [Galettis_2023 · pmc_09](/drugs/toxin_1_methyl_2_pyrrolidone/D_1Methyl2Pyrrolidone_Galettis2023_pmc_09.md) | model_quarantined | disputed |
-| [1-Methyl-2-pyrrolidone](/drugs/toxin_1_methyl_2_pyrrolidone/) | [Galettis_2023 · rmh_01](/drugs/toxin_1_methyl_2_pyrrolidone/D_1Methyl2Pyrrolidone_Galettis2023_rmh_01.md) | model_quarantined | disputed |
-| [1-Methyl-2-pyrrolidone](/drugs/toxin_1_methyl_2_pyrrolidone/) | [Galettis_2023 · rmh_02](/drugs/toxin_1_methyl_2_pyrrolidone/D_1Methyl2Pyrrolidone_Galettis2023_rmh_02.md) | model_quarantined | disputed |
-| [1-Methyl-2-pyrrolidone](/drugs/toxin_1_methyl_2_pyrrolidone/) | [Payan_2002 · reference](/drugs/toxin_1_methyl_2_pyrrolidone/D_1Methyl2Pyrrolidone_Payan2002_reference.md) | needs_review | disputed |
 | [1-Methyl-2-pyrrolidone](/drugs/toxin_1_methyl_2_pyrrolidone/) | [unknown_2015 · orale_dosis_mg_kg_kg_d_0](/drugs/toxin_1_methyl_2_pyrrolidone/D_1Methyl2Pyrrolidone_unknown2015_orale_dosis_mg_kg_kg_d_0.md) | rejected | disputed |
 | [1-Methyl-2-pyrrolidone](/drugs/toxin_1_methyl_2_pyrrolidone/) | [unknown_2015 · orale_dosis_mg_kg_kg_d_1000](/drugs/toxin_1_methyl_2_pyrrolidone/D_1Methyl2Pyrrolidone_unknown2015_orale_dosis_mg_kg_kg_d_100.md) | rejected | disputed |
 | [1-Methyl-2-pyrrolidone](/drugs/toxin_1_methyl_2_pyrrolidone/) | [unknown_2015 · orale_dosis_mg_kg_kg_d_150](/drugs/toxin_1_methyl_2_pyrrolidone/D_1Methyl2Pyrrolidone_unknown2015_orale_dosis_mg_kg_kg_d_150.md) | rejected | disputed |
 | [1-Methyl-2-pyrrolidone](/drugs/toxin_1_methyl_2_pyrrolidone/) | [unknown_2015 · orale_dosis_mg_kg_kg_d_450](/drugs/toxin_1_methyl_2_pyrrolidone/D_1Methyl2Pyrrolidone_unknown2015_orale_dosis_mg_kg_kg_d_450.md) | rejected | disputed |
 | [15-Acetyl-4-deoxynivalenol](/drugs/toxin_15_acetyl_4_deoxynivalenol/) | [Broekaert_2015 · reference](/drugs/toxin_15_acetyl_4_deoxynivalenol/D_15Acetyl4Deoxynivalenol_Broekaert2015_reference.md) | rejected | disputed |
+| [177Lu-PSMA-I&T](/drugs/drug_177lu_psma_it/) | [VanAsten_2025_PAGE · reference](/drugs/drug_177lu_psma_it/D_177luPsmaIT_VanAsten2025_reference.md) | extracted | disputed |
+| [2,2',4,5,5'-Pentachlorobiphenyl](/drugs/toxin_22455_pentachlorobiphenyl/) | [Haraguchi_1999 · reference](/drugs/toxin_22455_pentachlorobiphenyl/D_22455Pentachlorobiphenyl_Haraguchi1999_reference.md) | rejected | disputed |
+| [2,2',5,5'-Tetrachlorobiphenyl](/drugs/toxin_2255_tetrachlorobiphenyl/) | [Adamu_2025 · reference](/drugs/toxin_2255_tetrachlorobiphenyl/D_2255Tetrachlorobiphenyl_Adamu2025_reference.md) | needs_review | disputed |
+| [2,2',5,5'-Tetrachlorobiphenyl](/drugs/toxin_2255_tetrachlorobiphenyl/) | [Clevenger_1989 · reference](/drugs/toxin_2255_tetrachlorobiphenyl/D_2255Tetrachlorobiphenyl_Clevenger1989_reference.md) | needs_review | disputed |
+| [2,2'-Dichlorobiphenyl](/drugs/toxin_22_dichlorobiphenyl/) | [Wilbrink_1990 · reference](/drugs/toxin_22_dichlorobiphenyl/D_22Dichlorobiphenyl_Wilbrink1990_reference.md) | rejected | disputed |
+| [2,3',4,4',5',6-Hexachlorobiphenyl](/drugs/toxin_234456_hexachlorobiphenyl/) | [Axmon_2001 · reference](/drugs/toxin_234456_hexachlorobiphenyl/D_234456Hexachlorobiphenyl_Axmon2001_reference.md) | rejected | disputed |
+| [2,3,4,7,8-Pentachlorodibenzofuran](/drugs/toxin_23478_pentachlorodibenzofuran/) | [Zwiernik_2008 · reference](/drugs/toxin_23478_pentachlorodibenzofuran/D_23478Pentachlorodibenzofuran_Zwiernik2008_reference.md) | rejected | disputed |
+| [2,3,4,8,9-Pentachlorodibenzofuran](/drugs/toxin_23489_pentachlorodibenzofuran/) | [Ryan_1993 · reference](/drugs/toxin_23489_pentachlorodibenzofuran/D_23489Pentachlorodibenzofuran_Ryan1993_reference.md) | rejected | disputed |
+| [2,3,4,8-Tetrachlorodibenzofuran](/drugs/toxin_2348_tetrachlorodibenzofuran/) | [DeVito_1995 · reference](/drugs/toxin_2348_tetrachlorodibenzofuran/D_2348Tetrachlorodibenzofuran_DeVito1995_reference.md) | rejected | disputed |
+| [2,3,4,8-Tetrachlorodibenzofuran](/drugs/toxin_2348_tetrachlorodibenzofuran/) | [Ioannou_1983 · reference](/drugs/toxin_2348_tetrachlorodibenzofuran/D_2348Tetrachlorodibenzofuran_Ioannou1983_reference.md) | rejected | disputed |
+| [2,3,6,7-Tetrachlorodibenzo-p-dioxin](/drugs/toxin_2367_tetrachlorodibenzo_p_dioxin/) | [DeVito_1995 · reference](/drugs/toxin_2367_tetrachlorodibenzo_p_dioxin/D_2367TetrachlorodibenzoPDioxin_DeVito1995_reference.md) | needs_review | disputed |
+| [2,3,6,7-Tetrachlorodibenzo-p-dioxin](/drugs/toxin_2367_tetrachlorodibenzo_p_dioxin/) | [Philips_2006 · reference](/drugs/toxin_2367_tetrachlorodibenzo_p_dioxin/D_2367TetrachlorodibenzoPDioxin_Philips2006_reference.md) | needs_review | disputed |
+| [2,3,6,7-Tetrachlorodibenzo-p-dioxin](/drugs/toxin_2367_tetrachlorodibenzo_p_dioxin/) | [Andersen_1997 · reference](/drugs/toxin_2367_tetrachlorodibenzo_p_dioxin/D_2367TetrachlorodibenzoPDioxin_Andersen1997_reference.md) | rejected | disputed |
+| [2,3,6,7-Tetrachlorodibenzofuran](/drugs/toxin_2367_tetrachlorodibenzofuran/) | [Ioannou_1983 · reference](/drugs/toxin_2367_tetrachlorodibenzofuran/D_2367Tetrachlorodibenzofuran_Ioannou1983_reference.md) | rejected | disputed |
+| [2,3,6,7-Tetrachlorodibenzofuran](/drugs/toxin_2367_tetrachlorodibenzofuran/) | [Olson_1994 · reference](/drugs/toxin_2367_tetrachlorodibenzofuran/D_2367Tetrachlorodibenzofuran_Olson1994_reference.md) | rejected | disputed |
+| [2,3,7,8-Tetrabromodibenzofuran](/drugs/toxin_2378_tetrabromodibenzofuran/) | [Zober_1992 · reference](/drugs/toxin_2378_tetrabromodibenzofuran/D_2378Tetrabromodibenzofuran_Zober1992_reference.md) | needs_review | disputed |
+| [2,3,7,8-Tetrachlorodibenzofuran](/drugs/toxin_2378_tetrachlorodibenzofuran/) | [DeVito_1995 · reference](/drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_DeVito1995_reference.md) | needs_review | disputed |
+| [2,3,7,8-Tetrachlorodibenzofuran](/drugs/toxin_2378_tetrachlorodibenzofuran/) | [Steward_1996 · reference](/drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Steward1996_reference.md) | needs_review | disputed |
+| [2,3,7,8-Tetrachlorodibenzofuran](/drugs/toxin_2378_tetrachlorodibenzofuran/) | [Notenboom_2023 · reference](/drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Notenboom2023_reference.md) | rejected | disputed |
+| [2,3,7,8-Tetrachlorodibenzofuran](/drugs/toxin_2378_tetrachlorodibenzofuran/) | [Olson_1994 · reference](/drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Olson1994_reference.md) | rejected | disputed |
+| [2,3,7,8-Tetrachlorodibenzofuran](/drugs/toxin_2378_tetrachlorodibenzofuran/) | [Zwiernik_2008 · reference](/drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Zwiernik2008_reference.md) | rejected | disputed |
+| [2,3-Dichloropropene](/drugs/toxin_23_dichloropropene/) | [Dutcher_1985 · reference](/drugs/toxin_23_dichloropropene/D_23Dichloropropene_Dutcher1985_reference.md) | needs_review | disputed |
+| [2,4,6,7-Tetrachlorodibenzofuran](/drugs/toxin_2467_tetrachlorodibenzofuran/) | [Olson_1994 · reference](/drugs/toxin_2467_tetrachlorodibenzofuran/D_2467Tetrachlorodibenzofuran_Olson1994_reference.md) | rejected | disputed |
+| [2,4-Dinitrophenol](/drugs/toxin_24_dinitrophenol/) | [Lindeman_2026 · reference](/drugs/toxin_24_dinitrophenol/D_24Dinitrophenol_Lindeman2026_reference.md) | needs_review | disputed |
 | [2,4-Toluene diisocyanate](/drugs/toxin_24_toluene_diisocyanate/) | [Budnik_2011 · reference](/drugs/toxin_24_toluene_diisocyanate/D_24TolueneDiisocyanate_Budnik2011_reference.md) | curated_candidate | disputed |
 | [2,6-Toluene diisocyanate](/drugs/toxin_26_toluene_diisocyanate/) | [Budnik_2011 · reference](/drugs/toxin_26_toluene_diisocyanate/D_26TolueneDiisocyanate_Budnik2011_reference.md) | needs_review | disputed |
+| [2-Naphthol](/drugs/toxin_2_naphthol/) | [Li_1997 · reference](/drugs/toxin_2_naphthol/D_2Naphthol_Li1997_reference.md) | rejected | disputed |
 | [22,23-dihydroavermectin b1a](/drugs/toxin_2223_dihydroavermectin_b1a/) | [Chaccour_2017 · highest_single_dose](/drugs/toxin_2223_dihydroavermectin_b1a/D_2223DihydroavermectinB1a_Chaccour2017_highest_single_dose.md) | curated_candidate | disputed |
 | [22,23-dihydroavermectin b1a](/drugs/toxin_2223_dihydroavermectin_b1a/) | [Chaccour_2017 · maximum_number_of_doses](/drugs/toxin_2223_dihydroavermectin_b1a/D_2223DihydroavermectinB1a_Chaccour2017_maximum_number_of_do.md) | curated_candidate | disputed |
 | [22,23-dihydroavermectin b1a](/drugs/toxin_2223_dihydroavermectin_b1a/) | [Chaccour_2017 · maximum_total_dose_period](/drugs/toxin_2223_dihydroavermectin_b1a/D_2223DihydroavermectinB1a_Chaccour2017_maximum_total_dose_p.md) | curated_candidate | disputed |
@@ -41,11 +96,6 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [22,23-dihydroavermectin b1a](/drugs/toxin_2223_dihydroavermectin_b1a/) | [Alshehri_2023 · reference](/drugs/toxin_2223_dihydroavermectin_b1a/D_2223DihydroavermectinB1a_Alshehri2023_reference.md) | needs_review | disputed |
 | [22,23-dihydroavermectin b1a](/drugs/toxin_2223_dihydroavermectin_b1a/) | [Chhonker_2023 · reference](/drugs/toxin_2223_dihydroavermectin_b1a/D_2223DihydroavermectinB1a_Chhonker2023_reference.md) | needs_review | disputed |
 | [22,23-dihydroavermectin b1a](/drugs/toxin_2223_dihydroavermectin_b1a/) | [Fimbo_2023 · reference](/drugs/toxin_2223_dihydroavermectin_b1a/D_2223DihydroavermectinB1a_Fimbo2023_reference.md) | needs_review | disputed |
-| [22,23-dihydroavermectin b1a](/drugs/toxin_2223_dihydroavermectin_b1a/) | [Gwee_2024 · reference](/drugs/toxin_2223_dihydroavermectin_b1a/D_2223DihydroavermectinB1a_Gwee2024_reference.md) | needs_review | disputed |
-| [22,23-dihydroavermectin b1a](/drugs/toxin_2223_dihydroavermectin_b1a/) | [Johnston_2024 · reference](/drugs/toxin_2223_dihydroavermectin_b1a/D_2223DihydroavermectinB1a_Johnston2024_reference.md) | needs_review | disputed |
-| [22,23-dihydroavermectin b1a](/drugs/toxin_2223_dihydroavermectin_b1a/) | [Kim_2023 · generic_a](/drugs/toxin_2223_dihydroavermectin_b1a/D_2223DihydroavermectinB1a_Kim2023_generic_a.md) | model_quarantined | disputed |
-| [22,23-dihydroavermectin b1a](/drugs/toxin_2223_dihydroavermectin_b1a/) | [Kim_2023 · generic_b](/drugs/toxin_2223_dihydroavermectin_b1a/D_2223DihydroavermectinB1a_Kim2023_generic_b.md) | model_quarantined | disputed |
-| [22,23-dihydroavermectin b1a](/drugs/toxin_2223_dihydroavermectin_b1a/) | [Kim_2023 · innovator](/drugs/toxin_2223_dihydroavermectin_b1a/D_2223DihydroavermectinB1a_Kim2023_innovator.md) | model_quarantined | disputed |
 | [22,23-dihydroavermectin b1a](/drugs/toxin_2223_dihydroavermectin_b1a/) | [Kim_2025 · formulations_b](/drugs/toxin_2223_dihydroavermectin_b1a/D_2223DihydroavermectinB1a_Kim2025_formulations_b.md) | needs_review | disputed |
 | [22,23-dihydroavermectin b1a](/drugs/toxin_2223_dihydroavermectin_b1a/) | [Kim_2025 · formulations_d](/drugs/toxin_2223_dihydroavermectin_b1a/D_2223DihydroavermectinB1a_Kim2025_formulations_d.md) | needs_review | disputed |
 | [22,23-dihydroavermectin b1a](/drugs/toxin_2223_dihydroavermectin_b1a/) | [Kim_2025 · formulations_e](/drugs/toxin_2223_dihydroavermectin_b1a/D_2223DihydroavermectinB1a_Kim2025_formulations_e.md) | needs_review | disputed |
@@ -76,7 +126,6 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [22,23-dihydroavermectin b1a](/drugs/toxin_2223_dihydroavermectin_b1a/) | [Moreno_2015 · reference](/drugs/toxin_2223_dihydroavermectin_b1a/D_2223DihydroavermectinB1a_Moreno2015_reference.md) | rejected | disputed |
 | [22,23-dihydroavermectin b1b](/drugs/toxin_2223_dihydroavermectin_b1b/) | [Guzzo_2002 · reference](/drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Guzzo2002_reference.md) | simulated | disputed |
 | [22,23-dihydroavermectin b1b](/drugs/toxin_2223_dihydroavermectin_b1b/) | [Prichard_1985 · reference](/drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Prichard1985_reference.md) | simulated | disputed |
-| [22,23-dihydroavermectin b1b](/drugs/toxin_2223_dihydroavermectin_b1b/) | [Johnston_2024 · reference](/drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Johnston2024_reference.md) | needs_review | disputed |
 | [22,23-dihydroavermectin b1b](/drugs/toxin_2223_dihydroavermectin_b1b/) | [Kim_2023 · generic_a](/drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Kim2023_generic_a.md) | needs_review | disputed |
 | [22,23-dihydroavermectin b1b](/drugs/toxin_2223_dihydroavermectin_b1b/) | [Kim_2023 · generic_b](/drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Kim2023_generic_b.md) | needs_review | disputed |
 | [22,23-dihydroavermectin b1b](/drugs/toxin_2223_dihydroavermectin_b1b/) | [Kim_2023 · innovator](/drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Kim2023_innovator.md) | needs_review | disputed |
@@ -111,13 +160,14 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [22,23-dihydroavermectin b1b](/drugs/toxin_2223_dihydroavermectin_b1b/) | [Smit_2019 · ivermectin_sequential_pk_pd_model_median_p5_p95](/drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Smit2019_ivermectin_sequential_pk.md) | rejected | disputed |
 | [22,23-dihydroavermectin b1b](/drugs/toxin_2223_dihydroavermectin_b1b/) | [Smit_2019 · ivermectin_simultaneous_pk_pd_model_median_p5_p95](/drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Smit2019_ivermectin_simultaneous.md) | rejected | disputed |
 | [22,23-dihydroavermectin b1b](/drugs/toxin_2223_dihydroavermectin_b1b/) | [Smit_2019 · piperaquine_median_p5_p95_interindividual_variability](/drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Smit2019_piperaquine_median_p5_p9.md) | rejected | disputed |
+| [3,3-Dichloropropene](/drugs/toxin_33_dichloropropene/) | [Stott_1986 · reference](/drugs/toxin_33_dichloropropene/D_33Dichloropropene_Stott1986_reference.md) | rejected | disputed |
+| [4,4'-Methylenebis(2-chloroaniline)](/drugs/toxin_44_methylenebis2_chloroaniline/) | [Cheever_1991 · reference](/drugs/toxin_44_methylenebis2_chloroaniline/D_44Methylenebis2Chloroaniline_Cheever1991_reference.md) | needs_review | disputed |
+| [4,4'-Methylenebis(2-chloroaniline)](/drugs/toxin_44_methylenebis2_chloroaniline/) | [Cheever_1990 · reference](/drugs/toxin_44_methylenebis2_chloroaniline/D_44Methylenebis2Chloroaniline_Cheever1990_reference.md) | rejected | disputed |
 | [4-Aminopyridine](/drugs/toxin_4_aminopyridine/) | [Caggiano_2013_2 · proportion_of_sample_radioactivity_17_hour_incubation](/drugs/toxin_4_aminopyridine/D_4Aminopyridine_Caggiano2013v2_proportion_of_sample_radioac.md) | needs_review | disputed |
 | [4-Aminopyridine](/drugs/toxin_4_aminopyridine/) | [Caggiano_2013_2 · proportion_of_sample_radioactivity_17_hour_incubation_2](/drugs/toxin_4_aminopyridine/D_4Aminopyridine_Caggiano2013v2_proportion_of_sample_radioac.md) | needs_review | disputed |
 | [4-Aminopyridine](/drugs/toxin_4_aminopyridine/) | [Caggiano_2013_2 · proportion_of_sample_radioactivity_65_hour_incubation](/drugs/toxin_4_aminopyridine/D_4Aminopyridine_Caggiano2013v2_proportion_of_sample_radioac.md) | needs_review | disputed |
 | [4-Aminopyridine](/drugs/toxin_4_aminopyridine/) | [Caggiano_2013_2 · proportion_of_sample_radioactivity_65_hour_incubation_2](/drugs/toxin_4_aminopyridine/D_4Aminopyridine_Caggiano2013v2_proportion_of_sample_radioac.md) | needs_review | disputed |
 | [4-Aminopyridine](/drugs/toxin_4_aminopyridine/) | [Hayes_2003 · reference](/drugs/toxin_4_aminopyridine/D_4Aminopyridine_Hayes2003_reference.md) | needs_review | disputed |
-| [4-Aminopyridine](/drugs/toxin_4_aminopyridine/) | [Kitzman_1984_2 · reference](/drugs/toxin_4_aminopyridine/D_4Aminopyridine_Kitzman1984v2_reference.md) | model_quarantined | disputed |
-| [4-Aminopyridine](/drugs/toxin_4_aminopyridine/) | [Samara_2014 · reference](/drugs/toxin_4_aminopyridine/D_4Aminopyridine_Samara2014_reference.md) | needs_review | disputed |
 | [4-Aminopyridine](/drugs/toxin_4_aminopyridine/) | [Blight_2009 · reference](/drugs/toxin_4_aminopyridine/D_4Aminopyridine_Blight2009_reference.md) | rejected | disputed |
 | [4-Aminopyridine](/drugs/toxin_4_aminopyridine/) | [Cornblath_2012 · reference](/drugs/toxin_4_aminopyridine/D_4Aminopyridine_Cornblath2012_reference.md) | rejected | disputed |
 | [4-Aminopyridine](/drugs/toxin_4_aminopyridine/) | [McDonald_2011 · reference](/drugs/toxin_4_aminopyridine/D_4Aminopyridine_McDonald2011_reference.md) | rejected | disputed |
@@ -126,10 +176,27 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [4-Aminopyridine](/drugs/toxin_4_aminopyridine/) | [Weir_2013_2 · reference](/drugs/toxin_4_aminopyridine/D_4Aminopyridine_Weir2013v2_reference.md) | rejected | disputed |
 | [4-Aminopyridine](/drugs/toxin_4_aminopyridine/) | [Xiao_2018 · reference](/drugs/toxin_4_aminopyridine/D_4Aminopyridine_Xiao2018_reference.md) | rejected | disputed |
 | [4-aminosalicylic acid](/drugs/drug_4_aminosalicylic_acid/) | [Sy_2015 · reference](/drugs/drug_4_aminosalicylic_acid/D_4AminosalicylicAcid_Sy2015_reference.md) | needs_review | disputed |
+| [4-Hydroxytamoxifen](/drugs/toxin_4_hydroxytamoxifen/) | [Cho_2012 · 0_5_mg_kg](/drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Cho2012_0_5_mg_kg.md) | extracted | disputed |
+| [4-Hydroxytamoxifen](/drugs/toxin_4_hydroxytamoxifen/) | [Cho_2012 · 10_mg_kg](/drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Cho2012_10_mg_kg.md) | extracted | disputed |
+| [4-Hydroxytamoxifen](/drugs/toxin_4_hydroxytamoxifen/) | [Cho_2012 · 2_5_mg_kg](/drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Cho2012_2_5_mg_kg.md) | extracted | disputed |
+| [4-Hydroxytamoxifen](/drugs/toxin_4_hydroxytamoxifen/) | [Cho_2012 · tamoxifen_curcumin_0_5_mg_kg_1](/drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Cho2012_tamoxifen_curcumin_0_5_mg_kg_1.md) | extracted | disputed |
+| [4-Hydroxytamoxifen](/drugs/toxin_4_hydroxytamoxifen/) | [Jahn_2018 · reference](/drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Jahn2018_reference.md) | extracted | disputed |
+| [4-Hydroxytamoxifen](/drugs/toxin_4_hydroxytamoxifen/) | [Binkhorst_2016 · tamoxifen_potent_cyp2d6_inhibiting_ssri](/drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Binkhorst2016_tamoxifen_potent_cyp2d6_in.md) | needs_review | disputed |
+| [4-Hydroxytamoxifen](/drugs/toxin_4_hydroxytamoxifen/) | [Binkhorst_2016 · tamoxifen_weak_cyp2d6_inhibiting_ssri](/drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Binkhorst2016_tamoxifen_weak_cyp2d6_inhi.md) | needs_review | disputed |
+| [4-Hydroxytamoxifen](/drugs/toxin_4_hydroxytamoxifen/) | [Cho_2012 · control](/drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Cho2012_control.md) | rejected | disputed |
+| [4-Hydroxytamoxifen](/drugs/toxin_4_hydroxytamoxifen/) | [Cho_2012 · tamoxifen_curcumin_10_mg_kg_1](/drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Cho2012_tamoxifen_curcumin_10_mg_kg_1.md) | rejected | disputed |
+| [4-Hydroxytamoxifen](/drugs/toxin_4_hydroxytamoxifen/) | [Cho_2012 · tamoxifen_curcumin_2_5_mg_kg_1](/drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Cho2012_tamoxifen_curcumin_2_5_mg_kg_1.md) | rejected | disputed |
+| [4-Hydroxytamoxifen](/drugs/toxin_4_hydroxytamoxifen/) | [Raju_2015 · tamoxifen_alone_oral_10_mg_kg](/drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Raju2015_tamoxifen_alone_oral_10_mg_kg.md) | rejected | disputed |
+| [4-Hydroxytamoxifen](/drugs/toxin_4_hydroxytamoxifen/) | [Raju_2015 · tamoxifen_oral_10_mg_kg_with_red_clover](/drugs/toxin_4_hydroxytamoxifen/D_4Hydroxytamoxifen_Raju2015_tamoxifen_oral_10_mg_kg_with_re.md) | rejected | disputed |
+| [4-Nitrophenol](/drugs/toxin_4_nitrophenol/) | [Abu-Qare_2000 · reference](/drugs/toxin_4_nitrophenol/D_4Nitrophenol_AbuQare2000_reference.md) | needs_review | disputed |
+| [4-Nitrophenol](/drugs/toxin_4_nitrophenol/) | [Ng_2000 · reference](/drugs/toxin_4_nitrophenol/D_4Nitrophenol_Ng2000_reference.md) | rejected | disputed |
+| [6-Deisopropylatrazine](/drugs/toxin_6_deisopropylatrazine/) | [Campbell_2016 · human](/drugs/toxin_6_deisopropylatrazine/D_6Deisopropylatrazine_Campbell2016_human.md) | rejected | disputed |
+| [6-Deisopropylatrazine](/drugs/toxin_6_deisopropylatrazine/) | [Campbell_2016 · rat](/drugs/toxin_6_deisopropylatrazine/D_6Deisopropylatrazine_Campbell2016_rat.md) | rejected | disputed |
 | [abacavir](/drugs/drug_abacavir/) | [Capparelli_2005 · reference](/drugs/drug_abacavir/Abacavir_Capparelli2005_reference.md) | needs_review | disputed |
 | [abacavir](/drugs/drug_abacavir/) | [Cella_2011 · model_1_mean](/drugs/drug_abacavir/Abacavir_Cella2011_model_1_mean.md) | needs_review | disputed |
 | [abacavir](/drugs/drug_abacavir/) | [Chandasana_2024_2 · reference](/drugs/drug_abacavir/Abacavir_Chandasana2024v2_reference.md) | needs_review | disputed |
 | [abacavir](/drugs/drug_abacavir/) | [Jullien_2005 · reference](/drugs/drug_abacavir/Abacavir_Jullien2005_reference.md) | needs_review | disputed |
+| [abacavir](/drugs/drug_abacavir/) | [VanderLaan_2019_PAGE · reference](/drugs/drug_abacavir/Abacavir_VanderLaan2019_reference.md) | needs_review | disputed |
 | [abacavir](/drugs/drug_abacavir/) | [Weller_2000 · reference](/drugs/drug_abacavir/Abacavir_Weller2000_reference.md) | needs_review | disputed |
 | [abacavir](/drugs/drug_abacavir/) | [Tikiso_2022 · reference](/drugs/drug_abacavir/Abacavir_Tikiso2022_reference.md) | rejected | disputed |
 | [abacavir](/drugs/drug_abacavir/) | [van_2021 · reference](/drugs/drug_abacavir/Abacavir_van2021_reference.md) | rejected | disputed |
@@ -139,11 +206,13 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [abemaciclib](/drugs/drug_abemaciclib/) | [Chigutsa_2020 · estimate_see](/drugs/drug_abemaciclib/Abemaciclib_Chigutsa2020_estimate_see.md) | rejected | disputed |
 | [abemaciclib](/drugs/drug_abemaciclib/) | [Chigutsa_2020 · variability_a_a_see](/drugs/drug_abemaciclib/Abemaciclib_Chigutsa2020_variability_a_a_see.md) | rejected | disputed |
 | [abemaciclib](/drugs/drug_abemaciclib/) | [Fleisher_2021 · reference](/drugs/drug_abemaciclib/Abemaciclib_Fleisher2021_reference.md) | rejected | disputed |
+| [abemaciclib](/drugs/drug_abemaciclib/) | [Lusoli_2026_PAGE · reference](/drugs/drug_abemaciclib/Abemaciclib_Lusoli2026_reference.md) | rejected | disputed |
 | [abicipar pegol](/drugs/drug_abicipar_pegol/) | [Luu_2020 · estimate_human](/drugs/drug_abicipar_pegol/AbiciparPegol_Luu2020_estimate_human.md) | needs_review | disputed |
 | [abicipar pegol](/drugs/drug_abicipar_pegol/) | [Luu_2020 · estimate_rabbit](/drugs/drug_abicipar_pegol/AbiciparPegol_Luu2020_estimate_rabbit.md) | rejected | disputed |
+| [abiraterone](/drugs/drug_abiraterone/) | [Mseddi_2023_PAGE · reference](/drugs/drug_abiraterone/Abiraterone_Mseddi2023_reference.md) | extracted | disputed |
 | [abiraterone](/drugs/drug_abiraterone/) | [Stuyckens_2014 · final](/drugs/drug_abiraterone/Abiraterone_Stuyckens2014_final.md) | needs_review | disputed |
 | [abiraterone](/drugs/drug_abiraterone/) | [Stuyckens_2014 · final_chemotherapy_pretreated_patients_final_model_1](/drugs/drug_abiraterone/Abiraterone_Stuyckens2014_final_chemotherapy_pretreated_pati.md) | needs_review | disputed |
-| [abrocitinib](/drugs/drug_abrocitinib/) | [Wojciechowski_2022 · reference](/drugs/drug_abrocitinib/Abrocitinib_Wojciechowski2022_reference.md) | needs_review | disputed |
+| [abrocitinib](/drugs/drug_abrocitinib/) | [Wojciechowski_2022 · reference](/drugs/drug_abrocitinib/Abrocitinib_Wojciechowski2022_reference.md) | extracted | disputed |
 | [acalabrutinib](/drugs/drug_acalabrutinib/) | [Wang_2026 · acalabrutinib](/drugs/drug_acalabrutinib/Acalabrutinib_Wang2026_acalabrutinib.md) | needs_review | disputed |
 | [acalabrutinib](/drugs/drug_acalabrutinib/) | [Yao_2025 · reference](/drugs/drug_acalabrutinib/Acalabrutinib_Yao2025_reference.md) | rejected | disputed |
 | [Acamprosate](/drugs/toxin_acamprosate/) | [Luo_2015 · reference](/drugs/toxin_acamprosate/Acamprosate_Luo2015_reference.md) | simulated | disputed |
@@ -151,46 +220,65 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [Acamprosate](/drugs/toxin_acamprosate/) | [Saivin_1998 · reference](/drugs/toxin_acamprosate/Acamprosate_Saivin1998_reference.md) | rejected | disputed |
 | [acenocoumarol](/drugs/drug_acenocoumarol/) | [Delavenne_2009 · reference](/drugs/drug_acenocoumarol/Acenocoumarol_Delavenne2009_reference.md) | needs_review | disputed |
 | [acenocoumarol](/drugs/drug_acenocoumarol/) | [Haustein_1999 · reference](/drugs/drug_acenocoumarol/Acenocoumarol_Haustein1999_reference.md) | needs_review | disputed |
+| [acenocoumarol](/drugs/drug_acenocoumarol/) | [Ufer_2005 · reference](/drugs/drug_acenocoumarol/Acenocoumarol_Ufer2005_reference.md) | needs_review | disputed |
 | [acenocoumarol](/drugs/drug_acenocoumarol/) | [Verstuyft_2012 · reference](/drugs/drug_acenocoumarol/Acenocoumarol_Verstuyft2012_reference.md) | needs_review | disputed |
 | [Acenocoumarol](/drugs/toxin_acenocoumarol/) | [Thijssen_1983 · reference](/drugs/toxin_acenocoumarol/Acenocoumarol_Thijssen1983_reference.md) | simulated | disputed |
 | [Acenocoumarol](/drugs/toxin_acenocoumarol/) | [Daemen_1986_2 · reference](/drugs/toxin_acenocoumarol/Acenocoumarol_Daemen1986v2_reference.md) | needs_review | disputed |
-| [Acenocoumarol](/drugs/toxin_acenocoumarol/) | [Gill_1988 · reference](/drugs/toxin_acenocoumarol/Acenocoumarol_Gill1988_reference.md) | needs_review | disputed |
 | [Acenocoumarol](/drugs/toxin_acenocoumarol/) | [Martin-Suarez_2003 · reference](/drugs/toxin_acenocoumarol/Acenocoumarol_MartinSuarez2003_reference.md) | needs_review | disputed |
-| [Acenocoumarol](/drugs/toxin_acenocoumarol/) | [Thijssen_1985 · reference](/drugs/toxin_acenocoumarol/Acenocoumarol_Thijssen1985_reference.md) | needs_review | disputed |
 | [Acenocoumarol](/drugs/toxin_acenocoumarol/) | [Thijssen_1986 · reference](/drugs/toxin_acenocoumarol/Acenocoumarol_Thijssen1986_reference.md) | needs_review | disputed |
 | [Acenocoumarol](/drugs/toxin_acenocoumarol/) | [Godbillon_1981 · reference](/drugs/toxin_acenocoumarol/Acenocoumarol_Godbillon1981_reference.md) | rejected | disputed |
 | [Acenocoumarol](/drugs/toxin_acenocoumarol/) | [Hermans_1993 · reference](/drugs/toxin_acenocoumarol/Acenocoumarol_Hermans1993_reference.md) | rejected | disputed |
 | [Acenocoumarol](/drugs/toxin_acenocoumarol/) | [Thijssen_1988 · reference](/drugs/toxin_acenocoumarol/Acenocoumarol_Thijssen1988_reference.md) | rejected | disputed |
 | [Acenocoumarol](/drugs/toxin_acenocoumarol/) | [de_1997 · reference](/drugs/toxin_acenocoumarol/Acenocoumarol_de1997_reference.md) | rejected | disputed |
 | [acepromazine](/drugs/drug_acepromazine/) | [McGree_2013 · reference](/drugs/drug_acepromazine/Acepromazine_McGree2013_reference.md) | needs_review | disputed |
+| [Acetaminophen](/drugs/toxin_acetaminophen/) | [Morse_2022 · reference](/drugs/toxin_acetaminophen/Acetaminophen_Morse2022_reference.md) | needs_review | disputed |
+| [Acetaminophen](/drugs/toxin_acetaminophen/) | [Tran_2020 · reference](/drugs/toxin_acetaminophen/Acetaminophen_Tran2020_reference.md) | needs_review | disputed |
+| [Acetaminophen](/drugs/toxin_acetaminophen/) | [Mian_2019 · reference](/drugs/toxin_acetaminophen/Acetaminophen_Mian2019_reference.md) | not_simulated | disputed |
+| [Acetaminophen](/drugs/toxin_acetaminophen/) | [Beaudoin_2025 · reference](/drugs/toxin_acetaminophen/Acetaminophen_Beaudoin2025_reference.md) | rejected | disputed |
+| [Acetaminophen](/drugs/toxin_acetaminophen/) | [Cook_2016 · reference](/drugs/toxin_acetaminophen/Acetaminophen_Cook2016_reference.md) | rejected | disputed |
+| [Acetaminophen](/drugs/toxin_acetaminophen/) | [Smith_2016 · reference](/drugs/toxin_acetaminophen/Acetaminophen_Smith2016_reference.md) | rejected | disputed |
+| [Acetamiprid](/drugs/toxin_acetamiprid/) | [Shao_2026 · ace](/drugs/toxin_acetamiprid/Acetamiprid_Shao2026_ace.md) | rejected | disputed |
+| [Acetamiprid](/drugs/toxin_acetamiprid/) | [Shao_2026 · clo](/drugs/toxin_acetamiprid/Acetamiprid_Shao2026_clo.md) | rejected | disputed |
+| [Acetamiprid](/drugs/toxin_acetamiprid/) | [Shao_2026 · din](/drugs/toxin_acetamiprid/Acetamiprid_Shao2026_din.md) | rejected | disputed |
+| [Acetamiprid](/drugs/toxin_acetamiprid/) | [Shao_2026 · flo](/drugs/toxin_acetamiprid/Acetamiprid_Shao2026_flo.md) | rejected | disputed |
+| [Acetamiprid](/drugs/toxin_acetamiprid/) | [Shao_2026 · imi](/drugs/toxin_acetamiprid/Acetamiprid_Shao2026_imi.md) | rejected | disputed |
+| [Acetamiprid](/drugs/toxin_acetamiprid/) | [Shao_2026 · imid](/drugs/toxin_acetamiprid/Acetamiprid_Shao2026_imid.md) | rejected | disputed |
+| [Acetamiprid](/drugs/toxin_acetamiprid/) | [Shao_2026 · neos](/drugs/toxin_acetamiprid/Acetamiprid_Shao2026_neos.md) | rejected | disputed |
+| [Acetamiprid](/drugs/toxin_acetamiprid/) | [Shao_2026 · thi](/drugs/toxin_acetamiprid/Acetamiprid_Shao2026_thi.md) | rejected | disputed |
+| [Acetamiprid](/drugs/toxin_acetamiprid/) | [Shao_2026 · thia](/drugs/toxin_acetamiprid/Acetamiprid_Shao2026_thia.md) | rejected | disputed |
+| [Acetamiprid](/drugs/toxin_acetamiprid/) | [Wieland_2026 · reference](/drugs/toxin_acetamiprid/Acetamiprid_Wieland2026_reference.md) | rejected | disputed |
+| [Acetamiprid](/drugs/toxin_acetamiprid/) | [Zhang_2026 · reference](/drugs/toxin_acetamiprid/Acetamiprid_Zhang2026_reference.md) | rejected | disputed |
 | [acetazolamide](/drugs/drug_acetazolamide/) | [Yano_1998 · reference](/drugs/drug_acetazolamide/Acetazolamide_Yano1998_reference.md) | rejected | disputed |
 | [acetylcysteine](/drugs/drug_acetylcysteine/) | [Brown_2004 · reference](/drugs/drug_acetylcysteine/Acetylcysteine_Brown2004_reference.md) | rejected | disputed |
 | [acetylcysteine](/drugs/drug_acetylcysteine/) | [Teder_2021 · reference](/drugs/drug_acetylcysteine/Acetylcysteine_Teder2021_reference.md) | rejected | disputed |
 | [Acetyldeoxynivalenol](/drugs/toxin_acetyldeoxynivalenol/) | [Valgaeren_2019 · 3_adon_non_rum](/drugs/toxin_acetyldeoxynivalenol/Acetyldeoxynivalenol_Valgaeren2019_3_adon_non_rum.md) | rejected | disputed |
 | [Acetyldeoxynivalenol](/drugs/toxin_acetyldeoxynivalenol/) | [Valgaeren_2019 · 3_adon_rum](/drugs/toxin_acetyldeoxynivalenol/Acetyldeoxynivalenol_Valgaeren2019_3_adon_rum.md) | rejected | disputed |
-| [acetylsalicylic acid](/drugs/drug_acetylsalicylic_acid/) | [Koh_2025 · reference](/drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Koh2025_reference.md) | needs_review | disputed |
 | [acetylsalicylic acid](/drugs/drug_acetylsalicylic_acid/) | [Shi_2008 · reference](/drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Shi2008_reference.md) | needs_review | disputed |
+| [acetylsalicylic acid](/drugs/drug_acetylsalicylic_acid/) | [Zapadniuk_1987 · reference](/drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Zapadniuk1987_reference.md) | needs_review | disputed |
 | [acetylsalicylic acid](/drugs/drug_acetylsalicylic_acid/) | [Cuesta-Gragera_2015 · reference](/drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_CuestaGragera2015_reference.md) | rejected | disputed |
+| [aciclovir](/drugs/drug_aciclovir/) | [Maximova_2022 · all_patients](/drugs/drug_aciclovir/Aciclovir_Maximova2022_all_patients.md) | extracted | disputed |
+| [aciclovir](/drugs/drug_aciclovir/) | [Maximova_2022 · final_model](/drugs/drug_aciclovir/Aciclovir_Maximova2022_final_model.md) | extracted | disputed |
 | [aciclovir](/drugs/drug_aciclovir/) | [DAgate_2024 · reference](/drugs/drug_aciclovir/Aciclovir_DAgate2024_reference.md) | needs_review | disputed |
 | [aciclovir](/drugs/drug_aciclovir/) | [Maximova_2022 · reference](/drugs/drug_aciclovir/Aciclovir_Maximova2022_reference.md) | needs_review | disputed |
 | [aciclovir](/drugs/drug_aciclovir/) | [Sampson_2014 · reference](/drugs/drug_aciclovir/Aciclovir_Sampson2014_reference.md) | rejected | disputed |
 | [aclarubicin](/drugs/drug_aclarubicin/) | [Geodakian_1987 · reference](/drugs/drug_aclarubicin/Aclarubicin_Geodakian1987_reference.md) | rejected | disputed |
 | [acriflavinium chloride](/drugs/drug_acriflavinium_chloride/) | [Plakas_1998 · reference](/drugs/drug_acriflavinium_chloride/AcriflaviniumChloride_Plakas1998_reference.md) | rejected | disputed |
+| [adalimumab](/drugs/drug_adalimumab/) | [Rodríguez-Fernández_2022 · reference](/drugs/drug_adalimumab/Adalimumab_RodrguezFernndez2022_reference.md) | needs_review | disputed |
+| [adalimumab](/drugs/drug_adalimumab/) | [VanDenBerg_2026_PAGE · reference](/drugs/drug_adalimumab/Adalimumab_VanDenBerg2026_reference.md) | needs_review | disputed |
+| [adalimumab](/drugs/drug_adalimumab/) | [Xue_2025_PAGE · reference](/drugs/drug_adalimumab/Adalimumab_Xue2025_reference.md) | needs_review | disputed |
+| [Adefovir](/drugs/drug_adefovir/) | [Dong_2023_PAGE · reference](/drugs/drug_adefovir/Adefovir_Dong2023_reference.md) | needs_review | disputed |
 | [adefovir dipivoxil](/drugs/drug_adefovir_dipivoxil/) | [Dong_2024 · reference](/drugs/drug_adefovir_dipivoxil/AdefovirDipivoxil_Dong2024_reference.md) | rejected | disputed |
 | [adinazolam](/drugs/drug_adinazolam/) | [Venkatakrishnan_2005 · reference](/drugs/drug_adinazolam/Adinazolam_Venkatakrishnan2005_reference.md) | rejected | disputed |
 | [aducanumab](/drugs/drug_aducanumab/) | [Kandadi_2022 · reference](/drugs/drug_aducanumab/Aducanumab_Kandadi2022_reference.md) | rejected | disputed |
-| [afatinib](/drugs/drug_afatinib/) | [Freiwald_2014 · reference](/drugs/drug_afatinib/Afatinib_Freiwald2014_reference.md) | needs_review | disputed |
 | [Aflatoxicol](/drugs/toxin_aflatoxicol/) | [Murcia_2020 · reference](/drugs/toxin_aflatoxicol/Aflatoxicol_Murcia2020_reference.md) | rejected | disputed |
 | [Aflatoxin B1](/drugs/toxin_aflatoxin_b1/) | [Fukayama_1985 · reference](/drugs/toxin_aflatoxin_b1/AflatoxinB1_Fukayama1985_reference.md) | simulated | disputed |
 | [Aflatoxin B1](/drugs/toxin_aflatoxin_b1/) | [Plakas_1991 · reference](/drugs/toxin_aflatoxin_b1/AflatoxinB1_Plakas1991_reference.md) | simulated | disputed |
-| [Aflatoxin B1](/drugs/toxin_aflatoxin_b1/) | [Feng_2025 · broilerchickens](/drugs/toxin_aflatoxin_b1/AflatoxinB1_Feng2025_broilerchickens.md) | needs_review | disputed |
 | [Aflatoxin B1](/drugs/toxin_aflatoxin_b1/) | [Feng_2025 · cow](/drugs/toxin_aflatoxin_b1/AflatoxinB1_Feng2025_cow.md) | needs_review | disputed |
 | [Aflatoxin B1](/drugs/toxin_aflatoxin_b1/) | [Moenning_2026 · reference](/drugs/toxin_aflatoxin_b1/AflatoxinB1_Moenning2026_reference.md) | rejected | disputed |
 | [Aflatoxin G](/drugs/toxin_aflatoxin_g/) | [Rejeb_2020 · route_of_administration_po](/drugs/toxin_aflatoxin_g/AflatoxinG_Rejeb2020_route_of_administration_po.md) | needs_review | disputed |
 | [Aflatoxin G](/drugs/toxin_aflatoxin_g/) | [Rejeb_2020 · route_of_administration_po_po_cc](/drugs/toxin_aflatoxin_g/AflatoxinG_Rejeb2020_route_of_administration_po_po_cc.md) | needs_review | disputed |
 | [Aflatoxin G](/drugs/toxin_aflatoxin_g/) | [Rejeb_2020 · route_of_administration_po_po_cp](/drugs/toxin_aflatoxin_g/AflatoxinG_Rejeb2020_route_of_administration_po_po_cp.md) | needs_review | disputed |
 | [Aflatoxin G](/drugs/toxin_aflatoxin_g/) | [Rejeb_2020 · toxicokinetic_parameters_iv](/drugs/toxin_aflatoxin_g/AflatoxinG_Rejeb2020_toxicokinetic_parameters_iv.md) | rejected | disputed |
-| [Aflatoxin M1](/drugs/toxin_aflatoxin_m1/) | [Rodrigues_2019 · reference](/drugs/toxin_aflatoxin_m1/AflatoxinM1_Rodrigues2019_reference.md) | needs_review | disputed |
 | [Aflatoxin M1](/drugs/toxin_aflatoxin_m1/) | [Guo_2019 · dietary_treatment_1_af](/drugs/toxin_aflatoxin_m1/AflatoxinM1_Guo2019_dietary_treatment_1_af.md) | rejected | disputed |
 | [Aflatoxin M1](/drugs/toxin_aflatoxin_m1/) | [Guo_2019 · dietary_treatment_1_af_bdp](/drugs/toxin_aflatoxin_m1/AflatoxinM1_Guo2019_dietary_treatment_1_af_bdp.md) | rejected | disputed |
 | [Aflatoxin M1](/drugs/toxin_aflatoxin_m1/) | [Guo_2019 · dietary_treatment_1_con](/drugs/toxin_aflatoxin_m1/AflatoxinM1_Guo2019_dietary_treatment_1_con.md) | rejected | disputed |
@@ -211,13 +299,6 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [albendazole](/drugs/drug_albendazole/) | [Algorta_2022 · reference](/drugs/drug_albendazole/Albendazole_Algorta2022_reference.md) | needs_review | disputed |
 | [albendazole](/drugs/drug_albendazole/) | [Castro_2009 · reference](/drugs/drug_albendazole/Albendazole_Castro2009_reference.md) | needs_review | disputed |
 | [albendazole](/drugs/drug_albendazole/) | [Formentini_2001 · reference](/drugs/drug_albendazole/Albendazole_Formentini2001_reference.md) | needs_review | disputed |
-| [Albendazole](/drugs/toxin_albendazole/) | [Cole_2024 · albendazole](/drugs/toxin_albendazole/Albendazole_Cole2024_albendazole.md) | needs_review | disputed |
-| [Albendazole](/drugs/toxin_albendazole/) | [Cole_2024 · albendazole_sulfoxide](/drugs/toxin_albendazole/Albendazole_Cole2024_albendazole_sulfoxide.md) | needs_review | disputed |
-| [Albendazole](/drugs/toxin_albendazole/) | [Cole_2024 · observed27](/drugs/toxin_albendazole/Albendazole_Cole2024_observed27.md) | needs_review | disputed |
-| [Albendazole](/drugs/toxin_albendazole/) | [Cole_2024 · observed29](/drugs/toxin_albendazole/Albendazole_Cole2024_observed29.md) | needs_review | disputed |
-| [Albendazole](/drugs/toxin_albendazole/) | [Cole_2024 · reference](/drugs/toxin_albendazole/Albendazole_Cole2024_reference.md) | needs_review | disputed |
-| [Albendazole](/drugs/toxin_albendazole/) | [Shah_2023 · albendazole](/drugs/toxin_albendazole/Albendazole_Shah2023_albendazole.md) | needs_review | disputed |
-| [Albendazole](/drugs/toxin_albendazole/) | [Shah_2023 · albendazole_sulfoxide](/drugs/toxin_albendazole/Albendazole_Shah2023_albendazole_sulfoxide.md) | needs_review | disputed |
 | [Albendazole](/drugs/toxin_albendazole/) | [Shah_2023 · value](/drugs/toxin_albendazole/Albendazole_Shah2023_value.md) | needs_review | disputed |
 | [Albendazole](/drugs/toxin_albendazole/) | [Cole_2024 · observed28](/drugs/toxin_albendazole/Albendazole_Cole2024_observed28.md) | rejected | disputed |
 | [Albendazole](/drugs/toxin_albendazole/) | [Cole_2024 · value](/drugs/toxin_albendazole/Albendazole_Cole2024_value.md) | rejected | disputed |
@@ -230,13 +311,16 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [alcuronium](/drugs/drug_alcuronium/) | [Walker_1983 · reference](/drugs/drug_alcuronium/Alcuronium_Walker1983_reference.md) | rejected | disputed |
 | [aldesleukin](/drugs/drug_aldesleukin/) | [Chen_2000 · reference](/drugs/drug_aldesleukin/Aldesleukin_Chen2000_reference.md) | needs_review | disputed |
 | [aldesleukin](/drugs/drug_aldesleukin/) | [Lotze_1985 · reference](/drugs/drug_aldesleukin/Aldesleukin_Lotze1985_reference.md) | needs_review | disputed |
-| [alectinib](/drugs/drug_alectinib/) | [Mohmaed_2026 · estimate](/drugs/drug_alectinib/Alectinib_Mohmaed2026_estimate.md) | needs_review | disputed |
+| [Aldicarb](/drugs/toxin_aldicarb/) | [Pelekis_1997 · reference](/drugs/toxin_aldicarb/Aldicarb_Pelekis1997_reference.md) | rejected | disputed |
+| [Aldicarb sulfoxide](/drugs/toxin_aldicarb_sulfoxide/) | [Perkins_2000 · reference](/drugs/toxin_aldicarb_sulfoxide/AldicarbSulfoxide_Perkins2000_reference.md) | rejected | disputed |
+| [Aldrin](/drugs/toxin_aldrin/) | [Satyanarayan_2004 · reference](/drugs/toxin_aldrin/Aldrin_Satyanarayan2004_reference.md) | rejected | disputed |
 | [alectinib](/drugs/drug_alectinib/) | [Mohmaed_2026 · fasted_geometric_mean_cv](/drugs/drug_alectinib/Alectinib_Mohmaed2026_fasted_geometric_mean_cv.md) | needs_review | disputed |
 | [alectinib](/drugs/drug_alectinib/) | [Mohmaed_2026 · fed_geometric_mean_cv](/drugs/drug_alectinib/Alectinib_Mohmaed2026_fed_geometric_mean_cv.md) | needs_review | disputed |
 | [alectinib](/drugs/drug_alectinib/) | [Hsu_2021 · reference](/drugs/drug_alectinib/Alectinib_Hsu2021_reference.md) | rejected | disputed |
 | [alemtuzumab](/drugs/drug_alemtuzumab/) | [Admiraal_2019 · reference](/drugs/drug_alemtuzumab/Alemtuzumab_Admiraal2019_reference.md) | rejected | disputed |
 | [alemtuzumab](/drugs/drug_alemtuzumab/) | [Mould_2007 · reference](/drugs/drug_alemtuzumab/Alemtuzumab_Mould2007_reference.md) | rejected | disputed |
 | [alfentanil](/drugs/drug_alfentanil/) | [Beers_2004 · reference](/drugs/drug_alfentanil/Alfentanil_Beers2004_reference.md) | needs_review | disputed |
+| [alfentanil](/drugs/drug_alfentanil/) | [Bouillon_1999 · reference](/drugs/drug_alfentanil/Alfentanil_Bouillon1999_reference.md) | model_quarantined | disputed |
 | [alfentanil](/drugs/drug_alfentanil/) | [Davis_1986 · reference](/drugs/drug_alfentanil/Alfentanil_Davis1986_reference.md) | needs_review | disputed |
 | [alfentanil](/drugs/drug_alfentanil/) | [Davis_1989 · reference](/drugs/drug_alfentanil/Alfentanil_Davis1989_reference.md) | needs_review | disputed |
 | [alfentanil](/drugs/drug_alfentanil/) | [Frenkel_1995 · reference](/drugs/drug_alfentanil/Alfentanil_Frenkel1995_reference.md) | needs_review | disputed |
@@ -246,9 +330,6 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [alfentanil](/drugs/drug_alfentanil/) | [Schüttler_1982 · reference](/drugs/drug_alfentanil/Alfentanil_Schttler1982_reference.md) | rejected | disputed |
 | [Alfentanil](/drugs/toxin_alfentanil/) | [Scott_1985 · reference](/drugs/toxin_alfentanil/Alfentanil_Scott1985_reference.md) | simulated | disputed |
 | [Alfentanil](/drugs/toxin_alfentanil/) | [Zhang_2025 · reference](/drugs/toxin_alfentanil/Alfentanil_Zhang2025_reference.md) | simulated | disputed |
-| [Alfentanil](/drugs/toxin_alfentanil/) | [Lin_2024 · administration](/drugs/toxin_alfentanil/Alfentanil_Lin2024_administration.md) | needs_review | disputed |
-| [Alfentanil](/drugs/toxin_alfentanil/) | [Lin_2024 · observed_value](/drugs/toxin_alfentanil/Alfentanil_Lin2024_observed_value.md) | needs_review | disputed |
-| [Alfentanil](/drugs/toxin_alfentanil/) | [Lin_2024 · predicted_value_1](/drugs/toxin_alfentanil/Alfentanil_Lin2024_predicted_value_1.md) | needs_review | disputed |
 | [alglucosidase alfa](/drugs/drug_alglucosidase_alfa/) | [Barzel_2026 · qi_et_al_2018_23_plasma](/drugs/drug_alglucosidase_alfa/AlglucosidaseAlfa_Barzel2026_qi_et_al_2018_23_plasma.md) | needs_review | disputed |
 | [alglucosidase alfa](/drugs/drug_alglucosidase_alfa/) | [Barzel_2026 · troy_et_al_2020_26_serum_csf](/drugs/drug_alglucosidase_alfa/AlglucosidaseAlfa_Barzel2026_troy_et_al_2020_26_serum_csf.md) | needs_review | disputed |
 | [alglucosidase alfa](/drugs/drug_alglucosidase_alfa/) | [Barzel_2026 · gras_colomer_et_al_2021_25_plasma_leukocyte](/drugs/drug_alglucosidase_alfa/AlglucosidaseAlfa_Barzel2026_gras_colomer_et_al_2021_25_plas.md) | rejected | disputed |
@@ -275,22 +356,21 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [Allopurinol](/drugs/toxin_allopurinol/) | [Zairol_2026 · reference](/drugs/toxin_allopurinol/Allopurinol_Zairol2026_reference.md) | rejected | disputed |
 | [alminoprofen](/drugs/drug_alminoprofen/) | [Tod_1995 · reference](/drugs/drug_alminoprofen/Alminoprofen_Tod1995_reference.md) | needs_review | disputed |
 | [almotriptan](/drugs/drug_almotriptan/) | [Jansat_2002 · reference](/drugs/drug_almotriptan/Almotriptan_Jansat2002_reference.md) | rejected | disputed |
-| [Almotriptan](/drugs/toxin_almotriptan/) | [Baldwin_2004 · reference](/drugs/toxin_almotriptan/Almotriptan_Baldwin2004_reference.md) | needs_review | disputed |
 | [alogliptin](/drugs/drug_alogliptin/) | [Dudkowski_2017 · 14_to_18_years](/drugs/drug_alogliptin/Alogliptin_Dudkowski2017_14_to_18_years.md) | needs_review | disputed |
 | [alogliptin](/drugs/drug_alogliptin/) | [Dudkowski_2017 · adults](/drugs/drug_alogliptin/Alogliptin_Dudkowski2017_adults.md) | needs_review | disputed |
 | [alogliptin](/drugs/drug_alogliptin/) | [Dudkowski_2017 · alo_12_5_mg](/drugs/drug_alogliptin/Alogliptin_Dudkowski2017_alo_12_5_mg.md) | needs_review | disputed |
 | [alogliptin](/drugs/drug_alogliptin/) | [Dudkowski_2017 · alo_25_mg](/drugs/drug_alogliptin/Alogliptin_Dudkowski2017_alo_25_mg.md) | needs_review | disputed |
 | [alogliptin](/drugs/drug_alogliptin/) | [Dudkowski_2017 · final_parameter_estimate](/drugs/drug_alogliptin/Alogliptin_Dudkowski2017_final_parameter_estimate.md) | needs_review | disputed |
-| [alpha-Amanitin](/drugs/toxin_alpha_amanitin/) | [Yang_2024 · reference](/drugs/toxin_alpha_amanitin/AlphaAmanitin_Yang2024_reference.md) | needs_review | disputed |
 | [alpha-Amanitin](/drugs/toxin_alpha_amanitin/) | [Jaeger_1993 · reference](/drugs/toxin_alpha_amanitin/AlphaAmanitin_Jaeger1993_reference.md) | rejected | disputed |
 | [alpha-Amanitin](/drugs/toxin_alpha_amanitin/) | [Wu_2023 · reference](/drugs/toxin_alpha_amanitin/AlphaAmanitin_Wu2023_reference.md) | rejected | disputed |
+| [alpha-Hexachlorocyclohexane](/drugs/toxin_alpha_hexachlorocyclohexane/) | [Butte_1991 · reference](/drugs/toxin_alpha_hexachlorocyclohexane/AlphaHexachlorocyclohexane_Butte1991_reference.md) | rejected | disputed |
+| [alpha-Hexachlorocyclohexane](/drugs/toxin_alpha_hexachlorocyclohexane/) | [Stein_1980 · reference](/drugs/toxin_alpha_hexachlorocyclohexane/AlphaHexachlorocyclohexane_Stein1980_reference.md) | rejected | disputed |
 | [alpha-Zearalenol](/drugs/toxin_alpha_zearalenol/) | [Qin_2026 · zol](/drugs/toxin_alpha_zearalenol/AlphaZearalenol_Qin2026_zol.md) | needs_review | disputed |
 | [alpha-Zearalenol](/drugs/toxin_alpha_zearalenol/) | [Buranatragool_2015 · reference](/drugs/toxin_alpha_zearalenol/AlphaZearalenol_Buranatragool2015_reference.md) | rejected | disputed |
 | [alpha-Zearalenol](/drugs/toxin_alpha_zearalenol/) | [Qin_2026 · reference](/drugs/toxin_alpha_zearalenol/AlphaZearalenol_Qin2026_reference.md) | rejected | disputed |
 | [alprazolam](/drugs/drug_alprazolam/) | [Furukori_1998 · reference](/drugs/drug_alprazolam/Alprazolam_Furukori1998_reference.md) | needs_review | disputed |
 | [alprazolam](/drugs/drug_alprazolam/) | [Klein_2026 · all_patients](/drugs/drug_alprazolam/Alprazolam_Klein2026_all_patients.md) | needs_review | disputed |
 | [alprazolam](/drugs/drug_alprazolam/) | [Venkatakrishnan_2005 · reference](/drugs/drug_alprazolam/Alprazolam_Venkatakrishnan2005_reference.md) | needs_review | disputed |
-| [Alprazolam](/drugs/toxin_alprazolam/) | [Barter_2013 · reference](/drugs/toxin_alprazolam/Alprazolam_Barter2013_reference.md) | needs_review | disputed |
 | [Alternariol](/drugs/toxin_alternariol/) | [Borsos_2026 · alternariol_aoh](/drugs/toxin_alternariol/Alternariol_Borsos2026_alternariol_aoh.md) | rejected | disputed |
 | [Alternariol](/drugs/toxin_alternariol/) | [Borsos_2026 · alternariol_monomethyl_ether_ame](/drugs/toxin_alternariol/Alternariol_Borsos2026_alternariol_monomethyl_ether_ame.md) | rejected | disputed |
 | [Alternariol](/drugs/toxin_alternariol/) | [Borsos_2026 · female](/drugs/toxin_alternariol/Alternariol_Borsos2026_female.md) | rejected | disputed |
@@ -303,8 +383,6 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [Alternariol](/drugs/toxin_alternariol/) | [Puntscher_2019 · reference](/drugs/toxin_alternariol/Alternariol_Puntscher2019_reference.md) | rejected | disputed |
 | [Alternariol](/drugs/toxin_alternariol/) | [den_2025 · reference](/drugs/toxin_alternariol/Alternariol_den2025_reference.md) | rejected | disputed |
 | [Alternariol methyl ether](/drugs/toxin_alternariol_methyl_ether/) | [den_2025 · reference](/drugs/toxin_alternariol_methyl_ether/AlternariolMethylEther_den2025_reference.md) | simulated | disputed |
-| [Alternariol methyl ether](/drugs/toxin_alternariol_methyl_ether/) | [Borsos_2026 · in_silico](/drugs/toxin_alternariol_methyl_ether/AlternariolMethylEther_Borsos2026_in_silico.md) | needs_review | disputed |
-| [Alternariol methyl ether](/drugs/toxin_alternariol_methyl_ether/) | [Borsos_2026 · in_vivo](/drugs/toxin_alternariol_methyl_ether/AlternariolMethylEther_Borsos2026_in_vivo.md) | needs_review | disputed |
 | [Alternariol methyl ether](/drugs/toxin_alternariol_methyl_ether/) | [Borsos_2026 · alternariol_monomethyl_ether_ame](/drugs/toxin_alternariol_methyl_ether/AlternariolMethylEther_Borsos2026_alternariol_monomethyl_eth.md) | rejected | disputed |
 | [Alternariol methyl ether](/drugs/toxin_alternariol_methyl_ether/) | [Borsos_2026 · female](/drugs/toxin_alternariol_methyl_ether/AlternariolMethylEther_Borsos2026_female.md) | rejected | disputed |
 | [Alternariol methyl ether](/drugs/toxin_alternariol_methyl_ether/) | [Borsos_2026 · male](/drugs/toxin_alternariol_methyl_ether/AlternariolMethylEther_Borsos2026_male.md) | rejected | disputed |
@@ -330,25 +408,23 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [amantadine](/drugs/drug_amantadine/) | [deVries_2019 · group](/drugs/drug_amantadine/Amantadine_deVries2019_group.md) | rejected | disputed |
 | [Amantadine](/drugs/toxin_amantadine/) | [Aoki_1985 · reference](/drugs/toxin_amantadine/Amantadine_Aoki1985_reference.md) | needs_review | disputed |
 | [Amantadine](/drugs/toxin_amantadine/) | [Kornhuber_2006 · reference](/drugs/toxin_amantadine/Amantadine_Kornhuber2006_reference.md) | needs_review | disputed |
-| [Amantadine](/drugs/toxin_amantadine/) | [deVries_2019 · geometric_ls_mean](/drugs/toxin_amantadine/Amantadine_deVries2019_geometric_ls_mean.md) | needs_review | disputed |
 | [ambrisentan](/drugs/drug_ambrisentan/) | [Hill_2020 · reference](/drugs/drug_ambrisentan/Ambrisentan_Hill2020_reference.md) | needs_review | disputed |
 | [ambrisentan](/drugs/drug_ambrisentan/) | [Okour_2023 · reference](/drugs/drug_ambrisentan/Ambrisentan_Okour2023_reference.md) | needs_review | disputed |
+| [Ametryn](/drugs/toxin_ametryn/) | [Jonsson_2019 · reference](/drugs/toxin_ametryn/Ametryn_Jonsson2019_reference.md) | rejected | disputed |
 | [amikacin](/drugs/drug_amikacin/) | [Alhadab_2018 · reference](/drugs/drug_amikacin/Amikacin_Alhadab2018_reference.md) | needs_review | disputed |
 | [amikacin](/drugs/drug_amikacin/) | [Illamola_2018 · neonates](/drugs/drug_amikacin/Amikacin_Illamola2018_neonates.md) | needs_review | disputed |
 | [amikacin](/drugs/drug_amikacin/) | [Marsot_2017 · reference](/drugs/drug_amikacin/Amikacin_Marsot2017_reference.md) | needs_review | disputed |
-| [amikacin](/drugs/drug_amikacin/) | [Sherwin_2014 · reference](/drugs/drug_amikacin/Amikacin_Sherwin2014_reference.md) | needs_review | disputed |
+| [amikacin](/drugs/drug_amikacin/) | [Nkuhairwe_2025_PAGE · reference](/drugs/drug_amikacin/Amikacin_Nkuhairwe2025_reference.md) | needs_review | disputed |
 | [amikacin](/drugs/drug_amikacin/) | [Illamola_2018 · children_adolescents](/drugs/drug_amikacin/Amikacin_Illamola2018_children_adolescents.md) | rejected | disputed |
 | [amikacin](/drugs/drug_amikacin/) | [Illamola_2018 · children_burns](/drugs/drug_amikacin/Amikacin_Illamola2018_children_burns.md) | rejected | disputed |
 | [amikacin](/drugs/drug_amikacin/) | [Illamola_2018 · infants_children_adolescents](/drugs/drug_amikacin/Amikacin_Illamola2018_infants_children_adolescents.md) | rejected | disputed |
 | [amiloride](/drugs/drug_amiloride/) | [Jain_2026 · reference](/drugs/drug_amiloride/Amiloride_Jain2026_reference.md) | rejected | disputed |
 | [amineptine](/drugs/drug_amineptine/) | [Riché_1989 · reference](/drugs/drug_amineptine/Amineptine_Rich1989_reference.md) | rejected | disputed |
 | [amino acids](/drugs/drug_amino_acids/) | [Kleist_2022 · reference](/drugs/drug_amino_acids/AminoAcids_Kleist2022_reference.md) | needs_review | disputed |
-| [aminocaproic acid](/drugs/drug_aminocaproic_acid/) | [Stricker_2013 · reference](/drugs/drug_aminocaproic_acid/AminocaproicAcid_Stricker2013_reference.md) | simulated | disputed |
-| [aminocaproic acid](/drugs/drug_aminocaproic_acid/) | [Eaton_2015 · reference](/drugs/drug_aminocaproic_acid/AminocaproicAcid_Eaton2015_reference.md) | needs_review | disputed |
 | [aminocaproic acid](/drugs/drug_aminocaproic_acid/) | [Stricker_2015 · reference](/drugs/drug_aminocaproic_acid/AminocaproicAcid_Stricker2015_reference.md) | needs_review | disputed |
 | [aminoglutethimide](/drugs/drug_aminoglutethimide/) | [Thompson_1981 · reference](/drugs/drug_aminoglutethimide/Aminoglutethimide_Thompson1981_reference.md) | rejected | disputed |
 | [Aminoglutethimide](/drugs/toxin_aminoglutethimide/) | [Alshowaier_1999 · reference](/drugs/toxin_aminoglutethimide/Aminoglutethimide_Alshowaier1999_reference.md) | rejected | disputed |
-| [aminohippuric acid](/drugs/drug_aminohippuric_acid/) | [Estelberger_1995 · reference](/drugs/drug_aminohippuric_acid/AminohippuricAcid_Estelberger1995_reference.md) | needs_review | disputed |
+| [aminohippuric acid](/drugs/drug_aminohippuric_acid/) | [Estelberger_1995 · reference](/drugs/drug_aminohippuric_acid/AminohippuricAcid_Estelberger1995_reference.md) | rejected | disputed |
 | [aminolevulinic acid](/drugs/drug_aminolevulinic_acid/) | [Diagaradjane_2002 · reference](/drugs/drug_aminolevulinic_acid/AminolevulinicAcid_Diagaradjane2002_reference.md) | rejected | disputed |
 | [aminophylline](/drugs/drug_aminophylline/) | [Chrzanowski_1977 · reference](/drugs/drug_aminophylline/Aminophylline_Chrzanowski1977_reference.md) | needs_review | disputed |
 | [aminophylline](/drugs/drug_aminophylline/) | [Frymoyer_2020 · reference](/drugs/drug_aminophylline/Aminophylline_Frymoyer2020_reference.md) | needs_review | disputed |
@@ -360,12 +436,11 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [aminophylline](/drugs/drug_aminophylline/) | [McKiernan_1983 · reference](/drugs/drug_aminophylline/Aminophylline_McKiernan1983_reference.md) | rejected | disputed |
 | [aminophylline](/drugs/drug_aminophylline/) | [Mulla_2003 · reference](/drugs/drug_aminophylline/Aminophylline_Mulla2003_reference.md) | rejected | disputed |
 | [aminophylline](/drugs/drug_aminophylline/) | [Tornatore_1982 · reference](/drugs/drug_aminophylline/Aminophylline_Tornatore1982_reference.md) | rejected | disputed |
-| [amiodarone](/drugs/drug_amiodarone/) | [Gaete_1995 · reference](/drugs/drug_amiodarone/Amiodarone_Gaete1995_reference.md) | simulated | disputed |
+| [amiodarone](/drugs/drug_amiodarone/) | [Lesko_1989 · reference](/drugs/drug_amiodarone/Amiodarone_Lesko1989_reference.md) | needs_review | disputed |
 | [amiodarone](/drugs/drug_amiodarone/) | [Yonezawa_2002 · mex_amd_group_1](/drugs/drug_amiodarone/Amiodarone_Yonezawa2002_mex_amd_group_1.md) | needs_review | disputed |
 | [amiodarone](/drugs/drug_amiodarone/) | [Yonezawa_2002 · mex_amd_group_3](/drugs/drug_amiodarone/Amiodarone_Yonezawa2002_mex_amd_group_3.md) | needs_review | disputed |
 | [amiodarone](/drugs/drug_amiodarone/) | [Yonezawa_2002 · mex_amd_group_5](/drugs/drug_amiodarone/Amiodarone_Yonezawa2002_mex_amd_group_5.md) | needs_review | disputed |
 | [amiodarone](/drugs/drug_amiodarone/) | [Yonezawa_2002 · mex_group](/drugs/drug_amiodarone/Amiodarone_Yonezawa2002_mex_group.md) | needs_review | disputed |
-| [amiodarone](/drugs/drug_amiodarone/) | [Lehnert_2022 · reference](/drugs/drug_amiodarone/Amiodarone_Lehnert2022_reference.md) | rejected | disputed |
 | [amiodarone](/drugs/drug_amiodarone/) | [Pollak_2000 · desethylamiodarone_typical_value](/drugs/drug_amiodarone/Amiodarone_Pollak2000_desethylamiodarone_typical_value.md) | rejected | disputed |
 | [amiodarone](/drugs/drug_amiodarone/) | [Riva_1982 · reference](/drugs/drug_amiodarone/Amiodarone_Riva1982_reference.md) | rejected | disputed |
 | [amiodarone](/drugs/drug_amiodarone/) | [Sermsappasuk_2006 · estimate_mean_s_d](/drugs/drug_amiodarone/Amiodarone_Sermsappasuk2006_estimate_mean_s_d.md) | rejected | disputed |
@@ -373,14 +448,16 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [Amiodarone](/drugs/toxin_amiodarone/) | [Rodríguez-Fernández_2022 · reference](/drugs/toxin_amiodarone/Amiodarone_RodrguezFernndez2022_reference.md) | needs_review | disputed |
 | [Amiodarone](/drugs/toxin_amiodarone/) | [Lehnert_2022 · reference](/drugs/toxin_amiodarone/Amiodarone_Lehnert2022_reference.md) | rejected | disputed |
 | [Amiodarone](/drugs/toxin_amiodarone/) | [Yellepeddi_2024 · reference](/drugs/toxin_amiodarone/Amiodarone_Yellepeddi2024_reference.md) | rejected | disputed |
+| [amisulpride](/drugs/drug_amisulpride/) | [Glatard_2018_PAGE · reference](/drugs/drug_amisulpride/Amisulpride_Glatard2018_reference.md) | extracted | disputed |
 | [amisulpride](/drugs/drug_amisulpride/) | [Yan_2024 · final](/drugs/drug_amisulpride/Amisulpride_Yan2024_final.md) | needs_review | disputed |
+| [Amitraz](/drugs/toxin_amitraz/) | [Pass_1995 · reference](/drugs/toxin_amitraz/Amitraz_Pass1995_reference.md) | needs_review | disputed |
 | [amitriptyline](/drugs/drug_amitriptyline/) | [Koh_2019 · reference](/drugs/drug_amitriptyline/Amitriptyline_Koh2019_reference.md) | rejected | disputed |
 | [amitriptyline](/drugs/drug_amitriptyline/) | [Nielsen-Kudsk_1980 · reference](/drugs/drug_amitriptyline/Amitriptyline_NielsenKudsk1980_reference.md) | rejected | disputed |
-| [Amitriptyline](/drugs/toxin_amitriptyline/) | [Koh_2019 · reference](/drugs/toxin_amitriptyline/Amitriptyline_Koh2019_reference.md) | needs_review | disputed |
 | [Amitriptyline](/drugs/toxin_amitriptyline/) | [Franssen_2003 · reference](/drugs/toxin_amitriptyline/Amitriptyline_Franssen2003_reference.md) | rejected | disputed |
 | [Amitriptyline](/drugs/toxin_amitriptyline/) | [Ohshima_1994 · reference](/drugs/toxin_amitriptyline/Amitriptyline_Ohshima1994_reference.md) | rejected | disputed |
 | [Amitriptyline](/drugs/toxin_amitriptyline/) | [Tylutki_2018_2 · reference](/drugs/toxin_amitriptyline/Amitriptyline_Tylutki2018v2_reference.md) | rejected | disputed |
 | [Amitriptyline](/drugs/toxin_amitriptyline/) | [Zhang_2026 · reference](/drugs/toxin_amitriptyline/Amitriptyline_Zhang2026_reference.md) | rejected | disputed |
+| [amlodipine](/drugs/drug_amlodipine/) | [Park_2019 · reference](/drugs/drug_amlodipine/Amlodipine_Park2019_reference.md) | extracted | disputed |
 | [amlodipine](/drugs/drug_amlodipine/) | [Flynn_2006 · reference](/drugs/drug_amlodipine/Amlodipine_Flynn2006_reference.md) | needs_review | disputed |
 | [amlodipine](/drugs/drug_amlodipine/) | [Heo_2016 · estimate_rse](/drugs/drug_amlodipine/Amlodipine_Heo2016_estimate_rse.md) | needs_review | disputed |
 | [amlodipine](/drugs/drug_amlodipine/) | [Heo_2016 · valsartan](/drugs/drug_amlodipine/Amlodipine_Heo2016_valsartan.md) | needs_review | disputed |
@@ -390,16 +467,16 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [amlodipine](/drugs/drug_amlodipine/) | [Karalis_2023 · drug_hydrochlorothiazide](/drugs/drug_amlodipine/Amlodipine_Karalis2023_drug_hydrochlorothiazide.md) | needs_review | disputed |
 | [amlodipine](/drugs/drug_amlodipine/) | [Morgan_2018 · reference](/drugs/drug_amlodipine/Amlodipine_Morgan2018_reference.md) | needs_review | disputed |
 | [amlodipine](/drugs/drug_amlodipine/) | [Mukherjee_2018 · reference](/drugs/drug_amlodipine/Amlodipine_Mukherjee2018_reference.md) | needs_review | disputed |
-| [amlodipine](/drugs/drug_amlodipine/) | [Park_2019 · reference](/drugs/drug_amlodipine/Amlodipine_Park2019_reference.md) | needs_review | disputed |
 | [amlodipine](/drugs/drug_amlodipine/) | [Rohatagi_2008 · population_mean_se](/drugs/drug_amlodipine/Amlodipine_Rohatagi2008_population_mean_se.md) | needs_review | disputed |
 | [amlodipine](/drugs/drug_amlodipine/) | [Karalis_2023 · drug_amlodipine](/drugs/drug_amlodipine/Amlodipine_Karalis2023_drug_amlodipine.md) | rejected | disputed |
 | [amlodipine](/drugs/drug_amlodipine/) | [Rohatagi_2008 · population_mean_estimate](/drugs/drug_amlodipine/Amlodipine_Rohatagi2008_population_mean_estimate.md) | rejected | disputed |
 | [amobarbital](/drugs/drug_amobarbital/) | [Endrenyi_1976 · reference](/drugs/drug_amobarbital/Amobarbital_Endrenyi1976_reference.md) | needs_review | disputed |
 | [amobarbital](/drugs/drug_amobarbital/) | [Mandema_1991 · reference](/drugs/drug_amobarbital/Amobarbital_Mandema1991_reference.md) | rejected | disputed |
-| [Amobarbital](/drugs/toxin_amobarbital/) | [De_1981 · reference](/drugs/toxin_amobarbital/Amobarbital_De1981_reference.md) | needs_review | disputed |
 | [Amobarbital](/drugs/toxin_amobarbital/) | [Mawer_1972 · reference](/drugs/toxin_amobarbital/Amobarbital_Mawer1972_reference.md) | rejected | disputed |
+| [amodiaquine](/drugs/drug_amodiaquine/) | [ObengAdjei_2022_WCoP · reference](/drugs/drug_amodiaquine/Amodiaquine_ObengAdjei2022_reference.md) | extracted | disputed |
 | [amodiaquine](/drugs/drug_amodiaquine/) | [Ding_2024 · nonmem_estimates_rse_a](/drugs/drug_amodiaquine/Amodiaquine_Ding2024_nonmem_estimates_rse_a.md) | needs_review | disputed |
 | [amodiaquine](/drugs/drug_amodiaquine/) | [Ding_2024 · nonmem_population_estimates_rse_a](/drugs/drug_amodiaquine/Amodiaquine_Ding2024_nonmem_population_estimates_rse_a.md) | needs_review | disputed |
+| [amodiaquine](/drugs/drug_amodiaquine/) | [Ali_2016_PAGE · reference](/drugs/drug_amodiaquine/Amodiaquine_Ali2016_reference.md) | rejected | disputed |
 | [amodiaquine](/drugs/drug_amodiaquine/) | [Ding_2020 · reference](/drugs/drug_amodiaquine/Amodiaquine_Ding2020_reference.md) | rejected | disputed |
 | [amodiaquine](/drugs/drug_amodiaquine/) | [Stepniewska_2009 · reference](/drugs/drug_amodiaquine/Amodiaquine_Stepniewska2009_reference.md) | rejected | disputed |
 | [Amoxapine](/drugs/toxin_amoxapine/) | [Pawar_2023 · reference](/drugs/toxin_amoxapine/Amoxapine_Pawar2023_reference.md) | rejected | disputed |
@@ -424,6 +501,7 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [amoxicillin](/drugs/drug_amoxicillin/) | [Mellon_2020 · value](/drugs/drug_amoxicillin/Amoxicillin_Mellon2020_value.md) | needs_review | disputed |
 | [amoxicillin](/drugs/drug_amoxicillin/) | [Spyker_1977 · this_study](/drugs/drug_amoxicillin/Amoxicillin_Spyker1977_this_study.md) | needs_review | disputed |
 | [amoxicillin](/drugs/drug_amoxicillin/) | [Spyker_1977 · zarowny](/drugs/drug_amoxicillin/Amoxicillin_Spyker1977_zarowny.md) | needs_review | disputed |
+| [amoxicillin](/drugs/drug_amoxicillin/) | [VanDyk_2024_PAGE · reference](/drugs/drug_amoxicillin/Amoxicillin_VanDyk2024_reference.md) | needs_review | disputed |
 | [amoxicillin](/drugs/drug_amoxicillin/) | [Wu_2021 · reference](/drugs/drug_amoxicillin/Amoxicillin_Wu2021_reference.md) | needs_review | disputed |
 | [amoxicillin](/drugs/drug_amoxicillin/) | [van_2026 · amoxicillin](/drugs/drug_amoxicillin/Amoxicillin_van2026_amoxicillin.md) | needs_review | disputed |
 | [amoxicillin](/drugs/drug_amoxicillin/) | [Arancibia_1980 · reference](/drugs/drug_amoxicillin/Amoxicillin_Arancibia1980_reference.md) | rejected | disputed |
@@ -435,35 +513,40 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [amoxicillin](/drugs/drug_amoxicillin/) | [Spyker_1977 · means](/drugs/drug_amoxicillin/Amoxicillin_Spyker1977_means.md) | rejected | disputed |
 | [amoxicillin](/drugs/drug_amoxicillin/) | [Zhang_2023 · reference](/drugs/drug_amoxicillin/Amoxicillin_Zhang2023_reference.md) | rejected | disputed |
 | [amoxicillin](/drugs/drug_amoxicillin/) | [de_2016 · reference](/drugs/drug_amoxicillin/Amoxicillin_de2016_reference.md) | rejected | disputed |
+| [amphotericin B](/drugs/drug_amphotericin_b/) | [Chu_2022_PAGE · reference](/drugs/drug_amphotericin_b/AmphotericinB_Chu2022_reference.md) | extracted | disputed |
 | [amphotericin B](/drugs/drug_amphotericin_b/) | [Atkinson_1978 · reference](/drugs/drug_amphotericin_b/AmphotericinB_Atkinson1978_reference.md) | needs_review | disputed |
+| [amphotericin B](/drugs/drug_amphotericin_b/) | [Chu_2022_WCoP · reference](/drugs/drug_amphotericin_b/AmphotericinB_Chu2022_reference.md) | needs_review | disputed |
 | [amphotericin B](/drugs/drug_amphotericin_b/) | [Stott_2022 · reference](/drugs/drug_amphotericin_b/AmphotericinB_Stott2022_reference.md) | needs_review | disputed |
 | [amphotericin B](/drugs/drug_amphotericin_b/) | [Stott_2018 · reference](/drugs/drug_amphotericin_b/AmphotericinB_Stott2018_reference.md) | rejected | disputed |
 | [ampicillin](/drugs/drug_ampicillin/) | [Escudero_2002 · reference](/drugs/drug_ampicillin/Ampicillin_Escudero2002_reference.md) | needs_review | disputed |
 | [ampicillin](/drugs/drug_ampicillin/) | [Gastine_2022 · reference](/drugs/drug_ampicillin/Ampicillin_Gastine2022_reference.md) | needs_review | disputed |
 | [ampicillin](/drugs/drug_ampicillin/) | [Onita_2021 · reference](/drugs/drug_ampicillin/Ampicillin_Onita2021_reference.md) | needs_review | disputed |
-| [ampicillin](/drugs/drug_ampicillin/) | [Setiawan_2023 · reference](/drugs/drug_ampicillin/Ampicillin_Setiawan2023_reference.md) | rejected | disputed |
+| [ampicillin](/drugs/drug_ampicillin/) | [Setiawan_2023 · reference](/drugs/drug_ampicillin/Ampicillin_Setiawan2023_reference.md) | needs_review | disputed |
 | [amprenavir](/drugs/drug_amprenavir/) | [Dailly_2008 · reference](/drugs/drug_amprenavir/Amprenavir_Dailly2008_reference.md) | needs_review | disputed |
 | [amprenavir](/drugs/drug_amprenavir/) | [Sale_2002 · reference](/drugs/drug_amprenavir/Amprenavir_Sale2002_reference.md) | needs_review | disputed |
 | [Amprenavir](/drugs/toxin_amprenavir/) | [Shibata_2002 · reference](/drugs/toxin_amprenavir/Amprenavir_Shibata2002_reference.md) | rejected | disputed |
 | [amrubicin](/drugs/drug_amrubicin/) | [Makino_2019 · base](/drugs/drug_amrubicin/Amrubicin_Makino2019_base.md) | rejected | disputed |
 | [amrubicin](/drugs/drug_amrubicin/) | [Makino_2019 · final](/drugs/drug_amrubicin/Amrubicin_Makino2019_final.md) | rejected | disputed |
 | [Amsacrine](/drugs/toxin_amsacrine/) | [Gormley_1984 · reference](/drugs/toxin_amsacrine/Amsacrine_Gormley1984_reference.md) | simulated | disputed |
-| [Amsacrine](/drugs/toxin_amsacrine/) | [Linssen_1993 · reference](/drugs/toxin_amsacrine/Amsacrine_Linssen1993_reference.md) | needs_review | disputed |
 | [Amsacrine](/drugs/toxin_amsacrine/) | [Paxton_1986 · reference](/drugs/toxin_amsacrine/Amsacrine_Paxton1986_reference.md) | needs_review | disputed |
 | [Amsacrine](/drugs/toxin_amsacrine/) | [Kestell_1990 · reference](/drugs/toxin_amsacrine/Amsacrine_Kestell1990_reference.md) | rejected | disputed |
 | [Amsacrine](/drugs/toxin_amsacrine/) | [Van_1979 · reference](/drugs/toxin_amsacrine/Amsacrine_Van1979_reference.md) | rejected | disputed |
 | [Anastrozole](/drugs/toxin_anastrozole/) | [Nave_2019 · human](/drugs/toxin_anastrozole/Anastrozole_Nave2019_human.md) | needs_review | disputed |
 | [Anastrozole](/drugs/toxin_anastrozole/) | [Yates_1996 · reference](/drugs/toxin_anastrozole/Anastrozole_Yates1996_reference.md) | needs_review | disputed |
-| [Anastrozole](/drugs/toxin_anastrozole/) | [Zhang_2018 · reference](/drugs/toxin_anastrozole/Anastrozole_Zhang2018_reference.md) | needs_review | disputed |
 | [Anastrozole](/drugs/toxin_anastrozole/) | [Nave_2019 · monkey](/drugs/toxin_anastrozole/Anastrozole_Nave2019_monkey.md) | rejected | disputed |
 | [angiotensin II](/drugs/drug_angiotensin_ii/) | [Kurup_2024 · reference](/drugs/drug_angiotensin_ii/AngiotensinIi_Kurup2024_reference.md) |  | disputed |
 | [angiotensin II](/drugs/drug_angiotensin_ii/) | [Steichert_2025 · reference](/drugs/drug_angiotensin_ii/AngiotensinIi_Steichert2025_reference.md) |  | disputed |
 | [angiotensin II](/drugs/drug_angiotensin_ii/) | [van_2026 · reference](/drugs/drug_angiotensin_ii/AngiotensinIi_van2026_reference.md) |  | disputed |
+| [Antihemophilic factor, human recombinant](/drugs/drug_antihemophilic_factor_human_recombinant/) | [Janssen_2023_PAGE · reference](/drugs/drug_antihemophilic_factor_human_recombinant/AntihemophilicFactorHumanRecombinant_Janssen2023_reference.md) | needs_review | disputed |
+| [Antihemophilic factor, human recombinant](/drugs/drug_antihemophilic_factor_human_recombinant/) | [He_2024_PAGE · reference](/drugs/drug_antihemophilic_factor_human_recombinant/AntihemophilicFactorHumanRecombinant_He2024_reference.md) | rejected | disputed |
+| [antisense oligonucleotide](/drugs/drug_antisense_oligonucleotide/) | [Gennemark_2019_PAGE · reference](/drugs/drug_antisense_oligonucleotide/AntisenseOligonucleotide_Gennemark2019_reference.md) | needs_review | disputed |
 | [antithrombin III](/drugs/drug_antithrombin_iii/) | [Kim_2020 · reference](/drugs/drug_antithrombin_iii/AntithrombinIii_Kim2020_reference.md) | needs_review | disputed |
 | [antithrombin III](/drugs/drug_antithrombin_iii/) | [Carlson_1984 · reference](/drugs/drug_antithrombin_iii/AntithrombinIii_Carlson1984_reference.md) | rejected | disputed |
 | [antithymocyte immunoglobulin (rabbit)](/drugs/drug_antithymocyte_immunoglobulin_rabbit/) | [Admiraal_2015_2 · reference](/drugs/drug_antithymocyte_immunoglobulin_rabbit/AntithymocyteImmunoglobulinRabbit_Admiraal2015v2_reference.md) | needs_review | disputed |
 | [Apadamtase alfa](/drugs/drug_apadamtase_alfa/) | [McBride_2025 · reference](/drugs/drug_apadamtase_alfa/ApadamtaseAlfa_McBride2025_reference.md) | rejected | disputed |
 | [Apadamtase alfa](/drugs/drug_apadamtase_alfa/) | [Patel_2025 · estimate](/drugs/drug_apadamtase_alfa/ApadamtaseAlfa_Patel2025_estimate.md) | rejected | disputed |
+| [apalutamide](/drugs/drug_apalutamide/) | [PérezRuixo_2019_PAGE · reference](/drugs/drug_apalutamide/Apalutamide_PrezRuixo2019PAGE_reference.md) | needs_review | disputed |
+| [apixaban](/drugs/drug_apixaban/) | [Gaspar_2023_PAGE · reference](/drugs/drug_apixaban/Apixaban_Gaspar2023_reference.md) | needs_review | disputed |
 | [apixaban](/drugs/drug_apixaban/) | [Kolowrat_2025 · reference](/drugs/drug_apixaban/Apixaban_Kolowrat2025_reference.md) | rejected | disputed |
 | [apixaban](/drugs/drug_apixaban/) | [Konecki_2025 · reference](/drugs/drug_apixaban/Apixaban_Konecki2025_reference.md) | rejected | disputed |
 | [apixaban](/drugs/drug_apixaban/) | [Morath_2025 · reference](/drugs/drug_apixaban/Apixaban_Morath2025_reference.md) | rejected | disputed |
@@ -505,19 +588,57 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [Arginine](/drugs/drug_arginine/) | [Wang_2018 · reference](/drugs/drug_arginine/Arginine_Wang2018_reference.md) | rejected | disputed |
 | [arginine glutamate](/drugs/drug_arginine_glutamate/) | [Wang_2018 · reference](/drugs/drug_arginine_glutamate/ArginineGlutamate_Wang2018_reference.md) | needs_review | disputed |
 | [arginine hydrochloride](/drugs/drug_arginine_hydrochloride/) | [Wang_2018 · reference](/drugs/drug_arginine_hydrochloride/ArginineHydrochloride_Wang2018_reference.md) | needs_review | disputed |
+| [aripiprazole](/drugs/drug_aripiprazole/) | [Zhang_2024 · reference](/drugs/drug_aripiprazole/Aripiprazole_Zhang2024_reference.md) | extracted | disputed |
 | [aripiprazole](/drugs/drug_aripiprazole/) | [Simon_2015 · reference](/drugs/drug_aripiprazole/Aripiprazole_Simon2015_reference.md) | needs_review | disputed |
 | [aripiprazole](/drugs/drug_aripiprazole/) | [Wang_2022 · reference](/drugs/drug_aripiprazole/Aripiprazole_Wang2022_reference.md) | needs_review | disputed |
 | [aripiprazole](/drugs/drug_aripiprazole/) | [Hermans_2023 · base](/drugs/drug_aripiprazole/Aripiprazole_Hermans2023_base.md) | rejected | disputed |
 | [aripiprazole](/drugs/drug_aripiprazole/) | [Hermans_2023 · final](/drugs/drug_aripiprazole/Aripiprazole_Hermans2023_final.md) | rejected | disputed |
 | [aripiprazole](/drugs/drug_aripiprazole/) | [Koue_2007 · reference](/drugs/drug_aripiprazole/Aripiprazole_Koue2007_reference.md) | rejected | disputed |
 | [aripiprazole](/drugs/drug_aripiprazole/) | [Wang_2024 · reference](/drugs/drug_aripiprazole/Aripiprazole_Wang2024_reference.md) | rejected | disputed |
-| [aripiprazole](/drugs/drug_aripiprazole/) | [Zhang_2024 · reference](/drugs/drug_aripiprazole/Aripiprazole_Zhang2024_reference.md) | rejected | disputed |
 | [Arketamine](/drugs/drug_arketamine/) | [Stojanova_2026 · reference](/drugs/drug_arketamine/Arketamine_Stojanova2026_reference.md) | rejected | disputed |
 | [Arketamine](/drugs/drug_arketamine/) | [Weiss_2023 · ketamine](/drugs/drug_arketamine/Arketamine_Weiss2023_ketamine.md) | rejected | disputed |
 | [Arketamine](/drugs/drug_arketamine/) | [Weiss_2023 · propiverine](/drugs/drug_arketamine/Arketamine_Weiss2023_propiverine.md) | rejected | disputed |
 | [arpraziquantel](/drugs/drug_arpraziquantel/) | [Bustinduy_2016 · r_pzq](/drugs/drug_arpraziquantel/Arpraziquantel_Bustinduy2016_r_pzq.md) | needs_review | disputed |
 | [arpraziquantel](/drugs/drug_arpraziquantel/) | [Bustinduy_2016 · mean](/drugs/drug_arpraziquantel/Arpraziquantel_Bustinduy2016_mean.md) | rejected | disputed |
 | [arpraziquantel](/drugs/drug_arpraziquantel/) | [Bustinduy_2016 · median](/drugs/drug_arpraziquantel/Arpraziquantel_Bustinduy2016_median.md) | rejected | disputed |
+| [Arsenate](/drugs/toxin_arsenate/) | [Diacomanolis_2014 · reference](/drugs/toxin_arsenate/Arsenate_Diacomanolis2014_reference.md) | simulated | disputed |
+| [Arsenate](/drugs/toxin_arsenate/) | [Xiong_2021 · reference](/drugs/toxin_arsenate/Arsenate_Xiong2021_reference.md) | simulated | disputed |
+| [Arsenate](/drugs/toxin_arsenate/) | [Diacomanolis_2013 · reference](/drugs/toxin_arsenate/Arsenate_Diacomanolis2013_reference.md) | needs_review | disputed |
+| [Arsenate](/drugs/toxin_arsenate/) | [Vahter_1995 · reference](/drugs/toxin_arsenate/Arsenate_Vahter1995_reference.md) | needs_review | disputed |
+| [Arsenate](/drugs/toxin_arsenate/) | [Diamond_2022 · reference](/drugs/toxin_arsenate/Arsenate_Diamond2022_reference.md) | rejected | disputed |
+| [Arsenate](/drugs/toxin_arsenate/) | [Han_2016 · reference](/drugs/toxin_arsenate/Arsenate_Han2016_reference.md) | rejected | disputed |
+| [Arsenate](/drugs/toxin_arsenate/) | [Hughes_2010 · reference](/drugs/toxin_arsenate/Arsenate_Hughes2010_reference.md) | rejected | disputed |
+| [Arsenate](/drugs/toxin_arsenate/) | [Marafante_1987 · reference](/drugs/toxin_arsenate/Arsenate_Marafante1987_reference.md) | rejected | disputed |
+| [Arsenic trioxide](/drugs/toxin_arsenic_trioxide/) | [Ravandi_2025 · sy_2101_oral_fasted_treatment_n](/drugs/toxin_arsenic_trioxide/ArsenicTrioxide_Ravandi2025_sy_2101_oral_fasted_treatment_n.md) | simulated | disputed |
+| [Arsenic trioxide](/drugs/toxin_arsenic_trioxide/) | [Ravandi_2020 · reference](/drugs/toxin_arsenic_trioxide/ArsenicTrioxide_Ravandi2020_reference.md) | needs_review | disputed |
+| [Arsenic trioxide](/drugs/toxin_arsenic_trioxide/) | [Ravandi_2025 · ato_iv_treatment_median](/drugs/toxin_arsenic_trioxide/ArsenicTrioxide_Ravandi2025_ato_iv_treatment_median.md) | needs_review | disputed |
+| [Arsenic trioxide](/drugs/toxin_arsenic_trioxide/) | [Ravandi_2025 · sy_2101_oral_fed_treatment_median](/drugs/toxin_arsenic_trioxide/ArsenicTrioxide_Ravandi2025_sy_2101_oral_fed_treatment_media.md) | needs_review | disputed |
+| [Arsenic trioxide](/drugs/toxin_arsenic_trioxide/) | [Wang_2020 · reference](/drugs/toxin_arsenic_trioxide/ArsenicTrioxide_Wang2020_reference.md) | needs_review | disputed |
+| [Arsenic trioxide](/drugs/toxin_arsenic_trioxide/) | [Gao_2018 · reference](/drugs/toxin_arsenic_trioxide/ArsenicTrioxide_Gao2018_reference.md) | rejected | disputed |
+| [Arsenic trioxide](/drugs/toxin_arsenic_trioxide/) | [Hua_2011 · reference](/drugs/toxin_arsenic_trioxide/ArsenicTrioxide_Hua2011_reference.md) | rejected | disputed |
+| [Arsenic trioxide](/drugs/toxin_arsenic_trioxide/) | [Ravandi_2025 · sy_2101_oral_fasted_treatment_median](/drugs/toxin_arsenic_trioxide/ArsenicTrioxide_Ravandi2025_sy_2101_oral_fasted_treatment_me.md) | rejected | disputed |
+| [Arsenous acid](/drugs/toxin_arsenous_acid/) | [Liu_2023 · aslp](/drugs/toxin_arsenous_acid/ArsenousAcid_Liu2023_aslp.md) | needs_review | disputed |
+| [Arsenous acid](/drugs/toxin_arsenous_acid/) | [Liu_2023 · free_as](/drugs/toxin_arsenous_acid/ArsenousAcid_Liu2023_free_as.md) | needs_review | disputed |
+| [Arsenous acid](/drugs/toxin_arsenous_acid/) | [Liu_2023 · tf_aslp](/drugs/toxin_arsenous_acid/ArsenousAcid_Liu2023_tf_aslp.md) | needs_review | disputed |
+| [Arsenous acid](/drugs/toxin_arsenous_acid/) | [Ni_1997 · reference](/drugs/toxin_arsenous_acid/ArsenousAcid_Ni1997_reference.md) | needs_review | disputed |
+| [Arsenous acid](/drugs/toxin_arsenous_acid/) | [Ni_1998 · reference](/drugs/toxin_arsenous_acid/ArsenousAcid_Ni1998_reference.md) | needs_review | disputed |
+| [Arsenous acid](/drugs/toxin_arsenous_acid/) | [Ravandi_2020 · orh_2014_10_mg_day_1](/drugs/toxin_arsenous_acid/ArsenousAcid_Ravandi2020_orh_2014_10_mg_day_1.md) | needs_review | disputed |
+| [Arsenous acid](/drugs/toxin_arsenous_acid/) | [Ravandi_2020 · orh_2014_10_mg_day_15](/drugs/toxin_arsenous_acid/ArsenousAcid_Ravandi2020_orh_2014_10_mg_day_15.md) | needs_review | disputed |
+| [Arsenous acid](/drugs/toxin_arsenous_acid/) | [Ravandi_2020 · orh_2014_10_mg_day_1_2](/drugs/toxin_arsenous_acid/ArsenousAcid_Ravandi2020_orh_2014_10_mg_day_1_2.md) | needs_review | disputed |
+| [Arsenous acid](/drugs/toxin_arsenous_acid/) | [Ravandi_2020 · orh_2014_10_mg_day_22](/drugs/toxin_arsenous_acid/ArsenousAcid_Ravandi2020_orh_2014_10_mg_day_22.md) | needs_review | disputed |
+| [Arsenous acid](/drugs/toxin_arsenous_acid/) | [Ravandi_2020 · orh_2014_15_mg_day_15](/drugs/toxin_arsenous_acid/ArsenousAcid_Ravandi2020_orh_2014_15_mg_day_15.md) | needs_review | disputed |
+| [Arsenous acid](/drugs/toxin_arsenous_acid/) | [Ravandi_2020 · orh_2014_15_mg_day_22](/drugs/toxin_arsenous_acid/ArsenousAcid_Ravandi2020_orh_2014_15_mg_day_22.md) | needs_review | disputed |
+| [Arsenous acid](/drugs/toxin_arsenous_acid/) | [Ravandi_2020 · orh_2014_5_mg_day_1](/drugs/toxin_arsenous_acid/ArsenousAcid_Ravandi2020_orh_2014_5_mg_day_1.md) | needs_review | disputed |
+| [Arsenous acid](/drugs/toxin_arsenous_acid/) | [Ravandi_2020 · orh_2014_5_mg_day_15](/drugs/toxin_arsenous_acid/ArsenousAcid_Ravandi2020_orh_2014_5_mg_day_15.md) | needs_review | disputed |
+| [Arsenous acid](/drugs/toxin_arsenous_acid/) | [Hua_2011 · reference](/drugs/toxin_arsenous_acid/ArsenousAcid_Hua2011_reference.md) | rejected | disputed |
+| [Arsenous acid](/drugs/toxin_arsenous_acid/) | [Liu_2021 · asiii_i_g](/drugs/toxin_arsenous_acid/ArsenousAcid_Liu2021_asiii_i_g.md) | rejected | disputed |
+| [Arsenous acid](/drugs/toxin_arsenous_acid/) | [Liu_2021 · asiii_i_v](/drugs/toxin_arsenous_acid/ArsenousAcid_Liu2021_asiii_i_v.md) | rejected | disputed |
+| [Arsenous acid](/drugs/toxin_arsenous_acid/) | [Liu_2021 · asv_i_g](/drugs/toxin_arsenous_acid/ArsenousAcid_Liu2021_asv_i_g.md) | rejected | disputed |
+| [Arsenous acid](/drugs/toxin_arsenous_acid/) | [Liu_2021 · asv_i_v](/drugs/toxin_arsenous_acid/ArsenousAcid_Liu2021_asv_i_v.md) | rejected | disputed |
+| [Arsenous acid](/drugs/toxin_arsenous_acid/) | [Liu_2021 · dma_i_g](/drugs/toxin_arsenous_acid/ArsenousAcid_Liu2021_dma_i_g.md) | rejected | disputed |
+| [Arsenous acid](/drugs/toxin_arsenous_acid/) | [Liu_2021 · dma_i_v](/drugs/toxin_arsenous_acid/ArsenousAcid_Liu2021_dma_i_v.md) | rejected | disputed |
+| [Arsenous acid](/drugs/toxin_arsenous_acid/) | [Liu_2021 · mma_i_g](/drugs/toxin_arsenous_acid/ArsenousAcid_Liu2021_mma_i_g.md) | rejected | disputed |
+| [Arsenous acid](/drugs/toxin_arsenous_acid/) | [Liu_2021 · mma_i_v](/drugs/toxin_arsenous_acid/ArsenousAcid_Liu2021_mma_i_v.md) | rejected | disputed |
 | [Artefenomel](/drugs/drug_artefenomel/) | [McCarthy_2019 · reference](/drugs/drug_artefenomel/Artefenomel_McCarthy2019_reference.md) | needs_review | disputed |
 | [Artefenomel](/drugs/drug_artefenomel/) | [Adoke_2021 · reference](/drugs/drug_artefenomel/Artefenomel_Adoke2021_reference.md) | rejected | disputed |
 | [artemether](/drugs/drug_artemether/) | [Lohy_2018 · reference](/drugs/drug_artemether/Artemether_Lohy2018_reference.md) | needs_review | disputed |
@@ -527,22 +648,29 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [artemisinin](/drugs/drug_artemisinin/) | [Ding_2026 · reference](/drugs/drug_artemisinin/Artemisinin_Ding2026_reference.md) | rejected | disputed |
 | [artemotil](/drugs/drug_artemotil/) | [Benakis_1991 · reference](/drugs/drug_artemotil/Artemotil_Benakis1991_reference.md) | rejected | disputed |
 | [artenimol](/drugs/drug_artenimol/) | [Chotsiri_2017 · reference](/drugs/drug_artenimol/Artenimol_Chotsiri2017_reference.md) | rejected | disputed |
+| [artesunate](/drugs/drug_artesunate/) | [Permala_2016_PAGE · reference](/drugs/drug_artesunate/Artesunate_Permala2016_reference.md) | extracted | disputed |
 | [artesunate](/drugs/drug_artesunate/) | [Lohy_2017 · reference](/drugs/drug_artesunate/Artesunate_Lohy2017_reference.md) | needs_review | disputed |
 | [artesunate](/drugs/drug_artesunate/) | [Kang_2024 · reference](/drugs/drug_artesunate/Artesunate_Kang2024_reference.md) | rejected | disputed |
 | [artesunate](/drugs/drug_artesunate/) | [Mim_2026 · reference](/drugs/drug_artesunate/Artesunate_Mim2026_reference.md) | rejected | disputed |
 | [ascorbic acid](/drugs/drug_ascorbic_acid/) | [Bluck_1996 · reference](/drugs/drug_ascorbic_acid/AscorbicAcid_Bluck1996_reference.md) | rejected | disputed |
 | [ascorbic acid (vit C)](/drugs/drug_ascorbic_acid_vit_c/) | [Löscher_1984 · reference](/drugs/drug_ascorbic_acid_vit_c/AscorbicAcidVitC_Lscher1984_reference.md) | needs_review | disputed |
+| [asparaginase](/drugs/drug_asparaginase/) | [Völler_2016_PAGE · reference](/drugs/drug_asparaginase/Asparaginase_Vller2016PAGE_reference.md) | extracted | disputed |
 | [asparaginase](/drugs/drug_asparaginase/) | [Borghorst_2012 · reference](/drugs/drug_asparaginase/Asparaginase_Borghorst2012_reference.md) | needs_review | disputed |
+| [asparaginase](/drugs/drug_asparaginase/) | [Centanni_2026_PAGE · reference](/drugs/drug_asparaginase/Asparaginase_Centanni2026_reference.md) | needs_review | disputed |
 | [asparaginase](/drugs/drug_asparaginase/) | [Hempel_2010 · reference](/drugs/drug_asparaginase/Asparaginase_Hempel2010_reference.md) | rejected | disputed |
 | [asparaginase](/drugs/drug_asparaginase/) | [Lin_2023 · reference](/drugs/drug_asparaginase/Asparaginase_Lin2023_reference.md) | rejected | disputed |
 | [asparaginase](/drugs/drug_asparaginase/) | [Völler_2018 · reference](/drugs/drug_asparaginase/Asparaginase_Vller2018_reference.md) | rejected | disputed |
 | [Astemizole](/drugs/toxin_astemizole/) | [Paton_1985 · reference](/drugs/toxin_astemizole/Astemizole_Paton1985_reference.md) | rejected | disputed |
+| [ataluren](/drugs/drug_ataluren/) | [Melhem_2013_ACoP · reference](/drugs/drug_ataluren/Ataluren_Melhem2013_reference.md) | needs_review | disputed |
 | [atazanavir](/drugs/drug_atazanavir/) | [Castillo-Mancilla_2016 · 45_expressers_24_non_expressers](/drugs/drug_atazanavir/Atazanavir_CastilloMancilla2016_45_expressers_24_non_express.md) | needs_review | disputed |
 | [atazanavir](/drugs/drug_atazanavir/) | [Foissac_2011 · reference](/drugs/drug_atazanavir/Atazanavir_Foissac2011_reference.md) | needs_review | disputed |
+| [atazanavir](/drugs/drug_atazanavir/) | [Kengo_2024_PAGE · reference](/drugs/drug_atazanavir/Atazanavir_Kengo2024_reference.md) | needs_review | disputed |
 | [atazanavir](/drugs/drug_atazanavir/) | [Kengo_2025 · reference](/drugs/drug_atazanavir/Atazanavir_Kengo2025_reference.md) | needs_review | disputed |
-| [atazanavir](/drugs/drug_atazanavir/) | [Castillo-Mancilla_2016 · reference](/drugs/drug_atazanavir/Atazanavir_CastilloMancilla2016_reference.md) | rejected | disputed |
+| [atazanavir](/drugs/drug_atazanavir/) | [VanDyk_2025_PAGE · reference](/drugs/drug_atazanavir/Atazanavir_VanDyk2025_reference.md) | needs_review | disputed |
+| [atazanavir](/drugs/drug_atazanavir/) | [Castillo-Mancilla_2016 · reference](/drugs/drug_atazanavir/Atazanavir_CastilloMancilla2016_reference.md) |  | disputed |
+| [atazanavir](/drugs/drug_atazanavir/) | [Singkham_2019_PAGE · reference](/drugs/drug_atazanavir/Atazanavir_Singkham2019_reference.md) | rejected | disputed |
+| [atenolol](/drugs/drug_atenolol/) | [Sowinski_1995 · reference](/drugs/drug_atenolol/Atenolol_Sowinski1995_reference.md) | extracted | disputed |
 | [atenolol](/drugs/drug_atenolol/) | [Baek_2008 · atenolol_50_mg](/drugs/drug_atenolol/Atenolol_Baek2008_atenolol_50_mg.md) | needs_review | disputed |
-| [atenolol](/drugs/drug_atenolol/) | [Sowinski_1995 · reference](/drugs/drug_atenolol/Atenolol_Sowinski1995_reference.md) | needs_review | disputed |
 | [atenolol](/drugs/drug_atenolol/) | [Buck_1989 · reference](/drugs/drug_atenolol/Atenolol_Buck1989_reference.md) | rejected | disputed |
 | [atenolol](/drugs/drug_atenolol/) | [Celardo_1987 · during_renal_failure](/drugs/drug_atenolol/Atenolol_Celardo1987_during_renal_failure.md) | rejected | disputed |
 | [atenolol](/drugs/drug_atenolol/) | [Kir_2025 · reference](/drugs/drug_atenolol/Atenolol_Kir2025_reference.md) | rejected | disputed |
@@ -553,8 +681,8 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [atezolizumab](/drugs/drug_atezolizumab/) | [Shemesh_2019 · adult_model](/drugs/drug_atezolizumab/Atezolizumab_Shemesh2019_adult_model.md) | needs_review | disputed |
 | [atezolizumab](/drugs/drug_atezolizumab/) | [Shemesh_2019 · pediatric_young_adult_model](/drugs/drug_atezolizumab/Atezolizumab_Shemesh2019_pediatric_young_adult_model.md) | needs_review | disputed |
 | [atezolizumab](/drugs/drug_atezolizumab/) | [Netterberg_2019 · reference](/drugs/drug_atezolizumab/Atezolizumab_Netterberg2019_reference.md) | rejected | disputed |
-| [atogepant](/drugs/drug_atogepant/) | [Schlachter_2026 · phase_1_model](/drugs/drug_atogepant/Atogepant_Schlachter2026_phase_1_model.md) | needs_review | disputed |
-| [atogepant](/drugs/drug_atogepant/) | [Schlachter_2026 · phase_2_modela](/drugs/drug_atogepant/Atogepant_Schlachter2026_phase_2_modela.md) | needs_review | disputed |
+| [atogepant](/drugs/drug_atogepant/) | [Schlachter_2026 · phase_1_model](/drugs/drug_atogepant/Atogepant_Schlachter2026_phase_1_model.md) | extracted | disputed |
+| [atogepant](/drugs/drug_atogepant/) | [Schlachter_2026 · phase_2_modela](/drugs/drug_atogepant/Atogepant_Schlachter2026_phase_2_modela.md) | extracted | disputed |
 | [atogepant](/drugs/drug_atogepant/) | [Schlachter_2026 · phase_3_modela](/drugs/drug_atogepant/Atogepant_Schlachter2026_phase_3_modela.md) | needs_review | disputed |
 | [atomoxetine](/drugs/drug_atomoxetine/) | [Cheng_2024 · reference](/drugs/drug_atomoxetine/Atomoxetine_Cheng2024_reference.md) | needs_review | disputed |
 | [atomoxetine](/drugs/drug_atomoxetine/) | [Kielbasa_2015_2 · reference](/drugs/drug_atomoxetine/Atomoxetine_Kielbasa2015v2_reference.md) | needs_review | disputed |
@@ -581,9 +709,11 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [atorvastatin](/drugs/drug_atorvastatin/) | [Clemente_2021 · irreversible_2_tissue_compartment_male](/drugs/drug_atorvastatin/Atorvastatin_Clemente2021_irreversible_2_tissue_compartment.md) | needs_review | disputed |
 | [atorvastatin](/drugs/drug_atorvastatin/) | [Karvaly_2021 · reference](/drugs/drug_atorvastatin/Atorvastatin_Karvaly2021_reference.md) | needs_review | disputed |
 | [atorvastatin](/drugs/drug_atorvastatin/) | [Kong_2025 · reference](/drugs/drug_atorvastatin/Atorvastatin_Kong2025_reference.md) | needs_review | disputed |
+| [atorvastatin](/drugs/drug_atorvastatin/) | [Macwan_2013_ACoP · reference](/drugs/drug_atorvastatin/Atorvastatin_Macwan2013_reference.md) | needs_review | disputed |
 | [atorvastatin](/drugs/drug_atorvastatin/) | [Stillemans_2022 · reference](/drugs/drug_atorvastatin/Atorvastatin_Stillemans2022_reference.md) | needs_review | disputed |
 | [atorvastatin](/drugs/drug_atorvastatin/) | [Clemente_2021 · reversible_2_tissue_compartment_female](/drugs/drug_atorvastatin/Atorvastatin_Clemente2021_reversible_2_tissue_compartment_fe.md) | rejected | disputed |
 | [atorvastatin](/drugs/drug_atorvastatin/) | [Clemente_2021 · reversible_2_tissue_compartment_male](/drugs/drug_atorvastatin/Atorvastatin_Clemente2021_reversible_2_tissue_compartment_ma.md) | rejected | disputed |
+| [atorvastatin](/drugs/drug_atorvastatin/) | [Courlet_2019_PAGE · reference](/drugs/drug_atorvastatin/Atorvastatin_Courlet2019_reference.md) | rejected | disputed |
 | [atorvastatin](/drugs/drug_atorvastatin/) | [Kulkarni_2016 · reference](/drugs/drug_atorvastatin/Atorvastatin_Kulkarni2016_reference.md) | rejected | disputed |
 | [atorvastatin](/drugs/drug_atorvastatin/) | [Li_2026 · hv](/drugs/drug_atorvastatin/Atorvastatin_Li2026_hv.md) | rejected | disputed |
 | [atorvastatin](/drugs/drug_atorvastatin/) | [Li_2026 · hv_2](/drugs/drug_atorvastatin/Atorvastatin_Li2026_hv_2.md) | rejected | disputed |
@@ -594,14 +724,9 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [atorvastatin](/drugs/drug_atorvastatin/) | [Patel_2019 · met_grt](/drugs/drug_atorvastatin/Atorvastatin_Patel2019_met_grt.md) | rejected | disputed |
 | [atorvastatin](/drugs/drug_atorvastatin/) | [Tsamandouras_2017 · reference](/drugs/drug_atorvastatin/Atorvastatin_Tsamandouras2017_reference.md) | rejected | disputed |
 | [Atorvastatin](/drugs/toxin_atorvastatin/) | [Hong_2025 · reference](/drugs/toxin_atorvastatin/Atorvastatin_Hong2025_reference.md) | needs_review | disputed |
-| [Atorvastatin](/drugs/toxin_atorvastatin/) | [Li_2026 · hv](/drugs/toxin_atorvastatin/Atorvastatin_Li2026_hv.md) | needs_review | disputed |
-| [Atorvastatin](/drugs/toxin_atorvastatin/) | [Li_2026 · hv_2](/drugs/toxin_atorvastatin/Atorvastatin_Li2026_hv_2.md) | needs_review | disputed |
-| [Atorvastatin](/drugs/toxin_atorvastatin/) | [Li_2026 · hv_obs](/drugs/toxin_atorvastatin/Atorvastatin_Li2026_hv_obs.md) | needs_review | disputed |
-| [Atorvastatin](/drugs/toxin_atorvastatin/) | [Li_2026 · type_2_diabetes](/drugs/toxin_atorvastatin/Atorvastatin_Li2026_type_2_diabetes.md) | needs_review | disputed |
 | [Atorvastatin](/drugs/toxin_atorvastatin/) | [Narwal_2010 · reference](/drugs/toxin_atorvastatin/Atorvastatin_Narwal2010_reference.md) | needs_review | disputed |
 | [Atorvastatin](/drugs/toxin_atorvastatin/) | [Reig-López_2021 · li_et_al_2019](/drugs/toxin_atorvastatin/Atorvastatin_ReigLpez2021_li_et_al_2019.md) | needs_review | disputed |
 | [Atorvastatin](/drugs/toxin_atorvastatin/) | [Reig-López_2021 · morse_et_al_2019](/drugs/toxin_atorvastatin/Atorvastatin_ReigLpez2021_morse_et_al_2019.md) | needs_review | disputed |
-| [Atorvastatin](/drugs/toxin_atorvastatin/) | [Storelli_2024 · initial_value_hvs](/drugs/toxin_atorvastatin/Atorvastatin_Storelli2024_initial_value_hvs.md) | needs_review | disputed |
 | [Atorvastatin](/drugs/toxin_atorvastatin/) | [Courlet_2020 · reference](/drugs/toxin_atorvastatin/Atorvastatin_Courlet2020_reference.md) | rejected | disputed |
 | [Atorvastatin](/drugs/toxin_atorvastatin/) | [Knebel_2013 · reference](/drugs/toxin_atorvastatin/Atorvastatin_Knebel2013_reference.md) | rejected | disputed |
 | [Atorvastatin](/drugs/toxin_atorvastatin/) | [Morse_2019 · reference](/drugs/toxin_atorvastatin/Atorvastatin_Morse2019_reference.md) | rejected | disputed |
@@ -611,9 +736,12 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [Atorvastatin](/drugs/toxin_atorvastatin/) | [Storelli_2024 · simulated_value_in_cp_c](/drugs/toxin_atorvastatin/Atorvastatin_Storelli2024_simulated_value_in_cp_c.md) | rejected | disputed |
 | [atracurium](/drugs/drug_atracurium/) | [Fisher_1990 · reference](/drugs/drug_atracurium/Atracurium_Fisher1990_reference.md) | needs_review | disputed |
 | [atracurium](/drugs/drug_atracurium/) | [Boyd_1996 · reference](/drugs/drug_atracurium/Atracurium_Boyd1996_reference.md) | rejected | disputed |
+| [Atrazine](/drugs/toxin_atrazine/) | [Brandhonneur_2020 · reference](/drugs/toxin_atrazine/Atrazine_Brandhonneur2020_reference.md) | rejected | disputed |
+| [Atrazine](/drugs/toxin_atrazine/) | [Campbell_2016 · human](/drugs/toxin_atrazine/Atrazine_Campbell2016_human.md) | rejected | disputed |
+| [Atrazine](/drugs/toxin_atrazine/) | [Campbell_2016 · rat](/drugs/toxin_atrazine/Atrazine_Campbell2016_rat.md) | rejected | disputed |
+| [Atrazine](/drugs/toxin_atrazine/) | [Edginton_2005 · reference](/drugs/toxin_atrazine/Atrazine_Edginton2005_reference.md) | rejected | disputed |
 | [atropine](/drugs/drug_atropine/) | [Hinderling_1985 · reference](/drugs/drug_atropine/Atropine_Hinderling1985_reference.md) | needs_review | disputed |
 | [atropine](/drugs/drug_atropine/) | [Ström_2021 · reference](/drugs/drug_atropine/Atropine_Strm2021_reference.md) | needs_review | disputed |
-| [atropine](/drugs/drug_atropine/) | [Parrot_2024 · reference](/drugs/drug_atropine/Atropine_Parrot2024_reference.md) | rejected | disputed |
 | [avalglucosidase alfa](/drugs/drug_avalglucosidase_alfa/) | [Tiraboschi_2023 · 20_mg_kg](/drugs/drug_avalglucosidase_alfa/AvalglucosidaseAlfa_Tiraboschi2023_20_mg_kg.md) | rejected | disputed |
 | [avalglucosidase alfa](/drugs/drug_avalglucosidase_alfa/) | [Tiraboschi_2023 · 40_mg_kg](/drugs/drug_avalglucosidase_alfa/AvalglucosidaseAlfa_Tiraboschi2023_40_mg_kg.md) | rejected | disputed |
 | [avalglucosidase alfa](/drugs/drug_avalglucosidase_alfa/) | [Tiraboschi_2023 · estimate_cv](/drugs/drug_avalglucosidase_alfa/AvalglucosidaseAlfa_Tiraboschi2023_estimate_cv.md) | rejected | disputed |
@@ -621,12 +749,13 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [avelumab](/drugs/drug_avelumab/) | [Masters_2022 · reference](/drugs/drug_avelumab/Avelumab_Masters2022_reference.md) | needs_review | disputed |
 | [avelumab](/drugs/drug_avelumab/) | [Wilkins_2019 · reference](/drugs/drug_avelumab/Avelumab_Wilkins2019_reference.md) | needs_review | disputed |
 | [avelumab](/drugs/drug_avelumab/) | [Grisic_2022 · reference](/drugs/drug_avelumab/Avelumab_Grisic2022_reference.md) | rejected | disputed |
+| [avelumab](/drugs/drug_avelumab/) | [van_2025 · baseline_ada_on_01](/drugs/drug_avelumab/Avelumab_van2025_baseline_ada_on_01.md) | rejected | disputed |
+| [Avibactam](/drugs/drug_avibactam/) | [SanzCodina_2023_PAGE · reference](/drugs/drug_avibactam/Avibactam_SanzCodina2023_reference.md) | extracted | disputed |
 | [axatilimab](/drugs/drug_axatilimab/) | [Yang_2025 · reference](/drugs/drug_axatilimab/Axatilimab_Yang2025_reference.md) | rejected | disputed |
-| [axitinib](/drugs/drug_axitinib/) | [Garrett_2014 · final](/drugs/drug_axitinib/Axitinib_Garrett2014_final.md) | simulated | disputed |
-| [axitinib](/drugs/drug_axitinib/) | [Garrett_2014 · base](/drugs/drug_axitinib/Axitinib_Garrett2014_base.md) | needs_review | disputed |
 | [axitinib](/drugs/drug_axitinib/) | [Ma_2019 · reference](/drugs/drug_axitinib/Axitinib_Ma2019_reference.md) | needs_review | disputed |
+| [azathioprine](/drugs/drug_azathioprine/) | [Ding_1979 · reference](/drugs/drug_azathioprine/Azathioprine_Ding1979_reference.md) | needs_review | disputed |
 | [azathioprine](/drugs/drug_azathioprine/) | [Lin_2021 · reference](/drugs/drug_azathioprine/Azathioprine_Lin2021_reference.md) | needs_review | disputed |
-| [azathioprine](/drugs/drug_azathioprine/) | [Ding_1979 · reference](/drugs/drug_azathioprine/Azathioprine_Ding1979_reference.md) | rejected | disputed |
+| [azathioprine](/drugs/drug_azathioprine/) | [Piana_2017_PAGE · reference](/drugs/drug_azathioprine/Azathioprine_Piana2017_reference.md) | needs_review | disputed |
 | [azelastine](/drugs/drug_azelastine/) | [Dings_2022 · reference](/drugs/drug_azelastine/Azelastine_Dings2022_reference.md) | needs_review | disputed |
 | [azilsartan medoxomil](/drugs/drug_azilsartan_medoxomil/) | [Li_2020 · reference](/drugs/drug_azilsartan_medoxomil/AzilsartanMedoxomil_Li2020_reference.md) | needs_review | disputed |
 | [azilsartan medoxomil](/drugs/drug_azilsartan_medoxomil/) | [Webb_2016 · cohort_1](/drugs/drug_azilsartan_medoxomil/AzilsartanMedoxomil_Webb2016_cohort_1.md) | rejected | disputed |
@@ -642,21 +771,24 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [baclofen](/drugs/drug_baclofen/) | [Chevillard_2018 · reference](/drugs/drug_baclofen/Baclofen_Chevillard2018_reference.md) | rejected | disputed |
 | [baclofen](/drugs/drug_baclofen/) | [He_2014 · reference](/drugs/drug_baclofen/Baclofen_He2014_reference.md) | rejected | disputed |
 | [baloxavir marboxil](/drugs/drug_baloxavir_marboxil/) | [Kim_2022 · reference](/drugs/drug_baloxavir_marboxil/BaloxavirMarboxil_Kim2022_reference.md) | needs_review | disputed |
+| [baloxavir marboxil](/drugs/drug_baloxavir_marboxil/) | [Koshimichi_2020 · reference](/drugs/drug_baloxavir_marboxil/BaloxavirMarboxil_Koshimichi2020_reference.md) | needs_review | disputed |
 | [baloxavir marboxil](/drugs/drug_baloxavir_marboxil/) | [Retout_2026 · reference](/drugs/drug_baloxavir_marboxil/BaloxavirMarboxil_Retout2026_reference.md) | needs_review | disputed |
-| [baloxavir marboxil](/drugs/drug_baloxavir_marboxil/) | [Koshimichi_2020 · reference](/drugs/drug_baloxavir_marboxil/BaloxavirMarboxil_Koshimichi2020_reference.md) | rejected | disputed |
 | [barbexaclone](/drugs/drug_barbexaclone/) | [Iven_1983 · reference](/drugs/drug_barbexaclone/Barbexaclone_Iven1983_reference.md) | rejected | disputed |
 | [baricitinib](/drugs/drug_baricitinib/) | [Decker_2024 · population_mean_see](/drugs/drug_baricitinib/Baricitinib_Decker2024_population_mean_see.md) | rejected | disputed |
 | [baricitinib](/drugs/drug_baricitinib/) | [Decker_2026 · reference](/drugs/drug_baricitinib/Baricitinib_Decker2026_reference.md) | rejected | disputed |
 | [basiliximab](/drugs/drug_basiliximab/) | [Kovarik_1999 · reference](/drugs/drug_basiliximab/Basiliximab_Kovarik1999_reference.md) | needs_review | disputed |
 | [basiliximab](/drugs/drug_basiliximab/) | [Kovarik_2001 · reference](/drugs/drug_basiliximab/Basiliximab_Kovarik2001_reference.md) | needs_review | disputed |
-| [bedaquiline](/drugs/drug_bedaquiline/) | [Shao_2023 · reference](/drugs/drug_bedaquiline/Bedaquiline_Shao2023_reference.md) | needs_review | disputed |
+| [bedaquiline](/drugs/drug_bedaquiline/) | [Calderin_2026_PAGE · reference](/drugs/drug_bedaquiline/Bedaquiline_Calderin2026_reference.md) | needs_review | disputed |
+| [bedaquiline](/drugs/drug_bedaquiline/) | [Chasseloup_2024_PAGE · reference](/drugs/drug_bedaquiline/Bedaquiline_Chasseloup2024_reference.md) | needs_review | disputed |
 | [belantamab mafodotin](/drugs/drug_belantamab_mafodotin/) | [Rathi_2021 · reference](/drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Rathi2021_reference.md) | needs_review | disputed |
+| [belantamab mafodotin](/drugs/drug_belantamab_mafodotin/) | [Papathanasiou_2023_PAGE · reference](/drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Papathanasiou2023_reference.md) | rejected | disputed |
+| [belimumab](/drugs/drug_belimumab/) | [Dimelow_2023_PAGE · reference](/drugs/drug_belimumab/Belimumab_Dimelow2023_reference.md) | extracted | disputed |
 | [belimumab](/drugs/drug_belimumab/) | [Zhou_2021 · reference](/drugs/drug_belimumab/Belimumab_Zhou2021_reference.md) | needs_review | disputed |
 | [belzutifan](/drugs/drug_belzutifan/) | [Marathe_2023 · absolute_parameter_value](/drugs/drug_belzutifan/Belzutifan_Marathe2023_absolute_parameter_value.md) | needs_review | disputed |
 | [belzutifan](/drugs/drug_belzutifan/) | [Marathe_2023 · arithmetic_mean](/drugs/drug_belzutifan/Belzutifan_Marathe2023_arithmetic_mean.md) | needs_review | disputed |
 | [belzutifan](/drugs/drug_belzutifan/) | [Marathe_2023 · geometric_mean](/drugs/drug_belzutifan/Belzutifan_Marathe2023_geometric_mean.md) | needs_review | disputed |
 | [belzutifan](/drugs/drug_belzutifan/) | [Marathe_2023 · estimate](/drugs/drug_belzutifan/Belzutifan_Marathe2023_estimate.md) | rejected | disputed |
-| [bendamustine](/drugs/drug_bendamustine/) | [Kim_2018 · reference](/drugs/drug_bendamustine/Bendamustine_Kim2018_reference.md) | needs_review | disputed |
+| [bendamustine](/drugs/drug_bendamustine/) | [Kim_2018 · reference](/drugs/drug_bendamustine/Bendamustine_Kim2018_reference.md) | extracted | disputed |
 | [bendamustine](/drugs/drug_bendamustine/) | [Darwish_2014 · reference](/drugs/drug_bendamustine/Bendamustine_Darwish2014_reference.md) | rejected | disputed |
 | [bendroflumethiazide](/drugs/drug_bendroflumethiazide/) | [Vergin_1986 · reference](/drugs/drug_bendroflumethiazide/Bendroflumethiazide_Vergin1986_reference.md) | needs_review | disputed |
 | [bendroflumethiazide](/drugs/drug_bendroflumethiazide/) | [Borgström_1981 · reference](/drugs/drug_bendroflumethiazide/Bendroflumethiazide_Borgstrm1981_reference.md) | rejected | disputed |
@@ -669,29 +801,35 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [benznidazole](/drugs/drug_benznidazole/) | [Assmus_2025_2 · reference](/drugs/drug_benznidazole/Benznidazole_Assmus2025v2_reference.md) | rejected | disputed |
 | [Benzylideneacetone](/drugs/toxin_benzylideneacetone/) | [Sauer_1997 · reference](/drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997_reference.md) | simulated | disputed |
 | [Benzylideneacetone](/drugs/toxin_benzylideneacetone/) | [Sauer_1997_2 · reference](/drugs/toxin_benzylideneacetone/Benzylideneacetone_Sauer1997v2_reference.md) | simulated | disputed |
+| [benzylpenicillin](/drugs/drug_benzylpenicillin/) | [Barker_2016_PAGE · reference](/drugs/drug_benzylpenicillin/Benzylpenicillin_Barker2016_reference.md) | extracted | disputed |
 | [benzylpenicillin](/drugs/drug_benzylpenicillin/) | [Shah_2023 · reference](/drugs/drug_benzylpenicillin/Benzylpenicillin_Shah2023_reference.md) | needs_review | disputed |
 | [benzylpenicillin](/drugs/drug_benzylpenicillin/) | [Yoo_2025 · reference](/drugs/drug_benzylpenicillin/Benzylpenicillin_Yoo2025_reference.md) | needs_review | disputed |
 | [bepridil](/drugs/drug_bepridil/) | [Nielsen-Kudsk_1988 · reference](/drugs/drug_bepridil/Bepridil_NielsenKudsk1988_reference.md) | rejected | disputed |
 | [bepridil](/drugs/drug_bepridil/) | [Taguchi_2006 · reference](/drugs/drug_bepridil/Bepridil_Taguchi2006_reference.md) | rejected | disputed |
+| [Beroctocog alfa](/drugs/drug_beroctocog_alfa/) | [Abrantes_2018_PAGE · reference](/drugs/drug_beroctocog_alfa/BeroctocogAlfa_Abrantes2018_reference.md) | needs_review | disputed |
+| [beta Endosulfan](/drugs/toxin_beta_endosulfan/) | [Berntssen_2008 · reference](/drugs/toxin_beta_endosulfan/BetaEndosulfan_Berntssen2008_reference.md) | rejected | disputed |
 | [betacarotene](/drugs/drug_betacarotene/) | [Green_2021 · reference](/drugs/drug_betacarotene/Betacarotene_Green2021_reference.md) | rejected | disputed |
 | [betamethasone](/drugs/drug_betamethasone/) | [Krzyzanski_2021_2 · reference](/drugs/drug_betamethasone/Betamethasone_Krzyzanski2021v2_reference.md) | needs_review | disputed |
 | [betamethasone](/drugs/drug_betamethasone/) | [Schoenmakers_2025 · reference](/drugs/drug_betamethasone/Betamethasone_Schoenmakers2025_reference.md) | needs_review | disputed |
 | [betanidine](/drugs/drug_betanidine/) | [Corder_1979 · reference](/drugs/drug_betanidine/Betanidine_Corder1979_reference.md) | rejected | disputed |
 | [bevacizumab](/drugs/drug_bevacizumab/) | [Caulet_2016 · estimate](/drugs/drug_bevacizumab/Bevacizumab_Caulet2016_estimate.md) | needs_review | disputed |
-| [bevacizumab](/drugs/drug_bevacizumab/) | [Lobet_2024 · reference](/drugs/drug_bevacizumab/Bevacizumab_Lobet2024_reference.md) | rejected | disputed |
+| [bevacizumab](/drugs/drug_bevacizumab/) | [Jairam_2025_PAGE · reference](/drugs/drug_bevacizumab/Bevacizumab_Jairam2025_reference.md) | needs_review | disputed |
+| [bevacizumab](/drugs/drug_bevacizumab/) | [Lobet_2024_PAGE · reference](/drugs/drug_bevacizumab/Bevacizumab_Lobet2024_reference.md) | needs_review | disputed |
+| [bevacizumab](/drugs/drug_bevacizumab/) | [Lobet_2022_PAGE · reference](/drugs/drug_bevacizumab/Bevacizumab_Lobet2022_reference.md) | rejected | disputed |
 | [biapenem](/drugs/drug_biapenem/) | [Chen_2024 · reference](/drugs/drug_biapenem/Biapenem_Chen2024_reference.md) | needs_review | disputed |
 | [biapenem](/drugs/drug_biapenem/) | [Dong_2016 · reference](/drugs/drug_biapenem/Biapenem_Dong2016_reference.md) | needs_review | disputed |
 | [biapenem](/drugs/drug_biapenem/) | [Nakashima_1993 · reference](/drugs/drug_biapenem/Biapenem_Nakashima1993_reference.md) | needs_review | disputed |
 | [biapenem](/drugs/drug_biapenem/) | [Rao_2023 · reference](/drugs/drug_biapenem/Biapenem_Rao2023_reference.md) | needs_review | disputed |
 | [biapenem](/drugs/drug_biapenem/) | [Ikawa_2008_3 · reference](/drugs/drug_biapenem/Biapenem_Ikawa2008v3_reference.md) | rejected | disputed |
 | [bicalutamide](/drugs/drug_bicalutamide/) | [Ozaksun_2025 · reference](/drugs/drug_bicalutamide/Bicalutamide_Ozaksun2025_reference.md) | needs_review | disputed |
+| [Bifenthrin](/drugs/toxin_bifenthrin/) | [Mallick_2020 · cpm_hepatic_clint_vivo_l_h_male](/drugs/toxin_bifenthrin/Bifenthrin_Mallick2020_cpm_hepatic_clint_vivo_l_h_male.md) | rejected | disputed |
+| [Bifenthrin](/drugs/toxin_bifenthrin/) | [Mallick_2020 · qliv_l_h_male](/drugs/toxin_bifenthrin/Bifenthrin_Mallick2020_qliv_l_h_male.md) | rejected | disputed |
+| [Bifenthrin](/drugs/toxin_bifenthrin/) | [Nallani_2018 · reference](/drugs/toxin_bifenthrin/Bifenthrin_Nallani2018_reference.md) | rejected | disputed |
 | [bimatoprost](/drugs/drug_bimatoprost/) | [Kompella_2022 · reference](/drugs/drug_bimatoprost/Bimatoprost_Kompella2022_reference.md) | rejected | disputed |
 | [biperiden](/drugs/drug_biperiden/) | [Bakker_2021 · reference](/drugs/drug_biperiden/Biperiden_Bakker2021_reference.md) | needs_review | disputed |
-| [Biphenyl](/drugs/toxin_biphenyl/) | [Adamu_2025 · high_dose_hd](/drugs/toxin_biphenyl/Biphenyl_Adamu2025_high_dose_hd.md) | needs_review | disputed |
-| [Biphenyl](/drugs/toxin_biphenyl/) | [Adamu_2025 · low_dose_ld](/drugs/toxin_biphenyl/Biphenyl_Adamu2025_low_dose_ld.md) | needs_review | disputed |
 | [bismuth subcitrate](/drugs/drug_bismuth_subcitrate/) | [Benet_1991 · reference](/drugs/drug_bismuth_subcitrate/BismuthSubcitrate_Benet1991_reference.md) | rejected | disputed |
 | [bismuth subcitrate](/drugs/drug_bismuth_subcitrate/) | [Dresow_1991 · reference](/drugs/drug_bismuth_subcitrate/BismuthSubcitrate_Dresow1991_reference.md) | rejected | disputed |
-| [bisoprolol](/drugs/drug_bisoprolol/) | [Cvan_2016 · reference](/drugs/drug_bisoprolol/Bisoprolol_Cvan2016_reference.md) | needs_review | disputed |
+| [bisoprolol](/drugs/drug_bisoprolol/) | [Cvan_2016 · reference](/drugs/drug_bisoprolol/Bisoprolol_Cvan2016_reference.md) | extracted | disputed |
 | [bisoprolol](/drugs/drug_bisoprolol/) | [Fontana_2022 · reference](/drugs/drug_bisoprolol/Bisoprolol_Fontana2022_reference.md) | needs_review | disputed |
 | [bisoprolol](/drugs/drug_bisoprolol/) | [Grevel_1989 · nonmem_data_set_hep](/drugs/drug_bisoprolol/Bisoprolol_Grevel1989_nonmem_data_set_hep.md) | needs_review | disputed |
 | [bisoprolol](/drugs/drug_bisoprolol/) | [Grevel_1989 · nonmem_data_set_hyp](/drugs/drug_bisoprolol/Bisoprolol_Grevel1989_nonmem_data_set_hyp.md) | needs_review | disputed |
@@ -700,6 +838,20 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [bisoprolol](/drugs/drug_bisoprolol/) | [Nikolic_2016 · reference](/drugs/drug_bisoprolol/Bisoprolol_Nikolic2016_reference.md) | needs_review | disputed |
 | [bisoprolol](/drugs/drug_bisoprolol/) | [Nikolic_2018 · reference](/drugs/drug_bisoprolol/Bisoprolol_Nikolic2018_reference.md) | needs_review | disputed |
 | [bisoprolol](/drugs/drug_bisoprolol/) | [Taguchi_2005 · reference](/drugs/drug_bisoprolol/Bisoprolol_Taguchi2005_reference.md) | needs_review | disputed |
+| [Bisphenol A](/drugs/toxin_bisphenol_a/) | [Karrer_2018 · reference](/drugs/toxin_bisphenol_a/BisphenolA_Karrer2018_reference.md) | needs_review | disputed |
+| [Bisphenol A](/drugs/toxin_bisphenol_a/) | [Taylor_2011 · 100_000_g_kg_dose_conjugated](/drugs/toxin_bisphenol_a/BisphenolA_Taylor2011_100_000_g_kg_dose_conjugated.md) | needs_review | disputed |
+| [Bisphenol A](/drugs/toxin_bisphenol_a/) | [Taylor_2011 · conjugated](/drugs/toxin_bisphenol_a/BisphenolA_Taylor2011_conjugated.md) | needs_review | disputed |
+| [Bisphenol A](/drugs/toxin_bisphenol_a/) | [Taylor_2011 · mice](/drugs/toxin_bisphenol_a/BisphenolA_Taylor2011_mice.md) | needs_review | disputed |
+| [Bisphenol A](/drugs/toxin_bisphenol_a/) | [Taylor_2011 · monkeys](/drugs/toxin_bisphenol_a/BisphenolA_Taylor2011_monkeys.md) | needs_review | disputed |
+| [Bisphenol A](/drugs/toxin_bisphenol_a/) | [Taylor_2011 · unconjugated](/drugs/toxin_bisphenol_a/BisphenolA_Taylor2011_unconjugated.md) | needs_review | disputed |
+| [Bisphenol A](/drugs/toxin_bisphenol_a/) | [Taylor_2011 · women](/drugs/toxin_bisphenol_a/BisphenolA_Taylor2011_women.md) | needs_review | disputed |
+| [Bisphenol A](/drugs/toxin_bisphenol_a/) | [Chelcea_2023 · reference](/drugs/toxin_bisphenol_a/BisphenolA_Chelcea2023_reference.md) | rejected | disputed |
+| [Bisphenol A](/drugs/toxin_bisphenol_a/) | [Gauderat_2016 · reference](/drugs/toxin_bisphenol_a/BisphenolA_Gauderat2016_reference.md) | rejected | disputed |
+| [Bisphenol A](/drugs/toxin_bisphenol_a/) | [Loizou_2021 · median_95_interval_posterior](/drugs/toxin_bisphenol_a/BisphenolA_Loizou2021_median_95_interval_posterior.md) | rejected | disputed |
+| [Bisphenol A](/drugs/toxin_bisphenol_a/) | [Loizou_2021 · median_95_interval_prior](/drugs/toxin_bisphenol_a/BisphenolA_Loizou2021_median_95_interval_prior.md) | rejected | disputed |
+| [Bisphenol A](/drugs/toxin_bisphenol_a/) | [Loizou_2021 · reference](/drugs/toxin_bisphenol_a/BisphenolA_Loizou2021_reference.md) | rejected | disputed |
+| [Bisphenol A](/drugs/toxin_bisphenol_a/) | [Taylor_2011 · 100_000_g_kg_dose_unconjugated](/drugs/toxin_bisphenol_a/BisphenolA_Taylor2011_100_000_g_kg_dose_unconjugated.md) | rejected | disputed |
+| [Bisphenol A](/drugs/toxin_bisphenol_a/) | [Taylor_2011 · 400_g_kg_dose_unconjugated](/drugs/toxin_bisphenol_a/BisphenolA_Taylor2011_400_g_kg_dose_unconjugated.md) | rejected | disputed |
 | [bleomycin](/drugs/drug_bleomycin/) | [Alberts_1978 · h_h_24_u](/drugs/drug_bleomycin/Bleomycin_Alberts1978_h_h_24_u.md) | needs_review | disputed |
 | [bleomycin](/drugs/drug_bleomycin/) | [Alberts_1978 · j_s_22_u](/drugs/drug_bleomycin/Bleomycin_Alberts1978_j_s_22_u.md) | needs_review | disputed |
 | [bleomycin](/drugs/drug_bleomycin/) | [Alberts_1978 · s_h_30_u](/drugs/drug_bleomycin/Bleomycin_Alberts1978_s_h_30_u.md) | needs_review | disputed |
@@ -730,9 +882,14 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [blood plasma](/drugs/drug_blood_plasma/) | [Kong_2022 · reference](/drugs/drug_blood_plasma/BloodPlasma_Kong2022_reference.md) |  | disputed |
 | [bopindolol](/drugs/drug_bopindolol/) | [Aellig_1986 · reference](/drugs/drug_bopindolol/Bopindolol_Aellig1986_reference.md) | needs_review | disputed |
 | [boric acid](/drugs/drug_boric_acid/) | [Usuda_1998 · reference](/drugs/drug_boric_acid/BoricAcid_Usuda1998_reference.md) | needs_review | disputed |
+| [Boric acid (H3BO3)](/drugs/toxin_boric_acid_h3bo3/) | [Murray_1998 · reference](/drugs/toxin_boric_acid_h3bo3/BoricAcidH3bo3_Murray1998_reference.md) | needs_review | disputed |
+| [Boric acid (H3BO3)](/drugs/toxin_boric_acid_h3bo3/) | [Schou_1984 · reference](/drugs/toxin_boric_acid_h3bo3/BoricAcidH3bo3_Schou1984_reference.md) | needs_review | disputed |
+| [Boric acid (H3BO3)](/drugs/toxin_boric_acid_h3bo3/) | [Hsu_2023 · reference](/drugs/toxin_boric_acid_h3bo3/BoricAcidH3bo3_Hsu2023_reference.md) | rejected | disputed |
+| [Boric acid (H3BO3)](/drugs/toxin_boric_acid_h3bo3/) | [Pahl_2001 · reference](/drugs/toxin_boric_acid_h3bo3/BoricAcidH3bo3_Pahl2001_reference.md) | rejected | disputed |
 | [bosentan](/drugs/drug_bosentan/) | [Miura_2026 · reference](/drugs/drug_bosentan/Bosentan_Miura2026_reference.md) | needs_review | disputed |
 | [bosentan](/drugs/drug_bosentan/) | [Nahar_2023 · reference](/drugs/drug_bosentan/Bosentan_Nahar2023_reference.md) | needs_review | disputed |
-| [bosutinib](/drugs/drug_bosutinib/) | [Hsyu_2014 · reference](/drugs/drug_bosutinib/Bosutinib_Hsyu2014_reference.md) | needs_review | disputed |
+| [bosutinib](/drugs/drug_bosutinib/) | [Wu_2025_PAGE · reference](/drugs/drug_bosutinib/Bosutinib_Wu2025_reference.md) | needs_review | disputed |
+| [brenduximab](/drugs/drug_brenduximab/) | [AitOudhia_2015_ACoP · reference](/drugs/drug_brenduximab/Brenduximab_AitOudhia2015_reference.md) | rejected | disputed |
 | [brentuximab vedotin](/drugs/drug_brentuximab_vedotin/) | [Li_2017 · reference](/drugs/drug_brentuximab_vedotin/BrentuximabVedotin_Li2017_reference.md) | needs_review | disputed |
 | [brentuximab vedotin](/drugs/drug_brentuximab_vedotin/) | [Suri_2019 · reference](/drugs/drug_brentuximab_vedotin/BrentuximabVedotin_Suri2019_reference.md) | needs_review | disputed |
 | [brentuximab vedotin](/drugs/drug_brentuximab_vedotin/) | [Suri_2020 · reference](/drugs/drug_brentuximab_vedotin/BrentuximabVedotin_Suri2020_reference.md) | needs_review | disputed |
@@ -757,26 +914,29 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [bretylium tosilate](/drugs/drug_bretylium_tosilate/) | [Rapeport_1985 · garret_et_al](/drugs/drug_bretylium_tosilate/BretyliumTosilate_Rapeport1985_garret_et_al.md) | rejected | disputed |
 | [bretylium tosilate](/drugs/drug_bretylium_tosilate/) | [Rapeport_1985 · narang_et_al](/drugs/drug_bretylium_tosilate/BretyliumTosilate_Rapeport1985_narang_et_al.md) | rejected | disputed |
 | [brexanolone](/drugs/drug_brexanolone/) | [Wald_2022 · reference](/drugs/drug_brexanolone/Brexanolone_Wald2022_reference.md) | rejected | disputed |
-| [brexpiprazole](/drugs/drug_brexpiprazole/) | [Frederiksen_2023_3 · reference](/drugs/drug_brexpiprazole/Brexpiprazole_Frederiksen2023v3_reference.md) | needs_review | disputed |
+| [brexpiprazole](/drugs/drug_brexpiprazole/) | [Mauri_2018 · reference](/drugs/drug_brexpiprazole/Brexpiprazole_Mauri2018_reference.md) | extracted | disputed |
+| [brexpiprazole](/drugs/drug_brexpiprazole/) | [Sasabe_2021_2 · monkey](/drugs/drug_brexpiprazole/Brexpiprazole_Sasabe2021v2_monkey.md) | extracted | disputed |
+| [brexpiprazole](/drugs/drug_brexpiprazole/) | [Sasabe_2021_2 · rat](/drugs/drug_brexpiprazole/Brexpiprazole_Sasabe2021v2_rat.md) | extracted | disputed |
 | [brexpiprazole](/drugs/drug_brexpiprazole/) | [Higashi_2025 · 1_mg_day](/drugs/drug_brexpiprazole/Brexpiprazole_Higashi2025_1_mg_day.md) | needs_review | disputed |
 | [brexpiprazole](/drugs/drug_brexpiprazole/) | [Higashi_2025 · 2_mg_day](/drugs/drug_brexpiprazole/Brexpiprazole_Higashi2025_2_mg_day.md) | needs_review | disputed |
-| [brexpiprazole](/drugs/drug_brexpiprazole/) | [Mauri_2018 · reference](/drugs/drug_brexpiprazole/Brexpiprazole_Mauri2018_reference.md) | needs_review | disputed |
-| [brexpiprazole](/drugs/drug_brexpiprazole/) | [Wong_2021 · reference](/drugs/drug_brexpiprazole/Brexpiprazole_Wong2021_reference.md) | needs_review | disputed |
 | [brexpiprazole](/drugs/drug_brexpiprazole/) | [Higashi_2025 · reference](/drugs/drug_brexpiprazole/Brexpiprazole_Higashi2025_reference.md) | rejected | disputed |
-| [brexpiprazole](/drugs/drug_brexpiprazole/) | [Sasabe_2021_2 · monkey](/drugs/drug_brexpiprazole/Brexpiprazole_Sasabe2021v2_monkey.md) | rejected | disputed |
-| [brexpiprazole](/drugs/drug_brexpiprazole/) | [Sasabe_2021_2 · rat](/drugs/drug_brexpiprazole/Brexpiprazole_Sasabe2021v2_rat.md) | rejected | disputed |
 | [brigatinib](/drugs/drug_brigatinib/) | [Gupta_2021 · reference](/drugs/drug_brigatinib/Brigatinib_Gupta2021_reference.md) | needs_review | disputed |
+| [brigatinib](/drugs/drug_brigatinib/) | [Wu_2025_PAGE · reference](/drugs/drug_brigatinib/Brigatinib_Wu2025_reference.md) | needs_review | disputed |
 | [brinzolamide](/drugs/drug_brinzolamide/) | [Naageshwaran_2021 · aqueous_humor](/drugs/drug_brinzolamide/Brinzolamide_Naageshwaran2021_aqueous_humor.md) | rejected | disputed |
 | [brinzolamide](/drugs/drug_brinzolamide/) | [Naageshwaran_2021 · iris_ciliary_body](/drugs/drug_brinzolamide/Brinzolamide_Naageshwaran2021_iris_ciliary_body.md) | rejected | disputed |
 | [brivaracetam](/drugs/drug_brivaracetam/) | [Pressler_2024 · all_patients](/drugs/drug_brivaracetam/Brivaracetam_Pressler2024_all_patients.md) | needs_review | disputed |
 | [brivaracetam](/drugs/drug_brivaracetam/) | [Pressler_2024 · individual_patient_data](/drugs/drug_brivaracetam/Brivaracetam_Pressler2024_individual_patient_data.md) | needs_review | disputed |
 | [brivaracetam](/drugs/drug_brivaracetam/) | [Schoemaker_2018 · reference](/drugs/drug_brivaracetam/Brivaracetam_Schoemaker2018_reference.md) | needs_review | disputed |
+| [Brodifacoum](/drugs/toxin_brodifacoum/) | [Boermans_1991 · reference](/drugs/toxin_brodifacoum/Brodifacoum_Boermans1991_reference.md) | needs_review | disputed |
+| [Bromadiolone](/drugs/toxin_bromadiolone/) | [Chetot_2020 · bromadiolone_plasma](/drugs/toxin_bromadiolone/Bromadiolone_Chetot2020_bromadiolone_plasma.md) | needs_review | disputed |
+| [Bromine](/drugs/toxin_bromine/) | [Honma_1985 · reference](/drugs/toxin_bromine/Bromine_Honma1985_reference.md) | rejected | disputed |
 | [brotizolam](/drugs/drug_brotizolam/) | [Scavone_1986 · reference](/drugs/drug_brotizolam/Brotizolam_Scavone1986_reference.md) | needs_review | disputed |
 | [budesonide](/drugs/drug_budesonide/) | [Lönnebo_2007 · reference](/drugs/drug_budesonide/Budesonide_Lnnebo2007_reference.md) | needs_review | disputed |
 | [budesonide](/drugs/drug_budesonide/) | [Rubin_2015 · reference](/drugs/drug_budesonide/Budesonide_Rubin2015_reference.md) | needs_review | disputed |
 | [budesonide](/drugs/drug_budesonide/) | [Back_2020 · reference](/drugs/drug_budesonide/Budesonide_Back2020_reference.md) | rejected | disputed |
 | [bumetanide](/drugs/drug_bumetanide/) | [Jullien_2016 · reference](/drugs/drug_bumetanide/Bumetanide_Jullien2016_reference.md) | rejected | disputed |
 | [bupivacaine](/drugs/drug_bupivacaine/) | [Eljebari_2014 · reference](/drugs/drug_bupivacaine/Bupivacaine_Eljebari2014_reference.md) | needs_review | disputed |
+| [buprenorphine](/drugs/drug_buprenorphine/) | [Kraft_2018 · reference](/drugs/drug_buprenorphine/Buprenorphine_Kraft2018_reference.md) | needs_review | disputed |
 | [buprenorphine](/drugs/drug_buprenorphine/) | [Priestley_2018 · reference](/drugs/drug_buprenorphine/Buprenorphine_Priestley2018_reference.md) | needs_review | disputed |
 | [buprenorphine](/drugs/drug_buprenorphine/) | [Robertson_2005 · i_v](/drugs/drug_buprenorphine/Buprenorphine_Robertson2005_i_v.md) | needs_review | disputed |
 | [buprenorphine](/drugs/drug_buprenorphine/) | [Robertson_2005 · otm](/drugs/drug_buprenorphine/Buprenorphine_Robertson2005_otm.md) | needs_review | disputed |
@@ -784,20 +944,22 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [buprenorphine](/drugs/drug_buprenorphine/) | [Yassen_2007 · reference](/drugs/drug_buprenorphine/Buprenorphine_Yassen2007_reference.md) | needs_review | disputed |
 | [buprenorphine](/drugs/drug_buprenorphine/) | [Ng_2015 · 1000_bootstrap_replicates](/drugs/drug_buprenorphine/Buprenorphine_Ng2015_1000_bootstrap_replicates.md) | rejected | disputed |
 | [buprenorphine](/drugs/drug_buprenorphine/) | [Ng_2015 · original_data_set](/drugs/drug_buprenorphine/Buprenorphine_Ng2015_original_data_set.md) | rejected | disputed |
-| [bupropion](/drugs/drug_bupropion/) | [Butz_1981 · reference](/drugs/drug_bupropion/Bupropion_Butz1981_reference.md) | needs_review | disputed |
-| [Bupropion](/drugs/toxin_bupropion/) | [Donnelly_2010 · reference](/drugs/toxin_bupropion/Bupropion_Donnelly2010_reference.md) | needs_review | disputed |
+| [buprenorphine](/drugs/drug_buprenorphine/) | [Santiago_2023_PAGE · reference](/drugs/drug_buprenorphine/Buprenorphine_Santiago2023_reference.md) | rejected | disputed |
 | [Bupropion](/drugs/toxin_bupropion/) | [Lai_1983 · reference](/drugs/toxin_bupropion/Bupropion_Lai1983_reference.md) | needs_review | disputed |
 | [Bupropion](/drugs/toxin_bupropion/) | [Sweet_1995 · reference](/drugs/toxin_bupropion/Bupropion_Sweet1995_reference.md) | needs_review | disputed |
 | [Bupropion](/drugs/toxin_bupropion/) | [Marok_2021 · literature](/drugs/toxin_bupropion/Bupropion_Marok2021_literature.md) | rejected | disputed |
 | [Bupropion](/drugs/toxin_bupropion/) | [Marok_2021 · value](/drugs/toxin_bupropion/Bupropion_Marok2021_value.md) | rejected | disputed |
 | [Bupropion](/drugs/toxin_bupropion/) | [OByrne_2014 · reference](/drugs/toxin_bupropion/Bupropion_OByrne2014_reference.md) | rejected | disputed |
+| [burosumab](/drugs/drug_burosumab/) | [Mehta_2025 · reference](/drugs/drug_burosumab/Burosumab_Mehta2025_reference.md) | needs_review | disputed |
 | [buspirone](/drugs/drug_buspirone/) | [Wong_2007 · reference](/drugs/drug_buspirone/Buspirone_Wong2007_reference.md) | rejected | disputed |
+| [busulfan](/drugs/drug_busulfan/) | [Mao_2025_PAGE · reference](/drugs/drug_busulfan/Busulfan_Mao2025_reference.md) | needs_review | disputed |
 | [butorphanol](/drugs/drug_butorphanol/) | [Saeed_2026 · reference](/drugs/drug_butorphanol/Butorphanol_Saeed2026_reference.md) | rejected | disputed |
 | [c1-inhibitor, plasma derived](/drugs/drug_c1_inhibitor_plasma_derived/) | [Bernstein_2010 · reference](/drugs/drug_c1_inhibitor_plasma_derived/C1InhibitorPlasmaDerived_Bernstein2010_reference.md) | needs_review | disputed |
 | [c1-inhibitor, plasma derived](/drugs/drug_c1_inhibitor_plasma_derived/) | [Diris_2002 · reference](/drugs/drug_c1_inhibitor_plasma_derived/C1InhibitorPlasmaDerived_Diris2002_reference.md) | needs_review | disputed |
 | [c1-inhibitor, plasma derived](/drugs/drug_c1_inhibitor_plasma_derived/) | [Pawaskar_2018 · reference](/drugs/drug_c1_inhibitor_plasma_derived/C1InhibitorPlasmaDerived_Pawaskar2018_reference.md) | needs_review | disputed |
 | [cabazitaxel](/drugs/drug_cabazitaxel/) | [Ferron_2013 · efc6193](/drugs/drug_cabazitaxel/Cabazitaxel_Ferron2013_efc6193.md) | needs_review | disputed |
 | [cabazitaxel](/drugs/drug_cabazitaxel/) | [Janssen_2017 · reference](/drugs/drug_cabazitaxel/Cabazitaxel_Janssen2017_reference.md) | needs_review | disputed |
+| [cabotegravir](/drugs/drug_cabotegravir/) | [Lin_2025_PAGE_2 · reference](/drugs/drug_cabotegravir/Cabotegravir_Lin2025_reference.md) | extracted | disputed |
 | [cabotegravir](/drugs/drug_cabotegravir/) | [Renou_2026 · han_et_al](/drugs/drug_cabotegravir/Cabotegravir_Renou2026_han_et_al.md) | needs_review | disputed |
 | [cabotegravir](/drugs/drug_cabotegravir/) | [Renou_2026 · thoueille_et_al](/drugs/drug_cabotegravir/Cabotegravir_Renou2026_thoueille_et_al.md) | needs_review | disputed |
 | [cabotegravir](/drugs/drug_cabotegravir/) | [Thoueille_2024 · reference](/drugs/drug_cabotegravir/Cabotegravir_Thoueille2024_reference.md) | needs_review | disputed |
@@ -808,16 +970,13 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [cabozantinib](/drugs/drug_cabozantinib/) | [Tan_2024 · estimates_of_the_final_poppk_model_rse](/drugs/drug_cabozantinib/Cabozantinib_Tan2024_estimates_of_the_final_poppk_model_rse.md) | needs_review | disputed |
 | [cabozantinib](/drugs/drug_cabozantinib/) | [Tran_2023 · reference](/drugs/drug_cabozantinib/Cabozantinib_Tran2023_reference.md) | needs_review | disputed |
 | [caffeine](/drugs/drug_caffeine/) | [Guo_2020 · reference](/drugs/drug_caffeine/Caffeine_Guo2020_reference.md) | needs_review | disputed |
+| [caffeine](/drugs/drug_caffeine/) | [Perera_2013_ACoP · reference](/drugs/drug_caffeine/Caffeine_Perera2013_reference.md) | needs_review | disputed |
 | [caffeine](/drugs/drug_caffeine/) | [Thompson_2025 · reference](/drugs/drug_caffeine/Caffeine_Thompson2025_reference.md) | needs_review | disputed |
 | [caffeine](/drugs/drug_caffeine/) | [Csajka_2005 · reference](/drugs/drug_caffeine/Caffeine_Csajka2005_reference.md) | rejected | disputed |
 | [Caffeine](/drugs/toxin_caffeine/) | [Adachi_2021 · reference](/drugs/toxin_caffeine/Caffeine_Adachi2021_reference.md) | needs_review | disputed |
 | [Caffeine](/drugs/toxin_caffeine/) | [Brent_2011 · reference](/drugs/toxin_caffeine/Caffeine_Brent2011_reference.md) | needs_review | disputed |
-| [Caffeine](/drugs/toxin_caffeine/) | [He_2026 · reference](/drugs/toxin_caffeine/Caffeine_He2026_reference.md) | needs_review | disputed |
 | [Calcidiol](/drugs/toxin_calcidiol/) | [Hidiroglou_1979 · reference](/drugs/toxin_calcidiol/Calcidiol_Hidiroglou1979_reference.md) | simulated | disputed |
 | [Calcidiol](/drugs/toxin_calcidiol/) | [Żurek_2023 · liposome_formulation](/drugs/toxin_calcidiol/Calcidiol_urek2023_liposome_formulation.md) | simulated | disputed |
-| [Calcidiol](/drugs/toxin_calcidiol/) | [Hsu_2021 · reference](/drugs/toxin_calcidiol/Calcidiol_Hsu2021_reference.md) | needs_review | disputed |
-| [Calcidiol](/drugs/toxin_calcidiol/) | [Ron_1984 · reference](/drugs/toxin_calcidiol/Calcidiol_Ron1984_reference.md) | needs_review | disputed |
-| [Calcidiol](/drugs/toxin_calcidiol/) | [Vieth_1990 · reference](/drugs/toxin_calcidiol/Calcidiol_Vieth1990_reference.md) | needs_review | disputed |
 | [Calcidiol](/drugs/toxin_calcidiol/) | [Charoenngam_2021 · reference](/drugs/toxin_calcidiol/Calcidiol_Charoenngam2021_reference.md) | rejected | disputed |
 | [Calcidiol](/drugs/toxin_calcidiol/) | [Chen_2016 · reference](/drugs/toxin_calcidiol/Calcidiol_Chen2016_reference.md) | rejected | disputed |
 | [Calcidiol](/drugs/toxin_calcidiol/) | [Graeff-Armas_2020 · reference](/drugs/toxin_calcidiol/Calcidiol_GraeffArmas2020_reference.md) | rejected | disputed |
@@ -827,8 +986,6 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [Calcidiol](/drugs/toxin_calcidiol/) | [Tryfonidou_2003 · reference](/drugs/toxin_calcidiol/Calcidiol_Tryfonidou2003_reference.md) | rejected | disputed |
 | [calcitonin (salmon synthetic)](/drugs/drug_calcitonin_salmon_synthetic/) | [Beveridge_1976 · reference](/drugs/drug_calcitonin_salmon_synthetic/CalcitoninSalmonSynthetic_Beveridge1976_reference.md) | needs_review | disputed |
 | [calcitonin (salmon synthetic)](/drugs/drug_calcitonin_salmon_synthetic/) | [Huwyler_1979 · reference](/drugs/drug_calcitonin_salmon_synthetic/CalcitoninSalmonSynthetic_Huwyler1979_reference.md) | needs_review | disputed |
-| [Calcitriol](/drugs/toxin_calcitriol/) | [Verhaeghe_1993 · reference](/drugs/toxin_calcitriol/Calcitriol_Verhaeghe1993_reference.md) | needs_review | disputed |
-| [Calcitriol](/drugs/toxin_calcitriol/) | [Vieth_1990 · reference](/drugs/toxin_calcitriol/Calcitriol_Vieth1990_reference.md) | needs_review | disputed |
 | [Calcitriol](/drugs/toxin_calcitriol/) | [Bachmann_2013 · reference](/drugs/toxin_calcitriol/Calcitriol_Bachmann2013_reference.md) | rejected | disputed |
 | [Calcitriol](/drugs/toxin_calcitriol/) | [Chae_2021 · hepatocytes_1](/drugs/toxin_calcitriol/Calcitriol_Chae2021_hepatocytes_1.md) | rejected | disputed |
 | [Calcitriol](/drugs/toxin_calcitriol/) | [Ron_1984 · reference](/drugs/toxin_calcitriol/Calcitriol_Ron1984_reference.md) | rejected | disputed |
@@ -836,11 +993,13 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [calcium carbonate](/drugs/drug_calcium_carbonate/) | [Ahn_2014 · reference](/drugs/drug_calcium_carbonate/CalciumCarbonate_Ahn2014_reference.md) | rejected | disputed |
 | [calcium chloride](/drugs/drug_calcium_chloride/) | [Ansari_2022 · reference](/drugs/drug_calcium_chloride/CalciumChloride_Ansari2022_reference.md) | needs_review | disputed |
 | [calcium chloride](/drugs/drug_calcium_chloride/) | [Ansari_2025 · reference](/drugs/drug_calcium_chloride/CalciumChloride_Ansari2025_reference.md) | rejected | disputed |
+| [calcium pantothenate](/drugs/drug_calcium_pantothenate/) | [Wittwer_1985 · reference](/drugs/drug_calcium_pantothenate/CalciumPantothenate_Wittwer1985_reference.md) | rejected | disputed |
 | [camazepam](/drugs/drug_camazepam/) | [Legheand_1982 · reference](/drugs/drug_camazepam/Camazepam_Legheand1982_reference.md) | needs_review | disputed |
 | [camostat](/drugs/drug_camostat/) | [Kosinsky_2022 · reference](/drugs/drug_camostat/Camostat_Kosinsky2022_reference.md) | needs_review | disputed |
 | [camostat](/drugs/drug_camostat/) | [Kim_2023 · reference](/drugs/drug_camostat/Camostat_Kim2023_reference.md) | rejected | disputed |
 | [camrelizumab](/drugs/drug_camrelizumab/) | [Wang_2021 · final](/drugs/drug_camrelizumab/Camrelizumab_Wang2021_final.md) | needs_review | disputed |
 | [canagliflozin](/drugs/drug_canagliflozin/) | [Elenjickal_2025 · reference](/drugs/drug_canagliflozin/Canagliflozin_Elenjickal2025_reference.md) | rejected | disputed |
+| [canakinumab](/drugs/drug_canakinumab/) | [Ait-Oudhia_2012 · nlmixr2lib](/drugs/drug_canakinumab/Canakinumab_AitOudhia2012_nlmixr2lib.md) | needs_review | disputed |
 | [canakinumab](/drugs/drug_canakinumab/) | [Antón_2013 · reference](/drugs/drug_canakinumab/Canakinumab_Antn2013_reference.md) | needs_review | disputed |
 | [canakinumab](/drugs/drug_canakinumab/) | [Chakraborty_2012 · 10_psoriasis](/drugs/drug_canakinumab/Canakinumab_Chakraborty2012_10_psoriasis.md) | needs_review | disputed |
 | [canakinumab](/drugs/drug_canakinumab/) | [Chakraborty_2012 · 20_asthmatic](/drugs/drug_canakinumab/Canakinumab_Chakraborty2012_20_asthmatic.md) | needs_review | disputed |
@@ -862,12 +1021,29 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [candesartan](/drugs/drug_candesartan/) | [Kassem_2021 · estimates](/drugs/drug_candesartan/Candesartan_Kassem2021_estimates.md) | needs_review | disputed |
 | [candesartan](/drugs/drug_candesartan/) | [Kassem_2021 · final_model](/drugs/drug_candesartan/Candesartan_Kassem2021_final_model.md) | needs_review | disputed |
 | [candesartan](/drugs/drug_candesartan/) | [Meineke_1997 · reference](/drugs/drug_candesartan/Candesartan_Meineke1997_reference.md) | rejected | disputed |
-| [Cannabigerol](/drugs/drug_cannabigerol/) | [Serrano-Rodríguez_2025 · estimate](/drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_estimate.md) | needs_review | disputed |
+| [Cannabigerol](/drugs/drug_cannabigerol/) | [Serrano-Rodríguez_2025 · estimate](/drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_estimate.md) | extracted | disputed |
+| [Cannabigerol](/drugs/drug_cannabigerol/) | [Serrano-Rodríguez_2025 · iv_formulation_of_cbg_at_1_0_mg_kg_cbg](/drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_iv_formulation_of_cbg_at_1.md) | needs_review | disputed |
+| [Cannabigerol](/drugs/drug_cannabigerol/) | [Serrano-Rodríguez_2025 · iv_formulation_of_cbg_at_1_0_mg_kg_cbg_g](/drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_iv_formulation_of_cbg_at_1.md) | needs_review | disputed |
 | [Cannabigerol](/drugs/drug_cannabigerol/) | [Serrano-Rodríguez_2025 · cbg_estimate](/drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_cbg_estimate.md) | rejected | disputed |
 | [Cannabigerol](/drugs/drug_cannabigerol/) | [Serrano-Rodríguez_2025 · cbg_g_estimate](/drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_cbg_g_estimate.md) | rejected | disputed |
-| [Cannabigerol](/drugs/drug_cannabigerol/) | [Serrano-Rodríguez_2025 · iv_formulation_of_cbg_at_1_0_mg_kg_cbg](/drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_iv_formulation_of_cbg_at_1.md) | rejected | disputed |
-| [Cannabigerol](/drugs/drug_cannabigerol/) | [Serrano-Rodríguez_2025 · iv_formulation_of_cbg_at_1_0_mg_kg_cbg_g](/drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_iv_formulation_of_cbg_at_1.md) | rejected | disputed |
 | [cannabinoids](/drugs/drug_cannabinoids/) | [Doerr_2024 · reference](/drugs/drug_cannabinoids/Cannabinoids_Doerr2024_reference.md) | needs_review | disputed |
+| [cannabinoids](/drugs/drug_cannabinoids/) | [Kumar_2025 · inhalation_11_oh_thc_gw15](/drugs/drug_cannabinoids/Cannabinoids_Kumar2025_inhalation_11_oh_thc_gw15.md) | needs_review | disputed |
+| [cannabinoids](/drugs/drug_cannabinoids/) | [Kumar_2025 · inhalation_11_oh_thc_gw25](/drugs/drug_cannabinoids/Cannabinoids_Kumar2025_inhalation_11_oh_thc_gw25.md) | needs_review | disputed |
+| [cannabinoids](/drugs/drug_cannabinoids/) | [Kumar_2025 · inhalation_11_oh_thc_gw40](/drugs/drug_cannabinoids/Cannabinoids_Kumar2025_inhalation_11_oh_thc_gw40.md) | needs_review | disputed |
+| [cannabinoids](/drugs/drug_cannabinoids/) | [Kumar_2025 · inhalation_11_oh_thc_non_pregnant](/drugs/drug_cannabinoids/Cannabinoids_Kumar2025_inhalation_11_oh_thc_non_pregnant.md) | needs_review | disputed |
+| [cannabinoids](/drugs/drug_cannabinoids/) | [Kumar_2025 · inhalation_9_thc_gw15](/drugs/drug_cannabinoids/Cannabinoids_Kumar2025_inhalation_9_thc_gw15.md) | needs_review | disputed |
+| [cannabinoids](/drugs/drug_cannabinoids/) | [Kumar_2025 · inhalation_9_thc_gw25](/drugs/drug_cannabinoids/Cannabinoids_Kumar2025_inhalation_9_thc_gw25.md) | needs_review | disputed |
+| [cannabinoids](/drugs/drug_cannabinoids/) | [Kumar_2025 · inhalation_9_thc_gw40](/drugs/drug_cannabinoids/Cannabinoids_Kumar2025_inhalation_9_thc_gw40.md) | needs_review | disputed |
+| [cannabinoids](/drugs/drug_cannabinoids/) | [Kumar_2025 · inhalation_9_thc_non_pregnant](/drugs/drug_cannabinoids/Cannabinoids_Kumar2025_inhalation_9_thc_non_pregnant.md) | needs_review | disputed |
+| [cannabinoids](/drugs/drug_cannabinoids/) | [Kumar_2025 · oral_11_oh_thc_gw15](/drugs/drug_cannabinoids/Cannabinoids_Kumar2025_oral_11_oh_thc_gw15.md) | needs_review | disputed |
+| [cannabinoids](/drugs/drug_cannabinoids/) | [Kumar_2025 · oral_11_oh_thc_gw25](/drugs/drug_cannabinoids/Cannabinoids_Kumar2025_oral_11_oh_thc_gw25.md) | needs_review | disputed |
+| [cannabinoids](/drugs/drug_cannabinoids/) | [Kumar_2025 · oral_11_oh_thc_gw40](/drugs/drug_cannabinoids/Cannabinoids_Kumar2025_oral_11_oh_thc_gw40.md) | needs_review | disputed |
+| [cannabinoids](/drugs/drug_cannabinoids/) | [Kumar_2025 · oral_11_oh_thc_non_pregnant](/drugs/drug_cannabinoids/Cannabinoids_Kumar2025_oral_11_oh_thc_non_pregnant.md) | needs_review | disputed |
+| [cannabinoids](/drugs/drug_cannabinoids/) | [Kumar_2025 · oral_9_thc_gw15](/drugs/drug_cannabinoids/Cannabinoids_Kumar2025_oral_9_thc_gw15.md) | needs_review | disputed |
+| [cannabinoids](/drugs/drug_cannabinoids/) | [Kumar_2025 · oral_9_thc_gw25](/drugs/drug_cannabinoids/Cannabinoids_Kumar2025_oral_9_thc_gw25.md) | needs_review | disputed |
+| [cannabinoids](/drugs/drug_cannabinoids/) | [Kumar_2025 · oral_9_thc_gw40](/drugs/drug_cannabinoids/Cannabinoids_Kumar2025_oral_9_thc_gw40.md) | needs_review | disputed |
+| [cannabinoids](/drugs/drug_cannabinoids/) | [Kumar_2025 · oral_9_thc_non_pregnant](/drugs/drug_cannabinoids/Cannabinoids_Kumar2025_oral_9_thc_non_pregnant.md) | needs_review | disputed |
+| [cannabinoids](/drugs/drug_cannabinoids/) | [McGilveray_2005 · reference](/drugs/drug_cannabinoids/Cannabinoids_McGilveray2005_reference.md) | needs_review | disputed |
 | [cannabinoids](/drugs/drug_cannabinoids/) | [Ekstrand_2026 · reference](/drugs/drug_cannabinoids/Cannabinoids_Ekstrand2026_reference.md) | rejected | disputed |
 | [cannabinoids](/drugs/drug_cannabinoids/) | [Storgaard_2026 · reference](/drugs/drug_cannabinoids/Cannabinoids_Storgaard2026_reference.md) | rejected | disputed |
 | [canrenone](/drugs/drug_canrenone/) | [Ho_1984 · reference](/drugs/drug_canrenone/Canrenone_Ho1984_reference.md) | needs_review | disputed |
@@ -882,6 +1058,7 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [canrenone](/drugs/drug_canrenone/) | [Tatipalli_2021 · 6_years_female](/drugs/drug_canrenone/Canrenone_Tatipalli2021_6_years_female.md) | needs_review | disputed |
 | [canrenone](/drugs/drug_canrenone/) | [Tatipalli_2021 · 6_years_male](/drugs/drug_canrenone/Canrenone_Tatipalli2021_6_years_male.md) | needs_review | disputed |
 | [canrenone](/drugs/drug_canrenone/) | [Tatipalli_2021 · adults](/drugs/drug_canrenone/Canrenone_Tatipalli2021_adults.md) | needs_review | disputed |
+| [capecitabine](/drugs/drug_capecitabine/) | [SáezBelló_2019_PAGE · reference](/drugs/drug_capecitabine/Capecitabine_SezBell2019PAGE_reference.md) | extracted | disputed |
 | [capecitabine](/drugs/drug_capecitabine/) | [Blesch_2003 · reference](/drugs/drug_capecitabine/Capecitabine_Blesch2003_reference.md) | needs_review | disputed |
 | [capecitabine](/drugs/drug_capecitabine/) | [Schmulenson_2022 · reference](/drugs/drug_capecitabine/Capecitabine_Schmulenson2022_reference.md) | needs_review | disputed |
 | [capecitabine](/drugs/drug_capecitabine/) | [Sáez-Belló_2021 · population_pk_model_estimates_rse](/drugs/drug_capecitabine/Capecitabine_SezBell2021_population_pk_model_estimates_rse.md) | needs_review | disputed |
@@ -898,7 +1075,6 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [captopril](/drugs/drug_captopril/) | [Duchin_1982 · intravenous_dose_unchanged_captopril](/drugs/drug_captopril/Captopril_Duchin1982_intravenous_dose_unchanged_captopril.md) | needs_review | disputed |
 | [captopril](/drugs/drug_captopril/) | [Duchin_1982 · oral_dose_total_radioactivity](/drugs/drug_captopril/Captopril_Duchin1982_oral_dose_total_radioactivity.md) | needs_review | disputed |
 | [captopril](/drugs/drug_captopril/) | [Duchin_1982 · oral_dose_unchanged_captopril](/drugs/drug_captopril/Captopril_Duchin1982_oral_dose_unchanged_captopril.md) | needs_review | disputed |
-| [carbamazepine](/drugs/drug_carbamazepine/) | [Kudo_1999 · reference](/drugs/drug_carbamazepine/Carbamazepine_Kudo1999_reference.md) | needs_review | disputed |
 | [carbamazepine](/drugs/drug_carbamazepine/) | [Milovanovic_2016 · reference](/drugs/drug_carbamazepine/Carbamazepine_Milovanovic2016_reference.md) | needs_review | disputed |
 | [carbamazepine](/drugs/drug_carbamazepine/) | [Roberti_2021 · reference](/drugs/drug_carbamazepine/Carbamazepine_Roberti2021_reference.md) | needs_review | disputed |
 | [carbamazepine](/drugs/drug_carbamazepine/) | [Saruwatari_2010 · final_population_pharmacokinetic_model](/drugs/drug_carbamazepine/Carbamazepine_Saruwatari2010_final_population_pharmacokineti.md) | needs_review | disputed |
@@ -908,13 +1084,13 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [Carbinoxamine](/drugs/toxin_carbinoxamine/) | [Li_2018 · reference](/drugs/toxin_carbinoxamine/Carbinoxamine_Li2018_reference.md) | needs_review | disputed |
 | [Carbinoxamine](/drugs/toxin_carbinoxamine/) | [Stockis_1992 · reference](/drugs/toxin_carbinoxamine/Carbinoxamine_Stockis1992_reference.md) | rejected | disputed |
 | [carbon dioxide](/drugs/drug_carbon_dioxide/) | [Kazama_1996 · reference](/drugs/drug_carbon_dioxide/CarbonDioxide_Kazama1996_reference.md) | rejected | disputed |
-| [carboplatin](/drugs/drug_carboplatin/) | [Béguin_2024 · reference](/drugs/drug_carboplatin/Carboplatin_Bguin2024_reference.md) | simulated | disputed |
 | [carboplatin](/drugs/drug_carboplatin/) | [Gotoh_1991 · reference](/drugs/drug_carboplatin/Carboplatin_Gotoh1991_reference.md) | needs_review | disputed |
 | [carboplatin](/drugs/drug_carboplatin/) | [Moeung_2017 · reference](/drugs/drug_carboplatin/Carboplatin_Moeung2017_reference.md) | needs_review | disputed |
 | [carboplatin](/drugs/drug_carboplatin/) | [el-Yazigi_1989 · reference](/drugs/drug_carboplatin/Carboplatin_elYazigi1989_reference.md) | needs_review | disputed |
 | [carboplatin](/drugs/drug_carboplatin/) | [Gareau_2026 · reference](/drugs/drug_carboplatin/Carboplatin_Gareau2026_reference.md) | rejected | disputed |
 | [carboplatin](/drugs/drug_carboplatin/) | [Newell_1993 · reference](/drugs/drug_carboplatin/Carboplatin_Newell1993_reference.md) | rejected | disputed |
 | [cariprazine](/drugs/drug_cariprazine/) | [Periclou_2021 · reference](/drugs/drug_cariprazine/Cariprazine_Periclou2021_reference.md) | needs_review | disputed |
+| [carisoprodol](/drugs/drug_carisoprodol/) | [Calvo_2022 · reference](/drugs/drug_carisoprodol/Carisoprodol_Calvo2022_reference.md) | rejected | disputed |
 | [carisoprodol](/drugs/drug_carisoprodol/) | [Lewandowski_2017 · reference](/drugs/drug_carisoprodol/Carisoprodol_Lewandowski2017_reference.md) | rejected | disputed |
 | [Carmustine](/drugs/toxin_carmustine/) | [Levin_1978_2 · reference](/drugs/toxin_carmustine/Carmustine_Levin1978v2_reference.md) | simulated | disputed |
 | [Carmustine](/drugs/toxin_carmustine/) | [Russo_1981 · reference](/drugs/toxin_carmustine/Carmustine_Russo1981_reference.md) | simulated | disputed |
@@ -943,7 +1119,7 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [carvedilol](/drugs/drug_carvedilol/) | [Bertera_2009 · l_name_rats](/drugs/drug_carvedilol/Carvedilol_Bertera2009_l_name_rats.md) | rejected | disputed |
 | [carvedilol](/drugs/drug_carvedilol/) | [Bertera_2009 · l_name_rats_2](/drugs/drug_carvedilol/Carvedilol_Bertera2009_l_name_rats_2.md) | rejected | disputed |
 | [carvedilol](/drugs/drug_carvedilol/) | [Tarek_2026 · reference](/drugs/drug_carvedilol/Carvedilol_Tarek2026_reference.md) | rejected | disputed |
-| [Casirivimab](/drugs/drug_casirivimab/) | [Lin_2024 · reference](/drugs/drug_casirivimab/Casirivimab_Lin2024_reference.md) | rejected | disputed |
+| [Casirivimab](/drugs/drug_casirivimab/) | [Lin_2024 · reference](/drugs/drug_casirivimab/Casirivimab_Lin2024_reference.md) | needs_review | disputed |
 | [caspofungin](/drugs/drug_caspofungin/) | [Abdul-Aziz_2025 · reference](/drugs/drug_caspofungin/Caspofungin_AbdulAziz2025_reference.md) | needs_review | disputed |
 | [cefaclor](/drugs/drug_cefaclor/) | [Jeong_2021 · estimate](/drugs/drug_cefaclor/Cefaclor_Jeong2021_estimate.md) | needs_review | disputed |
 | [cefaclor](/drugs/drug_cefaclor/) | [Jeong_2021 · estimates](/drugs/drug_cefaclor/Cefaclor_Jeong2021_estimates.md) | needs_review | disputed |
@@ -963,6 +1139,7 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [cefazolin](/drugs/drug_cefazolin/) | [Alli_2023 · median](/drugs/drug_cefazolin/Cefazolin_Alli2023_median.md) | rejected | disputed |
 | [cefazolin](/drugs/drug_cefazolin/) | [Wassef_2026 · all](/drugs/drug_cefazolin/Cefazolin_Wassef2026_all.md) | rejected | disputed |
 | [cefazolin](/drugs/drug_cefazolin/) | [Wassef_2026 · dosage](/drugs/drug_cefazolin/Cefazolin_Wassef2026_dosage.md) | rejected | disputed |
+| [cefepime](/drugs/drug_cefepime/) | [Vollmer_2024_PAGE · reference](/drugs/drug_cefepime/Cefepime_Vollmer2024_reference.md) | extracted | disputed |
 | [cefepime](/drugs/drug_cefepime/) | [Principe_2022 · reference](/drugs/drug_cefepime/Cefepime_Principe2022_reference.md) | needs_review | disputed |
 | [cefepime](/drugs/drug_cefepime/) | [Valadez_2025 · reference](/drugs/drug_cefepime/Cefepime_Valadez2025_reference.md) | needs_review | disputed |
 | [cefepime](/drugs/drug_cefepime/) | [Barreto_2023 · reference](/drugs/drug_cefepime/Cefepime_Barreto2023_reference.md) | rejected | disputed |
@@ -981,14 +1158,15 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [cefoperazone](/drugs/drug_cefoperazone/) | [Soback_1989 · reference](/drugs/drug_cefoperazone/Cefoperazone_Soback1989_reference.md) | needs_review | disputed |
 | [cefoperazone](/drugs/drug_cefoperazone/) | [Zheng_2014 · reference](/drugs/drug_cefoperazone/Cefoperazone_Zheng2014_reference.md) | needs_review | disputed |
 | [cefoperazone](/drugs/drug_cefoperazone/) | [Zhou_2022 · reference](/drugs/drug_cefoperazone/Cefoperazone_Zhou2022_reference.md) | needs_review | disputed |
+| [cefotaxime](/drugs/drug_cefotaxime/) | [Shang_2022 · reference](/drugs/drug_cefotaxime/Cefotaxime_Shang2022_reference.md) | extracted | disputed |
 | [cefotaxime](/drugs/drug_cefotaxime/) | [Kemmerich_1983 · reference](/drugs/drug_cefotaxime/Cefotaxime_Kemmerich1983_reference.md) | needs_review | disputed |
 | [cefotaxime](/drugs/drug_cefotaxime/) | [Trang_1985 · model_dependent](/drugs/drug_cefotaxime/Cefotaxime_Trang1985_model_dependent.md) | needs_review | disputed |
 | [cefotaxime](/drugs/drug_cefotaxime/) | [Béranger_2018 · reference](/drugs/drug_cefotaxime/Cefotaxime_Branger2018_reference.md) | rejected | disputed |
-| [cefotaxime](/drugs/drug_cefotaxime/) | [Shang_2022 · reference](/drugs/drug_cefotaxime/Cefotaxime_Shang2022_reference.md) | rejected | disputed |
 | [cefotetan](/drugs/drug_cefotetan/) | [Sugiyama_1986 · reference](/drugs/drug_cefotetan/Cefotetan_Sugiyama1986_reference.md) | needs_review | disputed |
 | [cefotiam](/drugs/drug_cefotiam/) | [Konishi_1984 · reference](/drugs/drug_cefotiam/Cefotiam_Konishi1984_reference.md) | needs_review | disputed |
 | [cefotiam](/drugs/drug_cefotiam/) | [Shah_2019 · reference](/drugs/drug_cefotiam/Cefotiam_Shah2019_reference.md) | needs_review | disputed |
 | [cefotiam](/drugs/drug_cefotiam/) | [Momose_1982 · reference](/drugs/drug_cefotiam/Cefotiam_Momose1982_reference.md) | rejected | disputed |
+| [cefoxitin](/drugs/drug_cefoxitin/) | [Chabert_2022 · reference](/drugs/drug_cefoxitin/Cefoxitin_Chabert2022_reference.md) | needs_review | disputed |
 | [cefoxitin](/drugs/drug_cefoxitin/) | [Isla_2012 · reference](/drugs/drug_cefoxitin/Cefoxitin_Isla2012_reference.md) | needs_review | disputed |
 | [cefoxitin](/drugs/drug_cefoxitin/) | [Soback_1988 · reference](/drugs/drug_cefoxitin/Cefoxitin_Soback1988_reference.md) | needs_review | disputed |
 | [cefoxitin](/drugs/drug_cefoxitin/) | [Garcia_1981 · reference](/drugs/drug_cefoxitin/Cefoxitin_Garcia1981_reference.md) | rejected | disputed |
@@ -998,18 +1176,17 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [cefpirome](/drugs/drug_cefpirome/) | [Ogata_1991 · reference](/drugs/drug_cefpirome/Cefpirome_Ogata1991_reference.md) | rejected | disputed |
 | [cefpodoxime](/drugs/drug_cefpodoxime/) | [Linnehan_2024 · reference](/drugs/drug_cefpodoxime/Cefpodoxime_Linnehan2024_reference.md) | needs_review | disputed |
 | [cefsulodin](/drugs/drug_cefsulodin/) | [Gibson_1982 · reference](/drugs/drug_cefsulodin/Cefsulodin_Gibson1982_reference.md) | rejected | disputed |
+| [ceftaroline fosamil](/drugs/drug_ceftaroline_fosamil/) | [Adamiszak_2024_PAGE · reference](/drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_Adamiszak2024_reference.md) | extracted | disputed |
+| [ceftaroline fosamil](/drugs/drug_ceftaroline_fosamil/) | [EtgesHelfer_2021_PAGE · reference](/drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_EtgesHelfer2021_reference.md) | extracted | disputed |
 | [ceftaroline fosamil](/drugs/drug_ceftaroline_fosamil/) | [Adamiszak_2025 · reference](/drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_Adamiszak2025_reference.md) | needs_review | disputed |
+| [ceftazidime](/drugs/drug_ceftazidime/) | [SanzCodina_2023_PAGE · reference](/drugs/drug_ceftazidime/Ceftazidime_SanzCodina2023_reference.md) | extracted | disputed |
 | [ceftriaxone](/drugs/drug_ceftriaxone/) | [Alonso_2021 · reference](/drugs/drug_ceftriaxone/Ceftriaxone_Alonso2021_reference.md) | needs_review | disputed |
 | [ceftriaxone](/drugs/drug_ceftriaxone/) | [Kumar_2010 · reference](/drugs/drug_ceftriaxone/Ceftriaxone_Kumar2010_reference.md) | needs_review | disputed |
 | [ceftriaxone](/drugs/drug_ceftriaxone/) | [Meenks_2022 · reference](/drugs/drug_ceftriaxone/Ceftriaxone_Meenks2022_reference.md) | needs_review | disputed |
 | [ceftriaxone](/drugs/drug_ceftriaxone/) | [Patel_1981 · reference](/drugs/drug_ceftriaxone/Ceftriaxone_Patel1981_reference.md) | rejected | disputed |
 | [Ceftriaxone](/drugs/toxin_ceftriaxone/) | [Alasmari_2023 · ckd_moderate](/drugs/toxin_ceftriaxone/Ceftriaxone_Alasmari2023_ckd_moderate.md) | needs_review | disputed |
-| [Ceftriaxone](/drugs/toxin_ceftriaxone/) | [Alasmari_2023 · input_value](/drugs/toxin_ceftriaxone/Ceftriaxone_Alasmari2023_input_value.md) | needs_review | disputed |
 | [Ceftriaxone](/drugs/toxin_ceftriaxone/) | [Lee_2005 · reference](/drugs/toxin_ceftriaxone/Ceftriaxone_Lee2005_reference.md) | needs_review | disputed |
-| [Ceftriaxone](/drugs/toxin_ceftriaxone/) | [Nel_2026 · reference](/drugs/toxin_ceftriaxone/Ceftriaxone_Nel2026_reference.md) | needs_review | disputed |
 | [Ceftriaxone](/drugs/toxin_ceftriaxone/) | [Roubaud-Baudron_2025 · reference](/drugs/toxin_ceftriaxone/Ceftriaxone_RoubaudBaudron2025_reference.md) | needs_review | disputed |
-| [Ceftriaxone](/drugs/toxin_ceftriaxone/) | [Setiawan_2026 · reference](/drugs/toxin_ceftriaxone/Ceftriaxone_Setiawan2026_reference.md) | model_quarantined | disputed |
-| [Ceftriaxone](/drugs/toxin_ceftriaxone/) | [Standing_2018 · reference](/drugs/toxin_ceftriaxone/Ceftriaxone_Standing2018_reference.md) | needs_review | disputed |
 | [Ceftriaxone](/drugs/toxin_ceftriaxone/) | [Tang_2022 · reference](/drugs/toxin_ceftriaxone/Ceftriaxone_Tang2022_reference.md) | needs_review | disputed |
 | [Ceftriaxone](/drugs/toxin_ceftriaxone/) | [Boast_2024 · reference](/drugs/toxin_ceftriaxone/Ceftriaxone_Boast2024_reference.md) | rejected | disputed |
 | [Ceftriaxone](/drugs/toxin_ceftriaxone/) | [Fernández_2025 · reference](/drugs/toxin_ceftriaxone/Ceftriaxone_Fernndez2025_reference.md) | rejected | disputed |
@@ -1030,182 +1207,5 @@ An independent second reading of the paper disagrees on a structural parameter.
 | [Celecoxib](/drugs/toxin_celecoxib/) | [Mukesh_2023 · cel_na_pvp_va_assd](/drugs/toxin_celecoxib/Celecoxib_Mukesh2023_cel_na_pvp_va_assd.md) | simulated | disputed |
 | [Celecoxib](/drugs/toxin_celecoxib/) | [Mukesh_2023 · cel_pvp_va_asd](/drugs/toxin_celecoxib/Celecoxib_Mukesh2023_cel_pvp_va_asd.md) | simulated | disputed |
 | [Celecoxib](/drugs/toxin_celecoxib/) | [Mukesh_2023 · crystalline_cel](/drugs/toxin_celecoxib/Celecoxib_Mukesh2023_crystalline_cel.md) | simulated | disputed |
-| [Celecoxib](/drugs/toxin_celecoxib/) | [Zhu_2024 · celebrex](/drugs/toxin_celecoxib/Celecoxib_Zhu2024_celebrex.md) | simulated | disputed |
-| [Celecoxib](/drugs/toxin_celecoxib/) | [Zhu_2024 · cxb_nlcs](/drugs/toxin_celecoxib/Celecoxib_Zhu2024_cxb_nlcs.md) | simulated | disputed |
-| [Celecoxib](/drugs/toxin_celecoxib/) | [Hannam_2023 · reference](/drugs/toxin_celecoxib/Celecoxib_Hannam2023_reference.md) | needs_review | disputed |
-| [Celecoxib](/drugs/toxin_celecoxib/) | [Begum_2022 · cl](/drugs/toxin_celecoxib/Celecoxib_Begum2022_cl.md) | rejected | disputed |
-| [Celecoxib](/drugs/toxin_celecoxib/) | [Begum_2022 · cs](/drugs/toxin_celecoxib/Celecoxib_Begum2022_cs.md) | rejected | disputed |
-| [Celecoxib](/drugs/toxin_celecoxib/) | [Begum_2022 · dspcl](/drugs/toxin_celecoxib/Celecoxib_Begum2022_dspcl.md) | rejected | disputed |
-| [Celecoxib](/drugs/toxin_celecoxib/) | [Choi_2025 · reference](/drugs/toxin_celecoxib/Celecoxib_Choi2025_reference.md) | rejected | disputed |
-| [cemiplimab](/drugs/drug_cemiplimab/) | [Nguyen_2022 · mean_cv](/drugs/drug_cemiplimab/Cemiplimab_Nguyen2022_mean_cv.md) | needs_review | disputed |
-| [cenegermin](/drugs/drug_cenegermin/) | [Mattioli_2025 · reference](/drugs/drug_cenegermin/Cenegermin_Mattioli2025_reference.md) | rejected | disputed |
-| [Cephalosporin](/drugs/toxin_cephalosporin/) | [Harada_1976 · reference](/drugs/toxin_cephalosporin/Cephalosporin_Harada1976_reference.md) | rejected | disputed |
-| [Cephalosporin](/drugs/toxin_cephalosporin/) | [Kawaguchi_2022 · reference](/drugs/toxin_cephalosporin/Cephalosporin_Kawaguchi2022_reference.md) | rejected | disputed |
-| [Cephalosporin](/drugs/toxin_cephalosporin/) | [Wang_2019 · reference](/drugs/toxin_cephalosporin/Cephalosporin_Wang2019_reference.md) | rejected | disputed |
-| [Cephalosporin](/drugs/toxin_cephalosporin/) | [Zhi_2018 · reference](/drugs/toxin_cephalosporin/Cephalosporin_Zhi2018_reference.md) | rejected | disputed |
-| [cerivastatin](/drugs/drug_cerivastatin/) | [Mück_1997 · reference](/drugs/drug_cerivastatin/Cerivastatin_Mck1997_reference.md) | rejected | disputed |
-| [certolizumab pegol](/drugs/drug_certolizumab_pegol/) | [Menshykau_2024 · reference](/drugs/drug_certolizumab_pegol/CertolizumabPegol_Menshykau2024_reference.md) | needs_review | disputed |
-| [certolizumab pegol](/drugs/drug_certolizumab_pegol/) | [Wade_2015 · reference](/drugs/drug_certolizumab_pegol/CertolizumabPegol_Wade2015_reference.md) | needs_review | disputed |
-| [Cesium](/drugs/toxin_cesium/) | [Men_2021 · reference](/drugs/toxin_cesium/Cesium_Men2021_reference.md) | simulated | disputed |
-| [Cesium](/drugs/toxin_cesium/) | [Semioshkina_2007 · reference](/drugs/toxin_cesium/Cesium_Semioshkina2007_reference.md) | simulated | disputed |
-| [Cesium](/drugs/toxin_cesium/) | [Thomas_2018 · reference](/drugs/toxin_cesium/Cesium_Thomas2018_reference.md) | simulated | disputed |
-| [Cesium](/drugs/toxin_cesium/) | [Pouil_2018 · reference](/drugs/toxin_cesium/Cesium_Pouil2018_reference.md) | rejected | disputed |
-| [cetirizine](/drugs/drug_cetirizine/) | [Melander_2025 · reference](/drugs/drug_cetirizine/Cetirizine_Melander2025_reference.md) | needs_review | disputed |
-| [cetirizine](/drugs/drug_cetirizine/) | [Gupta_2006 · reference](/drugs/drug_cetirizine/Cetirizine_Gupta2006_reference.md) | rejected | disputed |
-| [cetirizine](/drugs/drug_cetirizine/) | [Hussein_2005 · reference](/drugs/drug_cetirizine/Cetirizine_Hussein2005_reference.md) | rejected | disputed |
-| [Cetirizine](/drugs/toxin_cetirizine/) | [Mahajan_2024 · reference](/drugs/toxin_cetirizine/Cetirizine_Mahajan2024_reference.md) | simulated | disputed |
-| [Cetirizine](/drugs/toxin_cetirizine/) | [Nordeng_2024 · reference](/drugs/toxin_cetirizine/Cetirizine_Nordeng2024_reference.md) | simulated | disputed |
-| [Cetirizine](/drugs/toxin_cetirizine/) | [Simons_1989 · reference](/drugs/toxin_cetirizine/Cetirizine_Simons1989_reference.md) | simulated | disputed |
-| [Cetirizine](/drugs/toxin_cetirizine/) | [Liu_2024 · reference](/drugs/toxin_cetirizine/Cetirizine_Liu2024_reference.md) | needs_review | disputed |
-| [Cetirizine](/drugs/toxin_cetirizine/) | [Melander_2025 · reference](/drugs/toxin_cetirizine/Cetirizine_Melander2025_reference.md) | needs_review | disputed |
-| [Cetirizine](/drugs/toxin_cetirizine/) | [Tillement_2003 · reference](/drugs/toxin_cetirizine/Cetirizine_Tillement2003_reference.md) | needs_review | disputed |
-| [Cetirizine](/drugs/toxin_cetirizine/) | [Gupta_2006 · reference](/drugs/toxin_cetirizine/Cetirizine_Gupta2006_reference.md) | rejected | disputed |
-| [Cetirizine](/drugs/toxin_cetirizine/) | [Hussein_2005 · reference](/drugs/toxin_cetirizine/Cetirizine_Hussein2005_reference.md) | rejected | disputed |
-| [Cetirizine](/drugs/toxin_cetirizine/) | [Noguchi_2017 · reference](/drugs/toxin_cetirizine/Cetirizine_Noguchi2017_reference.md) | rejected | disputed |
-| [cetuximab](/drugs/drug_cetuximab/) | [Pointreau_2016 · reference](/drugs/drug_cetuximab/Cetuximab_Pointreau2016_reference.md) | needs_review | disputed |
-| [cetuximab](/drugs/drug_cetuximab/) | [Delbaldo_2005 · reference](/drugs/drug_cetuximab/Cetuximab_Delbaldo2005_reference.md) | rejected | disputed |
-| [Chlorambucil](/drugs/toxin_chlorambucil/) | [Greig_1990 · reference](/drugs/toxin_chlorambucil/Chlorambucil_Greig1990_reference.md) | simulated | disputed |
-| [Chlorambucil](/drugs/toxin_chlorambucil/) | [Ehrsson_1984 · reference](/drugs/toxin_chlorambucil/Chlorambucil_Ehrsson1984_reference.md) | rejected | disputed |
-| [Chlorambucil](/drugs/toxin_chlorambucil/) | [Newell_1981 · reference](/drugs/toxin_chlorambucil/Chlorambucil_Newell1981_reference.md) | rejected | disputed |
-| [chloramphenicol](/drugs/drug_chloramphenicol/) | [Mayers_1991 · amikacin_in_serum](/drugs/drug_chloramphenicol/Chloramphenicol_Mayers1991_amikacin_in_serum.md) | rejected | disputed |
-| [chloramphenicol](/drugs/drug_chloramphenicol/) | [Mayers_1991 · aqueous_humor](/drugs/drug_chloramphenicol/Chloramphenicol_Mayers1991_aqueous_humor.md) | rejected | disputed |
-| [chloramphenicol](/drugs/drug_chloramphenicol/) | [Mayers_1991 · chloramphenicol_in_serum](/drugs/drug_chloramphenicol/Chloramphenicol_Mayers1991_chloramphenicol_in_serum.md) | rejected | disputed |
-| [Chloramphenicol](/drugs/toxin_chloramphenicol/) | [Wu_2022 · reference](/drugs/toxin_chloramphenicol/Chloramphenicol_Wu2022_reference.md) | simulated | disputed |
-| [Chloramphenicol](/drugs/toxin_chloramphenicol/) | [Cravedi_1985 · reference](/drugs/toxin_chloramphenicol/Chloramphenicol_Cravedi1985_reference.md) | rejected | disputed |
-| [Chlordiazepoxide](/drugs/toxin_chlordiazepoxide/) | [Greenblatt_1978_2 · reference](/drugs/toxin_chlordiazepoxide/Chlordiazepoxide_Greenblatt1978v2_reference.md) | simulated | disputed |
-| [Chlordiazepoxide](/drugs/toxin_chlordiazepoxide/) | [Morgan_1981 · reference](/drugs/toxin_chlordiazepoxide/Chlordiazepoxide_Morgan1981_reference.md) | needs_review | disputed |
-| [chlorhexidine](/drugs/drug_chlorhexidine/) | [Sherertz_1993 · reference](/drugs/drug_chlorhexidine/Chlorhexidine_Sherertz1993_reference.md) | needs_review | disputed |
-| [Chloride ion](/drugs/toxin_chloride_ion/) | [Adachi_2021 · reference](/drugs/toxin_chloride_ion/ChlorideIon_Adachi2021_reference.md) | needs_review | disputed |
-| [Chloride ion](/drugs/toxin_chloride_ion/) | [Smith_2005 · reference](/drugs/toxin_chloride_ion/ChlorideIon_Smith2005_reference.md) | rejected | disputed |
-| [Chloroprocaine](/drugs/toxin_chloroprocaine/) | [Allegri_2017 · reference](/drugs/toxin_chloroprocaine/Chloroprocaine_Allegri2017_reference.md) | rejected | disputed |
-| [chloroquine](/drugs/drug_chloroquine/) | [Yao_2021 · reference](/drugs/drug_chloroquine/Chloroquine_Yao2021_reference.md) | needs_review | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Chairat_2018 · reference](/drugs/toxin_chloroquine/Chloroquine_Chairat2018_reference.md) | needs_review | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Höglund_2016 · reference](/drugs/toxin_chloroquine/Chloroquine_Hglund2016_reference.md) | needs_review | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Kolli_2022 · arterial](/drugs/toxin_chloroquine/Chloroquine_Kolli2022_arterial.md) | needs_review | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Kolli_2022 · brain](/drugs/toxin_chloroquine/Chloroquine_Kolli2022_brain.md) | needs_review | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Kolli_2022 · gi](/drugs/toxin_chloroquine/Chloroquine_Kolli2022_gi.md) | needs_review | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Kolli_2022 · heart](/drugs/toxin_chloroquine/Chloroquine_Kolli2022_heart.md) | needs_review | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Kolli_2022 · human_70_kg](/drugs/toxin_chloroquine/Chloroquine_Kolli2022_human_70_kg.md) | needs_review | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Kolli_2022 · kidney](/drugs/toxin_chloroquine/Chloroquine_Kolli2022_kidney.md) | needs_review | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Kolli_2022 · liver](/drugs/toxin_chloroquine/Chloroquine_Kolli2022_liver.md) | needs_review | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Kolli_2022 · mouse_22_g](/drugs/toxin_chloroquine/Chloroquine_Kolli2022_mouse_22_g.md) | needs_review | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Kolli_2022 · muscle](/drugs/toxin_chloroquine/Chloroquine_Kolli2022_muscle.md) | needs_review | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Kolli_2022 · rat_250_g](/drugs/toxin_chloroquine/Chloroquine_Kolli2022_rat_250_g.md) | needs_review | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Kolli_2022 · remaining](/drugs/toxin_chloroquine/Chloroquine_Kolli2022_remaining.md) | needs_review | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Kolli_2022 · skin](/drugs/toxin_chloroquine/Chloroquine_Kolli2022_skin.md) | needs_review | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Kolli_2022 · spleen](/drugs/toxin_chloroquine/Chloroquine_Kolli2022_spleen.md) | needs_review | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Kolli_2022 · venous](/drugs/toxin_chloroquine/Chloroquine_Kolli2022_venous.md) | needs_review | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [White_1985 · reference](/drugs/toxin_chloroquine/Chloroquine_White1985_reference.md) | needs_review | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [White_2020 · reference](/drugs/toxin_chloroquine/Chloroquine_White2020_reference.md) | model_quarantined | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Abd-Rahman_2020 · plasma_samples_estimate](/drugs/toxin_chloroquine/Chloroquine_AbdRahman2020_plasma_samples_estimate.md) | rejected | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Abd-Rahman_2020 · whole_blood_samples_estimate](/drugs/toxin_chloroquine/Chloroquine_AbdRahman2020_whole_blood_samples_estimate.md) | rejected | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Chotsiri_2022 · azithromycin_pharmacokinetics_typical_valuea_rseb](/drugs/toxin_chloroquine/Chloroquine_Chotsiri2022_azithromycin_pharmacokinetics_typic.md) | rejected | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Cui_2020 · obvious_ratio_in_rat](/drugs/toxin_chloroquine/Chloroquine_Cui2020_obvious_ratio_in_rat.md) | rejected | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Cui_2020 · predicted_ratio_in_human](/drugs/toxin_chloroquine/Chloroquine_Cui2020_predicted_ratio_in_human.md) | rejected | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Cui_2020 · ratio](/drugs/toxin_chloroquine/Chloroquine_Cui2020_ratio.md) | rejected | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Cui_2020 · tissue_half_life_day](/drugs/toxin_chloroquine/Chloroquine_Cui2020_tissue_half_life_day.md) | rejected | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Rowland_2020 · reference](/drugs/toxin_chloroquine/Chloroquine_Rowland2020_reference.md) | rejected | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Salako_1987 · reference](/drugs/toxin_chloroquine/Chloroquine_Salako1987_reference.md) | rejected | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Smit_2020 · reference](/drugs/toxin_chloroquine/Chloroquine_Smit2020_reference.md) | rejected | disputed |
-| [Chloroquine](/drugs/toxin_chloroquine/) | [Watson_2020 · reference](/drugs/toxin_chloroquine/Chloroquine_Watson2020_reference.md) | rejected | disputed |
-| [chloroxylenol](/drugs/drug_chloroxylenol/) | [Dorantes_1992 · reference](/drugs/drug_chloroxylenol/Chloroxylenol_Dorantes1992_reference.md) | needs_review | disputed |
-| [chlorpromazine](/drugs/drug_chlorpromazine/) | [Nielsen_1983 · reference](/drugs/drug_chlorpromazine/Chlorpromazine_Nielsen1983_reference.md) | needs_review | disputed |
-| [Chlorpromazine](/drugs/toxin_chlorpromazine/) | [Yang_2025 · reference](/drugs/toxin_chlorpromazine/Chlorpromazine_Yang2025_reference.md) | rejected | disputed |
-| [chlortetracycline](/drugs/drug_chlortetracycline/) | [Reinbold_2010 · reference](/drugs/drug_chlortetracycline/Chlortetracycline_Reinbold2010_reference.md) | needs_review | disputed |
-| [chlorzoxazone](/drugs/drug_chlorzoxazone/) | [Zhou_2011 · reference](/drugs/drug_chlorzoxazone/Chlorzoxazone_Zhou2011_reference.md) | needs_review | disputed |
-| [cholic acid](/drugs/drug_cholic_acid/) | [Quarfordt_1973 · reference](/drugs/drug_cholic_acid/CholicAcid_Quarfordt1973_reference.md) | rejected | disputed |
-| [choline theophyllinate](/drugs/drug_choline_theophyllinate/) | [Mondal_1990 · reference](/drugs/drug_choline_theophyllinate/CholineTheophyllinate_Mondal1990_reference.md) | rejected | disputed |
-| [ciclesonide](/drugs/drug_ciclesonide/) | [Xu_2010 · reference](/drugs/drug_ciclesonide/Ciclesonide_Xu2010_reference.md) | needs_review | disputed |
-| [ciclesonide](/drugs/drug_ciclesonide/) | [Rohatagi_2003 · reference](/drugs/drug_ciclesonide/Ciclesonide_Rohatagi2003_reference.md) | rejected | disputed |
-| [Ciclopirox](/drugs/toxin_ciclopirox/) | [Kellner_1981 · reference](/drugs/toxin_ciclopirox/Ciclopirox_Kellner1981_reference.md) | simulated | disputed |
-| [Ciclopirox](/drugs/toxin_ciclopirox/) | [Li_2024 · reference](/drugs/toxin_ciclopirox/Ciclopirox_Li2024_reference.md) | rejected | disputed |
-| [cilazapril](/drugs/drug_cilazapril/) | [Ding_2000 · reference](/drugs/drug_cilazapril/Cilazapril_Ding2000_reference.md) | needs_review | disputed |
-| [cilazapril](/drugs/drug_cilazapril/) | [Meredith_1989 · reference](/drugs/drug_cilazapril/Cilazapril_Meredith1989_reference.md) | needs_review | disputed |
-| [cilazapril](/drugs/drug_cilazapril/) | [Williams_1989 · after_cilazapril_mean](/drugs/drug_cilazapril/Cilazapril_Williams1989_after_cilazapril_mean.md) | needs_review | disputed |
-| [cilazapril](/drugs/drug_cilazapril/) | [Williams_1989 · after_cilazaprilat_mean](/drugs/drug_cilazapril/Cilazapril_Williams1989_after_cilazaprilat_mean.md) | needs_review | disputed |
-| [cilazapril](/drugs/drug_cilazapril/) | [Williams_1989 · reference](/drugs/drug_cilazapril/Cilazapril_Williams1989_reference.md) | needs_review | disputed |
-| [cilazapril](/drugs/drug_cilazapril/) | [Williams_1989_2 · reference](/drugs/drug_cilazapril/Cilazapril_Williams1989v2_reference.md) | needs_review | disputed |
-| [cilazapril](/drugs/drug_cilazapril/) | [Williams_1990 · eighth_dose](/drugs/drug_cilazapril/Cilazapril_Williams1990_eighth_dose.md) | needs_review | disputed |
-| [cilazapril](/drugs/drug_cilazapril/) | [Williams_1990 · first_dose](/drugs/drug_cilazapril/Cilazapril_Williams1990_first_dose.md) | needs_review | disputed |
-| [cilazapril](/drugs/drug_cilazapril/) | [Anderson_1996 · caucasian](/drugs/drug_cilazapril/Cilazapril_Anderson1996_caucasian.md) | rejected | disputed |
-| [cilazapril](/drugs/drug_cilazapril/) | [Anderson_1996 · chinese](/drugs/drug_cilazapril/Cilazapril_Anderson1996_chinese.md) | rejected | disputed |
-| [cilazapril](/drugs/drug_cilazapril/) | [Gross_1993 · reference](/drugs/drug_cilazapril/Cilazapril_Gross1993_reference.md) | rejected | disputed |
-| [Cilgavimab](/drugs/drug_cilgavimab/) | [Bender_2025 · tixagevimab_cilgavimab_im_placebo](/drugs/drug_cilgavimab/Cilgavimab_Bender2025_tixagevimab_cilgavimab_im_placebo.md) | rejected | disputed |
-| [Cilgavimab](/drugs/drug_cilgavimab/) | [Clegg_2024 · azd7442](/drugs/drug_cilgavimab/Cilgavimab_Clegg2024_azd7442.md) | rejected | disputed |
-| [Cilgavimab](/drugs/drug_cilgavimab/) | [Clegg_2024 · cilgavimab](/drugs/drug_cilgavimab/Cilgavimab_Clegg2024_cilgavimab.md) | rejected | disputed |
-| [cilostazol](/drugs/drug_cilostazol/) | [Lee_2014 · reference](/drugs/drug_cilostazol/Cilostazol_Lee2014_reference.md) | rejected | disputed |
-| [cilostazol](/drugs/drug_cilostazol/) | [Yoo_2010 · reference](/drugs/drug_cilostazol/Cilostazol_Yoo2010_reference.md) | rejected | disputed |
-| [ciltacabtagene autoleucel](/drugs/drug_ciltacabtagene_autoleucel/) | [Wu_2022 · reference](/drugs/drug_ciltacabtagene_autoleucel/CiltacabtageneAutoleucel_Wu2022_reference.md) | rejected | disputed |
-| [Cimetidine](/drugs/toxin_cimetidine/) | [Salem_2022 · reference](/drugs/toxin_cimetidine/Cimetidine_Salem2022_reference.md) | needs_review | disputed |
-| [Cimetidine](/drugs/toxin_cimetidine/) | [Burt_2016 · reference](/drugs/toxin_cimetidine/Cimetidine_Burt2016_reference.md) | rejected | disputed |
-| [cinacalcet](/drugs/drug_cinacalcet/) | [Chen_2019 · reference](/drugs/drug_cinacalcet/Cinacalcet_Chen2019_reference.md) | rejected | disputed |
-| [cinoxacin](/drugs/drug_cinoxacin/) | [Barbhaiya_1982 · reference](/drugs/drug_cinoxacin/Cinoxacin_Barbhaiya1982_reference.md) | needs_review | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Forrest_1993 · reference](/drugs/drug_ciprofloxacin/Ciprofloxacin_Forrest1993_reference.md) | needs_review | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Guo_2005 · bath_treatment](/drugs/drug_ciprofloxacin/Ciprofloxacin_Guo2005_bath_treatment.md) | needs_review | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Hirt_2021 · building_dataset](/drugs/drug_ciprofloxacin/Ciprofloxacin_Hirt2021_building_dataset.md) | needs_review | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Höffken_1985 · 100_mg_i_v](/drugs/drug_ciprofloxacin/Ciprofloxacin_Hffken1985_100_mg_i_v.md) | needs_review | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Junkert_2024 · reference](/drugs/drug_ciprofloxacin/Ciprofloxacin_Junkert2024_reference.md) | needs_review | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Papich_2012 · geometric_mean](/drugs/drug_ciprofloxacin/Ciprofloxacin_Papich2012_geometric_mean.md) | needs_review | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Papich_2017 · reference](/drugs/drug_ciprofloxacin/Ciprofloxacin_Papich2017_reference.md) | needs_review | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Sassen_2020 · reference](/drugs/drug_ciprofloxacin/Ciprofloxacin_Sassen2020_reference.md) | needs_review | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Wingender_1984 · reference](/drugs/drug_ciprofloxacin/Ciprofloxacin_Wingender1984_reference.md) | needs_review | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Xiao_2018 · 10_mg_kg](/drugs/drug_ciprofloxacin/Ciprofloxacin_Xiao2018_10_mg_kg.md) | needs_review | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Xiao_2018 · 1_mg_kg](/drugs/drug_ciprofloxacin/Ciprofloxacin_Xiao2018_1_mg_kg.md) | needs_review | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Xiao_2018 · 20_mg_kg](/drugs/drug_ciprofloxacin/Ciprofloxacin_Xiao2018_20_mg_kg.md) | needs_review | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Xiao_2018 · blood](/drugs/drug_ciprofloxacin/Ciprofloxacin_Xiao2018_blood.md) | needs_review | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Xiao_2018 · liver](/drugs/drug_ciprofloxacin/Ciprofloxacin_Xiao2018_liver.md) | needs_review | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Xiao_2018 · lung](/drugs/drug_ciprofloxacin/Ciprofloxacin_Xiao2018_lung.md) | needs_review | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Šíma_2022 · reference](/drugs/drug_ciprofloxacin/Ciprofloxacin_ma2022_reference.md) | needs_review | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Abadia_1995 · reference](/drugs/drug_ciprofloxacin/Ciprofloxacin_Abadia1995_reference.md) | rejected | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Ambros_2025 · reference](/drugs/drug_ciprofloxacin/Ciprofloxacin_Ambros2025_reference.md) | rejected | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Cattrall_2019 · reference](/drugs/drug_ciprofloxacin/Ciprofloxacin_Cattrall2019_reference.md) | rejected | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Di_2004 · reference](/drugs/drug_ciprofloxacin/Ciprofloxacin_Di2004_reference.md) | rejected | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Dowling_1995 · reference](/drugs/drug_ciprofloxacin/Ciprofloxacin_Dowling1995_reference.md) | rejected | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Lode_1988 · ciprofloxacin](/drugs/drug_ciprofloxacin/Ciprofloxacin_Lode1988_ciprofloxacin.md) | rejected | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Lode_1988 · ofloxacin](/drugs/drug_ciprofloxacin/Ciprofloxacin_Lode1988_ofloxacin.md) | rejected | disputed |
-| [ciprofloxacin](/drugs/drug_ciprofloxacin/) | [Santavy_2023 · reference](/drugs/drug_ciprofloxacin/Ciprofloxacin_Santavy2023_reference.md) | rejected | disputed |
-| [Ciprofloxacin](/drugs/toxin_ciprofloxacin/) | [Ambros_2025 · enrofloxacin_ciprofloxacin_median](/drugs/toxin_ciprofloxacin/Ciprofloxacin_Ambros2025_enrofloxacin_ciprofloxacin_median.md) | needs_review | disputed |
-| [Ciprofloxacin](/drugs/toxin_ciprofloxacin/) | [Facchin_2018 · reference](/drugs/toxin_ciprofloxacin/Ciprofloxacin_Facchin2018_reference.md) | needs_review | disputed |
-| [Ciprofloxacin](/drugs/toxin_ciprofloxacin/) | [Meesters_2018 · reference](/drugs/toxin_ciprofloxacin/Ciprofloxacin_Meesters2018_reference.md) | needs_review | disputed |
-| [Ciprofloxacin](/drugs/toxin_ciprofloxacin/) | [Petkova_2023 · reference](/drugs/toxin_ciprofloxacin/Ciprofloxacin_Petkova2023_reference.md) | needs_review | disputed |
-| [Ciprofloxacin](/drugs/toxin_ciprofloxacin/) | [Salem_2022 · reference](/drugs/toxin_ciprofloxacin/Ciprofloxacin_Salem2022_reference.md) | needs_review | disputed |
-| [Ciprofloxacin](/drugs/toxin_ciprofloxacin/) | [Schlender_2018 · ciprofloxacin_pbpk_model_model_input_value](/drugs/toxin_ciprofloxacin/Ciprofloxacin_Schlender2018_ciprofloxacin_pbpk_model_model_i.md) | needs_review | disputed |
-| [Ciprofloxacin](/drugs/toxin_ciprofloxacin/) | [Ambros_2025 · enrofloxacin_median](/drugs/toxin_ciprofloxacin/Ciprofloxacin_Ambros2025_enrofloxacin_median.md) | rejected | disputed |
-| [Ciprofloxacin](/drugs/toxin_ciprofloxacin/) | [Ambros_2025 · estimate](/drugs/toxin_ciprofloxacin/Ciprofloxacin_Ambros2025_estimate.md) | rejected | disputed |
-| [Ciprofloxacin](/drugs/toxin_ciprofloxacin/) | [Balbas-Martinez_2019 · reference](/drugs/toxin_ciprofloxacin/Ciprofloxacin_BalbasMartinez2019_reference.md) | rejected | disputed |
-| [cisapride](/drugs/drug_cisapride/) | [Preechagoon_1999 · reference](/drugs/drug_cisapride/Cisapride_Preechagoon1999_reference.md) | needs_review | disputed |
-| [cisapride](/drugs/drug_cisapride/) | [Michiels_1987 · reference](/drugs/drug_cisapride/Cisapride_Michiels1987_reference.md) | rejected | disputed |
-| [cisapride](/drugs/drug_cisapride/) | [Odoul_2002 · reference](/drugs/drug_cisapride/Cisapride_Odoul2002_reference.md) | rejected | disputed |
-| [Cisapride](/drugs/toxin_cisapride/) | [Cook_1997 · reference](/drugs/toxin_cisapride/Cisapride_Cook1997_reference.md) | simulated | disputed |
-| [Cisapride](/drugs/toxin_cisapride/) | [Gladziwa_1991 · reference](/drugs/toxin_cisapride/Cisapride_Gladziwa1991_reference.md) | needs_review | disputed |
-| [Cisapride](/drugs/toxin_cisapride/) | [Odoul_2002 · reference](/drugs/toxin_cisapride/Cisapride_Odoul2002_reference.md) | needs_review | disputed |
-| [cisatracurium](/drugs/drug_cisatracurium/) | [Tran_1998 · reference](/drugs/drug_cisatracurium/Cisatracurium_Tran1998_reference.md) | needs_review | disputed |
-| [cisatracurium](/drugs/drug_cisatracurium/) | [Boyd_1996 · reference](/drugs/drug_cisatracurium/Cisatracurium_Boyd1996_reference.md) | rejected | disputed |
-| [cisplatin](/drugs/drug_cisplatin/) | [Morita-Ogawa_2020 · reference](/drugs/drug_cisplatin/Cisplatin_MoritaOgawa2020_reference.md) | simulated | disputed |
-| [cisplatin](/drugs/drug_cisplatin/) | [Bonetti_1994 · reference](/drugs/drug_cisplatin/Cisplatin_Bonetti1994_reference.md) | needs_review | disputed |
-| [cisplatin](/drugs/drug_cisplatin/) | [Erdlenbruch_2001 · reference](/drugs/drug_cisplatin/Cisplatin_Erdlenbruch2001_reference.md) | needs_review | disputed |
-| [cisplatin](/drugs/drug_cisplatin/) | [Nagai_1998 · reference](/drugs/drug_cisplatin/Cisplatin_Nagai1998_reference.md) | needs_review | disputed |
-| [cisplatin](/drugs/drug_cisplatin/) | [Urien_2004 · reference](/drugs/drug_cisplatin/Cisplatin_Urien2004_reference.md) | needs_review | disputed |
-| [Cisplatin](/drugs/toxin_cisplatin/) | [Morrison_1986 · reference](/drugs/toxin_cisplatin/Cisplatin_Morrison1986_reference.md) | simulated | disputed |
-| [Cisplatin](/drugs/toxin_cisplatin/) | [Schneider_2025 · reference](/drugs/toxin_cisplatin/Cisplatin_Schneider2025_reference.md) | simulated | disputed |
-| [Cisplatin](/drugs/toxin_cisplatin/) | [Terranova_2021 · reference](/drugs/toxin_cisplatin/Cisplatin_Terranova2021_reference.md) | simulated | disputed |
-| [Cisplatin](/drugs/toxin_cisplatin/) | [Arshad_2020 · reference](/drugs/toxin_cisplatin/Cisplatin_Arshad2020_reference.md) | needs_review | disputed |
-| [Cisplatin](/drugs/toxin_cisplatin/) | [Aguiar_2022 · reference](/drugs/toxin_cisplatin/Cisplatin_Aguiar2022_reference.md) | rejected | disputed |
-| [Cisplatin](/drugs/toxin_cisplatin/) | [Imbs_2016 · reference](/drugs/toxin_cisplatin/Cisplatin_Imbs2016_reference.md) | rejected | disputed |
-| [Cisplatin](/drugs/toxin_cisplatin/) | [Nagai_1998 · reference](/drugs/toxin_cisplatin/Cisplatin_Nagai1998_reference.md) | rejected | disputed |
-| [Cisplatin](/drugs/toxin_cisplatin/) | [Royer_2012 · reference](/drugs/toxin_cisplatin/Cisplatin_Royer2012_reference.md) | rejected | disputed |
-| [Cisplatin](/drugs/toxin_cisplatin/) | [Wang_2003 · reference](/drugs/toxin_cisplatin/Cisplatin_Wang2003_reference.md) | rejected | disputed |
-| [Cisplatin](/drugs/toxin_cisplatin/) | [Zang_2024 · reference](/drugs/toxin_cisplatin/Cisplatin_Zang2024_reference.md) | rejected | disputed |
-| [citalopram](/drugs/drug_citalopram/) | [Akil_2016 · reference](/drugs/drug_citalopram/Citalopram_Akil2016_reference.md) | rejected | disputed |
-| [citalopram](/drugs/drug_citalopram/) | [Weisskopf_2020 · estimate](/drugs/drug_citalopram/Citalopram_Weisskopf2020_estimate.md) | rejected | disputed |
-| [citalopram](/drugs/drug_citalopram/) | [Weisskopf_2020 · model_for_scit_sdcit_in_plasma](/drugs/drug_citalopram/Citalopram_Weisskopf2020_model_for_scit_sdcit_in_plasma.md) | rejected | disputed |
-| [citalopram](/drugs/drug_citalopram/) | [Weisskopf_2020 · model_for_scit_sdcit_in_plasma_breast_milk](/drugs/drug_citalopram/Citalopram_Weisskopf2020_model_for_scit_sdcit_in_plasma_brea.md) | rejected | disputed |
-| [cladribine](/drugs/drug_cladribine/) | [Lindemalm_2005 · reference](/drugs/drug_cladribine/Cladribine_Lindemalm2005_reference.md) | needs_review | disputed |
-| [cladribine](/drugs/drug_cladribine/) | [Sonderegger_2000 · reference](/drugs/drug_cladribine/Cladribine_Sonderegger2000_reference.md) | needs_review | disputed |
-| [cladribine](/drugs/drug_cladribine/) | [Kearns_1994 · reference](/drugs/drug_cladribine/Cladribine_Kearns1994_reference.md) | rejected | disputed |
-| [Cladribine](/drugs/toxin_cladribine/) | [Alessi-Severini_1995 · reference](/drugs/toxin_cladribine/Cladribine_AlessiSeverini1995_reference.md) | simulated | disputed |
-| [Cladribine](/drugs/toxin_cladribine/) | [Juliusson_2011 · reference](/drugs/toxin_cladribine/Cladribine_Juliusson2011_reference.md) | simulated | disputed |
-| [Cladribine](/drugs/toxin_cladribine/) | [Liliemark_1997 · reference](/drugs/toxin_cladribine/Cladribine_Liliemark1997_reference.md) | needs_review | disputed |
-| [Cladribine](/drugs/toxin_cladribine/) | [Lindemalm_2005 · population_average_estimate](/drugs/toxin_cladribine/Cladribine_Lindemalm2005_population_average_estimate.md) | needs_review | disputed |
 
 <p class="pnote">Continued on <a href="#/review/disputed-2">disputed-2</a></p>

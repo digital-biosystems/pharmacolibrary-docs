@@ -102,7 +102,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
@@ -113,11 +113,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[auc0-t]` | 29.10 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[auc0‐t]` |  | 29.1 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[auc0-t]` |  | 29.10 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[c max]` | 7.96 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[c max]` |  | 7.96 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[mrt0-t]` | 9.77 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[mrt0‐t]` |  | 9.77 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[mrt0-t]` |  | 9.77 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[t 1/2ka]` | 0.666 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[t 1/2ka]` |  | 0.666 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[t 1/2z]` | 6.84 |  | only_one_extracted |
@@ -174,5 +174,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bthiamphenicol%5D%20Thiamphenicol_Fang2013_reference&body=Drug%3A%20thiamphenicol%0ARecord%3A%20Thiamphenicol_Fang2013_reference%0APaper%3A%20Fang_2013%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_thiamphenicol/Thiamphenicol_Fang2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bthiamphenicol%5D%20Thiamphenicol_Fang2013_reference&amp;body=Drug%3A%20thiamphenicol%0ARecord%3A%20Thiamphenicol_Fang2013_reference%0APaper%3A%20Fang_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_thiamphenicol%2FThiamphenicol_Fang2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 10:12 UTC</sub>

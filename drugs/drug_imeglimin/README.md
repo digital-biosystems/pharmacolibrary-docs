@@ -47,7 +47,7 @@ Imeglimin is an oral anti-diabetic medication used to treat diabetes mellitus. I
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 21:20 | 3:26 | 1/0/0 | 0/0/0 | 0/0/0 | 288,893/11,074 | einfracz / qwen3.8-27b | 13 | 2/14 | 13/0 | 0 |
+| 2026-12-07 12:16 | 0:01 | 1/0/0 | 0/0/0 | 0/0/0 | 1,728/86 | einfracz / qwen3.8-27b | 13 | 2/14 | 13/0 | 0 |
 
 ## Coverage
 
@@ -58,15 +58,13 @@ Imeglimin is an oral anti-diabetic medication used to treat diabetes mellitus. I
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Kitamura_2023.pdf` | Kitamura A et al., Pharmacokinetics and Safety of Imeglimi…, Journal of clinical pharmac… (2023) | popPK | 8 | [10.1002/jcph.2218](https://doi.org/10.1002/jcph.2218) | [36847203](https://pubmed.ncbi.nlm.nih.gov/36847203) | The paper reports PK data for imeglimin, but specific numeric parameter values (Cmax, AUC, Clearance) are only described qualitatively (e.g., "higher," "decreased") without the actual figures provided in the evidence. |
-| `Fouqueray_2020.pdf` | Fouqueray P et al., Imeglimin Does Not Induce Clinically Re…, Clinical pharmacokinetics (2020) | popPK | 6 | [10.1007/s40262-020-00886-y](https://doi.org/10.1007/s40262-020-00886-y) | [32270440](https://pubmed.ncbi.nlm.nih.gov/32270440) | The study is a DDI study for imeglimin in humans, but the abstract only reports comparative changes and PK parameters for the co-administered drugs (metformin/sitagliptin), with no numeric imeglimin parameter values provided in the evidence. |
-| `Clémence_2020.pdf` | Clémence C et al., In Vitro Investigation, Pharmacokinetic…, Drug metabolism and disposi… (2020) | popPK | 5 | [10.1124/dmd.120.000154](https://doi.org/10.1124/dmd.120.000154) | [33020063](https://pubmed.ncbi.nlm.nih.gov/33020063) | The paper is a comprehensive PK/dosimetry study of imeglimin, but the provided evidence (abstract) only contains qualitative descriptions (e.g., "absorption was good 50%-80%") and lacks specific numeric PK parameters like CL, V, or ka. |
+| `Mezzalana_2021_PAGE.pdf` | Enrica Mezzalana et al., Population pharmacokinetic modelling an…, PAGE (2021) | popPK | 10 |  |  | The paper describes a population PK model for imeglimin in humans but does not provide the specific numeric parameter estimates (CL, V, Q, ka) in the text, likely presenting them as visualized in figures or tables not included in the evidence. |
 
-<sub>queue written 2026-10-07 21:18 UTC</sub>
+<sub>queue written 2026-12-07 12:16 UTC</sub>
 
 ## Screened and excluded
 
@@ -105,6 +103,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Lu_2026 | irrelevant | 0 | 0 | The paper is a neuroscience study on traumatic brain injury in mice where imeglimin is used as a mechanistic probe (ELF1 inhibitor), and no pharmacokinetic parameters (CL, V, t1/2) are reported. |
 | popPK | Mansour_2026 | irrelevant | 0 | 0 | The paper describes an analytical HPLC method for quantifying imeglimin and its degradation products, not a pharmacokinetic study reporting disposition parameters. |
 | PD | Mansour_2026 | not_relevant | 0 | 0 | The paper describes a stability-indicating HPLC method for quantifying imeglimin in tablets and does not contain any pharmacodynamic, exposure-response, or dose-response data. |
+| popPK | Mezzalana_2021_PAGE | relevant | 10 | 3 | The paper describes a population PK model for imeglimin in humans but does not provide the specific numeric parameter estimates (CL, V, Q, ka) in the text, likely presenting them as visualized in figures or tables not included in the evidence. |
 | popPK | Mima_2023 | irrelevant | 2 | 0 | This is a small case series focusing on safety and efficacy (glycemic control) in dialysis patients, reporting no quantitative pharmacokinetic parameters (CL, V, etc.) for imeglimin. |
 | popPK | Molloy_2023 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of Fasiglifam (TAK-875), not imeglimin. |
 | popPK | Nihei_2026 | irrelevant | 1 | 0 | The paper is a preclinical efficacy study evaluating the neuroprotective effects of imeglimin in diabetic rats, and it does not report pharmacokinetic disposition parameters such as clearance, volume of distribution, or half-life. |

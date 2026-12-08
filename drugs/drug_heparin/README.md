@@ -30,6 +30,7 @@ Heparin is a blood anticoagulant used to treat heart attacks, unstable angina, p
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates INR_BASE, A…</sub> | [Edrich_2015_nlmixr2lib](drugs/drug_heparin/Heparin_Edrich2015_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Edrich (2015) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Lanoiselée_2026_reference](drugs/drug_heparin/Heparin_Lanoisele2026_reference.md) | — | 1-compartment (no model) | 2 | Lanoiselée J et al., Optimising protamine dosing for heparin…, British journal of anaesthe… (2026) | [10.1016/j.bja.2025.11.057](https://doi.org/10.1016/j.bja.2025.11.057) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Salem_2022_reference](drugs/drug_heparin/Heparin_Salem2022_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Salem AM et al., Reassessing the Pediatric Dosing Recomm…, Journal of clinical pharmac… (2022) | [10.1002/jcph.2007](https://doi.org/10.1002/jcph.2007) |
 
@@ -37,9 +38,22 @@ Heparin is a blood anticoagulant used to treat heart attacks, unstable angina, p
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [AlSallami_2015_PAGE_aPTT](drugs/drug_heparin/pd_AlSallami_2015_PAGE_aPTT.md) | activated partial thromboplastin time ← unfractionated heparin · direct linear effect | — | Hesham S Al-Sallami et al., Development of a population pharmacokin…, PAGE (2015) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [AlSallami_2017_ACoP_2_aPTT](drugs/drug_heparin/pd_AlSallami_2017_ACoP_2_aPTT.md) | activated partial thromboplastin time ← unfractionated heparin · direct linear effect | — | Hesham S Al-Sallami et al., The use of fat-free mass to describe th… (2017) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Delavenne_2017_ACT](drugs/drug_heparin/pd_Delavenne_2017_ACT.md) | activated clotting time biomarker turnover ← heparin | — | Delavenne X et al., Pharmacokinetic/pharmacodynamic model f…, British journal of anaesthe… (2017) | [10.1093/bja/aex044](https://doi.org/10.1093/bja/aex044) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Delavenne_2017_anti_Xa](drugs/drug_heparin/pd_Delavenne_2017_anti_Xa.md) | anti-factor Xa activity biomarker turnover ← heparin | — | Delavenne X et al., Pharmacokinetic/pharmacodynamic model f…, British journal of anaesthe… (2017) | [10.1093/bja/aex044](https://doi.org/10.1093/bja/aex044) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Salem_2022_aPTT](drugs/drug_heparin/pd_Salem_2022_aPTT.md) | activated partial thromboplastin time ← unfractionated heparin · direct linear effect | ▶ model + simulator | Salem AM et al., Reassessing the Pediatric Dosing Recomm…, Journal of clinical pharmac… (2022) | [10.1002/jcph.2007](https://doi.org/10.1002/jcph.2007) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=heparin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: F10 (inhibitor), FGF1 (activator), FGF19 (activator), FGF2 (activator), FGF4 (activator), FGFR1 (activator), FGFR2 (activator), FGFR4 (unknown), HGF (allosteric modulator), HPSE (substrate), PF4 (allosteric modulator), SELP (inhibitor), SERPINC1 (potentiator).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,39 +67,38 @@ Heparin is a blood anticoagulant used to treat heart attacks, unstable angina, p
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 18:11 | 2:21 | 2/0/0 | 3/0/0 | 0/0/0 | 126,854/7,016 | einfracz / qwen3.8-27b | 19 | 10/9 | 17/2 | 0 |
+| 2026-12-08 03:08 | 0:07 | 3/0/0 | 5/0/0 | 0/0/0 | 6,251/1,092 | einfracz / qwen3.8-27b | 19 | 10/9 | 17/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 462 matched, 70 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Abe_2013.pdf` | Abe S et al., Low-molecular-weight heparin pharmacoki…, International journal of cl… (2013) | popPK | 10 | [10.5414/CP201858](https://doi.org/10.5414/CP201858) | [23587152](https://pubmed.ncbi.nlm.nih.gov/23587152) | The paper reports a population PK model for dalteparin (LMWH), but the specific numeric parameter values are not present in the provided abstract text. |
-| `Delavenne_2017.pdf` | Delavenne X et al., Pharmacokinetic/pharmacodynamic model f…, British journal of anaesthe… (2017) | popPK | 10 | [10.1093/bja/aex044](https://doi.org/10.1093/bja/aex044) | [28510738](https://pubmed.ncbi.nlm.nih.gov/28510738) | The paper describes a population PK/PD model for heparin, but the specific numeric parameter values (CL, V, Q, etc.) are not listed in the provided abstract/evidence. |
-| `Gibert_2024.pdf` | Gibert A et al., Factors Influencing Unfractionated Hepa…, Clinical pharmacokinetics (2024) | popPK | 10 | [10.1007/s40262-023-01334-3](https://doi.org/10.1007/s40262-023-01334-3) | [38169065](https://pubmed.ncbi.nlm.nih.gov/38169065) | The study describes a population pharmacokinetic model for heparin and identifies covariates for clearance and volume, but specific numeric parameter values are not present in the provided evidence text. |
-| `Salem_2022.pdf` | Salem AM et al., Reassessing the Pediatric Dosing Recomm…, Journal of clinical pharmac… (2022) | popPK | 10 | [10.1002/jcph.2007](https://doi.org/10.1002/jcph.2007) | [34816442](https://pubmed.ncbi.nlm.nih.gov/34816442) | The study is a population PK/PD modeling study for heparin in pediatric humans and explicitly reports numeric values for clearance and volume of distribution in the abstract. |
-| `Konecki_2024.pdf` | Konecki C et al., Population pharmacokinetics of unfracti…, Biomedicine & pharmacothera… (2024) | popPK | 9 | [10.1016/j.biopha.2024.117700](https://doi.org/10.1016/j.biopha.2024.117700) | [39571244](https://pubmed.ncbi.nlm.nih.gov/39571244) | The paper describes a population PK-PD model for heparin, but the specific numeric parameter estimates (clearance, volume, etc.) are not provided in the extracted evidence. |
+| `AlSallami_2017_ACoP_2.pdf` | Hesham S Al-Sallami et al., The use of fat-free mass to describe th… (2017) | popPK | 9 |  |  | The paper describes a population pharmacokinetic-pharmacodynamic (PKPD) model for unfractionated heparin in children, but specific numeric parameter values (CL, V, etc.) are not provided in the extracted abstract evidence. |
 | `Bosch_2016.pdf` | Bosch R et al., A PK-PD model-based assessment of sugam…, European journal of pharmac… (2016) | pd | 5 | [10.1016/j.ejps.2015.12.028](https://doi.org/10.1016/j.ejps.2015.12.028) | [26747019](https://www.ncbi.nlm.nih.gov/pubmed/26747019) | metadata signals extractable PD data (PK-PD) |
 | `Jung_2024.pdf` | Jung D et al., Pharmacokinetics of Human Plasma-Derive…, Journal of clinical pharmac… (2024) | pd | 5 | [10.1002/jcph.2493](https://doi.org/10.1002/jcph.2493) | [38953605](https://www.ncbi.nlm.nih.gov/pubmed/38953605) | metadata signals extractable PD data (turnovermodel) |
 | `Robson_2000.pdf` | Robson R, The use of bivalirudin in patients with…, The Journal of invasive car… (2000) | pd | 5 |  | [11156732](https://www.ncbi.nlm.nih.gov/pubmed/11156732) | metadata signals extractable PD data (Emax) |
 | `Schmitt_2015.pdf` | Schmitt C et al., Absence of pharmacodynamic interaction…, Journal of cardiovascular p… (2015) | pd | 5 | [10.1097/FJC.0000000000000211](https://doi.org/10.1097/FJC.0000000000000211) | [25602360](https://www.ncbi.nlm.nih.gov/pubmed/25602360) | metadata signals extractable PD data (Emax) |
 | `Nahar_2014.pdf` | Nahar R et al., CYP2C9, VKORC1, CYP4F2, ABCB1 and F5 va…, Pharmacological reports : PR (2014) | pgx | 5 | [10.1016/j.pharep.2013.09.006](https://doi.org/10.1016/j.pharep.2013.09.006) | [24911077](https://www.ncbi.nlm.nih.gov/pubmed/24911077) | metadata signals extractable PGX data (CYP2C9) |
 
-<sub>queue written 2026-10-07 18:10 UTC</sub>
+<sub>queue written 2026-12-08 03:08 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Abe_2013 | relevant | 10 | 2 | The paper reports a population PK model for dalteparin (LMWH), but the specific numeric parameter values are not present in the provided abstract text. |
+| popPK | AlSallami_2014_ACoP | relevant | 9 | 2 | The study is a population PK model of heparin in humans, but the specific numeric parameter estimates (CL, V, etc.) are not present in the provided abstract text. |
+| popPK | AlSallami_2015_PAGE | relevant | 10 | 2 | The paper describes a population pharmacokinetic model for heparin in children, but the extracted evidence is an abstract summary that lacks the specific numeric parameter estimates (CL, V, etc.) typically found in the results section or supplementary material. |
+| popPK | AlSallami_2017_ACoP_2 | relevant | 9 | 0 | The paper describes a population pharmacokinetic-pharmacodynamic (PKPD) model for unfractionated heparin in children, but specific numeric parameter values (CL, V, etc.) are not provided in the extracted abstract evidence. |
 | PGx | Aldiban_2022 | not_relevant | 0 | 0 | The paper reports pharmacogenomics for warfarin, not heparin. |
 | PGx | Baldo_2023 | not_relevant | 0 | 0 | The paper discusses general adverse drug reactions in anesthesia and pharmacogenomics (CYP, HLA) but does not report any pharmacogenomic effects on the PK or PD of heparin. |
 | popPK | Bosch_2016 | irrelevant | 0 | 0 | The study focuses on the pharmacodynamic effects of sugammadex on coagulation parameters, using heparin only as a co-administered background therapy rather than as the subject of pharmacokinetic modeling. |
@@ -99,6 +112,7 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Eljilany_2021 | not_relevant | 0 | 0 | The paper investigates warfarin pharmacogenetics, not heparin. |
 | PGx | Galvan_2019 | not_relevant | 0 | 0 | The paper investigates the interaction between PCSK9, LDL, and cell-surface heparin-like molecules (HSPGs), not the pharmacokinetics or pharmacodynamics of the drug heparin. |
 | PGx | Gao_1995 | not_relevant | 0 | 0 | The paper describes a protein engineering experiment involving the SOD enzyme binding to heparin, rather than a pharmacogenomic study of heparin's pharmacokinetics or pharmacodynamics. |
+| popPK | Gibert_2023_PAGE | relevant | 10 | 0 | The paper describes a population PK/PD model for heparin in humans, but the specific numeric parameter estimates are not present in the provided evidence. |
 | popPK | Gibert_2024 | relevant | 10 | 2 | The study describes a population pharmacokinetic model for heparin and identifies covariates for clearance and volume, but specific numeric parameter values are not present in the provided evidence text. |
 | popPK | Gouin-Thibault_2024 | irrelevant | 1 | 8 | The study reports population pharmacokinetic parameters (clearance, volume, ka) for the specific drug tinzaparin, not for heparin. |
 | PGx | Hernandez-Suarez_2016 | not_relevant | 0 | 0 | The paper discusses the pharmacogenomics of warfarin, not heparin. |

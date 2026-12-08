@@ -31,12 +31,16 @@ Alasmari F, Alasmari MS, Muwainea HM, Alomar HA, Alasmari AF, Alsanea S et al. P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_ceftriaxone cl_ceftriaxone v_ceftriaxone kabs_ceftriaxone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T½ [h] | t1/2z | 7.67 | h |
 | Clearance [mL/min] | CL | 16.10 | mL/min |
 | median Vd (children of 1–6 years) | V | 0.399 | L/kg |
 | KASC, h−1 | kabs | 0.764 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_ceftriaxone/Ceftriaxone_Alasmari2023_healthy/Ceftriaxone_Alasmari2023_healthy_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -152,6 +156,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_ceftriaxone/Ceftriaxone_Alasmari2023_healthy/Ceftriaxone_Alasmari2023_healthy_matlab_simbio.zip" download>Ceftriaxone_Alasmari2023_healthy_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_ceftriaxone/Ceftriaxone_Alasmari2023_healthy/Ceftriaxone_Alasmari2023_healthy_sbml.zip" download>Ceftriaxone_Alasmari2023_healthy_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_ceftriaxone/Ceftriaxone_Alasmari2023_healthy/Ceftriaxone_Alasmari2023_healthy_cellml.zip" download>Ceftriaxone_Alasmari2023_healthy_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -211,5 +216,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bceftriaxone%5D%20Ceftriaxone_Alasmari2023_healthy&body=Drug%3A%20ceftriaxone%0ARecord%3A%20Ceftriaxone_Alasmari2023_healthy%0APaper%3A%20Alasmari_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ceftriaxone/Ceftriaxone_Alasmari2023_healthy%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bceftriaxone%5D%20Ceftriaxone_Alasmari2023_healthy&amp;body=Drug%3A%20ceftriaxone%0ARecord%3A%20Ceftriaxone_Alasmari2023_healthy%0APaper%3A%20Alasmari_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ceftriaxone%2FCeftriaxone_Alasmari2023_healthy%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 02:28 UTC</sub>

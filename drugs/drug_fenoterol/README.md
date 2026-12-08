@@ -25,11 +25,24 @@ Fenoterol is a beta-2 adrenergic agonist used as a bronchodilator for conditions
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Blackhall_1983_FEV](drugs/drug_fenoterol/pd_Blackhall_1983_FEV.md) | forced expiratory volume ← fenoterol · direct log-linear effect | — | Blackhall MI et al., A dose-response study on fenoterol (Ber…, Developmental pharmacology… (1983) | [10.1159/000457340](https://doi.org/10.1159/000457340) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Drescher_2017_ACoP_AW](drugs/drug_fenoterol/pd_Drescher_2017_ACoP_AW.md) | airway resistance ← fenoterol · direct Emax (saturable) effect | — | Drescher Stefanie et al., A Pharmacodynamic driven model which in… (2017) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Drescher_2017_ACoP_HR](drugs/drug_fenoterol/pd_Drescher_2017_ACoP_HR.md) | heart rate ← fenoterol · indirect response — drug inhibits the production of heart rate | — | Drescher Stefanie et al., A Pharmacodynamic driven model which in… (2017) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Drescher_2017_ACoP_IGV](drugs/drug_fenoterol/pd_Drescher_2017_ACoP_IGV.md) | intrathoracic gas volume ← fenoterol · direct Emax (saturable) effect | — | Drescher Stefanie et al., A Pharmacodynamic driven model which in… (2017) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Suissa_1994_asthma_death](drugs/drug_fenoterol/pd_Suissa_1994_asthma_death.md) | asthma death ← fenoterol · time-to-event model | — | Suissa S et al., A cohort analysis of excess mortality i…, American journal of respira… (1994) | [10.1164/ajrccm.149.3.8118625](https://doi.org/10.1164/ajrccm.149.3.8118625) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Herington_2015_Ca2_mobilization](drugs/drug_fenoterol/pd_Herington_2015_Ca2_mobilization.md) | Intracellular Ca2+ mobilization (OT-induced) ← fenoterol hydrobromide · direct sigmoid Emax (Hill) effect | — | Herington JL et al., High-Throughput Screening of Myometrial…, PloS one (2015) | [10.1371/journal.pone.0143243](https://doi.org/10.1371/journal.pone.0143243) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Herington_2015_Contractility_AUC](drugs/drug_fenoterol/pd_Herington_2015_Contractility_AUC.md) | Uterine myometrial contractility (AUC) ← fenoterol hydrobromide · direct sigmoid Emax (Hill) effect | — | Herington JL et al., High-Throughput Screening of Myometrial…, PloS one (2015) | [10.1371/journal.pone.0143243](https://doi.org/10.1371/journal.pone.0143243) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Herington_2015_Contractility_Amplitude](drugs/drug_fenoterol/pd_Herington_2015_Contractility_Amplitude.md) | Uterine myometrial contractility (Amplitude) ← fenoterol hydrobromide · direct sigmoid Emax (Hill) effect | — | Herington JL et al., High-Throughput Screening of Myometrial…, PloS one (2015) | [10.1371/journal.pone.0143243](https://doi.org/10.1371/journal.pone.0143243) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Herington_2015_Contractility_Frequency](drugs/drug_fenoterol/pd_Herington_2015_Contractility_Frequency.md) | Uterine myometrial contractility (Frequency) ← fenoterol hydrobromide · direct sigmoid Emax (Hill) effect | — | Herington JL et al., High-Throughput Screening of Myometrial…, PloS one (2015) | [10.1371/journal.pone.0143243](https://doi.org/10.1371/journal.pone.0143243) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=fenoterol).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ADRB1 (target), ADRB2 (target), ADRB3 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -43,7 +56,7 @@ Fenoterol is a beta-2 adrenergic agonist used as a bronchodilator for conditions
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 08:25 | 8:18 | 0/1/0 | 2/4/0 | 0/0/0 | 266,955/9,340 | einfracz / qwen3.8-27b | 8 | 0/7 | 8/0 | 0 |
+| 2026-12-08 02:59 | 0:19 | 0/1/0 | 5/4/0 | 0/0/0 | 6,476/2,255 | einfracz / qwen3.8-27b | 8 | 0/7 | 8/0 | 0 |
 
 ## Coverage
 
@@ -54,14 +67,11 @@ Fenoterol is a beta-2 adrenergic agonist used as a bronchodilator for conditions
 
 ## Full-text requests
 
-_19 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Hochhaus_1992_2.pdf` | Hochhaus G et al., Pharmacokinetic/dynamic correlation of…, Pharmaceutical research (1992) | popPK | 10 | [10.1023/a:1015839430269](https://doi.org/10.1023/a:1015839430269) | [1614958](https://pubmed.ncbi.nlm.nih.gov/1614958) | The study reports quantitative PK parameters (half-life, Vss, CL, bioavailability) for fenoterol in humans within the text. |
-| `Warnke_1992.pdf` | Warnke K et al., The pharmacokinetics of the beta 2-adre…, European journal of clinica… (1992) | popPK | 10 | [10.1007/BF02284970](https://doi.org/10.1007/BF02284970) | [1493852](https://pubmed.ncbi.nlm.nih.gov/1493852) | The study reports quantitative disposition parameters (clearance, volume of distribution, and half-lives) for fenoterol in healthy women, with all numeric values present in the text. |
-| `Bouillon_1996.pdf` | Bouillon T et al., Concentration-effect relationship of th…, European journal of clinica… (1996) | popPK | 9 | [10.1007/s002280050177](https://doi.org/10.1007/s002280050177) | [8911881](https://pubmed.ncbi.nlm.nih.gov/8911881) | The study reports a linear two-compartment PK model for fenoterol, but the abstract provides specific numeric values only for pharmacodynamic parameters (heart rate, potassium), while the specific PK parameter estimates (CL, V, etc.) are described as "estimated" without explicit numerical listing in the provided text. |
-| `Schmidt_1998.pdf` | Schmidt EW, Pharmacokinetics of beta2-sympathomimet…, Wiadomosci lekarskie (Warsa… (1998) | popPK | 5 |  | [9608824](https://pubmed.ncbi.nlm.nih.gov/9608824) | The paper describes a three-compartmental model and qualitative PK concepts for fenoterol, but the provided evidence contains no specific numeric parameter values (CL, V, t1/2, ka). |
+| `Drescher_2017_ACoP.pdf` | Drescher Stefanie et al., A Pharmacodynamic driven model which in… (2017) | popPK | 8 |  |  | The paper describes a PK/PD model for fenoterol but does not report specific numeric values for disposition parameters (CL, V, etc.) in the provided text. |
 | `Boulton_1996.pdf` | Boulton DW et al., Enantioselective disposition of albuter…, Clinical reviews in allergy… (1996) | pd | 5 | [10.1007/BF02772207](https://doi.org/10.1007/BF02772207) | [8866176](https://www.ncbi.nlm.nih.gov/pubmed/8866176) | metadata signals extractable PD data (concentration-effect) |
 | `Advenier_1985.pdf` | Advenier C et al., The guinea-pig isolated bronchus for th…, British journal of pharmaco… (1985) | pd | 4 | [10.1111/j.1476-5381.1985.tb08905.x](https://doi.org/10.1111/j.1476-5381.1985.tb08905.x) | [4052734](https://www.ncbi.nlm.nih.gov/pubmed/4052734) | metadata signals extractable PD data (EC50) |
 | `Bremner_1996.pdf` | Bremner P et al., Partial vs full beta-receptor agonism.…, Chest (1996) | pd | 4 | [10.1378/chest.109.4.957](https://doi.org/10.1378/chest.109.4.957) | [8635377](https://www.ncbi.nlm.nih.gov/pubmed/8635377) | metadata signals extractable PD data (Emax) |
@@ -78,7 +88,7 @@ _19 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Gilibili_2026.pdf` | Gilibili RR et al., Investigating organic cation transporte…, Drug metabolism and disposi… (2026) | pgx | 8 | [10.1016/j.dmd.2025.100220](https://doi.org/10.1016/j.dmd.2025.100220) | [41529637](https://www.ncbi.nlm.nih.gov/pubmed/41529637) | metadata signals extractable PGX data (SLC22A1, PK/PD-context) |
 | `Morse_2020.pdf` | Morse BL et al., Pharmacokinetics of Organic Cation Tran…, Drug metabolism and disposi… (2020) | pgx | 8 | [10.1124/dmd.119.088781](https://doi.org/10.1124/dmd.119.088781) | [31771949](https://www.ncbi.nlm.nih.gov/pubmed/31771949) | metadata signals extractable PGX data (SLC22A1, PK/PD-context) |
 
-<sub>queue written 2026-10-07 08:23 UTC</sub>
+<sub>queue written 2026-12-08 02:59 UTC</sub>
 
 ## Screened and excluded
 
@@ -92,6 +102,7 @@ _19 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Burgaud_1992 | irrelevant | 0 | 0 | The study is an in-vitro pharmacodynamic assessment of bronchodilator action in guinea pigs and does not report any pharmacokinetic parameters for fenoterol. |
 | popPK | Chulak_1995 | irrelevant | 0 | 0 | The study investigates the mechanism of bradykinin on noradrenaline release in rat atria, with fenoterol used only as a pharmacological tool agent, not a subject of PK analysis. |
 | popPK | Delhaye_1983 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological assessment of receptor potency (Kact/Ki) and intrinsic activity, not a pharmacokinetic study of fenoterol's disposition. |
+| popPK | Drescher_2017_ACoP | irrelevant | 8 | 0 | The paper describes a PK/PD model for fenoterol but does not report specific numeric values for disposition parameters (CL, V, etc.) in the provided text. |
 | popPK | Figueroa_2009 | irrelevant | 0 | 0 | The study investigates mechanistic pharmacology (NO/cGMP pathway activation) and hemodynamic responses in rats, containing no pharmacokinetic parameters (CL, V, t1/2) for fenoterol. |
 | PGx | Gilibili_2026 | not_relevant | 0 | 0 | The study investigates drug-drug interactions mediated by OCT1 transporters, not pharmacogenomic effects (gene variants) on fenoterol PK/PD. |
 | popPK | Goldie_1984 | irrelevant | 0 | 0 | The study is an in vitro pharmacological assay measuring bronchial relaxation, not a pharmacokinetic study reporting disposition parameters. |

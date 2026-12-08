@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Triclopyr&quot;,&quot;href&quot;:&quot;drugs/toxin_triclopyr/&quot;},{&quot;label&quot;:&quot;Carmichael_1989 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Triclopyr_Timchalk1990_reference&quot;,&quot;label&quot;:&quot;Timchalk_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triclopyr/Triclopyr_Timchalk1990_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triclopyr_Timchalk1997_reference&quot;,&quot;label&quot;:&quot;Timchalk_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triclopyr/Triclopyr_Timchalk1997_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triclopyr_Barron1991_reference&quot;,&quot;label&quot;:&quot;Barron_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triclopyr/Triclopyr_Barron1991_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Triclopyr_Timchalk1990_reference&quot;,&quot;label&quot;:&quot;Timchalk_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triclopyr/Triclopyr_Timchalk1990_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triclopyr_Timchalk1997_reference&quot;,&quot;label&quot;:&quot;Timchalk_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triclopyr/Triclopyr_Timchalk1997_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triclopyr_Barron1991_reference&quot;,&quot;label&quot;:&quot;Barron_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_triclopyr/Triclopyr_Barron1991_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Triclopyr’s unchanged excreted amount, Ae, is 1.37 without a unit, and its retention disposition is incomplete because A1 and A2 are missing.
 
 <div class="pk-model-meta" hidden drug="Triclopyr" model-id="Triclopyr_Carmichael1989_reference" status="needs_review" stale="false" population="human volunteers" measured-compound="Triclopyr" parameterization="mechanistic" topology="retention"></div>
 
@@ -50,7 +50,13 @@ Carmichael NG, Nolan RJ, Perkins JM, Davies R, Warrington SJ. Oral and dermal ph
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**Triclopyr’s unchanged excreted amount, Ae, is 1.37 without a unit, and its retention disposition is incomplete because A1 and A2 are missing.**
+
+The record reports Ae as 1.37 with no unit, so the value cannot be converted or used. The retention disposition is incomplete because A1 and A2 are missing. Only the abstract was read, so reported summary statistics stood in for a fitted model. Extracted — triclopyr: t1/2α 1.3 h, t1/2β 5.1 h, Ae 1.37, Fab 1.65.
+
+<sub>reviewed by gpt-6-luna</sub>
 
 ### All parameter columns
 
@@ -120,6 +126,7 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -4,11 +4,11 @@
 
 # Casirivimab — `Casirivimab_Lin2024_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q49 unit units ([luminosity] / [length] ** 2) vs 1 / [time].
+> parameter(s) whose unit cannot belong to their code left out: 'KA: Absorption rate constant (1/day)' 0.2183 units ≠ Q49.
 
-<div class="pk-model-meta" hidden drug="Casirivimab" model-id="Casirivimab_Lin2024_reference" status="rejected" stale="false" population="pediatric and adult non-infected individuals and SARS-CoV-2 infected patients or household contacts" measured-compound="casirivimab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="Casirivimab" model-id="Casirivimab_Lin2024_reference" status="needs_review" stale="false" population="pediatric and adult non-infected individuals and SARS-CoV-2 infected patients or household contacts" measured-compound="casirivimab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Lin KJ, Turner KC, Rosario M, Harnisch LO, Davis JD, DiCioccio AT. Population Pharmacokinetics of Casirivimab and Imdevimab in Pediatric and Adult Non-Infected Individuals, Pediatric and Adult Ambulatory or Hospitalized Patients or Household Contacts of Patients Infected with SARS-COV-2. Pharmaceutical research 41(10):1933–1949 (2024).
@@ -18,7 +18,7 @@ Lin KJ, Turner KC, Rosario M, Harnisch LO, Davis JD, DiCioccio AT. Population Ph
 
 **Population:** pediatric and adult non-infected individuals and SARS-CoV-2 infected patients or household contacts · condition SARS-CoV-2 infection / non-infected · age group mixed · n = 7598.
 
-**Dosing:** 300, 600, 1200, 8000 mg, iv and sc, multiple, every 672 h.
+**Dosing:** 300, 600, 1200, 8000 mg, iv, sc, single.
 
 **Dosed compound ≠ measured compound:** dosed casirivimab + imdevimab, measured casirivimab.
 
@@ -26,34 +26,27 @@ Lin KJ, Turner KC, Rosario M, Harnisch LO, Davis JD, DiCioccio AT. Population Ph
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted, plus 5 covariate effects.  
+**Parameters:** 5 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_casirivimab v1_casirivimab q_casirivimab v2_casirivimab kabs_casirivimab fab_casirivimab equation_variable_casirivimab theta_q314_weight_casirivimab theta_v1_weight_casirivimab theta_q314_race_casirivimab theta_q314_sex_casirivimab theta_v1_albumin_casirivimab"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_casirivimab v1_casirivimab q_casirivimab v2_casirivimab fab_casirivimab"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
-| CL: Clearance (L/day) | CL | 0.2359 | L/day | 1.533 |
-| Vc: Central volume of distribution (L) | V1 | 3.823 | L | 1.025 |
-| Q: Intercompartmental clearance (L/day) | Q | 0.4029 | L/day | 4.604 |
-| Vp: Peripheral volume of distribution (L) | V2 | 3.199 | L | 1.771 |
-| KA: Absorption rate constant (1/day) | kabs | 0.2354 | units | 6.648 |
-| Bioavailability | Fab | 0.6617 | units | 1.208 |
-| Objective function | equation variable | -56426.6 | units | -56426.6 |
-| theta_q314_weight | theta_q314_weight | 0.7959 |  | 2.577 |
-| theta_v1_weight | theta_v1_weight | 0.5392 |  | 4.457 |
-| theta_q314_race | theta_q314_race | -0.09478 |  | 12.72 |
-| theta_q314_sex | theta_q314_sex | -0.08783 |  | 16.13 |
-| theta_v1_albumin | theta_v1_albumin | -0.4167 |  | 9.225 |
+| CL: Clearance (L/day) | CL | 0.1926 | L/day | 1.533 |
+| Vc: Central volume of distribution (L) | V1 | 3.9170 | L | 1.025 |
+| Q: Intercompartmental clearance (L/day) | Q | 0.4131 | L/day | 4.604 |
+| Vp: Peripheral volume of distribution (L) | V2 | 3.065 | L | 1.771 |
+| Bioavailability | Fab | 0.72 | units | 1.208 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_casirivimab/Casirivimab_Lin2024_reference/Casirivimab_Lin2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.543). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.543). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,9 +56,9 @@ Lin KJ, Turner KC, Rosario M, Harnisch LO, Davis JD, DiCioccio AT. Population Ph
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q49 unit units ([luminosity] / [length] ** 2) vs 1 / [time].**
+**parameter(s) whose unit cannot belong to their code left out: 'KA: Absorption rate constant (1/day)' 0.2183 units ≠ Q49.**
 
-A reported unit could not be converted (kabs, Fab and equation variable), so that value has no SI equivalent. Extracted — casirivimab: CL 0.236 L/day, V1 3.82 L, Q 0.403 L/day, V2 3.2 L, kabs 0.235 units, Fab 0.662 units.
+A reported unit could not be converted (Fab), so that value has no SI equivalent. Extracted — casirivimab: CL 0.193 L/day, V1 3.92 L, Q 0.413 L/day, V2 3.06 L, Fab 0.72 units.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has casirivimab, the second reading casirivimab and imdevimab; it also differs on 15 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -75,18 +68,11 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source |
 |---|---|---|---|---|---|---|---|---|---|
-| CL: Clearance (L/day) | `Q22` · CL | 0.2359 | L/day | 2.73e-09 | m3/s | l/d | 1.533 | llm_confirmed (0.6) | Tab2:row2:col1, Tab2:row2:col2, Tab2:row2:col3, Tab2:row2:col4 |
-| Vc: Central volume of distribution (L) | `Q63` · V1 | 3.823 | L | 0.003823 | m3 | l | 1.025 | boundary_compartment (0.9) | Tab2:row3:col1, Tab2:row3:col2, Tab2:row3:col3, Tab2:row3:col4 |
-| Q: Intercompartmental clearance (L/day) | `Q30` · Q | 0.4029 | L/day | 4.663e-09 | m3/s | l/d | 4.604 | llm_confirmed (0.6) | Tab2:row4:col1, Tab2:row4:col2, Tab2:row4:col3, Tab2:row4:col4 |
-| Vp: Peripheral volume of distribution (L) | `Q64` · V2 | 3.199 | L | 0.003199 | m3 | l | 1.771 | boundary_compartment (0.9) | Tab2:row5:col1, Tab2:row5:col2, Tab2:row5:col3, Tab2:row5:col4 |
-| KA: Absorption rate constant (1/day) | `Q49` · kabs | 0.2354 | units |  |  | units | 6.648 | llm_confirmed (0.6) | Tab2:row6:col1, Tab2:row6:col2, Tab2:row6:col3, Tab2:row6:col4 |
-| Bioavailability | `Q40` · Fab | 0.6617 | units |  |  |  | 1.208 | exact (1) | Tab2:row7:col1, Tab2:row7:col2, Tab2:row7:col3, Tab2:row7:col4 |
-| Objective function | `Q900` · equation variable | -56426.6 | units |  |  | units | -56426.6 | llm (0.6) | Tab2:row28:col1, Tab2:row28:col2, Tab2:row28:col3, Tab2:row28:col4, Tab2:row28:col5, Tab2:row28:col6 |
-| theta_q314_weight | `Q900` · theta_q314_weight | 0.7959 |  |  |  |  | 2.577 |  | Tab2:row8:col1, Tab2:row8:col2, Tab2:row8:col3, Tab2:row8:col4 |
-| theta_v1_weight | `Q900` · theta_v1_weight | 0.5392 |  |  |  |  | 4.457 |  | Tab2:row9:col1, Tab2:row9:col2, Tab2:row9:col3, Tab2:row9:col4 |
-| theta_q314_race | `Q900` · theta_q314_race | -0.09478 |  |  |  |  | 12.72 |  | Tab2:row12:col1, Tab2:row12:col2, Tab2:row12:col3, Tab2:row12:col4 |
-| theta_q314_sex | `Q900` · theta_q314_sex | -0.08783 |  |  |  |  | 16.13 |  | Tab2:row21:col1, Tab2:row21:col2, Tab2:row21:col3, Tab2:row21:col4 |
-| theta_v1_albumin | `Q900` · theta_v1_albumin | -0.4167 |  |  |  |  | 9.225 |  | Tab2:row22:col1, Tab2:row22:col2, Tab2:row22:col3, Tab2:row22:col4 |
+| CL: Clearance (L/day) | `Q22` · CL | 0.1926 | L/day | 2.229e-09 | m3/s | l/d | 1.533 | llm_confirmed (0.6) | Tab2:row2:col1, Tab2:row2:col2, Tab2:row2:col3, Tab2:row2:col4 |
+| Vc: Central volume of distribution (L) | `Q63` · V1 | 3.9170 | L | 0.003917 | m3 | l | 1.025 | boundary_compartment (0.9) | Tab2:row3:col1, Tab2:row3:col2, Tab2:row3:col3, Tab2:row3:col4 |
+| Q: Intercompartmental clearance (L/day) | `Q30` · Q | 0.4131 | L/day | 4.781e-09 | m3/s | l/d | 4.604 | llm_confirmed (0.6) | Tab2:row4:col1, Tab2:row4:col2, Tab2:row4:col3, Tab2:row4:col4 |
+| Vp: Peripheral volume of distribution (L) | `Q64` · V2 | 3.065 | L | 0.003065 | m3 | l | 1.771 | boundary_compartment (0.9) | Tab2:row5:col1, Tab2:row5:col2, Tab2:row5:col3, Tab2:row5:col4 |
+| Bioavailability | `Q40` · Fab | 0.72 | units |  |  |  | 1.208 | exact (1) | Tab2:row7:col1, Tab2:row7:col2, Tab2:row7:col3, Tab2:row7:col4 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -97,25 +83,27 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 
 **Interpretation flags:**
 - unit_dimension_mismatch: 'KA: Absorption rate constant (1/day)' → Q49 (unit '[luminosity] / [length] ** 2' vs ontology '1 / [time]') — route to review
+- 'KA: Absorption rate constant (1/day)' left out of the parameters: its unit 'units' cannot be Q49 (kabs) — see dimension_conflicts
+- dropped unlinked row (NIL): 'Weight on CL' — extend the ontology if this is a real PK parameter (source ['Tab2:row8:col1', 'Tab2:row8:col2', 'Tab2:row8:col3', 'Tab2:row8:col4'])
+- dropped unlinked row (NIL): 'Weight on Vc' — extend the ontology if this is a real PK parameter (source ['Tab2:row9:col1', 'Tab2:row9:col2', 'Tab2:row9:col3', 'Tab2:row9:col4'])
 - dropped unlinked row (NIL): 'Age on CL' — extend the ontology if this is a real PK parameter (source ['Tab2:row10:col1', 'Tab2:row10:col2', 'Tab2:row10:col3', 'Tab2:row10:col4'])
 - dropped unlinked row (NIL): 'Sex on CL' — extend the ontology if this is a real PK parameter (source ['Tab2:row11:col1', 'Tab2:row11:col2', 'Tab2:row11:col3', 'Tab2:row11:col4'])
+- dropped unlinked row (NIL): 'Race on CL' — extend the ontology if this is a real PK parameter (source ['Tab2:row12:col1', 'Tab2:row12:col2', 'Tab2:row12:col3', 'Tab2:row12:col4'])
 - dropped unlinked row (NIL): 'Albumin on CL' — extend the ontology if this is a real PK parameter (source ['Tab2:row13:col1', 'Tab2:row13:col2', 'Tab2:row13:col3', 'Tab2:row13:col4'])
 - dropped unlinked row (NIL): 'Hepatic impairment on CL' — extend the ontology if this is a real PK parameter (source ['Tab2:row14:col1', 'Tab2:row14:col2', 'Tab2:row14:col3', 'Tab2:row14:col4'])
 - dropped unlinked row (NIL): 'Viral load on CL' — extend the ontology if this is a real PK parameter (source ['Tab2:row15:col1', 'Tab2:row15:col2', 'Tab2:row15:col3', 'Tab2:row15:col4'])
 - dropped unlinked row (NIL): 'Serostatus on CL' — extend the ontology if this is a real PK parameter (source ['Tab2:row16:col1', 'Tab2:row16:col2', 'Tab2:row16:col3', 'Tab2:row16:col4'])
-- unit_dimension_mismatch: 'CRP on CL' → Q22 (unit '[luminosity] / [length] ** 2' vs ontology '[length] ** 3 / [time]') — route to review
-- dropped duplicate Q22 ('CRP on CL', value '0.02252') — already have one for this compound
-- unit_dimension_mismatch: 'NLR on CL' → Q22 (unit '[luminosity] / [length] ** 2' vs ontology '[length] ** 3 / [time]') — route to review
-- dropped duplicate Q22 ('NLR on CL', value '0.02883') — already have one for this compound
+- dropped unlinked row (NIL): 'CRP on CL' — extend the ontology if this is a real PK parameter (source ['Tab2:row17:col1', 'Tab2:row17:col2', 'Tab2:row17:col3', 'Tab2:row17:col4'])
+- dropped unlinked row (NIL): 'NLR on CL' — extend the ontology if this is a real PK parameter (source ['Tab2:row18:col1', 'Tab2:row18:col2', 'Tab2:row18:col3', 'Tab2:row18:col4'])
 - dropped unlinked row (NIL): 'Low oxygen supply on CL' — extend the ontology if this is a real PK parameter (source ['Tab2:row19:col1', 'Tab2:row19:col2', 'Tab2:row19:col3', 'Tab2:row19:col4'])
-- unit_dimension_mismatch: 'High oxygen supply on CL' → Q22 (unit '[luminosity] / [length] ** 2' vs ontology '[length] ** 3 / [time]') — route to review
-- dropped duplicate Q22 ('High oxygen supply on CL', value '0.3802') — already have one for this compound
-- covariate effect for Q314 has no base parameter row (kept as unattached equation-variable)
+- dropped unlinked row (NIL): 'High oxygen supply on CL' — extend the ontology if this is a real PK parameter (source ['Tab2:row20:col1', 'Tab2:row20:col2', 'Tab2:row20:col3', 'Tab2:row20:col4'])
+- dropped unlinked row (NIL): 'Sex on Vc' — extend the ontology if this is a real PK parameter (source ['Tab2:row21:col1', 'Tab2:row21:col2', 'Tab2:row21:col3', 'Tab2:row21:col4'])
+- dropped unlinked row (NIL): 'Albumin on Vc' — extend the ontology if this is a real PK parameter (source ['Tab2:row22:col1', 'Tab2:row22:col2', 'Tab2:row22:col3', 'Tab2:row22:col4'])
+- dropped unlinked row (NIL): 'Objective function' — extend the ontology if this is a real PK parameter (source ['Tab2:row28:col1', 'Tab2:row28:col2', 'Tab2:row28:col3', 'Tab2:row28:col4', 'Tab2:row28:col5', 'Tab2:row28:col6'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=casirivimab
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - molar mass: none found for 'casirivimab' — its concentrations stay mass-only
-- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - unparsed cell Tab2:row2:col5 = '(0.1869, 0.1983)'
@@ -214,20 +202,18 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 6 |  |
+| C0_has_structural_params | pass |  | 5 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C2_reference | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Tab2:row2:col1', 'Tab2:row2:col2', 'Tab2:row2:col3', 'Tab2:row2:col4'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Tab2:row4:col1', 'Tab2:row4:col2', 'Tab2:row4:col3', 'Tab2:row4:col4'] |
-| C5_dimension_Q49 | fail | 1 / [time] | units ([luminosity] / [length] ** 2) | ['Tab2:row6:col1', 'Tab2:row6:col2', 'Tab2:row6:col3', 'Tab2:row6:col4'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Tab2:row3:col1', 'Tab2:row3:col2', 'Tab2:row3:col3', 'Tab2:row3:col4'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Tab2:row5:col1', 'Tab2:row5:col2', 'Tab2:row5:col3', 'Tab2:row5:col4'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.2359 | ['Tab2:row2:col1', 'Tab2:row2:col2', 'Tab2:row2:col3', 'Tab2:row2:col4'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.1926 | ['Tab2:row2:col1', 'Tab2:row2:col2', 'Tab2:row2:col3', 'Tab2:row2:col4'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.00983 L/h | ['Tab2:row2:col1', 'Tab2:row2:col2', 'Tab2:row2:col3', 'Tab2:row2:col4'] |
-| C9_phys_window_Q63 | pass | volume within physiological range | 3.82 L | ['Tab2:row3:col1', 'Tab2:row3:col2', 'Tab2:row3:col3', 'Tab2:row3:col4'] |
-| C9_phys_window_Q64 | pass | volume within physiological range | 3.2 L | ['Tab2:row5:col1', 'Tab2:row5:col2', 'Tab2:row5:col3', 'Tab2:row5:col4'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.00803 L/h | ['Tab2:row2:col1', 'Tab2:row2:col2', 'Tab2:row2:col3', 'Tab2:row2:col4'] |
+| C9_phys_window_Q63 | pass | volume within physiological range | 3.92 L | ['Tab2:row3:col1', 'Tab2:row3:col2', 'Tab2:row3:col3', 'Tab2:row3:col4'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 3.06 L | ['Tab2:row5:col1', 'Tab2:row5:col2', 'Tab2:row5:col3', 'Tab2:row5:col4'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -239,9 +225,20 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

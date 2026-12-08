@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Chlordecone&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/&quot;},{&quot;label&quot;:&quot;Fourcot_2020 \u00b7 model_estimate&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chlordecone_Coppens2026_reference&quot;,&quot;label&quot;:&quot;Coppens_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Coppens2026_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlordecone_Emond2022_reference&quot;,&quot;label&quot;:&quot;Emond_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Emond2022_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlordecone_Fourcot2020_model_estimate&quot;,&quot;label&quot;:&quot;Fourcot_2020_model_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Fourcot2020_model_estimate.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Chlordecone_SaintHilaire2020_reference&quot;,&quot;label&quot;:&quot;Saint-Hilaire_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_SaintHilaire2020_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Nedellec_2016_developmental_cognitive_impairment&quot;,&quot;label&quot;:&quot;Nedellec_2016 \u00b7 developmental cognitive impairment&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/pd_Nedellec_2016_developmental_cognitive_impairment.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chlordecone_Coppens2026_reference&quot;,&quot;label&quot;:&quot;Coppens_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Coppens2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlordecone_Emond2022_reference&quot;,&quot;label&quot;:&quot;Emond_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Emond2022_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlordecone_SaintHilaire2020_reference&quot;,&quot;label&quot;:&quot;Saint-Hilaire_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_SaintHilaire2020_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlordecone_Fourcot2020_model_estimate&quot;,&quot;label&quot;:&quot;Fourcot_2020_model_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Fourcot2020_model_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Nedellec_2016_developmental_cognitive_impairment&quot;,&quot;label&quot;:&quot;Nedellec_2016 \u00b7 developmental cognitive impairment&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/pd_Nedellec_2016_developmental_cognitive_impairment.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Chlordecone — `Chlordecone_Fourcot2020_model_estimate`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> The model does not reproduce the paper's terminal half-life (paper 1.31e+03, model 1.31e+05).
 
-<div class="pk-model-meta" hidden drug="Chlordecone" model-id="Chlordecone_Fourcot2020_model_estimate" status="extracted" stale="false" population="growing pigs (Large White vs. Creole)" measured-compound="Chlordecone" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Chlordecone" model-id="Chlordecone_Fourcot2020_model_estimate" status="needs_review" stale="false" population="growing pigs (Large White vs. Creole)" measured-compound="Chlordecone" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Fourcot A, Feidt C, Bousquet-Mélou A, Ferran AA, Gourdine JL, Bructer M et al. Modeling chlordecone toxicokinetics data in growing pigs using a nonlinear mixed-effects approach. Chemosphere 250:126151 (2020).
@@ -33,6 +33,8 @@ Fourcot A, Feidt C, Bousquet-Mélou A, Ferran AA, Gourdine JL, Bructer M et al. 
 <figure class="pk-models-diagram"><img src="drugs/toxin_chlordecone/Chlordecone_Fourcot2020_model_estimate/Chlordecone_Fourcot2020_model_estimate.svg" alt="Chlordecone_Fourcot2020_model_estimate diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="cl_chlordecone v_chlordecone mrt_chlordecone t1_2z_chlordecone"></div>
 
 | label | parameter | value | unit |
@@ -46,7 +48,7 @@ Fourcot A, Feidt C, Bousquet-Mélou A, Ferran AA, Gourdine JL, Bructer M et al. 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,9 +58,13 @@ Fourcot A, Feidt C, Bousquet-Mélou A, Ferran AA, Gourdine JL, Bructer M et al. 
 
 ### Reviewer guidance
 
+**The model does not reproduce the paper's terminal half-life (paper 1.31e+03, model 1.31e+05).**
+
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — chlordecone: CL 76.7 mL kg -1 d -1, V 604 L kg -1, MRT 78 days, t1/2z 54.7 days.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -139,6 +145,19 @@ _All readers agree on the compared fields of this record._
 | C9_phys_window_Q22 | pass | clearance within physiological range | 0.224 L/h | ['Fourcot_2020_table_7:row1:col1'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 4.23e+04 L | ['Fourcot_2020_table_7:row3:col1'] |
 
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | C_central (measured=Chlordecone) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (8 of 8 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
+| T1_t_half_terminal | reference | fail | 1313 | 1.31e+05 | 99.79 | reported 54.7 days→SI vs simulated h |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -159,6 +178,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_chlordecone/Chlordecone_Fourcot2020_model_estimate/Chlordecone_Fourcot2020_model_estimate_matlab_simbio.zip" download>Chlordecone_Fourcot2020_model_estimate_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_chlordecone/Chlordecone_Fourcot2020_model_estimate/Chlordecone_Fourcot2020_model_estimate_sbml.zip" download>Chlordecone_Fourcot2020_model_estimate_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_chlordecone/Chlordecone_Fourcot2020_model_estimate/Chlordecone_Fourcot2020_model_estimate_cellml.zip" download>Chlordecone_Fourcot2020_model_estimate_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> No value for dextromethorphan's bioavailability, clearance and absorption lag time; the covariate scenarios were not simulated (+3 more).
+> No value for dextromethorphan's bioavailability, clearance and absorption lag time; the covariate scenarios were not simulated (+2 more).
 
 <div class="pk-model-meta" hidden drug="dextromethorphan" model-id="Dextromethorphan_Ehret2013_reference" status="model_quarantined" stale="false" population="adults with acute post-operative pain" measured-compound="dextromethorphan" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -30,17 +30,17 @@ Ehret GB, Daali Y, Chabert J, Rebsamen M, Wolff A, Forster A et al. Influence of
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_dextromethorphan t1_2_dextromethorphan kfm_dextrorphan kel_dextrorphan v_dextromethorphan v_dextrorphan theta_q22_em_dextromethorphan"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_dextromethorphan t1_2_dextromethorphan k12_dextrorphan ki0_dextrorphan v_dextromethorphan v_dextrorphan theta_q22_em_dextromethorphan"></div>
 
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | ka (h-1) | kabs | 2.8 | h-1 | 124 (None% RSE) |
 | t1/2g (h) | t1/2γ | 0.45 | h | 5 (None% RSE) |
-| k12 (h-1) | kfm | 0.074 | h-1 | 53 (None% RSE) |
-| k20 (h-1) | kel | 0.21 | h-1 | 70 (None% RSE) |
+| k12 (h-1) | k12 | 0.074 | h-1 | 53 (None% RSE) |
+| k20 (h-1) | ki0 | 0.21 | h-1 | 70 (None% RSE) |
 | VDM (l) | V | 627 | l | 20 (None% RSE) |
 | VDOR (l) | V | 1700 | l | 63 (None% RSE) |
-| theta_q22_em | theta_q22_em | 0.36 |  |  |
+| theta_q22_em | theta_q22_em | 58 |  |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dextromethorphan/Dextromethorphan_Ehret2013_reference/Dextromethorphan_Ehret2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -60,9 +60,9 @@ Ehret GB, Daali Y, Chabert J, Rebsamen M, Wolff A, Forster A et al. Influence of
 
 ### Reviewer guidance
 
-**No value for dextromethorphan's bioavailability, clearance and absorption lag time; the covariate scenarios were not simulated (+3 more).**
+**No value for dextromethorphan's bioavailability, clearance and absorption lag time; the covariate scenarios were not simulated (+2 more).**
 
-The model was built, but dextromethorphan's bioavailability, clearance and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. The base model was simulated, not the covariate effects the record defines. Extracted — dextromethorphan: kabs 2.8 h-1, t1/2γ 0.45 h, V 627 l; dextrorphan: kfm 0.074 h-1, kel 0.21 h-1, V 1.7e+03 l.
+The model was built, but dextromethorphan's bioavailability, clearance and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. The base model was simulated, not the covariate effects the record defines. Extracted — dextromethorphan: kabs 2.8 h-1, t1/2γ 0.45 h, V 627 l; dextrorphan: k12 0.074 h-1, ki0 0.21 h-1, V 1.7e+03 l.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[t1/2g].parameter_id`: this record has Q89, the second reading Q57. That field shapes the model, so the record is marked disputed.
 
@@ -74,11 +74,11 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 |---|---|---|---|---|---|---|---|---|---|
 | ka (h-1) | `Q49` · kabs | 2.8 | h-1 | 0.0007778 | 1/s | 1/h | exact (1) | Ehret_2013_table_p7_1:row0:col1, Ehret_2013_table_p7_1:row0:col5 | 124 (None% RSE) |
 | t1/2g (h) | `Q89` · t1/2γ | 0.45 | h | 1620 | s | h | llm (0.6) | Ehret_2013_table_p7_1:row1:col1, Ehret_2013_table_p7_1:row1:col5 | 5 (None% RSE) |
-| k12 (h-1) | `Q305` · kfm | 0.074 | h-1 | 2.056e-05 | 1/s | 1/h | exact (1) | Ehret_2013_table_p7_1:row2:col1, Ehret_2013_table_p7_1:row2:col5 | 53 (None% RSE) |
-| k20 (h-1) | `Q47` · kel | 0.21 | h-1 | 5.833e-05 | 1/s | 1/h | exact (1) | Ehret_2013_table_p7_1:row4:col1, Ehret_2013_table_p7_1:row4:col5 | 70 (None% RSE) |
+| k12 (h-1) | `Q301` · k12 | 0.074 | h-1 | 2.056e-05 | 1/s | 1/h | exact (1) | Ehret_2013_table_p7_1:row2:col1, Ehret_2013_table_p7_1:row2:col5 | 53 (None% RSE) |
+| k20 (h-1) | `Q373` · ki0 | 0.21 | h-1 | 5.833e-05 | 1/s | 1/h | exact (1) | Ehret_2013_table_p7_1:row4:col1, Ehret_2013_table_p7_1:row4:col5 | 70 (None% RSE) |
 | VDM (l) | `Q61` · V | 627 | l | 0.627 | m3 | l | llm (0.6) | Ehret_2013_table_p7_1:row5:col1, Ehret_2013_table_p7_1:row5:col5 | 20 (None% RSE) |
 | VDOR (l) | `Q61` · V | 1700 | l | 1.7 | m3 | l | exact (1) | Ehret_2013_table_p7_1:row6:col1, Ehret_2013_table_p7_1:row6:col5 | 63 (None% RSE) |
-| theta_q22_em | `Q900` · theta_q22_em | 0.36 |  |  |  |  |  | Ehret_2013_table_2:row6:col1, Ehret_2013_table_2:row6:col4, Ehret_2013_table_2:row6:col6 |  |
+| theta_q22_em | `Q900` · theta_q22_em | 58 |  |  |  |  |  | Ehret_2013_table_2:row6:col1, Ehret_2013_table_2:row6:col4, Ehret_2013_table_2:row6:col6 |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -95,7 +95,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - table section iiv: 'VDM (l)' routed out of structural estimates ('Interindividual variability (CV, %)')
 - table section iiv: 'VDOR (l)' routed out of structural estimates ('Interindividual variability (CV, %)')
 - column 'literature values mean (range) c' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- 'k12 (h-1)' kept its own link Q301 (k12) over the row role 'formation rate constant': the label names a specific parameter
 - dropped unlinked row (NIL): 'Cinhib' — extend the ontology if this is a real PK parameter (source ['Ehret_2013_table_p7_1:row3:col1'])
+- 'k20 (h-1)' kept its own link Q373 (ki0) over the row role 'kel': the label names a specific parameter
 - covariate effect for Q22 has no base parameter row (kept as unattached equation-variable)
 - metabolite volume: 'VDOR (l)' Q63→Q61 for dextrorphan — it is 1-compartment, so its central volume is its only volume
 - apparent-by-design (ADVISORY, codes unchanged): extravascular dosing with no identifiable F, so these reported disposition parameters are likely apparent unless the model puts first-pass in its structure — Q61 (VDM (l)); Q61 (VDOR (l))
@@ -103,7 +105,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - template fit: PK_3M_3C — first-pass formation; parent 1 + hepatic, metabolites [1] (site presystemic: 'First-pass production of other metabolites was neglected. 4) Inhibition by quinidine was modeled so that the DM to DOR b')
 - pharmacogenetic covariate 'theta_q22_em' (em) — PGx domain
 - row roles: per-genotype parameters — typical value from the reference group: EM (n = 8)
-- row roles (LLM): model_class=compartmental; 15/15 row label(s) assigned, 18 linked by role; re-tagged parent→dextrorphan ×10, parent→quinidine ×1
+- row roles (LLM): model_class=compartmental; 15/15 row label(s) assigned, 18 linked by role; re-tagged parent→dextrorphan ×10
 - skipped review gap-fill of CL: primary's parameterization (rate-constant / ka-only) does not use it
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
@@ -147,8 +149,8 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 6 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q305 | pass | 1 / [time] |  | ['Ehret_2013_table_p7_1:row2:col1', 'Ehret_2013_table_p7_1:row2:col5'] |
-| C5_dimension_Q47 | pass | 1 / [time] |  | ['Ehret_2013_table_p7_1:row4:col1', 'Ehret_2013_table_p7_1:row4:col5'] |
+| C5_dimension_Q301 | pass | 1 / [time] |  | ['Ehret_2013_table_p7_1:row2:col1', 'Ehret_2013_table_p7_1:row2:col5'] |
+| C5_dimension_Q373 | pass | 1 / [time] |  | ['Ehret_2013_table_p7_1:row4:col1', 'Ehret_2013_table_p7_1:row4:col5'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Ehret_2013_table_p7_1:row0:col1', 'Ehret_2013_table_p7_1:row0:col5'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Ehret_2013_table_p7_1:row5:col1', 'Ehret_2013_table_p7_1:row5:col5'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Ehret_2013_table_p7_1:row6:col1', 'Ehret_2013_table_p7_1:row6:col5'] |
@@ -159,16 +161,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|---|
-| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
-| T3_rate_constant_conversion |  | pass | Kfm (rate_constant) → CL = k·V | no explicit k·V edge found in model |  | rate constant must not be used raw as a clearance |
-| T3_topology_template |  | fail | parent_metabolite_hepatic → PK_3M_3C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.917 (11 of 12 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.917 | cross-check contradicted by a second reader: verdict disputed; agreement 0.917 (11 of 12 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_t_half_terminal | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
+| check | scenario | status | expected | obtained | note |
+|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered | all structural parameters accounted for |
+| T3_rate_constant_conversion |  | pass | Kfm (rate_constant) → CL = k·V | no explicit k·V edge found in model | rate constant must not be used raw as a clearance |
+| T3_topology_template |  | fail | parent_metabolite_hepatic → PK_3M_3C* | PK_1C_enteral | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | skipped |  |  | no simulated metric for this quantity (single reference sim) |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -190,6 +192,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper describes a sequential parent-metabolite pharmacokinetic model where midazolam concentrations drive the linear formation of the metabolite 1′-hydroxymidazolam, without a specified pharmacodynamic effect-compartment or receptor-binding mechanism. The extraction record lists no pharmacodynamic potency or rate parameters (e.g., IC50, Emax, kout) for this metabolic relationship, and the provided excerpts define the formation kinetics and fraction metabolized (0.7) as part of the PK model rather than a PD effect on a physiological response.
+> The paper does not state a mechanism linking midazolam concentration to 1'-hydroxymidazolam formation, but describes a linear formation kinetics where the formation of 1'-OH-MDZ is directly linked to the plasma concentration of midazolam. A fixed fraction of 0.7 was used for the metabolism of midazolam into 1'-hydroxymidazolam, while no specific potency parameters (e.g., Km, Vmax) or rate constants (e.g., kin) were provided for this relationship.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Collins_2025`
 - **model family:** `unknown`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmidazolam%5D%20pd_Collins_2025_1_OH_MDZ&body=Drug%3A%20midazolam%0ARecord%3A%20pd_Collins_2025_1_OH_MDZ%0APaper%3A%20Collins_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_midazolam/pd_Collins_2025_1_OH_MDZ%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmidazolam%5D%20pd_Collins_2025_1_OH_MDZ&amp;body=Drug%3A%20midazolam%0ARecord%3A%20pd_Collins_2025_1_OH_MDZ%0APaper%3A%20Collins_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_midazolam%2Fpd_Collins_2025_1_OH_MDZ%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Midazolam](drugs/toxin_midazolam/)</sub>

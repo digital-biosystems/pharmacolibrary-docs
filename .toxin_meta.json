@@ -10,20 +10,15 @@
    "chem_class": "Organohalogen compounds",
    "label": "Food toxins"
   },
-  "1122_tetrabromoethane": {
-   "category": "IND",
+  "1122_tetrachloroethane": {
+   "category": "PEST",
    "chem_class": "Organohalogen compounds",
-   "label": "Industrial and workplace toxins"
+   "label": "Pesticides"
   },
   "112_trichloroethane": {
    "category": "AIR",
    "chem_class": "Organohalogen compounds",
    "label": "Airborne pollutants"
-  },
-  "11_azobiscyclohexanecarbonitrile": {
-   "category": "IND",
-   "chem_class": "Unclassified",
-   "label": "Industrial and workplace toxins"
   },
   "11_dibromoethane": {
    "category": "IND",
@@ -45,55 +40,555 @@
    "chem_class": "Organonitrogen compounds",
    "label": "Food toxins"
   },
+  "12346789_octachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "1234678_heptachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "1234678_heptachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "1234679_heptachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "123467_hexachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "123468_hexachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "123469_hexachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "123469_hexachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "123478_hexachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "123478_hexachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "123479_hexachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "12347_pentachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "12347_pentachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "123489_hexachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "12348_pentachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "12349_pentachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "1234_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "123678_hexachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "123679_hexachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "12367_pentachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "12367_pentachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "123689_hexachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "12368_pentachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "12368_pentachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "12369_pentachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "12369_pentachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "1236_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "123789_hexachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "12378_pentachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "12378_pentachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "12379_pentachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "12379_pentachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "1237_tetrachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "12389_pentachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "1238_tetrachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "1238_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "1239_tetrachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "123_trichlorobenzene": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "123_trichlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "124678_hexachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "124679_hexachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "124679_hexachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "12467_pentachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "124689_hexachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "12468_pentachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "12469_pentachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "1246_tetrachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "12478_pentachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "12478_pentachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "12479_pentachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "1247_tetrachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "1247_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "12489_pentachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "1248_tetrachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "1248_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "1249_tetrachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "1249_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "124_trichlorobenzene": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "124_trimethylbenzene": {
+   "category": "PLANT",
+   "chem_class": "Benzene and substituted derivatives",
+   "label": "Plant toxins"
+  },
   "1267_tetrachlorodibenzo_p_dioxin": {
    "category": "AIR",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Airborne pollutants"
   },
-  "12_bisdimethylarsinobenzene": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
+  "1267_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
   },
-  "12_dibromopropane": {
-   "category": "IND",
+  "1268_tetrachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "1268_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "1269_tetrachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "1269_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "126_trichlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "1278_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "127_trichlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "1289_tetrachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "1289_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "128_trichlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "12_dibromo_3_chloropropane": {
+   "category": "PEST",
    "chem_class": "Organohalogen compounds",
-   "label": "Industrial and workplace toxins"
+   "label": "Pesticides"
+  },
+  "12_dibromoethane": {
+   "category": "PEST",
+   "chem_class": "Organohalogen compounds",
+   "label": "Pesticides"
   },
   "12_dichlorobenzene": {
    "category": "FOOD",
    "chem_class": "Benzenoids",
    "label": "Food toxins"
   },
+  "12_dichlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
   "12_dichloroethane": {
    "category": "FOOD",
    "chem_class": "Organochlorides",
    "label": "Food toxins"
   },
-  "135_trinitrobenzene": {
-   "category": "IND",
+  "12_dichloropropene": {
+   "category": "PEST",
+   "chem_class": "Organohalogen compounds",
+   "label": "Pesticides"
+  },
+  "134678_hexachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "134679_hexachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "13468_pentachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "1346_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "13478_pentachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "1347_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "1348_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "1349_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "134_trichlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "135_trichlorobenzene": {
+   "category": "PEST",
    "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
+   "label": "Pesticides"
+  },
+  "1367_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "1368_tetrachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "1368_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "1369_tetrachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "1369_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "1378_tetrachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "1378_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "1379_tetrachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "1379_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "138_trichlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "139_trichlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "13_benzenediol": {
+   "category": "PLANT",
+   "chem_class": "Benzene and substituted derivatives",
+   "label": "Plant toxins"
   },
   "13_butadiene": {
    "category": "CIG",
    "chem_class": "Hydrocarbons",
    "label": "Cigarette toxins"
   },
-  "13_dibromo_55_dimethylhydantoin": {
-   "category": "IND",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "13_dibromopropane": {
-   "category": "IND",
-   "chem_class": "Organohalogen compounds",
-   "label": "Industrial and workplace toxins"
+  "13_butanediol": {
+   "category": "PLANT",
+   "chem_class": "Alcohols and polyols",
+   "label": "Plant toxins"
   },
   "13_dinitrobenzene": {
    "category": "IND",
    "chem_class": "Benzenoids",
    "label": "Industrial and workplace toxins"
+  },
+  "1468_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "1469_tetrachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "1469_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "1478_tetrachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "148_trichlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "149_trichlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "14_dichlorobenzene": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "14_dichlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
   },
   "14_dioxane": {
    "category": "HOUS",
@@ -124,16 +619,6 @@
    "category": "ANIM",
    "chem_class": "Unclassified",
    "label": "Animal toxins"
-  },
-  "1_bromobutane": {
-   "category": "IND",
-   "chem_class": "Organohalogen compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "1_bromohexane": {
-   "category": "IND",
-   "chem_class": "Organohalogen compounds",
-   "label": "Industrial and workplace toxins"
   },
   "1_bromopropane": {
    "category": "IND",
@@ -175,11 +660,6 @@
    "chem_class": "Benzenoids",
    "label": "Animal toxins"
   },
-  "1_pentene": {
-   "category": "IND",
-   "chem_class": "Hydrocarbons",
-   "label": "Industrial and workplace toxins"
-  },
   "2223_dihydroavermectin_b1a": {
    "category": "DRUG",
    "chem_class": "Phenylpropanoids and polyketides",
@@ -200,67 +680,17 @@
    "chem_class": "Benzenoids",
    "label": "Industrial and workplace toxins"
   },
-  "223344556_nonabromobiphenyl": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "223344556_nonachlorobiphenyl": {
-   "category": "PCB",
-   "chem_class": "Benzenoids",
-   "label": "Polychlorinated biphenyls"
-  },
-  "22334455_octabromobiphenyl": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
   "22334455_octachlorobiphenyl": {
    "category": "PCB",
    "chem_class": "Benzenoids",
    "label": "Polychlorinated biphenyls"
-  },
-  "223344566_nonabromobiphenyl": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "223344566_nonachlorobiphenyl": {
-   "category": "PCB",
-   "chem_class": "Benzenoids",
-   "label": "Polychlorinated biphenyls"
-  },
-  "22334456_octabromobiphenyl": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
   },
   "22334456_octachlorobiphenyl": {
    "category": "PCB",
    "chem_class": "Benzenoids",
    "label": "Polychlorinated biphenyls"
   },
-  "2233445_heptabromobiphenyl": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "2233445_heptachlorobiphenyl": {
-   "category": "PCB",
-   "chem_class": "Benzenoids",
-   "label": "Polychlorinated biphenyls"
-  },
-  "22334466_octabromobiphenyl": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
   "22334466_octachlorobiphenyl": {
-   "category": "PCB",
-   "chem_class": "Benzenoids",
-   "label": "Polychlorinated biphenyls"
-  },
-  "2233446_heptachlorobiphenyl": {
    "category": "PCB",
    "chem_class": "Benzenoids",
    "label": "Polychlorinated biphenyls"
@@ -270,62 +700,7 @@
    "chem_class": "Benzenoids",
    "label": "Industrial and workplace toxins"
   },
-  "223345566_nonabromobiphenyl": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "223345566_nonachlorobiphenyl": {
-   "category": "PCB",
-   "chem_class": "Benzenoids",
-   "label": "Polychlorinated biphenyls"
-  },
   "22334556_octachlorobiphenyl": {
-   "category": "PCB",
-   "chem_class": "Benzenoids",
-   "label": "Polychlorinated biphenyls"
-  },
-  "2233455_heptabromobiphenyl": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "2233455_heptachlorobiphenyl": {
-   "category": "PCB",
-   "chem_class": "Benzenoids",
-   "label": "Polychlorinated biphenyls"
-  },
-  "22334566_octabromobiphenyl": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "22334566_octachlorobiphenyl": {
-   "category": "PCB",
-   "chem_class": "Benzenoids",
-   "label": "Polychlorinated biphenyls"
-  },
-  "2233456_heptabromobiphenyl": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "2233456_heptachlorobiphenyl": {
-   "category": "PCB",
-   "chem_class": "Benzenoids",
-   "label": "Polychlorinated biphenyls"
-  },
-  "223345_hexabromobiphenyl": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "223345_hexachlorobiphenyl": {
-   "category": "PCB",
-   "chem_class": "Benzenoids",
-   "label": "Polychlorinated biphenyls"
-  },
-  "2233466_heptachlorobiphenyl": {
    "category": "PCB",
    "chem_class": "Benzenoids",
    "label": "Polychlorinated biphenyls"
@@ -340,37 +715,7 @@
    "chem_class": "Benzenoids",
    "label": "Polychlorinated biphenyls"
   },
-  "2233556_heptachlorobiphenyl": {
-   "category": "PCB",
-   "chem_class": "Benzenoids",
-   "label": "Polychlorinated biphenyls"
-  },
-  "223355_hexachlorobiphenyl": {
-   "category": "PCB",
-   "chem_class": "Benzenoids",
-   "label": "Polychlorinated biphenyls"
-  },
-  "2233566_heptachlorobiphenyl": {
-   "category": "PCB",
-   "chem_class": "Benzenoids",
-   "label": "Polychlorinated biphenyls"
-  },
-  "223356_hexachlorobiphenyl": {
-   "category": "PCB",
-   "chem_class": "Benzenoids",
-   "label": "Polychlorinated biphenyls"
-  },
-  "22335_pentachlorobiphenyl": {
-   "category": "PCB",
-   "chem_class": "Benzenoids",
-   "label": "Polychlorinated biphenyls"
-  },
   "223366_hexachlorobiphenyl": {
-   "category": "PCB",
-   "chem_class": "Benzenoids",
-   "label": "Polychlorinated biphenyls"
-  },
-  "22336_pentachlorobiphenyl": {
    "category": "PCB",
    "chem_class": "Benzenoids",
    "label": "Polychlorinated biphenyls"
@@ -415,160 +760,135 @@
    "chem_class": "Benzenoids",
    "label": "Polychlorinated biphenyls"
   },
-  "22455_pentabromobiphenyl": {
-   "category": "IND",
+  "22455_pentachlorobiphenyl": {
+   "category": "PCB",
    "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
+   "label": "Polychlorinated biphenyls"
   },
-  "22456_pentabromobiphenyl": {
-   "category": "IND",
+  "22466_pentachlorobiphenyl": {
+   "category": "PCB",
    "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
+   "label": "Polychlorinated biphenyls"
   },
-  "2245_tetrabromobiphenyl": {
-   "category": "IND",
+  "224_trichlorobiphenyl": {
+   "category": "PCB",
    "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "22466_pentabromobiphenyl": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "2246_tetrabromobiphenyl": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
+   "label": "Polychlorinated biphenyls"
   },
   "224_trimethylpentane": {
    "category": "AIR",
    "chem_class": "Hydrocarbons",
    "label": "Airborne pollutants"
   },
-  "2255_tetrabromobiphenyl": {
-   "category": "IND",
+  "2255_tetrachlorobiphenyl": {
+   "category": "PCB",
    "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
+   "label": "Polychlorinated biphenyls"
   },
-  "2256_tetrabromobiphenyl": {
-   "category": "IND",
+  "22_dichlorobiphenyl": {
+   "category": "PCB",
    "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "225_tribromobiphenyl": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "2266_tetrabromobiphenyl": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "22_dibromobiphenyl": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "22_dimethylbutane": {
-   "category": "IND",
-   "chem_class": "Hydrocarbons",
-   "label": "Industrial and workplace toxins"
-  },
-  "22_dimethylhexane": {
-   "category": "IND",
-   "chem_class": "Hydrocarbons",
-   "label": "Industrial and workplace toxins"
-  },
-  "22_dimethylpentane": {
-   "category": "IND",
-   "chem_class": "Hydrocarbons",
-   "label": "Industrial and workplace toxins"
-  },
-  "23344556_octabromobiphenyl_ether": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "2334455_heptabromobiphenyl": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "2334456_heptabromobiphenyl": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
+   "label": "Polychlorinated biphenyls"
   },
   "233445_hexabromobiphenyl": {
    "category": "IND",
    "chem_class": "Benzenoids",
    "label": "Industrial and workplace toxins"
   },
-  "233455_hexabromobiphenyl": {
-   "category": "IND",
+  "233445_hexachlorobiphenyl": {
+   "category": "PCB",
    "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
+   "label": "Polychlorinated biphenyls"
+  },
+  "23344_pentachlorobiphenyl": {
+   "category": "PCB",
+   "chem_class": "Benzenoids",
+   "label": "Polychlorinated biphenyls"
   },
   "233456_hexabromobiphenyl": {
    "category": "IND",
    "chem_class": "Benzenoids",
    "label": "Industrial and workplace toxins"
   },
-  "2334_tetrabromobiphenyl": {
-   "category": "IND",
+  "23355_pentachlorobiphenyl": {
+   "category": "PCB",
    "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
+   "label": "Polychlorinated biphenyls"
+  },
+  "23356_pentachlorobiphenyl": {
+   "category": "PCB",
+   "chem_class": "Benzenoids",
+   "label": "Polychlorinated biphenyls"
   },
   "233_trimethylpentane": {
    "category": "IND",
    "chem_class": "Hydrocarbons",
    "label": "Industrial and workplace toxins"
   },
-  "234455_hexabromobiphenyl": {
-   "category": "IND",
+  "234456_hexachlorobiphenyl": {
+   "category": "PCB",
    "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "234456_hexabromobiphenyl": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
+   "label": "Polychlorinated biphenyls"
   },
   "23445_pentabromobiphenyl": {
    "category": "IND",
    "chem_class": "Benzenoids",
    "label": "Industrial and workplace toxins"
   },
+  "23445_pentachlorobiphenyl": {
+   "category": "PCB",
+   "chem_class": "Benzenoids",
+   "label": "Polychlorinated biphenyls"
+  },
   "23446_pentabromobiphenyl": {
    "category": "IND",
    "chem_class": "Benzenoids",
    "label": "Industrial and workplace toxins"
   },
-  "2344_tetrabromobiphenyl": {
-   "category": "IND",
+  "23456_pentachlorobiphenyl": {
+   "category": "PCB",
    "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
+   "label": "Polychlorinated biphenyls"
   },
-  "23455_pentabromobiphenyl": {
-   "category": "IND",
+  "2345_tetrachlorobiphenyl": {
+   "category": "PCB",
    "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "23456_pentabromobiphenyl": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "2345_tetrabromobiphenyl": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
+   "label": "Polychlorinated biphenyls"
   },
   "2345_tetrachlorophenol": {
    "category": "FOOD",
    "chem_class": "Benzenoids",
    "label": "Food toxins"
+  },
+  "23468_pentachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "234789_hexachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "23478_pentachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "23479_pentachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "23489_pentachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "2348_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
   },
   "234_trimethylpentane": {
    "category": "IND",
@@ -580,20 +900,100 @@
    "chem_class": "Benzenoids",
    "label": "Food toxins"
   },
+  "2367_tetrachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
+  "2367_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "236_trichlordibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "2378_tetrabromodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
   "2378_tetrachlorodibenzo_p_dioxin": {
    "category": "AIR",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Airborne pollutants"
+  },
+  "2378_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "237_trichlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "238_trichlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "23_dichloropropene": {
+   "category": "PEST",
+   "chem_class": "Organohalogen compounds",
+   "label": "Pesticides"
   },
   "23_dimethylbutane": {
    "category": "IND",
    "chem_class": "Hydrocarbons",
    "label": "Industrial and workplace toxins"
   },
+  "2446_tetrachlorobiphenyl": {
+   "category": "PCB",
+   "chem_class": "Benzenoids",
+   "label": "Polychlorinated biphenyls"
+  },
+  "244_trichlorobiphenyl": {
+   "category": "PCB",
+   "chem_class": "Benzenoids",
+   "label": "Polychlorinated biphenyls"
+  },
+  "245_trichlorophenol": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "245_trichlorophenoxyacetic_acid": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "2467_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "2468_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
   "246_tribromophenol": {
    "category": "ANIM",
    "chem_class": "Benzenoids",
    "label": "Animal toxins"
+  },
+  "246_trichlorobiphenyl": {
+   "category": "PCB",
+   "chem_class": "Benzenoids",
+   "label": "Polychlorinated biphenyls"
+  },
+  "246_trichlorophenol": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "246_trinitrotoluene": {
    "category": "FOOD",
@@ -604,6 +1004,21 @@
    "category": "IND",
    "chem_class": "Benzenoids",
    "label": "Industrial and workplace toxins"
+  },
+  "24_dichlorophenol": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "24_dichlorophenoxyacetic_acid": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "24_dinitrophenol": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "24_dinitrotoluene": {
    "category": "AIR",
@@ -635,6 +1050,11 @@
    "chem_class": "Benzenoids",
    "label": "Food toxins"
   },
+  "26_dichlorobenzonitrile": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "26_dimethyl_4_heptanone": {
    "category": "FOOD",
    "chem_class": "Organic oxygen compounds",
@@ -645,15 +1065,30 @@
    "chem_class": "Benzenoids",
    "label": "Cigarette toxins"
   },
+  "26_dinitrotoluene": {
+   "category": "POLL",
+   "chem_class": "Benzenoids",
+   "label": "Pollutants"
+  },
   "26_toluene_diisocyanate": {
    "category": "HOUS",
    "chem_class": "Benzenoids",
    "label": "Household toxins"
   },
+  "2_biphenylol": {
+   "category": "PLANT",
+   "chem_class": "Benzenoids",
+   "label": "Plant toxins"
+  },
   "2_ethoxyethanol": {
    "category": "FOOD",
    "chem_class": "Organic oxygen compounds",
    "label": "Food toxins"
+  },
+  "2_ethylhexanoic_acid": {
+   "category": "PLANT",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Plant toxins"
   },
   "2_hydroxyflutamide": {
    "category": "ANIM",
@@ -664,6 +1099,11 @@
    "category": "FOOD",
    "chem_class": "Benzene and substituted derivatives",
    "label": "Food toxins"
+  },
+  "2_methyl_4_chlorophenoxyacetic_acid": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "2_methylnaphthalene": {
    "category": "FOOD",
@@ -679,6 +1119,11 @@
    "category": "IND",
    "chem_class": "Benzenoids",
    "label": "Industrial and workplace toxins"
+  },
+  "2_naphthol": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "2_phenoxyethanol": {
    "category": "FOOD",
@@ -699,6 +1144,21 @@
    "category": "PCB",
    "chem_class": "Benzenoids",
    "label": "Polychlorinated biphenyls"
+  },
+  "33_dichloropropene": {
+   "category": "PEST",
+   "chem_class": "Organohalogen compounds",
+   "label": "Pesticides"
+  },
+  "3467_tetrachlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "348_trichlorodibenzofuran": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
   },
   "3_aminobiphenyl": {
    "category": "IND",
@@ -735,10 +1195,25 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Animal toxins"
   },
+  "44_arsenobis2_aminophenol_dihydrochloride": {
+   "category": "SYN",
+   "chem_class": "Benzenoids",
+   "label": "Synthetic toxins"
+  },
+  "44_methylenebis2_chloroaniline": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "44_methylenedianiline": {
    "category": "AIR",
    "chem_class": "Benzenoids",
    "label": "Airborne pollutants"
+  },
+  "46_dinitro_o_cresol": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "4_aminobiphenyl": {
    "category": "CIG",
@@ -765,20 +1240,20 @@
    "chem_class": "Unclassified",
    "label": "Animal toxins"
   },
-  "4_methylheptane": {
-   "category": "IND",
-   "chem_class": "Hydrocarbons",
-   "label": "Industrial and workplace toxins"
+  "4_hydroxytamoxifen": {
+   "category": "NAT",
+   "chem_class": "Stilbenes",
+   "label": "Natural toxins"
   },
   "4_methylnitrosamino_1_3_pyridyl_1_butanol": {
    "category": "IND",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Industrial and workplace toxins"
   },
-  "4_monobromobiphenyl": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
+  "4_nitrophenol": {
+   "category": "PEST",
+   "chem_class": "Phenols",
+   "label": "Pesticides"
   },
   "4_nonylphenol": {
    "category": "FOOD",
@@ -790,10 +1265,20 @@
    "chem_class": "Benzenoids",
    "label": "Industrial and workplace toxins"
   },
+  "4_tert_butylphenol": {
+   "category": "PLANT",
+   "chem_class": "Benzenoids",
+   "label": "Plant toxins"
+  },
   "4_tert_octylphenol": {
    "category": "FOOD",
    "chem_class": "Benzene and substituted derivatives",
    "label": "Food toxins"
+  },
+  "57_dihydroxyflavone": {
+   "category": "PLANT",
+   "chem_class": "Flavonoids",
+   "label": "Plant toxins"
   },
   "5_aminolevulinic_acid": {
    "category": "ANIM",
@@ -810,6 +1295,16 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Animal toxins"
   },
+  "67_dihydroxybergamottin": {
+   "category": "PLANT",
+   "chem_class": "Phenylpropanoids and polyketides",
+   "label": "Plant toxins"
+  },
+  "6_deisopropylatrazine": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
   "9_2_carboxyphenyl_36_bisdiethylaminoxanthylium1": {
    "category": "FOOD",
    "chem_class": "Organoheterocyclic compounds",
@@ -820,6 +1315,11 @@
    "chem_class": "Lipids and lipid-like molecules",
    "label": "Food toxins"
   },
+  "9_hydroxy_4_methoxypsoralen": {
+   "category": "PLANT",
+   "chem_class": "Phenylpropanoids and polyketides",
+   "label": "Plant toxins"
+  },
   "9_hydroxyfluorene": {
    "category": "IND",
    "chem_class": "Benzenoids",
@@ -829,6 +1329,11 @@
    "category": "ANIM",
    "chem_class": "Benzenoids",
    "label": "Animal toxins"
+  },
+  "abrin_a": {
+   "category": "PLANT",
+   "chem_class": "Proteins and peptides",
+   "label": "Plant toxins"
   },
   "acamprosate": {
    "category": "DRUG",
@@ -850,6 +1355,11 @@
    "chem_class": "Coumarins and derivatives",
    "label": "Drugs"
   },
+  "acephate": {
+   "category": "PEST",
+   "chem_class": "Organophosphorus compounds",
+   "label": "Pesticides"
+  },
   "acetaldehyde": {
    "category": "CIG",
    "chem_class": "Organooxygen compounds",
@@ -860,20 +1370,30 @@
    "chem_class": "Organic acids and derivatives",
    "label": "Cigarette toxins"
   },
+  "acetaminophen": {
+   "category": "FOOD",
+   "chem_class": "Phenols",
+   "label": "Food toxins"
+  },
+  "acetamiprid": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
   "acetic_acid": {
    "category": "CIG",
    "chem_class": "Carboxylic acids and derivatives",
    "label": "Cigarette toxins"
   },
+  "acetochlor": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "acetone": {
    "category": "FOOD",
    "chem_class": "Unclassified",
    "label": "Food toxins"
-  },
-  "acetone_cyanohydrin": {
-   "category": "IND",
-   "chem_class": "Organic oxygen compounds",
-   "label": "Industrial and workplace toxins"
   },
   "acetonitrile": {
    "category": "AIR",
@@ -890,10 +1410,30 @@
    "chem_class": "Lipids and lipid-like molecules",
    "label": "Fungal toxins"
   },
+  "acibenzolar_s_methyl": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "acifluorfen": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "aconitine": {
+   "category": "PLANT",
+   "chem_class": "Unclassified",
+   "label": "Plant toxins"
+  },
   "acridine": {
    "category": "FOOD",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Food toxins"
+  },
+  "acrolein": {
+   "category": "PEST",
+   "chem_class": "Organic oxygen compounds",
+   "label": "Pesticides"
   },
   "acrylamide": {
    "category": "CIG",
@@ -940,11 +1480,6 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Food toxins"
   },
-  "adiponitrile": {
-   "category": "IND",
-   "chem_class": "Organic nitrogen compounds",
-   "label": "Industrial and workplace toxins"
-  },
   "aflatoxicol": {
    "category": "FUNG",
    "chem_class": "Phenylpropanoids and polyketides",
@@ -970,10 +1505,35 @@
    "chem_class": "Phenylpropanoids and polyketides",
    "label": "Fungal toxins"
   },
+  "alachlor": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "albendazole": {
    "category": "DRUG",
    "chem_class": "Benzimidazoles",
    "label": "Drugs"
+  },
+  "alcuronium": {
+   "category": "PLANT",
+   "chem_class": "Alkaloids and derivatives",
+   "label": "Plant toxins"
+  },
+  "aldicarb": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
+  },
+  "aldicarb_sulfoxide": {
+   "category": "PEST",
+   "chem_class": "Organic nitrogen compounds",
+   "label": "Pesticides"
+  },
+  "aldrin": {
+   "category": "PEST",
+   "chem_class": "Organohalogen compounds",
+   "label": "Pesticides"
   },
   "alendronic_acid": {
    "category": "FOOD",
@@ -990,25 +1550,20 @@
    "chem_class": "Unclassified",
    "label": "Animal toxins"
   },
+  "allethrin": {
+   "category": "PEST",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Pesticides"
+  },
   "allopurinol": {
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
   },
-  "allyl_bromide": {
-   "category": "IND",
-   "chem_class": "Organohalogen compounds",
-   "label": "Industrial and workplace toxins"
-  },
   "allyl_isothiocyanate": {
    "category": "FOOD",
    "chem_class": "Unclassified",
    "label": "Food toxins"
-  },
-  "allylpalladium_chloride_dimer": {
-   "category": "IND",
-   "chem_class": "Mixed metal/non-metal compounds",
-   "label": "Industrial and workplace toxins"
   },
   "almotriptan": {
    "category": "DRUG",
@@ -1025,15 +1580,40 @@
    "chem_class": "Proteins and peptides",
    "label": "Animal toxins"
   },
+  "alpha_chaconine": {
+   "category": "PLANT",
+   "chem_class": "Steroids and steroid derivatives",
+   "label": "Plant toxins"
+  },
   "alpha_conotoxin_conus_geographus": {
    "category": "ANIM",
    "chem_class": "Proteins and peptides",
    "label": "Animal toxins"
   },
+  "alpha_hexachlorocyclohexane": {
+   "category": "PEST",
+   "chem_class": "Organohalogen compounds",
+   "label": "Pesticides"
+  },
+  "alpha_ionone": {
+   "category": "PLANT",
+   "chem_class": "Unclassified",
+   "label": "Plant toxins"
+  },
   "alpha_linolenic_acid": {
    "category": "ANIM",
    "chem_class": "Fatty Acyls",
    "label": "Animal toxins"
+  },
+  "alpha_pinene": {
+   "category": "PLANT",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Plant toxins"
+  },
+  "alpha_solanine": {
+   "category": "PLANT",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Plant toxins"
   },
   "alpha_tocopherol": {
    "category": "FOOD",
@@ -1075,37 +1655,12 @@
    "chem_class": "Benzenoids",
    "label": "Fungal toxins"
   },
-  "aluminium_barium_titanium_oxide": {
-   "category": "IND",
-   "chem_class": "Aluminium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "aluminium_bromide": {
-   "category": "IND",
-   "chem_class": "Aluminium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "aluminium_carbide": {
-   "category": "IND",
-   "chem_class": "Hydrocarbon derivatives",
-   "label": "Industrial and workplace toxins"
-  },
   "aluminium_chlorohydrate": {
    "category": "FOOD",
    "chem_class": "Aluminium and its compounds",
    "label": "Food toxins"
   },
-  "aluminium_diboride": {
-   "category": "IND",
-   "chem_class": "Aluminium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
   "aluminium_dodecaboride": {
-   "category": "IND",
-   "chem_class": "Aluminium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "aluminium_hydride": {
    "category": "IND",
    "chem_class": "Aluminium and its compounds",
    "label": "Industrial and workplace toxins"
@@ -1115,19 +1670,14 @@
    "chem_class": "Post-transition metal organides",
    "label": "Food toxins"
   },
-  "aluminium_iodide": {
-   "category": "IND",
-   "chem_class": "Aluminium and its compounds",
-   "label": "Industrial and workplace toxins"
+  "aluminium_isopropoxide": {
+   "category": "SYN",
+   "chem_class": "Organic oxygen compounds",
+   "label": "Synthetic toxins"
   },
   "aluminium_lactate": {
    "category": "IND",
    "chem_class": "Organic acids and derivatives",
-   "label": "Industrial and workplace toxins"
-  },
-  "aluminium_molybdate": {
-   "category": "IND",
-   "chem_class": "Aluminium and its compounds",
    "label": "Industrial and workplace toxins"
   },
   "aluminium_monochloride": {
@@ -1145,16 +1695,6 @@
    "chem_class": "Aluminium and its compounds",
    "label": "Industrial and workplace toxins"
   },
-  "aluminium_nitride": {
-   "category": "IND",
-   "chem_class": "Aluminium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "aluminium_oxynitride": {
-   "category": "IND",
-   "chem_class": "Aluminium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
   "aluminium_phosphate": {
    "category": "IND",
    "chem_class": "Aluminium and its compounds",
@@ -1164,11 +1704,6 @@
    "category": "FOOD",
    "chem_class": "Post-transition metal oxoanionic compounds",
    "label": "Food toxins"
-  },
-  "aluminium_sulfide": {
-   "category": "IND",
-   "chem_class": "Aluminium and its compounds",
-   "label": "Industrial and workplace toxins"
   },
   "aluminiumi_oxide": {
    "category": "HOUS",
@@ -1184,31 +1719,6 @@
    "category": "FOOD",
    "chem_class": "Aluminium and its compounds",
    "label": "Food toxins"
-  },
-  "aluminum_ammonium_sulfate": {
-   "category": "IND",
-   "chem_class": "Aluminium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "aluminum_butylate": {
-   "category": "IND",
-   "chem_class": "Organic oxygen compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "aluminum_ethylate": {
-   "category": "IND",
-   "chem_class": "Organic oxygen compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "aluminum_sodium_sulfate": {
-   "category": "IND",
-   "chem_class": "Aluminium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "aluminum_triacetate": {
-   "category": "IND",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Industrial and workplace toxins"
   },
   "amanin": {
    "category": "FUNG",
@@ -1235,10 +1745,25 @@
    "chem_class": "Homogeneous metal compounds",
    "label": "Airborne pollutants"
   },
+  "ametryn": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "amidochlor": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "aminoadipic_acid": {
    "category": "ANIM",
    "chem_class": "Organic acids and derivatives",
    "label": "Animal toxins"
+  },
+  "aminocarb": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "aminoglutethimide": {
    "category": "DRUG",
@@ -1254,6 +1779,11 @@
    "category": "DRUG",
    "chem_class": "Organic oxygen compounds",
    "label": "Drugs"
+  },
+  "amitraz": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "amitriptyline": {
    "category": "DRUG",
@@ -1275,16 +1805,6 @@
    "chem_class": "Uranium and its compounds",
    "label": "Airborne pollutants"
   },
-  "ammonium_hexachloro_palladateiv": {
-   "category": "IND",
-   "chem_class": "Mixed metal/non-metal compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "ammonium_metavanadate": {
-   "category": "IND",
-   "chem_class": "Vanadium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
   "ammonium_nitrate": {
    "category": "HOUS",
    "chem_class": "Homogeneous non-metal compounds",
@@ -1294,11 +1814,6 @@
    "category": "FOOD",
    "chem_class": "Homogeneous non-metal compounds",
    "label": "Food toxins"
-  },
-  "ammonium_tetrachloro_palladateii": {
-   "category": "IND",
-   "chem_class": "Mixed metal/non-metal compounds",
-   "label": "Industrial and workplace toxins"
   },
   "amobarbital": {
    "category": "DRUG",
@@ -1330,6 +1845,16 @@
    "chem_class": "Quinolines and derivatives",
    "label": "Drugs"
   },
+  "amygdalin": {
+   "category": "PLANT",
+   "chem_class": "Organic oxygen compounds",
+   "label": "Plant toxins"
+  },
+  "anabasine": {
+   "category": "PLANT",
+   "chem_class": "Alkaloids and derivatives",
+   "label": "Plant toxins"
+  },
   "anastrozole": {
    "category": "DRUG",
    "chem_class": "Benzene and substituted derivatives",
@@ -1350,6 +1875,11 @@
    "chem_class": "Lipids and lipid-like molecules",
    "label": "Animal toxins"
   },
+  "angelicin": {
+   "category": "PLANT",
+   "chem_class": "Phenylpropanoids and polyketides",
+   "label": "Plant toxins"
+  },
   "anidulafungin": {
    "category": "FOOD",
    "chem_class": "Organic acids and derivatives",
@@ -1359,6 +1889,11 @@
    "category": "IND",
    "chem_class": "Benzene and substituted derivatives",
    "label": "Industrial and workplace toxins"
+  },
+  "anisatin": {
+   "category": "PLANT",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Plant toxins"
   },
   "anthanthrene": {
    "category": "FOOD",
@@ -1410,10 +1945,20 @@
    "chem_class": "Proteins and peptides",
    "label": "Animal toxins"
   },
+  "apigenin": {
+   "category": "PLANT",
+   "chem_class": "Flavonoids",
+   "label": "Plant toxins"
+  },
   "apomorphine": {
    "category": "DRUG",
    "chem_class": "Alkaloids and derivatives",
    "label": "Drugs"
+  },
+  "arecoline": {
+   "category": "PLANT",
+   "chem_class": "Alkaloids and derivatives",
+   "label": "Plant toxins"
   },
   "arenobufagin": {
    "category": "ANIM",
@@ -1430,6 +1975,11 @@
    "chem_class": "Diazinanes",
    "label": "Food toxins"
   },
+  "aristolochic_acid": {
+   "category": "PLANT",
+   "chem_class": "Benzenoids",
+   "label": "Plant toxins"
+  },
   "aroclor_1254": {
    "category": "PCB",
    "chem_class": "Benzenoids",
@@ -1440,20 +1990,15 @@
    "chem_class": "Benzenoids",
    "label": "Polychlorinated biphenyls"
   },
-  "arsabenzene": {
-   "category": "IND",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "arsanilic_acid": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
   "arsenamide": {
    "category": "IND",
    "chem_class": "Benzenoids",
    "label": "Industrial and workplace toxins"
+  },
+  "arsenate": {
+   "category": "PEST",
+   "chem_class": "Arsenic and its compounds",
+   "label": "Pesticides"
   },
   "arsenic": {
    "category": "CIG",
@@ -1465,6 +2010,16 @@
    "chem_class": "Arsenic and its compounds",
    "label": "Airborne pollutants"
   },
+  "arsenic_trichloride": {
+   "category": "PEST",
+   "chem_class": "Arsenic and its compounds",
+   "label": "Pesticides"
+  },
+  "arsenic_trioxide": {
+   "category": "PEST",
+   "chem_class": "Arsenic and its compounds",
+   "label": "Pesticides"
+  },
   "arsenic_trisulfide": {
    "category": "AIR",
    "chem_class": "Arsenic and its compounds",
@@ -1475,15 +2030,15 @@
    "chem_class": "Organometallic compounds",
    "label": "Animal toxins"
   },
+  "arsenous_acid": {
+   "category": "PEST",
+   "chem_class": "Mixed metal/non-metal compounds",
+   "label": "Pesticides"
+  },
   "arsine": {
    "category": "AIR",
    "chem_class": "Miscellaneous inorganic compounds",
    "label": "Airborne pollutants"
-  },
-  "arsole": {
-   "category": "IND",
-   "chem_class": "Organometallic compounds",
-   "label": "Industrial and workplace toxins"
   },
   "ascorbyl_palmitate": {
    "category": "FOOD",
@@ -1495,15 +2050,20 @@
    "chem_class": "Benzene and substituted derivatives",
    "label": "Food toxins"
   },
-  "asteltoxin": {
-   "category": "FUNG",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Fungal toxins"
-  },
   "astemizole": {
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
+  },
+  "asulam": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "asulam_sodium_salt": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "atenolol": {
    "category": "FOOD",
@@ -1520,15 +2080,10 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
   },
-  "aurovertin_b": {
-   "category": "FUNG",
-   "chem_class": "Organic oxygen compounds",
-   "label": "Fungal toxins"
-  },
-  "aurovertin_d": {
-   "category": "FUNG",
-   "chem_class": "Organic oxygen compounds",
-   "label": "Fungal toxins"
+  "atrazine": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
   },
   "avermectin_b1a": {
    "category": "BACT",
@@ -1545,6 +2100,11 @@
    "chem_class": "Organooxygen compounds",
    "label": "Drugs"
   },
+  "azamethiphos": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
   "azaspiracid": {
    "category": "ANIM",
    "chem_class": "Organoheterocyclic compounds",
@@ -1555,10 +2115,20 @@
    "chem_class": "Thioethers",
    "label": "Drugs"
   },
+  "azelaic_acid": {
+   "category": "PLANT",
+   "chem_class": "Fatty Acyls",
+   "label": "Plant toxins"
+  },
   "azelastine": {
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
+  },
+  "azoxystrobin": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "baclofen": {
    "category": "DRUG",
@@ -1575,32 +2145,7 @@
    "chem_class": "Barium and its compounds",
    "label": "Food toxins"
   },
-  "barium_acetate": {
-   "category": "IND",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Industrial and workplace toxins"
-  },
-  "barium_azide": {
-   "category": "IND",
-   "chem_class": "Barium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
   "barium_bromate": {
-   "category": "IND",
-   "chem_class": "Barium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "barium_bromide": {
-   "category": "IND",
-   "chem_class": "Barium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "barium_calcium_titanium_oxide": {
-   "category": "IND",
-   "chem_class": "Titanium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "barium_chlorate": {
    "category": "IND",
    "chem_class": "Barium and its compounds",
    "label": "Industrial and workplace toxins"
@@ -1610,57 +2155,7 @@
    "chem_class": "Barium and its compounds",
    "label": "Household toxins"
   },
-  "barium_ferrate": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "barium_ferrite": {
-   "category": "IND",
-   "chem_class": "Barium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "barium_fluoride": {
-   "category": "IND",
-   "chem_class": "Barium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "barium_hydroxide": {
-   "category": "IND",
-   "chem_class": "Barium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "barium_hypochlorite": {
-   "category": "IND",
-   "chem_class": "Barium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "barium_iodide": {
-   "category": "IND",
-   "chem_class": "Barium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "barium_iron_oxide": {
-   "category": "IND",
-   "chem_class": "Iron and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "barium_nitrate": {
-   "category": "IND",
-   "chem_class": "Barium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "barium_oxalate": {
-   "category": "IND",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Industrial and workplace toxins"
-  },
   "barium_oxide": {
-   "category": "IND",
-   "chem_class": "Barium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "barium_perchlorate": {
    "category": "IND",
    "chem_class": "Barium and its compounds",
    "label": "Industrial and workplace toxins"
@@ -1689,6 +2184,26 @@
    "category": "FUNG",
    "chem_class": "Organic acids and derivatives",
    "label": "Fungal toxins"
+  },
+  "bendiocarb": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "benfuracarb": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "benomyl": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "bensulfuron_methyl": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "benzatropine": {
    "category": "DRUG",
@@ -1740,6 +2255,11 @@
    "chem_class": "Benzenoids",
    "label": "Food toxins"
   },
+  "benzoic_acid": {
+   "category": "PLANT",
+   "chem_class": "Benzene and substituted derivatives",
+   "label": "Plant toxins"
+  },
   "benzokfluoranthene": {
    "category": "CIG",
    "chem_class": "Benzenoids",
@@ -1750,15 +2270,30 @@
    "chem_class": "Benzenoids",
    "label": "Food toxins"
   },
+  "benzophenone": {
+   "category": "PLANT",
+   "chem_class": "Benzene and substituted derivatives",
+   "label": "Plant toxins"
+  },
   "benzphetamine": {
    "category": "DRUG",
    "chem_class": "Benzenoids",
    "label": "Drugs"
   },
+  "benzyl_acetate": {
+   "category": "PLANT",
+   "chem_class": "Benzenoids",
+   "label": "Plant toxins"
+  },
   "benzyl_butyl_phthalate": {
    "category": "HOUS",
    "chem_class": "Benzenoids",
    "label": "Household toxins"
+  },
+  "benzyl_cinnamate": {
+   "category": "PLANT",
+   "chem_class": "Phenylpropanoids and polyketides",
+   "label": "Plant toxins"
   },
   "benzylideneacetone": {
    "category": "FOOD",
@@ -1769,6 +2304,11 @@
    "category": "DRUG",
    "chem_class": "Benzenoids",
    "label": "Drugs"
+  },
+  "bergamottin": {
+   "category": "PLANT",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Plant toxins"
   },
   "beryllium": {
    "category": "CIG",
@@ -1810,10 +2350,25 @@
    "chem_class": "Proteins and peptides",
    "label": "Animal toxins"
   },
+  "beta_endosulfan": {
+   "category": "PEST",
+   "chem_class": "Organic oxygen compounds",
+   "label": "Pesticides"
+  },
+  "beta_geraniol": {
+   "category": "PLANT",
+   "chem_class": "Prenol lipids",
+   "label": "Plant toxins"
+  },
   "beta_hemolysin": {
    "category": "BACT",
    "chem_class": "Proteins and peptides",
    "label": "Bacterial toxins"
+  },
+  "beta_hexachlorocyclohexane": {
+   "category": "PEST",
+   "chem_class": "Organohalogen compounds",
+   "label": "Pesticides"
   },
   "beta_methylamino_l_alanine": {
    "category": "BACT",
@@ -1835,6 +2390,21 @@
    "chem_class": "Benzene and substituted derivatives",
    "label": "Drugs"
   },
+  "bicuculline": {
+   "category": "PLANT",
+   "chem_class": "Alkaloids and derivatives",
+   "label": "Plant toxins"
+  },
+  "bifenazate": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "bifenthrin": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "bifunctional_hemolysin_adenylate_cyclase_bordetella_pertussis": {
    "category": "BACT",
    "chem_class": "Proteins and peptides",
@@ -1844,6 +2414,16 @@
    "category": "ANIM",
    "chem_class": "Unclassified",
    "label": "Animal toxins"
+  },
+  "biochanin_a": {
+   "category": "PLANT",
+   "chem_class": "Phenylpropanoids and polyketides",
+   "label": "Plant toxins"
+  },
+  "bioresmethrin": {
+   "category": "PEST",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Pesticides"
   },
   "biotin": {
    "category": "ANIM",
@@ -1860,20 +2440,30 @@
    "chem_class": "Benzenoids",
    "label": "Food toxins"
   },
-  "bis2_methoxyethyl_phthalate": {
-   "category": "HOUS",
+  "bisphenol_a": {
+   "category": "PEST",
    "chem_class": "Benzenoids",
-   "label": "Household toxins"
+   "label": "Pesticides"
   },
   "bleomycin": {
    "category": "DRUG",
    "chem_class": "Organic acids and derivatives",
    "label": "Drugs"
   },
+  "boric_acid_h3bo3": {
+   "category": "PEST",
+   "chem_class": "Miscellaneous mixed metal/non-metals",
+   "label": "Pesticides"
+  },
   "boron_arsenide": {
    "category": "AIR",
    "chem_class": "Boron and its compounds",
    "label": "Airborne pollutants"
+  },
+  "boscalid": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "botulinum_neurotoxin_type_a": {
    "category": "BACT",
@@ -1900,11 +2490,6 @@
    "chem_class": "Proteins and peptides",
    "label": "Bacterial toxins"
   },
-  "bovinocidin": {
-   "category": "FUNG",
-   "chem_class": "Organic 1,3-dipolar compounds",
-   "label": "Fungal toxins"
-  },
   "brevetoxin": {
    "category": "ANIM",
    "chem_class": "Phenylpropanoids and polyketides",
@@ -1920,6 +2505,16 @@
    "chem_class": "Diazanaphthalenes",
    "label": "Drugs"
   },
+  "brodifacoum": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "bromadiolone": {
+   "category": "PEST",
+   "chem_class": "Phenylpropanoids and polyketides",
+   "label": "Pesticides"
+  },
   "bromazepam": {
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
@@ -1934,6 +2529,11 @@
    "category": "ANIM",
    "chem_class": "Homogeneous non-metal compounds",
    "label": "Animal toxins"
+  },
+  "bromine": {
+   "category": "PEST",
+   "chem_class": "Bromine and its compounds",
+   "label": "Pesticides"
   },
   "bromobenzene": {
    "category": "FOOD",
@@ -1960,6 +2560,16 @@
    "chem_class": "Organohalogen compounds",
    "label": "Airborne pollutants"
   },
+  "bromomethane": {
+   "category": "PEST",
+   "chem_class": "Organohalogen compounds",
+   "label": "Pesticides"
+  },
+  "bromoxynil": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "brompheniramine": {
    "category": "FOOD",
    "chem_class": "Pyridines and derivatives",
@@ -1974,6 +2584,11 @@
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
+  },
+  "brucine": {
+   "category": "PLANT",
+   "chem_class": "Alkaloids and derivatives",
+   "label": "Plant toxins"
   },
   "bufotenin": {
    "category": "FUNG",
@@ -2005,6 +2620,11 @@
    "chem_class": "Organic acids and derivatives",
    "label": "Drugs"
   },
+  "butanone": {
+   "category": "PLANT",
+   "chem_class": "Organic oxygen compounds",
+   "label": "Plant toxins"
+  },
   "butenolide": {
    "category": "FUNG",
    "chem_class": "Organoheterocyclic compounds",
@@ -2014,11 +2634,6 @@
    "category": "DRUG",
    "chem_class": "Phenanthrenes and derivatives",
    "label": "Drugs"
-  },
-  "butyl_cyanoacrylate": {
-   "category": "HOUS",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Household toxins"
   },
   "butylate": {
    "category": "PEST",
@@ -2160,6 +2775,11 @@
    "chem_class": "Lipids and lipid-like molecules",
    "label": "Animal toxins"
   },
+  "capsaicin": {
+   "category": "PLANT",
+   "chem_class": "Benzenoids",
+   "label": "Plant toxins"
+  },
   "captan": {
    "category": "PEST",
    "chem_class": "Organoheterocyclic compounds",
@@ -2245,6 +2865,11 @@
    "chem_class": "Organic carbonic acids and derivatives",
    "label": "Drugs"
   },
+  "carphenazine": {
+   "category": "SYN",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Synthetic toxins"
+  },
   "ceftriaxone": {
    "category": "DRUG",
    "chem_class": "Lactams",
@@ -2254,11 +2879,6 @@
    "category": "FOOD",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Food toxins"
-  },
-  "cellulose_nitrate": {
-   "category": "HOUS",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Household toxins"
   },
   "cephalosporin": {
    "category": "DRUG",
@@ -2290,6 +2910,16 @@
    "chem_class": "Proteins and peptides",
    "label": "Animal toxins"
   },
+  "chelerythrine": {
+   "category": "PLANT",
+   "chem_class": "Alkaloids and derivatives",
+   "label": "Plant toxins"
+  },
+  "chelidonine": {
+   "category": "PLANT",
+   "chem_class": "Alkaloids and derivatives",
+   "label": "Plant toxins"
+  },
   "chlorambucil": {
    "category": "DRUG",
    "chem_class": "Organonitrogen compounds",
@@ -2300,15 +2930,35 @@
    "chem_class": "Benzene and substituted derivatives",
    "label": "Drugs"
   },
+  "chlordane": {
+   "category": "PEST",
+   "chem_class": "Organohalogen compounds",
+   "label": "Pesticides"
+  },
+  "chlordecone": {
+   "category": "PEST",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Pesticides"
+  },
   "chlordiazepoxide": {
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
   },
+  "chlorfenapyr": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
   "chloride_ion": {
    "category": "FOOD",
    "chem_class": "Homogeneous non-metal compounds",
    "label": "Food toxins"
+  },
+  "chlorine_gas": {
+   "category": "POLL",
+   "chem_class": "Chlorine and its compounds",
+   "label": "Pollutants"
   },
   "chlormezanone": {
    "category": "DRUG",
@@ -2319,6 +2969,11 @@
    "category": "IND",
    "chem_class": "Organohalogen compounds",
    "label": "Industrial and workplace toxins"
+  },
+  "chlorobenzene": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "chloroethane": {
    "category": "HOUS",
@@ -2350,10 +3005,20 @@
    "chem_class": "Quinolines and derivatives",
    "label": "Drugs"
   },
+  "chlorothalonil": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "chlorotoxin": {
    "category": "ANIM",
    "chem_class": "Proteins and peptides",
    "label": "Animal toxins"
+  },
+  "chlorpheniramine": {
+   "category": "FOOD",
+   "chem_class": "Pyridines and derivatives",
+   "label": "Food toxins"
   },
   "chlorpromazine": {
    "category": "DRUG",
@@ -2364,6 +3029,26 @@
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
+  },
+  "chlorpyrifos": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
+  },
+  "chlorpyrifos_methyl": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
+  },
+  "chlorpyrifos_oxon": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "chlorsulfuron": {
+   "category": "PEST",
+   "chem_class": "Organic nitrogen compounds",
+   "label": "Pesticides"
   },
   "cholecalciferol": {
    "category": "FOOD",
@@ -2405,11 +3090,6 @@
    "chem_class": "Chromium and its compounds",
    "label": "Airborne pollutants"
   },
-  "chromium_trihydroxide": {
-   "category": "HOUS",
-   "chem_class": "Chromium and its compounds",
-   "label": "Household toxins"
-  },
   "chromiumii_chloride": {
    "category": "AIR",
    "chem_class": "Chromium and its compounds",
@@ -2439,11 +3119,6 @@
    "category": "AIR",
    "chem_class": "Chromium and its compounds",
    "label": "Airborne pollutants"
-  },
-  "chromiumiv_oxide": {
-   "category": "HOUS",
-   "chem_class": "Chromium and its compounds",
-   "label": "Household toxins"
   },
   "chromiumvi_oxide": {
    "category": "AIR",
@@ -2475,6 +3150,11 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
   },
+  "cinnamaldehyde": {
+   "category": "PEST",
+   "chem_class": "Unclassified",
+   "label": "Pesticides"
+  },
   "cinobufagin": {
    "category": "ANIM",
    "chem_class": "Lipids and lipid-like molecules",
@@ -2484,6 +3164,16 @@
    "category": "DRUG",
    "chem_class": "Quinolines and derivatives",
    "label": "Drugs"
+  },
+  "cis_13_dichloropropene": {
+   "category": "PEST",
+   "chem_class": "Organohalogen compounds",
+   "label": "Pesticides"
+  },
+  "cis_chlordane": {
+   "category": "PEST",
+   "chem_class": "Organohalogen compounds",
+   "label": "Pesticides"
   },
   "cis_citral": {
    "category": "FOOD",
@@ -2500,6 +3190,11 @@
    "chem_class": "Benzenoids",
    "label": "Drugs"
   },
+  "cismethrin": {
+   "category": "PEST",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Pesticides"
+  },
   "cisplatin": {
    "category": "DRUG",
    "chem_class": "Mixed metal/non-metal compounds",
@@ -2509,11 +3204,6 @@
    "category": "FOOD",
    "chem_class": "Benzenoids",
    "label": "Food toxins"
-  },
-  "citreoviridin_a": {
-   "category": "FUNG",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Fungal toxins"
   },
   "citrinin": {
    "category": "FUNG",
@@ -2540,15 +3230,30 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
   },
+  "clodinafop_propargyl": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "clodronate": {
    "category": "DRUG",
    "chem_class": "Organic acids and derivatives",
    "label": "Drugs"
   },
+  "clofentezine": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "clofibrate": {
    "category": "DRUG",
    "chem_class": "Benzene and substituted derivatives",
    "label": "Drugs"
+  },
+  "clomazone": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "clomifene": {
    "category": "DRUG",
@@ -2570,15 +3275,20 @@
    "chem_class": "Benzene and substituted derivatives",
    "label": "Drugs"
   },
+  "clopyralid": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
   "clorazepate": {
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
   },
-  "clorophene": {
-   "category": "HOUS",
-   "chem_class": "Benzenoids",
-   "label": "Household toxins"
+  "clothianidin": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
   },
   "clotiazepam": {
    "category": "DRUG",
@@ -2605,25 +3315,10 @@
    "chem_class": "Cobalt and its compounds",
    "label": "Industrial and workplace toxins"
   },
-  "cobalt_bis2_ethylhexanoate": {
-   "category": "HOUS",
-   "chem_class": "Lipids and lipid-like molecules",
-   "label": "Household toxins"
-  },
   "cobalt_sulfate": {
    "category": "FOOD",
    "chem_class": "Cobalt and its compounds",
    "label": "Food toxins"
-  },
-  "cobaltii_acetate": {
-   "category": "HOUS",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Household toxins"
-  },
-  "cobaltii_carbonate": {
-   "category": "HOUS",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Household toxins"
   },
   "cobaltii_iii_oxide": {
    "category": "AIR",
@@ -2634,11 +3329,6 @@
    "category": "AIR",
    "chem_class": "Cobalt and its compounds",
    "label": "Airborne pollutants"
-  },
-  "cobaltii_naphthenate": {
-   "category": "HOUS",
-   "chem_class": "Benzenoids",
-   "label": "Household toxins"
   },
   "cobaltii_oxide": {
    "category": "HOUS",
@@ -2660,75 +3350,105 @@
    "chem_class": "Benzenoids",
    "label": "Drugs"
   },
-  "cocoyl_sarcosine": {
-   "category": "HOUS",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Household toxins"
-  },
   "codeine": {
    "category": "FOOD",
    "chem_class": "Morphinans",
    "label": "Food toxins"
+  },
+  "colchicine": {
+   "category": "PLANT",
+   "chem_class": "Hydrocarbon derivatives",
+   "label": "Plant toxins"
+  },
+  "convallatoxin": {
+   "category": "PLANT",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Plant toxins"
   },
   "copper": {
    "category": "FOOD",
    "chem_class": "Copper and its compounds",
    "label": "Food toxins"
   },
-  "copper_acetylacetonate": {
-   "category": "HOUS",
-   "chem_class": "Copper and its compounds",
-   "label": "Household toxins"
-  },
   "copper_gluconate": {
    "category": "FOOD",
    "chem_class": "Organic oxygen compounds",
    "label": "Food toxins"
   },
-  "copper_naphthenate": {
-   "category": "HOUS",
+  "copper_tartrate": {
+   "category": "IND",
    "chem_class": "Organic acids and derivatives",
-   "label": "Household toxins"
+   "label": "Industrial and workplace toxins"
+  },
+  "copperi_chloride": {
+   "category": "PEST",
+   "chem_class": "Copper and its compounds",
+   "label": "Pesticides"
+  },
+  "copperi_oxide": {
+   "category": "PEST",
+   "chem_class": "Copper and its compounds",
+   "label": "Pesticides"
+  },
+  "copperi_sulfide": {
+   "category": "IND",
+   "chem_class": "Copper and its compounds",
+   "label": "Industrial and workplace toxins"
+  },
+  "copperii_azide": {
+   "category": "IND",
+   "chem_class": "Copper and its compounds",
+   "label": "Industrial and workplace toxins"
+  },
+  "copperii_chloride": {
+   "category": "IND",
+   "chem_class": "Copper and its compounds",
+   "label": "Industrial and workplace toxins"
   },
   "copperii_oxide": {
    "category": "HOUS",
    "chem_class": "Copper and its compounds",
    "label": "Household toxins"
   },
-  "copperii_phosphate": {
-   "category": "IND",
+  "copperii_sulfate": {
+   "category": "PEST",
    "chem_class": "Copper and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "copperii_pyrophosphate": {
-   "category": "IND",
-   "chem_class": "Copper and its compounds",
-   "label": "Industrial and workplace toxins"
+   "label": "Pesticides"
   },
   "copperii_sulfide": {
    "category": "IND",
    "chem_class": "Copper and its compounds",
    "label": "Industrial and workplace toxins"
   },
-  "copperii_triflate": {
-   "category": "IND",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Industrial and workplace toxins"
+  "coproporphyrin_iii": {
+   "category": "PLANT",
+   "chem_class": "Unclassified",
+   "label": "Plant toxins"
   },
   "coronene": {
    "category": "FOOD",
    "chem_class": "Benzenoids",
    "label": "Food toxins"
   },
-  "costaclavine": {
-   "category": "FUNG",
-   "chem_class": "Alkaloids and derivatives",
-   "label": "Fungal toxins"
-  },
   "cotinine": {
    "category": "ANIM",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Animal toxins"
+  },
+  "coumaphos": {
+   "category": "PEST",
+   "chem_class": "Phenylpropanoids and polyketides",
+   "label": "Pesticides"
+  },
+  "coumarin": {
+   "category": "PLANT",
+   "chem_class": "Phenylpropanoids and polyketides",
+   "label": "Plant toxins"
+  },
+  "cp_122721": {
+   "category": "SYN",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Synthetic toxins"
   },
   "creatine": {
    "category": "ANIM",
@@ -2745,35 +3465,25 @@
    "chem_class": "Proteins and peptides",
    "label": "Animal toxins"
   },
-  "crotocin": {
-   "category": "FUNG",
-   "chem_class": "Lipids and lipid-like molecules",
-   "label": "Fungal toxins"
-  },
   "crotoxin": {
    "category": "ANIM",
    "chem_class": "Proteins and peptides",
    "label": "Animal toxins"
-  },
-  "cupriethylenediamine": {
-   "category": "IND",
-   "chem_class": "Organic salts",
-   "label": "Industrial and workplace toxins"
   },
   "cyanamide": {
    "category": "IND",
    "chem_class": "Organonitrogen compounds",
    "label": "Industrial and workplace toxins"
   },
+  "cyanazine": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
   "cyanide": {
    "category": "FOOD",
    "chem_class": "Homogeneous non-metal compounds",
    "label": "Food toxins"
-  },
-  "cyanoacetamide": {
-   "category": "IND",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Industrial and workplace toxins"
   },
   "cyanoacetic_acid": {
    "category": "IND",
@@ -2795,30 +3505,30 @@
    "chem_class": "Organic nitrogen compounds",
    "label": "Industrial and workplace toxins"
   },
-  "cyanogen_chloride": {
-   "category": "IND",
-   "chem_class": "Organic nitrogen compounds",
-   "label": "Industrial and workplace toxins"
-  },
   "cyanogen_iodide": {
    "category": "IND",
    "chem_class": "Organic nitrogen compounds",
    "label": "Industrial and workplace toxins"
   },
-  "cyclochlorotine": {
-   "category": "FUNG",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Fungal toxins"
+  "cyclanilide": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "cyclohexane": {
    "category": "FOOD",
    "chem_class": "Unclassified",
    "label": "Food toxins"
   },
-  "cyclopentane": {
-   "category": "HOUS",
-   "chem_class": "Hydrocarbons",
-   "label": "Household toxins"
+  "cyclohexanol": {
+   "category": "PEST",
+   "chem_class": "Organooxygen compounds",
+   "label": "Pesticides"
+  },
+  "cyclopamine": {
+   "category": "PLANT",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Plant toxins"
   },
   "cyclophosphamide": {
    "category": "DRUG",
@@ -2840,10 +3550,45 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Industrial and workplace toxins"
   },
+  "cyfluthrin": {
+   "category": "PEST",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Pesticides"
+  },
+  "cyhalofop_butyl": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "cyhalothrin": {
+   "category": "PEST",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Pesticides"
+  },
   "cylindrospermopsin": {
    "category": "BACT",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Bacterial toxins"
+  },
+  "cypermethrin": {
+   "category": "PEST",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Pesticides"
+  },
+  "cyphenothrin": {
+   "category": "PEST",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Pesticides"
+  },
+  "cyproconazole": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "cyprodinil": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "cyproheptadine": {
    "category": "FOOD",
@@ -2860,37 +3605,12 @@
    "chem_class": "Pyrimidine nucleosides",
    "label": "Drugs"
   },
-  "cytochalasin_a": {
-   "category": "FUNG",
-   "chem_class": "Alkaloids and derivatives",
-   "label": "Fungal toxins"
-  },
   "cytochalasin_b": {
    "category": "FUNG",
    "chem_class": "Alkaloids and derivatives",
    "label": "Fungal toxins"
   },
-  "cytochalasin_c": {
-   "category": "FUNG",
-   "chem_class": "Alkaloids and derivatives",
-   "label": "Fungal toxins"
-  },
   "cytochalasin_d": {
-   "category": "FUNG",
-   "chem_class": "Alkaloids and derivatives",
-   "label": "Fungal toxins"
-  },
-  "cytochalasin_e": {
-   "category": "FUNG",
-   "chem_class": "Alkaloids and derivatives",
-   "label": "Fungal toxins"
-  },
-  "cytochalasin_h": {
-   "category": "FUNG",
-   "chem_class": "Alkaloids and derivatives",
-   "label": "Fungal toxins"
-  },
-  "cytochalasin_j": {
    "category": "FUNG",
    "chem_class": "Alkaloids and derivatives",
    "label": "Fungal toxins"
@@ -2910,15 +3630,30 @@
    "chem_class": "Organic oxygen compounds",
    "label": "Animal toxins"
   },
+  "d_hyoscyamine": {
+   "category": "PLANT",
+   "chem_class": "Alkaloids and derivatives",
+   "label": "Plant toxins"
+  },
   "d_lactic_acid": {
    "category": "ANIM",
    "chem_class": "Hydroxy acids and derivatives",
    "label": "Animal toxins"
   },
+  "d_xylose": {
+   "category": "PLANT",
+   "chem_class": "Organic oxygen compounds",
+   "label": "Plant toxins"
+  },
   "dacarbazine": {
    "category": "DRUG",
    "chem_class": "Organic acids and derivatives",
    "label": "Drugs"
+  },
+  "daidzein": {
+   "category": "PLANT",
+   "chem_class": "Unclassified",
+   "label": "Plant toxins"
   },
   "dapsone": {
    "category": "DRUG",
@@ -2944,6 +3679,11 @@
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
+  },
+  "delta9_tetrahydrocannabinol": {
+   "category": "PLANT",
+   "chem_class": "Benzopyrans",
+   "label": "Plant toxins"
   },
   "deltamethrin": {
    "category": "PEST",
@@ -3065,16 +3805,6 @@
    "chem_class": "Lipids and lipid-like molecules",
    "label": "Fungal toxins"
   },
-  "diacetylverrucarol": {
-   "category": "FUNG",
-   "chem_class": "Lipids and lipid-like molecules",
-   "label": "Fungal toxins"
-  },
-  "diaspore": {
-   "category": "IND",
-   "chem_class": "Minerals and fibres",
-   "label": "Industrial and workplace toxins"
-  },
   "diazenedicarboxamide": {
    "category": "FOOD",
    "chem_class": "Organic nitrogen compounds",
@@ -3100,20 +3830,10 @@
    "chem_class": "Organic acids and derivatives",
    "label": "Animal toxins"
   },
-  "dibenzbf_14_oxazepine": {
-   "category": "IND",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Industrial and workplace toxins"
-  },
   "dibenzoahanthracene": {
    "category": "CIG",
    "chem_class": "Benzenoids",
    "label": "Cigarette toxins"
-  },
-  "dibenzylideneacetone": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
   },
   "dibromochloromethane": {
    "category": "FOOD",
@@ -3123,11 +3843,6 @@
   "dibromomethane": {
    "category": "IND",
    "chem_class": "Organohalogen compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "dibrompropamidine": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
    "label": "Industrial and workplace toxins"
   },
   "dibutyl_decanedioate": {
@@ -3140,26 +3855,6 @@
    "chem_class": "Benzenoids",
    "label": "Food toxins"
   },
-  "dibutyltin_diacetate": {
-   "category": "IND",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Industrial and workplace toxins"
-  },
-  "dibutyltin_dichloride": {
-   "category": "IND",
-   "chem_class": "Organometallic compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "dibutyltin_dilaurate": {
-   "category": "HOUS",
-   "chem_class": "Lipids and lipid-like molecules",
-   "label": "Household toxins"
-  },
-  "dibutyltin_hydride": {
-   "category": "IND",
-   "chem_class": "Unclassified",
-   "label": "Industrial and workplace toxins"
-  },
   "dibutyltin_oxide": {
    "category": "IND",
    "chem_class": "Organometallic compounds",
@@ -3170,20 +3865,15 @@
    "chem_class": "Benzenoids",
    "label": "Pesticides"
   },
-  "dichloro15_cyclooctadiene_palladiumii": {
-   "category": "IND",
-   "chem_class": "Organic salts",
-   "label": "Industrial and workplace toxins"
+  "dicentrine": {
+   "category": "PLANT",
+   "chem_class": "Alkaloids and derivatives",
+   "label": "Plant toxins"
   },
   "dichloroacetic_acid": {
    "category": "HOUS",
    "chem_class": "Organic acids and derivatives",
    "label": "Household toxins"
-  },
-  "dichloroethylaluminum": {
-   "category": "IND",
-   "chem_class": "Organometallic compounds",
-   "label": "Industrial and workplace toxins"
   },
   "dichloromethane": {
    "category": "PEST",
@@ -3214,6 +3904,11 @@
    "category": "PEST",
    "chem_class": "Benzenoids",
    "label": "Pesticides"
+  },
+  "dictamnine": {
+   "category": "PLANT",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Plant toxins"
   },
   "dicumarol": {
    "category": "FUNG",
@@ -3275,11 +3970,6 @@
    "chem_class": "Benzenoids",
    "label": "Household toxins"
   },
-  "diethylzinc": {
-   "category": "IND",
-   "chem_class": "Hydrocarbon derivatives",
-   "label": "Industrial and workplace toxins"
-  },
   "difenacoum": {
    "category": "PEST",
    "chem_class": "Benzenoids",
@@ -3295,15 +3985,10 @@
    "chem_class": "Steroids and steroid derivatives",
    "label": "Drugs"
   },
-  "dihydrocytochalasin_b": {
-   "category": "FUNG",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Fungal toxins"
-  },
-  "dihydrocytochalasin_b_gamma_lactone": {
-   "category": "FUNG",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Fungal toxins"
+  "digoxin": {
+   "category": "PLANT",
+   "chem_class": "Steroids and steroid derivatives",
+   "label": "Plant toxins"
   },
   "dihydroergotamine": {
    "category": "DRUG",
@@ -3330,11 +4015,6 @@
    "chem_class": "Benzenoids",
    "label": "Household toxins"
   },
-  "diisobutylaluminium_hydride": {
-   "category": "IND",
-   "chem_class": "Organometallic compounds",
-   "label": "Industrial and workplace toxins"
-  },
   "diisodecyl_phthalate": {
    "category": "FOOD",
    "chem_class": "Benzenoids",
@@ -3360,11 +4040,6 @@
    "chem_class": "Benzenoids",
    "label": "Food toxins"
   },
-  "diisopropylzinc": {
-   "category": "IND",
-   "chem_class": "Hydrocarbon derivatives",
-   "label": "Industrial and workplace toxins"
-  },
   "diltiazem": {
    "category": "DRUG",
    "chem_class": "Benzothiazepines",
@@ -3374,6 +4049,16 @@
    "category": "FOOD",
    "chem_class": "Mixed metal/non-metal compounds",
    "label": "Food toxins"
+  },
+  "dimethoate": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
+  },
+  "dimethomorph": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "dimethyl_mercury": {
    "category": "AIR",
@@ -3390,20 +4075,25 @@
    "chem_class": "Sulfoxides",
    "label": "Food toxins"
   },
+  "dimethylarsinate": {
+   "category": "PEST",
+   "chem_class": "Organometallic compounds",
+   "label": "Pesticides"
+  },
   "dimethylethanolamine": {
    "category": "FOOD",
    "chem_class": "Amines",
    "label": "Food toxins"
   },
-  "dimethyltin_bisisooctyl_mercaptoacetate": {
-   "category": "IND",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Industrial and workplace toxins"
-  },
   "din_octyl_phthalate": {
    "category": "FOOD",
    "chem_class": "Benzenoids",
    "label": "Food toxins"
+  },
+  "diniconazole": {
+   "category": "PEST",
+   "chem_class": "Phenylpropanoids and polyketides",
+   "label": "Pesticides"
   },
   "dinophysistoxin_1": {
    "category": "ANIM",
@@ -3425,10 +4115,20 @@
    "chem_class": "Benzenoids",
    "label": "Airborne pollutants"
   },
+  "diphenylamine": {
+   "category": "PLANT",
+   "chem_class": "Benzene and substituted derivatives",
+   "label": "Plant toxins"
+  },
   "diphtheria_toxin_corynephage_omega": {
    "category": "BACT",
    "chem_class": "Proteins and peptides",
    "label": "Bacterial toxins"
+  },
+  "diquat_dibromide": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
   },
   "disulfiram": {
    "category": "DRUG",
@@ -3440,10 +4140,20 @@
    "chem_class": "Benzenoids",
    "label": "Food toxins"
   },
+  "diuron": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "docetaxel": {
    "category": "DRUG",
    "chem_class": "Prenol lipids",
    "label": "Drugs"
+  },
+  "dodecanoic_acid": {
+   "category": "PLANT",
+   "chem_class": "Fatty Acyls",
+   "label": "Plant toxins"
   },
   "dodecyl_gallate": {
    "category": "FOOD",
@@ -3490,6 +4200,11 @@
    "chem_class": "Benzenoids",
    "label": "Drugs"
   },
+  "e_monocrotophos": {
+   "category": "PEST",
+   "chem_class": "Organic phosphoric acids and derivatives",
+   "label": "Pesticides"
+  },
   "econazole": {
    "category": "DRUG",
    "chem_class": "Benzene and substituted derivatives",
@@ -3510,11 +4225,6 @@
    "chem_class": "Proteins and peptides",
    "label": "Animal toxins"
   },
-  "elymoclavine": {
-   "category": "FUNG",
-   "chem_class": "Alkaloids and derivatives",
-   "label": "Fungal toxins"
-  },
   "emamectin_b1a": {
    "category": "BACT",
    "chem_class": "Organic oxygen compounds",
@@ -3525,10 +4235,10 @@
    "chem_class": "Organic oxygen compounds",
    "label": "Bacterial toxins"
   },
-  "emestrin": {
-   "category": "FUNG",
-   "chem_class": "Phenylpropanoids and polyketides",
-   "label": "Fungal toxins"
+  "emamectin_benzoate": {
+   "category": "PEST",
+   "chem_class": "Organic oxygen compounds",
+   "label": "Pesticides"
   },
   "emodin": {
    "category": "FUNG",
@@ -3539,6 +4249,16 @@
    "category": "DRUG",
    "chem_class": "Benzenoids",
    "label": "Drugs"
+  },
+  "endosulfan_sulfate": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
+  },
+  "endrin": {
+   "category": "PEST",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Pesticides"
   },
   "enflurane": {
    "category": "DRUG",
@@ -3615,11 +4335,6 @@
    "chem_class": "Phenylpropanoids and polyketides",
    "label": "Animal toxins"
   },
-  "ergine": {
-   "category": "FUNG",
-   "chem_class": "Alkaloids and derivatives",
-   "label": "Fungal toxins"
-  },
   "ergocalciferol": {
    "category": "FOOD",
    "chem_class": "Steroids and steroid derivatives",
@@ -3670,6 +4385,11 @@
    "chem_class": "Benzene and substituted derivatives",
    "label": "Food toxins"
   },
+  "esfenvalerate": {
+   "category": "PEST",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Pesticides"
+  },
   "esomeprazole": {
    "category": "DRUG",
    "chem_class": "Benzimidazoles",
@@ -3700,6 +4420,11 @@
    "chem_class": "Pyrrolopyrazines",
    "label": "Food toxins"
   },
+  "ethalfluralin": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "ethanol": {
    "category": "FOOD",
    "chem_class": "Organooxygen compounds",
@@ -3720,10 +4445,30 @@
    "chem_class": "Organic acids and derivatives",
    "label": "Cigarette toxins"
   },
+  "ethephon": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
+  },
   "ethinyl_estradiol": {
    "category": "FOOD",
    "chem_class": "Steroids and steroid derivatives",
    "label": "Food toxins"
+  },
+  "ethion": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
+  },
+  "ethofumesate": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "ethoprop": {
+   "category": "PEST",
+   "chem_class": "Organophosphorus compounds",
+   "label": "Pesticides"
   },
   "ethosuximide": {
    "category": "DRUG",
@@ -3735,15 +4480,20 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
   },
+  "ethoxyquin": {
+   "category": "PEST",
+   "chem_class": "Quinolines and derivatives",
+   "label": "Pesticides"
+  },
+  "ethyl_acrylate": {
+   "category": "PLANT",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Plant toxins"
+  },
   "ethyl_carbamate": {
    "category": "FOOD",
    "chem_class": "Organic acids and derivatives",
    "label": "Food toxins"
-  },
-  "ethyl_cyanoacrylate": {
-   "category": "HOUS",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Household toxins"
   },
   "ethyl_ether": {
    "category": "HOUS",
@@ -3769,6 +4519,11 @@
    "category": "CIG",
    "chem_class": "Epoxides",
    "label": "Cigarette toxins"
+  },
+  "ethylenethiourea": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
   },
   "ethylmercury_chloride": {
    "category": "AIR",
@@ -3805,10 +4560,25 @@
    "chem_class": "Lignan lactones",
    "label": "Drugs"
   },
+  "etridiazole": {
+   "category": "PEST",
+   "chem_class": "Organic oxygen compounds",
+   "label": "Pesticides"
+  },
+  "eugenol": {
+   "category": "PLANT",
+   "chem_class": "Phenols",
+   "label": "Plant toxins"
+  },
   "exotoxin_a_pseudomonas_aeruginosa": {
    "category": "BACT",
    "chem_class": "Proteins and peptides",
    "label": "Bacterial toxins"
+  },
+  "famoxadone": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "farnesol": {
    "category": "CIG",
@@ -3825,15 +4595,65 @@
    "chem_class": "Benzenoids",
    "label": "Drugs"
   },
+  "fenamiphos": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "fenarimol": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "fenbuconazole": {
+   "category": "PEST",
+   "chem_class": "Phenylpropanoids and polyketides",
+   "label": "Pesticides"
+  },
+  "fenhexamid": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "fenitrothion": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
+  },
   "fenofibrate": {
    "category": "DRUG",
    "chem_class": "Benzenoids",
    "label": "Drugs"
   },
+  "fenoxaprop_ethyl": {
+   "category": "SYN",
+   "chem_class": "Benzenoids",
+   "label": "Synthetic toxins"
+  },
+  "fenoxycarb": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "fenpropathrin": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "fentanyl": {
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
+  },
+  "fenthion": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
+  },
+  "fenvalerate": {
+   "category": "PEST",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Pesticides"
   },
   "ferric_hexacyanoferrate": {
    "category": "HOUS",
@@ -3850,10 +4670,35 @@
    "chem_class": "Lipids and lipid-like molecules",
    "label": "Food toxins"
   },
+  "fipronil": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "flavone": {
+   "category": "PLANT",
+   "chem_class": "Flavonoids",
+   "label": "Plant toxins"
+  },
   "flecainide": {
    "category": "DRUG",
    "chem_class": "Benzene and substituted derivatives",
    "label": "Drugs"
+  },
+  "fluazifop_butyl": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "fluazifop_p_butyl": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "fluazinam": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "fluconazole": {
    "category": "DRUG",
@@ -3875,10 +4720,35 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
   },
+  "fludioxonil": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "flumethrin": {
+   "category": "PEST",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Pesticides"
+  },
+  "flumiclorac_pentyl": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "flumioxazin": {
+   "category": "PEST",
+   "chem_class": "Benzoxazines",
+   "label": "Pesticides"
+  },
   "flunitrazepam": {
    "category": "DRUG",
    "chem_class": "Benzodiazepines",
    "label": "Drugs"
+  },
+  "fluometuron": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "fluoranthene": {
    "category": "FOOD",
@@ -3904,6 +4774,16 @@
    "category": "FOOD",
    "chem_class": "Fluorine and its compounds",
    "label": "Food toxins"
+  },
+  "fluoroacetamide": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
+  },
+  "fluoroacetic_acid": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
   },
   "fluorouracil": {
    "category": "DRUG",
@@ -3940,10 +4820,35 @@
    "chem_class": "Benzenoids",
    "label": "Drugs"
   },
+  "fluroxypyr": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "fluroxypyr_meptyl": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "flusilazole": {
+   "category": "PEST",
+   "chem_class": "Benzene and substituted derivatives",
+   "label": "Pesticides"
+  },
   "flutamide": {
    "category": "DRUG",
    "chem_class": "Benzene and substituted derivatives",
    "label": "Drugs"
+  },
+  "flutolanil": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "fluvalinate": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "fluvoxamine": {
    "category": "DRUG",
@@ -3955,6 +4860,11 @@
    "chem_class": "Organic acids and derivatives",
    "label": "Fungal toxins"
   },
+  "folpet": {
+   "category": "PEST",
+   "chem_class": "Isoindoles and derivatives",
+   "label": "Pesticides"
+  },
   "forchlorfenuron": {
    "category": "FOOD",
    "chem_class": "Organoheterocyclic compounds",
@@ -3965,10 +4875,20 @@
    "chem_class": "Organooxygen compounds",
    "label": "Cigarette toxins"
   },
+  "forskolin": {
+   "category": "PLANT",
+   "chem_class": "Prenol lipids",
+   "label": "Plant toxins"
+  },
   "fosphenytoin": {
    "category": "DRUG",
    "chem_class": "Benzenoids",
    "label": "Drugs"
+  },
+  "fosthiazate": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
   },
   "frovatriptan": {
    "category": "DRUG",
@@ -3990,16 +4910,6 @@
    "chem_class": "Unclassified",
    "label": "Animal toxins"
   },
-  "fumitremorgin_a": {
-   "category": "FUNG",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Fungal toxins"
-  },
-  "fumitremorgin_b": {
-   "category": "FUNG",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Fungal toxins"
-  },
   "fumitremorgin_c": {
    "category": "FUNG",
    "chem_class": "Organoheterocyclic compounds",
@@ -4020,6 +4930,11 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Cigarette toxins"
   },
+  "furathiocarb": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
   "fusarenon_x": {
    "category": "FUNG",
    "chem_class": "Lipids and lipid-like molecules",
@@ -4034,6 +4949,11 @@
    "category": "FOOD",
    "chem_class": "Carboxylic acids and derivatives",
    "label": "Food toxins"
+  },
+  "galactitol": {
+   "category": "PLANT",
+   "chem_class": "Unclassified",
+   "label": "Plant toxins"
   },
   "galantamine": {
    "category": "DRUG",
@@ -4070,20 +4990,45 @@
    "chem_class": "Organic oxygen compounds",
    "label": "Food toxins"
   },
+  "gamma_hexachlorocyclohexane": {
+   "category": "PEST",
+   "chem_class": "Alkyl halides",
+   "label": "Pesticides"
+  },
+  "gamma_terpinene": {
+   "category": "PLANT",
+   "chem_class": "Hydrocarbons",
+   "label": "Plant toxins"
+  },
   "gatifloxacin": {
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
+  },
+  "gelsemine": {
+   "category": "PLANT",
+   "chem_class": "Alkaloids and derivatives",
+   "label": "Plant toxins"
   },
   "gemfibrozil": {
    "category": "DRUG",
    "chem_class": "Phenol ethers",
    "label": "Drugs"
   },
+  "genistein": {
+   "category": "PLANT",
+   "chem_class": "Isoflavonoids",
+   "label": "Plant toxins"
+  },
   "gentian_violet": {
    "category": "DRUG",
    "chem_class": "Benzenoids",
    "label": "Drugs"
+  },
+  "geranyl_acetate": {
+   "category": "PLANT",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Plant toxins"
   },
   "gliotoxin": {
    "category": "FUNG",
@@ -4095,10 +5040,10 @@
    "chem_class": "Benzene and substituted derivatives",
    "label": "Drugs"
   },
-  "glutaral": {
-   "category": "FOOD",
-   "chem_class": "Organooxygen compounds",
-   "label": "Food toxins"
+  "glufosinate": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
   },
   "glutathione": {
    "category": "ANIM",
@@ -4135,10 +5080,25 @@
    "chem_class": "Phenylpropanoids and polyketides",
    "label": "Animal toxins"
   },
+  "gossypol": {
+   "category": "PLANT",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Plant toxins"
+  },
+  "grayanotoxin_iii": {
+   "category": "PLANT",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Plant toxins"
+  },
   "griseofulvin": {
    "category": "DRUG",
    "chem_class": "Benzofurans",
    "label": "Drugs"
+  },
+  "guaiacol": {
+   "category": "SYN",
+   "chem_class": "Benzenoids",
+   "label": "Synthetic toxins"
   },
   "guaifenesin": {
    "category": "FOOD",
@@ -4160,6 +5120,11 @@
    "chem_class": "Organofluorides",
    "label": "Drugs"
   },
+  "haloxazolam": {
+   "category": "SYN",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Synthetic toxins"
+  },
   "heat_labile_enterotoxin_escherichia_coli": {
    "category": "BACT",
    "chem_class": "Proteins and peptides",
@@ -4175,14 +5140,14 @@
    "chem_class": "Organohalogen compounds",
    "label": "Cigarette toxins"
   },
+  "heptachlor_epoxide": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
   "heptanoic_acid": {
    "category": "FOOD",
    "chem_class": "Lipids and lipid-like molecules",
-   "label": "Food toxins"
-  },
-  "heptyl_4_hydroxybenzoate": {
-   "category": "FOOD",
-   "chem_class": "Benzenoids",
    "label": "Food toxins"
   },
   "heroin": {
@@ -4195,25 +5160,55 @@
    "chem_class": "Organohalogen compounds",
    "label": "Household toxins"
   },
+  "hexachlorobenzene": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "hexachlorobutadiene": {
    "category": "AIR",
    "chem_class": "Organohalogen compounds",
    "label": "Airborne pollutants"
   },
-  "hexafluoroantimonic_acid": {
-   "category": "FOOD",
-   "chem_class": "Mixed metal/non-metal compounds",
-   "label": "Food toxins"
+  "hexachlorocyclohexane_technical_grade": {
+   "category": "PEST",
+   "chem_class": "Organohalogen compounds",
+   "label": "Pesticides"
+  },
+  "hexachlorocyclopentadiene": {
+   "category": "PEST",
+   "chem_class": "Organohalogen compounds",
+   "label": "Pesticides"
+  },
+  "hexaconazole": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "hexamethylene_diisocyanate": {
    "category": "AIR",
    "chem_class": "Organic nitrogen compounds",
    "label": "Airborne pollutants"
   },
+  "hexane": {
+   "category": "PLANT",
+   "chem_class": "Unclassified",
+   "label": "Plant toxins"
+  },
   "hexavalent_chromium": {
    "category": "AIR",
    "chem_class": "Chromium and its compounds",
    "label": "Airborne pollutants"
+  },
+  "hexazinone": {
+   "category": "PEST",
+   "chem_class": "Organic nitrogen compounds",
+   "label": "Pesticides"
+  },
+  "hexestrol": {
+   "category": "SYN",
+   "chem_class": "Phenylpropanoids and polyketides",
+   "label": "Synthetic toxins"
   },
   "hexobarbital": {
    "category": "DRUG",
@@ -4224,6 +5219,11 @@
    "category": "FOOD",
    "chem_class": "Benzene and substituted derivatives",
    "label": "Food toxins"
+  },
+  "hexythiazox": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "histrionicotoxin": {
    "category": "ANIM",
@@ -4280,11 +5280,6 @@
    "chem_class": "Unclassified",
    "label": "Airborne pollutants"
   },
-  "hydrogen_selenide": {
-   "category": "FOOD",
-   "chem_class": "Homogeneous non-metal compounds",
-   "label": "Food toxins"
-  },
   "hydrogen_sulfide": {
    "category": "BACT",
    "chem_class": "Homogeneous non-metal compounds",
@@ -4320,6 +5315,11 @@
    "chem_class": "Benzenoids",
    "label": "Drugs"
   },
+  "hyoscyamine": {
+   "category": "PLANT",
+   "chem_class": "Alkaloids and derivatives",
+   "label": "Plant toxins"
+  },
   "ibandronate": {
    "category": "DRUG",
    "chem_class": "Organic acids and derivatives",
@@ -4330,20 +5330,35 @@
    "chem_class": "Phenylpropanoic acids",
    "label": "Food toxins"
   },
-  "icaridin": {
-   "category": "HOUS",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Household toxins"
-  },
   "ifosfamide": {
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
   },
-  "imidazolidinyl_urea": {
-   "category": "HOUS",
+  "ilepatril": {
+   "category": "SYN",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Synthetic toxins"
+  },
+  "imazamox": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
+  },
+  "imazapyr": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
+  },
+  "imazaquin": {
+   "category": "PEST",
    "chem_class": "Organoheterocyclic compounds",
-   "label": "Household toxins"
+   "label": "Pesticides"
+  },
+  "imidacloprid": {
+   "category": "PEST",
+   "chem_class": "Organic nitrogen compounds",
+   "label": "Pesticides"
   },
   "imipenem": {
    "category": "DRUG",
@@ -4355,15 +5370,25 @@
    "chem_class": "Benzazepines",
    "label": "Food toxins"
   },
+  "imperatorin": {
+   "category": "PLANT",
+   "chem_class": "Phenylpropanoids and polyketides",
+   "label": "Plant toxins"
+  },
   "indeno123_cdpyrene": {
    "category": "CIG",
    "chem_class": "Benzenoids",
    "label": "Cigarette toxins"
   },
-  "indiumiii_bromide": {
-   "category": "IND",
-   "chem_class": "Indium and its compounds",
-   "label": "Industrial and workplace toxins"
+  "indomethacin": {
+   "category": "DRUG",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Drugs"
+  },
+  "indoxacarb": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "infliximab": {
    "category": "ANIM",
@@ -4385,80 +5410,60 @@
    "chem_class": "Iodine and its compounds",
    "label": "Airborne pollutants"
   },
+  "iodosulfuron_methyl_sodium": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "iopanoic_acid": {
    "category": "IND",
    "chem_class": "Phenylpropanoids and polyketides",
    "label": "Industrial and workplace toxins"
+  },
+  "iprodione": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
   },
   "iron": {
    "category": "FOOD",
    "chem_class": "Iron and its compounds",
    "label": "Food toxins"
   },
-  "iron_cacodylate": {
-   "category": "IND",
-   "chem_class": "Organometallic compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "iron_phosphide": {
-   "category": "IND",
-   "chem_class": "Iron and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "ironii_bromide": {
-   "category": "IND",
-   "chem_class": "Iron and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "ironiii_bromide": {
-   "category": "IND",
-   "chem_class": "Iron and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
   "ironiii_nitrate": {
    "category": "IND",
    "chem_class": "Iron and its compounds",
    "label": "Industrial and workplace toxins"
   },
-  "isobornyl_propionate": {
-   "category": "FOOD",
+  "isobergapten": {
+   "category": "PLANT",
+   "chem_class": "Phenylpropanoids and polyketides",
+   "label": "Plant toxins"
+  },
+  "isoeugenol": {
+   "category": "PLANT",
    "chem_class": "Unclassified",
-   "label": "Food toxins"
-  },
-  "isobornyl_thiocyanoacetate": {
-   "category": "IND",
-   "chem_class": "Lipids and lipid-like molecules",
-   "label": "Industrial and workplace toxins"
-  },
-  "isobutane": {
-   "category": "FOOD",
-   "chem_class": "Hydrocarbons",
-   "label": "Food toxins"
-  },
-  "isocyanic_acid": {
-   "category": "IND",
-   "chem_class": "Organic oxygen compounds",
-   "label": "Industrial and workplace toxins"
+   "label": "Plant toxins"
   },
   "isoflurane": {
    "category": "HOUS",
    "chem_class": "Organohalogen compounds",
    "label": "Household toxins"
   },
+  "isoimperatorin": {
+   "category": "PLANT",
+   "chem_class": "Phenylpropanoids and polyketides",
+   "label": "Plant toxins"
+  },
   "isoniazid": {
    "category": "FOOD",
    "chem_class": "Pyridines and derivatives",
    "label": "Food toxins"
   },
-  "isopentane": {
-   "category": "HOUS",
-   "chem_class": "Hydrocarbons",
-   "label": "Household toxins"
-  },
-  "isophorone_diisocyanate": {
-   "category": "HOUS",
-   "chem_class": "Organic nitrogen compounds",
-   "label": "Household toxins"
+  "isopimpinellin": {
+   "category": "PLANT",
+   "chem_class": "Phenylpropanoids and polyketides",
+   "label": "Plant toxins"
   },
   "isoprenaline": {
    "category": "DRUG",
@@ -4470,15 +5475,25 @@
    "chem_class": "Organooxygen compounds",
    "label": "Food toxins"
   },
-  "isopropylbenzene": {
-   "category": "FOOD",
-   "chem_class": "Benzenoids",
-   "label": "Food toxins"
+  "isoxaflutole": {
+   "category": "PEST",
+   "chem_class": "Organic oxygen compounds",
+   "label": "Pesticides"
   },
   "itraconazole": {
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
+  },
+  "jervine": {
+   "category": "PLANT",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Plant toxins"
+  },
+  "kaempferol": {
+   "category": "PLANT",
+   "chem_class": "Flavonoids",
+   "label": "Plant toxins"
   },
   "kaliotoxin": {
    "category": "ANIM",
@@ -4610,20 +5625,20 @@
    "chem_class": "Benzene and substituted derivatives",
    "label": "Drugs"
   },
+  "lactofen": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "lamotrigine": {
    "category": "FOOD",
    "chem_class": "Benzene and substituted derivatives",
    "label": "Food toxins"
   },
-  "lanthanumiii_bromide": {
-   "category": "IND",
-   "chem_class": "Mixed metal/non-metal compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "lauroyl_sarcosine": {
-   "category": "HOUS",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Household toxins"
+  "lasiocarpine": {
+   "category": "PLANT",
+   "chem_class": "Alkaloids and derivatives",
+   "label": "Plant toxins"
   },
   "lead": {
    "category": "CIG",
@@ -4639,6 +5654,11 @@
    "category": "HOUS",
    "chem_class": "Organic acids and derivatives",
    "label": "Household toxins"
+  },
+  "lead_arsenate": {
+   "category": "PEST",
+   "chem_class": "Lead and its compounds",
+   "label": "Pesticides"
   },
   "lead_carbonate": {
    "category": "AIR",
@@ -4660,6 +5680,11 @@
    "chem_class": "Lead and its compounds",
    "label": "Airborne pollutants"
   },
+  "lead_nitrate": {
+   "category": "PEST",
+   "chem_class": "Lead and its compounds",
+   "label": "Pesticides"
+  },
   "lead_oxide": {
    "category": "AIR",
    "chem_class": "Lead and its compounds",
@@ -4670,20 +5695,10 @@
    "chem_class": "Organic acids and derivatives",
    "label": "Airborne pollutants"
   },
-  "lead_sulfate": {
-   "category": "HOUS",
-   "chem_class": "Lead and its compounds",
-   "label": "Household toxins"
-  },
   "lead_sulfide": {
    "category": "HOUS",
    "chem_class": "Lead and its compounds",
    "label": "Household toxins"
-  },
-  "lead_tetraacetate": {
-   "category": "IND",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Industrial and workplace toxins"
   },
   "lethal_factor": {
    "category": "BACT",
@@ -4735,47 +5750,42 @@
    "chem_class": "Benzene and substituted derivatives",
    "label": "Drugs"
   },
+  "linalyl_acetate": {
+   "category": "PLANT",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Plant toxins"
+  },
+  "linamarin": {
+   "category": "PLANT",
+   "chem_class": "Organic oxygen compounds",
+   "label": "Plant toxins"
+  },
   "linezolid": {
    "category": "DRUG",
    "chem_class": "Oxazinanes",
    "label": "Drugs"
+  },
+  "linoleic_acid": {
+   "category": "PLANT",
+   "chem_class": "Unclassified",
+   "label": "Plant toxins"
+  },
+  "linuron": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "liothyronine": {
+   "category": "ANIM",
+   "chem_class": "Carboxylic acids and derivatives",
+   "label": "Animal toxins"
   },
   "lipopolysaccharide": {
    "category": "BACT",
    "chem_class": "Lipids and lipid-like molecules",
    "label": "Bacterial toxins"
   },
-  "lithium_aluminate": {
-   "category": "IND",
-   "chem_class": "Lithium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "lithium_aluminium_hydride": {
-   "category": "IND",
-   "chem_class": "Aluminium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "lithium_bromide": {
-   "category": "IND",
-   "chem_class": "Lithium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "lithium_hexafluoroantimonatev": {
-   "category": "FOOD",
-   "chem_class": "Lithium and its compounds",
-   "label": "Food toxins"
-  },
   "lithium_nitrate": {
-   "category": "IND",
-   "chem_class": "Lithium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "lithium_perchlorate": {
-   "category": "FOOD",
-   "chem_class": "Lithium and its compounds",
-   "label": "Food toxins"
-  },
-  "lithium_tetrachloroaluminate": {
    "category": "IND",
    "chem_class": "Lithium and its compounds",
    "label": "Industrial and workplace toxins"
@@ -4835,6 +5845,11 @@
    "chem_class": "Organic acids and derivatives",
    "label": "Bacterial toxins"
   },
+  "lysergic_acid_diethylamide": {
+   "category": "SYN",
+   "chem_class": "Alkaloids and derivatives",
+   "label": "Synthetic toxins"
+  },
   "lysergol": {
    "category": "FUNG",
    "chem_class": "Alkaloids and derivatives",
@@ -4845,45 +5860,15 @@
    "chem_class": "Benzenoids",
    "label": "Food toxins"
   },
-  "m_dichlorobenzene": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
   "m_xylene": {
    "category": "FOOD",
    "chem_class": "Benzenoids",
    "label": "Food toxins"
   },
-  "m_xylyl_bromide": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "magic_acid_fluorosulfuric_acid_antimony_pentafluoride": {
-   "category": "FOOD",
-   "chem_class": "Antimony and its compounds",
-   "label": "Food toxins"
-  },
-  "magnesium_aluminate": {
-   "category": "IND",
-   "chem_class": "Magnesium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "magnesium_bromide": {
-   "category": "IND",
-   "chem_class": "Magnesium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
   "magnesium_nitrate": {
    "category": "HOUS",
    "chem_class": "Magnesium and its compounds",
    "label": "Household toxins"
-  },
-  "magnesium_perchlorate": {
-   "category": "FOOD",
-   "chem_class": "Magnesium and its compounds",
-   "label": "Food toxins"
   },
   "magnesium_sulfate": {
    "category": "HOUS",
@@ -4900,20 +5885,30 @@
    "chem_class": "Lipids and lipid-like molecules",
    "label": "Animal toxins"
   },
+  "malathion": {
+   "category": "PEST",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Pesticides"
+  },
   "maleic_acid": {
    "category": "FOOD",
    "chem_class": "Carboxylic acids and derivatives",
    "label": "Food toxins"
   },
-  "malononitrile": {
-   "category": "IND",
-   "chem_class": "Organic nitrogen compounds",
-   "label": "Industrial and workplace toxins"
+  "mancozeb": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
   },
   "mandelonitrile": {
    "category": "FOOD",
    "chem_class": "Benzenoids",
    "label": "Food toxins"
+  },
+  "maneb": {
+   "category": "PEST",
+   "chem_class": "Thiocarbonyl compounds",
+   "label": "Pesticides"
   },
   "mangafodipir": {
    "category": "AIR",
@@ -4925,24 +5920,9 @@
    "chem_class": "Manganese and its compounds",
    "label": "Food toxins"
   },
-  "manganese_bromide": {
-   "category": "FOOD",
-   "chem_class": "Manganese and its compounds",
-   "label": "Food toxins"
-  },
-  "manganese_carbonate": {
-   "category": "FOOD",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Food toxins"
-  },
   "manganese_chloride": {
    "category": "FOOD",
    "chem_class": "Lipids and lipid-like molecules",
-   "label": "Food toxins"
-  },
-  "manganese_citrate": {
-   "category": "FOOD",
-   "chem_class": "Organic acids and derivatives",
    "label": "Food toxins"
   },
   "manganese_dioxide": {
@@ -4950,42 +5930,7 @@
    "chem_class": "Manganese and its compounds",
    "label": "Food toxins"
   },
-  "manganese_diselenide": {
-   "category": "FOOD",
-   "chem_class": "Manganese and its compounds",
-   "label": "Food toxins"
-  },
-  "manganese_fluoride": {
-   "category": "FOOD",
-   "chem_class": "Manganese and its compounds",
-   "label": "Food toxins"
-  },
-  "manganese_heptaoxide": {
-   "category": "FOOD",
-   "chem_class": "Manganese and its compounds",
-   "label": "Food toxins"
-  },
-  "manganese_phthalocyanine": {
-   "category": "FOOD",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Food toxins"
-  },
   "manganese_sulfate": {
-   "category": "FOOD",
-   "chem_class": "Manganese and its compounds",
-   "label": "Food toxins"
-  },
-  "manganese_sulfide": {
-   "category": "FOOD",
-   "chem_class": "Manganese and its compounds",
-   "label": "Food toxins"
-  },
-  "manganese_triacetate": {
-   "category": "FOOD",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Food toxins"
-  },
-  "manganese_trifluoride": {
    "category": "FOOD",
    "chem_class": "Manganese and its compounds",
    "label": "Food toxins"
@@ -4993,16 +5938,6 @@
   "manganeseii_oxide": {
    "category": "FOOD",
    "chem_class": "Manganese and its compounds",
-   "label": "Food toxins"
-  },
-  "manganeseiii_oxide": {
-   "category": "FOOD",
-   "chem_class": "Manganese and its compounds",
-   "label": "Food toxins"
-  },
-  "manganous_acetate": {
-   "category": "FOOD",
-   "chem_class": "Organic acids and derivatives",
    "label": "Food toxins"
   },
   "maprotiline": {
@@ -5049,6 +5984,16 @@
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
+  },
+  "medroxyprogesterone_acetate": {
+   "category": "DRUG",
+   "chem_class": "Steroids and steroid derivatives",
+   "label": "Drugs"
+  },
+  "melamine": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
   },
   "melittin_apis_mellifera": {
    "category": "ANIM",
@@ -5140,10 +6085,25 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
   },
+  "mesosulfuron_methyl": {
+   "category": "PEST",
+   "chem_class": "Organic nitrogen compounds",
+   "label": "Pesticides"
+  },
   "mestranol": {
    "category": "DRUG",
    "chem_class": "Steroids and steroid derivatives",
    "label": "Drugs"
+  },
+  "metalaxyl": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
+  },
+  "metaldehyde": {
+   "category": "PEST",
+   "chem_class": "Organic oxygen compounds",
+   "label": "Pesticides"
   },
   "metenamine": {
    "category": "FOOD",
@@ -5154,6 +6114,11 @@
    "category": "DRUG",
    "chem_class": "Benzene and substituted derivatives",
    "label": "Drugs"
+  },
+  "methamidophos": {
+   "category": "PEST",
+   "chem_class": "Organothiophosphorus compounds",
+   "label": "Pesticides"
   },
   "methamphetamine": {
    "category": "DRUG",
@@ -5170,15 +6135,30 @@
    "chem_class": "Organooxygen compounds",
    "label": "Food toxins"
   },
+  "metharbital": {
+   "category": "SYN",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Synthetic toxins"
+  },
   "methdilazine": {
    "category": "DRUG",
    "chem_class": "Benzothiazines",
    "label": "Drugs"
   },
+  "methiocarb": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "methohexital": {
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
+  },
+  "methomyl": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
   },
   "methotrexate": {
    "category": "DRUG",
@@ -5189,6 +6169,16 @@
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
+  },
+  "methoxychlor": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "methoxyfenozide": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "methoxyflurane": {
    "category": "DRUG",
@@ -5205,25 +6195,20 @@
    "chem_class": "Benzenoids",
    "label": "Fungal toxins"
   },
-  "methyl_aluminum_sesquibromide": {
-   "category": "IND",
-   "chem_class": "Organometallic compounds",
-   "label": "Industrial and workplace toxins"
-  },
   "methyl_cellusolve": {
    "category": "IND",
    "chem_class": "Organooxygen compounds",
    "label": "Industrial and workplace toxins"
   },
-  "methyl_cyanoacrylate": {
-   "category": "IND",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Industrial and workplace toxins"
+  "methyl_isocyanate": {
+   "category": "PEST",
+   "chem_class": "Organic nitrogen compounds",
+   "label": "Pesticides"
   },
-  "methyl_ethyl_ketone_peroxide": {
-   "category": "HOUS",
-   "chem_class": "Organic oxygen compounds",
-   "label": "Household toxins"
+  "methyl_parathion": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
   },
   "methyl_thiocyanate": {
    "category": "FOOD",
@@ -5235,10 +6220,15 @@
    "chem_class": "Organometallic compounds",
    "label": "Industrial and workplace toxins"
   },
-  "methylammonium_nitrate": {
-   "category": "IND",
-   "chem_class": "Organic oxygen compounds",
-   "label": "Industrial and workplace toxins"
+  "methylarsonic_acid_disodium_salt": {
+   "category": "PEST",
+   "chem_class": "Organometallic compounds",
+   "label": "Pesticides"
+  },
+  "methylarsonic_acid_monosodium_salt": {
+   "category": "PEST",
+   "chem_class": "Organometallic compounds",
+   "label": "Pesticides"
   },
   "methylcobalamin": {
    "category": "FOOD",
@@ -5255,11 +6245,6 @@
    "chem_class": "Hydrocarbons",
    "label": "Food toxins"
   },
-  "methyldichloroarsine": {
-   "category": "IND",
-   "chem_class": "Organometallic compounds",
-   "label": "Industrial and workplace toxins"
-  },
   "methyldopa": {
    "category": "FOOD",
    "chem_class": "Phenylpropanoids and polyketides",
@@ -5270,16 +6255,6 @@
    "chem_class": "Organic nitrogen compounds",
    "label": "Airborne pollutants"
   },
-  "methylene_diphenyl_diisocyanate": {
-   "category": "HOUS",
-   "chem_class": "Benzenoids",
-   "label": "Household toxins"
-  },
-  "methylene_thiocyanate": {
-   "category": "HOUS",
-   "chem_class": "Organosulfur compounds",
-   "label": "Household toxins"
-  },
   "methylergonovine": {
    "category": "DRUG",
    "chem_class": "Ergoline and derivatives",
@@ -5289,6 +6264,11 @@
    "category": "ANIM",
    "chem_class": "Organic acids and derivatives",
    "label": "Animal toxins"
+  },
+  "methylmercuric_chloride": {
+   "category": "PEST",
+   "chem_class": "Organic salts",
+   "label": "Pesticides"
   },
   "methylmercury": {
    "category": "AIR",
@@ -5315,15 +6295,25 @@
    "chem_class": "Alkaloids and derivatives",
    "label": "Drugs"
   },
+  "metolachlor": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "metribuzin": {
+   "category": "PEST",
+   "chem_class": "Organosulfur compounds",
+   "label": "Pesticides"
+  },
   "metronidazole": {
    "category": "HOUS",
    "chem_class": "Azoles",
    "label": "Household toxins"
   },
-  "mgk": {
-   "category": "HOUS",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Household toxins"
+  "metsulfuron_methyl": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "miconazole": {
    "category": "DRUG",
@@ -5360,6 +6350,11 @@
    "chem_class": "Steroids and steroid derivatives",
    "label": "Drugs"
   },
+  "mirex": {
+   "category": "PEST",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Pesticides"
+  },
   "mirtazapine": {
    "category": "FOOD",
    "chem_class": "Piperazinoazepines",
@@ -5385,6 +6380,11 @@
    "chem_class": "Benzene and substituted derivatives",
    "label": "Drugs"
   },
+  "molinate": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
   "molybdenum": {
    "category": "FOOD",
    "chem_class": "Molybdenum and its compounds",
@@ -5398,11 +6398,6 @@
   "mono_benzyl_phthalate": {
    "category": "IND",
    "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "mono_n_octyltin_trichloride": {
-   "category": "IND",
-   "chem_class": "Organometallic compounds",
    "label": "Industrial and workplace toxins"
   },
   "monobutylphthalate": {
@@ -5445,16 +6440,6 @@
    "chem_class": "Benzenoids",
    "label": "Food toxins"
   },
-  "monomethyltin_trichloride": {
-   "category": "IND",
-   "chem_class": "Organometallic compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "monomethyltin_trisisooctyl_mercaptoacetate": {
-   "category": "IND",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Industrial and workplace toxins"
-  },
   "morphine": {
    "category": "DRUG",
    "chem_class": "Morphinans",
@@ -5465,20 +6450,20 @@
    "chem_class": "Organic nitrogen compounds",
    "label": "Fungal toxins"
   },
+  "myclobutanil": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "mycophenolic_acid": {
    "category": "DRUG",
    "chem_class": "Isocoumarans",
    "label": "Drugs"
   },
-  "n_2_cyanoethylvaline": {
-   "category": "IND",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Industrial and workplace toxins"
-  },
-  "n_bromosuccinimide": {
-   "category": "IND",
+  "myristicin": {
+   "category": "PLANT",
    "chem_class": "Organoheterocyclic compounds",
-   "label": "Industrial and workplace toxins"
+   "label": "Plant toxins"
   },
   "n_butane": {
    "category": "FOOD",
@@ -5494,6 +6479,16 @@
    "category": "AIR",
    "chem_class": "Organic nitrogen compounds",
    "label": "Airborne pollutants"
+  },
+  "n_decane": {
+   "category": "PLANT",
+   "chem_class": "Unclassified",
+   "label": "Plant toxins"
+  },
+  "n_heptane": {
+   "category": "PLANT",
+   "chem_class": "Hydrocarbons",
+   "label": "Plant toxins"
   },
   "n_nitrosodimethylamine": {
    "category": "CIG",
@@ -5525,6 +6520,11 @@
    "chem_class": "Phenanthrenes and derivatives",
    "label": "Drugs"
   },
+  "naled": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
+  },
   "naltrexone": {
    "category": "DRUG",
    "chem_class": "Phenanthrenes and derivatives",
@@ -5534,6 +6534,11 @@
    "category": "FOOD",
    "chem_class": "Benzenoids",
    "label": "Food toxins"
+  },
+  "napropamide": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "naratriptan": {
    "category": "DRUG",
@@ -5550,11 +6555,6 @@
    "chem_class": "Organooxygen compounds",
    "label": "Drugs"
   },
-  "neopentane": {
-   "category": "IND",
-   "chem_class": "Hydrocarbons",
-   "label": "Industrial and workplace toxins"
-  },
   "neosaxitoxin": {
    "category": "ANIM",
    "chem_class": "Phenylpropanoids and polyketides",
@@ -5564,6 +6564,11 @@
    "category": "AIR",
    "chem_class": "Homogeneous metal compounds",
    "label": "Airborne pollutants"
+  },
+  "nerolidol": {
+   "category": "PLANT",
+   "chem_class": "Prenol lipids",
+   "label": "Plant toxins"
   },
   "nickel": {
    "category": "FOOD",
@@ -5605,6 +6610,16 @@
    "chem_class": "Nickel and its compounds",
    "label": "Airborne pollutants"
   },
+  "niclosamide": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "nicotine": {
+   "category": "PEST",
+   "chem_class": "Unclassified",
+   "label": "Pesticides"
+  },
   "nicotinic_acid": {
    "category": "FOOD",
    "chem_class": "Pyridines and derivatives",
@@ -5615,20 +6630,10 @@
    "chem_class": "Azolidines",
    "label": "Drugs"
   },
-  "niobium_tin": {
-   "category": "IND",
-   "chem_class": "Tin and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "niobiumv_bromide": {
-   "category": "IND",
-   "chem_class": "Mixed metal/non-metal compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "nitrapyrin": {
-   "category": "IND",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Industrial and workplace toxins"
+  "nitrate": {
+   "category": "PEST",
+   "chem_class": "Homogeneous non-metal compounds",
+   "label": "Pesticides"
   },
   "nitrazepam": {
    "category": "DRUG",
@@ -5645,6 +6650,11 @@
    "chem_class": "Organic acids and derivatives",
    "label": "Industrial and workplace toxins"
   },
+  "nitrite": {
+   "category": "PEST",
+   "chem_class": "Homogeneous non-metal compounds",
+   "label": "Pesticides"
+  },
   "nitrobenzene": {
    "category": "CIG",
    "chem_class": "Benzenoids",
@@ -5659,11 +6669,6 @@
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
-  },
-  "nitrogen_tribromide": {
-   "category": "IND",
-   "chem_class": "Homogeneous non-metal compounds",
-   "label": "Industrial and workplace toxins"
   },
   "nitrous_acid": {
    "category": "IND",
@@ -5685,11 +6690,6 @@
    "chem_class": "Organic acids and derivatives",
    "label": "Bacterial toxins"
   },
-  "nonabromobiphenyl_ether": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
   "nordiazepam": {
    "category": "DRUG",
    "chem_class": "Benzodiazepines",
@@ -5705,6 +6705,11 @@
    "chem_class": "Dibenzocycloheptenes",
    "label": "Drugs"
   },
+  "novaluron": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "noxiustoxin": {
    "category": "ANIM",
    "chem_class": "Proteins and peptides",
@@ -5714,11 +6719,6 @@
    "category": "DRUG",
    "chem_class": "Organic oxygen compounds",
    "label": "Drugs"
-  },
-  "nysted_reagent": {
-   "category": "IND",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Industrial and workplace toxins"
   },
   "o_cresol": {
    "category": "FOOD",
@@ -5735,11 +6735,6 @@
    "chem_class": "Unclassified",
    "label": "Food toxins"
   },
-  "o_xylyl_bromide": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
   "ochratoxin_a": {
    "category": "FUNG",
    "chem_class": "Phenylpropanoids and polyketides",
@@ -5755,15 +6750,15 @@
    "chem_class": "Benzenoids",
    "label": "Industrial and workplace toxins"
   },
+  "octachlorodibenzo_p_dioxin": {
+   "category": "POLL",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pollutants"
+  },
   "octane": {
    "category": "FOOD",
    "chem_class": "Unclassified",
    "label": "Food toxins"
-  },
-  "octyl_cyanoacrylate": {
-   "category": "IND",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Industrial and workplace toxins"
   },
   "octyl_gallate": {
    "category": "FOOD",
@@ -5779,6 +6774,16 @@
    "category": "FOOD",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Food toxins"
+  },
+  "oleandrin": {
+   "category": "PLANT",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Plant toxins"
+  },
+  "oleic_acid": {
+   "category": "PLANT",
+   "chem_class": "Unclassified",
+   "label": "Plant toxins"
   },
   "olopatadine": {
    "category": "DRUG",
@@ -5800,10 +6805,25 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Food toxins"
   },
+  "oms_22": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "ondansetron": {
    "category": "FOOD",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Food toxins"
+  },
+  "op_ddd": {
+   "category": "PEST",
+   "chem_class": "Benzene and substituted derivatives",
+   "label": "Pesticides"
+  },
+  "op_ddt": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "orellanine": {
    "category": "FUNG",
@@ -5825,10 +6845,25 @@
    "chem_class": "Benzene and substituted derivatives",
    "label": "Drugs"
   },
+  "oryzalin": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "ouabain": {
    "category": "DRUG",
    "chem_class": "Steroids and steroid derivatives",
    "label": "Drugs"
+  },
+  "oxadiazon": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "oxalic_acid": {
+   "category": "PLANT",
+   "chem_class": "Carboxylic acids and derivatives",
+   "label": "Plant toxins"
   },
   "oxaliplatin": {
    "category": "DRUG",
@@ -5860,6 +6895,11 @@
    "chem_class": "Phenanthrenes and derivatives",
    "label": "Drugs"
   },
+  "oxyfluorfen": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "oxymorphone": {
    "category": "DRUG",
    "chem_class": "Phenanthrenes and derivatives",
@@ -5875,85 +6915,75 @@
    "chem_class": "Homogeneous non-metal compounds",
    "label": "Airborne pollutants"
   },
+  "p_anisidine": {
+   "category": "PLANT",
+   "chem_class": "Benzene and substituted derivatives",
+   "label": "Plant toxins"
+  },
   "p_azobenzenearsonate": {
    "category": "IND",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Industrial and workplace toxins"
   },
-  "p_chloroacetophenone": {
-   "category": "IND",
-   "chem_class": "Organic oxygen compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "p_chlorobenzylidenemalonitrile": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
+  "p_cymene": {
+   "category": "PLANT",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Plant toxins"
   },
   "p_xylene": {
    "category": "FOOD",
    "chem_class": "Unclassified",
    "label": "Food toxins"
   },
-  "p_xylyl_bromide": {
-   "category": "IND",
+  "paclitaxel": {
+   "category": "PLANT",
+   "chem_class": "Prenol lipids",
+   "label": "Plant toxins"
+  },
+  "paclobutrazol": {
+   "category": "PEST",
    "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
+   "label": "Pesticides"
   },
   "palladium": {
    "category": "IND",
    "chem_class": "Palladium and its compounds",
    "label": "Industrial and workplace toxins"
   },
-  "palladium_acetylacetonate": {
-   "category": "IND",
-   "chem_class": "Organic oxygen compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "palladium_hydride": {
-   "category": "IND",
-   "chem_class": "Palladium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "palladiumii_acetate": {
-   "category": "IND",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Industrial and workplace toxins"
+  "palmitic_acid": {
+   "category": "PLANT",
+   "chem_class": "Fatty Acyls",
+   "label": "Plant toxins"
   },
   "pamidronate": {
    "category": "DRUG",
    "chem_class": "Organic acids and derivatives",
    "label": "Drugs"
   },
+  "paraoxon": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "paraquat_dichloride": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "parathion": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
+  },
   "paroxetine": {
    "category": "FOOD",
    "chem_class": "Piperidines",
    "label": "Food toxins"
   },
-  "paspalinine": {
-   "category": "FUNG",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Fungal toxins"
-  },
-  "paspalitrem_a": {
-   "category": "FUNG",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Fungal toxins"
-  },
-  "paspalitrem_b": {
-   "category": "FUNG",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Fungal toxins"
-  },
-  "patulin": {
-   "category": "FUNG",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Fungal toxins"
-  },
-  "paxilline": {
-   "category": "FUNG",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Fungal toxins"
+  "pendimethalin": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "penicillic_acid": {
    "category": "FUNG",
@@ -5965,20 +6995,20 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Fungal toxins"
   },
-  "penitrem_b": {
-   "category": "FUNG",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Fungal toxins"
-  },
-  "penitrem_c": {
-   "category": "FUNG",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Fungal toxins"
+  "penoxsulam": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "pentabromodiphenyl_ethers": {
    "category": "FOOD",
    "chem_class": "Benzenoids",
    "label": "Food toxins"
+  },
+  "pentachlorophenol": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "pentadecane": {
    "category": "FOOD",
@@ -5994,6 +7024,11 @@
    "category": "DRUG",
    "chem_class": "Benzenoids",
    "label": "Drugs"
+  },
+  "pentane": {
+   "category": "PLANT",
+   "chem_class": "Unclassified",
+   "label": "Plant toxins"
   },
   "pentazocine": {
    "category": "DRUG",
@@ -6015,6 +7050,16 @@
    "chem_class": "Organohalogen compounds",
    "label": "Food toxins"
   },
+  "perfluorononanoic_acid": {
+   "category": "POLL",
+   "chem_class": "Organohalogen compounds",
+   "label": "Pollutants"
+  },
+  "perfluorooctanesulfonic_acid": {
+   "category": "POLL",
+   "chem_class": "Organohalogen compounds",
+   "label": "Pollutants"
+  },
   "perfluorooctanoic_acid": {
    "category": "IND",
    "chem_class": "Organohalogen compounds",
@@ -6035,6 +7080,11 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
   },
+  "permethrin": {
+   "category": "PEST",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Pesticides"
+  },
   "perphenazine": {
    "category": "DRUG",
    "chem_class": "Benzothiazines",
@@ -6050,21 +7100,6 @@
    "chem_class": "Proteins and peptides",
    "label": "Fungal toxins"
   },
-  "phallacin": {
-   "category": "FUNG",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Fungal toxins"
-  },
-  "phallisacin": {
-   "category": "FUNG",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Fungal toxins"
-  },
-  "phallisin": {
-   "category": "FUNG",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Fungal toxins"
-  },
   "phalloidin": {
    "category": "FUNG",
    "chem_class": "Proteins and peptides",
@@ -6074,6 +7109,16 @@
    "category": "FUNG",
    "chem_class": "Organic acids and derivatives",
    "label": "Fungal toxins"
+  },
+  "phellopterin": {
+   "category": "PLANT",
+   "chem_class": "Phenylpropanoids and polyketides",
+   "label": "Plant toxins"
+  },
+  "phenacetin": {
+   "category": "SYN",
+   "chem_class": "Benzene and substituted derivatives",
+   "label": "Synthetic toxins"
   },
   "phenanthrene": {
    "category": "FOOD",
@@ -6130,10 +7175,30 @@
    "chem_class": "Proteins and peptides",
    "label": "Animal toxins"
   },
+  "phorate": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
+  },
+  "phorbol": {
+   "category": "PLANT",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Plant toxins"
+  },
+  "phosalone": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
   "phosphoric_acid": {
    "category": "FOOD",
    "chem_class": "Homogeneous non-metal compounds",
    "label": "Food toxins"
+  },
+  "phytanic_acid": {
+   "category": "PLANT",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Plant toxins"
   },
   "phytonadione": {
    "category": "FOOD",
@@ -6145,6 +7210,11 @@
    "chem_class": "Benzenoids",
    "label": "Food toxins"
   },
+  "picloram": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
   "pilocarpine": {
    "category": "DRUG",
    "chem_class": "Alkaloids and derivatives",
@@ -6155,6 +7225,11 @@
    "chem_class": "Benzenoids",
    "label": "Drugs"
   },
+  "pimpinellin": {
+   "category": "PLANT",
+   "chem_class": "Phenylpropanoids and polyketides",
+   "label": "Plant toxins"
+  },
   "pinazepam": {
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
@@ -6164,6 +7239,21 @@
    "category": "DRUG",
    "chem_class": "Phenol ethers",
    "label": "Drugs"
+  },
+  "piperonyl_butoxide": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "pirimicarb": {
+   "category": "PEST",
+   "chem_class": "Organic nitrogen compounds",
+   "label": "Pesticides"
+  },
+  "pirimiphos_methyl": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
   },
   "plutonium": {
    "category": "AIR",
@@ -6280,6 +7370,21 @@
    "chem_class": "Potassium and its compounds",
    "label": "Food toxins"
   },
+  "pp_ddd": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "pp_dde": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "prallethrin": {
+   "category": "PEST",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Pesticides"
+  },
   "pramipexole": {
    "category": "DRUG",
    "chem_class": "Organic nitrogen compounds",
@@ -6294,6 +7399,11 @@
    "category": "DRUG",
    "chem_class": "Steroids and steroid derivatives",
    "label": "Drugs"
+  },
+  "primisulfuron_methyl": {
+   "category": "PEST",
+   "chem_class": "Organic nitrogen compounds",
+   "label": "Pesticides"
   },
   "proamanullin": {
    "category": "FUNG",
@@ -6310,6 +7420,11 @@
    "chem_class": "Benzene and substituted derivatives",
    "label": "Drugs"
   },
+  "prochloraz": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "prochlorperazine": {
    "category": "DRUG",
    "chem_class": "Benzothiazines",
@@ -6319,6 +7434,11 @@
    "category": "DRUG",
    "chem_class": "Organic nitrogen compounds",
    "label": "Drugs"
+  },
+  "profenofos": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "progabide": {
    "category": "DRUG",
@@ -6340,10 +7460,25 @@
    "chem_class": "Benzothiazines",
    "label": "Drugs"
   },
-  "prophalloin": {
-   "category": "FUNG",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Fungal toxins"
+  "prometryn": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "propetamphos": {
+   "category": "PEST",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Pesticides"
+  },
+  "propham": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "propiconazole": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "propionic_acid": {
    "category": "ANIM",
@@ -6360,10 +7495,20 @@
    "chem_class": "Benzene and substituted derivatives",
    "label": "Drugs"
   },
+  "propoxur": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "propoxyphene": {
    "category": "DRUG",
    "chem_class": "Stilbenes",
    "label": "Drugs"
+  },
+  "propyl_gallate": {
+   "category": "PLANT",
+   "chem_class": "Benzene and substituted derivatives",
+   "label": "Plant toxins"
   },
   "propylene_glycol": {
    "category": "FOOD",
@@ -6385,10 +7530,20 @@
    "chem_class": "Diazines",
    "label": "Drugs"
   },
+  "propyzamide": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "protective_antigen": {
    "category": "BACT",
    "chem_class": "Proteins and peptides",
    "label": "Bacterial toxins"
+  },
+  "protopine": {
+   "category": "PLANT",
+   "chem_class": "Alkaloids and derivatives",
+   "label": "Plant toxins"
   },
   "protoporphyrin_ix": {
    "category": "ANIM",
@@ -6399,6 +7554,11 @@
    "category": "DRUG",
    "chem_class": "Benzenoids",
    "label": "Drugs"
+  },
+  "prunasin": {
+   "category": "PLANT",
+   "chem_class": "Organic oxygen compounds",
+   "label": "Plant toxins"
   },
   "pseudoephedrine": {
    "category": "FOOD",
@@ -6415,10 +7575,40 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Fungal toxins"
   },
+  "psoralen": {
+   "category": "PLANT",
+   "chem_class": "Phenylpropanoids and polyketides",
+   "label": "Plant toxins"
+  },
+  "pteroyl_d_glutamic_acid": {
+   "category": "PLANT",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Plant toxins"
+  },
+  "pymetrozine": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "pyraclostrobin": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
   "pyrene": {
    "category": "FOOD",
    "chem_class": "Benzenoids",
    "label": "Food toxins"
+  },
+  "pyrethrum": {
+   "category": "PEST",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Pesticides"
+  },
+  "pyridaben": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "pyridinium_chlorochromate": {
    "category": "AIR",
@@ -6445,6 +7635,16 @@
    "chem_class": "Diazines",
    "label": "Drugs"
   },
+  "pyrimethanil": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "pyriproxyfen": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "pyrocatechol": {
    "category": "CIG",
    "chem_class": "Phenols",
@@ -6470,6 +7670,11 @@
    "chem_class": "Benzodiazepines",
    "label": "Drugs"
   },
+  "quercetin": {
+   "category": "PLANT",
+   "chem_class": "Flavonoids",
+   "label": "Plant toxins"
+  },
   "quetiapine": {
    "category": "FOOD",
    "chem_class": "Organoheterocyclic compounds",
@@ -6480,10 +7685,35 @@
    "chem_class": "Carboxylic acids and derivatives",
    "label": "Drugs"
   },
+  "quinclorac": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "quinine": {
+   "category": "PLANT",
+   "chem_class": "Alkaloids and derivatives",
+   "label": "Plant toxins"
+  },
+  "quinoline": {
+   "category": "PLANT",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Plant toxins"
+  },
   "quinone": {
    "category": "FOOD",
    "chem_class": "Organic oxygen compounds",
    "label": "Food toxins"
+  },
+  "quintozene": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "r_lipoic_acid": {
+   "category": "PLANT",
+   "chem_class": "Dithiolanes",
+   "label": "Plant toxins"
   },
   "radium_226": {
    "category": "AIR",
@@ -6520,20 +7750,40 @@
    "chem_class": "Alkaloids and derivatives",
    "label": "Drugs"
   },
-  "restrictocin_aspergillus_restrictus": {
-   "category": "FUNG",
-   "chem_class": "Proteins and peptides",
-   "label": "Fungal toxins"
+  "resiniferatoxin": {
+   "category": "PLANT",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Plant toxins"
+  },
+  "resmethrin": {
+   "category": "PEST",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Pesticides"
   },
   "retinol_acetate": {
    "category": "FOOD",
    "chem_class": "Lipids and lipid-like molecules",
    "label": "Food toxins"
   },
+  "retronecine": {
+   "category": "PLANT",
+   "chem_class": "Alkaloids and derivatives",
+   "label": "Plant toxins"
+  },
   "rhodamine_6g": {
    "category": "HOUS",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Household toxins"
+  },
+  "riboflavin": {
+   "category": "PLANT",
+   "chem_class": "Pteridines and derivatives",
+   "label": "Plant toxins"
+  },
+  "ricin": {
+   "category": "PLANT",
+   "chem_class": "Proteins and peptides",
+   "label": "Plant toxins"
   },
   "ridogrel": {
    "category": "DRUG",
@@ -6600,35 +7850,30 @@
    "chem_class": "Lipids and lipid-like molecules",
    "label": "Fungal toxins"
   },
-  "roridin_d": {
-   "category": "FUNG",
-   "chem_class": "Lipids and lipid-like molecules",
-   "label": "Fungal toxins"
-  },
-  "roridin_e": {
-   "category": "FUNG",
-   "chem_class": "Lipids and lipid-like molecules",
-   "label": "Fungal toxins"
-  },
   "rosuvastatin": {
    "category": "DRUG",
    "chem_class": "Diazines",
    "label": "Drugs"
+  },
+  "rotenone": {
+   "category": "PEST",
+   "chem_class": "Phenylpropanoids and polyketides",
+   "label": "Pesticides"
   },
   "roxarsone": {
    "category": "FOOD",
    "chem_class": "Benzenoids",
    "label": "Food toxins"
   },
-  "rubratoxin_a": {
-   "category": "FUNG",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Fungal toxins"
+  "ryanodine": {
+   "category": "PLANT",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Plant toxins"
   },
-  "rubratoxin_b": {
-   "category": "FUNG",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Fungal toxins"
+  "s_2_propylpiperidine": {
+   "category": "PLANT",
+   "chem_class": "Alkaloids and derivatives",
+   "label": "Plant toxins"
   },
   "s_adenosylhomocysteine": {
    "category": "ANIM",
@@ -6645,6 +7890,11 @@
    "chem_class": "Lipids and lipid-like molecules",
    "label": "Household toxins"
   },
+  "s_isocorydine": {
+   "category": "PLANT",
+   "chem_class": "Alkaloids and derivatives",
+   "label": "Plant toxins"
+  },
   "s_sulfocysteine": {
    "category": "ANIM",
    "chem_class": "Organic acids and derivatives",
@@ -6655,10 +7905,30 @@
    "chem_class": "Benzodioxoles",
    "label": "Cigarette toxins"
   },
+  "salbutamol": {
+   "category": "FOOD",
+   "chem_class": "Benzene and substituted derivatives",
+   "label": "Food toxins"
+  },
+  "salicylic_acid": {
+   "category": "PLANT",
+   "chem_class": "Benzene and substituted derivatives",
+   "label": "Plant toxins"
+  },
   "salmeterol": {
    "category": "DRUG",
    "chem_class": "Benzene and substituted derivatives",
    "label": "Drugs"
+  },
+  "salvinorin_a": {
+   "category": "PLANT",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Plant toxins"
+  },
+  "sanguinarine": {
+   "category": "PLANT",
+   "chem_class": "Alkaloids and derivatives",
+   "label": "Plant toxins"
   },
   "sarcosine": {
    "category": "ANIM",
@@ -6675,10 +7945,10 @@
    "chem_class": "Phenylpropanoids and polyketides",
    "label": "Bacterial toxins"
   },
-  "scirpene": {
-   "category": "FUNG",
-   "chem_class": "Lipids and lipid-like molecules",
-   "label": "Fungal toxins"
+  "scopolamine": {
+   "category": "PLANT",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Plant toxins"
   },
   "se_zearalenone": {
    "category": "FUNG",
@@ -6710,6 +7980,11 @@
    "chem_class": "Mixed metal/non-metal compounds",
    "label": "Airborne pollutants"
   },
+  "selenium": {
+   "category": "PEST",
+   "chem_class": "Selenium and its compounds",
+   "label": "Pesticides"
+  },
   "selenium_dioxide": {
    "category": "AIR",
    "chem_class": "Selenium and its compounds",
@@ -6720,6 +7995,11 @@
    "chem_class": "Mixed metal/non-metal compounds",
    "label": "Airborne pollutants"
   },
+  "senecionine": {
+   "category": "PLANT",
+   "chem_class": "Phenylpropanoids and polyketides",
+   "label": "Plant toxins"
+  },
   "sertaconazole": {
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
@@ -6729,6 +8009,11 @@
    "category": "FOOD",
    "chem_class": "Tetralins",
    "label": "Food toxins"
+  },
+  "sethoxydim": {
+   "category": "PEST",
+   "chem_class": "Organic oxygen compounds",
+   "label": "Pesticides"
   },
   "sevoflurane": {
    "category": "DRUG",
@@ -6745,42 +8030,7 @@
    "chem_class": "Silver and its compounds",
    "label": "Food toxins"
   },
-  "silver_bromide": {
-   "category": "IND",
-   "chem_class": "Silver and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "silver_carbonate": {
-   "category": "IND",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Industrial and workplace toxins"
-  },
-  "silver_chlorate": {
-   "category": "IND",
-   "chem_class": "Silver and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "silver_fulminate": {
-   "category": "IND",
-   "chem_class": "Silver and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "silver_hexafluorophosphate": {
-   "category": "IND",
-   "chem_class": "Silver and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "silver_iodate": {
-   "category": "IND",
-   "chem_class": "Silver and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
   "silver_iodide": {
-   "category": "IND",
-   "chem_class": "Silver and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "silver_molybdate": {
    "category": "IND",
    "chem_class": "Silver and its compounds",
    "label": "Industrial and workplace toxins"
@@ -6790,35 +8040,10 @@
    "chem_class": "Silver and its compounds",
    "label": "Industrial and workplace toxins"
   },
-  "silver_oxalate": {
-   "category": "IND",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Industrial and workplace toxins"
-  },
-  "silver_oxide": {
-   "category": "IND",
-   "chem_class": "Silver and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "silver_perchlorate": {
-   "category": "IND",
-   "chem_class": "Silver and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "silver_subfluoride": {
-   "category": "IND",
-   "chem_class": "Silver and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
   "silver_sulfadiazine": {
    "category": "DRUG",
    "chem_class": "Benzenoids",
    "label": "Drugs"
-  },
-  "silver_sulfate": {
-   "category": "IND",
-   "chem_class": "Silver and its compounds",
-   "label": "Industrial and workplace toxins"
   },
   "silver_sulfide": {
    "category": "IND",
@@ -6830,25 +8055,15 @@
    "chem_class": "Silver and its compounds",
    "label": "Industrial and workplace toxins"
   },
-  "silver_tetrafluoroborate": {
-   "category": "IND",
-   "chem_class": "Silver and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
   "silveri_selenide": {
    "category": "AIR",
    "chem_class": "Silver and its compounds",
    "label": "Airborne pollutants"
   },
-  "silverii_fluoride": {
-   "category": "IND",
-   "chem_class": "Silver and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "silveriiii_oxide": {
-   "category": "IND",
-   "chem_class": "Silver and its compounds",
-   "label": "Industrial and workplace toxins"
+  "simazine": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
   },
   "simvastatin": {
    "category": "FUNG",
@@ -6859,16 +8074,6 @@
    "category": "DRUG",
    "chem_class": "Phenylpropanoids and polyketides",
    "label": "Drugs"
-  },
-  "slaframine": {
-   "category": "FUNG",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Fungal toxins"
-  },
-  "sodium_aluminium_hydride": {
-   "category": "IND",
-   "chem_class": "Aluminium and its compounds",
-   "label": "Industrial and workplace toxins"
   },
   "sodium_aluminum_phosphate": {
    "category": "FOOD",
@@ -6884,11 +8089,6 @@
    "category": "AIR",
    "chem_class": "Arsenic and its compounds",
    "label": "Airborne pollutants"
-  },
-  "sodium_bis2_methoxyethoxyaluminumhydride": {
-   "category": "IND",
-   "chem_class": "Organic oxygen compounds",
-   "label": "Industrial and workplace toxins"
   },
   "sodium_bromate": {
    "category": "IND",
@@ -6910,10 +8110,25 @@
    "chem_class": "Organic salts",
    "label": "Airborne pollutants"
   },
+  "sodium_dehydroacetate": {
+   "category": "PLANT",
+   "chem_class": "Carbonyl compounds",
+   "label": "Plant toxins"
+  },
+  "sodium_hexafluoroaluminate": {
+   "category": "PEST",
+   "chem_class": "Sodium and its compounds",
+   "label": "Pesticides"
+  },
   "sodium_hypochlorite": {
    "category": "IND",
    "chem_class": "Sodium and its compounds",
    "label": "Industrial and workplace toxins"
+  },
+  "sodium_lauryl_sulfate": {
+   "category": "PLANT",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Plant toxins"
   },
   "sodium_metavanadate": {
    "category": "IND",
@@ -6945,11 +8160,6 @@
    "chem_class": "Sodium and its compounds",
    "label": "Food toxins"
   },
-  "sodium_phosphide": {
-   "category": "IND",
-   "chem_class": "Sodium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
   "sodium_selenate": {
    "category": "HOUS",
    "chem_class": "Selenium and its compounds",
@@ -6960,20 +8170,10 @@
    "chem_class": "Selenium and its compounds",
    "label": "Airborne pollutants"
   },
-  "sodium_tetrachloro_palladateii": {
-   "category": "IND",
-   "chem_class": "Sodium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
   "sodium_tetradecyl_sulfate": {
    "category": "DRUG",
    "chem_class": "Organic acids and derivatives",
    "label": "Drugs"
-  },
-  "sodium_zincate": {
-   "category": "IND",
-   "chem_class": "Sodium and its compounds",
-   "label": "Industrial and workplace toxins"
   },
   "sorafenib": {
    "category": "DRUG",
@@ -6985,15 +8185,20 @@
    "chem_class": "Lipids and lipid-like molecules",
    "label": "Food toxins"
   },
+  "spirodiclofen": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "spironolactone": {
    "category": "DRUG",
    "chem_class": "Steroids and steroid derivatives",
    "label": "Drugs"
   },
-  "sporidesmin": {
-   "category": "FUNG",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Fungal toxins"
+  "spiroxamine": {
+   "category": "PEST",
+   "chem_class": "Organic oxygen compounds",
+   "label": "Pesticides"
   },
   "stannane": {
    "category": "IND",
@@ -7004,6 +8209,11 @@
    "category": "DRUG",
    "chem_class": "Nucleoside and nucleotide analogues",
    "label": "Drugs"
+  },
+  "stearic_acid": {
+   "category": "PLANT",
+   "chem_class": "Fatty Acyls",
+   "label": "Plant toxins"
   },
   "sterigmatocystin": {
    "category": "FUNG",
@@ -7050,10 +8260,10 @@
    "chem_class": "Strontium and its compounds",
    "label": "Airborne pollutants"
   },
-  "strykers_reagent": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
+  "strychnine": {
+   "category": "PLANT",
+   "chem_class": "Alkaloids and derivatives",
+   "label": "Plant toxins"
   },
   "styrene": {
    "category": "CIG",
@@ -7064,11 +8274,6 @@
    "category": "ANIM",
    "chem_class": "Carboxylic acids and derivatives",
    "label": "Animal toxins"
-  },
-  "succinonitrile": {
-   "category": "IND",
-   "chem_class": "Organic nitrogen compounds",
-   "label": "Industrial and workplace toxins"
   },
   "succinylacetone": {
    "category": "ANIM",
@@ -7085,10 +8290,10 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
   },
-  "sulfur_35": {
-   "category": "IND",
-   "chem_class": "Sulfur and its compounds",
-   "label": "Industrial and workplace toxins"
+  "sulfentrazone": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
   },
   "sulfuric_acid": {
    "category": "IND",
@@ -7105,10 +8310,20 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Fungal toxins"
   },
+  "swep": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "t2_toxin": {
    "category": "FUNG",
    "chem_class": "Lipids and lipid-like molecules",
    "label": "Fungal toxins"
+  },
+  "tacrine": {
+   "category": "SYN",
+   "chem_class": "Quinolines and derivatives",
+   "label": "Synthetic toxins"
   },
   "tacrolimus": {
    "category": "DRUG",
@@ -7120,35 +8335,35 @@
    "chem_class": "Stilbenes",
    "label": "Drugs"
   },
-  "tantalumiii_aluminide": {
-   "category": "IND",
-   "chem_class": "Inorganic salts",
-   "label": "Industrial and workplace toxins"
+  "tartaric_acid": {
+   "category": "PLANT",
+   "chem_class": "Unclassified",
+   "label": "Plant toxins"
   },
-  "tantalumv_bromide": {
-   "category": "IND",
-   "chem_class": "Mixed metal/non-metal compounds",
-   "label": "Industrial and workplace toxins"
+  "tau_fluvalinate": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
-  "tebbes_reagent": {
-   "category": "IND",
-   "chem_class": "Hydrocarbons",
-   "label": "Industrial and workplace toxins"
+  "tebufenozide": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "tebuthiuron": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "tefluthrin": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "telithromycin": {
    "category": "DRUG",
    "chem_class": "Unclassified",
    "label": "Drugs"
-  },
-  "tellurium_dibromide": {
-   "category": "IND",
-   "chem_class": "Tellurium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "tellurium_tetrabromide": {
-   "category": "IND",
-   "chem_class": "Tellurium and its compounds",
-   "label": "Industrial and workplace toxins"
   },
   "temazepam": {
    "category": "DRUG",
@@ -7165,25 +8380,15 @@
    "chem_class": "Diazinanes",
    "label": "Drugs"
   },
-  "terbiumiii_bromide": {
-   "category": "IND",
-   "chem_class": "Mixed metal/non-metal compounds",
-   "label": "Industrial and workplace toxins"
+  "terfenadine": {
+   "category": "SYN",
+   "chem_class": "Benzenoids",
+   "label": "Synthetic toxins"
   },
-  "territrem_a": {
-   "category": "FUNG",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Fungal toxins"
-  },
-  "territrem_b": {
-   "category": "FUNG",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Fungal toxins"
-  },
-  "territrem_c": {
-   "category": "FUNG",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Fungal toxins"
+  "terpinolene": {
+   "category": "PLANT",
+   "chem_class": "Prenol lipids",
+   "label": "Plant toxins"
   },
   "testosterone": {
    "category": "ANIM",
@@ -7200,26 +8405,6 @@
    "chem_class": "Proteins and peptides",
    "label": "Bacterial toxins"
   },
-  "tetra_n_octylstannane": {
-   "category": "IND",
-   "chem_class": "Organometallic compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "tetraammine_palladium_hydrogen_carbonate": {
-   "category": "IND",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Industrial and workplace toxins"
-  },
-  "tetraammine_palladiumii_chloride": {
-   "category": "IND",
-   "chem_class": "Palladium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "tetrabromobiphenyl": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
   "tetrabromobisphenol_a": {
    "category": "IND",
    "chem_class": "Benzenoids",
@@ -7229,11 +8414,6 @@
    "category": "FOOD",
    "chem_class": "Benzenoids",
    "label": "Food toxins"
-  },
-  "tetrabromomethane": {
-   "category": "IND",
-   "chem_class": "Organohalogen compounds",
-   "label": "Industrial and workplace toxins"
   },
   "tetrachlorobisphenol_a": {
    "category": "IND",
@@ -7245,15 +8425,10 @@
    "chem_class": "Organohalogen compounds",
    "label": "Cigarette toxins"
   },
-  "tetracyanoethylene": {
-   "category": "IND",
-   "chem_class": "Organic nitrogen compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "tetracyanoquinodimethane": {
-   "category": "IND",
-   "chem_class": "Hydrocarbon derivatives",
-   "label": "Industrial and workplace toxins"
+  "tetraconazole": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "tetracycline": {
    "category": "DRUG",
@@ -7265,30 +8440,10 @@
    "chem_class": "Organometallic compounds",
    "label": "Airborne pollutants"
   },
-  "tetraethyltin": {
-   "category": "IND",
-   "chem_class": "Organometallic compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "tetrakistriphenylphosphinepalladium0": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "tetramethylsuccinonitrile": {
-   "category": "IND",
-   "chem_class": "Organic nitrogen compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "tetramethyltin": {
-   "category": "IND",
-   "chem_class": "Organometallic compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "tetramminecopperii_sulfate": {
-   "category": "IND",
-   "chem_class": "Mixed metal/non-metal compounds",
-   "label": "Industrial and workplace toxins"
+  "tetramethrin": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
   },
   "tetrazepam": {
    "category": "DRUG",
@@ -7315,25 +8470,60 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Food toxins"
   },
+  "thiabendazole": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "thiacloprid": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
+  "thiamethoxam": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
+  },
   "thiamine": {
    "category": "FOOD",
    "chem_class": "Diazines",
    "label": "Food toxins"
+  },
+  "thiazopyr": {
+   "category": "PEST",
+   "chem_class": "Pyridines and derivatives",
+   "label": "Pesticides"
+  },
+  "thiobencarb": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "thiocyanate": {
+   "category": "PLANT",
+   "chem_class": "Unclassified",
+   "label": "Plant toxins"
+  },
+  "thiodicarb": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
   },
   "thiomersal": {
    "category": "AIR",
    "chem_class": "Benzenoids",
    "label": "Airborne pollutants"
   },
-  "thionyl_bromide": {
-   "category": "IND",
-   "chem_class": "Homogeneous non-metal compounds",
-   "label": "Industrial and workplace toxins"
-  },
   "thiopental": {
    "category": "DRUG",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
+  },
+  "thiophanate_methyl": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "thioridazine": {
    "category": "DRUG",
@@ -7350,10 +8540,10 @@
    "chem_class": "Organosulfur compounds",
    "label": "Food toxins"
   },
-  "thorin": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
+  "thiram": {
+   "category": "PEST",
+   "chem_class": "Organic nitrogen compounds",
+   "label": "Pesticides"
   },
   "thorium": {
    "category": "FOOD",
@@ -7370,20 +8560,10 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
   },
-  "tin_telluride": {
-   "category": "IND",
+  "tin": {
+   "category": "PEST",
    "chem_class": "Tin and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "tinii_bromide": {
-   "category": "IND",
-   "chem_class": "Tin and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "tinii_fluoroborate": {
-   "category": "IND",
-   "chem_class": "Tin and its compounds",
-   "label": "Industrial and workplace toxins"
+   "label": "Pesticides"
   },
   "tinii_oxide": {
    "category": "HOUS",
@@ -7445,10 +8625,45 @@
    "chem_class": "Dioxolopyrans",
    "label": "Food toxins"
   },
+  "toxaphene": {
+   "category": "PEST",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Pesticides"
+  },
+  "toxin_t2_tetrol": {
+   "category": "MISC",
+   "chem_class": "Unclassified",
+   "label": "Unclassified"
+  },
+  "tralkoxydim": {
+   "category": "PEST",
+   "chem_class": "Organic oxygen compounds",
+   "label": "Pesticides"
+  },
+  "tralomethrin": {
+   "category": "PEST",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Pesticides"
+  },
   "tramadol": {
    "category": "DRUG",
    "chem_class": "Phenol ethers",
    "label": "Drugs"
+  },
+  "trans_13_dichloropropene": {
+   "category": "PEST",
+   "chem_class": "Organohalogen compounds",
+   "label": "Pesticides"
+  },
+  "trans_chlordane": {
+   "category": "PEST",
+   "chem_class": "Organohalogen compounds",
+   "label": "Pesticides"
+  },
+  "trans_cinnamic_acid": {
+   "category": "PLANT",
+   "chem_class": "Unclassified",
+   "label": "Plant toxins"
   },
   "tranylcypromine": {
    "category": "DRUG",
@@ -7470,15 +8685,55 @@
    "chem_class": "Lipids and lipid-like molecules",
    "label": "Fungal toxins"
   },
+  "triadimefon": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "triadimenol": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "triallate": {
+   "category": "PEST",
+   "chem_class": "Organosulfur compounds",
+   "label": "Pesticides"
+  },
   "triamcinolone": {
    "category": "DRUG",
    "chem_class": "Steroids and steroid derivatives",
    "label": "Drugs"
   },
+  "triasulfuron": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "triazolam": {
    "category": "DRUG",
    "chem_class": "Benzodiazepines",
    "label": "Drugs"
+  },
+  "tribenuron_methyl": {
+   "category": "PEST",
+   "chem_class": "Organic nitrogen compounds",
+   "label": "Pesticides"
+  },
+  "tributyltin": {
+   "category": "PEST",
+   "chem_class": "Organometallic compounds",
+   "label": "Pesticides"
+  },
+  "tributyltin_chloride": {
+   "category": "PEST",
+   "chem_class": "Unclassified",
+   "label": "Pesticides"
+  },
+  "trichlorfon": {
+   "category": "PEST",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Pesticides"
   },
   "trichloroacetic_acid": {
    "category": "HOUS",
@@ -7495,25 +8750,25 @@
    "chem_class": "Lipids and lipid-like molecules",
    "label": "Fungal toxins"
   },
-  "trichodermol": {
-   "category": "FUNG",
-   "chem_class": "Lipids and lipid-like molecules",
-   "label": "Fungal toxins"
-  },
-  "trichothecin": {
-   "category": "FUNG",
-   "chem_class": "Lipids and lipid-like molecules",
-   "label": "Fungal toxins"
-  },
-  "trichothecolone": {
-   "category": "FUNG",
-   "chem_class": "Lipids and lipid-like molecules",
-   "label": "Fungal toxins"
+  "triclopyr": {
+   "category": "PEST",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Pesticides"
   },
   "triclosan": {
    "category": "FOOD",
    "chem_class": "Benzenoids",
    "label": "Food toxins"
+  },
+  "tricyclohexyltin_hydroxide": {
+   "category": "PEST",
+   "chem_class": "Organometallic compounds",
+   "label": "Pesticides"
+  },
+  "tridecanoic_acid": {
+   "category": "PLANT",
+   "chem_class": "Lipids and lipid-like molecules",
+   "label": "Plant toxins"
   },
   "triethanolamine": {
    "category": "FOOD",
@@ -7530,6 +8785,21 @@
    "chem_class": "Organometallic compounds",
    "label": "Industrial and workplace toxins"
   },
+  "trifloxystrobin": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
+  "trifloxysulfuron_sodium": {
+   "category": "PEST",
+   "chem_class": "Organic nitrogen compounds",
+   "label": "Pesticides"
+  },
+  "triflumizole": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "trifluoperazine": {
    "category": "DRUG",
    "chem_class": "Benzothiazines",
@@ -7540,10 +8810,20 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
   },
+  "trifluralin": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
+  },
   "trihexyphenidyl": {
    "category": "DRUG",
    "chem_class": "Organonitrogen compounds",
    "label": "Drugs"
+  },
+  "trimethacarb": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "trimethadione": {
    "category": "DRUG",
@@ -7565,6 +8845,11 @@
    "chem_class": "Organometallic compounds",
    "label": "Industrial and workplace toxins"
   },
+  "trimethyltin_chloride": {
+   "category": "PEST",
+   "chem_class": "Organic salts",
+   "label": "Pesticides"
+  },
   "trimetrexate": {
    "category": "DRUG",
    "chem_class": "Diazanaphthalenes",
@@ -7575,22 +8860,12 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Drugs"
   },
-  "trioctyltin_stannane": {
-   "category": "IND",
-   "chem_class": "Organometallic compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "triphenylarsine": {
-   "category": "IND",
+  "triphenyltin": {
+   "category": "PEST",
    "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
+   "label": "Pesticides"
   },
   "triphenyltin_chloride": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
-  },
-  "triphenyltin_hydride": {
    "category": "IND",
    "chem_class": "Benzenoids",
    "label": "Industrial and workplace toxins"
@@ -7600,20 +8875,10 @@
    "chem_class": "Organic acids and derivatives",
    "label": "Industrial and workplace toxins"
   },
-  "tris8_hydroxyquinolinatoaluminium": {
-   "category": "IND",
-   "chem_class": "Organoheterocyclic compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "trisdodecylaluminum": {
-   "category": "IND",
-   "chem_class": "Organometallic compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "tritetradecylaluminum": {
-   "category": "IND",
-   "chem_class": "Hydrocarbon derivatives",
-   "label": "Industrial and workplace toxins"
+  "triticonazole": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "tritium": {
    "category": "AIR",
@@ -7625,20 +8890,30 @@
    "chem_class": "Mixed metal/non-metal compounds",
    "label": "Airborne pollutants"
   },
+  "troglitazone": {
+   "category": "SYN",
+   "chem_class": "Benzopyrans",
+   "label": "Synthetic toxins"
+  },
+  "tryparsamide": {
+   "category": "SYN",
+   "chem_class": "Organic acids and derivatives",
+   "label": "Synthetic toxins"
+  },
+  "tubocurarine": {
+   "category": "PLANT",
+   "chem_class": "Organic oxygen compounds",
+   "label": "Plant toxins"
+  },
   "tungsten": {
    "category": "FOOD",
    "chem_class": "Tungsten and its compounds",
    "label": "Food toxins"
   },
-  "tungstenv_bromide": {
-   "category": "IND",
-   "chem_class": "Tungsten and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "tungstenvi_oxytetrabromide": {
-   "category": "IND",
-   "chem_class": "Tungsten and its compounds",
-   "label": "Industrial and workplace toxins"
+  "tutin": {
+   "category": "PLANT",
+   "chem_class": "Organoheterocyclic compounds",
+   "label": "Plant toxins"
   },
   "tyramine": {
    "category": "ANIM",
@@ -7720,72 +8995,12 @@
    "chem_class": "Vanadium and its compounds",
    "label": "Food toxins"
   },
-  "vanadium_carbide": {
-   "category": "IND",
-   "chem_class": "Hydrocarbon derivatives",
-   "label": "Industrial and workplace toxins"
-  },
-  "vanadium_carbonyl": {
-   "category": "IND",
-   "chem_class": "Vanadium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
   "vanadium_nitride": {
    "category": "IND",
    "chem_class": "Vanadium and its compounds",
    "label": "Industrial and workplace toxins"
   },
-  "vanadium_oxytrichloride": {
-   "category": "IND",
-   "chem_class": "Vanadium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "vanadium_tetrachloride": {
-   "category": "IND",
-   "chem_class": "Vanadium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "vanadiumii_chloride": {
-   "category": "IND",
-   "chem_class": "Vanadium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
   "vanadiumii_oxide": {
-   "category": "IND",
-   "chem_class": "Vanadium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "vanadiumiii_bromide": {
-   "category": "IND",
-   "chem_class": "Vanadium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "vanadiumiii_chloride": {
-   "category": "IND",
-   "chem_class": "Vanadium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "vanadiumiii_fluoride": {
-   "category": "IND",
-   "chem_class": "Vanadium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "vanadiumiii_iodide": {
-   "category": "IND",
-   "chem_class": "Vanadium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "vanadiumiii_oxide": {
-   "category": "IND",
-   "chem_class": "Vanadium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "vanadiumiii_sulfate": {
-   "category": "IND",
-   "chem_class": "Vanadium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "vanadiumiv_fluoride": {
    "category": "IND",
    "chem_class": "Vanadium and its compounds",
    "label": "Industrial and workplace toxins"
@@ -7796,11 +9011,6 @@
    "label": "Industrial and workplace toxins"
   },
   "vanadiumv_oxide": {
-   "category": "IND",
-   "chem_class": "Vanadium and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "vanadiumv_oxytrifluoride": {
    "category": "IND",
    "chem_class": "Vanadium and its compounds",
    "label": "Industrial and workplace toxins"
@@ -7850,29 +9060,19 @@
    "chem_class": "Benzene and substituted derivatives",
    "label": "Food toxins"
   },
-  "verrucarin_a": {
-   "category": "FUNG",
-   "chem_class": "Lipids and lipid-like molecules",
-   "label": "Fungal toxins"
+  "veratramine": {
+   "category": "PLANT",
+   "chem_class": "Benzenoids",
+   "label": "Plant toxins"
   },
-  "verrucarin_b": {
-   "category": "FUNG",
+  "veratridine": {
+   "category": "PLANT",
    "chem_class": "Lipids and lipid-like molecules",
-   "label": "Fungal toxins"
-  },
-  "verrucarin_j": {
-   "category": "FUNG",
-   "chem_class": "Lipids and lipid-like molecules",
-   "label": "Fungal toxins"
+   "label": "Plant toxins"
   },
   "verrucarol": {
    "category": "FUNG",
    "chem_class": "Lipids and lipid-like molecules",
-   "label": "Fungal toxins"
-  },
-  "verrucosidin": {
-   "category": "FUNG",
-   "chem_class": "Organoheterocyclic compounds",
    "label": "Fungal toxins"
   },
   "verruculogen": {
@@ -7889,6 +9089,11 @@
    "category": "DRUG",
    "chem_class": "Vinca alkaloids",
    "label": "Drugs"
+  },
+  "vinclozolin": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   },
   "vincristine": {
    "category": "DRUG",
@@ -7925,6 +9130,11 @@
    "chem_class": "Prenol lipids",
    "label": "Food toxins"
   },
+  "warfarin": {
+   "category": "PEST",
+   "chem_class": "Coumarins and derivatives",
+   "label": "Pesticides"
+  },
   "white_phosphorus": {
    "category": "AIR",
    "chem_class": "Phosphorus and its compounds",
@@ -7934,31 +9144,6 @@
    "category": "ANIM",
    "chem_class": "Organoheterocyclic compounds",
    "label": "Animal toxins"
-  },
-  "xanthomegnin": {
-   "category": "FUNG",
-   "chem_class": "Phenylpropanoids and polyketides",
-   "label": "Fungal toxins"
-  },
-  "xantocillin": {
-   "category": "IND",
-   "chem_class": "Lignans, neolignans and related compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "ytterbiumiii_bromide": {
-   "category": "IND",
-   "chem_class": "Mixed metal/non-metal compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "yttrium_barium_copper_oxide": {
-   "category": "IND",
-   "chem_class": "Copper and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "yttriumiii_bromide": {
-   "category": "IND",
-   "chem_class": "Mixed metal/non-metal compounds",
-   "label": "Industrial and workplace toxins"
   },
   "zalcitabine": {
    "category": "DRUG",
@@ -7990,79 +9175,19 @@
    "chem_class": "Carboxylic acids and derivatives",
    "label": "Food toxins"
   },
-  "zinc_ammonium_chloride": {
-   "category": "IND",
-   "chem_class": "Zinc and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "zinc_ammonium_sulfate": {
-   "category": "IND",
-   "chem_class": "Zinc and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "zinc_bromide": {
-   "category": "IND",
-   "chem_class": "Zinc and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "zinc_chlorate": {
-   "category": "IND",
-   "chem_class": "Zinc and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
   "zinc_chloride": {
    "category": "FOOD",
    "chem_class": "Zinc and its compounds",
    "label": "Food toxins"
   },
-  "zinc_diethyldithiocarbamate": {
-   "category": "IND",
-   "chem_class": "Organosulfur compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "zinc_fluoride": {
-   "category": "IND",
-   "chem_class": "Zinc and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "zinc_formate": {
-   "category": "IND",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Industrial and workplace toxins"
-  },
-  "zinc_hydride": {
-   "category": "IND",
-   "chem_class": "Zinc and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "zinc_hydroxide": {
-   "category": "IND",
-   "chem_class": "Zinc and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "zinc_iodide": {
-   "category": "IND",
-   "chem_class": "Zinc and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "zinc_laurate": {
-   "category": "IND",
-   "chem_class": "Organic oxygen compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "zinc_molybdate": {
-   "category": "IND",
-   "chem_class": "Zinc and its compounds",
-   "label": "Industrial and workplace toxins"
+  "zinc_dimethyldithiocarbamate": {
+   "category": "PEST",
+   "chem_class": "Organic salts",
+   "label": "Pesticides"
   },
   "zinc_nitrate": {
    "category": "IND",
    "chem_class": "Zinc and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "zinc_oleate": {
-   "category": "IND",
-   "chem_class": "Organic acids and derivatives",
    "label": "Industrial and workplace toxins"
   },
   "zinc_oxide": {
@@ -8070,10 +9195,10 @@
    "chem_class": "Zinc and its compounds",
    "label": "Food toxins"
   },
-  "zinc_peroxide": {
-   "category": "IND",
+  "zinc_phosphide": {
+   "category": "PEST",
    "chem_class": "Zinc and its compounds",
-   "label": "Industrial and workplace toxins"
+   "label": "Pesticides"
   },
   "zinc_propionate": {
    "category": "IND",
@@ -8085,25 +9210,10 @@
    "chem_class": "Organoheterocyclic compounds",
    "label": "Household toxins"
   },
-  "zinc_pyrophosphate": {
-   "category": "IND",
-   "chem_class": "Zinc and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
   "zinc_selenide": {
    "category": "AIR",
    "chem_class": "Zinc and its compounds",
    "label": "Airborne pollutants"
-  },
-  "zinc_silicate": {
-   "category": "IND",
-   "chem_class": "Zinc and its compounds",
-   "label": "Industrial and workplace toxins"
-  },
-  "zinc_silicofluoride": {
-   "category": "IND",
-   "chem_class": "Zinc and its compounds",
-   "label": "Industrial and workplace toxins"
   },
   "zinc_stearate": {
    "category": "FOOD",
@@ -8120,20 +9230,15 @@
    "chem_class": "Zinc and its compounds",
    "label": "Industrial and workplace toxins"
   },
-  "zinc_trifluoromethanesulfonate": {
-   "category": "IND",
-   "chem_class": "Organic acids and derivatives",
-   "label": "Industrial and workplace toxins"
-  },
   "zincii_gluconate": {
    "category": "FOOD",
    "chem_class": "Organic acids and derivatives",
    "label": "Food toxins"
   },
-  "zirconiumiv_bromide": {
-   "category": "IND",
-   "chem_class": "Benzenoids",
-   "label": "Industrial and workplace toxins"
+  "zineb": {
+   "category": "PEST",
+   "chem_class": "Organic salts",
+   "label": "Pesticides"
   },
   "zoledronate": {
    "category": "DRUG",
@@ -8159,6 +9264,11 @@
    "category": "DRUG",
    "chem_class": "Pyrrolopyrazines",
    "label": "Drugs"
+  },
+  "zoxamide": {
+   "category": "PEST",
+   "chem_class": "Benzenoids",
+   "label": "Pesticides"
   }
  }
 }

@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01E&quot;,&quot;href&quot;:&quot;atc/L01E.md&quot;},{&quot;label&quot;:&quot;acalabrutinib&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Acalabrutinib_Zhou2019_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhou_2019_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_acalabrutinib/Acalabrutinib_Zhou2019_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # acalabrutinib
 
@@ -20,12 +21,18 @@ Acalabrutinib is a Bruton's tyrosine kinase inhibitor used to treat mantle cell 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| acalabrutinib | parent | 465.517 | C26H23N7O2 | DrugBank | [71226662](https://pubchem.ncbi.nlm.nih.gov/compound/71226662) | Edlund_2019, Edlund_2022, Wang_2026 |
+| acalabrutinib | parent | 465.517 | C26H23N7O2 | DrugBank | [71226662](https://pubchem.ncbi.nlm.nih.gov/compound/71226662) | Edlund_2019, Edlund_2022, Wang_2026, Yao_2025, Zhou_2019 |
 | ACP-5862 | metabolite | 481.516 | C26H23N7O3 | PubChem | [135177281](https://pubchem.ncbi.nlm.nih.gov/compound/135177281) | Edlund_2019, Edlund_2022, Wang_2026 |
+
+## Start here
+
+> **Zhou_2019_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces paper</span> Healthy adult volunteers., n = 114. [Run it in the simulator](drugs/drug_acalabrutinib/Acalabrutinib_Zhou2019_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_acalabrutinib/Acalabrutinib_Zhou2019_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Edlund_2022 · CL/F</text><circle cx="234.5" cy="30.0" r="4" fill="#ef6c00"><title>Edlund_2022 · CL/F: 134 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Wang_2026 · CL/F ·/kg</text><circle cx="508.1" cy="46.0" r="4" fill="#ef6c00"><title>Wang_2026 · CL/F ·/kg: 810.6 L/h</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Zhou_2019 · CL</text><circle cx="299.5" cy="30.0" r="4" fill="#2e7d32"><title>Zhou_2019 · CL: 42.25 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Edlund_2022 · CL/F</text><circle cx="387.2" cy="46.0" r="4" fill="#ef6c00"><title>Edlund_2022 · CL/F: 134 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Wang_2026 · CL/F ·/kg</text><circle cx="524.0" cy="62.0" r="4" fill="#ef6c00"><title>Wang_2026 · CL/F ·/kg: 810.6 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Zhou_2019 · V1</text><circle cx="245.3" cy="30.0" r="4" fill="#2e7d32"><title>Zhou_2019 · V1: 14.38 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Edlund_2022 · V1/F</text><circle cx="362.0" cy="46.0" r="4" fill="#ef6c00"><title>Edlund_2022 · V1/F: 31 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -33,11 +40,16 @@ Acalabrutinib is a Bruton's tyrosine kinase inhibitor used to treat mantle cell 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> | [Zhou_2019_nlmixr2lib](drugs/drug_acalabrutinib/Acalabrutinib_Zhou2019_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 7 | Zhou D et al., Evaluation of the Drug-Drug Interaction…, CPT: pharmacometrics & syst… (2019) | [10.1002/psp4.12408](https://doi.org/10.1002/psp4.12408) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl, Vd</sub> | [Edlund_2019_reference](drugs/drug_acalabrutinib/Acalabrutinib_Edlund2019_reference.md) | held back | 2-compartment, IV | 5 | Edlund H et al., Population Pharmacokinetics of the BTK…, Clinical pharmacokinetics (2019) | [10.1007/s40262-018-0725-7](https://doi.org/10.1007/s40262-018-0725-7) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q81 — no SI value to build from</sub> | [Edlund_2022_reference](drugs/drug_acalabrutinib/Acalabrutinib_Edlund2022_reference.md) | — | parent + metabolite (no model) | 11 | Edlund H et al., Improved characterization of the pharma…, British journal of clinical… (2022) | [10.1111/bcp.14988](https://doi.org/10.1111/bcp.14988) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, transit4…</sub> | [Edlund_2022_nlmixr2lib](drugs/drug_acalabrutinib/Acalabrutinib_Edlund2022_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Edlund H et al., Improved characterization of the pharma…, British journal of clinical… (2022) | [10.1111/bcp.14988](https://doi.org/10.1111/bcp.14988) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q81 — no SI value to build from</sub> | [↳ reference](drugs/drug_acalabrutinib/Acalabrutinib_Edlund2022_reference.md) | — | parent + metabolite (no model) | 11 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Wang_2026_acalabrutinib](drugs/drug_acalabrutinib/Acalabrutinib_Wang2026_acalabrutinib.md) | — | parent + metabolite (no model) | 5 | Wang P et al., Inhibition of acalabrutinib metabolism…, Cell biology and toxicology (2026) | [10.1007/s10565-026-10148-5](https://doi.org/10.1007/s10565-026-10148-5) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [↳ acalabrutinib_finerenone](drugs/drug_acalabrutinib/Acalabrutinib_Wang2026_acalabrutinib_finerenone.md) | — | parent + metabolite (no model) | 5 |  |  |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Yao_2025_reference](drugs/drug_acalabrutinib/Acalabrutinib_Yao2025_reference.md) | — | parent + metabolite (no model) | 0 | Yao T et al., Assessment of ethnic differences in pha…, British journal of clinical… (2025) | [10.1002/bcp.70018](https://doi.org/10.1002/bcp.70018) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, transit4…</sub> | [Yao_2025_nlmixr2lib](drugs/drug_acalabrutinib/Acalabrutinib_Yao2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Yao T et al., Assessment of ethnic differences in pha…, British journal of clinical… (2025) | [10.1002/bcp.70018](https://doi.org/10.1002/bcp.70018) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_teae_grade2](drugs/drug_acalabrutinib/Acalabrutinib_Yao2025_nlmixr2lib_teae_grade2.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [↳ nlmixr2lib_teae_grade3](drugs/drug_acalabrutinib/Acalabrutinib_Yao2025_nlmixr2lib_teae_grade3.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference](drugs/drug_acalabrutinib/Acalabrutinib_Yao2025_reference.md) | — | parent + metabolite (no model) | 0 |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -46,6 +58,21 @@ Acalabrutinib is a Bruton's tyrosine kinase inhibitor used to treat mantle cell 
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Edlund_2022_2_Gr_2_infection](drugs/drug_acalabrutinib/pd_Edlund_2022_2_Gr_2_infection.md) | grade ≥2 infection ← acalabrutinib · categorical (graded) response model | — | Edlund H et al., Exposure-response analysis of acalabrut…, British journal of clinical… (2022) | [10.1111/bcp.15087](https://doi.org/10.1111/bcp.15087) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Yao_2025_AEs](drugs/drug_acalabrutinib/pd_Yao_2025_AEs.md) | incidence of any grade ≥2 adverse events (AEs) ← acalabrutinib · categorical (graded) response model | — | Yao T et al., Assessment of ethnic differences in pha…, British journal of clinical… (2025) | [10.1002/bcp.70018](https://doi.org/10.1002/bcp.70018) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Yao_2025_AEs_2](drugs/drug_acalabrutinib/pd_Yao_2025_AEs_2.md) | incidence of any grade ≥3 AEs ← acalabrutinib · categorical (graded) response model | — | Yao T et al., Assessment of ethnic differences in pha…, British journal of clinical… (2025) | [10.1002/bcp.70018](https://doi.org/10.1002/bcp.70018) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=acalabrutinib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| distribution | blood | `ALB` binder, `ORM1` binder | DrugBank actor |
+| metabolism | kidney | `CYP3A5` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: BTK (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,13 +86,13 @@ Acalabrutinib is a Bruton's tyrosine kinase inhibitor used to treat mantle cell 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 01:47 | 0:03 | 4/1/0 | 3/0/0 | 0/0/0 | 5,335/153 | einfracz / qwen3.8-27b | 29 | 3/19 | 26/3 | 0 |
+| 2026-12-07 01:47 | 0:03 | 9/1/0 | 3/0/0 | 0/0/0 | 5,335/153 | einfracz / qwen3.8-27b | 29 | 3/19 | 26/3 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 73 matched, 70 returned
 - **screened:** 6  ·  **relevant:** 5
-- **records:** 5  ·  extracted 0  ·  needs review 4  ·  rejected 1  ·  stale 0
+- **records:** 10  ·  extracted 1  ·  needs review 8  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -157,4 +184,4 @@ Acalabrutinib is a Bruton's tyrosine kinase inhibitor used to treat mantle cell 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bacalabrutinib%5D&amp;body=Drug%3A%20acalabrutinib%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_acalabrutinib%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-23 10:22 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-11-23 10:28 UTC</sub>

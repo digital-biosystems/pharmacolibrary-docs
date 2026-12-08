@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 0.904, model 1.2).
+> The model does not reproduce the paper's terminal half-life (paper 0.904, model 1.2); x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="cilazapril" model-id="Cilazapril_Williams1989_reference" status="needs_review" stale="false" population="healthy males" measured-compound="cilazapril" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -46,7 +46,7 @@ Williams PE, Brown AN, Rajaguru S, Francis RJ, Walters GE, McEwen J et al. The p
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.105). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.211). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,13 +56,13 @@ Williams PE, Brown AN, Rajaguru S, Francis RJ, Walters GE, McEwen J et al. The p
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 0.904, model 1.2).**
+**The model does not reproduce the paper's terminal half-life (paper 0.904, model 1.2); x1_cross_check.**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (Cmax), so that value has no SI equivalent. Extracted — cilazapril: Cmax 81.8 ng ml-1, tmax 0.833 h, t1/2z 1.32 h, CL 14.3 l h-1, V 25.4 l, tlag -1.6 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has cilazapril, the second reading unknown; it also differs on 16 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of distribution volume: this record has 25.4, the second reading none; it also differs on 14 more fields. That field does not shape the model.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -104,34 +104,32 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.105 (2/19 fields) | 17 |
+| `gpt-oss-120b` | partly confirmed | 0.211 (4/19 fields) | 15 |
 
-<details><summary>17 field discrepancies</summary>
+<details><summary>15 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[auc]` |  | 192 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[distribution volume]` | 25.4 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[distribution volume]` |  | 25.4 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ego-onset]` | -1.6 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[inhibition at 24 h]` |  | 66.5 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[peak concentration]` | 81.8 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[peak concentration]` |  | 194 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[plasma clearance]` | 14.3 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[plasma clearance]` |  | 14.3 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[plasma clearance]` |  | 12.3 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[renal clearance]` |  | 12.1 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[t1/2]` | 1.32 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[t1/2]` |  | 1.32 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[t1/2]` |  | 0.904 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[time to peak]` | 0.833 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[time to peak]` |  | 0.190 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[urinary recovery]` |  | 78.0 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | cilazapril | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | cilazapril | unknown | mismatch |
 
 </details>
 
@@ -170,7 +168,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_rate_constant_conversion |  | pass | Kfm (rate_constant) → CL = k·V | no explicit k·V edge found in model |  | rate constant must not be used raw as a clearance |
 | T3_topology_template |  | pass | general_linear → PK_General_Linear* | PK_General_Linear |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| X1_cross_check |  | fail | no second reader contradicts | verdict partial; agreement 0.211 (4 of 19 compared fields agree, 15 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.211 | cross-check agreement 0.211 is below 0.5: verdict partial; agreement 0.211 (4 of 19 compared fields agree, 15 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_cmax | reference | skipped | 194 | 9.395e-05 |  | unresolved concentration unit (exp 'ng ml-1', sim 'kg/m3') |
 | T1_t_half_beta | reference | skipped |  | 1.203 |  | the transcribed record carries no number for this value |
 | T1_t_half_beta | reference | fail | 1.8 | 1.203 | 0.6682 | reported 1.8 h→SI vs simulated h |

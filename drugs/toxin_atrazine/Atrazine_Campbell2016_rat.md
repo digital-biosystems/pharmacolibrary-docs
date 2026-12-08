@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Deisopropylatrazine is an orphan compartment, and the Michaelis constant unit for atrazine metabolism cannot be converted to SI.
 
 <div class="pk-model-meta" hidden drug="Atrazine" model-id="Atrazine_Campbell2016_rat" status="rejected" stale="false" population="55-kg adult female; female SD rats" measured-compound="Atrazine" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -72,9 +72,13 @@ Campbell JL, Andersen ME, Hinderliter PM, Yi KD, Pastoor TP, Breckenridge CB et 
 
 ### Reviewer guidance
 
+**Deisopropylatrazine is an orphan compartment, and the Michaelis constant unit for atrazine metabolism cannot be converted to SI.**
+
+The model structure lacks a defined path from the dose to the Deisopropylatrazine compartment, rendering it unreachable. The Michaelis constant parameter for atrazine is defined with molar units, which dimensionally conflicts with the mass-based volume units required for the structural calculation. A reported unit was also missing, preventing a valid SI value for the parameter. Extracted — atrazine: kabs 0.09 1/h, QH 41 L/h-kg Liver, Km 30 µmol/L; Deisopropylatrazine: kfm 0.917 1/h, kabs 0.8 /h*BW0.25, Vmax 202 µmol/h/BW0.75, QH 48.4 L/h-kg Liver, Km 13 µmol/L, t1/2ka 0.016 /h*BW0.25, CL 0.0016 L/h*BW; Deethylatrazine: kfm 0.393 /h*BW0.25, kabs 0.6 /h*BW0.25, Vmax 236 µmol/h/BW0.75, QH 7.07 L/h-kg Liver, Km 13 µmol/L, Q3 0.01 /h*BW0.25, CL 0.0053 L/h*BW; Diaminochlorotriazine: kabs 0.6 /h*BW0.25, Vmax 13.5 µmol/h/BW0.75, QH 1.19 L/h-kg Liver, CL 0.0521 L/h*BW.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has atrazine → deisopropylatrazine (metabolism); atrazine → deethylatrazine (metabolism); deisopropylatrazine → diaminochlorotriazine (metabolism) …, the second reading atrazine → deethylatrazine (metabolic_conversion); atrazine → deisopropylatrazine (metabolic_conversion); deethylatrazine → diaminochlorotriazine (metabolic_conversion) …; it also differs on 15 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

@@ -17,12 +17,14 @@ Natalizumab is a humanized monoclonal antibody used to manage multiple sclerosis
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kandadi_2016_PAGE_reference](drugs/drug_natalizumab/Natalizumab_Kandadi2016_reference.md) | — | 1-compartment (no model) | 3 | Kumar Kandadi et al., Population Pharmacokinetics (PK) and Ph…, PAGE (2016) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [van_2025_reference](drugs/drug_natalizumab/Natalizumab_van2025_reference.md) | — | 2-compartment (no model) | 6 (+2 cov.) | van den Berg SPH et al., Pharmacokinetic Model-Informed Precisio…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.70014](https://doi.org/10.1002/psp4.70014) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kandadi_2016_PAGE_4_integrin_saturation](drugs/drug_natalizumab/pd_Kandadi_2016_PAGE_4_integrin_saturation.md) | α4 integrin saturation ← natalizumab · direct sigmoid Emax (Hill) effect | — | Kumar Kandadi et al., Population Pharmacokinetics (PK) and Ph…, PAGE (2016) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Muralidharan_2017_alpha_4_integrin_saturation](drugs/drug_natalizumab/pd_Muralidharan_2017_alpha_4_integrin_saturation.md) | alpha-4 integrin saturation ← natalizumab · direct sigmoid Emax (Hill) effect | — | Muralidharan KK et al., Population Pharmacokinetics and Target…, Journal of clinical pharmac… (2017) | [10.1002/jcph.894](https://doi.org/10.1002/jcph.894) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Serra_2021_RO](drugs/drug_natalizumab/pd_Serra_2021_RO.md) | occupancy of α4-integrin receptor ← natalizumab · direct linear effect | — | Serra López-Matencio JM et al., Evaluation of Natalizumab Pharmacokinet…, Frontiers in neurology (2021) | [10.3389/fneur.2021.716548](https://doi.org/10.3389/fneur.2021.716548) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Data from bacteria, fungi or plants, not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">other organism</span> | [Hanf_2014_Cytotoxicity](drugs/drug_natalizumab/pd_Hanf_2014_Cytotoxicity.md) | Cytotoxicity biomarker turnover ← endogenous kinetics | — | Hanf KJ et al., Antibody humanization by redesign of co…, Methods (San Diego, Calif.) (2014) | [10.1016/j.ymeth.2013.06.024](https://doi.org/10.1016/j.ymeth.2013.06.024) |
@@ -45,25 +47,24 @@ Natalizumab is a humanized monoclonal antibody used to manage multiple sclerosis
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 23:02 | 16:24 | 0/1/0 | 9/0/0 | 0/0/0 | 808,886/31,905 | einfracz / qwen3.8-27b | 47 | 9/25 | 46/1 | 0 |
+| 2026-12-07 19:22 | 0:47 | 1/1/0 | 10/0/0 | 0/0/0 | 23,783/5,721 | einfracz / qwen3.8-27b | 47 | 9/25 | 46/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 140 matched, 100 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 2  ·  extracted 1  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Muralidharan_2017.pdf` | Muralidharan KK et al., Population Pharmacokinetics and Target…, Journal of clinical pharmac… (2017) | popPK | 10 | [10.1002/jcph.894](https://doi.org/10.1002/jcph.894) | [28398628](https://pubmed.ncbi.nlm.nih.gov/28398628) | The abstract describes a population PK model and covariates but contains no specific numeric parameter values, which are likely in the main text or tables not provided in the evidence. |
-| `Singh_2015.pdf` | Singh AP et al., Quantitative prediction of human pharma…, The AAPS journal (2015) | popPK | 5 | [10.1208/s12248-014-9690-8](https://doi.org/10.1208/s12248-014-9690-8) | [25445845](https://pubmed.ncbi.nlm.nih.gov/25445845) | The paper is a preclinical translational modeling study using monkey data to predict human PK for six mAbs (including natalizumab), but no specific numeric PK parameter values for natalizumab are provided in the evidence. |
+| `Kandadi_2016_PAGE.pdf` | Kumar Kandadi et al., Population Pharmacokinetics (PK) and Ph…, PAGE (2016) | popPK | 10 |  |  | The paper is a population PK study of natalizumab in humans and explicitly provides numeric values for clearance, volume of distribution, and half-life in the text. |
 
-<sub>queue written 2026-10-06 22:57 UTC</sub>
+<sub>queue written 2026-12-07 19:22 UTC</sub>
 
 ## Screened and excluded
 
@@ -119,6 +120,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Spahn_2025 | irrelevant | 0 | 0 | The paper is a review on pharmacovigilance and pharmacogenomics that mentions natalizumab only as an example of a drug label update regarding safety, containing no pharmacokinetic data. |
 | popPK | Toukam_2026 | irrelevant | 0 | 0 | The study reports PK parameters for BIIB107, a different monoclonal antibody, rather than natalizumab. |
 | popPK | Valignat_2026 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of natalizumab's binding affinity and effect on cell adhesion, not a pharmacokinetic study reporting disposition parameters like clearance or volume. |
+| popPK | VandenBerg_2024_PAGE | irrelevant | 2 | 0 | The paper describes a model-informed precision dosing simulation study and reports performance metrics (MAPE, RMSE, MPE) and simulated trough concentrations, but it does not provide the explicit quantitative population PK parameter estimates (CL, V, Q, ka) for natalizumab. |
 | popPK | Virupakshaiah_2026 | irrelevant | 0 | 0 | The paper investigates the effect of ocrelizumab on anti-JCV antibody indices in MS patients, not the pharmacokinetic parameters of natalizumab. |
 | popPK | Wang_2020 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for ontamalimab, not natalizumab. |
 | popPK | Wang_2022 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of tralokinumab (an IgG4 antibody), not natalizumab, which is only mentioned as a comparator. |
@@ -133,4 +135,4 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnatalizumab%5D&amp;body=Drug%3A%20natalizumab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_natalizumab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-06 22:57 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 19:22 UTC</sub>

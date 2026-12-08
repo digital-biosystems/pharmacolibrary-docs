@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Cannabigerol&quot;,&quot;href&quot;:&quot;drugs/drug_cannabigerol/&quot;},{&quot;label&quot;:&quot;Serrano-Rodr\u00edguez_2025 \u00b7 cbg_estimate&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cannabigerol_SerranoRodrguez2025_estimate&quot;,&quot;label&quot;:&quot;Serrano-Rodr\u00edguez_2025_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -6,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span>
 
-> No volume or clearance — not a compartmental population PK model; c5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit μmol/L·h ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q18 unit μmol/L·h ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3.
+> The paper reports none of the model's key parameters.
 
 <div class="pk-model-meta" hidden drug="Cannabigerol" model-id="Cannabigerol_SerranoRodrguez2025_cbg_estimate" status="rejected" stale="false" population="healthy adult horses" measured-compound="cannabigerol" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -26,20 +27,13 @@ Serrano-Rodríguez JM, Miraz R, Saitua A, Díez de Castro E, Ledesma-Escobar C, 
 
 **Structure:** parent + metabolite; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 0 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="auct_cannabigerol aucss_cannabigerol"></div>
-
-| label | parameter | value | unit |
-|---|---|---|---|
-| AUC24 (μmol/L·h) | AUCt | 2281.7 | μmol/L·h |
-| AUCss (μmol/L·h) | AUCSS | 5225.31 | μmol/L·h |
-
-<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_cbg_estimate/Cannabigerol_SerranoRodrguez2025_cbg_estimate_provenance.json" list="off"></dbs-provenance></details>
+_No resolved parameters._
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -53,37 +47,28 @@ Serrano-Rodríguez JM, Miraz R, Saitua A, Díez de Castro E, Ledesma-Escobar C, 
 
 ### Reviewer guidance
 
-**No volume or clearance — not a compartmental population PK model; c5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit μmol/L·h ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q18 unit μmol/L·h ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3.**
+**The paper reports none of the model's key parameters.**
 
-The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. A reported unit could not be converted (AUCt and AUCSS), so that value has no SI equivalent. Extracted — cannabigerol: AUCt 2.28e+03 μmol/L·h, AUCSS 5.23e+03 μmol/L·h.
+No clearance, volume or rate constant of the model is reported in it. No parameter values were extracted.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has cannabigerol → cannabigerol-glucuronide (metabolism), the second reading cannabigerol → cannabigerol glucuronide (metabolism); it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
-
-### All parameter columns
-
-| label (paper) | Q-code · name | value | unit | unit_canonical | link | source |
-|---|---|---|---|---|---|---|
-| AUC24 (μmol/L·h) | `Q19` · AUCt | 2281.7 | μmol/L·h | (µM·ol)/(h·l) | llm (0.6) | Serrano-Rodríguez_2025_table_3:row1:col2, Serrano-Rodríguez_2025_table_3:row4:col2 |
-| AUCss (μmol/L·h) | `Q18` · AUCSS | 5225.31 | μmol/L·h | (µM·ol)/(h·l) | exact (1) | Serrano-Rodríguez_2025_table_3:row2:col2, Serrano-Rodríguez_2025_table_3:row5:col2 |
-
-<details class="legend">
-<summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
-</details>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### Unresolved rows _(no Q-code or no value — not parameters)_
 
 | label (paper) | Q-code | link |
 |---|---|---|
 | F | Q40 | exact |
+| F, oral bioavailability | Q40 | llm_confirmed |
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - unit_dimension_mismatch: 'AUC24 (μmol/L·h)' → Q19 (unit '[substance] * [time] / [length] ** 3' vs ontology '[mass] * [time] / [length] ** 3') — route to review
+- 'AUC24 (μmol/L·h)' left out of the parameters: its unit 'μmol/L·h' cannot be Q19 (AUCt) — see dimension_conflicts
 - unit_dimension_mismatch: 'AUCss (μmol/L·h)' → Q18 (unit '[substance] * [time] / [length] ** 3' vs ontology '[mass] * [time] / [length] ** 3') — route to review
+- 'AUCss (μmol/L·h)' left out of the parameters: its unit 'μmol/L·h' cannot be Q18 (AUCSS) — see dimension_conflicts
 - dropped unlinked row (NIL): 'Accumulation ratio' — extend the ontology if this is a real PK parameter (source ['Serrano-Rodríguez_2025_table_3:row3:col2', 'Serrano-Rodríguez_2025_table_3:row6:col2'])
 - dropped value-less row: 'ka'
 - dropped value-less row: 'β'
@@ -103,7 +88,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - template fit: none — only the metabolite is modelled — no parent compartment (site presystemic: 'The oral bioavailability was estimated at 28% between formulations, and an extensive presystemic metabolism was obtained')
 - status held at "Needs review" — not promoted
 - population split: 'cbg / estimate' subgroup of Serrano-Rodríguez_2025 (paper reports 5 populations: cbg / estimate, cbg-g / estimate, estimate, iv formulation of cbg at 1.0 mg/kg / cbg, iv formulation of cbg at 1.0 mg/kg / cbg-g)
-- row roles (LLM): model_class=compartmental; 31/31 row label(s) assigned, 30 linked by role; re-tagged parent→cannabigerol-glucuronide ×7, cannabigerol→parent ×9, cannabigerol→cannabigerol-glucuronide ×3
+- row roles (LLM): model_class=compartmental; 31/31 row label(s) assigned, 23 linked by role; re-tagged parent→cannabigerol-glucuronide ×7, cannabigerol→parent ×4, cannabigerol→cannabigerol-glucuronide ×1
 - molar mass: no plausible PubChem entry for 'cannabigerol-glucuronide' ('cannabigerol-glucuronide') — left in mass units
 - molar mass: none found for 'cannabigerol-glucuronide' — its concentrations stay mass-only
 
@@ -147,13 +132,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Scholar closed-form checks:**
 
-| check | status | expected | obtained | source |
-|---|---|---|---|---|
-| C0_has_structural_params | pass |  | 2 |  |
-| C0b_disposition_core | fail |  |  |  |
-| C5_dimension_Q18 | fail | [mass] * [time] / [length] ** 3 | μmol/L·h ([substance] * [time] / [length] ** 3) | ['Serrano-Rodríguez_2025_table_3:row2:col2', 'Serrano-Rodríguez_2025_table_3:row5:col2'] |
-| C5_dimension_Q19 | fail | [mass] * [time] / [length] ** 3 | μmol/L·h ([substance] * [time] / [length] ** 3) | ['Serrano-Rodríguez_2025_table_3:row1:col2', 'Serrano-Rodríguez_2025_table_3:row4:col2'] |
-| C8_topology | pass |  |  |  |
+| check | status | obtained |
+|---|---|---|
+| C0_has_structural_params | fail | 0 |
+| C0b_disposition_core | fail |  |
+| C8_topology | pass |  |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -176,5 +159,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcannabigerol%5D%20Cannabigerol_SerranoRodrguez2025_cbg_estimate&body=Drug%3A%20cannabigerol%0ARecord%3A%20Cannabigerol_SerranoRodrguez2025_cbg_estimate%0APaper%3A%20Serrano-Rodr%C3%ADguez_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_cbg_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcannabigerol%5D%20Cannabigerol_SerranoRodrguez2025_cbg_estimate&amp;body=Drug%3A%20cannabigerol%0ARecord%3A%20Cannabigerol_SerranoRodrguez2025_cbg_estimate%0APaper%3A%20Serrano-Rodr%C3%ADguez_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cannabigerol%2FCannabigerol_SerranoRodrguez2025_cbg_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-25 05:34 UTC</sub>

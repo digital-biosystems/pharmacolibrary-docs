@@ -33,6 +33,8 @@ Zeng X, Zhang X, Fan B, Li Y, Jia Z, Huang W et al. Pharmacokinetics of Sodium S
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="d1_selenium_se c0_selenium_se a1_selenium_se 1_selenium_se ct_selenium_se k12_selenium_se t1_2_selenium_se t1_2_selenium_se_2 t1_2ka_selenium_se tmax_selenium_se cmax_selenium_se auct_selenium_se"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | D (mg/kg) | D1 | 0.100 | mg/kg |
@@ -47,6 +49,8 @@ Zeng X, Zhang X, Fan B, Li Y, Jia Z, Huang W et al. Pharmacokinetics of Sodium S
 | Tp (h) | tmax | 2.31 | h |
 | Cmax (µg/mL) | Cmax | 4.18 | µg/mL |
 | AUC0-t (µg/mL h) | AUCt | 95.1 | µg/mL h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_sodium_selenite/SodiumSelenite_Zeng2020_liver_female/SodiumSelenite_Zeng2020_liver_female_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -156,5 +160,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsodium_selenite%5D%20SodiumSelenite_Zeng2020_liver_female&body=Drug%3A%20sodium_selenite%0ARecord%3A%20SodiumSelenite_Zeng2020_liver_female%0APaper%3A%20Zeng_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_sodium_selenite/SodiumSelenite_Zeng2020_liver_female%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsodium_selenite%5D%20SodiumSelenite_Zeng2020_liver_female&amp;body=Drug%3A%20sodium_selenite%0ARecord%3A%20SodiumSelenite_Zeng2020_liver_female%0APaper%3A%20Zeng_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_sodium_selenite%2FSodiumSelenite_Zeng2020_liver_female%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-09 01:13 UTC</sub>

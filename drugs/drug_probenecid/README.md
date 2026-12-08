@@ -41,7 +41,7 @@ Probenecid is a medication used to treat gout, hyperuricemia, and gonorrhea. It 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 03:27 | 2:02 | 0/1/0 | 4/0/0 | 0/0/0 | 222,012/12,217 | einfracz / qwen3.8-27b | 20 | 5/4 | 9/0 | 0 |
+| 2026-12-07 18:16 | 0:02 | 0/1/0 | 4/0/0 | 0/0/0 | 3,991/96 | einfracz / qwen3.8-27b | 20 | 5/4 | 9/0 | 0 |
 
 ## Coverage
 
@@ -57,6 +57,7 @@ Probenecid is a medication used to treat gout, hyperuricemia, and gonorrhea. It 
 | popPK | Ahmad_2021 | irrelevant | 3 | 2 | Probenecid is used as a transporter inhibitor probe/comparator, not the subject drug, and its PK parameters are listed in a table that is not included in the provided text. |
 | popPK | Boast_2026 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of flucloxacillin, mentioning probenecid only as a mechanistic comparator for OAT inhibition. |
 | popPK | Brouwers_1994 | irrelevant | 0 | 0 | The paper is a review of NSAID drug interactions where probenecid is mentioned only as a co-administered agent that increases NSAID levels, with no probenecid PK parameters reported. |
+| popPK | Cain_2017_PAGE | irrelevant | 1 | 0 | This is a methodological paper on statistical power analysis using a PBPK model where probenecid serves as a DDI inhibitor rather than the subject of PK parameter estimation. |
 | popPK | Catalina-Hernández_2024 | irrelevant | 0 | 0 | The study investigates probenecid as a pharmacological ligand for TRPV2 channels (mechanistic/pharmacodynamics) using in-vitro and ex-vivo assays, and does not report pharmacokinetic parameters (CL, V, ka, etc.). |
 | popPK | Csóka_2015 | irrelevant | 0 | 0 | Probenecid is used as a pannexin channel inhibitor (pharmacological tool) in a sepsis study in mice, not as the subject of a pharmacokinetic analysis. |
 | popPK | Devineni_2015 | irrelevant | 0 | 0 | The paper focuses on the pharmacokinetics of canagliflozin, where probenecid is mentioned only as a comparator in drug-drug interaction studies. |

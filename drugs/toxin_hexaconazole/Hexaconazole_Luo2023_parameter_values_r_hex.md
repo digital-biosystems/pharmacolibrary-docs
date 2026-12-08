@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Hexaconazole&quot;,&quot;href&quot;:&quot;drugs/toxin_hexaconazole/&quot;},{&quot;label&quot;:&quot;Luo_2023 \u00b7 parameter_values_r_hex&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Hexaconazole_Luo2023_parameter_values_r_hex&quot;,&quot;label&quot;:&quot;Luo_2023_parameter_values_r_hex&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_hexaconazole/Hexaconazole_Luo2023_parameter_values_r_hex.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Hexaconazole_Luo2023_parameter_values_s_hex&quot;,&quot;label&quot;:&quot;Luo_2023_parameter_values_s_hex&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_hexaconazole/Hexaconazole_Luo2023_parameter_values_s_hex.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Hexaconazole_Luo2023_parameter_values_r_hex&quot;,&quot;label&quot;:&quot;Luo_2023_parameter_values_r_hex&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_hexaconazole/Hexaconazole_Luo2023_parameter_values_r_hex.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Hexaconazole_Luo2023_parameter_values_s_hex&quot;,&quot;label&quot;:&quot;Luo_2023_parameter_values_s_hex&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_hexaconazole/Hexaconazole_Luo2023_parameter_values_s_hex.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Hexaconazole — `Hexaconazole_Luo2023_parameter_values_r_hex`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00013, model 5.21e-05); the model does not reproduce the paper's time of the peak (tmax) (paper 2, model 0.183).
 
-<div class="pk-model-meta" hidden drug="Hexaconazole" model-id="Hexaconazole_Luo2023_parameter_values_r_hex" status="extracted" stale="false" population="mice" measured-compound="Hexaconazole" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Hexaconazole" model-id="Hexaconazole_Luo2023_parameter_values_r_hex" status="needs_review" stale="false" population="mice" measured-compound="Hexaconazole" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Luo G, Pang J, Sun D, Zhang Q. Stereoselective Toxicokinetic and Distribution Study on the Hexaconazole Enantiomers in Mice. Toxics 11(2) (2023).
@@ -31,6 +31,8 @@ Luo G, Pang J, Sun D, Zhang Q. Stereoselective Toxicokinetic and Distribution St
 <figure class="pk-models-diagram"><img src="drugs/toxin_hexaconazole/Hexaconazole_Luo2023_parameter_values_r_hex/Hexaconazole_Luo2023_parameter_values_r_hex.svg" alt="Hexaconazole_Luo2023_parameter_values_r_hex diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="auct_hexaconazole auc_hexaconazole t1_2z_hexaconazole tmax_hexaconazole v_hexaconazole cl_hexaconazole cmax_hexaconazole"></div>
 
 | label | parameter | value | unit |
@@ -47,7 +49,7 @@ Luo G, Pang J, Sun D, Zhang Q. Stereoselective Toxicokinetic and Distribution St
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,9 +59,13 @@ Luo G, Pang J, Sun D, Zhang Q. Stereoselective Toxicokinetic and Distribution St
 
 ### Reviewer guidance
 
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00013, model 5.21e-05); the model does not reproduce the paper's time of the peak (tmax) (paper 2, model 0.183).**
+
+Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — hexaconazole: AUCt 321 µg/L × h, AUC∞ 340 µg/L × h, t1/2z 3.17 h, tmax 2 h, V 2.69 L/kg, CL 0.59 L/h/kg, Cmax 130 µg/L.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -126,6 +132,23 @@ _All readers agree on the compared fields of this record._
 | C9_phys_window_Q22 | pass | clearance within physiological range | 41.3 L/h |  |  | ['toxics-11-00145-t002:row7:col2'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 188 L |  |  | ['toxics-11-00145-t002:row6:col2'] |
 
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | C_central (measured=Hexaconazole) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (11 of 11 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
+| T1_cmax | reference | fail | 0.0001297 | 5.215e-05 | 0.402 | reported 129.73 μg/ L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.0001328 | 5.215e-05 | 0.3927 | reported 132.78 μg/ L→SI vs simulated kg/m3 |
+| T1_t_half_terminal | reference | pass | 3.07 | 3.159 | 1.029 | reported 3.07 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 3.17 | 3.159 | 0.9966 | reported 3.17 h→SI vs simulated h |
+| T1_tmax | reference | fail | 2 | 0.1833 | 0.0917 | reported 2.0 h→SI vs simulated h |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -146,6 +169,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_hexaconazole/Hexaconazole_Luo2023_parameter_values_r_hex/Hexaconazole_Luo2023_parameter_values_r_hex_matlab_simbio.zip" download>Hexaconazole_Luo2023_parameter_values_r_hex_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_hexaconazole/Hexaconazole_Luo2023_parameter_values_r_hex/Hexaconazole_Luo2023_parameter_values_r_hex_sbml.zip" download>Hexaconazole_Luo2023_parameter_values_r_hex_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_hexaconazole/Hexaconazole_Luo2023_parameter_values_r_hex/Hexaconazole_Luo2023_parameter_values_r_hex_cellml.zip" download>Hexaconazole_Luo2023_parameter_values_r_hex_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

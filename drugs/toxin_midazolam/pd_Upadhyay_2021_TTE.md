@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The model describes midazolam administration (binary covariate) as a proportional hazard effect that reduces the baseline hazard (0.0373 h⁻¹) of undersedation events by 51% (hazard ratio -0.506), though exposure-response parameters such as EC50 and gamma were not identifiable due to limited concentration data.
+> A parametric time-to-event model treats midazolam administration as a binary categorical covariate that proportionally reduces the hazard of restarting unblinded midazolam due to undersedation, with a baseline hazard of 0.0373 h⁻¹ and a midazolam hazard effect of -0.506 (indicating a 51% reduction). The paper explicitly states that no exposure–concentration relationship (EC50/Emax) could be identified, attributing this to limited concentration ranges and high variability.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Upadhyay_2021`
 - **model family:** `tte`
@@ -58,6 +58,7 @@ Upadhyay PJ et al., Midazolam Infusion and Disease Severity…, Pharmaceutical r
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -69,5 +70,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmidazolam%5D%20pd_Upadhyay_2021_TTE&body=Drug%3A%20midazolam%0ARecord%3A%20pd_Upadhyay_2021_TTE%0APaper%3A%20Upadhyay_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_midazolam/pd_Upadhyay_2021_TTE%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmidazolam%5D%20pd_Upadhyay_2021_TTE&amp;body=Drug%3A%20midazolam%0ARecord%3A%20pd_Upadhyay_2021_TTE%0APaper%3A%20Upadhyay_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_midazolam%2Fpd_Upadhyay_2021_TTE%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Midazolam](drugs/toxin_midazolam/)</sub>

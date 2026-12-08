@@ -29,10 +29,14 @@ Salvan A, Thomaseth K, Bortot P, Sartori N. Uncertainty in estimating exposure u
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kfm_2_3_7_8_tetrachlorodibenzo_p_dioxin equation_variable_2_3_7_8_tetrachlorodibenzo_p_dioxin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | $k_f$ | kfm | 0.0220 | days^-1 |
 | C | equation variable | 0.1539 | C |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_2378_tetrachlorodibenzo_p_dioxin/D_2378TetrachlorodibenzoPDioxin_Salvan1999_nlme/D_2378TetrachlorodibenzoPDioxin_Salvan1999_nlme_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -123,5 +127,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5B2378_tetrachlorodibenzo_p_dioxin%5D%20D_2378TetrachlorodibenzoPDioxin_Salvan1999_nlme&body=Drug%3A%202378_tetrachlorodibenzo_p_dioxin%0ARecord%3A%20D_2378TetrachlorodibenzoPDioxin_Salvan1999_nlme%0APaper%3A%20Salvan_1999%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_2378_tetrachlorodibenzo_p_dioxin/D_2378TetrachlorodibenzoPDioxin_Salvan1999_nlme%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5B2378_tetrachlorodibenzo_p_dioxin%5D%20D_2378TetrachlorodibenzoPDioxin_Salvan1999_nlme&amp;body=Drug%3A%202378_tetrachlorodibenzo_p_dioxin%0ARecord%3A%20D_2378TetrachlorodibenzoPDioxin_Salvan1999_nlme%0APaper%3A%20Salvan_1999%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_2378_tetrachlorodibenzo_p_dioxin%2FD_2378TetrachlorodibenzoPDioxin_Salvan1999_nlme%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-09 00:48 UTC</sub>

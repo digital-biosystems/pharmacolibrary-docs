@@ -39,7 +39,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 08:24 | 0:04 | 0/0/0 | 2/2/0 | 0/0/0 | 3,538/183 | einfracz / qwen3.8-27b | 3 | 1/2 | 3/0 | 0 |
+| 2026-12-07 17:25 | 0:02 | 0/0/0 | 2/2/0 | 0/0/0 | 4,381/101 | einfracz / qwen3.8-27b | 3 | 1/2 | 3/0 | 0 |
 
 ## Coverage
 
@@ -47,16 +47,6 @@ _not available_
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Zhang_2017.pdf` | Zhang W et al., Clinical Pharmacokinetics of Vemurafenib, Clinical pharmacokinetics (2017) | popPK | 9 | [10.1007/s40262-017-0523-7](https://doi.org/10.1007/s40262-017-0523-7) | [28255850](https://pubmed.ncbi.nlm.nih.gov/28255850) | The paper describes a population PK analysis of vemurafenib in humans but only provides a half-life; key quantitative parameters like clearance and volume are not explicitly listed in the evidence provided. |
-
-<sub>queue written 2026-11-24 08:24 UTC</sub>
 
 ## Screened and excluded
 
@@ -74,6 +64,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Kim_2019 | not_relevant | 0 | 0 | The text is a general review introduction discussing the clinical importance of PK/PD for melanoma therapies but does not report specific gene-variant interactions or quantitative pharmacogenomic data for vemurafenib. |
 | popPK | Puszkiel_2016 | relevant | 9 | 2 | The paper describes a population PK study for vemurafenib with a one-compartment model, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract text. |
 | PGx | Puszkiel_2016 | not_relevant | 0 | 0 | The study analyzes pharmacokinetics and the impact of HGF levels on toxicity, but it does not investigate the effect of a gene variant or genotype on PK or PD parameters. |
+| popPK | Shchelokov_2018_PAGE | irrelevant | 2 | 0 | This is a disease progression/disease modeling study that references PK parameters from an FDA review but does not report original quantitative PK values for vemurafenib in the evidence. |
 | popPK | Wang_2020 | relevant | 10 | 4 | The study develops a population PK model for vemurafenib in children, but the specific numeric parameter estimates (e.g., typical CL, V, ka) are not explicitly listed in the provided abstract text, only variability metrics and bioavailability. |
 | PGx | Wang_2020 | not_relevant | 5 | 4 | The paper describes PK characteristics in a cohort with the BRAF V600E mutation, but it does not analyze the effect of specific pharmacogenomic variants (e.g., CYP3A5 or SLCO1B1) on PK parameters, nor does it compare different genotypes to quantify a pharmacogenomic effect. |
 | popPK | Zhang_2017 | relevant | 9 | 2 | The paper describes a population PK analysis of vemurafenib in humans but only provides a half-life; key quantitative parameters like clearance and volume are not explicitly listed in the evidence provided. |
@@ -83,5 +74,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvemurafenib%5D&body=Drug%3A%20vemurafenib%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_vemurafenib/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvemurafenib%5D&amp;body=Drug%3A%20vemurafenib%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vemurafenib%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

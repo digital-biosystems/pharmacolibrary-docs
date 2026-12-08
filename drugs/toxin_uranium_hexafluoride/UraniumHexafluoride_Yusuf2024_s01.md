@@ -27,11 +27,15 @@ Yusuf I, Hansson E, Eriksson M, Lindahl P, Pettersson HBL. Uranium Body Clearanc
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="equation_variable_uranium d1_uranium t1_2z_uranium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | One Compartment Non-Linear Regression Fit / A0 (Bq d−1) | equation variable | 0.0046 | Bq d−1 |
 | One Compartment Non-Linear Regression Fit / SE (Bq d−1) | D1 | 0.0005 | Bq d−1 |
 | One Compartment Non-Linear Regression Fit / T1/2 (d) | t1/2z | 662 | d |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_uranium_hexafluoride/UraniumHexafluoride_Yusuf2024_s01/UraniumHexafluoride_Yusuf2024_s01_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -134,6 +138,7 @@ A reported unit could not be converted (equation variable and D1), so that value
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_uranium_hexafluoride/UraniumHexafluoride_Yusuf2024_s01/UraniumHexafluoride_Yusuf2024_s01_sbml.zip" download>UraniumHexafluoride_Yusuf2024_s01_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_uranium_hexafluoride/UraniumHexafluoride_Yusuf2024_s01/UraniumHexafluoride_Yusuf2024_s01_cellml.zip" download>UraniumHexafluoride_Yusuf2024_s01_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -185,5 +190,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Buranium_hexafluoride%5D%20UraniumHexafluoride_Yusuf2024_s01&body=Drug%3A%20uranium_hexafluoride%0ARecord%3A%20UraniumHexafluoride_Yusuf2024_s01%0APaper%3A%20Yusuf_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_uranium_hexafluoride/UraniumHexafluoride_Yusuf2024_s01%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Buranium_hexafluoride%5D%20UraniumHexafluoride_Yusuf2024_s01&amp;body=Drug%3A%20uranium_hexafluoride%0ARecord%3A%20UraniumHexafluoride_Yusuf2024_s01%0APaper%3A%20Yusuf_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_uranium_hexafluoride%2FUraniumHexafluoride_Yusuf2024_s01%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-09 06:25 UTC</sub>

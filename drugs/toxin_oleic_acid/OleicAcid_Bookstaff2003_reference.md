@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 0.85).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Oleic acid" model-id="OleicAcid_Bookstaff2003_reference" status="rejected" stale="false" population="Sprague-Dawley rats" measured-compound="radiolabel derived from oleic acid moiety" parameterization="mechanistic" topology="1C"></div>
 
@@ -52,9 +52,13 @@ Bookstaff RC, PaiBir S, Bharaj SS, Kelm GR, Kulick RM, Balm TK et al. The safety
 
 ### Reviewer guidance
 
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is oleic acid's own; they describe radiolabel derived from oleic acid moiety. Extracted — radiolabel derived from oleic acid moiety: fe 2.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ethyl oleate (with radiolabeled triolein comparator), the second reading ethyl oleate; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

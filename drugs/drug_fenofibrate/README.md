@@ -83,7 +83,7 @@ Fenofibrate is a fibrate medication used to treat high cholesterol and related l
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:21 | 0:03 | 1/0/0 | 1/0/0 | 0/0/17 | 11,627/343 | einfracz / qwen3.8-27b | 58 | 10/41 | 54/4 | 0 |
+| 2026-12-07 14:14 | 0:01 | 1/0/0 | 1/0/0 | 0/0/17 | 1,577/73 | einfracz / qwen3.8-27b | 58 | 10/41 | 54/4 | 0 |
 
 ## Coverage
 
@@ -121,6 +121,7 @@ Fenofibrate is a fibrate medication used to treat high cholesterol and related l
 | popPK | Jang_2026 | irrelevant | 2 | 1 | This is a bioequivalence study comparing formulations of a combination drug, reporting only geometric mean ratios and descriptive statistics (Cmax, AUC) rather than absolute disposition parameters (CL, V, ka) for fenofibrate. |
 | PGx | Januszewski_2026 | not_relevant | 0 | 0 | The paper reports associations between a PPARα variant and clinical outcomes (vascular events, mortality), not pharmacokinetic or pharmacodynamic parameters of fenofibrate. |
 | popPK | Jiao_2009 | irrelevant | 0 | 0 | The study reports population pharmacokinetic parameters for sirolimus, not fenofibrate. |
+| popPK | Jung_2019_PAGE | irrelevant | 2 | 0 | The study focuses on environmental exposure and ecotoxicology using PBPK simulations and in vitro data, without reporting specific human PK parameter values (CL, V, Q, ka) for fenofibrate. |
 | PGx | Kabagambe_2009 | not_relevant | 0 | 0 | The study examines the association between TCF7L2 genotypes and inflammatory markers (PD of inflammation), not the pharmacokinetic or pharmacodynamic parameters of fenofibrate itself (e.g., lipid levels or drug concentration). |
 | PGx | Kajosaari_2005 | not_relevant | 0 | 0 | The paper investigates the effect of fenofibrate as an inhibitor on repaglinide metabolism in vitro, not the effect of a gene variant on fenofibrate's PK/PD. |
 | popPK | Kakara_2014 | irrelevant | 0 | 0 | The study focuses on the pharmacodynamics of statins (atorvastatin, pitavastatin, rosuvastatin) and ezetimibe, with no mention of fenofibrate or its pharmacokinetic parameters. |

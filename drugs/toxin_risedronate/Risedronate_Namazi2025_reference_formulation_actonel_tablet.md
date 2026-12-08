@@ -33,6 +33,8 @@ Namazi NI, Bafail R, Alanezi AA, Almuqati AF, Alshammari MS, Alghamdi MA. Enhanc
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_risedronate cmax_risedronate t1_2z_risedronate auc_risedronate aumc_risedronate mrt_risedronate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | tmax (h) | tmax | 3.86 | h |
@@ -41,6 +43,8 @@ Namazi NI, Bafail R, Alanezi AA, Almuqati AF, Alshammari MS, Alghamdi MA. Enhanc
 | AUC(0-t) (ng/mL.h) | AUC | 1423.29 | ng/mL.h |
 | AUMC (ng/mL.h) | AUMC | 34567.56 | ng/mL.h |
 | MRT (h) | MRT | 8.95 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_risedronate/Risedronate_Namazi2025_reference_formulation_actonel_tablet/Risedronate_Namazi2025_reference_formulation_actonel_tablet_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -146,6 +150,7 @@ Simulated as the paper dosed it, the model's time of the peak (tmax) differs fro
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_risedronate/Risedronate_Namazi2025_reference_formulation_actonel_tablet/Risedronate_Namazi2025_reference_formulation_actonel_tablet_sbml.zip" download>Risedronate_Namazi2025_reference_formulation_actonel_tablet_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_risedronate/Risedronate_Namazi2025_reference_formulation_actonel_tablet/Risedronate_Namazi2025_reference_formulation_actonel_tablet_cellml.zip" download>Risedronate_Namazi2025_reference_formulation_actonel_tablet_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -197,5 +202,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brisedronate%5D%20Risedronate_Namazi2025_reference_formulation_actonel_tablet&body=Drug%3A%20risedronate%0ARecord%3A%20Risedronate_Namazi2025_reference_formulation_actonel_tablet%0APaper%3A%20Namazi_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_risedronate/Risedronate_Namazi2025_reference_formulation_actonel_tablet%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brisedronate%5D%20Risedronate_Namazi2025_reference_formulation_actonel_tablet&amp;body=Drug%3A%20risedronate%0ARecord%3A%20Risedronate_Namazi2025_reference_formulation_actonel_tablet%0APaper%3A%20Namazi_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_risedronate%2FRisedronate_Namazi2025_reference_formulation_actonel_tablet%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 14:13 UTC</sub>

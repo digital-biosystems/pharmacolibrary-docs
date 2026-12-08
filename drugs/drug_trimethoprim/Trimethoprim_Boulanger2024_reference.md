@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01E&quot;,&quot;href&quot;:&quot;atc/J01E.md&quot;},{&quot;label&quot;:&quot;trimethoprim&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/&quot;},{&quot;label&quot;:&quot;Boulanger_2024 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Trimethoprim_Boulanger2024_reference&quot;,&quot;label&quot;:&quot;Boulanger_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Trimethoprim_Tu1989_reference&quot;,&quot;label&quot;:&quot;Tu_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/Trimethoprim_Tu1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Mead_2026_CFU_mL_1&quot;,&quot;label&quot;:&quot;Mead_2026 \u00b7 CFU mL -1&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/pd_Mead_2026_CFU_mL_1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Trimethoprim_Chen2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Chen_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/Trimethoprim_Chen2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trimethoprim_Leegwater2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Leegwater_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/Trimethoprim_Leegwater2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trimethoprim_Boulanger2024_reference&quot;,&quot;label&quot;:&quot;Boulanger_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Trimethoprim_Tu1989_reference&quot;,&quot;label&quot;:&quot;Tu_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/Trimethoprim_Tu1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trimethoprim_Leegwater2025_reference&quot;,&quot;label&quot;:&quot;Leegwater_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/Trimethoprim_Leegwater2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Mead_2026_CFU_mL_1&quot;,&quot;label&quot;:&quot;Mead_2026 \u00b7 CFU mL -1&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/pd_Mead_2026_CFU_mL_1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 1.49, model 0.582); f use library defaults, not estimates from this paper (+3 more).
+> The model does not reproduce the paper's terminal half-life (paper 1.49, model 2.36); f use library defaults, not estimates from this paper (+2 more).
 
 <div class="pk-model-meta" hidden drug="trimethoprim" model-id="Trimethoprim_Boulanger2024_reference" status="needs_review" stale="false" population="broilers" measured-compound="trimethoprim" parameterization="mechanistic" topology="1C"></div>
 
@@ -19,7 +19,7 @@ Boulanger M, Taillandier JF, Henri J, Devreese M, De Baere S, Ferran AA et al. P
 
 **Population:** broilers · condition healthy · age group adult.
 
-**Dosing:** 2240 mg, iv, single.
+**Dosing:** 448, 2240 mg, iv, single.
 
 > **Species: bird.** This record comes from an animal study (bird), not from people. The values, the model and its simulation are shown as the paper reports them — they describe that system, not human pharmacology (read from the LLM relevance screen, p(non-human) 1.00).
 
@@ -35,19 +35,18 @@ Boulanger M, Taillandier JF, Henri J, Devreese M, De Baere S, Ferran AA et al. P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="equation_variable_trimethoprim kabs_trimethoprim v_trimethoprim cl_trimethoprim clmp_trimethoprim theta_v_sdz_bw_trimethoprim theta_v_smx_bw_trimethoprim theta_cl_sdz_bw_trimethoprim theta_cl_mp_bw_trimethoprim t1_2_trimethoprim auc_trimethoprim"></div>
+<div class="pk-prov-rows" hidden data-keys="fab_trimethoprim kabs_trimethoprim v_trimethoprim cl_trimethoprim theta_v_sdz_bw_trimethoprim theta_v_smx_bw_trimethoprim theta_cl_sdz_bw_trimethoprim theta_cl_mp_bw_trimethoprim t1_2_trimethoprim auc_trimethoprim"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| F_TMP | equation variable | 99 |  |
-| ka_SDZ | kabs | 20.10 | 1/h |
-| Vd_SDZ | V | 7.81 | L/kg |
-| CL_SDZ | CL | 6.00 | L/h/kg |
-| CL_TMP | CLmp | 4.77 | L/h/kg |
-| theta_v_sdz_bw | theta_v_sdz_bw | 40.70 |  |
-| theta_v_smx_bw | theta_v_smx_bw | 46.40 |  |
-| theta_cl_sdz_bw | theta_cl_sdz_bw | 41.40 |  |
-| theta_cl_mp_bw | theta_cl_mp_bw | 23.10 |  |
+| F_SDZ | Fab | 99 |  |
+| ka_SDZ | kabs | 0.71 | 1/h |
+| Vd_SDZ | V | 0.51 | L/kg |
+| CL_SMX | CL | 0.15 | L/h/kg |
+| theta_v_sdz_bw | theta_v_sdz_bw | 0.65 |  |
+| theta_v_smx_bw | theta_v_smx_bw | 0.36 |  |
+| theta_cl_sdz_bw | theta_cl_sdz_bw | 0.42 |  |
+| theta_cl_mp_bw | theta_cl_mp_bw | 0.42 |  |
 | T1/2β SDZ (h) | t1/2β | 2.00 | h |
 | AUC∞ SDZ (h × µg/mL) | AUC∞ | 187.00 | h × µg/mL |
 
@@ -69,9 +68,9 @@ Boulanger M, Taillandier JF, Henri J, Devreese M, De Baere S, Ferran AA et al. P
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 1.49, model 0.582); f use library defaults, not estimates from this paper (+3 more).**
+**The model does not reproduce the paper's terminal half-life (paper 1.49, model 2.36); f use library defaults, not estimates from this paper (+2 more).**
 
-Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. The base model was simulated, not the covariate effects the record defines. Extracted — trimethoprim: kabs 20.1 1/h, V 7.81 L/kg, CL 6 L/h/kg, CLmp 4.77 L/h/kg, t1/2β 2 h, AUC∞ 187 h × µg/mL.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. The base model was simulated, not the covariate effects the record defines. Extracted — trimethoprim: Fab 99, kabs 0.71 1/h, V 0.51 L/kg, CL 0.15 L/h/kg, t1/2β 2 h, AUC∞ 187 h × µg/mL.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of aucinf sdz: this record has 187.00, the second reading none; it also differs on 13 more fields. That field does not shape the model.
 
@@ -81,15 +80,14 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| F_TMP | `Q900` · equation variable | 99 |  | 99 |  |  | llm (0.6) | tbl0001:row4:col2 |
-| ka_SDZ | `Q49` · kabs | 20.10 | 1/h | 0.005583 | 1/s | 1/h | llm (0.6) | tbl0001:row5:col2, tbl0001:row5:col3 |
-| Vd_SDZ | `Q61` · V | 7.81 | L/kg | 0.5467 | m3 | L | llm (0.6) | tbl0001:row8:col2, tbl0001:row8:col3 |
-| CL_SDZ | `Q22` · CL | 6.00 | L/h/kg | 0.0001167 | m3/s | L/h | llm (0.6) | tbl0001:row11:col2, tbl0001:row11:col3 |
-| CL_TMP | `Q371` · CLmp | 4.77 | L/h/kg | 9.275e-05 | m3/s | L/h | llm_confirmed (0.6) | tbl0001:row13:col2, tbl0001:row13:col3 |
-| theta_v_sdz_bw | `Q900` · theta_v_sdz_bw | 40.70 |  |  |  |  |  | tbl0001:row14:col2, tbl0001:row14:col3 |
-| theta_v_smx_bw | `Q900` · theta_v_smx_bw | 46.40 |  |  |  |  |  | tbl0001:row15:col2, tbl0001:row15:col3 |
-| theta_cl_sdz_bw | `Q900` · theta_cl_sdz_bw | 41.40 |  |  |  |  |  | tbl0001:row16:col2, tbl0001:row16:col3 |
-| theta_cl_mp_bw | `Q900` · theta_cl_mp_bw | 23.10 |  |  |  |  |  | tbl0001:row17:col2, tbl0001:row17:col3 |
+| F_SDZ | `Q40` · Fab | 99 |  | 0.99 |  |  | llm (0.6) | tbl0001:row2:col2 |
+| ka_SDZ | `Q49` · kabs | 0.71 | 1/h | 0.0001972 | 1/s | 1/h | llm (0.6) | tbl0001:row5:col2, tbl0001:row5:col3 |
+| Vd_SDZ | `Q61` · V | 0.51 | L/kg | 0.0357 | m3 | L | llm (0.6) | tbl0001:row8:col2, tbl0001:row8:col3 |
+| CL_SMX | `Q22` · CL | 0.15 | L/h/kg | 2.917e-06 | m3/s | L/h | llm (0.6) | tbl0001:row12:col2, tbl0001:row12:col3 |
+| theta_v_sdz_bw | `Q900` · theta_v_sdz_bw | 0.65 |  |  |  |  |  | tbl0001:row14:col2, tbl0001:row14:col3 |
+| theta_v_smx_bw | `Q900` · theta_v_smx_bw | 0.36 |  |  |  |  |  | tbl0001:row15:col2, tbl0001:row15:col3 |
+| theta_cl_sdz_bw | `Q900` · theta_cl_sdz_bw | 0.42 |  |  |  |  |  | tbl0001:row16:col2, tbl0001:row16:col3 |
+| theta_cl_mp_bw | `Q900` · theta_cl_mp_bw | 0.42 |  |  |  |  |  | tbl0001:row17:col2, tbl0001:row17:col3 |
 | T1/2β SDZ (h) | `Q60` · t1/2β | 2.00 | h | 7200 | s | h | half_life_rule (0.95) | Boulanger_2024_table_2:row2:col1, Boulanger_2024_table_2:row2:col2, Boulanger_2024_table_2:row2:col3, Boulanger_2024_table_2:row2:col4 |
 | AUC∞ SDZ (h × µg/mL) | `Q17` · AUC∞ | 187.00 | h × µg/mL | 673.2 | kg*s/m3 | (h·µg)/ml | llm_confirmed (0.6) | Boulanger_2024_table_2:row5:col1, Boulanger_2024_table_2:row5:col2, Boulanger_2024_table_2:row5:col3, Boulanger_2024_table_2:row5:col4 |
 
@@ -104,30 +102,32 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - `defaulted_parameters`: ['F', 'Tlag']
 
 **Interpretation flags:**
-- dropped unlinked row (NIL): 'F_SDZ' — extend the ontology if this is a real PK parameter (source ['tbl0001:row2:col2'])
-- dropped unlinked row (NIL): 'F_SMX' — extend the ontology if this is a real PK parameter (source ['tbl0001:row3:col2'])
-- dropped duplicate Q49 ('ka_SMX', value '16.40') — already have one for this compound
-- dropped duplicate Q49 ('ka_TMP', value '11.30') — already have one for this compound
-- dropped duplicate Q61 ('Vd_SMX', value '10.10') — already have one for this compound
-- dropped duplicate Q61 ('Vd_TMP', value '5.42') — already have one for this compound
-- dropped duplicate Q22 ('CL_SMX', value '8.72') — already have one for this compound
+- 'F_SDZ' → Q40: printed without a unit and above 1 — read as a percentage
+- 'F_SMX' → Q40: printed without a unit and above 1 — read as a percentage
+- dropped duplicate Q40 ('F_SMX', value '99') — already have one for this compound
+- 'F_TMP' → Q40: printed without a unit and above 1 — read as a percentage
+- dropped duplicate Q40 ('F_TMP', value '99') — already have one for this compound
+- dropped duplicate Q49 ('ka_SMX', value '0.59') — already have one for this compound
+- dropped duplicate Q49 ('ka_TMP', value '0.59') — already have one for this compound
+- dropped duplicate Q61 ('Vd_SMX', value '0.62') — already have one for this compound
+- dropped duplicate Q61 ('Vd_TMP', value '3.14') — already have one for this compound
+- dropped unlinked row (NIL): 'CL_SDZ' — extend the ontology if this is a real PK parameter (source ['tbl0001:row11:col2', 'tbl0001:row11:col3'])
+- dropped unlinked row (NIL): 'CL_TMP' — extend the ontology if this is a real PK parameter (source ['tbl0001:row13:col2', 'tbl0001:row13:col3'])
 - 'β_Vd_SDZ_BW' is a β covariate effect on _Vd_, not Q61 (llm link set aside)
-- covariate level 'β_Vd_SDZ_BW' → Q900:theta_v_sdz_bw = 40.70 (linear_fractional on Q61)
-- 'β_Vd_SMX_BW' is a β covariate effect on _Vd_, not Q352 (llm link set aside)
-- covariate level 'β_Vd_SMX_BW' → Q900:theta_v_smx_bw = 46.40 (linear_fractional on Q61)
+- covariate level 'β_Vd_SDZ_BW' → Q900:theta_v_sdz_bw = 0.65 (linear_fractional on Q61)
+- 'β_Vd_SMX_BW' is a β covariate effect on _Vd_, not Q61 (llm link set aside)
+- covariate level 'β_Vd_SMX_BW' → Q900:theta_v_smx_bw = 0.36 (linear_fractional on Q61)
 - 'β_CL_SDZ_BW' is a β covariate effect on _CL_, not Q22 (llm link set aside)
-- covariate level 'β_CL_SDZ_BW' → Q900:theta_cl_sdz_bw = 41.40 (linear_fractional on Q22)
-- 'β_CL_TMP_BW' is a β covariate effect on _CL_T, not Q31 (llm link set aside)
-- covariate level 'β_CL_TMP_BW' → Q900:theta_cl_mp_bw = 23.10 (linear_fractional on Q22)
+- covariate level 'β_CL_SDZ_BW' → Q900:theta_cl_sdz_bw = 0.42 (linear_fractional on Q22)
+- 'β_CL_TMP_BW' is a β covariate effect on _CL_T, not Q22 (llm link set aside)
+- covariate level 'β_CL_TMP_BW' → Q900:theta_cl_mp_bw = 0.42 (linear_fractional on Q22)
 - dropped duplicate Q60 ('T1/2β SMX (h)', value '2.80') — already have one for this compound
 - dropped duplicate Q60 ('T1/2β TMP (h)', value '1.50') — already have one for this compound
 - dropped duplicate Q17 ('AUC∞ SMX (h × µg/mL)', value '204.00') — already have one for this compound
 - dropped duplicate Q17 ('AUC∞ TMP (h × µg/mL)', value '4.00') — already have one for this compound
-- implicit units: 'ka_SDZ' → 1/h (from the popPK convention: 'The paper does not explicitly state the unit for ka in the table or text excerpts. However, ka is an absorption rate con')
-- implicit units: 'Vd_SDZ' → L/kg (from the paper text: "The text states: 'The volume of distribution of TMP was found to be 3.14 L/kg and about 6 times higher in comparison to ")
-- implicit units: 'CL_SDZ' → L/h/kg (from the paper text: "The text states: 'The clearance of SMX and SDZ were found to be similar (around 0.15 L/h/kg)'. The value 6.00 correspond")
-- implicit units: 'CL_TMP' → L/h/kg (from the paper text: "The text states: 'The population clearance of TMP (1.53 L/h/kg) was found to be 10 times higher...'. Although the parame")
-- apparent-by-design (ADVISORY, codes unchanged): extravascular dosing with no identifiable F, so these reported disposition parameters are likely apparent unless the model puts first-pass in its structure — Q61 (Vd_SDZ); Q22 (CL_SDZ)
+- implicit units: 'ka_SDZ' → 1/h (from the popPK convention: "The parameter is ka (absorption rate constant). While the abbreviations list defines it as 'absorption rate constant', n")
+- implicit units: 'Vd_SDZ' → L/kg (from the paper text: "The paper text explicitly states: 'The volume of distribution of TMP was found to be 3.14 L/kg and about 6 times higher ")
+- implicit units: 'CL_SMX' → L/h/kg (from the paper text: "The paper text explicitly states: 'The clearance of SMX and SDZ were found to be similar (around 0.15 L/h/kg)'. Addition")
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=trimethoprim
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
@@ -188,15 +188,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0c_disposition_complete | pass |  |  |  |
 | C2_reference | pass |  |  |  |
 | C5_dimension_Q17 | pass | [mass] * [time] / [length] ** 3 |  | ['Boulanger_2024_table_2:row5:col1', 'Boulanger_2024_table_2:row5:col2', 'Boulanger_2024_table_2:row5:col3', 'Boulanger_2024_table_2:row5:col4'] |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['tbl0001:row11:col2', 'tbl0001:row11:col3'] |
-| C5_dimension_Q371 | pass | [length] ** 3 / [time] |  | ['tbl0001:row13:col2', 'tbl0001:row13:col3'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['tbl0001:row12:col2', 'tbl0001:row12:col3'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['tbl0001:row5:col2', 'tbl0001:row5:col3'] |
 | C5_dimension_Q60 | pass | [time] |  | ['Boulanger_2024_table_2:row2:col1', 'Boulanger_2024_table_2:row2:col2', 'Boulanger_2024_table_2:row2:col3', 'Boulanger_2024_table_2:row2:col4'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['tbl0001:row8:col2', 'tbl0001:row8:col3'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 6 | ['tbl0001:row11:col2', 'tbl0001:row11:col3'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.15 | ['tbl0001:row12:col2', 'tbl0001:row12:col3'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 420 L/h | ['tbl0001:row11:col2', 'tbl0001:row11:col3'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 547 L | ['tbl0001:row8:col2', 'tbl0001:row8:col3'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 10.5 L/h | ['tbl0001:row12:col2', 'tbl0001:row12:col3'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 35.7 L | ['tbl0001:row8:col2', 'tbl0001:row8:col3'] |
 
 **Reviewer per-scenario checks:**
 
@@ -208,10 +207,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | no second reader contradicts | verdict partial; agreement 0.222 (4 of 18 compared fields agree, 14 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.222 | cross-check agreement 0.222 is below 0.5: verdict partial; agreement 0.222 (4 of 18 compared fields agree, 14 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_t_half_beta | reference | fail | 1.49 | 0.5817 | 0.3904 | reported 1.49 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 2.01 | 0.5817 | 0.2894 | reported 2.01 h→SI vs simulated h |
-| T1_t_half_beta | reference | fail | 2.83 | 0.5817 | 0.2056 | reported 2.83 h→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_beta | reference | fail | 1.49 | 2.357 | 1.582 | reported 1.49 h→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 2.01 | 2.357 | 1.173 | reported 2.01 h→SI vs simulated h |
+| T1_t_half_beta | reference | pass | 2.83 | 2.357 | 0.8329 | reported 2.83 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -227,16 +226,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference/Trimethoprim_Boulanger2024_reference_modelica.zip" download>Trimethoprim_Boulanger2024_reference_modelica.zip</a> <span class="pk-size">(5.3 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference/Trimethoprim_Boulanger2024_reference_modelica.zip" download>Trimethoprim_Boulanger2024_reference_modelica.zip</a> <span class="pk-size">(5.1 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference/Trimethoprim_Boulanger2024_reference_fmi.zip" download>Trimethoprim_Boulanger2024_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference/Trimethoprim_Boulanger2024_reference_matlab.zip" download>Trimethoprim_Boulanger2024_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference/Trimethoprim_Boulanger2024_reference_matlab_simbio.zip" download>Trimethoprim_Boulanger2024_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference/Trimethoprim_Boulanger2024_reference_sbml.zip" download>Trimethoprim_Boulanger2024_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference/Trimethoprim_Boulanger2024_reference_cellml.zip" download>Trimethoprim_Boulanger2024_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference/Trimethoprim_Boulanger2024_reference_nlmixr2.zip" download>Trimethoprim_Boulanger2024_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -250,10 +250,10 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `Tlag` | 0 | s |
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 0.00224 | kg |
-| input | model | `Cl` | 0.0001167 | m3/s |
-| input | model | `VdPerKg` | 0.00781 | m3/kg |
-| input | model | `ka` | 0.005583 | 1/s |
+| input | dosing | `adminMass` | 0.000448 | kg |
+| input | model | `Cl` | 2.917e-06 | m3/s |
+| input | model | `VdPerKg` | 0.00051 | m3/kg |
+| input | model | `ka` | 0.0001972 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -282,7 +282,7 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 2240 mg, single dose, first-order absorption (ka 20.1 /h, F 0.9). Dose in the paper: 2240 mg.
+**Administration: oral** — 448 mg, single dose, first-order absorption (ka 0.71 /h, F 0.9). Doses in the paper: 448, 2240 mg.
 
 <dbs-fmusim paramsurl="drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference/Trimethoprim_Boulanger2024_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference/Trimethoprim_Boulanger2024_reference_sim_controls.json"></dbs-fmusim>
 

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Oleandrin&quot;,&quot;href&quot;:&quot;drugs/toxin_oleandrin/&quot;},{&quot;label&quot;:&quot;Ni_2002 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Oleandrin_Hong2014_reference&quot;,&quot;label&quot;:&quot;Hong_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_oleandrin/Oleandrin_Hong2014_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Oleandrin_Hong2014_reference&quot;,&quot;label&quot;:&quot;Hong_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_oleandrin/Oleandrin_Hong2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit min ([time]) vs [mass] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Oleandrin" model-id="Oleandrin_Ni2002_reference" status="rejected" stale="false" population="mice" measured-compound="Oleandrin (with oleandrigenin measured in tissues" parameterization="mechanistic" topology="retention"></div>
 
@@ -54,9 +54,13 @@ Ni D, Madden TL, Johansen M, Felix E, Ho DH, Newman RA. Murine pharmacokinetics 
 
 ### Reviewer guidance
 
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit min ([time]) vs [mass] / [length] ** 3.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is oleandrin's own; they describe Oleandrin (with oleandrigenin measured in tissues. Extracted — Oleandrin (with oleandrigenin measured in tissues: t1/2z 2.3 h, AUC∞ 24.6 ng.h/ml.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has Oleandrin (with oleandrigenin measured in tissues, the second reading oleandrin; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

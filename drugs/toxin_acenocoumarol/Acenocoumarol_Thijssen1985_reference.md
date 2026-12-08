@@ -32,12 +32,16 @@ Thijssen HH, Baars LG, Drittij-Reijnders MJ. Stereoselective aspects in the phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_acenocoumarol clb_acenocoumarol fm_acenocoumarol v_acenocoumarol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | total clearance, R(+)-AC | CL | 183 | ml X h-1 X kg-1 |
 | body clearance, R(+)-AM | CLb | 50 | ml X h-1 X kg-1 |
 | conversion to AA, percentage of total clearance | fm | 50 |  |
 | Final model: Clpϭq1 ; Vdϭq3 (1ϩq4 • ACN) — Single — Vd (l/kg) | V | 51.35 | l/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_acenocoumarol/Acenocoumarol_Thijssen1985_reference/Acenocoumarol_Thijssen1985_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -176,6 +180,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -187,5 +192,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bacenocoumarol%5D%20Acenocoumarol_Thijssen1985_reference&body=Drug%3A%20acenocoumarol%0ARecord%3A%20Acenocoumarol_Thijssen1985_reference%0APaper%3A%20Thijssen_1985%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_acenocoumarol/Acenocoumarol_Thijssen1985_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bacenocoumarol%5D%20Acenocoumarol_Thijssen1985_reference&amp;body=Drug%3A%20acenocoumarol%0ARecord%3A%20Acenocoumarol_Thijssen1985_reference%0APaper%3A%20Thijssen_1985%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_acenocoumarol%2FAcenocoumarol_Thijssen1985_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-12 10:00 UTC</sub>

@@ -31,6 +31,8 @@ Chen K, Luo P, Zhu S, Lin Y, Yang N, Huang S et al. Effect of Laparoscopic Sleev
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_omeprazole theta_q81_category_omeprazole theta_q27_normal_metabolizer_omeprazole theta_q31_cyp2c19_omeprazole theta_q27_category_omeprazole kabs_omeprazole tlag_omeprazole"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | Vd/F (L) | V/F | 22.1 | L | 5.5 |
@@ -40,6 +42,8 @@ Chen K, Luo P, Zhu S, Lin Y, Yang N, Huang S et al. Effect of Laparoscopic Sleev
 | theta_q27_category | theta_q27_category | 0.6 |  | 11.6 |
 | K A | kabs | 0.95 | h−1 |  |
 | ALAG1 | tlag | 0.26 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_omeprazole/Omeprazole_Chen2022_reference/Omeprazole_Chen2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -139,6 +143,7 @@ A model needs both clearance and volume; without the clearance it could only be 
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -150,5 +155,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bomeprazole%5D%20Omeprazole_Chen2022_reference&body=Drug%3A%20omeprazole%0ARecord%3A%20Omeprazole_Chen2022_reference%0APaper%3A%20Chen_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_omeprazole/Omeprazole_Chen2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bomeprazole%5D%20Omeprazole_Chen2022_reference&amp;body=Drug%3A%20omeprazole%0ARecord%3A%20Omeprazole_Chen2022_reference%0APaper%3A%20Chen_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_omeprazole%2FOmeprazole_Chen2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 03:54 UTC</sub>

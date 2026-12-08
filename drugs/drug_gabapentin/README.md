@@ -56,6 +56,8 @@ Gabapentin is an anticonvulsant used to treat epilepsy and neuropathic pain. It 
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span> | [Larsen_2016_CFA_evoked_mechanical_hyperalgesia](drugs/drug_gabapentin/pd_Larsen_2016_CFA_evoked_mechanical_hyperalgesia.md) | mechanical hypersensitivity ← gabapentin · direct sigmoid Emax (Hill) effect | — | Larsen MS et al., Pharmacokinetic/Pharmacodynamic Relatio…, Pharmaceutical research (2016) | [10.1007/s11095-016-1859-7](https://doi.org/10.1007/s11095-016-1859-7) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Li_2016_hot_flashes](drugs/drug_gabapentin/pd_Li_2016_hot_flashes.md) | hot flashes ← gabapentin · direct Emax (saturable) effect | — | Li L et al., Comparative efficacy of nonhormonal dru…, European journal of clinica… (2016) | [10.1007/s00228-016-2090-5](https://doi.org/10.1007/s00228-016-2090-5) |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Zhou_2026_VAS](drugs/drug_gabapentin/pd_Zhou_2026_VAS.md) | pain intensity ← gabapentin · direct Emax (saturable) effect | ▶ model + simulator | Zhou L et al., Gabapentin CNS exposure and analgesic r…, Frontiers in pharmacology (2026) | [10.3389/fphar.2026.1760901](https://doi.org/10.3389/fphar.2026.1760901) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Lin_2013_ACoP_2_30_pain_reduction_responder_rate](drugs/drug_gabapentin/pd_Lin_2013_ACoP_2_30_pain_reduction_responder_rate.md) | 30% pain reduction responder rate ← gabapentin · categorical (graded) response model | — | Chih-Wei Lin et al., Model-Based Meta-Analysis for Time Cour… (2013) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Lin_2013_ACoP_2_50_pain_reduction_responder_rate](drugs/drug_gabapentin/pd_Lin_2013_ACoP_2_50_pain_reduction_responder_rate.md) | 50% pain reduction responder rate ← gabapentin · categorical (graded) response model | — | Chih-Wei Lin et al., Model-Based Meta-Analysis for Time Cour… (2013) | — |
 
 ## Pharmacogenomics (PGx)
 
@@ -82,7 +84,7 @@ Gabapentin is an anticonvulsant used to treat epilepsy and neuropathic pain. It 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 06:15 | 4:30 | 3/6/0 | 3/0/0 | 0/0/1 | 301,746/29,105 | einfracz / qwen3.8-27b | 14 | 4/11 | 13/1 | 1 |
+| 2026-12-07 18:59 | 0:02 | 3/6/0 | 5/0/0 | 0/0/1 | 3,439/116 | einfracz / qwen3.8-27b | 14 | 4/11 | 13/1 | 1 |
 
 ## Coverage
 
@@ -93,16 +95,11 @@ Gabapentin is an anticonvulsant used to treat epilepsy and neuropathic pain. It 
 
 ## Full-text requests
 
-_18 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_13 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Ahmed_2017.pdf` | Ahmed GF et al., Pharmacokinetics and Saturable Absorpti…, The AAPS journal (2017) | popPK | 10 | [10.1208/s12248-016-0022-z](https://doi.org/10.1208/s12248-016-0022-z) | [28070716](https://pubmed.ncbi.nlm.nih.gov/28070716) | The study reports a quantitative population PK model for gabapentin with specific numeric values for clearance (2.93 L/h) and a description of saturable absorption parameters, although other specific numeric values (like Vd or absorption constants) are not explicitly listed in the abstract text. |
-| `Hampton_2021.pdf` | Hampton CE et al., Pharmacokinetics of oral and compounded…, Journal of veterinary pharm… (2021) | popPK | 10 | [10.1111/jvp.12977](https://doi.org/10.1111/jvp.12977) | [33978255](https://pubmed.ncbi.nlm.nih.gov/33978255) | The study reports explicit quantitative population PK parameters (Vc, CL, Vss, t1/2, ka, F) for gabapentin in pigs within the provided text. |
-| `Larsen_2016.pdf` | Larsen MS et al., Pharmacokinetic/Pharmacodynamic Relatio…, Pharmaceutical research (2016) | popPK | 10 | [10.1007/s11095-016-1859-7](https://doi.org/10.1007/s11095-016-1859-7) | [26780452](https://pubmed.ncbi.nlm.nih.gov/26780452) | The study reports a population PK model for gabapentin in rats with specific quantitative parameters (Km, Vmax, EC50) provided in the abstract evidence. |
-| `Ouellet_2001.pdf` | Ouellet D et al., Population pharmacokinetics of gabapent…, Epilepsy research (2001) | popPK | 10 | [10.1016/s0920-1211(01)00311-4](https://doi.org/10.1016/s0920-1211(01)00311-4) | [11738930](https://pubmed.ncbi.nlm.nih.gov/11738930) | Reports population PK parameters for gabapentin with specific quantitative values for the creatinine clearance slope (0.116) and variability estimates (approx 30%), though central estimates for CL, V, and ka are not explicitly listed as raw numbers in the abstract. |
-| `Papathanasiou_2016.pdf` | Papathanasiou T et al., Population Pharmacokinetic Modelling of…, Pharmaceutical research (2016) | popPK | 10 | [10.1007/s11095-016-1988-z](https://doi.org/10.1007/s11095-016-1988-z) | [27380190](https://pubmed.ncbi.nlm.nih.gov/27380190) | The paper describes a population PK model for gabapentin in rats, but the specific numeric parameter values are not present in the provided evidence text. |
-| `Siao_2010.pdf` | Siao KT et al., Pharmacokinetics of gabapentin in cats, American journal of veterin… (2010) | popPK | 10 | [10.2460/ajvr.71.7.817](https://doi.org/10.2460/ajvr.71.7.817) | [20594085](https://pubmed.ncbi.nlm.nih.gov/20594085) | The study provides explicit quantitative PK parameters (CL, Vd, t1/2) for gabapentin in cats. |
+| `Papathanasiou_2016_PAGE.pdf` | Theodoros Papathanasiou et al., Population modelling of the synergistic…, PAGE (2016) | popPK | 5 |  |  | The study is a PKPD model for gabapentin in rats (relevant to pharmacokinetics), but the specific numeric PK parameter values (CL, V, ka) are not explicitly listed in the provided abstract text, which only describes the model structure (one-compartment). |
 | `Chen_2013.pdf` | Chen C, Meta-analyses of dose-exposure relation…, European journal of clinica… (2013) | pd | 5 | [10.1007/s00228-013-1545-1](https://doi.org/10.1007/s00228-013-1545-1) | [23743781](https://www.ncbi.nlm.nih.gov/pubmed/23743781) | metadata signals extractable PD data (Emax) |
 | `Falcão_2012.pdf` | Falcão A et al., Pharmacokinetics, drug interactions and…, CNS drugs (2012) | pd | 5 | [10.2165/11596290-000000000-00000](https://doi.org/10.2165/11596290-000000000-00000) | [22171585](https://www.ncbi.nlm.nih.gov/pubmed/22171585) | metadata signals extractable PD data (exposure-response) |
 | `Ahmad_2021.pdf` | Ahmad KA et al., Microglial IL-10 and β-endorphin expres…, Brain, behavior, and immuni… (2021) | pd | 4 | [10.1016/j.bbi.2021.04.007](https://doi.org/10.1016/j.bbi.2021.04.007) | [33862171](https://www.ncbi.nlm.nih.gov/pubmed/33862171) | metadata signals extractable PD data (Emax) |
@@ -116,7 +113,7 @@ _18 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Syvänen_2006.pdf` | Syvänen S et al., Pharmacokinetic consequences of active…, Pharmaceutical research (2006) | pgx | 7 | [10.1007/s11095-006-9780-0](https://doi.org/10.1007/s11095-006-9780-0) | [16575498](https://www.ncbi.nlm.nih.gov/pubmed/16575498) | metadata signals extractable PGX data (ABCB1, PK/PD-context) |
 | `Turnheim_2004.pdf` | Turnheim K, [Drug interactions with antiepileptic a…, Wiener klinische Wochenschr… (2004) | pgx | 7 | [10.1007/BF03040747](https://doi.org/10.1007/BF03040747) | [15038401](https://www.ncbi.nlm.nih.gov/pubmed/15038401) | metadata signals extractable PGX data (CYP2C19, PK/PD-context) |
 
-<sub>queue written 2026-10-07 06:11 UTC</sub>
+<sub>queue written 2026-12-07 18:59 UTC</sub>
 
 ## Screened and excluded
 
@@ -134,6 +131,7 @@ _18 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Falcão_2012 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of eslicarbazepine, and gabapentin is mentioned only as a co-administered concomitant antiepileptic drug without specific PK parameters being reported for it. |
 | PD | Falcão_2012 | not_relevant | 0 | 0 | The paper focuses on eslicarbazepine acetate; gabapentin is only mentioned as a concomitant medication with no effect on eslicarbazepine PK, and no PD parameters for gabapentin are reported. |
 | PGx | Hachad_2002 | not_relevant | 0 | 0 | The paper reviews drug-drug interactions for gabapentin and other AEDs but does not discuss pharmacogenomics or the impact of genetic variants on gabapentin pharmacokinetics or pharmacodynamics. |
+| popPK | Healy_2019_PAGE | irrelevant | 2 | 0 | This is a poster summary focused on PKPD bridging and trial design simulations; it reports target exposure metrics (AUC, Css) for dose justification but does not provide the underlying quantitative disposition parameters (CL, V, ka) or a detailed compartmental model parameter table for gabapentin. |
 | PGx | Kakuda_2011 | not_relevant | 0 | 0 | The paper discusses drug-drug interactions for etravirine, not pharmacogenomic effects on gabapentin PK/PD. |
 | PGx | Kang_2007 | not_relevant | 6 | 8 | The study reports no significant differences in gabapentin PK parameters across MDR1 genotypes, only a non-significant trend. |
 | PGx | Karroum_2008 | not_relevant | 0 | 0 | The text is a general overview of Restless Legs Syndrome and mentions gabapentin only as a treatment option, without discussing pharmacogenomics or specific PK/PD parameter changes based on genetic variants. |
@@ -147,6 +145,7 @@ _18 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | McNary_2025 | not_relevant | 0 | 0 | The study investigates a drug-drug interaction (enzyme induction) rather than a pharmacogenomic effect, and does not report PK/PD parameters for gabapentin. |
 | popPK | Oggianu_2023 | relevant | 9 | 3 | The study develops a population PK model for gabapentin in mice (subject drug), but the specific numeric parameter values are in a Table not fully provided in the evidence (only quartiles/ranges are partially visible). |
 | popPK | Papathanasiou_2016 | relevant | 10 | 2 | The paper describes a population PK model for gabapentin in rats, but the specific numeric parameter values are not present in the provided evidence text. |
+| popPK | Papathanasiou_2016_PAGE | relevant | 5 | 0 | The study is a PKPD model for gabapentin in rats (relevant to pharmacokinetics), but the specific numeric PK parameter values (CL, V, ka) are not explicitly listed in the provided abstract text, which only describes the model structure (one-compartment). |
 | PGx | Parker_2024 | not_relevant | 1 | 0 | The paper identifies gabapentin as a potential drug target for schizophrenia using genetic enrichment but does not report any specific gene variant affecting gabapentin's pharmacokinetic or pharmacodynamic parameters. |
 | PGx | Radtke_2022 | not_relevant | 0 | 0 | The paper investigates PARK2 copy number variants and gene expression in cell lines; it does not report pharmacokinetic or pharmacodynamic effects of gabapentin. |
 | PGx | Rodríguez-Arias_2015 | not_relevant | 0 | 0 | The paper is a review of therapies for opiate addiction and does not discuss gabapentin or pharmacogenomic effects on its PK/PD. |

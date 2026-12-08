@@ -48,8 +48,8 @@ Maraviroc is a CCR5 receptor antagonist used to treat HIV infection. It is taken
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Rosario_2006_HIV_1_RNA](drugs/drug_maraviroc/pd_Rosario_2006_HIV_1_RNA.md) | plasma HIV-1 RNA levels ← maraviroc · disease-progression model | — | Rosario MC et al., A pharmacokinetic-pharmacodynamic model…, Journal of acquired immune… (2006) | [10.1097/01.qai.0000220021.64115.37](https://doi.org/10.1097/01.qai.0000220021.64115.37) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Rosario_2008_RO](drugs/drug_maraviroc/pd_Rosario_2008_RO.md) | CCR5 receptor occupancy ← maraviroc · target-mediated drug disposition | — | Rosario MC et al., Population pharmacokinetic/pharmacodyna…, British journal of clinical… (2008) | [10.1111/j.1365-2125.2008.03140.x](https://doi.org/10.1111/j.1365-2125.2008.03140.x) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Jacqmin_2013_success](drugs/drug_maraviroc/pd_Jacqmin_2013_success.md) | virologic success (VL &lt;50 copies/ml) ← maraviroc · categorical (graded) response model | — | Jacqmin P et al., Assessment of Maraviroc Exposure-Respon…, CPT: pharmacometrics & syst… (2013) | [10.1038/psp.2013.42](https://doi.org/10.1038/psp.2013.42) |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Nicol_2015_luciferase_reporter_assay](drugs/drug_maraviroc/pd_Nicol_2015_luciferase_reporter_assay.md) | luciferase reporter assay ← MVC · direct Emax (saturable) effect | — | Nicol MR et al., Models for predicting effective HIV che…, Journal of acquired immune… (2015) | [10.1097/QAI.0000000000000472](https://doi.org/10.1097/QAI.0000000000000472) |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Nicol_2015_spliced_RNA](drugs/drug_maraviroc/pd_Nicol_2015_spliced_RNA.md) | spliced RNA ← MVC · direct Emax (saturable) effect | — | Nicol MR et al., Models for predicting effective HIV che…, Journal of acquired immune… (2015) | [10.1097/QAI.0000000000000472](https://doi.org/10.1097/QAI.0000000000000472) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Nicol_2015_luciferase_reporter_assay](drugs/drug_maraviroc/pd_Nicol_2015_luciferase_reporter_assay.md) | luciferase reporter assay ← MVC · direct Emax (saturable) effect | — | Nicol MR et al., Models for predicting effective HIV che…, Journal of acquired immune… (2015) | [10.1097/QAI.0000000000000472](https://doi.org/10.1097/QAI.0000000000000472) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Nicol_2015_spliced_RNA](drugs/drug_maraviroc/pd_Nicol_2015_spliced_RNA.md) | spliced RNA ← MVC · direct Emax (saturable) effect | — | Nicol MR et al., Models for predicting effective HIV che…, Journal of acquired immune… (2015) | [10.1097/QAI.0000000000000472](https://doi.org/10.1097/QAI.0000000000000472) |
 
 ## Pharmacogenomics (PGx)
 
@@ -76,7 +76,7 @@ Maraviroc is a CCR5 receptor antagonist used to treat HIV infection. It is taken
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 03:09 | 0:07 | 3/1/0 | 7/2/0 | 0/0/1 | 4,023/166 | einfracz / qwen3.8-27b | 32 | 2/24 | 31/1 | 0 |
+| 2026-12-07 16:34 | 0:02 | 3/1/0 | 9/0/0 | 0/0/1 | 3,163/32 | einfracz / qwen3.8-27b | 32 | 2/24 | 31/1 | 0 |
 
 ## Coverage
 

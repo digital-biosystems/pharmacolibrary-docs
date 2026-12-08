@@ -33,6 +33,8 @@ Streeter AJ, Nims RW, Wu PP, Logsdon DL. Toxicokinetics of N-nitrosodimethylamin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_n_nitrosodimethylamine clb_n_nitrosodimethylamine vss_n_nitrosodimethylamine clh_n_nitrosodimethylamine v_n_nitrosodimethylamine tlag_n_nitrosodimethylamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | terminal half-life | t1/2z | 8.7 | min |
@@ -41,6 +43,8 @@ Streeter AJ, Nims RW, Wu PP, Logsdon DL. Toxicokinetics of N-nitrosodimethylamin
 | intrinsic hepatic clearance | CLH | 648 | ml/min/kg |
 | distribution volume | V | 64800.0 | mL |
 | delay in Tmax | tlag | 5.25 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_n_nitrosodimethylamine/NNitrosodimethylamine_Streeter1990_reference/NNitrosodimethylamine_Streeter1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -152,5 +156,5 @@ The paper describes a parent-metabolite relationship, but the constructed model 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bn_nitrosodimethylamine%5D%20NNitrosodimethylamine_Streeter1990_reference&body=Drug%3A%20n_nitrosodimethylamine%0ARecord%3A%20NNitrosodimethylamine_Streeter1990_reference%0APaper%3A%20Streeter_1990%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_n_nitrosodimethylamine/NNitrosodimethylamine_Streeter1990_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bn_nitrosodimethylamine%5D%20NNitrosodimethylamine_Streeter1990_reference&amp;body=Drug%3A%20n_nitrosodimethylamine%0ARecord%3A%20NNitrosodimethylamine_Streeter1990_reference%0APaper%3A%20Streeter_1990%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_n_nitrosodimethylamine%2FNNitrosodimethylamine_Streeter1990_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-12 22:30 UTC</sub>

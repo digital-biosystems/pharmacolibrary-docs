@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The record identifies thiodicarb and binary mortality, but does not resolve the concentration or dose driving the response. The available paper excerpts do not state the mechanism or any potency or rate values.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Saleem_2008`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

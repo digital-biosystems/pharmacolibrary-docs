@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper does not describe a specific pharmacodynamic model, mechanism of action, or rate parameters (such as Imax, IC50, or kout) for fluroxypyr's effect on membrane degradations. It only reports that the pesticide was tested for toxicity, including membrane degradations, in human cell lines.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Mesnage_2014`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

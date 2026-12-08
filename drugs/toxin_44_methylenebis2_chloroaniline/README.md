@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;4,4&#x27;-Methylenebis(2-chloroaniline)&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_44Methylenebis2Chloroaniline_Cheever1991_reference&quot;,&quot;label&quot;:&quot;Cheever_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_44_methylenebis2_chloroaniline/D_44Methylenebis2Chloroaniline_Cheever1991_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_44Methylenebis2Chloroaniline_Cheever1991_reference&quot;,&quot;label&quot;:&quot;Cheever_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_44_methylenebis2_chloroaniline/D_44Methylenebis2Chloroaniline_Cheever1991_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # 4,4'-Methylenebis(2-chloroaniline)
 
@@ -37,7 +37,7 @@ LD50: 64 mg/kg (Intraperitoneal, Mouse)
 
 ## Start here
 
-> **Cheever_1991_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> adult male rats. [Run it in the simulator](drugs/toxin_44_methylenebis2_chloroaniline/D_44Methylenebis2Chloroaniline_Cheever1991_reference.md?tab=Simulation) · [record](drugs/toxin_44_methylenebis2_chloroaniline/D_44Methylenebis2Chloroaniline_Cheever1991_reference.md)
+> **Cheever_1991_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> adult male rats. [Run it in the simulator](drugs/toxin_44_methylenebis2_chloroaniline/D_44Methylenebis2Chloroaniline_Cheever1991_reference.md?tab=Simulation) · [record](drugs/toxin_44_methylenebis2_chloroaniline/D_44Methylenebis2Chloroaniline_Cheever1991_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -45,7 +45,7 @@ LD50: 64 mg/kg (Intraperitoneal, Mouse)
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Cheever_1991_reference](drugs/toxin_44_methylenebis2_chloroaniline/D_44Methylenebis2Chloroaniline_Cheever1991_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | Cheever KL et al., 4,4'-Methylenebis(2-chloroaniline) (MOC…, Fundamental and applied tox… (1991) | [10.1016/0272-0590(91)90136-r](https://doi.org/10.1016/0272-0590(91)90136-r) |
+| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: cross_check_disputed</sub> | [Cheever_1991_reference](drugs/toxin_44_methylenebis2_chloroaniline/D_44Methylenebis2Chloroaniline_Cheever1991_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | Cheever KL et al., 4,4'-Methylenebis(2-chloroaniline) (MOC…, Fundamental and applied tox… (1991) | [10.1016/0272-0590(91)90136-r](https://doi.org/10.1016/0272-0590(91)90136-r) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Cheever_1990_reference](drugs/toxin_44_methylenebis2_chloroaniline/D_44Methylenebis2Chloroaniline_Cheever1990_reference.md) | — | 1-compartment (no model) | 0 | Cheever KL et al., 4,4'-Methylene-bis(2-chloroaniline) (MO…, Fundamental and applied tox… (1990) | [10.1016/0272-0590(90)90207-z](https://doi.org/10.1016/0272-0590(90)90207-z) |
 
 <details class="legend">
@@ -66,7 +66,7 @@ LD50: 64 mg/kg (Intraperitoneal, Mouse)
 
 - **PubMed hits:** 61 matched, 61 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 1  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

@@ -27,16 +27,60 @@ Itraconazole is only found in individuals that have used or taken this drug. It 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| Itraconazole | parent | 705.641 | C35H38Cl2N8O4 | PubChem | [55283](https://pubchem.ncbi.nlm.nih.gov/compound/55283) | Tian_2026 |
-| Hydroxy-Itraconazole | metabolite | 721.64 | C35H38Cl2N8O5 | PubChem | [108222](https://pubchem.ncbi.nlm.nih.gov/compound/108222) | Tian_2026 |
+| Itraconazole | parent | 705.641 | C35H38Cl2N8O4 | PubChem | [55283](https://pubchem.ncbi.nlm.nih.gov/compound/55283) | Abdel-Rahman_2007, Bury_2021, Chu_2025, Hennig_2006, Hennig_2007, Jansen_2023, Kanbayashi_2008, Lee_2009, Tian_2026, Yamagishi_2013 |
+| Hydroxy-itraconazole | metabolite | 721.64 | C35H38Cl2N8O5 | PubChem | [108222](https://pubchem.ncbi.nlm.nih.gov/compound/108222) | Hennig_2006, Hennig_2007, Jansen_2023, Tian_2026 |
+| Hydroxyitraconazole | metabolite | 721.64 | C35H38Cl2N8O5 | PubChem | [91668165](https://pubchem.ncbi.nlm.nih.gov/compound/91668165) | Abdel-Rahman_2007, Chu_2025 |
 | Keto-Itraconazole | metabolite | 719.624 | C35H36Cl2N8O5 | PubChem | [45039625](https://pubchem.ncbi.nlm.nih.gov/compound/45039625) | Tian_2026 |
 | N-desalkyl-Itraconazole | metabolite | — (mass units only) | — | — | — | — |
+| Ravuconazole | metabolite | 437.468 | C22H17F2N5OS | PubChem | [467825](https://pubchem.ncbi.nlm.nih.gov/compound/467825) | Chu_2025 |
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">0.1</text><line x1="306.7" y1="18" x2="306.7" y2="90" stroke="#ddd"/><text x="306.7" y="104" font-size="10" text-anchor="middle">1</text><line x1="423.3" y1="18" x2="423.3" y2="90" stroke="#ddd"/><text x="423.3" y="104" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Hennig_2007 · CL ·/kg</text><circle cx="304.9" cy="30.0" r="4" fill="#ef6c00"><title>Hennig_2007 · CL ·/kg: 0.966 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Lee_2009 · CL</text><circle cx="423.3" cy="46.0" r="4" fill="#78909c"><title>Lee_2009 · CL: 10 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Kanbayashi_2008 · CL</text><circle cx="435.4" cy="62.0" r="4" fill="#78909c"><title>Kanbayashi_2008 · CL: 12.7 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Abdel-Rahman_2007 · CL ·/kg</text><circle cx="504.1" cy="78.0" r="4" fill="#ef6c00"><title>Abdel-Rahman_2007 · CL ·/kg: 49.2 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="176" viewBox="0 0 560 176" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="154" stroke="#ddd"/><text x="190.0" y="168" font-size="10" text-anchor="middle">10</text><line x1="306.7" y1="18" x2="306.7" y2="154" stroke="#ddd"/><text x="306.7" y="168" font-size="10" text-anchor="middle">100</text><line x1="423.3" y1="18" x2="423.3" y2="154" stroke="#ddd"/><text x="423.3" y="168" font-size="10" text-anchor="middle">1000</text><line x1="540.0" y1="18" x2="540.0" y2="154" stroke="#ddd"/><text x="540.0" y="168" font-size="10" text-anchor="middle">10000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Abdel-Rahman_2007 · V ·/kg</text><circle cx="270.5" cy="30.0" r="4" fill="#ef6c00"><title>Abdel-Rahman_2007 · V ·/kg: 49 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Bury_2021 · V ·/kg</text><circle cx="270.5" cy="46.0" r="4" fill="#78909c"><title>Bury_2021 · V ·/kg: 49 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Bury_2021 · V ·/kg</text><circle cx="270.5" cy="62.0" r="4" fill="#78909c"><title>Bury_2021 · V ·/kg: 49 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Bury_2021 · V ·/kg</text><circle cx="270.5" cy="78.0" r="4" fill="#78909c"><title>Bury_2021 · V ·/kg: 49 L</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">Hennig_2007 · V ·/kg</text><circle cx="270.5" cy="94.0" r="4" fill="#ef6c00"><title>Hennig_2007 · V ·/kg: 49 L</title></circle><text x="184" y="114.0" font-size="11" text-anchor="end">Kanbayashi_2008 · V</text><circle cx="367.6" cy="110.0" r="4" fill="#78909c"><title>Kanbayashi_2008 · V: 333 L</title></circle><text x="184" y="130.0" font-size="11" text-anchor="end">Yamagishi_2013 · V</text><circle cx="416.7" cy="126.0" r="4" fill="#ef6c00"><title>Yamagishi_2013 · V: 878 L</title></circle><text x="184" y="146.0" font-size="11" text-anchor="end">Lee_2009 · V</text><circle cx="425.8" cy="142.0" r="4" fill="#78909c"><title>Lee_2009 · V: 1050 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Tian_2026_reference](drugs/toxin_itraconazole/Itraconazole_Tian2026_reference.md) | — | general linear (no model) | 7 (+2 cov.) | Tian G et al., A Physiologically Based Pharmacokinetic…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70298](https://doi.org/10.1002/psp4.70298) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Bury_2021_cancer_patients_at_risk_for_ifd_aged_2_12_years](drugs/toxin_itraconazole/Itraconazole_Bury2021_cancer_patients_at_risk_for_ifd_aged_2.md) | — | 1-compartment (no model) | 2 | Bury D et al., Clinical Pharmacokinetics of Triazoles…, Clinical pharmacokinetics (2021) | [10.1007/s40262-021-00994-3](https://doi.org/10.1007/s40262-021-00994-3) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [↳ cf_patients_aged_16_years](drugs/toxin_itraconazole/Itraconazole_Bury2021_cf_patients_aged_16_years.md) | — | 1-compartment (no model) | 2 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [↳ infants_and_children_aged_0_5_12_years_with_hematological](drugs/toxin_itraconazole/Itraconazole_Bury2021_infants_and_children_aged_0_5_12_years.md) | — | 1-compartment (no model) | 2 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [↳ geometric_mean_grse_0_43_l_kg_h_0_68_l_kg_h](drugs/toxin_itraconazole/Itraconazole_Bury2021_geometric_mean_grse_0_43_l_kg_h_0_68_l.md) | — | 1-compartment (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [↳ value_rse_0_609_l_h_kg_1_3](drugs/toxin_itraconazole/Itraconazole_Bury2021_value_rse_0_609_l_h_kg_1_3.md) | — | 1-compartment (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [↳ value_rse_21_9_l_h_70kg_19_7](drugs/toxin_itraconazole/Itraconazole_Bury2021_value_rse_21_9_l_h_70kg_19_7.md) | — | 1-compartment (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kanbayashi_2008_reference](drugs/toxin_itraconazole/Itraconazole_Kanbayashi2008_reference.md) | — | 1-compartment (no model) | 3 | Kanbayashi Y et al., Population pharmacokinetics of itracona…, International journal of an… (2008) | [10.1016/j.ijantimicag.2007.12.017](https://doi.org/10.1016/j.ijantimicag.2007.12.017) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lee_2009_reference](drugs/toxin_itraconazole/Itraconazole_Lee2009_reference.md) | — | 1-compartment (no model) | 3 | Lee DG et al., Population pharmacokinetics of intraven…, Journal of clinical pharmac… (2009) | [10.1111/j.1365-2710.2008.00999.x](https://doi.org/10.1111/j.1365-2710.2008.00999.x) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — clearance/elimination from this paper; review-gap-fill…</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Abdel-Rahman_2007_reference](drugs/toxin_itraconazole/Itraconazole_AbdelRahman2007_reference.md) | — | 1-compartment (no model) | 3 | Abdel-Rahman SM et al., Single-dose pharmacokinetics of intrave…, Antimicrobial agents and ch… (2007) | [10.1128/aac.00297-07](https://doi.org/10.1128/aac.00297-07) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — no disposition parameter from this paper; review-gap-f…</sub> | [Hennig_2007_reference](drugs/toxin_itraconazole/Itraconazole_Hennig2007_reference.md) | — | 1-compartment (no model) | 5 | Hennig S et al., A d-optimal designed population pharmac…, British journal of clinical… (2007) | [10.1111/j.1365-2125.2006.02778.x](https://doi.org/10.1111/j.1365-2125.2006.02778.x) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Yamagishi_2013_reference](drugs/toxin_itraconazole/Itraconazole_Yamagishi2013_reference.md) | — | 1-compartment (no model) | 3 | Yamagishi Y et al., Population pharmacokinetics of itracona…, The Japanese journal of ant… (2013) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Chu_2025_reference](drugs/toxin_itraconazole/Itraconazole_Chu2025_reference.md) | — | general linear (no model) | 10 (+2 cov.) | Chu WY et al., Pharmacokinetics and Pharmacodynamics o…, The Journal of infectious d… (2025) | [10.1093/infdis/jiaf279](https://doi.org/10.1093/infdis/jiaf279) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C7 apparent-parameter coherence violated (double correction)</sub> | [Hennig_2006_reference](drugs/toxin_itraconazole/Itraconazole_Hennig2006_reference.md) | — | parent + metabolite (no model) | 5 | Hennig S et al., Population pharmacokinetics of itracona…, Clinical pharmacokinetics (2006) | [10.2165/00003088-200645110-00004](https://doi.org/10.2165/00003088-200645110-00004) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper (the values present come f…</sub> | [Jansen_2023_reference](drugs/toxin_itraconazole/Itraconazole_Jansen2023_reference.md) | — | parent + metabolite (no model) | 1 | Jansen AME et al., Repurposing antifungals: population pha…, The Journal of antimicrobia… (2023) | [10.1093/jac/dkad072](https://doi.org/10.1093/jac/dkad072) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--stale">stale</span><br><sub>stale — current check: Rejected</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Tian_2026_reference](drugs/toxin_itraconazole/Itraconazole_Tian2026_reference.md) | — | general linear (no model) | 9 (+2 cov.) | Tian G et al., A Physiologically Based Pharmacokinetic…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70298](https://doi.org/10.1002/psp4.70298) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=itraconazole).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor, `ABCG2` inhibitor, `SLCO2B1` inhibitor | DrugBank actor |
+| absorption | stomach | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor, `ABCG2` inhibitor | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor, `ABCG2` inhibitor | DrugBank actor |
+| metabolism | kidney | `CYP3A5` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP2B6` inhibitor, `CYP2E1` inhibitor, `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor, `CYP3A7` inhibitor, `SLCO2B1` inhibitor | DrugBank actor |
+| metabolism | lung | `CYP1A1` inducer | DrugBank actor |
+| metabolism | small intestine | `CYP1A1` inducer, `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor, `ABCG2` inhibitor | DrugBank actor |
+| excretion | skin | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,13 +94,13 @@ Itraconazole is only found in individuals that have used or taken this drug. It 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| not captured | not captured | 0/1/0 | 0/0/0 | 0/0/0 | not captured | not captured | 64 | 2/62 | 64/0 | 0 |
+| 2026-12-06 10:36 | 14:21 | 11/4/0 | 0/0/0 | 0/0/0 | 527,716/104,994 | einfracz / qwen3.8-27b | 64 | 2/62 | 64/0 | 1 |
 
 ## Coverage
 
 - **PubMed hits:** 1285 matched, 210 returned
 - **screened:** 36  ·  **relevant:** 9
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 15  ·  extracted 5  ·  needs review 6  ·  rejected 4  ·  stale 1
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -81,7 +125,7 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Lehr_2010.pdf` | Lehr T et al., Semi-mechanistic population pharmacokin…, Clinical pharmacokinetics (2010) | popPK | 8 | [10.2165/11317210-000000000-00000](https://doi.org/10.2165/11317210-000000000-00000) | [20000889](https://pubmed.ncbi.nlm.nih.gov/20000889) | The paper reports pharmacokinetic parameters for itraconazole, but the specific numeric values for the one-compartment model parameters (clearance, volume, rate constants) are not explicitly stated in the text, likely residing in the supplementary material or full results section of the original publication. |
 | `Le_1992.pdf` | Le Conte P et al., Tissue distribution and antifungal effe…, The American review of resp… (1992) | popPK | 6 | [10.1164/ajrccm/145.2_Pt_1.424](https://doi.org/10.1164/ajrccm/145.2_Pt_1.424) | [1310577](https://pubmed.ncbi.nlm.nih.gov/1310577) | The paper reports tissue distribution and serum levels of itraconazole in mice, which constitutes kinetic data, but the specific numeric concentrations are not present in the provided abstract/evidence text. |
 
-<sub>queue written 2026-12-05 12:55 UTC</sub>
+<sub>queue written 2026-12-06 10:21 UTC</sub>
 
 ## Screened and excluded
 

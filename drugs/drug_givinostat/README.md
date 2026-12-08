@@ -23,7 +23,7 @@ _not available_
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Mercuri_2026_QTcF](drugs/drug_givinostat/pd_Mercuri_2026_QTcF.md) | placebo-corrected, change-from-baseline QTcF ← givinostat · direct Emax (saturable) effect | — | Mercuri E et al., Thorough QT Study on the Effect of Ther…, Clinical pharmacology in dr… (2026) | [10.1002/cpdd.70047](https://doi.org/10.1002/cpdd.70047) |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Bellanti_2026_PAGE_platelet_counts](drugs/drug_givinostat/pd_Bellanti_2026_PAGE_platelet_counts.md) | platelet counts ← givinostat · indirect response — drug inhibits the production of platelet counts | — | Francesco Bellanti et al., Pharmacometric Analysis of Givinostat t…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Bellanti_2026_PAGE_platelet_counts](drugs/drug_givinostat/pd_Bellanti_2026_PAGE_platelet_counts.md) | platelet counts ← givinostat · indirect response — drug inhibits the production of platelet counts | — | Francesco Bellanti et al., Pharmacometric Analysis of Givinostat t…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -37,7 +37,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:11 | 0:06 | 0/0/0 | 1/1/0 | 0/0/0 | 7,431/1,156 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
+| 2026-12-07 08:52 | 0:26 | 0/0/0 | 2/0/0 | 0/0/0 | 5,272/103 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
 
 ## Coverage
 
@@ -46,21 +46,12 @@ _not available_
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Bellanti_2026_PAGE.pdf` | Francesco Bellanti et al., Pharmacometric Analysis of Givinostat t…, PAGE (2026) | popPK | 10 |  |  | The study describes a population PK model for givinostat in humans with allometric coefficients, but specific central PK parameter estimates (CL, V, Q, ka, t1/2) are not provided in the text, only exposure metrics. |
-
-<sub>queue written 2026-12-07 00:11 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Bellanti_2026_PAGE | relevant | 10 | 2 | The study describes a population PK model for givinostat in humans with allometric coefficients, but specific central PK parameter estimates (CL, V, Q, ka, t1/2) are not provided in the text, only exposure metrics. |
+| popPK | DeCarlo_2023_PAGE | irrelevant | 1 | 0 | The paper describes a computational framework for precision dosing using a pre-existing model and simulated data, without reporting new quantitative pharmacokinetic parameter values (CL, V, etc.) for givinostat. |
 | popPK | De_2025 | relevant | 4 | 0 | The paper utilizes a givinostat PK-PD model for simulation, but it is a methods/application paper on reinforcement learning for dosing; specific numeric PK parameters (CL, V, etc.) are not provided in the text but are referenced as being in Supplementary Data (Data S2). |
 | popPK | Fiorentini_2023 | relevant | 10 | 2 | The abstract confirms a population PK model for givinostat was developed, but specific numeric parameter values (CL, V, etc.) are not provided in the text, only simulation outcomes. |
 | popPK | Mercuri_2026 | relevant | 7 | 3 | The study reports givinostat pharmacokinetics but key quantitative disposition parameters (AUC, CL/F, Vd/F) are explicitly located in Supplementary Table S1, with only Cmax and half-life partially available in the text. |

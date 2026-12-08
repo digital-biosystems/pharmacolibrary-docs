@@ -33,6 +33,8 @@ Wong YC, Centanni M, de Lange ECM. Physiologically Based Modeling Approach to Pr
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_risperidone vmax_risperidone km_risperidone kd_risperidone koff_risperidone fu_risperidone theta_q305_cyp2d6_paliperidone theta_q1_cyp2d6_paliperidone theta_q305_cyp3a4_paliperidone theta_q1_cyp3a4_paliperidone theta_q305_cyp3a5_paliperidone theta_q1_cyp3a5_paliperidone cl_risperidone v_risperidone kabs_risperidone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Molecular weight | MW | 410.5 | g/mol |
@@ -50,6 +52,8 @@ Wong YC, Centanni M, de Lange ECM. Physiologically Based Modeling Approach to Pr
 | CLbv | CL | 0.312 | L/h/kg |
 | apical compartment volume | V | 0.2 | mL |
 | KaSC-RIS | kabs | 2.84 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_risperidone/Risperidone_Wong2019_reference/Risperidone_Wong2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -193,5 +197,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brisperidone%5D%20Risperidone_Wong2019_reference&body=Drug%3A%20risperidone%0ARecord%3A%20Risperidone_Wong2019_reference%0APaper%3A%20Wong_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_risperidone/Risperidone_Wong2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brisperidone%5D%20Risperidone_Wong2019_reference&amp;body=Drug%3A%20risperidone%0ARecord%3A%20Risperidone_Wong2019_reference%0APaper%3A%20Wong_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_risperidone%2FRisperidone_Wong2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 01:51 UTC</sub>

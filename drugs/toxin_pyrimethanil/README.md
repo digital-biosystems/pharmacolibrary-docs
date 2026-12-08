@@ -24,7 +24,7 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Cesnik_2008_Pyrimethanil](drugs/toxin_pyrimethanil/pd_Cesnik_2008_Pyrimethanil.md) | Pyrimethanil residue level in wine grapes ← Pyrimethanil · direct linear effect | — | Cesnik HB et al., Pesticide residues in grapes from viney…, Food additives & contaminan… (2008) | [10.1080/02652030701558490](https://doi.org/10.1080/02652030701558490) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Data from bacteria, fungi or plants, not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">other organism</span> | [Cesnik_2008_Pyrimethanil](drugs/toxin_pyrimethanil/pd_Cesnik_2008_Pyrimethanil.md) | Pyrimethanil residue level in wine grapes ← Pyrimethanil · direct linear effect | — | Cesnik HB et al., Pesticide residues in grapes from viney…, Food additives & contaminan… (2008) | [10.1080/02652030701558490](https://doi.org/10.1080/02652030701558490) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span> | [Staal_2018_M_PQ](drugs/toxin_pyrimethanil/pd_Staal_2018_M_PQ.md) | M–PQ angle ← pyrimethanil · direct Emax (saturable) effect | — | Staal YCM et al., Head skeleton malformations in zebrafis…, Archives of toxicology (2018) | [10.1007/s00204-018-2320-y](https://doi.org/10.1007/s00204-018-2320-y) |
 
 ## Pharmacogenomics (PGx)
@@ -39,6 +39,15 @@ _not available_
 <summary>PGx field definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=pyrimethanil).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: FLG (unknown).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

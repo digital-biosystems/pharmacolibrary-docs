@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Benzyl cinnamate concentration (μg·mL−1) was associated with increased 24-hour mortality (%) in A. salina nauplii, described by a log-concentration relationship; the paper does not specify a biological mechanism. The reported LD50 was 0.07 μg·mL−1 (mortality equation: y = 17.3181 ln(x) + 97.01).
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Piazza_2021`
 - **model family:** `log_linear`
 - **driver:** `not_resolved`
@@ -54,6 +58,7 @@ Piazza SP et al., Production of benzyl cinnamate by a low…, Biotechnology repo
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -46,7 +46,7 @@ _No resolved parameters._
 
 No clearance, volume or rate constant of the model is reported in it. No parameter values were extracted.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has coagulation_factor_viii, the second reading unknown; it also differs on 2 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has coagulation_factor_viii, the second reading factor VIII (ADVATE); it also differs on 2 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -70,8 +70,8 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[cl]` |  | 0.84 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | coagulation_factor_viii | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | coagulation_factor_viii | unknown | mismatch |
+| `gpt-oss-120b` | `screen.dose_compound` | coagulation_factor_viii | factor VIII (ADVATE) | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | coagulation_factor_viii | factor VIII activity (FVIII:C) | mismatch |
 
 </details>
 

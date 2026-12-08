@@ -33,12 +33,16 @@ Weir S, Gao Y, Henney HR. Population pharmacokinetics and pharmacodynamics of da
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_dalfampridine_4_aminopyridine clnorm_f_dalfampridine_4_aminopyridine v_dalfampridine_4_aminopyridine kabs_dalfampridine_4_aminopyridine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | population median estimated oral clearance (woman, 50-year-old, creatinine clearance 105 mL/min) | CL/F | 36 | L/h |
 | population median estimated oral clearance (comparable man) | CLnorm/F | 42 | L/h |
 | typical volume of distribution (women) | V | 304 | L |
 | estimated absorption rate constant (fasted state) | kabs | 1.22 | hours(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_4_aminopyridine/D_4Aminopyridine_Weir2013v2_reference/D_4Aminopyridine_Weir2013v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -183,5 +187,5 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5B4_aminopyridine%5D%20D_4Aminopyridine_Weir2013v2_reference&body=Drug%3A%204_aminopyridine%0ARecord%3A%20D_4Aminopyridine_Weir2013v2_reference%0APaper%3A%20Weir_2013_2%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_4_aminopyridine/D_4Aminopyridine_Weir2013v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5B4_aminopyridine%5D%20D_4Aminopyridine_Weir2013v2_reference&amp;body=Drug%3A%204_aminopyridine%0ARecord%3A%20D_4Aminopyridine_Weir2013v2_reference%0APaper%3A%20Weir_2013_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_4_aminopyridine%2FD_4Aminopyridine_Weir2013v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-12 09:17 UTC</sub>

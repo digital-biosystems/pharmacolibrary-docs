@@ -48,7 +48,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-11 02:45 | 1:48:49 | 0/0/0 | 3/3/0 | 0/0/0 | 2,174,710/47,808 | einfracz / qwen3.8-27b | 98 | 18/68 | 98/0 | 0 |
+| 2026-11-11 02:45 | 1:48:49 | 0/0/0 | 3/3/0 | 0/0/0 | 2,174,710/47,808 | einfracz / qwen3.8-27b | 99 | 18/68 | 99/0 | 0 |
 
 ## Coverage
 
@@ -344,5 +344,5 @@ _13 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmaitotoxin%5D&body=Drug%3A%20maitotoxin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_maitotoxin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmaitotoxin%5D&amp;body=Drug%3A%20maitotoxin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_maitotoxin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

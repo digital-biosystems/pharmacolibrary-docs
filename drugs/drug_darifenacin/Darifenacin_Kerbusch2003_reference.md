@@ -4,11 +4,11 @@
 
 # darifenacin — `Darifenacin_Kerbusch2003_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q49 unit h ([time]) vs 1 / [time].
+> Only volume was extracted — no clearance; parameter(s) whose unit cannot belong to their code left out: 'T 1/2 ,K a,IR (h)' 1.02 h ≠ Q49; 'T 1/2 ,K a,SOL (h)' 0.277 h ≠ Q49; 'T 1/2 ,K a,CRM (h)' 5.71 h ≠ Q49.
 
-<div class="pk-model-meta" hidden drug="darifenacin" model-id="Darifenacin_Kerbusch2003_reference" status="rejected" stale="false" population="healthy subjects and patients with OAB" measured-compound="darifenacin" parameterization="mechanistic" topology="parent_metabolite"></div>
+<div class="pk-model-meta" hidden drug="darifenacin" model-id="Darifenacin_Kerbusch2003_reference" status="needs_review" stale="false" population="healthy subjects and patients with OAB" measured-compound="darifenacin" parameterization="mechanistic" topology="parent_metabolite"></div>
 
 ## Citation
 Kerbusch T, Wählby U, Milligan PA, Karlsson MO. Population pharmacokinetic modelling of darifenacin and its hydroxylated metabolite using pooled data, incorporating saturable first-pass metabolism, CYP2D6 genotype and formulation-dependent bioavailability. British journal of clinical pharmacology 56(6):639–652 (2003).
@@ -18,33 +18,31 @@ Kerbusch T, Wählby U, Milligan PA, Karlsson MO. Population pharmacokinetic mode
 
 **Population:** healthy subjects and patients with OAB · condition healthy and overactive bladder (OAB) · age group adult.
 
-**Dosing:** 1, 45 mg, oral, multiple.
+**Dosing:** 1, 45 mg, oral, iv, multiple.
 
 ## Model
 
 **Structure:** parent + metabolite; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted, plus 1 covariate effect.  
+**Parameters:** 2 extracted, plus 1 covariate effect.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_darifenacin v_darifenacin kcomp_darifenacin kabs_darifenacin theta_cl_em_darifenacin"></div>
+<div class="pk-prov-rows" hidden data-keys="v_darifenacin kcomp_darifenacin theta_q22_em_darifenacin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| KETO CL | CL | 24.8 | L/h |
-| V (l) | V | 0.519 | l |
-| K 23 (h -1 ) | kcomp | -0.555 | h -1 |
-| T 1/2 ,K a,IR (h) | kabs | 0.972 | h |
-| theta_cl_em | theta_cl_em | 12.6 |  |
+| V (l) | V | 34.7 | l |
+| K 23 (h -1 ) | kcomp | 6.86 | h -1 |
+| theta_q22_em | theta_q22_em | 40.2 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_darifenacin/Darifenacin_Kerbusch2003_reference/Darifenacin_Kerbusch2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,9 +52,9 @@ Kerbusch T, Wählby U, Milligan PA, Karlsson MO. Population pharmacokinetic mode
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q49 unit h ([time]) vs 1 / [time].**
+**Only volume was extracted — no clearance; parameter(s) whose unit cannot belong to their code left out: 'T 1/2 ,K a,IR (h)' 1.02 h ≠ Q49; 'T 1/2 ,K a,SOL (h)' 0.277 h ≠ Q49; 'T 1/2 ,K a,CRM (h)' 5.71 h ≠ Q49.**
 
-A reported unit could not be converted (kabs), so that value has no SI equivalent. Extracted — darifenacin: CL 24.8 L/h, V 0.519 l, kcomp -0.555 h -1, kabs 0.972 h.
+A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Extracted — darifenacin: V 34.7 l, kcomp 6.86 h -1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[k 23].value`: this record has -0.555, the second reading 6.86; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -66,11 +64,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| KETO CL | `Q22` · CL | 24.8 | L/h | 6.889e-06 | m3/s | L/h | llm_confirmed (0.6) | tab_3:row3:col1, tab_3:row3:col3 |
-| V (l) | `Q61` · V | 0.519 | l | 0.000519 | m3 | l | exact (1) | tab_3:row6:col1, tab_3:row6:col3 |
-| K 23 (h -1 ) | `Q48` · kcomp | -0.555 | h -1 | -0.0001542 | 1/s | 1/h | space_fold (0.95) | tab_3:row7:col1, tab_3:row7:col3 |
-| T 1/2 ,K a,IR (h) | `Q49` · kabs | 0.972 | h |  |  | h | exact (1) | tab_3:row9:col1, tab_3:row9:col3 |
-| theta_cl_em | `Q900` · theta_cl_em | 12.6 |  |  |  |  |  | tab_3:row1:col1, tab_3:row1:col3 |
+| V (l) | `Q61` · V | 34.7 | l | 0.0347 | m3 | l | exact (1) | tab_3:row6:col1 |
+| K 23 (h -1 ) | `Q48` · kcomp | 6.86 | h -1 | 0.001906 | 1/s | 1/h | space_fold (0.95) | tab_3:row7:col1 |
+| theta_q22_em | `Q900` · theta_q22_em | 40.2 |  |  |  |  |  | tab_3:row1:col1 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -80,30 +76,43 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 ## Departures & gaps
 
 **Interpretation flags:**
+- 'CL EM (l h -1 )': column 'estimate ± se' names a statistic — its '12.6' is not the estimate (kept '40.2')
+- 'KETO CL': column 'estimate ± se' names a statistic — its '24.8' is not the estimate (kept '0.675')
 - column 'parameter' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
-- dropped duplicate Q22 ('Female CL', value '0.0168') — already have one for this compound
-- dropped duplicate Q22 ('Night CL', value '0.398') — already have one for this compound
-- dropped duplicate Q48 ('K 32 (h -1 )', value '1') — already have one for this compound
+- 'Female CL': column 'estimate ± se' names a statistic — its '0.0168' is not the estimate (kept '-0.311')
+- 'Night CL': column 'estimate ± se' names a statistic — its '0.398' is not the estimate (kept '-0.099')
+- 'V (l)': column 'estimate ± se' names a statistic — its '0.519' is not the estimate (kept '34.7')
+- 'K 23 (h -1 )': column 'estimate ± se' names a statistic — its '-0.555' is not the estimate (kept '6.86')
+- 'K 32 (h -1 )': column 'estimate ± se' names a statistic — its '1' is not the estimate (kept '1.85')
+- 'T 1/2 ,K a,IR (h)': column 'estimate ± se' names a statistic — its '0.972' is not the estimate (kept '1.02')
+- 'T 1/2 ,K a,SOL (h)': column 'estimate ± se' names a statistic — its '0.000215' is not the estimate (kept '0.277')
+- 'T 1/2 ,K a,CRF (h)': column 'estimate ± se' names a statistic — its '0.000137' is not the estimate (kept '1.94')
+- dropped unlinked row (NIL): 'KETO CL' — extend the ontology if this is a real PK parameter (source ['tab_3:row3:col1'])
+- dropped 'Female CL' → Q22 = -0.311: a clearance of -0.311 is not a parameter value (source ['tab_3:row4:col1', 'tab_3:row4:col2'])
+- dropped unlinked row (NIL): 'Night CL' — extend the ontology if this is a real PK parameter (source ['tab_3:row5:col1'])
+- dropped duplicate Q48 ('K 32 (h -1 )', value '1.85') — already have one for this compound
 - unit_dimension_mismatch: 'T 1/2 ,K a,IR (h)' → Q49 (unit '[time]' vs ontology '1 / [time]') — route to review
+- 'T 1/2 ,K a,IR (h)' left out of the parameters: its unit 'h' cannot be Q49 (kabs) — see dimension_conflicts
 - unit_dimension_mismatch: 'T 1/2 ,K a,SOL (h)' → Q49 (unit '[time]' vs ontology '1 / [time]') — route to review
-- dropped duplicate Q49 ('T 1/2 ,K a,SOL (h)', value '0.000215') — already have one for this compound
+- 'T 1/2 ,K a,SOL (h)' left out of the parameters: its unit 'h' cannot be Q49 (kabs) — see dimension_conflicts
 - unit_dimension_mismatch: 'T 1/2 ,K a,CRM (h)' → Q49 (unit '[time]' vs ontology '1 / [time]') — route to review
-- dropped duplicate Q49 ('T 1/2 ,K a,CRM (h)', value '5.71') — already have one for this compound
+- 'T 1/2 ,K a,CRM (h)' left out of the parameters: its unit 'h' cannot be Q49 (kabs) — see dimension_conflicts
 - unit_dimension_mismatch: 'T 1/2 ,K a,CRF (h)' → Q49 (unit '[time]' vs ontology '1 / [time]') — route to review
-- dropped duplicate Q49 ('T 1/2 ,K a,CRF (h)', value '0.000137') — already have one for this compound
+- 'T 1/2 ,K a,CRF (h)' left out of the parameters: its unit 'h' cannot be Q49 (kabs) — see dimension_conflicts
 - unit_dimension_mismatch: 'T 1/2 ,K a,CR (h)' → Q49 (unit '[time]' vs ontology '1 / [time]') — route to review
-- dropped duplicate Q49 ('T 1/2 ,K a,CR (h)', value '11.9') — already have one for this compound
-- implicit units: 'KETO CL' → L/h (from the paper text: "In the Results section, the paper states: 'For the typical male Caucasian CYP2D6 homozygote-EM, CL was estimated to be 4")
-- apparent-by-design (ADVISORY, codes unchanged): extravascular dosing with no identifiable F, so these reported disposition parameters are likely apparent unless the model puts first-pass in its structure — Q22 (KETO CL); Q61 (V (l))
+- 'T 1/2 ,K a,CR (h)' left out of the parameters: its unit 'h' cannot be Q49 (kabs) — see dimension_conflicts
+- covariate effect for Q22 has no base parameter row (kept as unattached equation-variable)
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=darifenacin
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - template fit: PK_3M_3C — first-pass formation; parent 1 + hepatic, metabolites [0] (site presystemic: 'Presystemic metabolite formation was described by simultaneous oral darifenacin and metabolite dosing of equal magnitude')
-- status held at "Needs review" — not promoted
+- pharmacogenetic covariate 'theta_q22_em' (em) — PGx domain
+- row roles: 5 per-group rows of darifenacin absorption_rate_constant but 0 reference group(s) — kept as printed
 - row roles: per-genotype parameters — typical value from the reference group: CL EM (l h -1 )
 - row roles (LLM): model_class=compartmental; 13/13 row label(s) assigned, 12 linked by role
+- molar mass: PubChem entry choice failed (JSONDecodeError)
+- molar mass: none of 1 PubChem candidate(s) is 'hydroxylated metabolite' (LLM) — left in mass units
+- molar mass: none found for 'hydroxylated metabolite' — its concentrations stay mass-only
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
-- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - unparsed cell tab_3:row1:col5 = '32% (18%)'
@@ -148,17 +157,13 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 4 |  |
+| C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | pass |  |  |  |
-| C2_reference | pass |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['tab_3:row3:col1', 'tab_3:row3:col3'] |
-| C5_dimension_Q48 | pass | 1 / [time] |  | ['tab_3:row7:col1', 'tab_3:row7:col3'] |
-| C5_dimension_Q49 | fail | 1 / [time] | h ([time]) | ['tab_3:row9:col1', 'tab_3:row9:col3'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['tab_3:row6:col1', 'tab_3:row6:col3'] |
+| C0c_disposition_complete | fail |  |  |  |
+| C5_dimension_Q48 | pass | 1 / [time] |  | ['tab_3:row7:col1'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['tab_3:row6:col1'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 24.8 L/h | ['tab_3:row3:col1', 'tab_3:row3:col3'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 0.519 L | ['tab_3:row6:col1', 'tab_3:row6:col3'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 34.7 L | ['tab_3:row6:col1'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -170,9 +175,20 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -181,5 +197,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdarifenacin%5D%20Darifenacin_Kerbusch2003_reference&body=Drug%3A%20darifenacin%0ARecord%3A%20Darifenacin_Kerbusch2003_reference%0APaper%3A%20Kerbusch_2003%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_darifenacin/Darifenacin_Kerbusch2003_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdarifenacin%5D%20Darifenacin_Kerbusch2003_reference&amp;body=Drug%3A%20darifenacin%0ARecord%3A%20Darifenacin_Kerbusch2003_reference%0APaper%3A%20Kerbusch_2003%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_darifenacin%2FDarifenacin_Kerbusch2003_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 09:17 UTC</sub>

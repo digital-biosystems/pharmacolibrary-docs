@@ -1,0 +1,43 @@
+{
+ "dose_source": "library default",
+ "model_id": "Mirikizumab_Chua2025_nlmixr2lib",
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Chua_2025:other_prose",
+    "value_si": 0.332
+   },
+   {
+    "source": "Chua_2025:other_prose",
+    "value_si": 0.0136
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 5.472222222222222e-09,
+  "F": 0.388,
+  "Tlag": 0.0,
+  "VdPerKg": 3.971428571428571e-05,
+  "VdpPerKg": 2.3e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 2.5583333333333335e-09,
+  "k21": 2.5583333333333335e-09,
+  "ka": 1.925e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 465417.2344689379
+ },
+ "reference_peaks": {
+  "central.C": 0.004342659086429497
+ },
+ "stop_time": 3628800.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

@@ -4,11 +4,11 @@
 
 # theophylline — `Theophylline_Berrah2026_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
 > The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="theophylline" model-id="Theophylline_Berrah2026_reference" status="rejected" stale="false" population="unknown" measured-compound="theophylline" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="theophylline" model-id="Theophylline_Berrah2026_reference" status="needs_review" stale="false" population="unknown" measured-compound="theophylline" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Racym Berrah, Jean-Baptiste Woillard. TOWARD AUTONOMOUS PHARMACOMETRICS: A MULTI AGENT FRAMEWORK FOR STRUCTURE DISCOVERY, COVARIATE SELECTION AND GRAY-BOX MODELING. PAGE 34 (2026) (2026).
@@ -25,7 +25,7 @@ Racym Berrah, Jean-Baptiste Woillard. TOWARD AUTONOMOUS PHARMACOMETRICS: A MULTI
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_theophylline v_theophylline kabs_theophylline"></div>
 
@@ -39,7 +39,7 @@ Racym Berrah, Jean-Baptiste Woillard. TOWARD AUTONOMOUS PHARMACOMETRICS: A MULTI
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -69,9 +69,9 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 ## Departures & gaps
 
 **Interpretation flags:**
-- implicit units: 'CL' → L/h (from the popPK convention: 'Clearance is conventionally expressed in L/h (or mL/min); value 0.046 is small but plausible for L/h in a low-clearance ')
-- implicit units: 'V' → L (from the popPK convention: 'Volume of distribution is conventionally expressed in liters (L); value 0.48 is consistent with a small volume distribut')
-- implicit units: '“KA”' → 1/h (from the popPK convention: 'First-order absorption rate constant (KA) is conventionally expressed in reciprocal hours (1/h); value 1.69 is typical f')
+- implicit units: 'CL' → L/h (from the popPK convention: 'Clearance is conventionally expressed in L/h; the value 0.046 is consistent with a small clearance (e.g., low bioavailab')
+- implicit units: 'V' → L (from the popPK convention: 'Volume of distribution is conventionally expressed in L; the value 0.48 is consistent with a small volume of distributio')
+- implicit units: '“KA”' → 1/h (from the popPK convention: 'Absorption rate constant (KA) is a first-order rate constant, conventionally expressed in 1/h.')
 - apparent-by-design (ADVISORY, codes unchanged): extravascular dosing with no identifiable F, so these reported disposition parameters are likely apparent unless the model puts first-pass in its structure — Q22 (CL); Q61 (V)
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=theophylline
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
@@ -121,9 +121,19 @@ _All readers agree on the compared fields of this record._
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

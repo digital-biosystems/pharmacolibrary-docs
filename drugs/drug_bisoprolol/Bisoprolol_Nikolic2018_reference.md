@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (model/paper ratio 2.41).
+> The model does not reproduce the paper's terminal half-life (model/paper ratio 2.5).
 
 <div class="pk-model-meta" hidden drug="bisoprolol" model-id="Bisoprolol_Nikolic2018_reference" status="needs_review" stale="false" population="patients with stable coronary artery disease" measured-compound="bisoprolol" parameterization="apparent" topology="1C"></div>
 
@@ -25,20 +25,18 @@ ValentinaNNikolic valentina@medfak.ni.ac.rs Ó Springer International Publishing
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** CL/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 4 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_bisoprolol v_bisoprolol cl_bisoprolol iiv_bisoprolol"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_bisoprolol v_bisoprolol"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| Individual oral clearance of bisoprolol-CL/F (l/h) | CL/F | 2.54 | l/h |
-| Volume of distribution-Vd (l) | V | 214.08 | l |
-| Creatinine clearance (ml/min) | CL | 0.0341 | ml/min |
-| Interindividual variability of clearance-w 2 CL | IIV | 0.0803 |  |
+| Individual oral clearance of bisoprolol-CL/F (l/h) | CL/F | 2.83 | l/h |
+| Volume of distribution-Vd (l) | V | 247.13 | l |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bisoprolol/Bisoprolol_Nikolic2018_reference/Bisoprolol_Nikolic2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,9 +52,9 @@ ValentinaNNikolic valentina@medfak.ni.ac.rs Ó Springer International Publishing
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (model/paper ratio 2.41).**
+**The model does not reproduce the paper's terminal half-life (model/paper ratio 2.5).**
 
-Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — bisoprolol: CL/F 2.54 l/h, V 214 l, CL 0.0341 ml/min, IIV 0.0803.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — bisoprolol: CL/F 2.83 l/h, V 247 l.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[creatinine clearance].value`: this record has 0.0341, the second reading 0.0385; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -66,10 +64,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| Individual oral clearance of bisoprolol-CL/F (l/h) | `Q27` · CL/F | 2.54 | l/h | 7.056e-07 | m3/s | l/h | boundary (0.8) | tab_1:row2:col1, tab_1:row2:col2, tab_1:row2:col3, tab_1:row2:col4 |
-| Volume of distribution-Vd (l) | `Q61` · V | 214.08 | l | 0.2141 | m3 | l | boundary (0.8) | tab_1:row3:col1, tab_1:row3:col2, tab_1:row3:col3, tab_1:row3:col4 |
-| Creatinine clearance (ml/min) | `Q22` · CL | 0.0341 | ml/min | 5.683e-10 | m3/s | ml/min | boundary (0.8) | tab_1:row4:col1, tab_1:row4:col2, tab_1:row4:col3, tab_1:row4:col4 |
-| Interindividual variability of clearance-w 2 CL | `Q312` · IIV | 0.0803 |  |  |  |  | boundary (0.8) | tab_1:row5:col1, tab_1:row5:col2, tab_1:row5:col3, tab_1:row5:col4 |
+| Individual oral clearance of bisoprolol-CL/F (l/h) | `Q27` · CL/F | 2.83 | l/h | 7.861e-07 | m3/s | l/h | llm_confirmed (0.6) | tab_1:row2:col1, tab_1:row2:col2, tab_1:row2:col3, tab_1:row2:col4 |
+| Volume of distribution-Vd (l) | `Q61` · V | 247.13 | l | 0.2471 | m3 | l | llm_confirmed (0.6) | tab_1:row3:col1, tab_1:row3:col2, tab_1:row3:col3, tab_1:row3:col4 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -79,6 +75,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 ## Departures & gaps
 
 **Interpretation flags:**
+- dropped unlinked row (NIL): 'Creatinine clearance (ml/min)' — extend the ontology if this is a real PK parameter (source ['tab_1:row4:col1', 'tab_1:row4:col2', 'tab_1:row4:col3', 'tab_1:row4:col4'])
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=bisoprolol
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
@@ -113,18 +110,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | ratio | tol | source |
 |---|---|---|---|---|---|---|
-| C0_has_structural_params | pass |  | 4 |  |  |  |
+| C0_has_structural_params | pass |  | 2 |  |  |  |
 | C0b_disposition_core | pass |  |  |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |  |  |
-| C1_half_life_beta | fail | 24.2 | 58.42 | 2.414 | 0.25 | reported t½β |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  |  |  | ['tab_1:row4:col1', 'tab_1:row4:col2', 'tab_1:row4:col3', 'tab_1:row4:col4'] |
+| C1_half_life_beta | fail | 24.2 | 60.53 | 2.501 | 0.25 | reported t½β |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  |  |  | ['tab_1:row2:col1', 'tab_1:row2:col2', 'tab_1:row2:col3', 'tab_1:row2:col4'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  |  |  | ['tab_1:row3:col1', 'tab_1:row3:col2', 'tab_1:row3:col3', 'tab_1:row3:col4'] |
 | C7_apparent_coherence | pass |  |  |  |  |  |
 | C8_topology | pass |  |  |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.00205 L/h |  |  | ['tab_1:row4:col1', 'tab_1:row4:col2', 'tab_1:row4:col3', 'tab_1:row4:col4'] |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 2.54 L/h |  |  | ['tab_1:row2:col1', 'tab_1:row2:col2', 'tab_1:row2:col3', 'tab_1:row2:col4'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 214 L |  |  | ['tab_1:row3:col1', 'tab_1:row3:col2', 'tab_1:row3:col3', 'tab_1:row3:col4'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 2.83 L/h |  |  | ['tab_1:row2:col1', 'tab_1:row2:col2', 'tab_1:row2:col3', 'tab_1:row2:col4'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 247 L |  |  | ['tab_1:row3:col1', 'tab_1:row3:col2', 'tab_1:row3:col3', 'tab_1:row3:col4'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -146,6 +141,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

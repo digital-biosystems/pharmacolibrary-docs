@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The study used a log-logistic dose-response model to describe the inhibitory effect of metribuzin concentration (mg ai. kg⁻¹) on earthworm survival (categorical). The paper reports an LC50 of 8.48 mg ai. kg⁻¹ but does not provide a mechanistic pharmacodynamic model (e.g., Emax or kout), effect rates (ke0), or IC50 values.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Samadi_2022`
 - **model family:** `categorical`
 - **driver:** `not_resolved`
@@ -67,6 +71,7 @@ _No second reader extracted anything for this PD record; it is not cross-checked
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

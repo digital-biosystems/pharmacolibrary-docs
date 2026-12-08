@@ -31,6 +31,8 @@ Reig-López J, Cuquerella-Gilabert M, Bandín-Vilar E, Merino-Sanjuán M, Mangas
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_r_ibuprofen kp_r_ibuprofen kabs_r_ibuprofen fu_tissue_r_ibuprofen clint_r_ibuprofen clr_r_ibuprofen theta_q66_cyp2c8_r_ibuprofen theta_q1_cyp2c8_r_ibuprofen theta_q66_cyp2c9_r_ibuprofen theta_q1_cyp2c9_r_ibuprofen theta_q66_cyp2c9_r_ibuprofen_2 theta_q1_cyp2c9_r_ibuprofen_2 theta_clint_ugt1a3_r_ibuprofen theta_clint_ugt1a9_r_ibuprofen theta_clint_ugt2b4_r_ibuprofen theta_clint_ugt2b7_r_ibuprofen"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | MW (g/mol) | MW | 206.29 | g/mol |
@@ -49,6 +51,8 @@ Reig-López J, Cuquerella-Gilabert M, Bandín-Vilar E, Merino-Sanjuán M, Mangas
 | theta_clint_ugt1a9 | theta_clint_ugt1a9 | 2.2 |  |
 | theta_clint_ugt2b4 | theta_clint_ugt2b4 | 0.3 |  |
 | theta_clint_ugt2b7 | theta_clint_ugt2b7 | 8.9 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_ibuprofen/Ibuprofen_ReigLpez2024_r_ibuprofen_value/Ibuprofen_ReigLpez2024_r_ibuprofen_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -173,5 +177,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bibuprofen%5D%20Ibuprofen_ReigLpez2024_r_ibuprofen_value&body=Drug%3A%20ibuprofen%0ARecord%3A%20Ibuprofen_ReigLpez2024_r_ibuprofen_value%0APaper%3A%20Reig-L%C3%B3pez_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ibuprofen/Ibuprofen_ReigLpez2024_r_ibuprofen_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bibuprofen%5D%20Ibuprofen_ReigLpez2024_r_ibuprofen_value&amp;body=Drug%3A%20ibuprofen%0ARecord%3A%20Ibuprofen_ReigLpez2024_r_ibuprofen_value%0APaper%3A%20Reig-L%C3%B3pez_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ibuprofen%2FIbuprofen_ReigLpez2024_r_ibuprofen_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-18 13:17 UTC</sub>

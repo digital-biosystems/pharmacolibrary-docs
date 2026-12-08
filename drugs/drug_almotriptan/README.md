@@ -40,7 +40,7 @@ Almotriptan is a triptan and serotonin receptor agonist used to treat migraines.
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 01:49 | 0:00 | 0/1/0 | 0/0/0 | 0/0/0 | 1,818/73 | einfracz / qwen3.8-27b | 3 | 2/1 | 2/1 | 0 |
+| 2026-12-07 10:00 | 0:01 | 0/1/0 | 0/0/0 | 0/0/0 | 2,309/80 | einfracz / qwen3.8-27b | 3 | 2/1 | 2/1 | 0 |
 
 ## Coverage
 
@@ -60,7 +60,7 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Fleishaker_2003.pdf` | Fleishaker JC et al., Interaction between ketoconazole and al…, Journal of clinical pharmac… (2003) | pgx | 7 | [10.1177/0091270003252242](https://doi.org/10.1177/0091270003252242) | [12723463](https://www.ncbi.nlm.nih.gov/pubmed/12723463) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `McEnroe_2005.pdf` | McEnroe JD et al., Clinical pharmacokinetics of almotripta…, Clinical pharmacokinetics (2005) | pgx | 7 | [10.2165/00003088-200544030-00002](https://doi.org/10.2165/00003088-200544030-00002) | [15762767](https://www.ncbi.nlm.nih.gov/pubmed/15762767) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-12-07 01:49 UTC</sub>
+<sub>queue written 2026-12-07 10:00 UTC</sub>
 
 ## Screened and excluded
 
@@ -75,6 +75,7 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Bou_2001 | irrelevant | 0 | 0 | The study reports in vitro pharmacodynamic data (contractile EC50) rather than quantitative pharmacokinetic disposition parameters. |
 | PGx | Buzzi_2008 | not_relevant | 5 | 0 | The paper is a qualitative review discussing general pharmacogenetic pathways for triptans and does not report specific quantitative PK/PD effects for almotriptan. |
 | popPK | Chryssafidis_2022 | irrelevant | 2 | 0 | The paper models almotriptan data using a general equation but explicitly states that parameter uncertainties prevent reliable determination of any pharmacokinetic parameters, and no numeric values are provided in the text. |
+| popPK | Chryssafidis_2022_PAGE | irrelevant | 2 | 0 | The paper uses almotriptan literature data to validate a modeling method, reporting absorption duration (tau) but explicitly stating that disposition parameters (V, clearance, etc.) were derived without listing the specific numeric values in the provided text. |
 | popPK | Dowson_2004 | irrelevant | 1 | 0 | The paper is a clinical review of efficacy and tolerability that mentions pharmacokinetic properties qualitatively but provides no quantitative disposition parameters. |
 | PD | Dowson_2004 | not_relevant | 2 | 1 | The text is a qualitative review summarizing clinical efficacy and PK properties without providing specific numeric PD parameters (e.g., EC50, Emax) or concentration-effect curves. |
 | PGx | Fleishaker_2000 | not_relevant | 0 | 0 | The study investigates a drug-drug interaction with verapamil, not the effect of a specific gene variant or genotype on almotriptan pharmacokinetics. |

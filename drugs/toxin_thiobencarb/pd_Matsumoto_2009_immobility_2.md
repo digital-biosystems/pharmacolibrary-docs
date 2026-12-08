@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Thiobencarb concentration (mg/L) is linked to binary D. magna immobility; the paper defines LC50 as the concentration causing 50% immobility after 24 or 48 hr and gives no further mechanism. The record lists an LC50 (8 days) of 1.16 mg/L, but that duration and value are not stated in the paper excerpt.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Matsumoto_2009`
 - **model family:** `linear`
 - **driver:** `conc_no_pk`
@@ -51,6 +55,7 @@ Matsumoto K et al., Toxicity of agricultural chemicals in D…, Osaka city medic
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

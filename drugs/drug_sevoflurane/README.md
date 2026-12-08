@@ -14,14 +14,25 @@ Sevoflurane is a halogenated general anesthetic used to induce and maintain unco
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q419394](https://www.wikidata.org/wiki/Q419394), [Wikipedia](https://en.wikipedia.org/wiki/Sevoflurane?oldid=1385076769) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| sevoflurane | parent | 200.055 | C4H3F7O | DrugBank | [5206](https://pubchem.ncbi.nlm.nih.gov/compound/5206) | Morse_2024_PAGE |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Morse_2024_PAGE_reference](drugs/drug_sevoflurane/Sevoflurane_Morse2024_reference.md) | — | 2-compartment (no model) | 9 | James D Morse et al., Sevoflurane Pharmacokinetics and Pharma…, PAGE (2024) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Morse_2024_PAGE_BIS](drugs/drug_sevoflurane/pd_Morse_2024_PAGE_BIS.md) | bispectral index ← sevoflurane · direct sigmoid Emax (Hill) effect | — | James D Morse et al., Sevoflurane Pharmacokinetics and Pharma…, PAGE (2024) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Goel_2019_intravenous_cannulation_attempt_and_movement](drugs/drug_sevoflurane/pd_Goel_2019_intravenous_cannulation_attempt_and_movement.md) | intravenous cannulation attempt and movement ← sevoflurane · categorical (graded) response model | — | Goel N et al., Sevoflurane EC50 for intravenous cannul…, Acta anaesthesiologica Scan… (2019) | [10.1111/aas.13363](https://doi.org/10.1111/aas.13363) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Han_2010_QTc](drugs/drug_sevoflurane/pd_Han_2010_QTc.md) | QTc ← sevoflurane · delayed effect through an effect compartment | — | Han DW et al., Modeling the effect of sevoflurane on c…, Anesthesiology (2010) | [10.1097/ALN.0b013e3181f26d34](https://doi.org/10.1097/ALN.0b013e3181f26d34) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Kang_2021_TV](drugs/drug_sevoflurane/pd_Kang_2021_TV.md) | tidal volume ← sevoflurane · direct sigmoid Emax (Hill) effect | — | Kang P et al., A pharmacodynamic model of tidal volume…, Journal of pharmacokinetics… (2021) | [10.1007/s10928-020-09729-6](https://doi.org/10.1007/s10928-020-09729-6) |
@@ -40,13 +51,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 04:32 | 0:51 | 0/0/0 | 1/4/0 | 0/0/0 | 87,022/3,238 | einfracz / qwen3.8-27b | 15 | 3/3 | 6/0 | 0 |
+| 2026-12-07 07:06 | 3:25 | 1/0/0 | 2/4/0 | 0/0/0 | 35,270/56,859 | einfracz / qwen3.8-27b | 15 | 3/3 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 178 matched, 20 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 1  ·  **relevant:** 1
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -55,9 +66,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Cortínez_2018.pdf` | Cortínez LI et al., Modeling the pharmacokinetics and pharm…, Paediatric anaesthesia (2018) | popPK | 10 | [10.1111/pan.13465](https://doi.org/10.1111/pan.13465) | [30117213](https://pubmed.ncbi.nlm.nih.gov/30117213) | The paper describes a population PK model for sevoflurane in humans, but specific quantitative disposition parameters (like CL or V values) are not explicitly listed in the provided abstract, only derived metrics like half-time and EC50. |
+| `Morse_2024_PAGE.pdf` | James D Morse et al., Sevoflurane Pharmacokinetics and Pharma…, PAGE (2024) | popPK | 10 |  |  | The paper reports a population PK model for sevoflurane in humans with explicit numeric values for clearance, volumes, and intercompartmental clearances. |
 
-<sub>queue written 2026-10-07 04:32 UTC</sub>
+<sub>queue written 2026-12-07 07:03 UTC</sub>
 
 ## Screened and excluded
 
@@ -89,4 +100,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsevoflurane%5D&amp;body=Drug%3A%20sevoflurane%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sevoflurane%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 07:04 UTC</sub>

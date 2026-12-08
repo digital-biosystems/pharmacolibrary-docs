@@ -31,6 +31,8 @@ Li A, Ji S, Yue W, Yan H, Dong F, Ruan C et al. Development of a population phar
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_olanzapine cl_f_olanzapine q_f_olanzapine tlag_olanzapine v_f_olanzapine wt_on_vc_olanzapine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Ka (h–1) | kabs | 2.85 | h–1 | 88.2 (None% RSE) |
@@ -39,6 +41,8 @@ Li A, Ji S, Yue W, Yan H, Dong F, Ruan C et al. Development of a population phar
 | ALAG1 | tlag | 0.877 | h |  |
 | DRUG0 ON Vc/F | V/F | 0.216 |  | 0.174 (None% RSE) |
 | wt_on_vc | wt_on_vc | 0.579 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_olanzapine/Olanzapine_Li2018_reference/Olanzapine_Li2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -136,6 +140,7 @@ Without a unit the value cannot be converted, so the model cannot use it. Extrac
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -147,5 +152,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bolanzapine%5D%20Olanzapine_Li2018_reference&body=Drug%3A%20olanzapine%0ARecord%3A%20Olanzapine_Li2018_reference%0APaper%3A%20Li_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_olanzapine/Olanzapine_Li2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bolanzapine%5D%20Olanzapine_Li2018_reference&amp;body=Drug%3A%20olanzapine%0ARecord%3A%20Olanzapine_Li2018_reference%0APaper%3A%20Li_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_olanzapine%2FOlanzapine_Li2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 02:45 UTC</sub>

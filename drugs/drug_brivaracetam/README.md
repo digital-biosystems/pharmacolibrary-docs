@@ -42,12 +42,13 @@ Brivaracetam is an antiepileptic drug used to treat partial-onset seizures in co
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Pressler_2024_all_patients](drugs/drug_brivaracetam/Brivaracetam_Pressler2024_all_patients.md) | ▶ model + simulator | 1-compartment, oral | 7 | Pressler R et al., Pharmacokinetics and safety of brivarac…, Epilepsia open (2024) | [10.1002/epi4.12875](https://doi.org/10.1002/epi4.12875) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [↳ individual_patient_data](drugs/drug_brivaracetam/Brivaracetam_Pressler2024_individual_patient_data.md) | ▶ model + simulator | 1-compartment, oral | 7 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q27, Q76 — no SI value to build from</sub> | [Schoemaker_2017_2_reference](drugs/drug_brivaracetam/Brivaracetam_Schoemaker2017v2_reference.md) | — | 1-compartment (no model) | 3 | Schoemaker R et al., Brivaracetam population pharmacokinetic…, European journal of clinica… (2017) | [10.1007/s00228-017-2230-6](https://doi.org/10.1007/s00228-017-2230-6) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a descriptive PD paper's PK values, not a model…</sub> | [Schoemaker_2018_reference](drugs/drug_brivaracetam/Brivaracetam_Schoemaker2018_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Schoemaker R et al., Extrapolation of a Brivaracetam Exposur…, Clinical pharmacokinetics (2018) | [10.1007/s40262-017-0597-2](https://doi.org/10.1007/s40262-017-0597-2) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Schoemaker_2018_reference](drugs/drug_brivaracetam/Brivaracetam_Schoemaker2018_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Schoemaker R et al., Extrapolation of a Brivaracetam Exposur…, Clinical pharmacokinetics (2018) | [10.1007/s40262-017-0597-2](https://doi.org/10.1007/s40262-017-0597-2) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Schoemaker_2016_PAGE_seizure_frequency_change_from_baseline](drugs/drug_brivaracetam/pd_Schoemaker_2016_PAGE_seizure_frequency_change_from_baseline.md) | seizure frequency change from baseline ← brivaracetam · disease-progression model | — | Rik Schoemaker et al., Extrapolation of a Brivaracetam Exposur…, PAGE (2016) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 0.90).">mouse</span> | [Brochot_2010_proportion_of_animals_protected_against_convulsions](drugs/drug_brivaracetam/pd_Brochot_2010_proportion_of_animals_protected_against_convuls.md) | proportion of animals protected against convulsions ← brivaracetam · categorical (graded) response model | — | Brochot A et al., Physiologically based pharmacokinetic/p…, Basic & clinical pharmacolo… (2010) | [10.1111/j.1742-7843.2009.00536.x](https://doi.org/10.1111/j.1742-7843.2009.00536.x) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Schoemaker_2016_daily_seizure_counts](drugs/drug_brivaracetam/pd_Schoemaker_2016_daily_seizure_counts.md) | daily seizure counts ← brivaracetam · categorical (graded) response model | — | Schoemaker R et al., Brivaracetam Population Pharmacokinetic…, Journal of clinical pharmac… (2016) | [10.1002/jcph.761](https://doi.org/10.1002/jcph.761) |
 
@@ -63,7 +64,7 @@ Brivaracetam is an antiepileptic drug used to treat partial-onset seizures in co
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 07:07 | 13:36 | 4/0/0 | 2/0/0 | 0/0/0 | 350,129/24,305 | einfracz / qwen3.8-27b | 23 | 4/16 | 23/0 | 0 |
+| 2026-12-07 18:47 | 0:10 | 4/0/0 | 3/0/0 | 0/0/0 | 5,972/1,195 | einfracz / qwen3.8-27b | 23 | 4/16 | 23/0 | 0 |
 
 ## Coverage
 
@@ -71,21 +72,6 @@ Brivaracetam is an antiepileptic drug used to treat partial-onset seizures in co
 - **screened:** 3  ·  **relevant:** 3
 - **records:** 4  ·  extracted 0  ·  needs review 4  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Schoemaker_2016.pdf` | Schoemaker R et al., Brivaracetam Population Pharmacokinetic…, Journal of clinical pharmac… (2016) | popPK | 10 | [10.1002/jcph.761](https://doi.org/10.1002/jcph.761) | [27146213](https://pubmed.ncbi.nlm.nih.gov/27146213) | The study describes a population PK model for brivaracetam in humans, but the abstract provided contains no specific numeric parameter values (e.g., CL, V) which are likely in the full text or supplementary materials not included here. |
-| `Jukier_2024.pdf` | Jukier T et al., Single intravenous and oral dose pharma…, Journal of veterinary pharm… (2024) | popPK | 9 | [10.1111/jvp.13473](https://doi.org/10.1111/jvp.13473) | [39018069](https://pubmed.ncbi.nlm.nih.gov/39018069) | The paper reports quantitative non-compartmental pharmacokinetic parameters (Cmax, Tmax, AUC, t1/2, bioavailability) for brivaracetam in healthy cats. |
-| `Daripelli_2026.pdf` | Daripelli S et al., Model-based steady state pharmacokineti…, Xenobiotica; the fate of fo… (2026) | popPK | 8 | [10.1080/00498254.2026.2637031](https://doi.org/10.1080/00498254.2026.2637031) | [41744318](https://pubmed.ncbi.nlm.nih.gov/41744318) | The study reports PK parameters (clearance, distribution, steady-state concentration) for brivaracetam in mice, but specific numeric values for brivaracetam's clearance or volume are not explicitly listed in the provided text (only relative rankings and a target Css of 60 ng/mL). |
-| `Schoemaker_2017.pdf` | Schoemaker R et al., Evaluation of brivaracetam efficacy as…, Epilepsy research (2017) | popPK | 8 | [10.1016/j.eplepsyres.2017.09.014](https://doi.org/10.1016/j.eplepsyres.2017.09.014) | [28982069](https://pubmed.ncbi.nlm.nih.gov/28982069) | The paper describes an extension of a population PK model for brivaracetam and reports the model structure, but no specific numeric parameter values (CL, V, etc.) are present in the provided evidence. |
-| `Schoemaker_2024.pdf` | Schoemaker R et al., Brivaracetam exposure-response predicti…, Epilepsy research (2024) | popPK | 8 | [10.1016/j.eplepsyres.2024.107332](https://doi.org/10.1016/j.eplepsyres.2024.107332) | [38518434](https://pubmed.ncbi.nlm.nih.gov/38518434) | The paper reports a population PK/PD model for brivaracetam in pediatric patients, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence, which contains only dosing recommendations and qualitative descriptions. |
-| `Liu_2026.pdf` | Liu XQ et al., Bayesian-Based Pharmacokinetic Framewor…, Journal of medical Internet… (2026) | popPK | 6 | [10.2196/77917](https://doi.org/10.2196/77917) | [41493949](https://pubmed.ncbi.nlm.nih.gov/41493949) | The study uses validated population PK models for brivaracetam for adherence simulation, but the specific numeric parameter values are not explicitly listed in the provided text and are likely embedded in the simulation code or supplementary materials. |
-
-<sub>queue written 2026-10-07 07:03 UTC</sub>
 
 ## Screened and excluded
 
@@ -118,6 +104,7 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Ruijs_2022 | irrelevant | 0 | 0 | The study focuses on transcranial magnetic stimulation (TMS) biomarkers for levetiracetam, valproic acid, and lorazepam, and does not study brivaracetam or report brivaracetam PK parameters. |
 | popPK | Schoedel_2018 | irrelevant | 0 | 0 | The study evaluates abuse potential and subjective effects (VAS/ARCI scales) rather than pharmacokinetic parameters, and no PK values are reported. |
 | popPK | Schoemaker_2016 | relevant | 10 | 0 | The study describes a population PK model for brivaracetam in humans, but the abstract provided contains no specific numeric parameter values (e.g., CL, V) which are likely in the full text or supplementary materials not included here. |
+| popPK | Schoemaker_2016_PAGE | irrelevant | 3 | 0 | The paper focuses on PD modeling and dose prediction for children using a previously developed PK model, without reporting specific quantitative PK parameter values (e.g., CL, V) in the provided evidence. |
 | popPK | Schoemaker_2017 | relevant | 8 | 0 | The paper describes an extension of a population PK model for brivaracetam and reports the model structure, but no specific numeric parameter values (CL, V, etc.) are present in the provided evidence. |
 | popPK | Schoemaker_2018 | relevant | 7 | 2 | The paper develops a PK/PD model for brivaracetam in humans, but the quantitative PK parameters (CL, V) for brivaracetam are not explicitly listed in the provided text (only levetiracetam PK parameters are shown in the table); brivaracetam PK values are referenced from a previous study [12] or embedded in the PD model description without explicit numeric CL/V lines for the subject drug. |
 | popPK | Schoemaker_2024 | relevant | 8 | 1 | The paper reports a population PK/PD model for brivaracetam in pediatric patients, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence, which contains only dosing recommendations and qualitative descriptions. |

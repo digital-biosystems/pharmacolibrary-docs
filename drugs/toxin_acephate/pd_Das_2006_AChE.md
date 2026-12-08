@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> The record identifies acephate as the driver for the inhibition of acetylcholinesterase (AChE) activity, with an IC50 value of 4.0 µM. The specific mechanism, effect compartment details, and rate constants (e.g., kin, kout, ke0) are not described in the provided record or excerpts.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Das_2006`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

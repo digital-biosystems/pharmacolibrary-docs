@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Record rejected because the MEHP metabolite is orphaned and BDE-47 clearance is 0.34 L/kg/h for an HCH study.
 
 <div class="pk-model-meta" hidden drug="Hexachlorocyclohexane, technical Grade" model-id="HexachlorocyclohexaneTechnicalGrade_Gayrard2021_bde_47_mean" status="rejected" stale="false" population="rabbits" measured-compound="β-Hexachlorocyclohexane" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -57,9 +57,13 @@ Gayrard V, Moreau J, Picard-Hagen N, Helies V, Marchand P, Antignac JP et al. Us
 
 ### Reviewer guidance
 
+**Record rejected because the MEHP metabolite is orphaned and BDE-47 clearance is 0.34 L/kg/h for an HCH study.**
+
+The metabolite MEHP is linked to DEHP, but neither compound is the measured drug, β-hexachlorocyclohexane, leaving the structure unreachable from the dose. All extracted parameters, including clearance of 0.34 L/kg/h, are attributed to BDE-47 rather than the studied HCH. One reported unit could not be converted to standard units, so that parameter lacked a valid value. Extracted — 2,2′,4,4′-tetrabromodiphenyl ether (BDE-47): Fab 0.96, CL 0.34 L/kg/h, V2 39 L/kg, AUC 29 μmol×h/L, AUC/dose 2.97 μmol×h/L per μmol/kg BW, Vss 45 L/kg, t1/2z 163 h, MRT 133 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has β-Hexachlorocyclohexane, the second reading β-HCH; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

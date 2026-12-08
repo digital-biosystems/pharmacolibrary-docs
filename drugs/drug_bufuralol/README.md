@@ -30,7 +30,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 09:50 | 12:51 | 0/0/0 | 0/0/0 | 0/0/0 | 341,413/15,963 | einfracz / qwen3.8-27b | 23 | 4/12 | 23/0 | 0 |
+| 2026-12-07 17:39 | 0:02 | 0/0/0 | 0/0/0 | 0/0/0 | 2,210/152 | einfracz / qwen3.8-27b | 23 | 4/12 | 23/0 | 0 |
 
 ## Coverage
 
@@ -41,16 +41,10 @@ _not available_
 
 ## Full-text requests
 
-_46 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_40 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Francis_1982.pdf` | Francis RJ et al., Kinetics and metabolism of (+)-, (-)- a…, European journal of clinica… (1982) | popPK | 10 | [10.1007/BF00637501](https://doi.org/10.1007/BF00637501) | [6130953](https://pubmed.ncbi.nlm.nih.gov/6130953) | The study reports qualitative PK parameters (clearance, half-life, AUC) for bufuralol in humans, but no specific numeric values are provided in the evidence. |
-| `Dayer_1982.pdf` | Dayer P et al., The genetic control of bufuralol metabo…, European journal of drug me… (1982) | popPK | 9 | [10.1007/BF03189547](https://doi.org/10.1007/BF03189547) | [6121708](https://pubmed.ncbi.nlm.nih.gov/6121708) | The study reports specific quantitative pharmacokinetic parameters for bufuralol, including elimination half-life (2.7 h) and bioavailability (46%). |
-| `Balant_1983.pdf` | Balant LP et al., Consequences of renal insufficiency on…, International journal of cl… (1983) | popPK | 8 |  | [6147317](https://pubmed.ncbi.nlm.nih.gov/6147317) | The paper reports that pharmacokinetic parameters (clearance, AUC) for bufuralol were determined in human subjects with renal insufficiency, but the specific numeric values are not provided in the text. |
-| `Dayer_1986.pdf` | Dayer P et al., Stereo- and regioselectivity of hepatic…, European journal of clinica… (1986) | popPK | 8 | [10.1007/BF00981130](https://doi.org/10.1007/BF00981130) | [2878813](https://pubmed.ncbi.nlm.nih.gov/2878813) | The study reports qualitative pharmacokinetic findings and a single isomeric ratio (1.84) but lacks explicit numeric values for standard disposition parameters like clearance, volume, or half-life. |
-| `Dayer_1985.pdf` | Dayer P et al., Effect of oxidative polymorphism (debri…, European journal of clinica… (1985) | popPK | 7 | [10.1007/BF00543330](https://doi.org/10.1007/BF00543330) | [2861095](https://pubmed.ncbi.nlm.nih.gov/2861095) | The study reports pharmacokinetics of bufuralol in humans but provides no quantitative disposition parameters (clearance, volume, half-life) in the text; it only mentions a bioavailability value of 43%. |
-| `Balant_1980.pdf` | Balant L et al., Influence of renal failure on the hepat…, Journal of pharmacokinetics… (1980) | popPK | 5 | [10.1007/BF01059544](https://doi.org/10.1007/BF01059544) | [6114166](https://pubmed.ncbi.nlm.nih.gov/6114166) | The abstract describes qualitative trends (increased AUC, decreased presystemic biotransformation) but does not provide any specific quantitative values for clearance, volume of distribution, or half-life in the provided text. |
 | `Chatterjee_2003.pdf` | Chatterjee P et al., Human cytochrome p450 inhibition and me…, Drug metabolism and disposi… (2003) | pd | 5 | [10.1124/dmd.31.11.1391](https://doi.org/10.1124/dmd.31.11.1391) | [14570772](https://www.ncbi.nlm.nih.gov/pubmed/14570772) | metadata signals extractable PD data (IC50) |
 | `Hu_2016.pdf` | Hu SX et al., Assessment of inhibition of porcine hep…, Veterinary journal (London,… (2016) | pd | 5 | [10.1016/j.tvjl.2016.03.011](https://doi.org/10.1016/j.tvjl.2016.03.011) | [27053015](https://www.ncbi.nlm.nih.gov/pubmed/27053015) | metadata signals extractable PD data (IC50) |
 | `Emoto_2005.pdf` | Emoto C et al., In vitro inhibitory effect of 1-aminobe…, Drug metabolism and pharmac… (2005) | pd | 4 | [10.2133/dmpk.20.351](https://doi.org/10.2133/dmpk.20.351) | [16272753](https://www.ncbi.nlm.nih.gov/pubmed/16272753) | metadata signals extractable PD data (IC50) |
@@ -92,7 +86,7 @@ _46 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Sandee_2010.pdf` | Sandee D et al., Effects of genetic variants of human P4…, Pharmacogenetics and genomi… (2010) | pgx | 5 | [10.1097/FPC.0b013e32833f4f9b](https://doi.org/10.1097/FPC.0b013e32833f4f9b) | [20940534](https://www.ncbi.nlm.nih.gov/pubmed/20940534) | metadata signals extractable PGX data (CYP2D6) |
 | `Uno_2015.pdf` | Uno Y et al., CYP2D44 polymorphisms in cynomolgus and…, Molecular biology reports (2015) | pgx | 5 | [10.1007/s11033-015-3863-0](https://doi.org/10.1007/s11033-015-3863-0) | [25682269](https://www.ncbi.nlm.nih.gov/pubmed/25682269) | metadata signals extractable PGX data (CYP2D44) |
 
-<sub>queue written 2026-10-22 09:47 UTC</sub>
+<sub>queue written 2026-12-07 17:39 UTC</sub>
 
 ## Screened and excluded
 
@@ -129,6 +123,8 @@ _46 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Distlerath_1985 | not_relevant | 2 | 0 | The paper characterizes the P-450 enzyme forms that metabolize bufuralol but does not report in vivo pharmacokinetic or pharmacodynamic parameters (e.g., AUC, clearance) in relation to genetic variants. |
 | PGx | Don_2020 | not_relevant | 1 | 1 | The paper focuses on computational simulations (Metadynamics/QM/MM) of CYP2D6 enzyme kinetics and does not report in vivo clinical data for bufuralol pharmacokinetics or pharmacodynamics. |
 | PGx | Fasinu_2013 | not_relevant | 0 | 0 | The paper discusses herb-drug interactions for Hypoxis hemerocallidea and does not mention bufuralol or any pharmacogenomic effects. |
+| popPK | Feng_2017_PAGE | irrelevant | 1 | 0 | This is a methodological study using virtual PBPK simulations for CYP2D6 phenotype classification; it does not report specific quantitative PK parameters (CL, V, etc.) for bufuralol in a real cohort, only general simulation results. |
+| PGx | Feng_2017_PAGE | not_relevant | 2 | 1 | The study presents a modeling methodology for subpopulation classification using simulated (PBPK) data; it does not report specific quantitative pharmacokinetic parameter changes for bufuralol derived from clinical data. |
 | popPK | Floby_2009 | irrelevant | 1 | 8 | The study reports in-vitro intrinsic metabolic clearance (CLint) of bufuralol in human hepatocytes, which is a mechanistic assay parameter and not a quantitative disposition parameter (like CL, Vd, or t1/2) from a PK study in vivo. |
 | PGx | Fonne-Pfister_1987 | not_relevant | 0 | 0 | The paper reports that MPTP competitively inhibits the CYP2D6 isozyme responsible for bufuralol metabolism, but it does not report the effect of the debrisoquine/bufuralol genotype on a specific PK/PD parameter of bufuralol. |
 | PGx | Fonne-Pfister_1988 | not_relevant | 5 | 0 | The paper discusses the genetic polymorphism (P-450dbl) and its effect on bufuralol metabolism in the context of identifying drug substrates/inhibitors, but it does not report specific pharmacokinetic or pharmacodynamic parameter changes in humans resulting from the genotype. |
@@ -234,5 +230,5 @@ _46 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbufuralol%5D&body=Drug%3A%20bufuralol%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_bufuralol/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbufuralol%5D&amp;body=Drug%3A%20bufuralol%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bufuralol%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Penoxsulam dose (g a.i. ha−1) inhibits above-ground dry weight in Echinochloa crus-galli via a four-parameter log-logistic (sigmoid Emax) model, where the GR50 is defined as the dose causing a 50% reduction in dry weight. For the susceptible YN-S population, the GR50 is 2.76 g a.i. ha−1, with resistant populations exhibiting GR50 values of 27.26, 23.91, and 164.81 g a.i. ha−1.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Sun_2024`
 - **model family:** `sigmoid_emax`
 - **driver:** `dose_only`
@@ -60,6 +64,7 @@ _No second reader extracted anything for this PD record; it is not cross-checked
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

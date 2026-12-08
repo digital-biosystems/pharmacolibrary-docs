@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Pentachlorophenol&quot;,&quot;href&quot;:&quot;drugs/toxin_pentachlorophenol/&quot;},{&quot;label&quot;:&quot;Tjeerdema_1992 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pentachlorophenol_Benner1993_reference&quot;,&quot;label&quot;:&quot;Benner_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_pentachlorophenol/Pentachlorophenol_Benner1993_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pentachlorophenol_Nuutinen2003_reference&quot;,&quot;label&quot;:&quot;Nuutinen_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_pentachlorophenol/Pentachlorophenol_Nuutinen2003_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pentachlorophenol_Reigner1991_reference&quot;,&quot;label&quot;:&quot;Reigner_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_pentachlorophenol/Pentachlorophenol_Reigner1991_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pentachlorophenol_Reigner1992v2_reference&quot;,&quot;label&quot;:&quot;Reigner_1992_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_pentachlorophenol/Pentachlorophenol_Reigner1992v2_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pentachlorophenol_Nuutinen2003_reference&quot;,&quot;label&quot;:&quot;Nuutinen_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_pentachlorophenol/Pentachlorophenol_Nuutinen2003_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pentachlorophenol_Reigner1992v2_reference&quot;,&quot;label&quot;:&quot;Reigner_1992_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_pentachlorophenol/Pentachlorophenol_Reigner1992v2_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pentachlorophenol_Benner1993_reference&quot;,&quot;label&quot;:&quot;Benner_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_pentachlorophenol/Pentachlorophenol_Benner1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pentachlorophenol_Reigner1991_reference&quot;,&quot;label&quot;:&quot;Reigner_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_pentachlorophenol/Pentachlorophenol_Reigner1991_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The pentachlorophenol record was rejected because it contains only a tmax value of 5 h and lacks any kinetic quantity such as half-life or clearance.
 
 <div class="pk-model-meta" hidden drug="Pentachlorophenol" model-id="Pentachlorophenol_Tjeerdema1992_reference" status="rejected" stale="false" population="red abalone" measured-compound="pentachlorophenol" parameterization="mechanistic" topology="1C"></div>
 
@@ -51,9 +51,13 @@ Tjeerdema RS, Crosby DG. Disposition and biotransformation of pentachlorophenol 
 
 ### Reviewer guidance
 
+**The pentachlorophenol record was rejected because it contains only a tmax value of 5 h and lacks any kinetic quantity such as half-life or clearance.**
+
+The only parameter in this record is a time-to-maximum concentration (tmax) of 5 hours for pentachlorophenol, which is not a kinetic quantity. The record was built from the abstract alone, so it contains no half-life, rate constant, volume, or clearance. A second reader disagreed with the record's null values for exposed to and recovery period, but the primary cause of rejection remains the absence of kinetic parameters. Extracted — pentachlorophenol: tmax 5 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of exposed to: this record has none, the second reading 1.2; it also differs on 2 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

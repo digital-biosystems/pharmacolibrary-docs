@@ -42,7 +42,7 @@ Naloxone is a morphinan alkaloid and opioid receptor antagonist used to treat op
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 17:13 | 12:47 | 1/1/0 | 0/0/0 | 0/0/0 | 205,988/34,753 | ollama / qwen3.8:27b-mtp-q8_0 | 12 | 4/8 | 10/2 | 1 |
+| 2026-12-07 09:11 | 0:01 | 1/1/0 | 0/0/0 | 0/0/0 | 1,903/73 | einfracz / qwen3.8-27b | 12 | 4/8 | 10/2 | 1 |
 
 ## Coverage
 
@@ -53,11 +53,10 @@ Naloxone is a morphinan alkaloid and opioid receptor antagonist used to treat op
 
 ## Full-text requests
 
-_10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Dowling_2008.pdf` | Dowling J et al., Population pharmacokinetics of intraven…, Therapeutic drug monitoring (2008) | popPK | 10 | [10.1097/FTD.0b013e3181816214](https://doi.org/10.1097/FTD.0b013e3181816214) | [18641540](https://pubmed.ncbi.nlm.nih.gov/18641540) | The paper reports a population pharmacokinetic model for naloxone in humans with all numeric parameter values (CL, V, Q, Ka) explicitly listed in the abstract. |
 | `Oh_2024.pdf` | Oh M et al., Machine Learned Classification of Ligan…, ACS chemical neuroscience (2024) | pd | 5 | [10.1021/acschemneuro.4c00212](https://doi.org/10.1021/acschemneuro.4c00212) | [38990780](https://www.ncbi.nlm.nih.gov/pubmed/38990780) | metadata signals extractable PD data (Emax) |
 | `Long_2014.pdf` | Long Z et al., Amide alkaloids from Scopolia tangutica, Planta medica (2014) | pd | 4 | [10.1055/s-0034-1382961](https://doi.org/10.1055/s-0034-1382961) | [25127021](https://www.ncbi.nlm.nih.gov/pubmed/25127021) | metadata signals extractable PD data (EC50) |
 | `Crist_2018.pdf` | Crist RC et al., Pharmacogenetic analysis of opioid depe…, The American journal of dru… (2018) | pgx | 8 | [10.1080/00952990.2017.1420795](https://doi.org/10.1080/00952990.2017.1420795) | [29333880](https://www.ncbi.nlm.nih.gov/pubmed/29333880) | metadata signals extractable PGX data (CYP1A2, PK/PD-context) |
@@ -68,7 +67,7 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Ershad_2020.pdf` | Ershad M et al., Opioid Toxidrome Following Grapefruit J…, Journal of addiction medici… (2020) | pgx | 7 | [10.1097/ADM.0000000000000535](https://doi.org/10.1097/ADM.0000000000000535) | [31206401](https://www.ncbi.nlm.nih.gov/pubmed/31206401) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Grahl_2025.pdf` | Grahl J et al., Pharmacogenetic Evaluation of Hospitali…, Hospital pharmacy (2025) | pgx | 5 | [10.1177/00185787251339360](https://doi.org/10.1177/00185787251339360) | [40406364](https://www.ncbi.nlm.nih.gov/pubmed/40406364) | metadata signals extractable PGX data (CYP1A2) |
 
-<sub>queue written 2026-10-04 17:02 UTC</sub>
+<sub>queue written 2026-12-07 09:11 UTC</sub>
 
 ## Screened and excluded
 
@@ -79,6 +78,7 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Al-Huniti_2016_2 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics and exposure-response modeling of naloxegol, not naloxone. |
 | popPK | Algera_2019 | irrelevant | 2 | 0 | This is a review article discussing PKPD modeling concepts for opioid reversal without reporting original quantitative disposition parameters for naloxone. |
 | PD | Algera_2019 | not_relevant | 2 | 0 | The text is a review abstract that describes the types of PK/PD models used in the literature but does not report specific numeric PD parameters or extractable concentration-effect data for naloxone. |
+| popPK | Alimpertis_2023_PAGE | irrelevant | 0 | 0 | The paper is a methodological review discussing a new absorption concept and mentions naloxone only as a comparator example for intramuscular/intranasal administration without reporting specific quantitative PK parameters for it. |
 | PGx | Bright_2021 | not_relevant | 0 | 0 | The study focuses on genetic risk scores for opioid addiction (OUD) and does not report pharmacokinetic or pharmacodynamic parameters of naloxone. |
 | PGx | Bruce_2011 | not_relevant | 0 | 0 | The study investigates a drug-drug interaction (tipranavir/ritonavir) on buprenorphine metabolism, not a pharmacogenomic effect of a gene variant on naloxone. |
 | PGx | Busch_2018 | not_relevant | 0 | 0 | The paper describes an analytical method for quantifying naloxone glucuronide in intestinal microsomes but does not report any pharmacogenomic effects (gene variants) on PK or PD parameters. |
@@ -132,5 +132,5 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnaloxone%5D&body=Drug%3A%20naloxone%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_naloxone/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnaloxone%5D&amp;body=Drug%3A%20naloxone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_naloxone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-04 17:02 UTC</sub>

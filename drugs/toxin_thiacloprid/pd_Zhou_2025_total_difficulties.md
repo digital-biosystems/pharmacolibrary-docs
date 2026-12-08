@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> The record identifies thiacloprid concentration (μg/g Cr) as the driver for the measured SDQ total-difficulties score. The paper excerpts do not specify a mechanism or report thiacloprid-specific potency or rate parameters.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Zhou_2025`
 - **model family:** `linear`
 - **driver:** `not_resolved`

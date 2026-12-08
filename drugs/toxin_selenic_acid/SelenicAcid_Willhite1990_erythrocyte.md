@@ -35,6 +35,8 @@ Willhite CC, Ferm VH, Zeise L. Route-dependent pharmacokinetics, distribution, a
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_selenium_75se auc_selenium_75se kel_selenium_75se t1_2z_selenium_75se cl_selenium_75se"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (μmol/kg) | Cmax | 76 | μmol/kg |
@@ -42,6 +44,8 @@ Willhite CC, Ferm VH, Zeise L. Route-dependent pharmacokinetics, distribution, a
 | Ke (hr⁻¹) | kel | 0.34 | hr⁻¹ |
 | t1/2 (hr) | t1/2z | 2.0 | hr |
 | Clearance (g/hr) | CL | 41 | g/hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_selenic_acid/SelenicAcid_Willhite1990_erythrocyte/SelenicAcid_Willhite1990_erythrocyte_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -137,5 +141,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bselenic_acid%5D%20SelenicAcid_Willhite1990_erythrocyte&body=Drug%3A%20selenic_acid%0ARecord%3A%20SelenicAcid_Willhite1990_erythrocyte%0APaper%3A%20Willhite_1990%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_selenic_acid/SelenicAcid_Willhite1990_erythrocyte%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bselenic_acid%5D%20SelenicAcid_Willhite1990_erythrocyte&amp;body=Drug%3A%20selenic_acid%0ARecord%3A%20SelenicAcid_Willhite1990_erythrocyte%0APaper%3A%20Willhite_1990%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_selenic_acid%2FSelenicAcid_Willhite1990_erythrocyte%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-08 22:46 UTC</sub>

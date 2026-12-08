@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 400 mg oral (J01MA14)",
+ "model_id": "Moxifloxacin_Hong2015_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.4014314
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.277777777777778e-06,
+  "F": 1.0,
+  "MM": 0.4014314,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0024714285714285715,
+  "VdpPerKg": 0.0006728571428571429,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0004,
+  "k12": 1.5611111111111112e-06,
+  "k21": 1.5611111111111112e-06,
+  "ka": 0.004638888888888889,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 1537.225683866972
+ },
+ "reference_peaks": {
+  "C_central": 0.002237765286199167
+ },
+ "stop_time": 259200.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

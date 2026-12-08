@@ -43,6 +43,7 @@ Molnupiravir is an antiviral medication used to treat severe respiratory illness
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span> | [Chi_2026_GGNNV_propagation_in_GB_cells](drugs/drug_molnupiravir/pd_Chi_2026_GGNNV_propagation_in_GB_cells.md) | GGNNV propagation in GB cells ← Molnupiravir · inhibition effect | — | Chi CK et al., Molnupiravir: A Prodrug of the Ribonucl…, Journal of fish diseases (2026) | [10.1111/jfd.70121](https://doi.org/10.1111/jfd.70121) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [TranNguyen_2024_PAGE_viral_production_from_infected_cells](drugs/drug_molnupiravir/pd_TranNguyen_2024_PAGE_viral_production_from_infected_cells.md) | viral production from infected cells ← molnupiravir · direct Emax (saturable) effect | — | Bach Tran Nguyen et al., Mechanistic model of antibody response,…, PAGE (2024) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zhang_2026_PAGE_spike_antibody_responses](drugs/drug_molnupiravir/pd_Zhang_2026_PAGE_spike_antibody_responses.md) | spike antibody responses ← molnupiravir · model not identified | — | Shengyuan Zhang et al., Mechanistic Modelling of SARS-CoV-2 Vir…, PAGE (2026) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zhang_2026_PAGE_viral_load](drugs/drug_molnupiravir/pd_Zhang_2026_PAGE_viral_load.md) | viral load ← molnupiravir · disease-progression model | — | Shengyuan Zhang et al., Mechanistic Modelling of SARS-CoV-2 Vir…, PAGE (2026) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Chawla_2023_hospitalization](drugs/drug_molnupiravir/pd_Chawla_2023_hospitalization.md) | hospitalization (COVID-19 clinical outcome) ← β-D-N4-hydroxycytidine (NHC) · direct Emax (saturable) effect | — | Chawla A et al., Factors Influencing COVID-19 Risk: Insi…, Clinical pharmacology and t… (2023) | [10.1002/cpt.2895](https://doi.org/10.1002/cpt.2895) |
@@ -59,7 +60,7 @@ Molnupiravir is an antiviral medication used to treat severe respiratory illness
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:31 | 0:08 | 2/1/0 | 3/1/0 | 0/0/0 | 7,940/1,314 | einfracz / qwen3.8-27b | 10 | 0/10 | 10/0 | 0 |
+| 2026-12-07 10:46 | 0:01 | 2/1/0 | 4/1/0 | 0/0/0 | 2,328/83 | einfracz / qwen3.8-27b | 10 | 0/10 | 10/0 | 0 |
 
 ## Coverage
 
@@ -84,6 +85,8 @@ Molnupiravir is an antiviral medication used to treat severe respiratory illness
 | popPK | Li_2022 | irrelevant | 1 | 1 | This is an in vitro/in vivo antiviral efficacy study; no PK disposition parameters (CL, V, ka, half-life, model) are reported, and the only PK mention (Cmax) refers to a figure not included. |
 | popPK | Liu_2025 | irrelevant | 0 | 0 | This is an in-vitro/in-vivo efficacy study of molnupiravir against influenza; no PK disposition parameters (CL, V, ka, half-life, or PK model) for molnupiravir are reported. |
 | popPK | Malune_2025 | irrelevant | 0 | 0 | In silico drug-discovery study of RdRp inhibitors; molnupiravir is only mentioned as an approved comparator, with no PK parameters. |
+| popPK | Mishra_2024_PAGE | relevant | 5 | 4 | The paper reports a PBPK model for molnupiravir with specific predicted Cmax values (11.73-18.83 µM), but it lacks the primary disposition parameters (CL, V, ka) and appears to be a simulation/poster study rather than a primary clinical or preclinical PK study. |
+| popPK | Saleh_2022_PAGE | irrelevant | 4 | 1 | The paper is a simulation study comparing multiple drugs (including molnupiravir) for CNS distribution, reporting qualitative outcomes (e.g., "below EC90") rather than quantitative population PK parameter estimates for molnupiravir. |
 | popPK | Wang_2023 | irrelevant | 0 | 0 | The paper is an in-vitro pharmacodynamic study on coronavirus replication and drug interactions, not a pharmacokinetic study, and reports no disposition parameters (CL, V, etc.) for molnupiravir. |
 | PGx | Wang_2023 | not_relevant | 0 | 0 | The study investigates drug-drug interactions between immunosuppressants and antivirals in cell models, containing no genetic or pharmacogenomic data. |
 

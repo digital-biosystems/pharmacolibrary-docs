@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete; aUC has no unit (+1 more).
+> This paper's disposition core is incomplete; the clearance plausibility check could not be computed.
 
 <div class="pk-model-meta" hidden drug="codeine" model-id="Codeine_Findlay1986_reference" status="needs_review" stale="false" population="healthy male subjects" measured-compound="codeine" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -17,7 +17,7 @@ Findlay JW, Fowle AS, Butz RF, Jones EC, Weatherley BC, Welch RM et al. Comparat
 
 ## Population and dosing
 
-**Population:** healthy adults · condition healthy · age group adult.
+**Population:** healthy male subjects · condition healthy · age group adult · n = 10.
 
 **Dosing:** 15, 30, 60 mg, oral, single.
 
@@ -31,13 +31,13 @@ Findlay JW, Fowle AS, Butz RF, Jones EC, Weatherley BC, Welch RM et al. Comparat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cmax_codeine tmax_codeine auc_codeine cl_codeine v_codeine tlag_codeine"></div>
+<div class="pk-prov-rows" hidden data-keys="cmax_codeine tmax_codeine auct_codeine cl_codeine v_codeine tlag_codeine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| Cmax (ng ml-1) | Cmax | 57.1 | ng ml-1 |
-| tmax (h) | tmax | 5.8 | h |
-| AUC* (ng ml-1 h) | AUC | 929 | ng ml-1 h |
+| Cmax (ng ml-1) | Cmax | 50.7 | ng ml-1 |
+| tmax (h) | tmax | 5.5 | h |
+| AUC* (ng ml-1 h) | AUCt | 933 | ng ml-1 h |
 | clearance (CL/F) | CL | 1286 | ml min-1 |
 | mean volume of distribution | V | 6.0 | L/kg |
 | tlapo | tlag | 2.35 | (h) |
@@ -46,7 +46,7 @@ Findlay JW, Fowle AS, Butz RF, Jones EC, Weatherley BC, Welch RM et al. Comparat
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,11 +56,11 @@ Findlay JW, Fowle AS, Butz RF, Jones EC, Weatherley BC, Welch RM et al. Comparat
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete; aUC has no unit (+1 more).**
+**This paper's disposition core is incomplete; the clearance plausibility check could not be computed.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Guay_1987, Persson_1992) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — codeine: Cmax 57.1 ng ml-1, tmax 5.8 h, AUC 929 ng ml-1 h, CL 1.29e+03 ml min-1, V 6 L/kg, tlag 2.35 (h).
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Guay_1987, Persson_1992) cannot stand in for this paper's evidence. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — codeine: Cmax 50.7 ng ml-1, tmax 5.5 h, AUCt 933 ng ml-1 h, CL 1.29e+03 ml min-1, V 6 L/kg, tlag 2.35 (h).
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has mechanistic, the second reading apparent; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has mechanistic, the second reading apparent; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -68,9 +68,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| Cmax (ng ml-1) | `Q32` · Cmax | 57.1 | ng ml-1 |  |  | ng/ml | exact (1) | Findlay_1986_table_2:row0:col1, Findlay_1986_table_2:row0:col4, Findlay_1986_table_2:row1:col1, Findlay_1986_table_2:row1:col4, Findlay_1986_table_2:row2:col1, Findlay_1986_table_2:row2:col4, Findlay_1986_table_2:row3:col1, Findlay_1986_table_2:row3:col4, Findlay_1986_table_2:row4:col1, Findlay_1986_table_2:row4:col4, Findlay_1986_table_2:row5:col1, Findlay_1986_table_2:row5:col4, Findlay_1986_table_2:row6:col1, Findlay_1986_table_2:row6:col4, Findlay_1986_table_2:row7:col1, Findlay_1986_table_2:row7:col4, Findlay_1986_table_3:row0:col1, Findlay_1986_table_3:row0:col4, Findlay_1986_table_3:row1:col1, Findlay_1986_table_3:row1:col4, Findlay_1986_table_3:row2:col1, Findlay_1986_table_3:row2:col4, Findlay_1986_table_3:row3:col1, Findlay_1986_table_3:row3:col4, Findlay_1986_table_3:row4:col1, Findlay_1986_table_3:row4:col4, Findlay_1986_table_3:row5:col1, Findlay_1986_table_3:row5:col4, Findlay_1986_table_3:row6:col1, Findlay_1986_table_3:row6:col4, Findlay_1986_table_3:row7:col1, Findlay_1986_table_3:row7:col4 |
-| tmax (h) | `Q56` · tmax | 5.8 | h | 2.088e+04 | s | h | exact (1) | Findlay_1986_table_2:row0:col2, Findlay_1986_table_2:row0:col5, Findlay_1986_table_2:row1:col2, Findlay_1986_table_2:row1:col5, Findlay_1986_table_2:row2:col2, Findlay_1986_table_2:row2:col5, Findlay_1986_table_2:row3:col2, Findlay_1986_table_2:row3:col5, Findlay_1986_table_2:row4:col2, Findlay_1986_table_2:row4:col5, Findlay_1986_table_2:row5:col2, Findlay_1986_table_2:row5:col5, Findlay_1986_table_2:row6:col2, Findlay_1986_table_2:row6:col5, Findlay_1986_table_2:row7:col2, Findlay_1986_table_2:row7:col5, Findlay_1986_table_3:row0:col2, Findlay_1986_table_3:row0:col5, Findlay_1986_table_3:row1:col2, Findlay_1986_table_3:row1:col5, Findlay_1986_table_3:row2:col2, Findlay_1986_table_3:row2:col5, Findlay_1986_table_3:row3:col2, Findlay_1986_table_3:row3:col5, Findlay_1986_table_3:row4:col2, Findlay_1986_table_3:row4:col5, Findlay_1986_table_3:row5:col2, Findlay_1986_table_3:row5:col5, Findlay_1986_table_3:row6:col2, Findlay_1986_table_3:row6:col5, Findlay_1986_table_3:row7:col2, Findlay_1986_table_3:row7:col5, Findlay_1986_table_4:row0:col2, Findlay_1986_table_4:row0:col5, Findlay_1986_table_4:row1:col2, Findlay_1986_table_4:row1:col5, Findlay_1986_table_4:row2:col2, Findlay_1986_table_4:row2:col5, Findlay_1986_table_4:row3:col2, Findlay_1986_table_4:row3:col5, Findlay_1986_table_4:row4:col2, Findlay_1986_table_4:row4:col5, Findlay_1986_table_4:row5:col2, Findlay_1986_table_4:row5:col5 |
-| AUC* (ng ml-1 h) | `Q88` · AUC | 929 | ng ml-1 h |  |  | ng/(h·ml) | llm_confirmed (0.6) | Findlay_1986_table_2:row0:col3, Findlay_1986_table_2:row0:col6, Findlay_1986_table_2:row1:col3, Findlay_1986_table_2:row1:col6, Findlay_1986_table_2:row2:col3, Findlay_1986_table_2:row2:col6, Findlay_1986_table_2:row3:col3, Findlay_1986_table_2:row3:col6, Findlay_1986_table_2:row4:col3, Findlay_1986_table_2:row4:col6, Findlay_1986_table_2:row5:col3, Findlay_1986_table_2:row5:col6, Findlay_1986_table_2:row6:col3, Findlay_1986_table_2:row6:col6, Findlay_1986_table_2:row7:col3, Findlay_1986_table_2:row7:col6, Findlay_1986_table_3:row0:col3, Findlay_1986_table_3:row0:col6, Findlay_1986_table_3:row1:col3, Findlay_1986_table_3:row1:col6, Findlay_1986_table_3:row2:col3, Findlay_1986_table_3:row2:col6, Findlay_1986_table_3:row3:col3, Findlay_1986_table_3:row3:col6, Findlay_1986_table_3:row4:col3, Findlay_1986_table_3:row4:col6, Findlay_1986_table_3:row5:col3, Findlay_1986_table_3:row5:col6, Findlay_1986_table_3:row6:col3, Findlay_1986_table_3:row6:col6, Findlay_1986_table_3:row7:col3, Findlay_1986_table_3:row7:col6 |
+| Cmax (ng ml-1) | `Q32` · Cmax | 50.7 | ng ml-1 | 5.07e-05 | kg/m3 | ng/ml | exact (1) | Findlay_1986_table_2:row0:col1, Findlay_1986_table_2:row0:col4, Findlay_1986_table_2:row1:col1, Findlay_1986_table_2:row1:col4, Findlay_1986_table_2:row2:col1, Findlay_1986_table_2:row2:col4, Findlay_1986_table_2:row3:col1, Findlay_1986_table_2:row3:col4, Findlay_1986_table_2:row4:col1, Findlay_1986_table_2:row4:col4, Findlay_1986_table_2:row5:col1, Findlay_1986_table_2:row5:col4, Findlay_1986_table_2:row6:col1, Findlay_1986_table_2:row6:col4, Findlay_1986_table_3:row0:col1, Findlay_1986_table_3:row0:col4, Findlay_1986_table_3:row1:col1, Findlay_1986_table_3:row1:col4, Findlay_1986_table_3:row2:col1, Findlay_1986_table_3:row2:col4, Findlay_1986_table_3:row3:col1, Findlay_1986_table_3:row3:col4, Findlay_1986_table_3:row4:col1, Findlay_1986_table_3:row4:col4, Findlay_1986_table_3:row5:col1, Findlay_1986_table_3:row5:col4, Findlay_1986_table_3:row6:col1, Findlay_1986_table_3:row6:col4 |
+| tmax (h) | `Q56` · tmax | 5.5 | h | 1.98e+04 | s | h | exact (1) | Findlay_1986_table_2:row0:col2, Findlay_1986_table_2:row0:col5, Findlay_1986_table_2:row1:col2, Findlay_1986_table_2:row1:col5, Findlay_1986_table_2:row2:col2, Findlay_1986_table_2:row2:col5, Findlay_1986_table_2:row3:col2, Findlay_1986_table_2:row3:col5, Findlay_1986_table_2:row4:col2, Findlay_1986_table_2:row4:col5, Findlay_1986_table_2:row5:col2, Findlay_1986_table_2:row5:col5, Findlay_1986_table_2:row6:col2, Findlay_1986_table_2:row6:col5, Findlay_1986_table_3:row0:col2, Findlay_1986_table_3:row0:col5, Findlay_1986_table_3:row1:col2, Findlay_1986_table_3:row1:col5, Findlay_1986_table_3:row2:col2, Findlay_1986_table_3:row2:col5, Findlay_1986_table_3:row3:col2, Findlay_1986_table_3:row3:col5, Findlay_1986_table_3:row4:col2, Findlay_1986_table_3:row4:col5, Findlay_1986_table_3:row5:col2, Findlay_1986_table_3:row5:col5, Findlay_1986_table_3:row6:col2, Findlay_1986_table_3:row6:col5, Findlay_1986_table_4:row0:col2, Findlay_1986_table_4:row0:col5, Findlay_1986_table_4:row1:col2, Findlay_1986_table_4:row1:col5, Findlay_1986_table_4:row2:col2, Findlay_1986_table_4:row2:col5, Findlay_1986_table_4:row3:col2, Findlay_1986_table_4:row3:col5, Findlay_1986_table_4:row4:col2, Findlay_1986_table_4:row4:col5, Findlay_1986_table_4:row5:col2, Findlay_1986_table_4:row5:col5 |
+| AUC* (ng ml-1 h) | `Q19` · AUCt | 933 | ng ml-1 h | 3.359 | kg*s/m3 | ng/(h·ml) | llm_corrected (0.6) | Findlay_1986_table_2:row0:col3, Findlay_1986_table_2:row0:col6, Findlay_1986_table_2:row1:col3, Findlay_1986_table_2:row1:col6, Findlay_1986_table_2:row2:col3, Findlay_1986_table_2:row2:col6, Findlay_1986_table_2:row3:col3, Findlay_1986_table_2:row3:col6, Findlay_1986_table_2:row4:col3, Findlay_1986_table_2:row4:col6, Findlay_1986_table_2:row5:col3, Findlay_1986_table_2:row5:col6, Findlay_1986_table_2:row6:col3, Findlay_1986_table_2:row6:col6, Findlay_1986_table_3:row0:col3, Findlay_1986_table_3:row0:col6, Findlay_1986_table_3:row1:col3, Findlay_1986_table_3:row1:col6, Findlay_1986_table_3:row2:col3, Findlay_1986_table_3:row2:col6, Findlay_1986_table_3:row3:col3, Findlay_1986_table_3:row3:col6, Findlay_1986_table_3:row4:col3, Findlay_1986_table_3:row4:col6, Findlay_1986_table_3:row5:col3, Findlay_1986_table_3:row5:col6, Findlay_1986_table_3:row6:col3, Findlay_1986_table_3:row6:col6 |
 | clearance (CL/F) | `Q22` · CL | 1286 | ml min-1 | 2.143e-05 | m3/s | L/h | exact (1) | Findlay_1986:results_prose |
 | mean volume of distribution | `Q61` · V | 6.0 | L/kg | 0.42 | m3 | L | review_gapfill (0.7) | Guay_1987:review |
 | tlapo | `Q83` · tlag | 2.35 | (h) | 8460 | s | h | review_gapfill (0.7) | Persson_1992:review |
@@ -83,15 +83,29 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 ## Departures & gaps
 
 **Interpretation flags:**
+- column '1' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- column '2' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- column '3' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- column '4' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- column '5' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- column '6' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - competing summary columns for 'Cmax (ng ml-1)'; not population strata
 - competing summary columns for 'tmax (h)'; not population strata
 - competing summary columns for 'AUC* (ng ml-1 h)'; not population strata
-- unit_dimension_unknown: 'ng ml-1 h' (AUC)
+- 'Cmax (ng ml-1)': column 's.d.' names a statistic — its '48' is not the estimate (kept '198')
+- 'tmax (h)': column 's.d.' names a statistic — its '0.6' is not the estimate (kept '1.1')
+- 'AUC* (ng ml-1 h)': column 's.d.' names a statistic — its '151' is not the estimate (kept '870')
+- 'Cmax (ng ml-1)': column 's.d.' names a statistic — its '459' is not the estimate (kept '198')
+- 'tmax (h)': column 's.d.' names a statistic — its '0.5' is not the estimate (kept '1.1')
+- 'AUC* (ng ml-1 h)': column 's.d.' names a statistic — its '564' is not the estimate (kept '870')
+- 'Cmax (ng ml-1)': column 's.d.' names a statistic — its '7.5' is not the estimate (kept '50.7')
+- 'tmax (h)': column 's.d.' names a statistic — its '0.8' is not the estimate (kept '5.5')
+- 'AUC* (ng ml-1 h)': column 's.d.' names a statistic — its '64' is not the estimate (kept '933')
+- 'Cmax (ng ml-1)': column 's.d.' names a statistic — its '11.0' is not the estimate (kept '50.7')
+- 'AUC* (ng ml-1 h)': column 's.d.' names a statistic — its '99' is not the estimate (kept '933')
 - dropped duplicate Q32 ('Cmax (ng ml⁻¹)', value '2.0') — already have one for this compound
-- unit_dimension_unknown: 'ng ml⁻¹ h' (AUC)
-- dropped duplicate Q88 ('AUC* (ng ml⁻¹ h)', value '14.5') — already have one for this compound
+- dropped duplicate Q19 ('AUC* (ng ml⁻¹ h)', value '14.5') — already have one for this compound
 - salvaged Q22 ('clearance (CL/F)'=1286) from results prose — parameter table was unreadable
-- implicit units: 'AUC* (ng ml-1 h)' — the LLM proposed 'ng ml-1 h', whose dimension does not fit Q88; left unset
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=codeine
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - topology: transfer parameter unlinked (Q100) — add Kfm/formation-rate/rate-constant to the ontology; routing to review
@@ -121,21 +135,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.25 (3/12 fields) | 9 |
+| `gpt-oss-120b` | not confirmed | 0.5 (7/14 fields) | 7 |
 
-<details><summary>9 field discrepancies</summary>
+<details><summary>7 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `model.parameterization` | mechanistic | apparent | mismatch |
-| `gpt-oss-120b` | `parameters[auc*].value` | 929 | 6152 | mismatch |
-| `gpt-oss-120b` | `parameters[cl/f]` |  | 1001 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[clearance]` | 1286 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cmax].value` | 57.1 | 1383 | mismatch |
-| `gpt-oss-120b` | `parameters[t1/2z]` |  | 37.0 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[tmax].value` | 5.8 | 1.3 | mismatch |
-| `gpt-oss-120b` | `parameters[v/f]` |  | 3207 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v1/f]` |  | 265 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[auc*].parameter_id` | Q88 | Q19 | mismatch |
+| `gpt-oss-120b` | `parameters[cl/f]` |  | 3423 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[mean volume of distribution]` | 6.0 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[tlapo]` | 2.35 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[v/f]` |  | 5.0 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[v1/f]` |  | 392 | only_one_extracted |
 
 </details>
 
@@ -152,11 +164,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Findlay_1986_table_2:row0:col1', 'Findlay_1986_table_2:row0:col4', 'Findlay_1986_table_2:row1:col1', 'Findlay_1986_table_2:row1:col4', 'Findlay_1986_table_2:row2:col1', 'Findlay_1986_table_2:row2:col4', 'Findlay_1986_table_2:row3:col1', 'Findlay_1986_table_2:row3:col4', 'Findlay_1986_table_2:row4:col1', 'Findlay_1986_table_2:row4:col4', 'Findlay_1986_table_2:row5:col1', 'Findlay_1986_table_2:row5:col4', 'Findlay_1986_table_2:row6:col1', 'Findlay_1986_table_2:row6:col4', 'Findlay_1986_table_2:row7:col1', 'Findlay_1986_table_2:row7:col4', 'Findlay_1986_table_3:row0:col1', 'Findlay_1986_table_3:row0:col4', 'Findlay_1986_table_3:row1:col1', 'Findlay_1986_table_3:row1:col4', 'Findlay_1986_table_3:row2:col1', 'Findlay_1986_table_3:row2:col4', 'Findlay_1986_table_3:row3:col1', 'Findlay_1986_table_3:row3:col4', 'Findlay_1986_table_3:row4:col1', 'Findlay_1986_table_3:row4:col4', 'Findlay_1986_table_3:row5:col1', 'Findlay_1986_table_3:row5:col4', 'Findlay_1986_table_3:row6:col1', 'Findlay_1986_table_3:row6:col4', 'Findlay_1986_table_3:row7:col1', 'Findlay_1986_table_3:row7:col4'] |
-| C5_dimension_Q56 | pass | [time] |  | ['Findlay_1986_table_2:row0:col2', 'Findlay_1986_table_2:row0:col5', 'Findlay_1986_table_2:row1:col2', 'Findlay_1986_table_2:row1:col5', 'Findlay_1986_table_2:row2:col2', 'Findlay_1986_table_2:row2:col5', 'Findlay_1986_table_2:row3:col2', 'Findlay_1986_table_2:row3:col5', 'Findlay_1986_table_2:row4:col2', 'Findlay_1986_table_2:row4:col5', 'Findlay_1986_table_2:row5:col2', 'Findlay_1986_table_2:row5:col5', 'Findlay_1986_table_2:row6:col2', 'Findlay_1986_table_2:row6:col5', 'Findlay_1986_table_2:row7:col2', 'Findlay_1986_table_2:row7:col5', 'Findlay_1986_table_3:row0:col2', 'Findlay_1986_table_3:row0:col5', 'Findlay_1986_table_3:row1:col2', 'Findlay_1986_table_3:row1:col5', 'Findlay_1986_table_3:row2:col2', 'Findlay_1986_table_3:row2:col5', 'Findlay_1986_table_3:row3:col2', 'Findlay_1986_table_3:row3:col5', 'Findlay_1986_table_3:row4:col2', 'Findlay_1986_table_3:row4:col5', 'Findlay_1986_table_3:row5:col2', 'Findlay_1986_table_3:row5:col5', 'Findlay_1986_table_3:row6:col2', 'Findlay_1986_table_3:row6:col5', 'Findlay_1986_table_3:row7:col2', 'Findlay_1986_table_3:row7:col5', 'Findlay_1986_table_4:row0:col2', 'Findlay_1986_table_4:row0:col5', 'Findlay_1986_table_4:row1:col2', 'Findlay_1986_table_4:row1:col5', 'Findlay_1986_table_4:row2:col2', 'Findlay_1986_table_4:row2:col5', 'Findlay_1986_table_4:row3:col2', 'Findlay_1986_table_4:row3:col5', 'Findlay_1986_table_4:row4:col2', 'Findlay_1986_table_4:row4:col5', 'Findlay_1986_table_4:row5:col2', 'Findlay_1986_table_4:row5:col5'] |
+| C5_dimension_Q19 | pass | [mass] * [time] / [length] ** 3 |  | ['Findlay_1986_table_2:row0:col3', 'Findlay_1986_table_2:row0:col6', 'Findlay_1986_table_2:row1:col3', 'Findlay_1986_table_2:row1:col6', 'Findlay_1986_table_2:row2:col3', 'Findlay_1986_table_2:row2:col6', 'Findlay_1986_table_2:row3:col3', 'Findlay_1986_table_2:row3:col6', 'Findlay_1986_table_2:row4:col3', 'Findlay_1986_table_2:row4:col6', 'Findlay_1986_table_2:row5:col3', 'Findlay_1986_table_2:row5:col6', 'Findlay_1986_table_2:row6:col3', 'Findlay_1986_table_2:row6:col6', 'Findlay_1986_table_3:row0:col3', 'Findlay_1986_table_3:row0:col6', 'Findlay_1986_table_3:row1:col3', 'Findlay_1986_table_3:row1:col6', 'Findlay_1986_table_3:row2:col3', 'Findlay_1986_table_3:row2:col6', 'Findlay_1986_table_3:row3:col3', 'Findlay_1986_table_3:row3:col6', 'Findlay_1986_table_3:row4:col3', 'Findlay_1986_table_3:row4:col6', 'Findlay_1986_table_3:row5:col3', 'Findlay_1986_table_3:row5:col6', 'Findlay_1986_table_3:row6:col3', 'Findlay_1986_table_3:row6:col6'] |
+| C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Findlay_1986_table_2:row0:col1', 'Findlay_1986_table_2:row0:col4', 'Findlay_1986_table_2:row1:col1', 'Findlay_1986_table_2:row1:col4', 'Findlay_1986_table_2:row2:col1', 'Findlay_1986_table_2:row2:col4', 'Findlay_1986_table_2:row3:col1', 'Findlay_1986_table_2:row3:col4', 'Findlay_1986_table_2:row4:col1', 'Findlay_1986_table_2:row4:col4', 'Findlay_1986_table_2:row5:col1', 'Findlay_1986_table_2:row5:col4', 'Findlay_1986_table_2:row6:col1', 'Findlay_1986_table_2:row6:col4', 'Findlay_1986_table_3:row0:col1', 'Findlay_1986_table_3:row0:col4', 'Findlay_1986_table_3:row1:col1', 'Findlay_1986_table_3:row1:col4', 'Findlay_1986_table_3:row2:col1', 'Findlay_1986_table_3:row2:col4', 'Findlay_1986_table_3:row3:col1', 'Findlay_1986_table_3:row3:col4', 'Findlay_1986_table_3:row4:col1', 'Findlay_1986_table_3:row4:col4', 'Findlay_1986_table_3:row5:col1', 'Findlay_1986_table_3:row5:col4', 'Findlay_1986_table_3:row6:col1', 'Findlay_1986_table_3:row6:col4'] |
+| C5_dimension_Q56 | pass | [time] |  | ['Findlay_1986_table_2:row0:col2', 'Findlay_1986_table_2:row0:col5', 'Findlay_1986_table_2:row1:col2', 'Findlay_1986_table_2:row1:col5', 'Findlay_1986_table_2:row2:col2', 'Findlay_1986_table_2:row2:col5', 'Findlay_1986_table_2:row3:col2', 'Findlay_1986_table_2:row3:col5', 'Findlay_1986_table_2:row4:col2', 'Findlay_1986_table_2:row4:col5', 'Findlay_1986_table_2:row5:col2', 'Findlay_1986_table_2:row5:col5', 'Findlay_1986_table_2:row6:col2', 'Findlay_1986_table_2:row6:col5', 'Findlay_1986_table_3:row0:col2', 'Findlay_1986_table_3:row0:col5', 'Findlay_1986_table_3:row1:col2', 'Findlay_1986_table_3:row1:col5', 'Findlay_1986_table_3:row2:col2', 'Findlay_1986_table_3:row2:col5', 'Findlay_1986_table_3:row3:col2', 'Findlay_1986_table_3:row3:col5', 'Findlay_1986_table_3:row4:col2', 'Findlay_1986_table_3:row4:col5', 'Findlay_1986_table_3:row5:col2', 'Findlay_1986_table_3:row5:col5', 'Findlay_1986_table_3:row6:col2', 'Findlay_1986_table_3:row6:col5', 'Findlay_1986_table_4:row0:col2', 'Findlay_1986_table_4:row0:col5', 'Findlay_1986_table_4:row1:col2', 'Findlay_1986_table_4:row1:col5', 'Findlay_1986_table_4:row2:col2', 'Findlay_1986_table_4:row2:col5', 'Findlay_1986_table_4:row3:col2', 'Findlay_1986_table_4:row3:col5', 'Findlay_1986_table_4:row4:col2', 'Findlay_1986_table_4:row4:col5', 'Findlay_1986_table_4:row5:col2', 'Findlay_1986_table_4:row5:col5'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Guay_1987:review'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Persson_1992:review'] |
-| C5_unit_missing_Q88 | fail | [mass] * [time] / [length] ** 3 | ng ml-1 h | ['Findlay_1986_table_2:row0:col3', 'Findlay_1986_table_2:row0:col6', 'Findlay_1986_table_2:row1:col3', 'Findlay_1986_table_2:row1:col6', 'Findlay_1986_table_2:row2:col3', 'Findlay_1986_table_2:row2:col6', 'Findlay_1986_table_2:row3:col3', 'Findlay_1986_table_2:row3:col6', 'Findlay_1986_table_2:row4:col3', 'Findlay_1986_table_2:row4:col6', 'Findlay_1986_table_2:row5:col3', 'Findlay_1986_table_2:row5:col6', 'Findlay_1986_table_2:row6:col3', 'Findlay_1986_table_2:row6:col6', 'Findlay_1986_table_2:row7:col3', 'Findlay_1986_table_2:row7:col6', 'Findlay_1986_table_3:row0:col3', 'Findlay_1986_table_3:row0:col6', 'Findlay_1986_table_3:row1:col3', 'Findlay_1986_table_3:row1:col6', 'Findlay_1986_table_3:row2:col3', 'Findlay_1986_table_3:row2:col6', 'Findlay_1986_table_3:row3:col3', 'Findlay_1986_table_3:row3:col6', 'Findlay_1986_table_3:row4:col3', 'Findlay_1986_table_3:row4:col6', 'Findlay_1986_table_3:row5:col3', 'Findlay_1986_table_3:row5:col6', 'Findlay_1986_table_3:row6:col3', 'Findlay_1986_table_3:row6:col6', 'Findlay_1986_table_3:row7:col3', 'Findlay_1986_table_3:row7:col6'] |
 | C6_cl_magnitude | fail | &lt;= 90.0 L/h | 1286 | ['Findlay_1986:results_prose'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 77.2 L/h | ['Findlay_1986:results_prose'] |
@@ -182,6 +194,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

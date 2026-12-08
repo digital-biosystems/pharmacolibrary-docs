@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Fluoride apparent clearance was recorded as a midpoint because the source abstract only reported a range.
 
 <div class="pk-model-meta" hidden drug="Sodium hexafluoroaluminate" model-id="SodiumHexafluoroaluminate_Grandjean1990_reference" status="needs_review" stale="false" population="male workers at a cryolite concentrator" measured-compound="Fluoride" parameterization="apparent" topology="retention"></div>
 
@@ -51,9 +51,13 @@ Grandjean P, Hørder M, Thomassen Y. Fluoride, aluminum, and phosphate kinetics 
 
 ### Reviewer guidance
 
+**Fluoride apparent clearance was recorded as a midpoint because the source abstract only reported a range.**
+
+The record lists Fluoride apparent clearance without a specific numerical value, retaining only the midpoint of the printed range. This limitation arose because the model was built from the paper's abstract alone, where summary statistics replaced fitted model estimates. Extracted — Fluoride: t1/2z 5.1 hours.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Cryolite (Na3AlF6), the second reading sodium hexafluoroaluminate; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 
@@ -155,6 +159,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_sodium_hexafluoroaluminate/SodiumHexafluoroaluminate_Grandjean1990_reference/SodiumHexafluoroaluminate_Grandjean1990_reference_sbml.zip" download>SodiumHexafluoroaluminate_Grandjean1990_reference_sbml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_sodium_hexafluoroaluminate/SodiumHexafluoroaluminate_Grandjean1990_reference/SodiumHexafluoroaluminate_Grandjean1990_reference_cellml.zip" download>SodiumHexafluoroaluminate_Grandjean1990_reference_cellml.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

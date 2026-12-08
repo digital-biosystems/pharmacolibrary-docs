@@ -23,18 +23,20 @@ Alan Faraj, Helene Hausner, Katarina Cepo. Population pharmacokinetics of an ora
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cmax_decitabine auct_decitabine"></div>
+<div class="pk-prov-rows" hidden data-keys="cmax_decitabine auc_decitabine auct_decitabine equation_variable_decitabine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax of Dec after a breakfast meal (adults, weight-band-tiered dosing approach) | Cmax | 38 | ng/ml |
-| AUC0-24h (adults, weight-banded dosing approach) | AUCt | 88 | h*ng/ml |
+| AUC0-24h (adults, weight-banded dosing approach) | AUC | 88 | h*ng/ml |
+| AUC0-24h (adolescents, weight-banded dosing approach) | AUCt | 83 | h*ng/ml |
+| flat-dosing approach dose | equation variable | 15 | mg |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_decitabine/Decitabine_Faraj2026_reference/Decitabine_Faraj2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -59,7 +61,9 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | Cmax of Dec after a breakfast meal (adults, weight-band-tiered dosing approach) | `Q32` · Cmax | 38 | ng/ml | 3.8e-05 | kg/m3 | ng/ml | llm_confirmed (0.6) | Faraj_2026_PAGE:abstract |
-| AUC0-24h (adults, weight-banded dosing approach) | `Q19` · AUCt | 88 | h*ng/ml | 0.3168 | kg*s/m3 | (h·ng)/ml | llm (0.6) | Faraj_2026_PAGE:abstract |
+| AUC0-24h (adults, weight-banded dosing approach) | `Q88` · AUC | 88 | h*ng/ml | 0.3168 | kg*s/m3 | (h·ng)/ml | llm (0.6) | Faraj_2026_PAGE:abstract |
+| AUC0-24h (adolescents, weight-banded dosing approach) | `Q19` · AUCt | 83 | h*ng/ml | 0.2988 | kg*s/m3 | (h·ng)/ml | llm (0.6) | Faraj_2026_PAGE:abstract |
+| flat-dosing approach dose | `Q900` · equation variable | 15 | mg |  |  | mg | llm (0.6) | Faraj_2026_PAGE:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -69,15 +73,13 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 ## Departures & gaps
 
 **Interpretation flags:**
+- dropped unlinked row (NIL): 'exponent (clearance)' — extend the ontology if this is a real PK parameter (source ['Faraj_2026_PAGE:abstract'])
 - covariate weight for allometric_exponent from footnote/prose kept as documentation only (['Faraj_2026_PAGE:abstract'])
-- covariate weight for V from footnote/prose kept as documentation only (['Faraj_2026_PAGE:abstract'])
 - dropped duplicate Q32 ('Cmax of Dec after a breakfast meal (adolescents, weight-band-tiered dosing approach)', value 37) — already have one for this compound
 - dropped duplicate Q32 ('Cmax of Dec after a breakfast meal (adults, flat-dosing approach)', value 44) — already have one for this compound
 - dropped duplicate Q32 ('Cmax of Dec after a breakfast meal (adolescents, flat-dosing approach)', value 53) — already have one for this compound
-- dropped duplicate Q19 ('AUC0-24h (adolescents, weight-banded dosing approach)', value 83) — already have one for this compound
-- dropped duplicate Q19 ('AUC0-24h (adults, flat-dosing approach)', value 103) — already have one for this compound
+- dropped duplicate Q88 ('AUC0-24h (adults, flat-dosing approach)', value 103) — already have one for this compound
 - dropped duplicate Q19 ('AUC0-24h (adolescents, flat-dosing approach)', value 122) — already have one for this compound
-- dropped unlinked row (NIL): 'flat-dosing approach dose' — extend the ontology if this is a real PK parameter (source ['Faraj_2026_PAGE:abstract'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=decitabine
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
@@ -116,10 +118,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 2 |  |
+| C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | fail |  |  |  |
 | C5_dimension_Q19 | pass | [mass] * [time] / [length] ** 3 |  | ['Faraj_2026_PAGE:abstract'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Faraj_2026_PAGE:abstract'] |
+| C5_dimension_Q88 | pass | [mass] * [time] / [length] ** 3 |  | ['Faraj_2026_PAGE:abstract'] |
 | C8_topology | pass |  |  |  |
 
 <details class="legend">

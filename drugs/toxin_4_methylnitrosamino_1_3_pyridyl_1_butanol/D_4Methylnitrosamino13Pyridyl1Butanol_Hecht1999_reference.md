@@ -30,11 +30,15 @@ Hecht SS, Carmella SG, Chen M, Dor Koch JF, Miller AT, Murphy SE et al. Quantita
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clm_f_4_methylnitrosamino_1_3_pyridyl_1_butanol v2_4_methylnitrosamino_1_3_pyridyl_1_butanol t1_2z_4_methylnitrosamino_1_3_pyridyl_1_butanol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Total body clearance of NNAL | CLm/F | 61.4 | ml/min |
 | volume of distribution in the beta-phase | V2 | 3800 | liters |
 | half-life | t1/2z | 3.5 | days |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_4_methylnitrosamino_1_3_pyridyl_1_butanol/D_4Methylnitrosamino13Pyridyl1Butanol_Hecht1999_reference/D_4Methylnitrosamino13Pyridyl1Butanol_Hecht1999_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -129,5 +133,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5B4_methylnitrosamino_1_3_pyridyl_1_butanol%5D%20D_4Methylnitrosamino13Pyridyl1Butanol_Hecht1999_reference&body=Drug%3A%204_methylnitrosamino_1_3_pyridyl_1_butanol%0ARecord%3A%20D_4Methylnitrosamino13Pyridyl1Butanol_Hecht1999_reference%0APaper%3A%20Hecht_1999%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_4_methylnitrosamino_1_3_pyridyl_1_butanol/D_4Methylnitrosamino13Pyridyl1Butanol_Hecht1999_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5B4_methylnitrosamino_1_3_pyridyl_1_butanol%5D%20D_4Methylnitrosamino13Pyridyl1Butanol_Hecht1999_reference&amp;body=Drug%3A%204_methylnitrosamino_1_3_pyridyl_1_butanol%0ARecord%3A%20D_4Methylnitrosamino13Pyridyl1Butanol_Hecht1999_reference%0APaper%3A%20Hecht_1999%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_4_methylnitrosamino_1_3_pyridyl_1_butanol%2FD_4Methylnitrosamino13Pyridyl1Butanol_Hecht1999_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-19 18:26 UTC</sub>

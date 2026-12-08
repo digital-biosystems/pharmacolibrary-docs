@@ -17,7 +17,7 @@
 | 4-hydroxydiclofenac | metabolite | — (mass units only) | — | — | — | — |
 | 5-hydroxydiclofenac | metabolite | — (mass units only) | — | — | — | — |
 | carbamazepine-10,11-epoxide | metabolite | — (mass units only) | — | — | — | — |
-| mono_2_ethylhexyl_phthalate | metabolite | — (mass units only) | — | — | — | — |
+| mono_2_ethylhexyl_phthalate | metabolite | 278.348 | C16H22O4 | PubChem | [20393](https://pubchem.ncbi.nlm.nih.gov/compound/20393) | Park_2026_PAGE |
 
 ## popPK records
 

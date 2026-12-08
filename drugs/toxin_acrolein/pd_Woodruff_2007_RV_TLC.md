@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper models a direct, linear dose-dependent increase in the RV/TLC ratio, describing no specific pharmacodynamic mechanism (such as Emax or effect compartments) but treating the response as a shift in the distribution of lung function. The baseline RV/TLC was 0.136, and the fitted linear dose-response coefficient was 0.0005 per ppm.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Woodruff_2007`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

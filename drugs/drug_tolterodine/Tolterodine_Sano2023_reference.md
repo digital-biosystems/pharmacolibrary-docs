@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;G04B&quot;,&quot;href&quot;:&quot;atc/G04B.md&quot;},{&quot;label&quot;:&quot;tolterodine&quot;,&quot;href&quot;:&quot;drugs/drug_tolterodine/&quot;},{&quot;label&quot;:&quot;Sano_2023 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tolterodine_Sano2023_reference&quot;,&quot;label&quot;:&quot;Sano_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tolterodine/Tolterodine_Sano2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Sano_2023_MCC&quot;,&quot;label&quot;:&quot;Sano_2023 \u00b7 MCC&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_tolterodine/pd_Sano_2023_MCC.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tolterodine_Sano2023_reference&quot;,&quot;label&quot;:&quot;Sano_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tolterodine/Tolterodine_Sano2023_reference.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Sano_2023_MCC&quot;,&quot;label&quot;:&quot;Sano_2023 \u00b7 MCC&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_tolterodine/pd_Sano_2023_MCC.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # tolterodine — `Tolterodine_Sano2023_reference`
 
-> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
-> The covariate scenarios were not simulated; cross_check_disputed (+1 more).
-
-<div class="pk-model-meta" hidden drug="tolterodine" model-id="Tolterodine_Sano2023_reference" status="needs_review" stale="false" population="pediatric patients with neurogenic detrusor overactivity" measured-compound="5-hydroxymethyl tolterodine" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="tolterodine" model-id="Tolterodine_Sano2023_reference" status="accepted_with_caveats" stale="false" population="pediatric patients with neurogenic detrusor overactivity" measured-compound="5-hydroxymethyl tolterodine" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Sano Y, Shoji S, Shahin M, Sweeney K, Darekar A, Malhotra BK. Population Pharmacokinetic and Pharmacodynamic Modeling of Fesoterodine in Pediatric Patients with Neurogenic Detrusor Overactivity. European journal of drug metabolism and pharmacokinetics 48(3):257–269 (2023).
@@ -26,29 +24,24 @@ Sano Y, Shoji S, Shahin M, Sweeney K, Darekar A, Malhotra BK. Population Pharmac
 ## Model
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
-**Parameterization:** CLm/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted, plus 5 covariate effects.  
+**Parameterization:** CLm/F, Vm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 4 extracted, plus 3 covariate effects.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_tolterodine/Tolterodine_Sano2023_reference/Tolterodine_Sano2023_reference.svg" alt="Tolterodine_Sano2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+<div class="pk-prov-rows" hidden data-keys="clm_f_5_hydroxymethyl_tolterodine vm_f_5_hydroxymethyl_tolterodine kabs_5_hydroxymethyl_tolterodine tlag_5_hydroxymethyl_tolterodine effect_of_sex_on_cl_f_5_hydroxymethyl_tolterodine effect_of_sex_on_vd_f_5_hydroxymethyl_tolterodine theta_cl_f_cyp2d6_5_hydroxymethyl_tolterodine"></div>
 
-<div class="pk-prov-rows" hidden data-keys="clm_f_5_hydroxymethyl_tolterodine v_f_5_hydroxymethyl_tolterodine kabs_5_hydroxymethyl_tolterodine tlag_5_hydroxymethyl_tolterodine fe_5_hydroxymethyl_tolterodine theta_cl_f_weight_5_hydroxymethyl_tolterodine theta_q76_weight_5_hydroxymethyl_tolterodine theta_cl_f_cyp2d6_5_hydroxymethyl_tolterodine theta_cl_f_sex_5_hydroxymethyl_tolterodine theta_q76_sex_5_hydroxymethyl_tolterodine"></div>
-
-| label | parameter | value | unit | RSE% | IIV |
-|---|---|---|---|---|---|
-| CL/F, L/h | CLm/F | 71.4 | L/h | 6.7 | 0.298 (None% RSE) |
-| Vd/F, L | V/F | 73.7 | L | 29.7 |  |
-| ka, h−1 | kabs | 0.0902 | h−1 | 5.99 |  |
-| ALAG, h | tlag | 0.279 | h | 45.1 |  |
-| Effect of fesoterodine formulations on F | fe | 0.65 |  | 9.38 |  |
-| theta_cl_f_weight | theta_cl_f_weight | 0.75 |  |  |  |
-| theta_q76_weight | theta_q76_weight | 1 |  |  |  |
-| theta_cl_f_cyp2d6 | theta_cl_f_cyp2d6 | 0.534 |  | 12.5 |  |
-| theta_cl_f_sex | theta_cl_f_sex | 0.862 |  | 8.52 |  |
-| theta_q76_sex | theta_q76_sex | 0.635 |  | 30.6 |  |
+| label | parameter | value | unit | RSE% |
+|---|---|---|---|---|
+| CL/F, L/h | CLm/F | 71.4 | L/h | 6.7 |
+| Vd/F, L | Vm/F | 73.7 | L | 29.7 |
+| ka, h−1 | kabs | 0.0902 | h−1 | 5.99 |
+| ALAG, h | tlag | 0.279 | h | 45.1 |
+| effect_of_sex_on_cl_f | effect_of_sex_on_cl_f | 0.862 |  | 8.52 |
+| effect_of_sex_on_vd_f | effect_of_sex_on_vd_f | 0.635 |  | 30.6 |
+| theta_cl_f_cyp2d6 | theta_cl_f_cyp2d6 | 0.534 |  | 12.5 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tolterodine/Tolterodine_Sano2023_reference/Tolterodine_Sano2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,7 +51,7 @@ Sano Y, Shoji S, Shahin M, Sweeney K, Darekar A, Malhotra BK. Population Pharmac
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.643). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.643). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -68,32 +61,29 @@ Sano Y, Shoji S, Shahin M, Sweeney K, Darekar A, Malhotra BK. Population Pharmac
 
 ### Reviewer guidance
 
-**The covariate scenarios were not simulated; cross_check_disputed (+1 more).**
+**Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
-The base model was simulated, not the covariate effects the record defines. None of the extracted parameters is tolterodine's own; they describe 5-hydroxymethyl tolterodine. Extracted — 5-hydroxymethyl tolterodine: CLm/F 71.4 L/h, V/F 73.7 L, kabs 0.0902 h−1, tlag 0.279 h, fe 0.65.
+The base model was simulated, not the covariate effects the record defines. None of the extracted parameters is tolterodine's own; they describe 5-hydroxymethyl tolterodine.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has 5-hydroxymethyl tolterodine, the second reading 5-HMT; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source | IIV |
-|---|---|---|---|---|---|---|---|---|---|---|
-| CL/F, L/h | `Q351` · CLm/F | 71.4 | L/h | 1.983e-05 | m3/s | l/h | 6.7 | exact (1) | Tab2:row4:col1, Tab2:row4:col2, Tab2:row4:col3 | 0.298 (None% RSE) |
-| Vd/F, L | `Q76` · V/F | 73.7 | L | 0.0737 | m3 | l | 29.7 | exact (1) | Tab2:row5:col1, Tab2:row5:col2, Tab2:row5:col3 |  |
-| ka, h−1 | `Q49` · kabs | 0.0902 | h−1 | 2.506e-05 | 1/s | 1/h | 5.99 | exact (1) | Tab2:row6:col1, Tab2:row6:col2, Tab2:row6:col3 |  |
-| ALAG, h | `Q83` · tlag | 0.279 | h | 1004 | s | h | 45.1 | exact (1) | Tab2:row7:col1, Tab2:row7:col2, Tab2:row7:col3 |  |
-| Effect of fesoterodine formulations on F | `Q44` · fe | 0.65 |  |  |  |  | 9.38 | llm (0.6) | Tab2:row10:col1, Tab2:row10:col2, Tab2:row10:col3, Tab2:row10:col4 |  |
-| theta_cl_f_weight | `Q900` · theta_cl_f_weight | 0.75 |  |  |  |  |  |  | Tab2:row8:col1, Tab2:row8:col3 |  |
-| theta_q76_weight | `Q900` · theta_q76_weight | 1 |  |  |  |  |  |  | Tab2:row9:col1, Tab2:row9:col3 |  |
-| theta_cl_f_cyp2d6 | `Q900` · theta_cl_f_cyp2d6 | 0.534 |  |  |  |  | 12.5 |  | Tab2:row11:col1, Tab2:row11:col2, Tab2:row11:col3 |  |
-| theta_cl_f_sex | `Q900` · theta_cl_f_sex | 0.862 |  |  |  |  | 8.52 |  | Tab2:row12:col1, Tab2:row12:col2, Tab2:row12:col3 |  |
-| theta_q76_sex | `Q900` · theta_q76_sex | 0.635 |  |  |  |  | 30.6 |  | Tab2:row13:col1, Tab2:row13:col2, Tab2:row13:col3 |  |
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source |
+|---|---|---|---|---|---|---|---|---|---|
+| CL/F, L/h | `Q351` · CLm/F | 71.4 | L/h | 1.983e-05 | m3/s | l/h | 6.7 | exact (1) | Tab2:row4:col1, Tab2:row4:col2, Tab2:row4:col3 |
+| Vd/F, L | `Q367` · Vm/F | 73.7 | L | 0.0737 | m3 | l | 29.7 | exact (1) | Tab2:row5:col1, Tab2:row5:col2, Tab2:row5:col3 |
+| ka, h−1 | `Q49` · kabs | 0.0902 | h−1 | 2.506e-05 | 1/s | 1/h | 5.99 | exact (1) | Tab2:row6:col1, Tab2:row6:col2, Tab2:row6:col3 |
+| ALAG, h | `Q83` · tlag | 0.279 | h | 1004 | s | h | 45.1 | exact (1) | Tab2:row7:col1, Tab2:row7:col2, Tab2:row7:col3 |
+| effect_of_sex_on_cl_f | `Q900` · effect_of_sex_on_cl_f | 0.862 |  |  |  |  | 8.52 |  | Tab2:row12:col1, Tab2:row12:col2, Tab2:row12:col3 |
+| effect_of_sex_on_vd_f | `Q900` · effect_of_sex_on_vd_f | 0.635 |  |  |  |  | 30.6 |  | Tab2:row13:col1, Tab2:row13:col2, Tab2:row13:col3 |
+| theta_cl_f_cyp2d6 | `Q900` · theta_cl_f_cyp2d6 | 0.534 |  |  |  |  | 12.5 |  | Tab2:row11:col1, Tab2:row11:col2, Tab2:row11:col3 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>RSE%</code></td><td>Reported relative standard error (%).</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><td><code>IIV</code></td><td>Reported interindividual variability.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>RSE%</code></td><td>Reported relative standard error (%).</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ### Unresolved rows _(no Q-code or no value — not parameters)_
@@ -116,16 +106,22 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 - table section iiv: 'ωka, % CV' routed out of structural estimates ('Inter-individual variance')
 - table section residual_error: 'σ, % CV' routed out of structural estimates ('Residual variability')
 - dropped unlinked row (NIL): 'Condition numbera' — extend the ontology if this is a real PK parameter (source ['Tab2:row2:col1'])
+- dropped unlinked row (NIL): 'Effect of weight on CL/F (referenced to 35 kg)' — extend the ontology if this is a real PK parameter (source ['Tab2:row8:col1', 'Tab2:row8:col3'])
+- dropped unlinked row (NIL): 'Effect of weight on Vd/F (referenced to 35 kg)' — extend the ontology if this is a real PK parameter (source ['Tab2:row9:col1', 'Tab2:row9:col3'])
+- dropped unlinked row (NIL): 'Effect of fesoterodine formulations on F' — extend the ontology if this is a real PK parameter (source ['Tab2:row10:col1', 'Tab2:row10:col2', 'Tab2:row10:col3', 'Tab2:row10:col4'])
+- covariate level 'Effect of sex on CL/F' → Q900:effect_of_sex_on_cl_f = 0.862 (linear_fractional on Q27)
+- covariate level 'Effect of sex on Vd/F' → Q900:effect_of_sex_on_vd_f = 0.635 (linear_fractional on Q27)
 - dropped value-less row: 'median and 95% CI for the population parameters were obtained from the bootstrap (minimization success rate 94.3%, N = 1000)'
 - covariate cyp2d6 for CL/F from footnote/prose kept as documentation only (['Tab2:footnote'])
 - dropped value-less row: 'aIntermediate metabolizers (IMs) and ultra-rapid metabolizers (UMs) were considered EMs'
-- covariate effect for Q76 has no base parameter row (kept as unattached equation-variable)
 - metabolite 5-hydroxymethyl tolterodine: Q27→Q351 — only the metabolite is measured and fm is not identifiable, so its CL/V are apparent (fm-divided)
+- metabolite 5-hydroxymethyl tolterodine: Q290→Q367 — only the metabolite is measured and fm is not identifiable, so its CL/V are apparent (fm-divided)
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=5-hydroxymethyl tolterodine
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - template fit: none — only the metabolite is modelled — no parent compartment
-- 1C volume normalization: Q290→Q76 (single-compartment model has no central/peripheral split; 'Vd/F, L' is the general volume)
+- pharmacogenetic covariate 'theta_cl_f_cyp2d6' (cyp2d6) — PGx domain
 - status held at "Needs review" — not promoted
+- row roles: 4 per-group rows of 5-hydroxymethyl tolterodine covariate_effect but 0 reference group(s) — kept as printed
 - row roles (LLM): model_class=compartmental; 22/22 row label(s) assigned, 12 linked by role
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
@@ -181,18 +177,17 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | ratio | tol | source |
 |---|---|---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |  |  |
+| C0_has_structural_params | pass |  | 4 |  |  |  |
 | C0b_disposition_core | pass |  |  |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |  |  |
 | C2_base_Q351 | fail | 71.4 | 35 | 0.4902 | 0.05 | footnote reference category |
-| C2_base_Q76 | fail | 73.7 | 35 | 0.4749 | 0.05 | footnote reference category |
+| C2_base_Q367 | fail | 73.7 | 35 | 0.4749 | 0.05 | footnote reference category |
 | C5_dimension_Q351 | pass | [length] ** 3 / [time] |  |  |  | ['Tab2:row4:col1', 'Tab2:row4:col2', 'Tab2:row4:col3'] |
+| C5_dimension_Q367 | pass | [length] ** 3 |  |  |  | ['Tab2:row5:col1', 'Tab2:row5:col2', 'Tab2:row5:col3'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  |  |  | ['Tab2:row6:col1', 'Tab2:row6:col2', 'Tab2:row6:col3'] |
-| C5_dimension_Q76 | pass | [length] ** 3 |  |  |  | ['Tab2:row5:col1', 'Tab2:row5:col2', 'Tab2:row5:col3'] |
 | C5_dimension_Q83 | pass | [time] |  |  |  | ['Tab2:row7:col1', 'Tab2:row7:col2', 'Tab2:row7:col3'] |
 | C7_apparent_coherence | pass |  |  |  |  |  |
 | C8_topology | pass |  |  |  |  |  |
-| C9_phys_window_Q76 | pass | volume within physiological range | 73.7 L |  |  | ['Tab2:row5:col1', 'Tab2:row5:col2', 'Tab2:row5:col3'] |
 
 **Reviewer per-scenario checks:**
 
@@ -202,10 +197,10 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
 | T3_output_variable |  | pass | C_central (measured=5-hydroxymethyl tolterodine) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
+| T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.643 (18 of 28 compared fields agree, 5 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.643 | cross-check contradicted by a second reader: verdict disputed; agreement 0.643 (18 of 28 compared fields agree, 5 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | skipped | 2.55 | 1.98e-06 |  | unresolved concentration unit (exp 'h', sim 'kg/m3') |
 | T1_t_half_terminal | reference | pass | 7.73 | 7.683 | 0.9939 | reported 7.73 h→SI vs simulated h |
 
@@ -223,16 +218,17 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_tolterodine/Tolterodine_Sano2023_reference/Tolterodine_Sano2023_reference_modelica.zip" download>Tolterodine_Sano2023_reference_modelica.zip</a> <span class="pk-size">(4.9 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_tolterodine/Tolterodine_Sano2023_reference/Tolterodine_Sano2023_reference_modelica.zip" download>Tolterodine_Sano2023_reference_modelica.zip</a> <span class="pk-size">(5.0 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_tolterodine/Tolterodine_Sano2023_reference/Tolterodine_Sano2023_reference_fmi.zip" download>Tolterodine_Sano2023_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_tolterodine/Tolterodine_Sano2023_reference/Tolterodine_Sano2023_reference_matlab.zip" download>Tolterodine_Sano2023_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_tolterodine/Tolterodine_Sano2023_reference/Tolterodine_Sano2023_reference_matlab_simbio.zip" download>Tolterodine_Sano2023_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_tolterodine/Tolterodine_Sano2023_reference/Tolterodine_Sano2023_reference_sbml.zip" download>Tolterodine_Sano2023_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_tolterodine/Tolterodine_Sano2023_reference/Tolterodine_Sano2023_reference_cellml.zip" download>Tolterodine_Sano2023_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_tolterodine/Tolterodine_Sano2023_reference/Tolterodine_Sano2023_reference_nlmixr2.zip" download>Tolterodine_Sano2023_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface

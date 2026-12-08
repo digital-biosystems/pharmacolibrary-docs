@@ -31,12 +31,16 @@ el-Yazigi A, Chaleby K. Steady-state kinetics of doxepin and imipramine in Saudi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_dose_desipramine kel_desipramine css_desipramine fm_desipramine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | dose-normalized steady-state concentration | AUC/dose | 25.8 | ng.ml-1/mg.kg-1 |
 | apparent clearance after oral administration of this drug | kel | 2.529 | 1.h-1.kg-1 |
 | mean dose-normalized steady-state concentration of IMI | Css | 68.3 | ng.ml-1/mg.kg-1 |
 | fraction of IMI metabolized to DES | fm | 0.489 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_desipramine/Desipramine_elYazigi1988_reference/Desipramine_elYazigi1988_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -131,5 +135,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdesipramine%5D%20Desipramine_elYazigi1988_reference&body=Drug%3A%20desipramine%0ARecord%3A%20Desipramine_elYazigi1988_reference%0APaper%3A%20el-Yazigi_1988%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_desipramine/Desipramine_elYazigi1988_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdesipramine%5D%20Desipramine_elYazigi1988_reference&amp;body=Drug%3A%20desipramine%0ARecord%3A%20Desipramine_elYazigi1988_reference%0APaper%3A%20el-Yazigi_1988%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_desipramine%2FDesipramine_elYazigi1988_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 09:57 UTC</sub>

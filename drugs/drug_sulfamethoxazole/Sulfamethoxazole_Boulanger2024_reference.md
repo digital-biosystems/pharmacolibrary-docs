@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01E&quot;,&quot;href&quot;:&quot;atc/J01E.md&quot;},{&quot;label&quot;:&quot;sulfamethoxazole&quot;,&quot;href&quot;:&quot;drugs/drug_sulfamethoxazole/&quot;},{&quot;label&quot;:&quot;Boulanger_2024 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Sulfamethoxazole_Hess1993_reference&quot;,&quot;label&quot;:&quot;Hess_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sulfamethoxazole/Sulfamethoxazole_Hess1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Sulfamethoxazole_Chen2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Chen_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sulfamethoxazole/Sulfamethoxazole_Chen2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sulfamethoxazole_Hess1993_reference&quot;,&quot;label&quot;:&quot;Hess_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sulfamethoxazole/Sulfamethoxazole_Hess1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,9 +7,9 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span>
 
-> Vss and AUC∞ have no unit.
+> Q65 and AUC∞ have no unit.
 
-<div class="pk-model-meta" hidden drug="sulfamethoxazole" model-id="Sulfamethoxazole_Boulanger2024_reference" status="needs_review" stale="false" population="broilers" measured-compound="sulfamethoxazole" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="sulfamethoxazole" model-id="Sulfamethoxazole_Boulanger2024_reference" status="needs_review" stale="false" population="broilers" measured-compound="sulfamethoxazole" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Boulanger M, Taillandier JF, Henri J, Devreese M, De Baere S, Ferran AA et al. Pharmacokinetic modeling of sulfamethoxazole-trimethoprim and sulfadiazine-trimethoprim combinations in broilers. Poultry science 103(11):104200 (2024).
@@ -19,31 +19,32 @@ Boulanger M, Taillandier JF, Henri J, Devreese M, De Baere S, Ferran AA et al. P
 
 **Population:** broilers · condition healthy · n = 39.
 
-**Dosing:** 2240 mg, iv, single.
+**Dosing:** 7000, 14000 mg, iv, single.
 
 > **Species: bird.** This record comes from an animal study (bird), not from people. The values, the model and its simulation are shown as the paper reports them — they describe that system, not human pharmacology (read from the LLM relevance screen, p(non-human) 1.00).
 
 ## Model
 
-**Structure:** 2-compartment; no model was built for this record.  
+**Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 9 extracted.  
+**Parameters:** 6 extracted, plus 4 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="fab_sulfamethoxazole kabs_sulfamethoxazole v1_sulfamethoxazole v_sulfamethoxazole cl_sulfamethoxazole clmp_sulfamethoxazole vss_sulfamethoxazole t1_2_sulfamethoxazole auc_sulfamethoxazole"></div>
+<div class="pk-prov-rows" hidden data-keys="fab_sulfamethoxazole kabs_sulfamethoxazole v_sulfamethoxazole cl_sulfamethoxazole theta_v_sdz_bw_sulfamethoxazole theta_v_smx_bw_sulfamethoxazole theta_cl_sdz_bw_sulfamethoxazole theta_cl_mp_bw_sulfamethoxazole t1_2_sulfamethoxazole auc_sulfamethoxazole"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | F_SDZ | Fab | 99 |  |
-| ka_SMX | kabs | 16.40 | 1/h |
-| Vd_SMX | V1 | 10.10 | L/kg |
-| Vd_TMP | V | 5.42 | L/kg |
-| CL_SDZ | CL | 6.00 | L/h/kg |
-| CL_TMP | CLmp | 4.77 | L/h/kg |
-| β_Vd_SDZ_BW | Vss | 40.70 |  |
+| ka_SDZ | kabs | 0.71 | 1/h |
+| Vd_SDZ | V | 0.51 | L/kg |
+| CL_SDZ | CL | 0.15 | L/h/kg |
+| theta_v_sdz_bw | theta_v_sdz_bw | 0.65 |  |
+| theta_v_smx_bw | theta_v_smx_bw | 0.36 |  |
+| theta_cl_sdz_bw | theta_cl_sdz_bw | 0.42 |  |
+| theta_cl_mp_bw | theta_cl_mp_bw | 0.42 |  |
 | T1/2β SDZ (h) | t1/2β | 2.00 | h |
 | AUC∞ SDZ (h × µg/mL) | AUC∞ | 187.00 | h × µg/mL |
 
@@ -61,9 +62,9 @@ Boulanger M, Taillandier JF, Henri J, Devreese M, De Baere S, Ferran AA et al. P
 
 ### Reviewer guidance
 
-**Vss and AUC∞ have no unit.**
+**Q65 and AUC∞ have no unit.**
 
-Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (AUC∞), so that value has no SI equivalent. Extracted — sulfamethoxazole: Fab 99, kabs 16.4 1/h, V1 10.1 L/kg, V 5.42 L/kg, CL 6 L/h/kg, CLmp 4.77 L/h/kg, Vss 40.7, t1/2β 2 h, … (+1).
+Without a unit the value cannot be converted, so the model cannot use it. Extracted — sulfamethoxazole: Fab 99, kabs 0.71 1/h, V 0.51 L/kg, CL 0.15 L/h/kg, t1/2β 2 h, AUC∞ 187 h × µg/mL.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has sulfamethoxazole, the second reading unknown; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -73,15 +74,16 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| F_SDZ | `Q40` · Fab | 99 |  |  |  |  | llm (0.6) | tbl0001:row2:col2 |
-| ka_SMX | `Q49` · kabs | 16.40 | 1/h | 0.004556 | 1/s | 1/h | llm (0.6) | tbl0001:row6:col2, tbl0001:row6:col3 |
-| Vd_SMX | `Q63` · V1 | 10.10 | L/kg | 0.707 | m3 | L | llm (0.6) | tbl0001:row9:col2, tbl0001:row9:col3 |
-| Vd_TMP | `Q61` · V | 5.42 | L/kg | 0.3794 | m3 | L | llm (0.6) | tbl0001:row10:col2, tbl0001:row10:col3 |
-| CL_SDZ | `Q22` · CL | 6.00 | L/h/kg | 0.0001167 | m3/s | L/h | llm (0.6) | tbl0001:row11:col2, tbl0001:row11:col3 |
-| CL_TMP | `Q371` · CLmp | 4.77 | L/h/kg | 9.275e-05 | m3/s | L/h | llm_confirmed (0.6) | tbl0001:row13:col2, tbl0001:row13:col3 |
-| β_Vd_SDZ_BW | `Q65` · Vss | 40.70 |  |  |  |  | llm (0.6) | tbl0001:row14:col2, tbl0001:row14:col3 |
-| T1/2β SDZ (h) | `Q60` · t1/2β | 2.00 | h | 7200 | s | h | boundary (0.8) | Boulanger_2024_table_2:row2:col1, Boulanger_2024_table_2:row2:col2, Boulanger_2024_table_2:row2:col3, Boulanger_2024_table_2:row2:col4 |
-| AUC∞ SDZ (h × µg/mL) | `Q17` · AUC∞ | 187.00 | h × µg/mL |  |  | (h·µg)/ml | llm_confirmed (0.6) | Boulanger_2024_table_2:row5:col1, Boulanger_2024_table_2:row5:col2, Boulanger_2024_table_2:row5:col3, Boulanger_2024_table_2:row5:col4 |
+| F_SDZ | `Q40` · Fab | 99 |  | 0.99 |  |  | llm (0.6) | tbl0001:row2:col2 |
+| ka_SDZ | `Q49` · kabs | 0.71 | 1/h | 0.0001972 | 1/s | 1/h | llm (0.6) | tbl0001:row5:col2, tbl0001:row5:col3 |
+| Vd_SDZ | `Q61` · V | 0.51 | L/kg | 0.0357 | m3 | L | llm (0.6) | tbl0001:row8:col2, tbl0001:row8:col3 |
+| CL_SDZ | `Q22` · CL | 0.15 | L/h/kg | 2.917e-06 | m3/s | L/h | llm (0.6) | tbl0001:row11:col2, tbl0001:row11:col3 |
+| theta_v_sdz_bw | `Q900` · theta_v_sdz_bw | 0.65 |  |  |  |  |  | tbl0001:row14:col2, tbl0001:row14:col3 |
+| theta_v_smx_bw | `Q900` · theta_v_smx_bw | 0.36 |  |  |  |  |  | tbl0001:row15:col2, tbl0001:row15:col3 |
+| theta_cl_sdz_bw | `Q900` · theta_cl_sdz_bw | 0.42 |  |  |  |  |  | tbl0001:row16:col2, tbl0001:row16:col3 |
+| theta_cl_mp_bw | `Q900` · theta_cl_mp_bw | 0.42 |  |  |  |  |  | tbl0001:row17:col2, tbl0001:row17:col3 |
+| T1/2β SDZ (h) | `Q60` · t1/2β | 2.00 | h | 7200 | s | h | half_life_rule (0.95) | Boulanger_2024_table_2:row2:col1, Boulanger_2024_table_2:row2:col2, Boulanger_2024_table_2:row2:col3, Boulanger_2024_table_2:row2:col4 |
+| AUC∞ SDZ (h × µg/mL) | `Q17` · AUC∞ | 187.00 | h × µg/mL | 673.2 | kg*s/m3 | (h·µg)/ml | llm_confirmed (0.6) | Boulanger_2024_table_2:row5:col1, Boulanger_2024_table_2:row5:col2, Boulanger_2024_table_2:row5:col3, Boulanger_2024_table_2:row5:col4 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -91,30 +93,35 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 ## Departures & gaps
 
 **Interpretation flags:**
-- dropped unlinked row (NIL): 'F_SMX' — extend the ontology if this is a real PK parameter (source ['tbl0001:row3:col2'])
-- dropped unlinked row (NIL): 'F_TMP' — extend the ontology if this is a real PK parameter (source ['tbl0001:row4:col2'])
-- dropped unlinked row (NIL): 'ka_SDZ' — extend the ontology if this is a real PK parameter (source ['tbl0001:row5:col2', 'tbl0001:row5:col3'])
-- dropped duplicate Q49 ('ka_TMP', value '11.30') — already have one for this compound
-- dropped unlinked row (NIL): 'Vd_SDZ' — extend the ontology if this is a real PK parameter (source ['tbl0001:row8:col2', 'tbl0001:row8:col3'])
-- dropped duplicate Q22 ('CL_SMX', value '8.72') — already have one for this compound
-- dropped duplicate Q63 ('β_Vd_SMX_BW', value '46.40') — already have one for this compound
-- dropped duplicate Q22 ('β_CL_SDZ_BW', value '41.40') — already have one for this compound
-- dropped duplicate Q22 ('β_CL_TMP_BW', value '23.10') — already have one for this compound
+- 'F_SDZ' → Q40: printed without a unit and above 1 — read as a percentage
+- 'F_SMX' → Q40: printed without a unit and above 1 — read as a percentage
+- dropped duplicate Q40 ('F_SMX', value '99') — already have one for this compound
+- 'F_TMP' → Q40: printed without a unit and above 1 — read as a percentage
+- dropped duplicate Q40 ('F_TMP', value '99') — already have one for this compound
+- dropped duplicate Q49 ('ka_SMX', value '0.59') — already have one for this compound
+- dropped duplicate Q49 ('ka_TMP', value '0.59') — already have one for this compound
+- dropped duplicate Q61 ('Vd_SMX', value '0.62') — already have one for this compound
+- dropped duplicate Q61 ('Vd_TMP', value '3.14') — already have one for this compound
+- dropped duplicate Q22 ('CL_SMX', value '0.15') — already have one for this compound
+- dropped unlinked row (NIL): 'CL_TMP' — extend the ontology if this is a real PK parameter (source ['tbl0001:row13:col2', 'tbl0001:row13:col3'])
+- 'β_Vd_SDZ_BW' is a β covariate effect on _Vd_, not Q61 (llm link set aside)
+- covariate level 'β_Vd_SDZ_BW' → Q900:theta_v_sdz_bw = 0.65 (linear_fractional on Q61)
+- covariate level 'β_Vd_SMX_BW' → Q900:theta_v_smx_bw = 0.36 (linear_fractional on Q61)
+- 'β_CL_SDZ_BW' is a β covariate effect on _CL_, not Q22 (llm link set aside)
+- covariate level 'β_CL_SDZ_BW' → Q900:theta_cl_sdz_bw = 0.42 (linear_fractional on Q22)
+- 'β_CL_TMP_BW' is a β covariate effect on _CL_T, not Q27 (llm link set aside)
+- covariate level 'β_CL_TMP_BW' → Q900:theta_cl_mp_bw = 0.42 (linear_fractional on Q22)
 - dropped duplicate Q60 ('T1/2β SMX (h)', value '2.80') — already have one for this compound
 - dropped duplicate Q60 ('T1/2β TMP (h)', value '1.50') — already have one for this compound
-- unit_dimension_unknown: 'h × µg/mL' (AUC∞)
 - dropped duplicate Q17 ('AUC∞ SMX (h × µg/mL)', value '204.00') — already have one for this compound
 - dropped duplicate Q17 ('AUC∞ TMP (h × µg/mL)', value '4.00') — already have one for this compound
-- implicit units: 'ka_SMX' → 1/h (from the popPK convention: 'First-order absorption rate constants in population PK are standardly expressed in 1/h. The text discusses the oral admi')
-- implicit units: 'Vd_SMX' → L/kg (from the paper text: "The paper text states: 'The volume of distribution of TMP was found to be 3.14 L/kg and about 6 times higher in comparis")
-- implicit units: 'Vd_TMP' → L/kg (from the paper text: "The paper text states: 'Trimethoprim was found to have a Vd about 5 to 6 times higher than both sulfonamides (3.14 L/kg)")
-- implicit units: 'CL_SDZ' → L/h/kg (from the paper text: "The paper text states: 'The population clearance of SDZ ... (0.15 L/h/kg for both sulfonamides)'. While the table value ")
-- implicit units: 'CL_TMP' → L/h/kg (from the paper text: "The paper text states: 'The population clearance of TMP (1.53 L/h/kg)'. The unit for clearance is explicitly L/h/kg. The")
-- implicit units: 'AUC∞ SDZ (h × µg/mL)' — the LLM proposed 'h × µg/mL', whose dimension does not fit Q17; left unset
+- implicit units: 'ka_SDZ' → 1/h (from the popPK convention: 'Absorption rate constant (ka) is a first-order rate constant; standard unit in population PK is 1/h. No unit specified i')
+- implicit units: 'Vd_SDZ' → L/kg (from the paper text: "Text states: '0.51 L/kg for SDZ' and 'Vd of SDZ (0.51 L/kg)'. The table caption defines Vd as volume of distribution and")
+- implicit units: 'CL_SDZ' → L/h/kg (from the paper text: "Text states: 'clearance of SMX and SDZ were found to be similar (around 0.15 L/h/kg)' and 'population clearance of SDZ a")
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=sulfamethoxazole
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- structure disagreement: deterministic 2C vs LLM 1C — review compartment count
-- status held at "Needs review" — not promoted
+- structure disagreement: deterministic 1C vs LLM 2C — review compartment count
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
@@ -202,6 +209,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

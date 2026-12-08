@@ -31,6 +31,8 @@ Ling J, Xu C, Tang L, Qiu L, Hu N. Comparison of the pharmacokinetic variations 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_ropivacaine tlag_ropivacaine kel_ropivacaine v1_f_ropivacaine q_f_ropivacaine v2_f_ropivacaine kabs_ropivacaine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | F1 (%) | Fab | 72.6 | % | 8.0 | 21.1 (33.4% RSE) |
@@ -40,6 +42,8 @@ Ling J, Xu C, Tang L, Qiu L, Hu N. Comparison of the pharmacokinetic variations 
 | Q/F (L/h) | Q/F | 14.7 | L/h | 31.5 |  |
 | Vp/F (L) | V2/F | 197 | L | 10.5 | 105.4 (29.2% RSE) |
 | ka (h-1) 0.25% ropivacaine | kabs | 32.0 | h-1 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_ropivacaine/Ropivacaine_Ling2025_reference/Ropivacaine_Ling2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -145,6 +149,7 @@ The parameter list provides apparent volumes and intercompartmental clearance bu
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -156,5 +161,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bropivacaine%5D%20Ropivacaine_Ling2025_reference&body=Drug%3A%20ropivacaine%0ARecord%3A%20Ropivacaine_Ling2025_reference%0APaper%3A%20Ling_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ropivacaine/Ropivacaine_Ling2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bropivacaine%5D%20Ropivacaine_Ling2025_reference&amp;body=Drug%3A%20ropivacaine%0ARecord%3A%20Ropivacaine_Ling2025_reference%0APaper%3A%20Ling_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ropivacaine%2FRopivacaine_Ling2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 15:39 UTC</sub>

@@ -27,6 +27,8 @@ Ladumor MK, Thakur A, Sharma S, Rachapally A, Mishra S, Bobe P et al. A reposito
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kel_ugt1a4 cmax_ugt1a4 auc_ugt1a4 v_lamotrigine kabs_lamotrigine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k | kel | 6 | 1/h |
@@ -34,6 +36,8 @@ Ladumor MK, Thakur A, Sharma S, Rachapally A, Mishra S, Bobe P et al. A reposito
 | AUC | AUC | 1.27 | ug*h/mL |
 | volume of distribution (Vd) | V | 1.13 | L/kg |
 | Ka | kabs | 1.57 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_lamotrigine/Lamotrigine_Ladumor2019_ugt2b15/Lamotrigine_Ladumor2019_ugt2b15_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -143,6 +147,7 @@ A reported unit could not be converted (Cmax and AUC), so that value has no SI e
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_lamotrigine/Lamotrigine_Ladumor2019_ugt2b15/Lamotrigine_Ladumor2019_ugt2b15_sbml.zip" download>Lamotrigine_Ladumor2019_ugt2b15_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_lamotrigine/Lamotrigine_Ladumor2019_ugt2b15/Lamotrigine_Ladumor2019_ugt2b15_cellml.zip" download>Lamotrigine_Ladumor2019_ugt2b15_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -194,5 +199,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blamotrigine%5D%20Lamotrigine_Ladumor2019_ugt2b15&body=Drug%3A%20lamotrigine%0ARecord%3A%20Lamotrigine_Ladumor2019_ugt2b15%0APaper%3A%20Ladumor_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_lamotrigine/Lamotrigine_Ladumor2019_ugt2b15%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blamotrigine%5D%20Lamotrigine_Ladumor2019_ugt2b15&amp;body=Drug%3A%20lamotrigine%0ARecord%3A%20Lamotrigine_Ladumor2019_ugt2b15%0APaper%3A%20Ladumor_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_lamotrigine%2FLamotrigine_Ladumor2019_ugt2b15%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-19 07:39 UTC</sub>

@@ -69,7 +69,7 @@ The drug is taken by mouth in tablet or capsule forms. It is authorized in the E
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 16:55 | 15:50 | 3/2/0 | 7/0/0 | 0/0/0 | 242,270/49,661 | ollama / qwen3.8:27b-mtp-q8_0 | 6 | 1/5 | 6/0 | 0 |
+| 2026-12-07 11:11 | 0:01 | 3/2/0 | 7/0/0 | 0/0/0 | 3,192/36 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
 
 ## Coverage
 

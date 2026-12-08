@@ -130,5 +130,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bchlordiazepoxide%5D%20Chlordiazepoxide_Greenblatt1978_reference&body=Drug%3A%20chlordiazepoxide%0ARecord%3A%20Chlordiazepoxide_Greenblatt1978_reference%0APaper%3A%20Greenblatt_1978%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_chlordiazepoxide/Chlordiazepoxide_Greenblatt1978_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bchlordiazepoxide%5D%20Chlordiazepoxide_Greenblatt1978_reference&amp;body=Drug%3A%20chlordiazepoxide%0ARecord%3A%20Chlordiazepoxide_Greenblatt1978_reference%0APaper%3A%20Greenblatt_1978%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_chlordiazepoxide%2FChlordiazepoxide_Greenblatt1978_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 04:28 UTC</sub>

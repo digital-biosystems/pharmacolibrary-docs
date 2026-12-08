@@ -50,7 +50,7 @@ Lee J, Yoo HD, Bae JW, Lee S, Shin KH. Population pharmacokinetic analysis of tr
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.522). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.704). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -64,7 +64,7 @@ Lee J, Yoo HD, Bae JW, Lee S, Shin KH. Population pharmacokinetic analysis of tr
 
 Extracted — tramadol: CL/F 16.9 L/hr, V2/F 59.9 L, kabs 0.095 hr−1, FR 0.88; O-desmethyltramadol: V1/F 8.63 L, CL/F 4.11 L/hr, D1 1.93 hr, tlag 1.63 hr.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has tramadol, the second reading unknown; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of fr: this record has 0.88, the second reading none; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -116,27 +116,24 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.522 (12/23 fields) | 11 |
+| `gpt-oss-120b` | not confirmed | 0.704 (19/27 fields) | 8 |
 
-<details><summary>11 field discrepancies</summary>
+<details><summary>8 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['tramadol', 'o-desmethyltramadol', 'metabolism']] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[alag2]` |  | 1.63 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[alag2]` | 1.63 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[clm/f]` |  | 15.8 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[clpm/f]` | 4.11 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[clpm/f].covariate_forms` | ['linear_fractional', 'linear_fractional'] | [] | mismatch |
+| `gpt-oss-120b` | `parameters[clpm/f].parameter_id` | Q27 | Q370 | mismatch |
+| `gpt-oss-120b` | `parameters[clpm_f_cyp2d6_10_10]` | 0.528 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[d2]` | 1.93 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_f_cyp2d6]` | 0.528 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vm/f]` |  | 8.63 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vm/f]` | 8.63 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | tramadol | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | tramadol | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[fr]` | 0.88 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[fr]` |  | 0.88 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[theta_cl_f_cyp2d6]` |  | 0.528 | only_one_extracted |
 
 </details>
 

@@ -40,9 +40,27 @@ It should be noted that it is only to be administered in infections that are con
 
 <p><small>Source: <a href="https://go.drugbank.com/drugs/DB00766">DrugBank DB00766</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| clavulanic_acid (clavulanic acid) | metabolite | 199.161 | C8H9NO5 | DrugBank | [5280980](https://pubchem.ncbi.nlm.nih.gov/compound/5280980) | Cristea_2019_PAGE, Schouwenburg_2023_PAGE, VanDyk_2024_PAGE |
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">VanDyk_2024_PAGE · CL</text><circle cx="361.6" cy="30.0" r="4" fill="#ef6c00"><title>VanDyk_2024_PAGE · CL: 9.56 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Schouwenburg_2023_PAGE · CL ·/kg</text><circle cx="390.6" cy="46.0" r="4" fill="#ef6c00"><title>Schouwenburg_2023_PAGE · CL ·/kg: 14 L/h</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C9 clearance/volume outside the adult human window — check the species, the rou…</sub> | [Schouwenburg_2023_PAGE_reference](drugs/drug_clavulanic_acid/ClavulanicAcid_Schouwenburg2023_reference.md) | — | 1-compartment (no model) | 3 | Stef Schouwenburg et al., A pooled population pharmacokinetic stu…, PAGE (2023) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [VanDyk_2024_PAGE_reference](drugs/drug_clavulanic_acid/ClavulanicAcid_VanDyk2024_reference.md) | — | 1-compartment (no model) | 1 | Jennie van Dyk et al., Oral amoxicillin/clavulanate in paediat…, PAGE (2024) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Cristea_2019_PAGE_reference](drugs/drug_clavulanic_acid/ClavulanicAcid_Cristea2019_reference.md) | — | 1-compartment (no model) | 1 | S Cristea et al., Untangling maturation functions for kid…, PAGE (2019) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,14 +74,24 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:07 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 4,708/110 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 13:54 | 0:52 | 2/1/0 | 0/0/0 | 0/0/0 | 16,496/5,441 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 132 matched, 10 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 3  ·  **relevant:** 3
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Cristea_2019_PAGE.pdf` | S Cristea et al., Untangling maturation functions for kid…, PAGE (2019) | popPK | 6 |  |  | The study uses clavulanic acid as a probe drug to characterize renal clearance mechanisms, reporting qualitative findings that CL is 2-fold higher than expected from GFR, but specific numeric PK parameter values (CL, V, etc.) are derived from an external reference (De Cock et al.) or PBPK equations rather than being explicitly listed in the text. |
+
+<sub>queue written 2026-12-07 13:53 UTC</sub>
 
 ## Screened and excluded
 
@@ -76,4 +104,4 @@ _not available_
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bclavulanic_acid%5D&amp;body=Drug%3A%20clavulanic_acid%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_clavulanic_acid%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 13:53 UTC</sub>

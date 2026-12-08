@@ -20,14 +20,23 @@ Oxcarbazepine is an anticonvulsant medication used to treat epilepsy, mood disor
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| oxcarbazepine | parent | 252.268 | C15H12N2O2 | DrugBank | [34312](https://pubchem.ncbi.nlm.nih.gov/compound/34312) | Sinha_2026, Wu_2024 |
+| oxcarbazepine | parent | 252.268 | C15H12N2O2 | DrugBank | [34312](https://pubchem.ncbi.nlm.nih.gov/compound/34312) | Milosheska_2019_PAGE, Rodrigues_2016_PAGE, Sinha_2026, Wu_2024 |
 | 10-monohydroxy derivative | metabolite | — (mass units only) | — | — | — | — |
+| 10-monohydroxycarbamazepine | metabolite | — (mass units only) | — | — | — | — |
 | MHD | metabolite | 254.289 | C15H14N2O2 | PubChem | [114709](https://pubchem.ncbi.nlm.nih.gov/compound/114709) | Wu_2024 |
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Rodrigues_2016_PAGE · V1</text><circle cx="301.9" cy="30.0" r="4" fill="#78909c"><title>Rodrigues_2016_PAGE · V1: 43.6 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Milosheska_2019_PAGE · V1</text><circle cx="391.1" cy="46.0" r="4" fill="#78909c"><title>Milosheska_2019_PAGE · V1: 141 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Milosheska_2019_PAGE_reference](drugs/drug_oxcarbazepine/Oxcarbazepine_Milosheska2019_reference.md) | — | parent + metabolite (no model) | 7 | Daniela Milosheska et al., Oxcarbazepine and its active metabolite…, PAGE (2019) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Rodrigues_2016_PAGE_reference](drugs/drug_oxcarbazepine/Oxcarbazepine_Rodrigues2016_reference.md) | — | parent + metabolite (no model) | 5 | Christelle Rodrigues et al., Population pharmacokinetics of oxcarbaz…, PAGE (2016) | — |
 | <span class="pk-rf" hidden data-species="unknown" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Chen_2021_reference](drugs/drug_oxcarbazepine/Oxcarbazepine_Chen2021_reference.md) | — | parent + metabolite (no model) | 0 | Chen YT et al., Population pharmacokinetics of oxcarbaz…, Expert review of clinical p… (2021) | [10.1080/17512433.2021.1917377](https://doi.org/10.1080/17512433.2021.1917377) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Faison_2020_n](drugs/drug_oxcarbazepine/Oxcarbazepine_Faison2020_n.md) | — | parent + metabolite (no model) | 0 | Faison S et al., Predicted Efficacy of Once-Daily Extend…, Clinical pharmacology : adv… (2020) | [10.2147/CPAA.S256972](https://doi.org/10.2147/CPAA.S256972) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ pop](drugs/drug_oxcarbazepine/Oxcarbazepine_Faison2020_pop.md) | — | parent + metabolite (no model) | 0 |  |  |
@@ -59,27 +68,24 @@ Oxcarbazepine is an anticonvulsant medication used to treat epilepsy, mood disor
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 07:15 | 3:35 | 0/8/0 | 5/0/0 | 0/0/0 | 172,224/15,743 | einfracz / qwen3.8-27b | 12 | 10/2 | 4/0 | 0 |
+| 2026-12-07 19:27 | 0:02 | 2/8/0 | 5/0/0 | 0/0/0 | 3,986/112 | einfracz / qwen3.8-27b | 12 | 10/2 | 4/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 58 matched, 16 returned
-- **screened:** 12  ·  **relevant:** 3
-- **records:** 8  ·  extracted 0  ·  needs review 0  ·  rejected 8  ·  stale 0
+- **screened:** 14  ·  **relevant:** 5
+- **records:** 10  ·  extracted 2  ·  needs review 0  ·  rejected 8  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Li_2023.pdf` | Li X et al., Population pharmacokinetics of oxcarbaz…, European journal of pediatr… (2023) | popPK | 10 | [10.1007/s00431-023-05092-z](https://doi.org/10.1007/s00431-023-05092-z) | [37493972](https://pubmed.ncbi.nlm.nih.gov/37493972) | The study reports a population PK model for oxcarbazepine's active metabolite (MHD) with specific quantitative equations for clearance based on age, eGFR, and genetics. |
-| `Yang_2023.pdf` | Yang Q et al., Population pharmacokinetics of oxcarbaz…, European journal of hospita… (2023) | popPK | 9 | [10.1136/ejhpharm-2022-003357](https://doi.org/10.1136/ejhpharm-2022-003357) | [35787526](https://pubmed.ncbi.nlm.nih.gov/35787526) | The study develops a population PK model for oxcarbazepine's active metabolite (MHD) in humans, which is considered relevant, but no specific numeric parameter values (CL, V, etc.) are provided in the evidence text. |
-| `Nedelman_2007.pdf` | Nedelman JR et al., Diagnostics for confounding in PK/PD mo…, Statistics in medicine (2007) | popPK | 8 | [10.1002/sim.2542](https://doi.org/10.1002/sim.2542) | [16615036](https://pubmed.ncbi.nlm.nih.gov/16615036) | The paper describes a population PK/PD study of oxcarbazepine that likely includes quantitative parameters, but the specific numeric values are not present in the provided evidence. |
-| `Wu_2025.pdf` | Wu R et al., External validation of population pharm…, European journal of clinica… (2025) | popPK | 8 | [10.1007/s00228-025-03875-x](https://doi.org/10.1007/s00228-025-03875-x) | [40707789](https://pubmed.ncbi.nlm.nih.gov/40707789) | The paper reports on the external validation of population PK models for oxcarbazepine's active metabolite (MHD) in humans, but the specific numeric parameter estimates are not provided in the evidence; only qualitative assessment metrics and the number of data points are listed. |
+| `Yoon_2016_PAGE.pdf` | Seonghae Yoon et al., Population pharmacokinetic analysis of…, PAGE (2016) | popPK | 10 |  |  | Study develops a population PK model for oxcarbazepine in humans, but specific central PK parameter values (CL, V, ka) are not listed in the evidence, only covariate effects and trough concentrations. |
 
-<sub>queue written 2026-10-07 07:12 UTC</sub>
+<sub>queue written 2026-12-07 19:27 UTC</sub>
 
 ## Screened and excluded
 
@@ -97,6 +103,7 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Wei_2023 | irrelevant | 1 | 0 | The study focuses on the pharmacokinetics of topiramate, using oxcarbazepine only as a covariate in the model. |
 | popPK | Wu_2025 | relevant | 8 | 2 | The paper reports on the external validation of population PK models for oxcarbazepine's active metabolite (MHD) in humans, but the specific numeric parameter estimates are not provided in the evidence; only qualitative assessment metrics and the number of data points are listed. |
 | popPK | Yang_2023 | relevant | 9 | 0 | The study develops a population PK model for oxcarbazepine's active metabolite (MHD) in humans, which is considered relevant, but no specific numeric parameter values (CL, V, etc.) are provided in the evidence text. |
+| popPK | Yoon_2016_PAGE | relevant | 10 | 3 | Study develops a population PK model for oxcarbazepine in humans, but specific central PK parameter values (CL, V, ka) are not listed in the evidence, only covariate effects and trough concentrations. |
 | popPK | Yu_2025 | irrelevant | 0 | 0 | The study models the pharmacokinetics of perampanel, using oxcarbazepine only as a covariate for drug-drug interaction, not as the subject drug. |
 
 
@@ -104,4 +111,4 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Boxcarbazepine%5D&amp;body=Drug%3A%20oxcarbazepine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_oxcarbazepine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 07:13 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 19:26 UTC</sub>

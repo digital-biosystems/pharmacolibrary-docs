@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> Toxaphene cumulative lifetime days of use were associated with incident rheumatoid arthritis (binary response): versus never use, the odds ratios were 0.82 (95% CI 0.38–1.78) for &lt;24.5 days, 2.00 (0.99–4.04) for ≥24.5 to &lt;62.5 days, and 2.42 (1.03–5.68) for ≥62.5 days. The paper does not specify a pharmacodynamic mechanism or potency/rate parameters.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Meyer_2017`
 - **model family:** `categorical`
 - **driver:** `dose_only`
@@ -52,6 +56,7 @@ Meyer A et al., Pesticide Exposure and Risk of Rheumato…, Environmental health
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

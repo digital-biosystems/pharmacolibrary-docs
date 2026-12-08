@@ -31,6 +31,8 @@ Zhang S, Zhang W, Wu T, Qin Y, Pei Q. Optimizing fluconazole dosing in acute ren
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clb_fluconazole cl_fluconazole v_fluconazole q_fluconazole theta_v1_wt_fluconazole kabs_fluconazole tlag_fluconazole"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CLbody _arf (L/h) | CLb | 0.41 | L/h | 15 |  |
@@ -40,6 +42,8 @@ Zhang S, Zhang W, Wu T, Qin Y, Pei Q. Optimizing fluconazole dosing in acute ren
 | theta_v1_wt | theta_v1_wt | 0.799 |  | 7 |  |
 | ka = 3.86 h−1 (28.4%) | kabs | 3.86 | h−1 |  |  |
 | tlag time in the final model | tlag | 0.5 | h |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_fluconazole/Fluconazole_Zhang2025_reference/Fluconazole_Zhang2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 
@@ -156,6 +160,7 @@ The bioavailability parameter (F) was not extracted from Zhang_2025 and relied o
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_fluconazole/Fluconazole_Zhang2025_reference/Fluconazole_Zhang2025_reference_matlab_simbio.zip" download>Fluconazole_Zhang2025_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_fluconazole/Fluconazole_Zhang2025_reference/Fluconazole_Zhang2025_reference_sbml.zip" download>Fluconazole_Zhang2025_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_fluconazole/Fluconazole_Zhang2025_reference/Fluconazole_Zhang2025_reference_cellml.zip" download>Fluconazole_Zhang2025_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -213,5 +218,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfluconazole%5D%20Fluconazole_Zhang2025_reference&body=Drug%3A%20fluconazole%0ARecord%3A%20Fluconazole_Zhang2025_reference%0APaper%3A%20Zhang_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_fluconazole/Fluconazole_Zhang2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluconazole%5D%20Fluconazole_Zhang2025_reference&amp;body=Drug%3A%20fluconazole%0ARecord%3A%20Fluconazole_Zhang2025_reference%0APaper%3A%20Zhang_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_fluconazole%2FFluconazole_Zhang2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 21:11 UTC</sub>

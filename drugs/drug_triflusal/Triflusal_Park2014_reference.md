@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B01A&quot;,&quot;href&quot;:&quot;atc/B01A.md&quot;},{&quot;label&quot;:&quot;triflusal&quot;,&quot;href&quot;:&quot;drugs/drug_triflusal/&quot;},{&quot;label&quot;:&quot;Park_2014 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Triflusal_Park2014_reference&quot;,&quot;label&quot;:&quot;Park_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_triflusal/Triflusal_Park2014_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Park_2014_IPA&quot;,&quot;label&quot;:&quot;Park_2014 \u00b7 IPA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_triflusal/pd_Park_2014_IPA.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Triflusal_Park2014_nlmixr2lib&quot;,&quot;label&quot;:&quot;Park_2014_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_triflusal/Triflusal_Park2014_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Triflusal_Park2014_reference&quot;,&quot;label&quot;:&quot;Park_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_triflusal/Triflusal_Park2014_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Park_2014_IPA&quot;,&quot;label&quot;:&quot;Park_2014 \u00b7 IPA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_triflusal/pd_Park_2014_IPA.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> T3_output_variable; t3_topology_template (+1 more).
+> T3_output_variable; t3_topology_template.
 
 <div class="pk-model-meta" hidden drug="triflusal" model-id="Triflusal_Park2014_reference" status="rejected" stale="false" population="healthy Korean male volunteers" measured-compound="HTB" parameterization="apparent" topology="parent_metabolite"></div>
 
@@ -26,8 +26,8 @@ Park SM, Lee J, Seong SJ, Park JG, Gwon MR, Lim MS et al. Population pharmacokin
 ## Model
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
-**Parameterization:** CL/F, CLm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 4 extracted.  
+**Parameterization:** CL/F, CLm/F, Vm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 3 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_triflusal/Triflusal_Park2014_reference/Triflusal_Park2014_reference.svg" alt="Triflusal_Park2014_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -35,14 +35,14 @@ Park SM, Lee J, Seong SJ, Park JG, Gwon MR, Lim MS et al. Population pharmacokin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="clm_f_htb v_htb allometric_exponent_htb kfm_htb"></div>
+<div class="pk-prov-rows" hidden data-keys="clm_f_htb vm_f_htb kfm_htb equation_variable_htb"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| θ 1 | CLm/F | 2.7 | L/h |
-| θ 4 | V | 17.4 | L |
-| θ 2 | allometric_exponent | 2.7 | weight/71.65 |
-| k f = θ 3 | kfm | 15.1 | 1/h |
+| θ 1 | CLm/F | 0.200 | L/h |
+| θ 4 | Vm/F | 0.845 | L |
+| k f = θ 3 | kfm | 0.341 | 1/h |
+| θ 6 | equation variable | 19.2 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_triflusal/Triflusal_Park2014_reference/Triflusal_Park2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,9 +58,9 @@ Park SM, Lee J, Seong SJ, Park JG, Gwon MR, Lim MS et al. Population pharmacokin
 
 ### Reviewer guidance
 
-**T3_output_variable; t3_topology_template (+1 more).**
+**T3_output_variable; t3_topology_template.**
 
-A reported unit could not be converted (allometric_exponent), so that value has no SI equivalent. None of the extracted parameters is triflusal's own; they describe HTB. Extracted — HTB: CLm/F 2.7 L/h, V 17.4 L, allometric_exponent 2.7 weight/71.65, kfm 15.1 1/h.
+None of the extracted parameters is triflusal's own; they describe HTB. Extracted — HTB: CLm/F 0.2 L/h, Vm/F 0.845 L, kfm 0.341 1/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has triflusal → htb (metabolism), the second reading none; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -70,10 +70,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| θ 1 | `Q351` · CLm/F | 2.7 | L/h | 7.5e-07 | m3/s | L/h | exact (1) | Tab2:row5:col1, Tab2:row5:col2, Tab2:row5:col3 |
-| θ 4 | `Q61` · V | 17.4 | L | 0.0174 | m3 | L | exact (1) | Tab2:row6:col2, Tab2:row6:col3 |
-| θ 2 | `Q319` · allometric_exponent | 2.7 | weight/71.65 |  |  | weight/71.65 | llm (0.6) | Tab2:row8:col1, Tab2:row8:col2, Tab2:row8:col3 |
-| k f = θ 3 | `Q305` · kfm | 15.1 | 1/h | 0.004194 | 1/s | 1/h | exact (1) | Tab2:row9:col2, Tab2:row9:col3 |
+| θ 1 | `Q351` · CLm/F | 0.200 | L/h | 5.556e-08 | m3/s | L/h | exact (1) | Tab2:row5:col1, Tab2:row5:col2, Tab2:row5:col3 |
+| θ 4 | `Q367` · Vm/F | 0.845 | L | 0.000845 | m3 | L | exact (1) | Tab2:row6:col2, Tab2:row6:col3 |
+| k f = θ 3 | `Q305` · kfm | 0.341 | 1/h | 9.472e-05 | 1/s | 1/h | exact (1) | Tab2:row9:col2, Tab2:row9:col3 |
+| θ 6 | `Q900` · equation variable | 19.2 |  | 19.2 |  |  | llm (0.6) | Tab2:row12:col2, Tab2:row12:col3 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -96,25 +96,18 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 **Interpretation flags:**
 - table section residual_error: 'Proportional error' routed out of structural estimates ('Residual error (σ2)b')
 - column 'description (units)' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
-- unit_dimension_unknown: 'weight/71.65' (allometric_exponent)
+- dropped unlinked row (NIL): 'θ 2' — extend the ontology if this is a real PK parameter (source ['Tab2:row8:col1', 'Tab2:row8:col2', 'Tab2:row8:col3'])
 - unit_dimension_unknown: 'weight/71.65' (kfm)
 - dropped unlinked row (NIL): 'θ 5' — extend the ontology if this is a real PK parameter (source ['Tab2:row11:col1', 'Tab2:row11:col2', 'Tab2:row11:col3'])
-- dropped unlinked row (NIL): 'θ 6' — extend the ontology if this is a real PK parameter (source ['Tab2:row12:col2', 'Tab2:row12:col3'])
-- routed 'ω 1 2' → Q314 (omega_cov) to covariance — variability estimate, not a structural parameter
-- routed 'ω 3 2' → Q314 (omega_cov) to covariance — variability estimate, not a structural parameter
-- routed 'ω 4 2' → Q314 (omega_cov) to covariance — variability estimate, not a structural parameter
-- routed 'ω 5 2' → Q314 (omega_cov) to covariance — variability estimate, not a structural parameter
-- implicit units: 'θ 1' → L/h (from the popPK convention: 'The parameter is identified as Total clearance (CL). In population PK modeling, clearance is conventionally expressed in')
-- implicit units: 'θ 4' → L (from the popPK convention: 'The parameter is identified as Volume of distribution (V1). In population PK modeling, volume of distribution is convent')
-- implicit units: 'k f = θ 3' → 1/h (from the popPK convention: 'The parameter is identified as a first-order rate constant (kf). First-order rate constants are conventionally expressed')
+- implicit units: 'θ 1' → L/h (from the popPK convention: 'CL (Total clearance) is a clearance parameter; L/h is the standard unit for population PK clearances. The paper text rep')
+- implicit units: 'θ 4' → L (from the popPK convention: 'V1 (Volume of distribution) is a volume parameter; L is the standard unit for population PK volumes of distribution.')
+- implicit units: 'k f = θ 3' → 1/h (from the popPK convention: 'k f (First-order rate constant) is a rate constant; 1/h is the standard unit for first-order rate constants in populatio')
 - metabolite htb: Q22→Q351 — only the metabolite is measured and fm is not identifiable, so its CL/V are apparent (fm-divided)
-- metabolite volume: 'θ 4' Q63→Q61 for HTB — it is 1-compartment, so its central volume is its only volume
+- metabolite htb: Q63→Q367 — only the metabolite is measured and fm is not identifiable, so its CL/V are apparent (fm-divided)
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=HTB
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - template fit: none — only the metabolite is modelled — no parent compartment (site presystemic: 'This approach may enable the identification of influential factors for HTB formation process including first-pass metabo')
 - bound model equation to Q27 (CL/F): CL/F = θ 1 * (weight/71.65)^θ4
 - Q27 (CL/F) is equation-defined: value moved to equation-variable 'CL/F'; equation kept verbatim
-- status held at "Needs review" — not promoted
 - row roles (LLM): model_class=compartmental; 12/12 row label(s) assigned, 7 linked by role; re-tagged parent→HTB ×31
 - review gap-fill skipped: this record measures 'HTB', not triflusal — the review values are the parent's
 - engineer: parent_metabolite composite downgraded to a 1C model of the measured compound — the paper reports the metabolite's own CL and V but neither the parent's disposition nor a formation rate, so the parent sub-component could not be populated; the parent's concentration-time course is NOT produced by this model
@@ -171,29 +164,28 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |
+| C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q305 | pass | 1 / [time] |  | ['Tab2:row9:col2', 'Tab2:row9:col3'] |
 | C5_dimension_Q351 | pass | [length] ** 3 / [time] |  | ['Tab2:row5:col1', 'Tab2:row5:col2', 'Tab2:row5:col3'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Tab2:row6:col2', 'Tab2:row6:col3'] |
+| C5_dimension_Q367 | pass | [length] ** 3 |  | ['Tab2:row6:col2', 'Tab2:row6:col3'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | pass | volume within physiological range | 17.4 L | ['Tab2:row6:col2', 'Tab2:row6:col3'] |
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_output_variable | fail | Metabolite_C (measured=HTB) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
-| T3_rate_constant_conversion | pass | Kfm (rate_constant) → CL = k·V | no explicit k·V edge found in model |  | rate constant must not be used raw as a clearance |
-| T3_topology_template | fail | parent_metabolite → PK_3M_9C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.308 (4 of 13 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.308 | cross-check contradicted by a second reader: verdict disputed; agreement 0.308 (4 of 13 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
+| T3_output_variable | fail | Metabolite_C (measured=HTB) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage | skipped |  |  | no structural disposition parameters in record |
+| T3_rate_constant_conversion | pass | Kfm (rate_constant) → CL = k·V | no explicit k·V edge found in model | rate constant must not be used raw as a clearance |
+| T3_topology_template | fail | parent_metabolite → PK_3M_9C* | PK_1C_enteral | engineer template must match the scholar topology |
+| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -211,7 +203,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 600 mg, single dose, first-order absorption (ka 15.1 /h, F 1). Doses in the paper: 600, 900 mg.
+**Administration: oral** — 600 mg, single dose, first-order absorption (ka 0.341 /h, F 1). Doses in the paper: 600, 900 mg.
 
 <dbs-fmusim paramsurl="drugs/drug_triflusal/Triflusal_Park2014_reference/Triflusal_Park2014_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_triflusal/Triflusal_Park2014_reference/Triflusal_Park2014_reference_sim_controls.json"></dbs-fmusim>
 

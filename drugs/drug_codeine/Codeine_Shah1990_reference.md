@@ -45,7 +45,7 @@ Shah J, Mason WD. Pharmacokinetics of codeine after parenteral and oral dosing i
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.5). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.333). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,7 +59,7 @@ Shah J, Mason WD. Pharmacokinetics of codeine after parenteral and oral dosing i
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Guay_1987, Persson_1992) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — codeine: Vnorm 5.1 liters/kg, CL 6.2 liters/kg/hr, AUC ratio 0.05, Fab 8.3, V 6 L/kg, tlag 2.35 (h).
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of absolute bioavailability of codeine calculated: this record has none, the second reading 8.3; it also differs on 5 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of absolute bioavailability of codeine calculated: this record has none, the second reading 8.3; it also differs on 9 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -99,18 +99,22 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.5 (6/12 fields) | 6 |
+| `gpt-oss-120b` | partly confirmed | 0.333 (5/15 fields) | 10 |
 
-<details><summary>6 field discrepancies</summary>
+<details><summary>10 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[absolute bioavailability of codeine calculated]` |  | 8.3 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ratio of aucmorphine/auccodeine]` |  | 0.05 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[aucmorphine/auccodeine]` |  | 0.05 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl]` |  | 6.2 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[mean volume of distribution]` | 6.0 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[the absolute bioavailability of codeine]` | 8.3 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[the ratio of aucmorphine/auccodeine]` | 0.05 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[the weight normalized volume of distribution of]` | 5.1 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[weight normalized volume of distribution of]` |  | 5.1 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[tlapo]` | 2.35 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[total body clearance]` | 6.2 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vdarea]` |  | 5.1 | only_one_extracted |
 
 </details>
 
@@ -156,6 +160,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

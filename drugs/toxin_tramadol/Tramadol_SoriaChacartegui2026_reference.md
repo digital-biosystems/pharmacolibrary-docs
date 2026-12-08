@@ -33,6 +33,8 @@ Soria-Chacartegui P, Würthwein G, Zubiaur P, Almenara S, Ochoa D, Abad-Santos F
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tramadol v1_tramadol kabs_tramadol mtt_tramadol q_tramadol v2_tramadol theta_cl_cyp2d6_tramadol theta_v1_weight_tramadol"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (L/h) | CL | 51.1 | L/h | 6.5 | 30.5 (13.7% RSE) |
@@ -43,6 +45,8 @@ Soria-Chacartegui P, Würthwein G, Zubiaur P, Almenara S, Ochoa D, Abad-Santos F
 | Vp (L) | V2 | 171 | L | 8.2 |  |
 | theta_cl_cyp2d6 | theta_cl_cyp2d6 | -0.198 | L/h | 30.7 |  |
 | theta_v1_weight | theta_v1_weight | 0.0311 | L | 31.3 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_tramadol/Tramadol_SoriaChacartegui2026_reference/Tramadol_SoriaChacartegui2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 
@@ -172,6 +176,7 @@ The model's terminal half-life is 2.89 h, significantly lower than the paper's r
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_tramadol/Tramadol_SoriaChacartegui2026_reference/Tramadol_SoriaChacartegui2026_reference_matlab_simbio.zip" download>Tramadol_SoriaChacartegui2026_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_tramadol/Tramadol_SoriaChacartegui2026_reference/Tramadol_SoriaChacartegui2026_reference_sbml.zip" download>Tramadol_SoriaChacartegui2026_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_tramadol/Tramadol_SoriaChacartegui2026_reference/Tramadol_SoriaChacartegui2026_reference_cellml.zip" download>Tramadol_SoriaChacartegui2026_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -191,8 +196,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 3.75e-05 | kg |
 | input | model | `Cl` | 1.419e-05 | m3/s |
 | input | model | `VdPerKg` | 0.0018 | m3/kg |
-| input | model | `k12` | 0.0003858 | 1/s |
-| input | model | `k21` | 0.0002843 | 1/s |
+| input | model | `k12` | 0.0003858 | m3/s |
+| input | model | `k21` | 0.0002843 | m3/s |
 | input | model | `ka` | 0.0008583 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
@@ -231,5 +236,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btramadol%5D%20Tramadol_SoriaChacartegui2026_reference&body=Drug%3A%20tramadol%0ARecord%3A%20Tramadol_SoriaChacartegui2026_reference%0APaper%3A%20Soria-Chacartegui_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_tramadol/Tramadol_SoriaChacartegui2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btramadol%5D%20Tramadol_SoriaChacartegui2026_reference&amp;body=Drug%3A%20tramadol%0ARecord%3A%20Tramadol_SoriaChacartegui2026_reference%0APaper%3A%20Soria-Chacartegui_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_tramadol%2FTramadol_SoriaChacartegui2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 04:52 UTC</sub>

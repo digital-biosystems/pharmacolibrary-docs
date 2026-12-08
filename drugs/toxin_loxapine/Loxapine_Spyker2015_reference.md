@@ -31,6 +31,8 @@ Spyker DA, Riesenberg RA, Cassella JV. Multiple dose pharmacokinetics of inhaled
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_loxapine cmax_loxapine auc_loxapine_metabolites t1_2z_loxapine cl_f_loxapine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tmax (min)a | tmax | 2 | min |
@@ -38,6 +40,8 @@ Spyker DA, Riesenberg RA, Cassella JV. Multiple dose pharmacokinetics of inhaled
 | AUCinf 7‐OH‐loxapine (%)cd | AUC∞ | 15.0 |  |
 | Half‐life (h)c | t1/2z | 7.1 | h |
 | CL/F (mL/h)c | CL/F | 103 | mL/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_loxapine/Loxapine_Spyker2015_reference/Loxapine_Spyker2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -147,6 +151,7 @@ A model needs both clearance and volume; without the volume it could only be bui
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -158,5 +163,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bloxapine%5D%20Loxapine_Spyker2015_reference&body=Drug%3A%20loxapine%0ARecord%3A%20Loxapine_Spyker2015_reference%0APaper%3A%20Spyker_2015%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_loxapine/Loxapine_Spyker2015_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bloxapine%5D%20Loxapine_Spyker2015_reference&amp;body=Drug%3A%20loxapine%0ARecord%3A%20Loxapine_Spyker2015_reference%0APaper%3A%20Spyker_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_loxapine%2FLoxapine_Spyker2015_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 12:53 UTC</sub>

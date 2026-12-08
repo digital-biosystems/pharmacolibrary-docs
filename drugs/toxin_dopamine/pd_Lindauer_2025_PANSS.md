@@ -102,5 +102,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdopamine%5D%20pd_Lindauer_2025_PANSS&body=Drug%3A%20dopamine%0ARecord%3A%20pd_Lindauer_2025_PANSS%0APaper%3A%20Lindauer_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_dopamine/pd_Lindauer_2025_PANSS%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdopamine%5D%20pd_Lindauer_2025_PANSS&amp;body=Drug%3A%20dopamine%0ARecord%3A%20pd_Lindauer_2025_PANSS%0APaper%3A%20Lindauer_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_dopamine%2Fpd_Lindauer_2025_PANSS%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Dopamine](drugs/toxin_dopamine/)</sub>

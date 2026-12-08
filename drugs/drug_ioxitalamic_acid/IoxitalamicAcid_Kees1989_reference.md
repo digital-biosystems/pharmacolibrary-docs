@@ -38,7 +38,7 @@ Kees F, Naber KG, Meyer GP, Grobecker H. Pharmacokinetics of ciprofloxacin in el
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--neutral" title="glm-5.3-flash, qwen3.8-27b re-read this paper but extracted nothing for this record — no evidence for or against it. Primary extraction retained.">cross-check: no answer</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by kimi-k3.1-pro (not confirmed, agreement 0.0), gpt-oss-120b (?, agreement 0.0), glm-5.3-flash (?, agreement 0.0), qwen3.8-27b (?, agreement 0.0). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,6 +51,8 @@ Kees F, Naber KG, Meyer GP, Grobecker H. Pharmacokinetics of ciprofloxacin in el
 **The clearance plausibility check could not be computed.**
 
 The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — ioxitalamic acid: CL 441 ml/min, V 35.3 l.
+
+A second, independent reading of the paper (`kimi-k3.1-pro`) disagrees on the value of CL: this record has 441, the second reading none; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -74,15 +76,29 @@ The check had no reference to compare the clearance against, so the value is unv
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--neutral">unchecked</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
+| `kimi-k3.1-pro` | not confirmed | 0.0 (0/7 fields) | 7 |
+| `gpt-oss-120b` | no answer | – | – (extracted nothing for this record) |
 | `glm-5.3-flash` | no answer | – | – (extracted nothing for this record) |
 | `qwen3.8-27b` | no answer | – | – (extracted nothing for this record) |
 
-_No second reader extracted anything for this record; it is not cross-checked._
+<details><summary>7 field discrepancies</summary>
+
+| second reader | field | first reading | second reading | agreement |
+|---|---|---|---|---|
+| `kimi-k3.1-pro` | `values[Q22]` | 441 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `values[Q354]` | 457 | 457 | mismatch |
+| `kimi-k3.1-pro` | `values[Q57]` | 0.20 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `values[Q58]` |  | 70 | only_one_extracted |
+| `kimi-k3.1-pro` | `values[Q61]` | 35.3 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `values[Q65]` | 125 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `values[Q88]` | 8.17 |  | only_one_extracted |
+
+</details>
 
 <details class="legend">
 <summary>Cross-check definitions</summary>

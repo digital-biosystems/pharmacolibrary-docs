@@ -18,9 +18,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> Risperidone and 9-hydroxyrisperidone trough concentrations (μg/L) are related to the Aberrant Behavior Checklist Irritability score via a linear model with a slope of -0.281 and an additional slope of -1.390 for age at start. The excerpts do not provide the specific pharmacodynamic mechanism of action or additional potency and rate parameters.
+> The model describes a linear, additive inhibitory relationship where the sum of trough concentrations of risperidone and 9-hydroxyrisperidone reduces the Aberrant Behavior Checklist Irritability (ABC-I) score, with a slope of -0.281 per μg/L and an additional age-dependent slope of -1.390. The paper does not specify a specific mechanistic parameter like Emax or IC50, nor does it describe the effect compartment or rate constants (ke0), noting only that the analysis used model-based concentrations.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Kloosterboer_2021`
 - **model family:** `linear`
@@ -90,6 +90,7 @@ Advisory:
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_risperidone/Risperidone_Kloosterboer2021_PD_abc_i/Risperidone_Kloosterboer2021_PD_abc_i_sbml.zip" download>Risperidone_Kloosterboer2021_PD_abc_i_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_risperidone/Risperidone_Kloosterboer2021_PD_abc_i/Risperidone_Kloosterboer2021_PD_abc_i_cellml.zip" download>Risperidone_Kloosterboer2021_PD_abc_i_cellml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -115,5 +116,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brisperidone%5D%20pd_Kloosterboer_2021_ABC_I&body=Drug%3A%20risperidone%0ARecord%3A%20pd_Kloosterboer_2021_ABC_I%0APaper%3A%20Kloosterboer_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_risperidone/pd_Kloosterboer_2021_ABC_I%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brisperidone%5D%20pd_Kloosterboer_2021_ABC_I&amp;body=Drug%3A%20risperidone%0ARecord%3A%20pd_Kloosterboer_2021_ABC_I%0APaper%3A%20Kloosterboer_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_risperidone%2Fpd_Kloosterboer_2021_ABC_I%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Risperidone](drugs/toxin_risperidone/)</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N05C&quot;,&quot;href&quot;:&quot;atc/N05C.md&quot;},{&quot;label&quot;:&quot;dexmedetomidine&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/&quot;},{&quot;label&quot;:&quot;Li_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dexmedetomidine_Ber2020_reference&quot;,&quot;label&quot;:&quot;Ber_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_Ber2020_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexmedetomidine_James2022_reference&quot;,&quot;label&quot;:&quot;James_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_James2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexmedetomidine_Li2022_reference&quot;,&quot;label&quot;:&quot;Li_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_Li2022_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Dexmedetomidine_Huang2025_reference&quot;,&quot;label&quot;:&quot;Huang_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_Huang2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexmedetomidine_Levionnois2022_reference&quot;,&quot;label&quot;:&quot;Levionnois_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_Levionnois2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_GTP_S_2A&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 GTP\u03b3S \u03b12A&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_GTP_S_2A.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_GTP_S_2B&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 GTP\u03b3S \u03b12B&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_GTP_S_2B.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_GTP_S_2C&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 GTP\u03b3S \u03b12C&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_GTP_S_2C.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_arrestin_2A&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 \u03b2-arrestin \u03b12A&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_arrestin_2A.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_arrestin_2B&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 \u03b2-arrestin \u03b12B&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_arrestin_2B.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_arrestin_2C&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 \u03b2-arrestin \u03b12C&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_arrestin_2C.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dexmedetomidine_Ber2020_reference&quot;,&quot;label&quot;:&quot;Ber_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_Ber2020_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexmedetomidine_Bienert2018_reference&quot;,&quot;label&quot;:&quot;Bienert_2018_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_Bienert2018_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexmedetomidine_James2022_reference&quot;,&quot;label&quot;:&quot;James_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_James2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexmedetomidine_Li2022_reference&quot;,&quot;label&quot;:&quot;Li_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_Li2022_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Dexmedetomidine_Ashraf2020_reference&quot;,&quot;label&quot;:&quot;Ashraf_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_Ashraf2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexmedetomidine_Huang2025_reference&quot;,&quot;label&quot;:&quot;Huang_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_Huang2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dexmedetomidine_Levionnois2022_reference&quot;,&quot;label&quot;:&quot;Levionnois_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/Dexmedetomidine_Levionnois2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_GTP_S_2A&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 GTP\u03b3S \u03b12A&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_GTP_S_2A.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_GTP_S_2B&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 GTP\u03b3S \u03b12B&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_GTP_S_2B.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_GTP_S_2C&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 GTP\u03b3S \u03b12C&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_GTP_S_2C.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_arrestin_2A&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 \u03b2-arrestin \u03b12A&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_arrestin_2A.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_arrestin_2B&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 \u03b2-arrestin \u03b12B&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_arrestin_2B.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yocca_2025_arrestin_2C&quot;,&quot;label&quot;:&quot;Yocca_2025 \u00b7 \u03b2-arrestin \u03b12C&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dexmedetomidine/pd_Yocca_2025_arrestin_2C.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -17,7 +17,7 @@ Li BL, Guan YP, Yuen VM, Wei W, Huang M, Zhang MZ et al. Population Pharmacokine
 
 **Population:** infants and young children · condition simple vascular malformations · age group infant · n = 137.
 
-**Dosing:** 0.14 mg, intranasal, single.
+**Dosing:** 0.14 mg, inhaled, single.
 
 ## Model
 
@@ -31,14 +31,14 @@ Li BL, Guan YP, Yuen VM, Wei W, Huang M, Zhang MZ et al. Population Pharmacokine
 ## Parameters
 <div class="pk-prov-rows" hidden data-keys="cl_f_dexmedetomidine v1_f_dexmedetomidine q_f_dexmedetomidine v2_f_dexmedetomidine kabs_dexmedetomidine tlag_dexmedetomidine"></div>
 
-| label | parameter | value | unit | IIV |
-|---|---|---|---|---|
-| CL/F (L/h/[WT/70]^0.75)† | CL/F | 52.2 | L/h | 42.7 (None% RSE) |
-| V1/F (L/[WT/70]) | V1/F | 57.4 | L | 46.3 (None% RSE) |
-| Q/F (L/h/[WT/70]^0.75) | Q/F | 243.5 | L/h | 21.4 (None% RSE) |
-| V2/F (L/[WT/70]) | V2/F | 70.2 | L | 27.3 (None% RSE) |
-| Ka (h−1) | kabs | 1.5 | h−1 | 59.2 (None% RSE) |
-| TIag (h) | tlag | 0.03 | h | 36.0 (None% RSE) |
+| label | parameter | value | unit | RSE% | IIV |
+|---|---|---|---|---|---|
+| CL/F (L/h/[WT/70]^0.75)† | CL/F | 53.0 | L/h/[WT/70]^0.75 | 11.1 | 42.7 (None% RSE) |
+| V1/F (L/[WT/70]) | V1/F | 57.5 | L/[WT/70] | 17.5 | 46.3 (None% RSE) |
+| Q/F (L/h/[WT/70]^0.75) | Q/F | 243.8 | L/h/[WT/70]^0.75 | 24.5 | 21.4 (None% RSE) |
+| V2/F (L/[WT/70]) | V2/F | 71.8 | L/[WT/70] | 12.3 | 27.3 (None% RSE) |
+| Ka (h−1) | kabs | 1.5 | h−1 | 10.1 | 59.2 (None% RSE) |
+| TIag (h) | tlag | 0.03 | h | 5.8 | 36.0 (None% RSE) |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dexmedetomidine/Dexmedetomidine_Li2022_reference/Dexmedetomidine_Li2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -62,18 +62,18 @@ Independently confirmed by `gpt-oss-120b`.
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source | IIV |
-|---|---|---|---|---|---|---|---|---|---|
-| CL/F (L/h/[WT/70]^0.75)† | `Q27` · CL/F | 52.2 | L/h | 1.45e-05 | m3/s | L/h | space_fold (0.95) | Li_2022_table_p11_1:row0:col1, Li_2022_table_p11_1:row0:col3 | 42.7 (None% RSE) |
-| V1/F (L/[WT/70]) | `Q290` · V1/F | 57.4 | L | 0.0574 | m3 | L | exact (1) | Li_2022_table_p11_1:row1:col1, Li_2022_table_p11_1:row1:col3 | 46.3 (None% RSE) |
-| Q/F (L/h/[WT/70]^0.75) | `Q69` · Q/F | 243.5 | L/h | 6.764e-05 | m3/s | L/h | exact (1) | Li_2022_table_p11_1:row2:col1, Li_2022_table_p11_1:row2:col3 | 21.4 (None% RSE) |
-| V2/F (L/[WT/70]) | `Q82` · V2/F | 70.2 | L | 0.0702 | m3 | L | exact (1) | Li_2022_table_p11_1:row3:col1, Li_2022_table_p11_1:row3:col3 | 27.3 (None% RSE) |
-| Ka (h−1) | `Q49` · kabs | 1.5 | h−1 | 0.0004167 | 1/s | 1/h | exact (1) | Li_2022_table_p11_1:row4:col1, Li_2022_table_p11_1:row4:col3 | 59.2 (None% RSE) |
-| TIag (h) | `Q83` · tlag | 0.03 | h | 108 | s | h | llm (0.6) | Li_2022_table_p11_1:row7:col1, Li_2022_table_p11_1:row7:col3 | 36.0 (None% RSE) |
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source | IIV |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CL/F (L/h/[WT/70]^0.75)† | `Q27` · CL/F | 53.0 | L/h/[WT/70]^0.75 | 1.472e-05 | m3/s | l/h | 11.1 | space_fold (0.95) | Li_2022_table_p11_1:row0:col1, Li_2022_table_p11_1:row0:col3 | 42.7 (None% RSE) |
+| V1/F (L/[WT/70]) | `Q290` · V1/F | 57.5 | L/[WT/70] | 0.0575 | m3 | l | 17.5 | exact (1) | Li_2022_table_p11_1:row1:col1, Li_2022_table_p11_1:row1:col3 | 46.3 (None% RSE) |
+| Q/F (L/h/[WT/70]^0.75) | `Q69` · Q/F | 243.8 | L/h/[WT/70]^0.75 | 6.772e-05 | m3/s | l/h | 24.5 | exact (1) | Li_2022_table_p11_1:row2:col1, Li_2022_table_p11_1:row2:col3 | 21.4 (None% RSE) |
+| V2/F (L/[WT/70]) | `Q82` · V2/F | 71.8 | L/[WT/70] | 0.0718 | m3 | l | 12.3 | exact (1) | Li_2022_table_p11_1:row3:col1, Li_2022_table_p11_1:row3:col3 | 27.3 (None% RSE) |
+| Ka (h−1) | `Q49` · kabs | 1.5 | h−1 | 0.0004167 | 1/s | 1/h | 10.1 | exact (1) | Li_2022_table_p11_1:row4:col1, Li_2022_table_p11_1:row4:col3 | 59.2 (None% RSE) |
+| TIag (h) | `Q83` · tlag | 0.03 | h | 108 | s | h | 5.8 | llm (0.6) | Li_2022_table_p11_1:row7:col1, Li_2022_table_p11_1:row7:col3 | 36.0 (None% RSE) |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><td><code>IIV</code></td><td>Reported interindividual variability.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>RSE%</code></td><td>Reported relative standard error (%).</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><td><code>IIV</code></td><td>Reported interindividual variability.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ## Departures & gaps
@@ -93,17 +93,10 @@ Independently confirmed by `gpt-oss-120b`.
 - table section iiv: 'Q/F' routed out of structural estimates ('Interindividual variability (ω2)')
 - table section iiv: 'V2/F' routed out of structural estimates ('Interindividual variability (ω2)')
 - table section iiv: 'Ka' routed out of structural estimates ('Interindividual variability (ω2)')
-- unit_dimension_unknown: 'L/h/[WT/70]^0.75' (CL/F)
-- unit_dimension_unknown: 'L/[WT/70]' (V1/F)
-- unit_dimension_unknown: 'L/h/[WT/70]^0.75' (Q/F)
-- unit_dimension_unknown: 'L/[WT/70]' (V2/F)
-- dropped PD-category row 'TM50 (wk)' → Q321 (EC50, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Li_2022_table_p11_1:row5:col1', 'Li_2022_table_p11_1:row5:col3'])
+- column 'estimates (rse%)' classified 'rse' by the LLM but kept as the estimate: the header names the point value
+- dropped unlinked row (NIL): 'TM50 (wk)' — extend the ontology if this is a real PK parameter (source ['Li_2022_table_p11_1:row5:col1', 'Li_2022_table_p11_1:row5:col3'])
 - dropped unlinked row (NIL): '\\u0003' — extend the ontology if this is a real PK parameter (source ['Li_2022_table_p11_1:row6:col1', 'Li_2022_table_p11_1:row6:col3'])
-- dropped duplicate Q83 ('TIag', value '0.19') — already have one for this compound
-- implicit units: 'CL/F (L/h/[WT/70]^0.75)†' → L/h (from the popPK convention: 'The parameter represents clearance (CL/F). The table text does not explicitly state the unit. Per population PK conventi')
-- implicit units: 'V1/F (L/[WT/70])' → L (from the popPK convention: 'The parameter represents volume of distribution (V1/F). The table text does not explicitly state the unit. Per populatio')
-- implicit units: 'Q/F (L/h/[WT/70]^0.75)' → L/h (from the popPK convention: 'The parameter represents intercompartmental clearance (Q/F). The table text does not explicitly state the unit. Per popu')
-- implicit units: 'V2/F (L/[WT/70])' → L (from the popPK convention: 'The parameter represents volume of distribution (V2/F). The table text does not explicitly state the unit. Per populatio')
+- dropped duplicate Q83 ('TIag', value '0.12') — already have one for this compound
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=dexmedetomidine
 
 **Extraction notes:**
@@ -143,9 +136,9 @@ _All readers agree on the compared fields of this record._
 | C5_dimension_Q83 | pass | [time] |  |  |  | ['Li_2022_table_p11_1:row7:col1', 'Li_2022_table_p11_1:row7:col3'] |
 | C7_apparent_coherence | pass |  |  |  |  |  |
 | C8_topology | pass |  |  |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 52.2 L/h |  |  | ['Li_2022_table_p11_1:row0:col1', 'Li_2022_table_p11_1:row0:col3'] |
-| C9_phys_window_Q290 | pass | volume within physiological range | 57.4 L |  |  | ['Li_2022_table_p11_1:row1:col1', 'Li_2022_table_p11_1:row1:col3'] |
-| C9_phys_window_Q82 | pass | volume within physiological range | 70.2 L |  |  | ['Li_2022_table_p11_1:row3:col1', 'Li_2022_table_p11_1:row3:col3'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 53 L/h |  |  | ['Li_2022_table_p11_1:row0:col1', 'Li_2022_table_p11_1:row0:col3'] |
+| C9_phys_window_Q290 | pass | volume within physiological range | 57.5 L |  |  | ['Li_2022_table_p11_1:row1:col1', 'Li_2022_table_p11_1:row1:col3'] |
+| C9_phys_window_Q82 | pass | volume within physiological range | 71.8 L |  |  | ['Li_2022_table_p11_1:row3:col1', 'Li_2022_table_p11_1:row3:col3'] |
 
 **Reviewer per-scenario checks:**
 
@@ -158,8 +151,8 @@ _All readers agree on the compared fields of this record._
 | T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (10 of 10 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
-| T1_t_half_beta | reference | pass | 1.8 | 1.607 | 0.8928 | reported 1.8 h→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_beta | reference | pass | 1.8 | 1.607 | 0.893 | reported 1.8 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -175,16 +168,17 @@ _All readers agree on the compared fields of this record._
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_dexmedetomidine/Dexmedetomidine_Li2022_reference/Dexmedetomidine_Li2022_reference_modelica.zip" download>Dexmedetomidine_Li2022_reference_modelica.zip</a> <span class="pk-size">(4.5 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_dexmedetomidine/Dexmedetomidine_Li2022_reference/Dexmedetomidine_Li2022_reference_modelica.zip" download>Dexmedetomidine_Li2022_reference_modelica.zip</a> <span class="pk-size">(4.3 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_dexmedetomidine/Dexmedetomidine_Li2022_reference/Dexmedetomidine_Li2022_reference_fmi.zip" download>Dexmedetomidine_Li2022_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_dexmedetomidine/Dexmedetomidine_Li2022_reference/Dexmedetomidine_Li2022_reference_matlab.zip" download>Dexmedetomidine_Li2022_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_dexmedetomidine/Dexmedetomidine_Li2022_reference/Dexmedetomidine_Li2022_reference_matlab_simbio.zip" download>Dexmedetomidine_Li2022_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_dexmedetomidine/Dexmedetomidine_Li2022_reference/Dexmedetomidine_Li2022_reference_sbml.zip" download>Dexmedetomidine_Li2022_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_dexmedetomidine/Dexmedetomidine_Li2022_reference/Dexmedetomidine_Li2022_reference_cellml.zip" download>Dexmedetomidine_Li2022_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_dexmedetomidine/Dexmedetomidine_Li2022_reference/Dexmedetomidine_Li2022_reference_nlmixr2.zip" download>Dexmedetomidine_Li2022_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -199,11 +193,11 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 1.4e-07 | kg |
-| input | model | `Cl` | 1.45e-05 | m3/s |
-| input | model | `VdPerKg` | 0.00082 | m3/kg |
-| input | model | `VdpPerKg` | 0.001003 | m3/kg |
-| input | model | `k12` | 6.764e-05 | m3/s |
-| input | model | `k21` | 6.764e-05 | m3/s |
+| input | model | `Cl` | 1.472e-05 | m3/s |
+| input | model | `VdPerKg` | 0.0008214 | m3/kg |
+| input | model | `VdpPerKg` | 0.001026 | m3/kg |
+| input | model | `k12` | 6.772e-05 | m3/s |
+| input | model | `k21` | 6.772e-05 | m3/s |
 | input | model | `ka` | 0.0004167 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |

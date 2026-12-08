@@ -27,10 +27,14 @@ Filipy RE, Kathren RL. Changes in soft tissue concentrations of plutonium and am
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2_239_240pu t1_2z_239_240pu"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | For 239+240Pu in skeletal muscle, strict adherence to the outlier rejection criterion resulted in a not unreasonable estimated retention half-time of 9 y; however, the Y-intercept indicated an initial uptake fraction in skeletal muscle of 37% of the initial systemic burden. | t1/2α | 9 | year |
 | ICRP 67 (1993) implied a retention half-time in the testes of approximately 55 y. | t1/2z | 55 | year |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_plutonium_240/Plutonium240_Filipy1996_spleen/Plutonium240_Filipy1996_spleen_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -127,6 +131,7 @@ None of the extracted parameters is plutonium 240's own; they describe 239+240Pu
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_plutonium_240/Plutonium240_Filipy1996_spleen/Plutonium240_Filipy1996_spleen_sbml.zip" download>Plutonium240_Filipy1996_spleen_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_plutonium_240/Plutonium240_Filipy1996_spleen/Plutonium240_Filipy1996_spleen_cellml.zip" download>Plutonium240_Filipy1996_spleen_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -177,5 +182,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bplutonium_240%5D%20Plutonium240_Filipy1996_spleen&body=Drug%3A%20plutonium_240%0ARecord%3A%20Plutonium240_Filipy1996_spleen%0APaper%3A%20Filipy_1996%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_plutonium_240/Plutonium240_Filipy1996_spleen%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bplutonium_240%5D%20Plutonium240_Filipy1996_spleen&amp;body=Drug%3A%20plutonium_240%0ARecord%3A%20Plutonium240_Filipy1996_spleen%0APaper%3A%20Filipy_1996%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_plutonium_240%2FPlutonium240_Filipy1996_spleen%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-09 09:06 UTC</sub>

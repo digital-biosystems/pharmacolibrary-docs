@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The fenbuconazole record lacked kinetic quantities like half-life or clearance because abstract-only summary statistics substituted for fitted parameters.
 
 <div class="pk-model-meta" hidden drug="Fenbuconazole" model-id="Fenbuconazole_Liu2025_reference" status="rejected" stale="false" population="mice" measured-compound="Fenbuconazole enantiomers" parameterization="mechanistic" topology="1C"></div>
 
@@ -51,9 +51,13 @@ Liu K, Li H, Chang AK, Pei Y, Li J, Ai J et al. Evaluation of the Safety of Fenb
 
 ### Reviewer guidance
 
+**The fenbuconazole record lacked kinetic quantities like half-life or clearance because abstract-only summary statistics substituted for fitted parameters.**
+
+The record contains only a reported AUC ratio of 15.11 and an excretion rate of 2.5, which are summary outcomes rather than model estimates. Since the source was the abstract alone, these values did not represent a fitted population pharmacokinetic model. The absence of rate constants, volumes, or clearances means no kinetic parameters were available for review. Extracted — Fenbuconazole enantiomers: AUC ratio 15.1 times higher, fe 2.5 ‰.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Fenbuconazole enantiomers, the second reading Fenbuconazole; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

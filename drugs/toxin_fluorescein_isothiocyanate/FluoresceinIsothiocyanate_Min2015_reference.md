@@ -31,11 +31,15 @@ Min T, Sun J, Yi Y, Wang HX, Hang F, Ai YW et al. Microanalysis, Pharmacokinetic
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_fluorescein_isothiocyanate v1_f_fluorescein_isothiocyanate v2_f_fluorescein_isothiocyanate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance of the central compartment CL1 (L/h/kg) | CL | 0.53 | L/h/kg |
 | Apparent volume of distribution of the central compartment V1 (L/kg) | V1/F | 0.09 | L/kg |
 | Apparent volume of distribution of the peripheral compartment V2 (L/kg) | V2/F | 0.26 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_fluorescein_isothiocyanate/FluoresceinIsothiocyanate_Min2015_reference/FluoresceinIsothiocyanate_Min2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -113,5 +117,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfluorescein_isothiocyanate%5D%20FluoresceinIsothiocyanate_Min2015_reference&body=Drug%3A%20fluorescein_isothiocyanate%0ARecord%3A%20FluoresceinIsothiocyanate_Min2015_reference%0APaper%3A%20Min_2015%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_fluorescein_isothiocyanate/FluoresceinIsothiocyanate_Min2015_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluorescein_isothiocyanate%5D%20FluoresceinIsothiocyanate_Min2015_reference&amp;body=Drug%3A%20fluorescein_isothiocyanate%0ARecord%3A%20FluoresceinIsothiocyanate_Min2015_reference%0APaper%3A%20Min_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_fluorescein_isothiocyanate%2FFluoresceinIsothiocyanate_Min2015_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-09 11:16 UTC</sub>

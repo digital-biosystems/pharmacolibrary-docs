@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> member_has_own_entry; t0_analyte_identity (+1 more).
+> member_has_own_entry; t0_analyte_identity (+2 more).
 
 <div class="pk-model-meta" hidden drug="cannabinoids" model-id="Cannabinoids_Storgaard2026_reference" status="rejected" stale="false" population="older patients with poor appetite" measured-compound="cannabinoids" parameterization="apparent" topology="2C"></div>
 
@@ -56,7 +56,7 @@ Storgaard IK, Nielsen RL, Houlind MB, Bornæs O, Christensen LWS, Andersen AL et
 
 ### Reviewer guidance
 
-**member_has_own_entry; t0_analyte_identity (+1 more).**
+**member_has_own_entry; t0_analyte_identity (+2 more).**
 
 Extracted — cannabinoids: CL/F 765 L h−1, V/F 1.67e+03 L, V2/F 539 L, Q/F 183 L h−1.
 
@@ -93,7 +93,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
@@ -139,16 +139,16 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | fail | cannabinoids (class: a member without its own entry) | tetrahydrocannabinol | the paper is about tetrahydrocannabinol, which has its own entry (dronabinol) — it is collected there, not in the cannabinoids class |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
-| T3_output_variable | pass | C_central (measured=cannabinoids) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | fail | cannabinoids (class: a member without its own entry) | tetrahydrocannabinol |  | the paper is about tetrahydrocannabinol, which has its own entry (dronabinol) — it is collected there, not in the cannabinoids class |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable | pass | C_central (measured=cannabinoids) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.385 (5 of 13 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.385 | cross-check contradicted by a second reader: verdict disputed; agreement 0.385 (5 of 13 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

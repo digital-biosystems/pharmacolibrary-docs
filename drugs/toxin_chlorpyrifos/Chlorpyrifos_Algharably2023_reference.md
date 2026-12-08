@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Chlorpyrifos&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpyrifos/&quot;},{&quot;label&quot;:&quot;Algharably_2023 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chlorpyrifos_Smith2010_reference&quot;,&quot;label&quot;:&quot;Smith_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpyrifos/Chlorpyrifos_Smith2010_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chlorpyrifos_Smith2010_reference&quot;,&quot;label&quot;:&quot;Smith_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpyrifos/Chlorpyrifos_Smith2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Vmax units are concentration, not mass/time, and Fab is missing.
 
 <div class="pk-model-meta" hidden drug="Chlorpyrifos" model-id="Chlorpyrifos_Algharably2023_reference" status="rejected" stale="false" population="human volunteers (non-pregnant and pregnant)" measured-compound="Chlorpyrifos" parameterization="mechanistic" topology="1C"></div>
 
@@ -52,9 +52,13 @@ Algharably EA, Di Consiglio E, Testai E, Pistollato F, Bal-Price A, Najjar A et 
 
 ### Reviewer guidance
 
+**Vmax units are concentration, not mass/time, and Fab is missing.**
+
+The maximum metabolic rate for chlorpyrifos was recorded with a unit of µM, which is a concentration rather than the required mass per time for Vmax. Absolute bioavailability for chlorpyrifos has no value, leaving the absorption process undefined. No kinetic quantities like clearance or volume were extracted. Extracted — chlorpyrifos: MW 351 g/mol, fu 0.03.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has none, the second reading chlorpyrifos → chlorpyrifos-oxon (cpfo) (oxidative desulfuration); chlorpyrifos → 3,5,6-trichloro-2-pyridinol (tcpy) (dearylation); it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

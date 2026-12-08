@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01E&quot;,&quot;href&quot;:&quot;atc/J01E.md&quot;},{&quot;label&quot;:&quot;sulfamethoxazole&quot;,&quot;href&quot;:&quot;drugs/drug_sulfamethoxazole/&quot;},{&quot;label&quot;:&quot;Leegwater_2025 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Sulfamethoxazole_Hess1993_reference&quot;,&quot;label&quot;:&quot;Hess_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sulfamethoxazole/Sulfamethoxazole_Hess1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Sulfamethoxazole_Chen2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Chen_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sulfamethoxazole/Sulfamethoxazole_Chen2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sulfamethoxazole_Hess1993_reference&quot;,&quot;label&quot;:&quot;Hess_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sulfamethoxazole/Sulfamethoxazole_Hess1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,24 +25,21 @@ Leegwater E, Baidjoe L, Wilms EB, Visser LG, Touw DJ, de Winter BCM et al. Popul
 
 **Structure:** parent + metabolite; no model was built for this record.  
 **Parameterization:** CL/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted, plus 1 covariate effect.  
+**Parameters:** 4 extracted, plus 1 covariate effect.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="fab_sulfamethoxazole kabs_sulfamethoxazole cl_f_sulfamethoxazole cl_sulfamethoxazole v_sulfamethoxazole cl_n_acetyl_sulfamethoxazole equation_variable_sulfamethoxazole theta_equation_variable_egfr_sulfamethoxazole"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_sulfamethoxazole cl_f_sulfamethoxazole egfr_on_cl_sulfamethoxazole v_sulfamethoxazole cl_n_acetyl_sulfamethoxazole"></div>
 
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
-| Biological availability | Fab | 1 |  |  |  |
 | Absorption rate constant | kabs | 0.364 | 1/h | 54 |  |
 | Apparent clearance (L/hour)a | CL/F | 4.23 | L/h | 13 |  |
-| CRRT on CL | CL | 1.13 |  | 16 | 39.2 (12% RSE) |
+| egfr_on_cl | egfr_on_cl | 0.319 |  | 36 |  |
 | Volume of distribution (L) | V | 132 | L | 10 | 29.8 (32% RSE) |
-| N‐acetyl sulfamethoxazole | CL | 0.194 | L/h | 8 |  |
-| Trimethoprim | equation variable | 0.167 |  | 10 |  |
-| theta_equation_variable_egfr | theta_equation_variable_egfr | 0.319 |  | 36 |  |
+| Sulfamethoxazole | CL | 0.178 | L/h | 8 | 39.2 (12% RSE) |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulfamethoxazole/Sulfamethoxazole_Leegwater2025_reference/Sulfamethoxazole_Leegwater2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -60,7 +57,7 @@ Leegwater E, Baidjoe L, Wilms EB, Visser LG, Touw DJ, de Winter BCM et al. Popul
 
 **CL has no unit; c2_reference failed (ratio None).**
 
-Without a unit the value cannot be converted, so the model cannot use it. Extracted — sulfamethoxazole: Fab 1, kabs 0.364 1/h, CL/F 4.23 L/h, CL 1.13, V 132 L; N-acetyl sulfamethoxazole: CL 0.194 L/h.
+Without a unit the value cannot be converted, so the model cannot use it. Extracted — sulfamethoxazole: kabs 0.364 1/h, CL/F 4.23 L/h, V 132 L; N-acetyl sulfamethoxazole: CL 0.178 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has cotrimoxazole, the second reading sulfamethoxazole; it also differs on 15 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -70,14 +67,11 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source | IIV |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Biological availability | `Q40` · Fab | 1 |  |  |  |  |  | llm (0.6) | cpt3421-tbl-0003:row2:col1, cpt3421-tbl-0003:row2:col3, Leegwater_2025_table_2:row1:col1, Leegwater_2025_table_2:row1:col3 |  |
 | Absorption rate constant | `Q49` · kabs | 0.364 | 1/h | 0.0001011 | 1/s | 1/h | 54 | exact (1) | cpt3421-tbl-0003:row3:col1, cpt3421-tbl-0003:row3:col2, cpt3421-tbl-0003:row3:col3, cpt3421-tbl-0003:row3:col4, Leegwater_2025_table_2:row2:col1, Leegwater_2025_table_2:row2:col2, Leegwater_2025_table_2:row2:col3, Leegwater_2025_table_2:row2:col4 |  |
 | Apparent clearance (L/hour)a | `Q27` · CL/F | 4.23 | L/h | 1.175e-06 | m3/s | L/h | 13 | llm_confirmed (0.6) | cpt3421-tbl-0003:row4:col1, cpt3421-tbl-0003:row4:col2, cpt3421-tbl-0003:row4:col3, cpt3421-tbl-0003:row4:col4, cpt3421-tbl-0003:row12:col1, cpt3421-tbl-0003:row12:col2, cpt3421-tbl-0003:row12:col3, cpt3421-tbl-0003:row12:col4, Leegwater_2025_table_2:row3:col1, Leegwater_2025_table_2:row3:col2, Leegwater_2025_table_2:row3:col3, Leegwater_2025_table_2:row3:col4 |  |
-| CRRT on CL | `Q22` · CL | 1.13 |  |  |  |  | 16 | llm_confirmed (0.6) | cpt3421-tbl-0003:row6:col1, cpt3421-tbl-0003:row6:col2, cpt3421-tbl-0003:row6:col3, cpt3421-tbl-0003:row6:col4, cpt3421-tbl-0003:row14:col1, cpt3421-tbl-0003:row14:col2, cpt3421-tbl-0003:row14:col3, cpt3421-tbl-0003:row14:col4, Leegwater_2025_table_2:row5:col1, Leegwater_2025_table_2:row5:col2, Leegwater_2025_table_2:row5:col3, Leegwater_2025_table_2:row5:col4 | 39.2 (12% RSE) |
+| egfr_on_cl | `Q900` · egfr_on_cl | 0.319 |  |  |  |  | 36 |  | cpt3421-tbl-0003:row5:col1, cpt3421-tbl-0003:row5:col2, cpt3421-tbl-0003:row5:col3, cpt3421-tbl-0003:row5:col4, cpt3421-tbl-0003:row13:col1, cpt3421-tbl-0003:row13:col2, cpt3421-tbl-0003:row13:col3, cpt3421-tbl-0003:row13:col4, Leegwater_2025_table_2:row4:col1, Leegwater_2025_table_2:row4:col2, Leegwater_2025_table_2:row4:col3, Leegwater_2025_table_2:row4:col4 |  |
 | Volume of distribution (L) | `Q61` · V | 132 | L | 0.132 | m3 | l | 10 | exact (1) | cpt3421-tbl-0003:row7:col1, cpt3421-tbl-0003:row7:col2, cpt3421-tbl-0003:row7:col3, cpt3421-tbl-0003:row7:col4, cpt3421-tbl-0003:row15:col1, cpt3421-tbl-0003:row15:col2, cpt3421-tbl-0003:row15:col3, cpt3421-tbl-0003:row15:col4, Leegwater_2025_table_2:row6:col1, Leegwater_2025_table_2:row6:col2, Leegwater_2025_table_2:row6:col3, Leegwater_2025_table_2:row6:col4 | 29.8 (32% RSE) |
-| N‐acetyl sulfamethoxazole | `Q22` · CL | 0.194 | L/h | 5.389e-08 | m3/s | L/h | 8 | exact (1) | cpt3421-tbl-0003:row19:col1, cpt3421-tbl-0003:row19:col2, cpt3421-tbl-0003:row19:col3, cpt3421-tbl-0003:row19:col4 |  |
-| Trimethoprim | `Q900` · equation variable | 0.167 |  |  |  |  | 10 | llm (0.6) | Leegwater_2025_table_2:row11:col1, Leegwater_2025_table_2:row11:col2, Leegwater_2025_table_2:row11:col3, Leegwater_2025_table_2:row11:col4 |  |
-| theta_equation_variable_egfr | `Q900` · theta_equation_variable_egfr | 0.319 |  |  |  |  | 36 |  | cpt3421-tbl-0003:row5:col1, cpt3421-tbl-0003:row5:col2, cpt3421-tbl-0003:row5:col3, cpt3421-tbl-0003:row5:col4, cpt3421-tbl-0003:row13:col1, cpt3421-tbl-0003:row13:col2, cpt3421-tbl-0003:row13:col3, cpt3421-tbl-0003:row13:col4, Leegwater_2025_table_2:row4:col1, Leegwater_2025_table_2:row4:col2, Leegwater_2025_table_2:row4:col3, Leegwater_2025_table_2:row4:col4 |  |
+| Sulfamethoxazole | `Q22` · CL | 0.178 | L/h | 4.944e-08 | m3/s | L/h | 8 | exact (1) | cpt3421-tbl-0003:row18:col1, cpt3421-tbl-0003:row18:col2, cpt3421-tbl-0003:row18:col3, cpt3421-tbl-0003:row18:col4 | 39.2 (12% RSE) |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -87,19 +81,19 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 ## Departures & gaps
 
 **Interpretation flags:**
-- dropped unlinked row (NIL): 'Sulfamethoxazole' — extend the ontology if this is a real PK parameter (source ['cpt3421-tbl-0003:row18:col1', 'cpt3421-tbl-0003:row18:col2', 'cpt3421-tbl-0003:row18:col3', 'cpt3421-tbl-0003:row18:col4'])
+- dropped unlinked row (NIL): 'Biological availability' — extend the ontology if this is a real PK parameter (source ['cpt3421-tbl-0003:row2:col1', 'cpt3421-tbl-0003:row2:col3', 'Leegwater_2025_table_2:row1:col1', 'Leegwater_2025_table_2:row1:col3'])
+- covariate level 'eGFR on CL' → Q900:egfr_on_cl = 0.319 (linear_fractional on Q27)
+- dropped unlinked row (NIL): 'CRRT on CL' — extend the ontology if this is a real PK parameter (source ['cpt3421-tbl-0003:row6:col1', 'cpt3421-tbl-0003:row6:col2', 'cpt3421-tbl-0003:row6:col3', 'cpt3421-tbl-0003:row6:col4', 'cpt3421-tbl-0003:row14:col1', 'cpt3421-tbl-0003:row14:col2', 'cpt3421-tbl-0003:row14:col3', 'cpt3421-tbl-0003:row14:col4', 'Leegwater_2025_table_2:row5:col1', 'Leegwater_2025_table_2:row5:col2', 'Leegwater_2025_table_2:row5:col3', 'Leegwater_2025_table_2:row5:col4'])
+- dropped unlinked row (NIL): 'N‐acetyl sulfamethoxazole' — extend the ontology if this is a real PK parameter (source ['cpt3421-tbl-0003:row19:col1', 'cpt3421-tbl-0003:row19:col2', 'cpt3421-tbl-0003:row19:col3', 'cpt3421-tbl-0003:row19:col4'])
+- dropped unlinked row (NIL): 'Trimethoprim' — extend the ontology if this is a real PK parameter (source ['Leegwater_2025_table_2:row11:col1', 'Leegwater_2025_table_2:row11:col2', 'Leegwater_2025_table_2:row11:col3', 'Leegwater_2025_table_2:row11:col4'])
 - covariate category for CL from footnote/prose kept as documentation only (['cpt3421-tbl-0003:footnote'])
 - NIL: refused to back-fill base 'NIL' from footnote/prose loose number None (source ['cpt3421-tbl-0003:footnote', 'cpt3421-tbl-0003:footnote']); the table cell was unparseable — needs review
-- implicit units: 'Absorption rate constant' → 1/h (from the popPK convention: 'Absorption rate constants are first-order rate constants. In population pharmacokinetic studies, these are conventionall')
-- implicit units: 'Apparent clearance (L/hour)a' → L/h (from the paper text: "The parameter name in the list provided ('Apparent clearance (L/hour)a') explicitly contains the unit 'L/hour', which is")
-- implicit units: 'N‐acetyl sulfamethoxazole' → L/h (from the popPK convention: 'The parameter represents the clearance of N-acetyl sulfamethoxazole. Clearance parameters in population PK are conventio')
+- implicit units: 'Absorption rate constant' → 1/h (from the popPK convention: 'First-order absorption rate constants in population pharmacokinetics are standardly expressed in reciprocal time units (')
+- implicit units: 'Apparent clearance (L/hour)a' → L/h (from the paper text: "The parameter label explicitly states 'Apparent clearance (L/hour)'.")
+- implicit units: 'Sulfamethoxazole' → L/h (from the popPK convention: 'Clearance parameters in population PK are conventionally expressed in L/h; the value 0.178 L/h is consistent with a low ')
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=sulfamethoxazole
 - template fit: PK_3M_9C — formed from central; parent 1, metabolites [0]
-- row roles: 2 per-group rows of sulfamethoxazole other but 0 reference group(s) — kept as printed
-- row roles (LLM): model_class=compartmental; 15/15 row label(s) assigned, 36 linked by role; re-tagged parent→sulfamethoxazole ×84, parent→N-acetyl sulfamethoxazole ×8, sulfamethoxazole→N-acetyl sulfamethoxazole ×1
-- molar mass: PubChem entry choice failed (JSONDecodeError)
-- molar mass: none of 1 PubChem candidate(s) is 'N-acetyl sulfamethoxazole' (LLM) — left in mass units
-- molar mass: none found for 'N-acetyl sulfamethoxazole' — its concentrations stay mass-only
+- row roles (LLM): model_class=compartmental; 15/15 row label(s) assigned, 36 linked by role; re-tagged parent→sulfamethoxazole ×84, parent→N-acetyl sulfamethoxazole ×12, sulfamethoxazole→N-acetyl sulfamethoxazole ×1
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
@@ -186,6 +180,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

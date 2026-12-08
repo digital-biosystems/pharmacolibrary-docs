@@ -50,6 +50,9 @@ Doripenem is a carbapenem antibiotic used to treat complex abdominal infections,
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ly_2013_ACoP_CFU](drugs/drug_doripenem/pd_Ly_2013_ACoP_CFU.md) | total bacterial population ← doripenem · disease-progression model | — | Neang S Ly et al., A New Mechanism-based PK/PD Model for A… (2013) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ly_2013_ACoP_ColR_DorS](drugs/drug_doripenem/pd_Ly_2013_ACoP_ColR_DorS.md) | colistin resistant/doripenem susceptible subpopulation ← doripenem · disease-progression model | — | Neang S Ly et al., A New Mechanism-based PK/PD Model for A… (2013) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ly_2013_ACoP_ColS_DorS](drugs/drug_doripenem/pd_Ly_2013_ACoP_ColS_DorS.md) | colistin susceptible/doripenem susceptible subpopulation ← doripenem · disease-progression model | — | Neang S Ly et al., A New Mechanism-based PK/PD Model for A… (2013) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 0.99).">rat</span> | [Soon_2013_bacterial_burden](drugs/drug_doripenem/pd_Soon_2013_bacterial_burden.md) | bacterial burden ← doripenem · direct sigmoid Emax (Hill) effect | — | Soon RL et al., Pharmacodynamic variability beyond that…, Antimicrobial agents and ch… (2013) | [10.1128/AAC.01224-12](https://doi.org/10.1128/AAC.01224-12) |
 
 <details class="legend">
@@ -64,7 +67,7 @@ Doripenem is a carbapenem antibiotic used to treat complex abdominal infections,
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:15 | 0:00 | 5/1/0 | 1/0/0 | 0/0/0 | 2,049/76 | einfracz / qwen3.8-27b | 8 | 2/6 | 8/0 | 0 |
+| 2026-12-07 19:26 | 0:03 | 5/1/0 | 4/0/0 | 0/0/0 | 3,955/112 | einfracz / qwen3.8-27b | 8 | 2/6 | 8/0 | 0 |
 
 ## Coverage
 
@@ -78,11 +81,14 @@ Doripenem is a carbapenem antibiotic used to treat complex abdominal infections,
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Annane_2025_PAGE | irrelevant | 2 | 1 | This is a review poster that aggregates data from 22 studies but does not provide specific quantitative PK parameters for doripenem in the provided evidence text, only reporting overall ranges for all beta-lactams. |
+| popPK | Broeker_2018_PAGE | relevant | 4 | 0 | The study applies a new modeling methodology to doripenem data but does not report specific quantitative PK parameter values (CL, V, etc.) in the provided evidence. |
 | popPK | Chung_2017 | relevant | 10 | 2 | The paper reports a population PK model for doripenem, but specific numeric parameter values (CL, V, Q, half-life) are described qualitatively or by association, and the actual values are likely in the results tables or supplementary material not included in the evidence. |
 | popPK | DeLouise_2023 | irrelevant | 0 | 0 | The paper is a radioprotection study using doripenem as a candidate drug in mice, and it does not report any quantitative pharmacokinetic parameters (CL, V, etc.) for doripenem. |
 | popPK | Harada_2013 | relevant | 8 | 2 | The paper reports non-compartmental PK metrics (Cmax, AUC, t1/2) and identifies covariates, but specific compartmental parameter values (CL, V, Q) are not listed in the provided text. |
 | popPK | Katsube_2008 | irrelevant | 4 | 0 | The study focuses on PD modeling and simulation for bactericidal effects in mice; while it uses doripenem PK data, the abstract does not report specific quantitative PK parameter values (CL, V, etc.) for doripenem, and the primary focus is on meropenem and imipenem indices. |
+| popPK | Lee_2019_PAGE_5 | irrelevant | 3 | 0 | This is a simulation study using reported parameters as inputs, but the specific numeric doripenem PK values are not listed in the provided text. |
 | popPK | Lim_2018 | irrelevant | 2 | 0 | The study uses Monte Carlo simulation with PK parameters cited from other sources to evaluate dosing regimens and cost-effectiveness, but does not report original quantitative PK parameter values for doripenem. |
+| popPK | Ly_2014_ACoP | irrelevant | 1 | 0 | This is an in vitro pharmacodynamic simulation study where doripenem concentrations are generated from package insert dosing, and no original quantitative PK parameters (CL, V, ka) for doripenem are reported or present in the evidence. |
 | popPK | Morales_2022 | irrelevant | 1 | 0 | This is a scoping review of beta-lactam PK/PD targets in children; doripenem is mentioned as one of several drugs studied in the literature, but no specific quantitative PK parameters for doripenem are reported in the text. |
 | popPK | Piraino_2025 | irrelevant | 0 | 0 | The study investigates doripenem as a radioprotective agent in mice and reports efficacy metrics (EC50, radiation damage foci), but contains no pharmacokinetic parameters (CL, V, half-life) or dose-time data for doripenem. |
 | popPK | Tanaka_2025 | irrelevant | 3 | 0 | This is a review article that summarizes multiple studies, including a population PK model for doripenem in ICU patients, but no specific numeric parameter values (e.g., CL, V, Q) are provided in the text, only qualitative descriptions of model development and simulation outcomes. |

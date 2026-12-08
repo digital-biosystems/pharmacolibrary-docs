@@ -4,11 +4,11 @@
 
 # tetracosactide — `Tetracosactide_Mirasbekov2025_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
 > The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="tetracosactide" model-id="Tetracosactide_Mirasbekov2025_reference" status="rejected" stale="false" population="healthy adults and children" measured-compound="tetracosactide" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="tetracosactide" model-id="Tetracosactide_Mirasbekov2025_reference" status="needs_review" stale="false" population="healthy adults and children" measured-compound="tetracosactide" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Yersultan Mirasbekov, Davide Bindellini, Charlotte Elder, Wilhelm Huisinga, Robin Michelet, Charlotte Kloft. Quantification of tetracosactide (synthetic ACTH) pharmacokinetics and its effects on cortisol production in healthy adults and children. PAGE 33 (2025) (2025).
@@ -19,19 +19,28 @@ Yersultan Mirasbekov, Davide Bindellini, Charlotte Elder, Wilhelm Huisinga, Robi
 
 ## Model
 
-**Structure:** 1-compartment; no model was built for this record.  
+**Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+<div class="pk-prov-rows" hidden data-keys="cl_tetracosactide v1_tetracosactide q_tetracosactide v2_tetracosactide"></div>
+
+| label | parameter | value | unit |
+|---|---|---|---|
+| CL | CL | 17.9 | L/h |
+| Vc | V1 | 0.19 | L |
+| Q | Q | 3.73 | L/h |
+| Vp | V2 | 0.5 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tetracosactide/Tetracosactide_Mirasbekov2025_reference/Tetracosactide_Mirasbekov2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -45,14 +54,24 @@ Independently confirmed by `gpt-oss-120b`.
 
 _No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
 
+### All parameter columns
+
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
+|---|---|---|---|---|---|---|---|---|
+| CL | `Q22` · CL | 17.9 | L/h | 4.972e-06 | m3/s | l/h | exact (1) | Mirasbekov_2025_PAGE:abstract |
+| Vc | `Q63` · V1 | 0.19 | L | 0.00019 | m3 | l | exact (1) | Mirasbekov_2025_PAGE:abstract |
+| Q | `Q30` · Q | 3.73 | L/h | 1.036e-06 | m3/s | l/h | exact (1) | Mirasbekov_2025_PAGE:abstract |
+| Vp | `Q64` · V2 | 0.5 | L | 0.0005 | m3 | l | exact (1) | Mirasbekov_2025_PAGE:abstract |
+
+<details class="legend">
+<summary>Parameter definitions</summary>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+</details>
+
 ## Departures & gaps
 
 **Interpretation flags:**
-- table section iiv: 'CL' routed out of structural estimates ('Parameter estimates were as follows: CL=17.9 L/h (with 68.3% CV IIV), Vc=0.19 L, Q=3.73 L/h and Vp=0.5 L.')
-- table section iiv: 'Vc' routed out of structural estimates ('Parameter estimates were as follows: CL=17.9 L/h (with 68.3% CV IIV), Vc=0.19 L, Q=3.73 L/h and Vp=0.5 L.')
-- table section iiv: 'Q' routed out of structural estimates ('Parameter estimates were as follows: CL=17.9 L/h (with 68.3% CV IIV), Vc=0.19 L, Q=3.73 L/h and Vp=0.5 L.')
-- table section iiv: 'Vp' routed out of structural estimates ('Parameter estimates were as follows: CL=17.9 L/h (with 68.3% CV IIV), Vc=0.19 L, Q=3.73 L/h and Vp=0.5 L.')
-- table section iiv: 'Emax parameter' routed out of structural estimates ('Parameter estimates were as follows: CL=17.9 L/h (with 68.3% CV IIV), Vc=0.19 L, Q=3.73 L/h and Vp=0.5 L.')
+- dropped PD-category row 'Emax parameter' → Q320 (Emax, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Mirasbekov_2025_PAGE:abstract', 'Mirasbekov_2025_PAGE:abstract', 'Mirasbekov_2025_PAGE:abstract'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=tetracosactide
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
@@ -78,11 +97,20 @@ _All readers agree on the compared fields of this record._
 
 **Scholar closed-form checks:**
 
-| check | status | obtained |
-|---|---|---|
-| C0_has_structural_params | fail | 0 |
-| C0b_disposition_core | fail |  |
-| C8_topology | pass |  |
+| check | status | expected | obtained | source |
+|---|---|---|---|---|
+| C0_has_structural_params | pass |  | 4 |  |
+| C0b_disposition_core | pass |  |  |  |
+| C0c_disposition_complete | pass |  |  |  |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Mirasbekov_2025_PAGE:abstract'] |
+| C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Mirasbekov_2025_PAGE:abstract'] |
+| C5_dimension_Q63 | pass | [length] ** 3 |  | ['Mirasbekov_2025_PAGE:abstract'] |
+| C5_dimension_Q64 | pass | [length] ** 3 |  | ['Mirasbekov_2025_PAGE:abstract'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 17.9 | ['Mirasbekov_2025_PAGE:abstract'] |
+| C8_topology | pass |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 17.9 L/h | ['Mirasbekov_2025_PAGE:abstract'] |
+| C9_phys_window_Q63 | fail | volume within physiological range | 0.19 L | ['Mirasbekov_2025_PAGE:abstract'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 0.5 L | ['Mirasbekov_2025_PAGE:abstract'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -94,9 +122,19 @@ _All readers agree on the compared fields of this record._
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

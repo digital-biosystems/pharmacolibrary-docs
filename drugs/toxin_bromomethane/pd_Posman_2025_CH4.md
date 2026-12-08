@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The record models the inhibition of CH4 production by bromomethane using a sigmoid Emax relationship with an EC50 of 5.34 µmol l⁻¹, although the provided paper excerpts exclusively describe the inhibitory effects of bromoform (CHBr3) and do not specify a mechanism or potency for bromomethane.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Posman_2025`
 - **model family:** `sigmoid_emax`
 - **driver:** `not_resolved`

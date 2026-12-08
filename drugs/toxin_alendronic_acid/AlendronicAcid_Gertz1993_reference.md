@@ -28,11 +28,15 @@ Gertz BJ, Holland SD, Kline WF, Matuszewski BK, Porras AG. Clinical pharmacology
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_alendronic_acid cl_alendronic_acid v_alendronic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean reduction in absorption | Fab | 40 |  |
 | GR | CL | 0.003 | ml/h |
 | LZM | V | 2.99 | ml/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_alendronic_acid/AlendronicAcid_Gertz1993_reference/AlendronicAcid_Gertz1993_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -128,5 +132,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Balendronic_acid%5D%20AlendronicAcid_Gertz1993_reference&body=Drug%3A%20alendronic_acid%0ARecord%3A%20AlendronicAcid_Gertz1993_reference%0APaper%3A%20Gertz_1993%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_alendronic_acid/AlendronicAcid_Gertz1993_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Balendronic_acid%5D%20AlendronicAcid_Gertz1993_reference&amp;body=Drug%3A%20alendronic_acid%0ARecord%3A%20AlendronicAcid_Gertz1993_reference%0APaper%3A%20Gertz_1993%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_alendronic_acid%2FAlendronicAcid_Gertz1993_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 15:49 UTC</sub>

@@ -12,6 +12,14 @@
  "paper_doses_mg": [
   420.0
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Wang_2021:other_prose",
+    "value_si": 0.019122
+   }
+  ]
+ },
  "parameters": {
   "Cl": 0.00040102222222222224,
   "F": 1.0,

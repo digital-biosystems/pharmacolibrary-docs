@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper does not provide the pharmacodynamic mechanism or model parameters describing the relationship between quetiapine dose and weight gain.
+> The record identifies quetiapine dose as the driver for weight gain in kg, but the paper text is unavailable to describe the specific mechanism of action. Consequently, no kinetic or potency parameters (such as Imax, EC50, or ke0) or mechanistic details (e.g., Emax, indirect response) are available from the provided sources.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Wu_2022`
 - **model family:** `unknown`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bquetiapine%5D%20pd_Wu_2022_Weight_gain&body=Drug%3A%20quetiapine%0ARecord%3A%20pd_Wu_2022_Weight_gain%0APaper%3A%20Wu_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_quetiapine/pd_Wu_2022_Weight_gain%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bquetiapine%5D%20pd_Wu_2022_Weight_gain&amp;body=Drug%3A%20quetiapine%0ARecord%3A%20pd_Wu_2022_Weight_gain%0APaper%3A%20Wu_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_quetiapine%2Fpd_Wu_2022_Weight_gain%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Quetiapine](drugs/toxin_quetiapine/)</sub>

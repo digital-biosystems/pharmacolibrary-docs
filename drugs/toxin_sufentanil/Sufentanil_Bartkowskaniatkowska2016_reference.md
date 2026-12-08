@@ -27,12 +27,16 @@ Bartkowska-Śniatkowska A, Bienert A, Wiczling P, Rosada-Kurasińska J, Zielińs
 <figure class="pk-models-diagram"><img src="drugs/toxin_sufentanil/Sufentanil_Bartkowskaniatkowska2016_reference/Sufentanil_Bartkowskaniatkowska2016_reference.svg" alt="Sufentanil_Bartkowskaniatkowska2016_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="v1_sufentanil v2_sufentanil cl_sufentanil q_sufentanil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | VC | V1 | 7.9 | l |
 | VT | V2 | 481 | L |
 | Cl | CL | 5.3 | L/h |
 | Q | Q | 38.3 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_sufentanil/Sufentanil_Bartkowskaniatkowska2016_reference/Sufentanil_Bartkowskaniatkowska2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -152,6 +156,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_sufentanil/Sufentanil_Bartkowskaniatkowska2016_reference/Sufentanil_Bartkowskaniatkowska2016_reference_matlab_simbio.zip" download>Sufentanil_Bartkowskaniatkowska2016_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_sufentanil/Sufentanil_Bartkowskaniatkowska2016_reference/Sufentanil_Bartkowskaniatkowska2016_reference_sbml.zip" download>Sufentanil_Bartkowskaniatkowska2016_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_sufentanil/Sufentanil_Bartkowskaniatkowska2016_reference/Sufentanil_Bartkowskaniatkowska2016_reference_cellml.zip" download>Sufentanil_Bartkowskaniatkowska2016_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -170,8 +175,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 1e-05 | kg |
 | input | model | `Cl` | 1.472e-06 | m3/s |
 | input | model | `VdPerKg` | 0.0001129 | m3/kg |
-| input | model | `k12` | 0.001347 | 1/s |
-| input | model | `k21` | 2.212e-05 | 1/s |
+| input | model | `k12` | 0.001347 | m3/s |
+| input | model | `k21` | 2.212e-05 | m3/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -209,5 +214,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsufentanil%5D%20Sufentanil_Bartkowskaniatkowska2016_reference&body=Drug%3A%20sufentanil%0ARecord%3A%20Sufentanil_Bartkowskaniatkowska2016_reference%0APaper%3A%20Bartkowska-%C5%9Aniatkowska_2016%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_sufentanil/Sufentanil_Bartkowskaniatkowska2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsufentanil%5D%20Sufentanil_Bartkowskaniatkowska2016_reference&amp;body=Drug%3A%20sufentanil%0ARecord%3A%20Sufentanil_Bartkowskaniatkowska2016_reference%0APaper%3A%20Bartkowska-%C5%9Aniatkowska_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_sufentanil%2FSufentanil_Bartkowskaniatkowska2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-12 21:11 UTC</sub>

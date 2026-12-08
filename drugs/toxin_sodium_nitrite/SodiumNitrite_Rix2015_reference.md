@@ -33,10 +33,14 @@ Rix PJ, Vick A, Attkins NJ, Barker GE, Bott AW, Alcorn H et al. Pharmacokinetics
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_sodium_nitrite v_f_sodium_nitrite"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 2.32 | L/h/kg |
 | V/F (derived from CL·t½/ln2) | V/F | 124.1756 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_sodium_nitrite/SodiumNitrite_Rix2015_reference/SodiumNitrite_Rix2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -128,6 +132,7 @@ These values affect the simulated profile but are not supported by this paper; t
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_sodium_nitrite/SodiumNitrite_Rix2015_reference/SodiumNitrite_Rix2015_reference_matlab_simbio.zip" download>SodiumNitrite_Rix2015_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_sodium_nitrite/SodiumNitrite_Rix2015_reference/SodiumNitrite_Rix2015_reference_sbml.zip" download>SodiumNitrite_Rix2015_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_sodium_nitrite/SodiumNitrite_Rix2015_reference/SodiumNitrite_Rix2015_reference_cellml.zip" download>SodiumNitrite_Rix2015_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -185,5 +190,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsodium_nitrite%5D%20SodiumNitrite_Rix2015_reference&body=Drug%3A%20sodium_nitrite%0ARecord%3A%20SodiumNitrite_Rix2015_reference%0APaper%3A%20Rix_2015%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_sodium_nitrite/SodiumNitrite_Rix2015_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsodium_nitrite%5D%20SodiumNitrite_Rix2015_reference&amp;body=Drug%3A%20sodium_nitrite%0ARecord%3A%20SodiumNitrite_Rix2015_reference%0APaper%3A%20Rix_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_sodium_nitrite%2FSodiumNitrite_Rix2015_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 07:25 UTC</sub>

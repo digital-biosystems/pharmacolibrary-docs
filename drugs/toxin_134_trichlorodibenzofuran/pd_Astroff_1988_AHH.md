@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The dose of 6-methyl-1,3,8-trichlorodibenzofuran stimulates the continuous response of hepatic microsomal aryl hydrocarbon hydroxylase (AHH) with an ED50 of 524 µmol/kg. The specific mechanism (e.g., production vs. elimination) and model family are not described in the provided excerpts.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Astroff_1988`
 - **model family:** `unknown`
 - **driver:** `dose_only`
@@ -75,6 +79,7 @@ Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

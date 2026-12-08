@@ -14,10 +14,20 @@ Ticlopidine is an antiplatelet medication from the thienopyridine group used to 
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q420571](https://www.wikidata.org/wiki/Q420571), [Wikipedia](https://en.wikipedia.org/wiki/Ticlopidine?oldid=1353661243) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| S-ketamine | metabolite | 237.727 | C13H16ClNO | PubChem | [182137](https://pubchem.ncbi.nlm.nih.gov/compound/182137) | Ashraf_2018_PAGE |
+| S-norketamine | metabolite | 223.7 | C12H14ClNO | PubChem | [11775775](https://pubchem.ncbi.nlm.nih.gov/compound/11775775) | Ashraf_2018_PAGE |
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'ticlopidine KI'…</sub><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Ashraf_2018_PAGE_reference](drugs/drug_ticlopidine/Ticlopidine_Ashraf2018_reference.md) | — | parent + metabolite (no model) | 2 | Muhammad Waqar Ashraf et al., A semi-PBPK model to describe the mecha…, PAGE (2018) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: split column 'nonmem' is a table statistic/structure column, not a study popula…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Ashraf_2018_nonmem](drugs/drug_ticlopidine/Ticlopidine_Ashraf2018_nonmem.md) | — | parent + metabolite (no model) | 3 | Ashraf MW et al., Semimechanistic Population Pharmacokine…, CPT: pharmacometrics & syst… (2018) | [10.1002/psp4.12346](https://doi.org/10.1002/psp4.12346) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ sir_resultsa](drugs/drug_ticlopidine/Ticlopidine_Ashraf2018_sir_resultsa.md) | — | parent + metabolite (no model) | 3 |  |  |
 
@@ -46,27 +56,22 @@ Ticlopidine is an antiplatelet medication from the thienopyridine group used to 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 16:46 | 5:01 | 0/2/0 | 0/0/0 | 0/0/1 | 139,837/7,297 | ollama / qwen3.8:27b-mtp-q8_0 | 16 | 8/22 | 13/3 | 0 |
+| 2026-12-07 17:13 | 1:24 | 1/2/0 | 0/0/0 | 0/0/1 | 33,828/9,353 | einfracz / qwen3.8-27b | 16 | 8/22 | 13/3 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 351 matched, 145 returned
-- **screened:** 6  ·  **relevant:** 6
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **screened:** 7  ·  **relevant:** 7
+- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_28 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Onyeji_1999.pdf` | Onyeji CO et al., Pharmacokinetics of ticlopidine in the…, The Journal of pharmacy and… (1999) | popPK | 10 | [10.1211/0022357991772583](https://doi.org/10.1211/0022357991772583) | [10385210](https://pubmed.ncbi.nlm.nih.gov/10385210) | The study reports quantitative pharmacokinetic parameters (half-life, volume of distribution, clearance) for ticlopidine in rabbits with specific numeric values provided in the text. |
-| `Knudsen_1992.pdf` | Knudsen JB et al., Pharmacokinetics of ticlopidine during…, Xenobiotica; the fate of fo… (1992) | popPK | 9 | [10.3109/00498259209053121](https://doi.org/10.3109/00498259209053121) | [1413873](https://pubmed.ncbi.nlm.nih.gov/1413873) | The study reports quantitative pharmacokinetic parameters (Cmax, AUC, half-life) for ticlopidine in humans, though specific clearance and volume values are not explicitly listed in the text. |
-| `Shah_1991.pdf` | Shah J et al., Single and multiple dose pharmacokineti…, British journal of clinical… (1991) | popPK | 9 |  | [1768571](https://pubmed.ncbi.nlm.nih.gov/1768571) | The study reports quantitative PK parameters (AUC, t1/2) for ticlopidine in humans, though specific clearance or volume values are not explicitly listed in the provided text. |
-| `Desager_1990.pdf` | Desager JP et al., Pharmacokinetic profile and bioavailabi…, International journal of cl… (1990) | popPK | 8 |  | [2079383](https://pubmed.ncbi.nlm.nih.gov/2079383) | The study reports a pharmacokinetic comparison of ticlopidine formulations in humans, but the specific numeric parameter values (CL, V, t1/2, etc.) are not present in the provided evidence, only the bioequivalence percentage. |
-| `Katashima_1999.pdf` | Katashima M et al., Analysis of antiplatelet effect of ticl…, Journal of pharmacokinetics… (1999) | popPK | 8 | [10.1023/a:1020995013200](https://doi.org/10.1023/a:1020995013200) | [10728490](https://pubmed.ncbi.nlm.nih.gov/10728490) | The paper reports a two-compartment PK model for ticlopidine in humans and provides specific numeric values for PD parameters (K, kr, ke) and platelet lifespan, but does not explicitly list the standard PK parameters (CL, V, ka) in the provided text. |
-| `Shah_1990.pdf` | Shah J et al., Effect of food and antacid on absorptio…, Journal of clinical pharmac… (1990) | popPK | 8 | [10.1002/j.1552-4604.1990.tb03635.x](https://doi.org/10.1002/j.1552-4604.1990.tb03635.x) | [2401752](https://pubmed.ncbi.nlm.nih.gov/2401752) | The study reports quantitative absorption parameters (Tmax, AUC) for ticlopidine in humans, but lacks explicit clearance or volume values. |
+| `Ashraf_2018_PAGE.pdf` | Muhammad Waqar Ashraf et al., A semi-PBPK model to describe the mecha…, PAGE (2018) | popPK | 9 |  |  | The paper presents a population PK model for ticlopidine in humans with specific numeric values for absorption rate (ka), volume of distribution (V1, V2), and clearance parameters (CL, CLint) listed in the results. |
 | `Bansal_2022.pdf` | Bansal S et al., Comprehensive Predictions of Cytochrome…, Drug metabolism and disposi… (2022) | pd | 5 | [10.1124/dmd.121.000734](https://doi.org/10.1124/dmd.121.000734) | [35115300](https://www.ncbi.nlm.nih.gov/pubmed/35115300) | metadata signals extractable PD data (IC50) |
 | `De_2004.pdf` | De La Cruz JP et al., Influence of glucose concentration on t…, European journal of pharmac… (2004) | pd | 4 | [10.1016/j.ejphar.2003.10.055](https://doi.org/10.1016/j.ejphar.2003.10.055) | [14729378](https://www.ncbi.nlm.nih.gov/pubmed/14729378) | metadata signals extractable PD data (IC50) |
 | `Farani_2020.pdf` | Farani PSG et al., Screening of plant derived chalcones on…, International journal of bi… (2020) | pd | 4 | [10.1016/j.ijbiomac.2020.07.081](https://doi.org/10.1016/j.ijbiomac.2020.07.081) | [32663559](https://www.ncbi.nlm.nih.gov/pubmed/32663559) | metadata signals extractable PD data (IC50) |
@@ -90,7 +95,7 @@ _28 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Larsen_2015.pdf` | Larsen PD et al., Prevalence and significance of CYP2C19*…, Internal medicine journal (2015) | pgx | 5 | [10.1111/imj.12698](https://doi.org/10.1111/imj.12698) | [25583161](https://www.ncbi.nlm.nih.gov/pubmed/25583161) | metadata signals extractable PGX data (CYP2C19*2) |
 | `Maeda_2011.pdf` | Maeda A et al., Differential impacts of CYP2C19 gene po…, Clinical pharmacology and t… (2011) | pgx | 5 | [10.1038/clpt.2010.268](https://doi.org/10.1038/clpt.2010.268) | [21178986](https://www.ncbi.nlm.nih.gov/pubmed/21178986) | metadata signals extractable PGX data (CYP2C19) |
 
-<sub>queue written 2026-10-05 16:43 UTC</sub>
+<sub>queue written 2026-12-07 17:12 UTC</sub>
 
 ## Screened and excluded
 
@@ -107,6 +112,7 @@ _28 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Asada_2023 | not_relevant | 0 | 0 | The paper is a computational study on drug-drug interaction extraction using knowledge graphs and does not report any pharmacodynamic or exposure-response data for ticlopidine. |
 | PD | Ashraf_2018 | not_relevant | 0 | 0 | The paper reports a population pharmacokinetic (PK) model for a drug-drug interaction (DDI) involving ticlopidine, but it does not report any pharmacodynamic (PD) or exposure-response relationship for ticlopidine itself (e.g., effect on platelet aggregation or other biomarkers). |
 | PGx | Ashraf_2018 | not_relevant | 0 | 0 | The paper models a drug-drug interaction (ticlopidine inhibiting S-ketamine metabolism) and does not report any pharmacogenomic effects (gene variants) on ticlopidine's PK or PD parameters. |
+| PGx | Ashraf_2018_PAGE | not_relevant | 0 | 0 | The paper describes a PBPK model for a drug-drug interaction between S-ketamine and ticlopidine, and does not report any pharmacogenomic effects or genetic variant analysis. |
 | PD | Bansal_2022 | not_relevant | 0 | 0 | The paper reports in vitro P450 inhibition constants (IC50, KI) and predicted PK interaction ratios (AUC ratios), but does not report a pharmacodynamic (exposure-response or dose-response) relationship for ticlopidine itself. |
 | popPK | Bhamidipati_2005 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of DRF 4367, and ticlopidine is used only as an in-vitro CYP2C19 inhibitor, not as the subject drug. |
 | popPK | Boissonnat_1997 | irrelevant | 1 | 0 | The study focuses on the pharmacokinetics of cyclosporin A, with ticlopidine serving as a co-administered agent to test for drug interactions, and no quantitative PK parameters for ticlopidine are reported. |
@@ -264,5 +270,5 @@ _28 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bticlopidine%5D&body=Drug%3A%20ticlopidine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ticlopidine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-05 16:43 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bticlopidine%5D&amp;body=Drug%3A%20ticlopidine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ticlopidine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 17:12 UTC</sub>

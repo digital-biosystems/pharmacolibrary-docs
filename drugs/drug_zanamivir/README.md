@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;zanamivir&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Zanamivir_Zuo2020_base&quot;,&quot;label&quot;:&quot;Zuo_2020_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zanamivir/Zanamivir_Zuo2020_base.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zanamivir_Zuo2020_final&quot;,&quot;label&quot;:&quot;Zuo_2020_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zanamivir/Zanamivir_Zuo2020_final.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Zanamivir_Singh2014_reference&quot;,&quot;label&quot;:&quot;Singh_2014_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zanamivir/Zanamivir_Singh2014_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zanamivir_Zuo2020_base&quot;,&quot;label&quot;:&quot;Zuo_2020_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zanamivir/Zanamivir_Zuo2020_base.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zanamivir_Zuo2020_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zuo_2020_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zanamivir/Zanamivir_Zuo2020_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zanamivir_Zuo2016_reference&quot;,&quot;label&quot;:&quot;Zuo_2016_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zanamivir/Zanamivir_Zuo2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zanamivir_Zuo2020_final&quot;,&quot;label&quot;:&quot;Zuo_2020_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zanamivir/Zanamivir_Zuo2020_final.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zanamivir_Zuo2020_full&quot;,&quot;label&quot;:&quot;Zuo_2020_full&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zanamivir/Zanamivir_Zuo2020_full.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # zanamivir
 
@@ -21,7 +21,7 @@ It is given by inhalation or intravenous injection. It is authorised in the Euro
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| zanamivir | parent | 332.31 | C12H20N4O7 | DrugBank | [60855](https://pubchem.ncbi.nlm.nih.gov/compound/60855) | Brown_2011, Zuo_2020 |
+| zanamivir | parent | 332.31 | C12H20N4O7 | DrugBank | [60855](https://pubchem.ncbi.nlm.nih.gov/compound/60855) | Brown_2011, Singh_2014_ACoP, Zuo_2016_ACoP, Zuo_2020 |
 
 ## Start here
 
@@ -31,7 +31,7 @@ It is given by inhalation or intravenous injection. It is authorised in the Euro
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Zuo_2020 · CL</text><circle cx="405.2" cy="30.0" r="4" fill="#2e7d32"><title>Zuo_2020 · CL: 4.12 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Zuo_2020 · CL</text><circle cx="481.6" cy="46.0" r="4" fill="#ef6c00"><title>Zuo_2020 · CL: 6.81 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Zuo_2020 · CL</text><circle cx="482.0" cy="62.0" r="4" fill="#ef6c00"><title>Zuo_2020 · CL: 6.83 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Zuo_2020 · V1</text><circle cx="221.5" cy="30.0" r="4" fill="#ef6c00"><title>Zuo_2020 · V1: 12.3 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Zuo_2020 · V1</text><circle cx="221.5" cy="46.0" r="4" fill="#ef6c00"><title>Zuo_2020 · V1: 12.3 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Zuo_2020 · V1</text><circle cx="228.7" cy="62.0" r="4" fill="#2e7d32"><title>Zuo_2020 · V1: 12.9 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="144" viewBox="0 0 560 144" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="122" stroke="#ddd"/><text x="190.0" y="136" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="122" stroke="#ddd"/><text x="540.0" y="136" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Zuo_2020 · CL</text><circle cx="405.2" cy="30.0" r="4" fill="#2e7d32"><title>Zuo_2020 · CL: 4.12 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Zuo_2020 · CL</text><circle cx="439.3" cy="46.0" r="4" fill="#66bb6a"><title>Zuo_2020 · CL: 5.156 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Zuo_2016_ACoP · CL</text><circle cx="439.4" cy="62.0" r="4" fill="#ef6c00"><title>Zuo_2016_ACoP · CL: 5.16 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Singh_2014_ACoP · CL</text><circle cx="446.3" cy="78.0" r="4" fill="#78909c"><title>Singh_2014_ACoP · CL: 5.4 L/h</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">Zuo_2020 · CL</text><circle cx="481.6" cy="94.0" r="4" fill="#ef6c00"><title>Zuo_2020 · CL: 6.81 L/h</title></circle><text x="184" y="114.0" font-size="11" text-anchor="end">Zuo_2020 · CL</text><circle cx="481.8" cy="110.0" r="4" fill="#ef6c00"><title>Zuo_2020 · CL: 6.82 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="128" viewBox="0 0 560 128" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="106" stroke="#ddd"/><text x="190.0" y="120" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="106" stroke="#ddd"/><text x="540.0" y="120" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Singh_2014_ACoP · V</text><circle cx="194.5" cy="30.0" r="4" fill="#78909c"><title>Singh_2014_ACoP · V: 10.3 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Zuo_2020 · V1</text><circle cx="221.5" cy="46.0" r="4" fill="#66bb6a"><title>Zuo_2020 · V1: 12.3 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Zuo_2020 · V1</text><circle cx="221.5" cy="62.0" r="4" fill="#ef6c00"><title>Zuo_2020 · V1: 12.3 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Zuo_2020 · V1</text><circle cx="221.5" cy="78.0" r="4" fill="#ef6c00"><title>Zuo_2020 · V1: 12.3 L</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">Zuo_2020 · V1</text><circle cx="228.7" cy="94.0" r="4" fill="#2e7d32"><title>Zuo_2020 · V1: 12.9 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -39,16 +39,30 @@ It is given by inhalation or intravenous injection. It is authorised in the Euro
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Singh_2014_ACoP_reference](drugs/drug_zanamivir/Zanamivir_Singh2014_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Rajendra Singh et al., Population Pharmacokinetics of Intraven… (2014) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Reproduces paper" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces paper</span> | [Zuo_2020_base](drugs/drug_zanamivir/Zanamivir_Zuo2020_base.md) | ▶ model + simulator | 2-compartment, IV | 4 | Zuo P et al., Population Pharmacokinetic/Pharmacodyna…, Clinical and translational… (2020) | [10.1111/cts.12697](https://doi.org/10.1111/cts.12697) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [↳ nlmixr2lib](drugs/drug_zanamivir/Zanamivir_Zuo2020_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, IV | 4 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_t_half_terminal</sub> | [↳ final](drugs/drug_zanamivir/Zanamivir_Zuo2020_final.md) | ▶ model + simulator | 2-compartment, IV | 4 (+4 cov.) |  |  |
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q357 — no SI value to build from</sub> | [↳ full](drugs/drug_zanamivir/Zanamivir_Zuo2020_full.md) | — | 2-compartment (no model) | 5 (+4 cov.) |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_t_half_terminal</sub> | [↳ full](drugs/drug_zanamivir/Zanamivir_Zuo2020_full.md) | ▶ model + simulator | 2-compartment, IV | 4 (+4 cov.) |  |  |
 | <span class="pk-rf" hidden data-species="in vitro" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Brown_2011_reference](drugs/drug_zanamivir/Zanamivir_Brown2011_reference.md) | — | 1-compartment (no model) | 1 | Brown AN et al., Effect of half-life on the pharmacodyna…, Antimicrobial agents and ch… (2011) | [10.1128/AAC.01629-10](https://doi.org/10.1128/AAC.01629-10) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T6_deviations</sub> | [Zuo_2016_ACoP_reference](drugs/drug_zanamivir/Zanamivir_Zuo2016_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Peiying Zuo et al., Population Pharmacokinetic/Pharmacodyna… (2016) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Wagaman_2002_bDNA](drugs/drug_zanamivir/pd_Wagaman_2002_bDNA.md) | negative strand RNA of influenza A strains ← zanamivir · direct Emax (saturable) effect | — | Wagaman PC et al., Development of a novel influenza A anti…, Journal of virological meth… (2002) | [10.1016/s0166-0934(02)00088-5](https://doi.org/10.1016/s0166-0934(02)00088-5) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=zanamivir).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: NEU2 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,14 +76,24 @@ It is given by inhalation or intravenous injection. It is authorised in the Euro
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 06:10 | 0:05 | 4/0/0 | 1/0/0 | 0/0/0 | 3,839/156 | einfracz / qwen3.8-27b | 30 | 3/27 | 30/0 | 0 |
+| 2026-12-08 01:24 | 0:28 | 7/0/0 | 1/0/0 | 0/0/0 | 15,621/2,855 | einfracz / qwen3.8-27b | 30 | 3/27 | 30/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 227 matched, 86 returned
-- **screened:** 2  ·  **relevant:** 1
-- **records:** 4  ·  extracted 1  ·  needs review 3  ·  rejected 0  ·  stale 0
+- **screened:** 4  ·  **relevant:** 3
+- **records:** 7  ·  extracted 3  ·  needs review 4  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Zuo_2016_ACoP.pdf` | Peiying Zuo et al., Population Pharmacokinetic/Pharmacodyna… (2016) | popPK | 10 |  |  | The abstract explicitly reports quantitative population PK parameters (CL=5.16 L/hr, Vss=18.8 L) and describes a two-compartment model for intravenous zanamivir in human subjects. |
+
+<sub>queue written 2026-12-08 01:23 UTC</sub>
 
 ## Screened and excluded
 
@@ -163,6 +187,7 @@ It is given by inhalation or intravenous injection. It is authorised in the Euro
 | popPK | Sarkar_2026 | irrelevant | 0 | 0 | This is a quercetin review and reports no zanamivir pharmacokinetic parameters. |
 | popPK | Schade_2015 | irrelevant | 0 | 0 | The study focuses on prodrug bioavailability (F) and in vitro properties, not the quantitative pharmacokinetic disposition parameters (CL, V, ka) of zanamivir itself. |
 | PGx | Schade_2015 | not_relevant | 0 | 0 | The paper reports on prodrug development to improve oral bioavailability but does not contain any data on genetic variants or pharmacogenomics. |
+| popPK | Schmulenson_2018_PAGE | relevant | 6 | 1 | The paper uses zanamivir as a test drug for a PBPK model, but no specific quantitative PK parameter values (CL, V, etc.) are reported in the text, only prediction errors (ME/RMSE) and relative improvements. |
 | popPK | Schöning_2022 | irrelevant | 0 | 0 | The study models molnupiravir; zanamivir is only mentioned as an example, with no zanamivir parameter values reported. |
 | popPK | Shi_2017 | irrelevant | 0 | 0 | The paper is an in vitro study on the synthesis and antiviral activity of novel sialic acid derivatives, not a pharmacokinetic study of zanamivir. |
 | PGx | Shi_2017 | not_relevant | 0 | 0 | The paper describes the synthesis of new sialic acid derivatives and their in vitro antiviral activity, containing no pharmacogenomic data or gene-variant effects on zanamivir PK/PD. |
@@ -219,4 +244,4 @@ It is given by inhalation or intravenous injection. It is authorised in the Euro
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bzanamivir%5D&amp;body=Drug%3A%20zanamivir%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_zanamivir%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-24 06:05 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 01:23 UTC</sub>

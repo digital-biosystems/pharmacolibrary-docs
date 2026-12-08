@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Midomafetamine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a&quot;,&quot;label&quot;:&quot;Huestis_2025_mdma_pharmacokinetic_parameters_and_random_effects_estimates&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_midomafetamine/Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a&quot;,&quot;label&quot;:&quot;Huestis_2025_mdma_pharmacokinetic_parameters_and_random_effects_estimates_cv&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_midomafetamine/Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a&quot;,&quot;label&quot;:&quot;Huestis_2025_mdma_pharmacokinetic_parameters_and_random_effects_estimates&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_midomafetamine/Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a&quot;,&quot;label&quot;:&quot;Huestis_2025_mdma_pharmacokinetic_parameters_and_random_effects&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_midomafetamine/Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # Midomafetamine
 
@@ -26,12 +26,33 @@
 | midomafetamine | parent | 193.242 | C11H15NO2 | DrugBank | [1615](https://pubchem.ncbi.nlm.nih.gov/compound/1615) | Huestis_2025 |
 | MDA | metabolite | 179.219 | C10H13NO2 | PubChem | [1614](https://pubchem.ncbi.nlm.nih.gov/compound/1614) | Huestis_2025 |
 
+## Start here
+
+> **Huestis_2025_mdma_pharmacokinetic_parameters_and_random_effects_estimates** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy adults. [Run it in the simulator](drugs/drug_midomafetamine/Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a.md?tab=Simulation) · [record](drugs/drug_midomafetamine/Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub><br><sub>blocking: C2 negative clearance/volume in a covariate scenario or base (implausible — bas…</sub> | [Huestis_2025_mdma_pharmacokinetic_parameters_and_random_effects_estimates](drugs/drug_midomafetamine/Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a.md) | ▶ model + simulator | 1-compartment, oral | 6 (+4 cov.) | Huestis MA et al., MDMA pharmacokinetics: A population and…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.13282](https://doi.org/10.1002/psp4.13282) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T1_tmax</sub> | [↳ mdma_pharmacokinetic_parameters_and_random_effects_estimates_cv](drugs/drug_midomafetamine/Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a.md) | ▶ model + simulator | 1-compartment, oral | 3 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q305 — no SI value to build from</sub> | [Huestis_2025_mdma_pharmacokinetic_parameters_and_random_effects_estimates](drugs/drug_midomafetamine/Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a.md) | ▶ model + simulator | 1-compartment, oral | 6 (+4 cov.) | Huestis MA et al., MDMA pharmacokinetics: A population and…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.13282](https://doi.org/10.1002/psp4.13282) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_tenamfetamine, peripheral1_ten…</sub> | [↳ nlmixr2lib](drugs/drug_midomafetamine/Midomafetamine_Huestis2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T1_tmax</sub> | [↳ mdma_pharmacokinetic_parameters_and_random_effects](drugs/drug_midomafetamine/Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a.md) | ▶ model + simulator | 1-compartment, oral | 4 |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=midomafetamine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | brain | `CYP2D6` substrate | DrugBank actor |
+| metabolism | liver | `CYP2D6` substrate | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| — | brain | `SLC6A4` negative modulator/unknown | DrugBank actor |
+| — | platelet | `SLC6A4` negative modulator/unknown | DrugBank actor |
+
+<sub>Actors without a tissue in the table: HTR2A (target), HTR2B (target), HTR2C (target), SLC18A2 (inhibitor), SLC6A2 (negative modulator), SLC6A2 (unknown), SLC6A3 (negative modulator), SLC6A3 (unknown).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -45,13 +66,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 09:25 | 19:02 | 0/2/0 | 0/0/0 | 0/0/0 | 550,001/42,889 | einfracz / qwen3.8-27b | 18 | 4/14 | 18/0 | 0 |
+| 2026-10-22 09:25 | 19:02 | 2/1/0 | 0/0/0 | 0/0/0 | 550,001/42,889 | einfracz / qwen3.8-27b | 18 | 4/14 | 18/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 450 matched, 95 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

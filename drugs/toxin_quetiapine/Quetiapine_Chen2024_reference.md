@@ -29,6 +29,8 @@ Chen X, Zhang Y, Yin D, Jin YW, He SM, Liu CX et al. Optimization of initial dos
 <figure class="pk-models-diagram"><img src="drugs/toxin_quetiapine/Quetiapine_Chen2024_reference/Quetiapine_Chen2024_reference.svg" alt="Quetiapine_Chen2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_quetiapine v_f_quetiapine kabs_quetiapine equation_variable_quetiapine dul_quetiapine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/h) | CL/F | 118 | L/h | 6.9 | 0.333 (12.9% RSE) |
@@ -36,6 +38,8 @@ Chen X, Zhang Y, Yin D, Jin YW, He SM, Liu CX et al. Optimization of initial dos
 | Ka (h-1) | kabs | 1.46 | h-1 |  |  |
 | θFLU | equation variable | -0.536 |  | 4.7 |  |
 | θDUL | θDUL | -0.537 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_quetiapine/Quetiapine_Chen2024_reference/Quetiapine_Chen2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 
@@ -141,6 +145,7 @@ The base model was simulated, not the covariate effects the record defines.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_quetiapine/Quetiapine_Chen2024_reference/Quetiapine_Chen2024_reference_matlab_simbio.zip" download>Quetiapine_Chen2024_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_quetiapine/Quetiapine_Chen2024_reference/Quetiapine_Chen2024_reference_sbml.zip" download>Quetiapine_Chen2024_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_quetiapine/Quetiapine_Chen2024_reference/Quetiapine_Chen2024_reference_cellml.zip" download>Quetiapine_Chen2024_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -198,5 +203,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bquetiapine%5D%20Quetiapine_Chen2024_reference&body=Drug%3A%20quetiapine%0ARecord%3A%20Quetiapine_Chen2024_reference%0APaper%3A%20Chen_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_quetiapine/Quetiapine_Chen2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bquetiapine%5D%20Quetiapine_Chen2024_reference&amp;body=Drug%3A%20quetiapine%0ARecord%3A%20Quetiapine_Chen2024_reference%0APaper%3A%20Chen_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_quetiapine%2FQuetiapine_Chen2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 23:43 UTC</sub>

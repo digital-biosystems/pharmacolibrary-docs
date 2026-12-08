@@ -50,5 +50,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blead_sulfide%5D%20pd_Song_2024_flotation_separation&body=Drug%3A%20lead_sulfide%0ARecord%3A%20pd_Song_2024_flotation_separation%0APaper%3A%20Song_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_lead_sulfide/pd_Song_2024_flotation_separation%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blead_sulfide%5D%20pd_Song_2024_flotation_separation&amp;body=Drug%3A%20lead_sulfide%0ARecord%3A%20pd_Song_2024_flotation_separation%0APaper%3A%20Song_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_lead_sulfide%2Fpd_Song_2024_flotation_separation%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Lead sulfide](drugs/toxin_lead_sulfide/)</sub>

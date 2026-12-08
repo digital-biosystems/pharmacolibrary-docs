@@ -9,7 +9,9 @@
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C9 clearance/volume outside the adult human window — check the species, the rou…</sub><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Lang_2024_PAGE_reference](drugs/drug_lepodisiran/Lepodisiran_Lang2024_reference.md) | — | 1-compartment (no model) | 1 | Jennifer Lang et al., Development of a population pharmacokin…, PAGE (2024) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -23,14 +25,24 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:37 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 4,882/99 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 06:33 | 0:27 | 1/0/0 | 0/0/0 | 0/0/0 | 19,023/4,314 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 1  ·  **relevant:** 1
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Lang_2024_PAGE.pdf` | Jennifer Lang et al., Development of a population pharmacokin…, PAGE (2024) | popPK | 10 |  |  | The paper reports a population PK model for lepodisiran in humans and explicitly provides the clearance value (0.000409 L/hr) in the text, though other parameters like volume of distribution and half-life are not explicitly listed. |
+
+<sub>queue written 2026-12-07 06:33 UTC</sub>
 
 ## Screened and excluded
 
@@ -43,4 +55,4 @@ _not available_
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blepodisiran%5D&amp;body=Drug%3A%20lepodisiran%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lepodisiran%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 06:33 UTC</sub>

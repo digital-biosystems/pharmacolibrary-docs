@@ -35,12 +35,16 @@ Qin J, Zhang Q, Ren N, Su Z, Zheng Z, Yin T et al. Toxicokinetics, Biotransforma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_alpha_zearalenol t1_2_alpha_zearalenol cl_alpha_zearalenol v_f_alpha_zearalenol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life of ZEN | t1/2z | 7.44 | h |
 | T1/2 of β-ZOL | t1/2β | 2.79 | h |
 | The clearance of Z14G | CL | 412.12 | L·kg−1·h−1 |
 | apparent volumes of distribution (Vz/F) of Z14G | V/F | 1037.13 | L·kg−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_alpha_zearalenol/AlphaZearalenol_Qin2026_reference/AlphaZearalenol_Qin2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -174,5 +178,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Balpha_zearalenol%5D%20AlphaZearalenol_Qin2026_reference&body=Drug%3A%20alpha_zearalenol%0ARecord%3A%20AlphaZearalenol_Qin2026_reference%0APaper%3A%20Qin_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_alpha_zearalenol/AlphaZearalenol_Qin2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Balpha_zearalenol%5D%20AlphaZearalenol_Qin2026_reference&amp;body=Drug%3A%20alpha_zearalenol%0ARecord%3A%20AlphaZearalenol_Qin2026_reference%0APaper%3A%20Qin_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_alpha_zearalenol%2FAlphaZearalenol_Qin2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 13:48 UTC</sub>

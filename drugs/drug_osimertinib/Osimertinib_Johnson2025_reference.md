@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01E&quot;,&quot;href&quot;:&quot;atc/L01E.md&quot;},{&quot;label&quot;:&quot;osimertinib&quot;,&quot;href&quot;:&quot;drugs/drug_osimertinib/&quot;},{&quot;label&quot;:&quot;Johnson_2025 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Osimertinib_Rodier2022_reference&quot;,&quot;label&quot;:&quot;Rodier_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_osimertinib/Osimertinib_Rodier2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Osimertinib_Westra2025_reference&quot;,&quot;label&quot;:&quot;Westra_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_osimertinib/Osimertinib_Westra2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Osimertinib_Jones2023_reference&quot;,&quot;label&quot;:&quot;Jones_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_osimertinib/Osimertinib_Jones2023_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jones_2023_pEGFR&quot;,&quot;label&quot;:&quot;Jones_2023 \u00b7 pEGFR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_osimertinib/pd_Jones_2023_pEGFR.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Osimertinib_Rodier2021_reference&quot;,&quot;label&quot;:&quot;Rodier_2021_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_osimertinib/Osimertinib_Rodier2021_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Osimertinib_Rodier2022_reference&quot;,&quot;label&quot;:&quot;Rodier_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_osimertinib/Osimertinib_Rodier2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Osimertinib_Westra2025_reference&quot;,&quot;label&quot;:&quot;Westra_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_osimertinib/Osimertinib_Westra2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Osimertinib_Jones2023_reference&quot;,&quot;label&quot;:&quot;Jones_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_osimertinib/Osimertinib_Jones2023_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jones_2023_pEGFR&quot;,&quot;label&quot;:&quot;Jones_2023 \u00b7 pEGFR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_osimertinib/pd_Jones_2023_pEGFR.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -19,35 +19,35 @@ Johnson M, Lin YW, Schmidt H, Sunnaker M, Van Maanen E, Huang X et al. Populatio
 
 **Population:** patients with non-small cell lung cancer · condition non-small cell lung cancer · age group adult.
 
-**Dosing:** 20, 240 mg, oral, multiple, every 24 h.
+**Dosing:** 80 mg, oral, multiple, every 24 h.
 
 ## Model
 
 **Structure:** parent + metabolite; no model was built for this record.  
-**Parameterization:** CL/F, CLm/F, V/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameterization:** CL/F, CLm/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
 **Parameters:** 6 extracted, plus 7 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_osimertinib cl_f_az5104 v_f_osimertinib v1_f_az5104 kabs_osimertinib effect_of_baseline_albumin_on_clparent_f_osimertinib effect_of_baseline_body_weight_on_clparent_f_osimertinib effect_of_baseline_albumin_on_clmetabolite_f_az5104 clm_f_az5104 effect_of_baseline_albumin_on_vparent_f_osimertinib effect_of_baseline_albumin_on_vmetabolite_f_az5104 theta_clm_f_body_weight_az5104 theta_q63_body_weight_osimertinib"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_osimertinib cl_f_az5104 v_osimertinib v1_f_az5104 kabs_osimertinib effect_of_baseline_albumin_on_clparent_f_osimertinib effect_of_baseline_body_weight_on_clparent_f_osimertinib effect_of_baseline_albumin_on_clmetabolite_f_az5104 clm_f_az5104 effect_of_baseline_body_weight_on_clmetabolite_f_az5104 effect_of_baseline_albumin_on_vparent_f_osimertinib effect_of_baseline_body_weight_on_vparent_f_osimertinib effect_of_baseline_albumin_on_vmetabolite_f_az5104"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLparent/F (L/h) | CL/F | 14.3 | L/h |
 | CLmetabolite/F (L/h) | CL/F | 31.3 | L/h |
-| Vparent/F (L) | V/F | 918 | L |
+| Vparent/F (L) | V | 918 | L |
 | Vmetabolite/F (L) | V1/F | 143 | L |
 | ka (1/h) | kabs | 0.196 | 1/h |
 | effect_of_baseline_albumin_on_clparent_f | effect_of_baseline_albumin_on_clparent_f | 0.825 |  |
 | effect_of_baseline_body_weight_on_clparent_f | effect_of_baseline_body_weight_on_clparent_f | 0.421 |  |
 | effect_of_baseline_albumin_on_clmetabolite_f | effect_of_baseline_albumin_on_clmetabolite_f | 0.928 |  |
-| Japanese population effect on CLmetabolite/F | CLm/F | 0.184 |  |
+| Non‐Asian, non‐White population effect on CLmetabolite/F | CLm/F | 0.090 |  |
+| effect_of_baseline_body_weight_on_clmetabolite_f | effect_of_baseline_body_weight_on_clmetabolite_f | 0.822 |  |
 | effect_of_baseline_albumin_on_vparent_f | effect_of_baseline_albumin_on_vparent_f | 2.27 |  |
+| effect_of_baseline_body_weight_on_vparent_f | effect_of_baseline_body_weight_on_vparent_f | 0.814 |  |
 | effect_of_baseline_albumin_on_vmetabolite_f | effect_of_baseline_albumin_on_vmetabolite_f | -0.831 |  |
-| theta_clm_f_body_weight | theta_clm_f_body_weight | 0.822 |  |
-| theta_q63_body_weight | theta_q63_body_weight | 0.814 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_osimertinib/Osimertinib_Johnson2025_reference/Osimertinib_Johnson2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -65,7 +65,7 @@ Johnson M, Lin YW, Schmidt H, Sunnaker M, Van Maanen E, Huang X et al. Populatio
 
 **CLm/F has no unit.**
 
-Without a unit the value cannot be converted, so the model cannot use it. Extracted — osimertinib: CL/F 14.3 L/h, V/F 918 L, kabs 0.196 1/h; AZ5104: CL/F 31.3 L/h, V1/F 143 L, CLm/F 0.184.
+Without a unit the value cannot be converted, so the model cannot use it. Extracted — osimertinib: CL/F 14.3 L/h, V 918 L, kabs 0.196 1/h; AZ5104: CL/F 31.3 L/h, V1/F 143 L, CLm/F 0.09.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[clparent/f].covariate_forms`: this record has ['linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional'], the second reading ['linear_fractional', 'linear_fractional', 'linear_fractional']; it also differs on 16 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -77,17 +77,17 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 |---|---|---|---|---|---|---|---|---|
 | CLparent/F (L/h) | `Q27` · CL/F | 14.3 | L/h | 3.972e-06 | m3/s | l/h | llm_corrected (0.6) | prp270098-tbl-0002:row2:col1, prp270098-tbl-0002:row2:col2 |
 | CLmetabolite/F (L/h) | `Q27` · CL/F | 31.3 | L/h | 8.694e-06 | m3/s | l/h | exact (1) | prp270098-tbl-0002:row3:col1, prp270098-tbl-0002:row3:col2 |
-| Vparent/F (L) | `Q76` · V/F | 918 | L | 0.918 | m3 | l | llm (0.6) | prp270098-tbl-0002:row4:col1, prp270098-tbl-0002:row4:col2 |
+| Vparent/F (L) | `Q61` · V | 918 | L | 0.918 | m3 | l | llm (0.6) | prp270098-tbl-0002:row4:col1, prp270098-tbl-0002:row4:col2 |
 | Vmetabolite/F (L) | `Q290` · V1/F | 143 | L | 0.143 | m3 | l | exact (1) | prp270098-tbl-0002:row5:col1, prp270098-tbl-0002:row5:col2 |
 | ka (1/h) | `Q49` · kabs | 0.196 | 1/h | 5.444e-05 | 1/s | 1/h | exact (1) | prp270098-tbl-0002:row6:col1, prp270098-tbl-0002:row6:col2 |
 | effect_of_baseline_albumin_on_clparent_f | `Q900` · effect_of_baseline_albumin_on_clparent_f | 0.825 |  |  |  |  |  | prp270098-tbl-0002:row16:col1, prp270098-tbl-0002:row16:col2 |
 | effect_of_baseline_body_weight_on_clparent_f | `Q900` · effect_of_baseline_body_weight_on_clparent_f | 0.421 |  |  |  |  |  | prp270098-tbl-0002:row17:col1, prp270098-tbl-0002:row17:col2 |
 | effect_of_baseline_albumin_on_clmetabolite_f | `Q900` · effect_of_baseline_albumin_on_clmetabolite_f | 0.928 |  |  |  |  |  | prp270098-tbl-0002:row18:col1, prp270098-tbl-0002:row18:col2 |
-| Japanese population effect on CLmetabolite/F | `Q351` · CLm/F | 0.184 |  |  |  |  | llm (0.6) | prp270098-tbl-0002:row21:col1, prp270098-tbl-0002:row21:col2 |
+| Non‐Asian, non‐White population effect on CLmetabolite/F | `Q351` · CLm/F | 0.090 |  |  |  |  | llm (0.6) | prp270098-tbl-0002:row22:col1, prp270098-tbl-0002:row22:col2 |
+| effect_of_baseline_body_weight_on_clmetabolite_f | `Q900` · effect_of_baseline_body_weight_on_clmetabolite_f | 0.822 |  |  |  |  |  | prp270098-tbl-0002:row23:col1, prp270098-tbl-0002:row23:col2 |
 | effect_of_baseline_albumin_on_vparent_f | `Q900` · effect_of_baseline_albumin_on_vparent_f | 2.27 |  |  |  |  |  | prp270098-tbl-0002:row24:col1, prp270098-tbl-0002:row24:col2 |
+| effect_of_baseline_body_weight_on_vparent_f | `Q900` · effect_of_baseline_body_weight_on_vparent_f | 0.814 |  |  |  |  |  | prp270098-tbl-0002:row25:col1, prp270098-tbl-0002:row25:col2 |
 | effect_of_baseline_albumin_on_vmetabolite_f | `Q900` · effect_of_baseline_albumin_on_vmetabolite_f | -0.831 |  |  |  |  |  | prp270098-tbl-0002:row26:col1, prp270098-tbl-0002:row26:col2 |
-| theta_clm_f_body_weight | `Q900` · theta_clm_f_body_weight | 0.822 |  |  |  |  |  | prp270098-tbl-0002:row23:col1, prp270098-tbl-0002:row23:col2 |
-| theta_q63_body_weight | `Q900` · theta_q63_body_weight | 0.814 |  |  |  |  |  | prp270098-tbl-0002:row25:col1, prp270098-tbl-0002:row25:col2 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -106,15 +106,19 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - covariate level 'Effect of baseline body weight on CLparent/F' → Q900:effect_of_baseline_body_weight_on_clparent_f = 0.421 (linear_fractional on Q27)
 - covariate level 'Effect of baseline albumin on CLmetabolite/F' → Q900:effect_of_baseline_albumin_on_clmetabolite_f = 0.928 (linear_fractional on Q27)
 - dropped unlinked row (NIL): 'Asian (non‐Chinese, non‐Japanese) population effect on CLmetabolite/F' — extend the ontology if this is a real PK parameter (source ['prp270098-tbl-0002:row19:col1', 'prp270098-tbl-0002:row19:col2'])
-- dropped duplicate Q27 ('Chinese population effect on CLmetabolite/F', value '0.076') — already have one for this compound
-- dropped duplicate Q351 ('Non‐Asian, non‐White population effect on CLmetabolite/F', value '0.090') — already have one for this compound
+- dropped unlinked row (NIL): 'Chinese population effect on CLmetabolite/F' — extend the ontology if this is a real PK parameter (source ['prp270098-tbl-0002:row20:col1', 'prp270098-tbl-0002:row20:col2'])
+- dropped unlinked row (NIL): 'Japanese population effect on CLmetabolite/F' — extend the ontology if this is a real PK parameter (source ['prp270098-tbl-0002:row21:col1', 'prp270098-tbl-0002:row21:col2'])
+- covariate level 'Effect of baseline body weight on CLmetabolite/F' → Q900:effect_of_baseline_body_weight_on_clmetabolite_f = 0.822 (linear_fractional on Q27)
 - covariate level 'Effect of baseline albumin on Vparent/F' → Q900:effect_of_baseline_albumin_on_vparent_f = 2.27 (linear_fractional on Q27)
+- covariate level 'Effect of baseline body weight on Vparent/F' → Q900:effect_of_baseline_body_weight_on_vparent_f = 0.814 (linear_fractional on Q27)
 - covariate level 'Effect of baseline albumin on Vmetabolite/F' → Q900:effect_of_baseline_albumin_on_vmetabolite_f = -0.831 (linear_fractional on Q27)
-- covariate effect for Q63 has no base parameter row (kept as unattached equation-variable)
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=osimertinib
 - template fit: PK_3M_9C — formed from central; parent 1, metabolites [1]
 - row roles: 4 per-group rows of AZ5104 covariate_effect but 0 reference group(s) — kept as printed
 - row roles (LLM): model_class=compartmental; 26/26 row label(s) assigned, 10 linked by role; re-tagged parent→AZ5104 ×26
+- molar mass: PubChem entry choice failed (JSONDecodeError)
+- molar mass: none of 1 PubChem candidate(s) is 'AZ5104' (LLM) — left in mass units
+- molar mass: none found for 'AZ5104' — its concentrations stay mass-only
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
@@ -192,14 +196,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['prp270098-tbl-0002:row3:col1', 'prp270098-tbl-0002:row3:col2'] |
 | C5_dimension_Q290 | pass | [length] ** 3 |  | ['prp270098-tbl-0002:row5:col1', 'prp270098-tbl-0002:row5:col2'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['prp270098-tbl-0002:row6:col1', 'prp270098-tbl-0002:row6:col2'] |
-| C5_dimension_Q76 | pass | [length] ** 3 |  | ['prp270098-tbl-0002:row4:col1', 'prp270098-tbl-0002:row4:col2'] |
-| C5_unit_missing_Q351 | fail | [length] ** 3 / [time] |  | ['prp270098-tbl-0002:row21:col1', 'prp270098-tbl-0002:row21:col2'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['prp270098-tbl-0002:row4:col1', 'prp270098-tbl-0002:row4:col2'] |
+| C5_unit_missing_Q351 | fail | [length] ** 3 / [time] |  | ['prp270098-tbl-0002:row22:col1', 'prp270098-tbl-0002:row22:col2'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 14.3 L/h | ['prp270098-tbl-0002:row2:col1', 'prp270098-tbl-0002:row2:col2'] |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 31.3 L/h | ['prp270098-tbl-0002:row3:col1', 'prp270098-tbl-0002:row3:col2'] |
 | C9_phys_window_Q290 | pass | volume within physiological range | 143 L | ['prp270098-tbl-0002:row5:col1', 'prp270098-tbl-0002:row5:col2'] |
-| C9_phys_window_Q76 | pass | volume within physiological range | 918 L | ['prp270098-tbl-0002:row4:col1', 'prp270098-tbl-0002:row4:col2'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 918 L | ['prp270098-tbl-0002:row4:col1', 'prp270098-tbl-0002:row4:col2'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -221,6 +225,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

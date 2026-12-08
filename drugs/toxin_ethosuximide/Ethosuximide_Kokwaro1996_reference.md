@@ -30,6 +30,8 @@ Kokwaro GO, Indalo AA. Metabolism of Diazepam and Ethosuximide in rats with mala
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vmax_diazepam km_diazepam clint_diazepam cl_ethosuximide kabs_ethosuximide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V(max ):0 | Vmax | 0.73 | mg/h |
@@ -37,6 +39,8 @@ Kokwaro GO, Indalo AA. Metabolism of Diazepam and Ethosuximide in rats with mala
 | Intrinsic clearance/whole liver: 0.31 | CLint | 0.31 | ml/min |
 | clearance of ethosuximide in vivo: 1.3 | CL | 1.3 | ml/min/kg |
 | ka1 | kabs | 5.59 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_ethosuximide/Ethosuximide_Kokwaro1996_reference/Ethosuximide_Kokwaro1996_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -176,5 +180,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bethosuximide%5D%20Ethosuximide_Kokwaro1996_reference&body=Drug%3A%20ethosuximide%0ARecord%3A%20Ethosuximide_Kokwaro1996_reference%0APaper%3A%20Kokwaro_1996%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ethosuximide/Ethosuximide_Kokwaro1996_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bethosuximide%5D%20Ethosuximide_Kokwaro1996_reference&amp;body=Drug%3A%20ethosuximide%0ARecord%3A%20Ethosuximide_Kokwaro1996_reference%0APaper%3A%20Kokwaro_1996%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ethosuximide%2FEthosuximide_Kokwaro1996_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 16:07 UTC</sub>

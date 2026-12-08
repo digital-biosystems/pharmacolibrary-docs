@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01X&quot;,&quot;href&quot;:&quot;atc/J01X.md&quot;},{&quot;label&quot;:&quot;fosfomycin&quot;,&quot;href&quot;:&quot;drugs/drug_fosfomycin/&quot;},{&quot;label&quot;:&quot;Isla_2024 \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fosfomycin_Cojutti2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Cojutti_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fosfomycin/Fosfomycin_Cojutti2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fosfomycin_Isla2024_nlmixr2lib_fosfomycincalcium&quot;,&quot;label&quot;:&quot;Isla_2024_nlmixr2lib_fosfomycincalcium&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fosfomycin/Fosfomycin_Isla2024_nlmixr2lib_fosfomycincalcium.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fosfomycin_OrtizZacarias2018_nlmixr2lib_iv&quot;,&quot;label&quot;:&quot;OrtizZacarias_2018_nlmixr2lib_iv&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fosfomycin/Fosfomycin_OrtizZacarias2018_nlmixr2lib_iv.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -6,9 +7,9 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> T1/2ka  has no unit.
+> model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t3_topology_template (+1 more).
 
-<div class="pk-model-meta" hidden drug="fosfomycin" model-id="Fosfomycin_Isla2024_reference" status="needs_review" stale="false" population="healthy women" measured-compound="fosfomycin" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="fosfomycin" model-id="Fosfomycin_Isla2024_reference" status="model_quarantined" stale="false" population="healthy women" measured-compound="fosfomycin" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Isla A, Alarcia-Lacalle A, Solinís MÁ, Del Pozo-Rodríguez A, Abajo Z, Cabero M et al. Population pharmacokinetics of oral fosfomycin calcium in healthy women. The Journal of antimicrobial chemotherapy 79(11):2837–2845 (2024).
@@ -18,21 +19,21 @@ Isla A, Alarcia-Lacalle A, Solinís MÁ, Del Pozo-Rodríguez A, Abajo Z, Cabero 
 
 **Population:** healthy women · age group adult.
 
-**Dosing:** 500, 1000 mg, oral, multiple, every 8 h.
+**Dosing:** 500, 1000 mg, oral, single.
 
 **Dosed compound ≠ measured compound:** dosed fosfomycin calcium, measured fosfomycin.
 
 ## Model
 
-**Structure:** 1-compartment; no model was built for this record.  
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 7 extracted.  
-**Availability:** No model was generated from this record.
+**Parameters:** 6 extracted.  
+**Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_fosfomycin v_f_fosfomycin q_f_fosfomycin vss_fosfomycin kabs_fosfomycin t1_2ka_fosfomycin tlag_fosfomycin"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_fosfomycin v_f_fosfomycin q_f_fosfomycin vss_fosfomycin kabs_fosfomycin tlag_fosfomycin"></div>
 
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
@@ -41,7 +42,6 @@ Isla A, Alarcia-Lacalle A, Solinís MÁ, Del Pozo-Rodríguez A, Abajo Z, Cabero 
 | Q/F (L/h) = θQ | Q/F | 4.04 | L/h | 24 |  |
 | Vss/F =(V1*(1 + θV2)) | Vss | 4.94 | L | 38 |  |
 | KA (capsules) = θKA1 | kabs | 0.15 | 1/h | 10 | 32.7 (18% RSE) |
-| KA (suspension) = θKA1x θKA2 | t1/2ka | 1.17 |  | 9 |  |
 | TLAG (capsules) = θTLAG1 | tlag | 0.84 | h | 2 | 4.8 (34% RSE) |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fosfomycin/Fosfomycin_Isla2024_reference/Fosfomycin_Isla2024_reference_provenance.json" list="off"></dbs-provenance></details>
@@ -58,13 +58,13 @@ Isla A, Alarcia-Lacalle A, Solinís MÁ, Del Pozo-Rodríguez A, Abajo Z, Cabero 
 
 ### Reviewer guidance
 
-**T1/2ka  has no unit.**
+**model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t3_topology_template (+1 more).**
 
-Without a unit the value cannot be converted, so the model cannot use it. Extracted — fosfomycin: CL/F 23.7 L/h, V/F 24.4 L, Q/F 4.04 L/h, Vss 4.94 L, kabs 0.15 1/h, t1/2ka 1.17, tlag 0.84 h.
+Extracted — fosfomycin: CL/F 23.7 L/h, V/F 24.4 L, Q/F 4.04 L/h, Vss 4.94 L, kabs 0.15 1/h, tlag 0.84 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of ka (suspension) = θka1x θka2: this record has 1.17, the second reading none. That field does not shape the model.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -75,7 +75,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | Q/F (L/h) = θQ | `Q69` · Q/F | 4.04 | L/h | 1.122e-06 | m3/s | L/h | 24 | llm_confirmed (0.6) | dkae295-T2:row4:col2, dkae295-T2:row4:col3 |  |
 | Vss/F =(V1*(1 + θV2)) | `Q65` · Vss | 4.94 | L | 0.00494 | m3 | L | 38 | llm_corrected (0.6) | dkae295-T2:row5:col2, dkae295-T2:row5:col3 |  |
 | KA (capsules) = θKA1 | `Q49` · kabs | 0.15 | 1/h | 4.167e-05 | 1/s | 1/h | 10 | llm_confirmed (0.6) | dkae295-T2:row6:col2, dkae295-T2:row6:col3 | 32.7 (18% RSE) |
-| KA (suspension) = θKA1x θKA2 | `Q95` · t1/2ka | 1.17 |  |  |  |  | 9 | llm_corrected (0.6) | dkae295-T2:row7:col2, dkae295-T2:row7:col3 |  |
 | TLAG (capsules) = θTLAG1 | `Q83` · tlag | 0.84 | h | 3024 | s | h | 2 | llm_confirmed (0.6) | dkae295-T2:row9:col2, dkae295-T2:row9:col3 | 4.8 (34% RSE) |
 
 <details class="legend">
@@ -87,18 +86,18 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 **Interpretation flags:**
 - unit_dimension_unknown: 'BW/64' (V1/F)
+- dropped duplicate Q49 ('KA (suspension) = θKA1x θKA2', value '1.17') — already have one for this compound
 - dropped duplicate Q83 ('TLAG (suspension) = θTLAG1xθTLAG2', value '0.84') — already have one for this compound
-- dropped unlinked row (NIL): 'RE additive (mg/L)' — extend the ontology if this is a real PK parameter (source ['dkae295-T2:row19:col2', 'dkae295-T2:row19:col3'])
-- routed 'RE proportional (%)' → Q316 (prop_error) to residual_error — variability estimate, not a structural parameter
+- routed 'RE additive (mg/L)' → Q317 (add_error) to residual_error — variability estimate, not a structural parameter
+- dropped unlinked row (NIL): 'RE proportional (%)' — extend the ontology if this is a real PK parameter (source ['dkae295-T2:row20:col2', 'dkae295-T2:row20:col3'])
 - dropped unlinked row (NIL): 'Mean (SD)' — extend the ontology if this is a real PK parameter (source ['Isla_2024_table_3:row0:col1', 'Isla_2024_table_3:row0:col2', 'Isla_2024_table_3:row0:col3'])
 - dropped unlinked row (NIL): 'Median' — extend the ontology if this is a real PK parameter (source ['Isla_2024_table_3:row1:col1', 'Isla_2024_table_3:row1:col2', 'Isla_2024_table_3:row1:col3'])
-- implicit units: 'CL/F (L/h) = θCL*e(θCLCR*(CLCR-108))' → L/h (from the paper text: 'According to the model, the typical value for V1/F, inter-compartmental clearance (Q/F) and steady-state volume of distr')
-- implicit units: 'V1/F (L) = θV1*(BW/64)' → L (from the paper text: 'According to the model, the typical value for V1/F, inter-compartmental clearance (Q/F) and steady-state volume of distr')
-- implicit units: 'Q/F (L/h) = θQ' → L/h (from the paper text: 'According to the model, the typical value for V1/F, inter-compartmental clearance (Q/F) and steady-state volume of distr')
-- implicit units: 'Vss/F =(V1*(1 + θV2))' → L (from the paper text: 'According to the model, the typical value for V1/F, inter-compartmental clearance (Q/F) and steady-state volume of distr')
-- implicit units: 'KA (capsules) = θKA1' → 1/h (from the popPK convention: 'KA is defined as the absorption rate constant. In population PK modeling, first-order rate constants are conventionally ')
-- implicit units: 'KA (suspension) = θKA1x θKA2' — the LLM proposed '1/h', whose dimension does not fit Q95; left unset
-- implicit units: 'TLAG (capsules) = θTLAG1' → h (from the popPK convention: 'TLAG is defined as the lag time. Lag times are time intervals and are conventionally expressed in hours (h), consistent ')
+- implicit units: 'CL/F (L/h) = θCL*e(θCLCR*(CLCR-108))' → L/h (from the paper text: 'The paper text states: "According to the model, the typical value for V1/F, inter-compartmental clearance (Q/F) and stea')
+- implicit units: 'V1/F (L) = θV1*(BW/64)' → L (from the paper text: 'The paper text states: "According to the model, the typical value for V1/F, inter-compartmental clearance (Q/F) and stea')
+- implicit units: 'Q/F (L/h) = θQ' → L/h (from the paper text: 'The paper text states: "According to the model, the typical value for V1/F, inter-compartmental clearance (Q/F) and stea')
+- implicit units: 'Vss/F =(V1*(1 + θV2))' → L (from the paper text: 'The paper text states: "According to the model, the typical value for V1/F, inter-compartmental clearance (Q/F) and stea')
+- implicit units: 'KA (capsules) = θKA1' → 1/h (from the popPK convention: 'KA is a first-order absorption rate constant, and the standard unit in population pharmacokinetics is inverse hours (1/h')
+- implicit units: 'TLAG (capsules) = θTLAG1' → h (from the popPK convention: 'TLAG is a lag time, and the standard unit in population pharmacokinetics is hours (h).')
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=fosfomycin
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - 1C volume normalization: Q290→Q76 (single-compartment model has no central/peripheral split; 'V1/F (L) = θV1*(BW/64)' is the general volume)
@@ -158,7 +157,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 7 |  |
+| C0_has_structural_params | pass |  | 6 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['dkae295-T2:row1:col2', 'dkae295-T2:row1:col3'] |
@@ -167,12 +166,23 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q69 | pass | [length] ** 3 / [time] |  | ['dkae295-T2:row4:col2', 'dkae295-T2:row4:col3'] |
 | C5_dimension_Q76 | pass | [length] ** 3 |  | ['dkae295-T2:row3:col2', 'dkae295-T2:row3:col3'] |
 | C5_dimension_Q83 | pass | [time] |  | ['dkae295-T2:row9:col2', 'dkae295-T2:row9:col3'] |
-| C5_unit_missing_Q95 | fail | [time] |  | ['dkae295-T2:row7:col2', 'dkae295-T2:row7:col3'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 23.7 L/h | ['dkae295-T2:row1:col2', 'dkae295-T2:row1:col3'] |
 | C9_phys_window_Q65 | pass | volume within physiological range | 4.94 L | ['dkae295-T2:row5:col2', 'dkae295-T2:row5:col3'] |
 | C9_phys_window_Q76 | pass | volume within physiological range | 24.4 L | ['dkae295-T2:row3:col2', 'dkae295-T2:row3:col3'] |
+
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
+| T3_param_coverage | pass | 5 scholar param(s) emitted or defaulted | 5 covered | all structural parameters accounted for |
+| T3_topology_template | fail | 1C → PK_1C* | PK_2C_enteral | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -194,6 +204,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

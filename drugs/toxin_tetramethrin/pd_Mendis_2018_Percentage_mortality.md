@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Tetramethrin&quot;,&quot;href&quot;:&quot;drugs/toxin_tetramethrin/&quot;},{&quot;label&quot;:&quot;Mendis_2018 \u00b7 PD Percentage mortality&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tetramethrin_Silver1989v2_reference&quot;,&quot;label&quot;:&quot;Silver_1989_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tetramethrin/Tetramethrin_Silver1989v2_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tetramethrin_Silver1989v2_reference&quot;,&quot;label&quot;:&quot;Silver_1989_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_tetramethrin/Tetramethrin_Silver1989v2_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Percentage mortality — PD  <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
@@ -19,6 +19,10 @@
 **As extracted:** D-tetramethrin and cyphenothrin (binary mixture) drive Percentage mortality (in %): direct sigmoid Emax (Hill) effect.
 
 **Model:** No model was generated from this record.
+
+> In zebrafish embryos, the d-tetramethrin–cyphenothrin mixture (1:3) at d-tetramethrin concentrations of 0.01–1.20 μmol L−1 and cyphenothrin concentrations of 0.03–3.20 μmol L−1 increased percentage mortality over 24–72 hours. The paper does not specify a PD mechanism or numerical potency/rate parameters; it says LC50 values were calculated by probit analysis, but the excerpt gives no values.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
 
 - **paper:** `Mendis_2018`
 - **model family:** `sigmoid_emax`

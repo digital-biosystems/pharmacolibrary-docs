@@ -29,6 +29,8 @@ Peribañez-Dominguez S, Parra-Guillen Z, Troconiz IF. Development and Applicatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_oxaliplatin fu_oxaliplatin cl_oxaliplatin v_oxaliplatin tlag_oxaliplatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Physicochemical parameters Molecular weight | MW | 397.29 |  |
@@ -36,6 +38,8 @@ Peribañez-Dominguez S, Parra-Guillen Z, Troconiz IF. Development and Applicatio
 | Total Clearance | CL | 2.5 |  |
 | V | V | 357.8 | mL·kg−1 |
 | shifted the time by up to | tlag | 6.0 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_oxaliplatin/Oxaliplatin_PeribaezDominguez2025_oxaliplatin_parent_drug/Oxaliplatin_PeribaezDominguez2025_oxaliplatin_parent_drug_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -158,6 +162,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -169,5 +174,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Boxaliplatin%5D%20Oxaliplatin_PeribaezDominguez2025_oxaliplatin_parent_drug&body=Drug%3A%20oxaliplatin%0ARecord%3A%20Oxaliplatin_PeribaezDominguez2025_oxaliplatin_parent_drug%0APaper%3A%20Periba%C3%B1ez-Dominguez_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_oxaliplatin/Oxaliplatin_PeribaezDominguez2025_oxaliplatin_parent_drug%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Boxaliplatin%5D%20Oxaliplatin_PeribaezDominguez2025_oxaliplatin_parent_drug&amp;body=Drug%3A%20oxaliplatin%0ARecord%3A%20Oxaliplatin_PeribaezDominguez2025_oxaliplatin_parent_drug%0APaper%3A%20Periba%C3%B1ez-Dominguez_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_oxaliplatin%2FOxaliplatin_PeribaezDominguez2025_oxaliplatin_parent_drug%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 11:01 UTC</sub>

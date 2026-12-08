@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t6_deviations.
+> model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t6_deviations (+1 more).
 
 <div class="pk-model-meta" hidden drug="oxaliplatin" model-id="Oxaliplatin_Zhu2023_reference" status="model_quarantined" stale="false" population="adults with colorectal cancer" measured-compound="oxaliplatin" parameterization="mechanistic" topology="2C"></div>
 
@@ -41,7 +41,7 @@ Zhu J, Zhang Y, Zhao Y, Zhang J, Hao K, He H. Translational Pharmacokinetic/Phar
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.286). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.053). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,11 +51,11 @@ Zhu J, Zhang Y, Zhao Y, Zhang J, Hao K, He H. Translational Pharmacokinetic/Phar
 
 ### Reviewer guidance
 
-**model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t6_deviations.**
+**model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t6_deviations (+1 more).**
 
 Extracted — oxaliplatin: CL 5.96 L/h, V 49.9 L, Q 49.3 L/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q26: this record has 0.0527, the second reading 0.0156; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of CL: this record has 5.96, the second reading 0.597; it also differs on 17 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -81,26 +81,34 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.286 (4/14 fields) | 10 |
+| `gpt-oss-120b` | not confirmed | 0.053 (1/19 fields) | 18 |
 
-<details><summary>10 field discrepancies</summary>
+<details><summary>18 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `values[Q26]` | 0.0527 | 0.0156 | mismatch |
-| `gpt-oss-120b` | `values[Q30]` | 49.3 |  | only_one_extracted |
+| `gpt-oss-120b` | `model.parameterization` | mechanistic | apparent | mismatch |
+| `gpt-oss-120b` | `values[Q22]` | 5.96 | 0.597 | mismatch |
+| `gpt-oss-120b` | `values[Q26]` | 0.0527 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q27]` |  | 5.96 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q30]` | 49.3 | 24.6 | mismatch |
 | `gpt-oss-120b` | `values[Q320]` | 0.03 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q321]` | 0.095 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q325]` | 308 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q351]` |  | 0.216 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q3]` |  | 0.0527 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q410]` | 7.32 | 3.43 | mismatch |
 | `gpt-oss-120b` | `values[Q46]` |  | 0.35 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q63]` |  | 72.1 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q54]` |  | 0.478 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q61]` | 49.9 | 0.1 | mismatch |
+| `gpt-oss-120b` | `values[Q63]` |  | 49.9 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q64]` |  | 538 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q66]` | 0.00122 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q77]` |  | 2 | only_one_extracted |
 
 </details>
 
@@ -127,15 +135,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=oxaliplatin) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 2C → PK_2C* | PK_2C | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=oxaliplatin) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.053 (1 of 19 compared fields agree, 13 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.053 | cross-check contradicted by a second reader: verdict disputed; agreement 0.053 (1 of 19 compared fields agree, 13 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

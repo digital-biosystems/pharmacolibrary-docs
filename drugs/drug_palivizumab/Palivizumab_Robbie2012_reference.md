@@ -50,7 +50,7 @@ Robbie GJ, Zhao L, Mondick J, Losonsky G, Roskos LK. Population pharmacokinetics
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.458). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.591). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -64,7 +64,7 @@ Robbie GJ, Zhao L, Mondick J, Losonsky G, Roskos LK. Population pharmacokinetics
 
 Extracted — palivizumab: Q 1.2 mL/day, kabs 1.01 day Ϫ1, Fab 0.694, t1/2β 0.411 day, CL 62.3 mL/day, V1 263 ml, V2 143 ml.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl: this record has none, the second reading 11.0; it also differs on 12 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of q_wt_70_0.75: this record has 879, the second reading none; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -130,23 +130,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.458 (11/24 fields) | 13 |
+| `gpt-oss-120b` | not confirmed | 0.591 (13/22 fields) | 9 |
 
-<details><summary>13 field discrepancies</summary>
+<details><summary>9 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cl]` |  | 11.0 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[q_wt_70_0.75]` | 879 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[t cl]` | 62.3 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[t cl].covariate_forms` | [] | ['power'] | mismatch |
 | `gpt-oss-120b` | `parameters[theta_cl_wt_power]` |  | 198 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[theta_q319_wt_power]` | 198 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[theta_q352_wt_power]` | 3.83 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q61_wt_power]` | 3.20 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[theta_q_wt_power]` |  | 879 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_v1_wt_power]` |  | 3.20 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[theta_v2_wt_power]` |  | 3.83 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc].covariate_forms` | [] | ['power'] | mismatch |
 | `gpt-oss-120b` | `parameters[vp].covariate_forms` | [] | ['power'] | mismatch |
 | `gpt-oss-120b` | `parameters[␤].parameter_id` | Q60 | Q47 | mismatch |
 

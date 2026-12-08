@@ -1,13 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Industrial and workplace toxins&quot;,&quot;href&quot;:&quot;toxins/IND.md&quot;},{&quot;label&quot;:&quot;Copper(II) azide&quot;,&quot;href&quot;:&quot;drugs/toxin_copperii_azide/&quot;},{&quot;label&quot;:&quot;Bentur_1988 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;CopperiiAzide_Bentur1988_reference&quot;,&quot;label&quot;:&quot;Bentur_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copperii_azide/CopperiiAzide_Bentur1988_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;CopperiiAzide_Bentur1988_reference&quot;,&quot;label&quot;:&quot;Bentur_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_copperii_azide/CopperiiAzide_Bentur1988_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Copper(II) azide — `CopperiiAzide_Bentur1988_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span>
+> ## <span class="pk-badge pk-badge--blue">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="Copper(II) azide" model-id="CopperiiAzide_Bentur1988_reference" status="not_simulated" stale="false" population="adult" measured-compound="Copper" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Copper(II) azide" model-id="CopperiiAzide_Bentur1988_reference" status="simulated" stale="false" population="adult" measured-compound="Copper" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Bentur Y, Koren G, McGuigan M, Spielberg SP. An unusual skin exposure to copper; clinical and pharmacokinetic evaluation. Journal of toxicology. Clinical toxicology 26(5-6):371–380 (1988).
@@ -29,8 +29,6 @@ Bentur Y, Koren G, McGuigan M, Spielberg SP. An unusual skin exposure to copper;
 <figure class="pk-models-diagram"><img src="drugs/toxin_copperii_azide/CopperiiAzide_Bentur1988_reference/CopperiiAzide_Bentur1988_reference.svg" alt="CopperiiAzide_Bentur1988_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
-
 <div class="pk-prov-rows" hidden data-keys="v_copper t1_2z_copper cl_copper"></div>
 
 | label | parameter | value | unit |
@@ -43,7 +41,7 @@ Bentur Y, Koren G, McGuigan M, Spielberg SP. An unusual skin exposure to copper;
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,7 +51,7 @@ Bentur Y, Koren G, McGuigan M, Spielberg SP. An unusual skin exposure to copper;
 
 ### Reviewer guidance
 
-**The model was built but has not been simulated yet.**
+**Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
 
 Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is copperii azide's own; they describe Copper.
 
@@ -137,6 +135,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 |---|---|---|---|---|
 | T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=Copper) | central.C | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
 | T6_deviations | pass |  |  | no engineer deviations to adjudicate |
@@ -162,6 +161,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_copperii_azide/CopperiiAzide_Bentur1988_reference/CopperiiAzide_Bentur1988_reference_matlab_simbio.zip" download>CopperiiAzide_Bentur1988_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_copperii_azide/CopperiiAzide_Bentur1988_reference/CopperiiAzide_Bentur1988_reference_sbml.zip" download>CopperiiAzide_Bentur1988_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_copperii_azide/CopperiiAzide_Bentur1988_reference/CopperiiAzide_Bentur1988_reference_cellml.zip" download>CopperiiAzide_Bentur1988_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

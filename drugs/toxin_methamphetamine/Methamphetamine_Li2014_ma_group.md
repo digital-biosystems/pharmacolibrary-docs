@@ -32,6 +32,8 @@ Li B, Wang Y, Zhang Y, Liu M. Effects of ethanol on the toxicokinetics of metham
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_methamphetamine v_f_methamphetamine t1_2_methamphetamine t1_2_methamphetamine_2 t1_2ka_methamphetamine q_methamphetamine kel_methamphetamine auct_methamphetamine cl_methamphetamine tmax_methamphetamine cmax_methamphetamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka | kabs | 0.266 | 1/h |
@@ -45,6 +47,8 @@ Li B, Wang Y, Zhang Y, Liu M. Effects of ethanol on the toxicokinetics of metham
 | CL* | CL | 5.681 | L/h |
 | Tmax | tmax | 4.151 | h |
 | Cmax* | Cmax | 0.315 | mg/L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_methamphetamine/Methamphetamine_Li2014_ma_group/Methamphetamine_Li2014_ma_group_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -163,5 +167,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmethamphetamine%5D%20Methamphetamine_Li2014_ma_group&body=Drug%3A%20methamphetamine%0ARecord%3A%20Methamphetamine_Li2014_ma_group%0APaper%3A%20Li_2014%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_methamphetamine/Methamphetamine_Li2014_ma_group%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmethamphetamine%5D%20Methamphetamine_Li2014_ma_group&amp;body=Drug%3A%20methamphetamine%0ARecord%3A%20Methamphetamine_Li2014_ma_group%0APaper%3A%20Li_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_methamphetamine%2FMethamphetamine_Li2014_ma_group%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 03:14 UTC</sub>

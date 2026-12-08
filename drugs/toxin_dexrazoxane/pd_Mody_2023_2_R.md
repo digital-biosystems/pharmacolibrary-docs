@@ -20,9 +20,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> Dexrazoxane concentrations (µM) act on % cell viability via an indirect response model where the drug stimulates cell loss (characterized by Smax and SC50) against a background of first-order cell growth (kg). For JIMT-1, key parameters include kg = 0.0171 h⁻¹, Smax = 0.0482 h⁻¹, SC50 = 21.2 µM, IC50 = 97.5 µM, and Imax = 0.74, while for MDA-MB-468 they are kg = 0.0167 h⁻¹, Smax = 0.29 h⁻¹, SC50 = 17.5 µM, IC50 = 36 µM, and Imax = 0.825.
+> Dexrazoxane concentrations (driven by cited PK) affect % cell viability via an indirect response mechanism with an additive effect form, characterized by first-order growth (kg) and stimulus parameters (Smax, SC50, 1/tau). For JIMT-1, Imax is 0.74, IC50 is 97.5 µM, and Baseline is 106%; for MDA-MB-468, Imax is 0.825, IC50 is 36 µM, and Baseline is 110%.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Mody_2023_2`
 - **model family:** `indirect_response_iv`
@@ -107,6 +107,7 @@ Advisory:
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_dexrazoxane/Dexrazoxane_Mody2023v2_PD_r/Dexrazoxane_Mody2023v2_PD_r_sbml.zip" download>Dexrazoxane_Mody2023v2_PD_r_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_dexrazoxane/Dexrazoxane_Mody2023v2_PD_r/Dexrazoxane_Mody2023v2_PD_r_cellml.zip" download>Dexrazoxane_Mody2023v2_PD_r_cellml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -132,5 +133,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdexrazoxane%5D%20pd_Mody_2023_2_R&body=Drug%3A%20dexrazoxane%0ARecord%3A%20pd_Mody_2023_2_R%0APaper%3A%20Mody_2023_2%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_dexrazoxane/pd_Mody_2023_2_R%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdexrazoxane%5D%20pd_Mody_2023_2_R&amp;body=Drug%3A%20dexrazoxane%0ARecord%3A%20pd_Mody_2023_2_R%0APaper%3A%20Mody_2023_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_dexrazoxane%2Fpd_Mody_2023_2_R%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Dexrazoxane](drugs/toxin_dexrazoxane/)</sub>

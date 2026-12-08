@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record mixes beta-HCH with BDE-47 parameters and an unrelated MEHP metabolite.
 
 <div class="pk-model-meta" hidden drug="Hexachlorocyclohexane, technical Grade" model-id="HexachlorocyclohexaneTechnicalGrade_Gayrard2021_hcb_mean" status="rejected" stale="false" population="rabbits" measured-compound="β-Hexachlorocyclohexane" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -57,9 +57,13 @@ Gayrard V, Moreau J, Picard-Hagen N, Helies V, Marchand P, Antignac JP et al. Us
 
 ### Reviewer guidance
 
+**The record mixes beta-HCH with BDE-47 parameters and an unrelated MEHP metabolite.**
+
+All pharmacokinetic parameters are attributed to 2,2',4,4'-tetrabromodiphenyl ether (BDE-47) instead of the measured compound, beta-Hexachlorocyclohexane. The model structure includes a metabolite link between Di(2-ethylhexyl)phthalate and Mono-2-ethylhexyl phthalate, which is unrelated to the hexachlorocyclohexane isomers. The second reader identified that the primary analyte should be beta-HCH and that the metabolite link is incorrect. Extracted — 2,2′,4,4′-tetrabromodiphenyl ether (BDE-47): Fab 0.51, CL 0.051 L/kg/h, V2 20 L/kg, AUC 4.5 μmol×h/L, AUC/dose 9.92 μmol×h/L per μmol/kg BW, Vss 35 L/kg, t1/2z 480 h, MRT 678 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has β-Hexachlorocyclohexane, the second reading β-HCH; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

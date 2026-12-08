@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Chlorpyrifos oxon model was rejected because the maximum velocity parameter's units conflicted with the model structure.
 
 <div class="pk-model-meta" hidden drug="Chlorpyrifos oxon" model-id="ChlorpyrifosOxon_Sams2004_reference" status="rejected" stale="false" population="Human liver microsomes (in vitro)" measured-compound="Chlorpyrifos oxon" parameterization="apparent" topology="manual_model_class"></div>
 
@@ -53,9 +53,13 @@ Sams C, Cocker J, Lennard MS. Biotransformation of chlorpyrifos and diazinon by 
 
 ### Reviewer guidance
 
+**Chlorpyrifos oxon model was rejected because the maximum velocity parameter's units conflicted with the model structure.**
+
+The maximum velocity parameter for chlorpyrifos oxon, reported as 353 pmol min(-1) mg(-1), had units that did not match the required dimension of volume. Additionally, the substrate affinity constant of 30 microM also failed the dimensional consistency check. These structural parameter mismatches, combined with the reliance on abstract-only data, led to the record's rejection. Extracted — chlorpyrifos oxon: Km 30 microM, Vm/F 353 pmol min(-1) mg(-1).
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has Chlorpyrifos oxon, the second reading chlorpyrifos-oxon; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

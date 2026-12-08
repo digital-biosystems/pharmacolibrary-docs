@@ -31,12 +31,16 @@ Feng Y, Li M, Zheng Y, Qu H, Li P, Dong B et al. Toxicokinetics of a Single Oral
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_aflatoxin_b1 t1_2z_aflatoxin_b1 cl_aflatoxin_b1 v_aflatoxin_b1"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tmax (h) | tmax | 4 | h |
 | T1/2Elim (h) | t1/2z | 0.61 | h |
 | Cl (L·kg·BW−1·h−1) | CL | 1.25 | L·kg·BW−1·h−1 |
 | volume tested | V | 500.0 | µL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_aflatoxin_b1/AflatoxinB1_Feng2025_rhesus_monkey/AflatoxinB1_Feng2025_rhesus_monkey_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -155,5 +159,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Baflatoxin_b1%5D%20AflatoxinB1_Feng2025_rhesus_monkey&body=Drug%3A%20aflatoxin_b1%0ARecord%3A%20AflatoxinB1_Feng2025_rhesus_monkey%0APaper%3A%20Feng_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_aflatoxin_b1/AflatoxinB1_Feng2025_rhesus_monkey%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baflatoxin_b1%5D%20AflatoxinB1_Feng2025_rhesus_monkey&amp;body=Drug%3A%20aflatoxin_b1%0ARecord%3A%20AflatoxinB1_Feng2025_rhesus_monkey%0APaper%3A%20Feng_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_aflatoxin_b1%2FAflatoxinB1_Feng2025_rhesus_monkey%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 07:32 UTC</sub>

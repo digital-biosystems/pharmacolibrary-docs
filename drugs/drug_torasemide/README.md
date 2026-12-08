@@ -59,7 +59,7 @@ Torasemide is a sulfonamide loop diuretic used to manage fluid overload from hea
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 19:44 | 4:31 | 1/0/0 | 0/1/0 | 0/0/1 | 65,369/10,622 | ollama / qwen3.8:27b-mtp-q8_0 | 3 | 0/3 | 3/0 | 0 |
+| 2026-12-07 18:24 | 0:00 | 1/0/0 | 0/1/0 | 0/0/1 | 1,452/68 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
 
 ## Coverage
 
@@ -70,12 +70,11 @@ Torasemide is a sulfonamide loop diuretic used to manage fluid overload from hea
 
 ## Full-text requests
 
-_9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Paulin_2016.pdf` | Paulin A et al., A pharmacokinetic/pharmacodynamic model…, Journal of veterinary pharm… (2016) | popPK | 9 | [10.1111/jvp.12316](https://doi.org/10.1111/jvp.12316) | [27230410](https://pubmed.ncbi.nlm.nih.gov/27230410) | The study reports a PK/PD model for torasemide in dogs, but specific quantitative PK parameters (CL, V, ka) are not explicitly listed in the provided abstract text, only PD parameters like Imax and TERU50. |
-| `Hampel_2021.pdf` | Hampel P et al., The search for brain-permeant NKCC1 inh…, Epilepsy & behavior : E&B 1… (2021) | popPK | 8 | [10.1016/j.yebeh.2020.107616](https://doi.org/10.1016/j.yebeh.2020.107616) | [33279441](https://pubmed.ncbi.nlm.nih.gov/33279441) | The study reports PK-PD modeling of torasemide in mice, but specific numeric parameter values (CL, V, etc.) are not explicitly listed in the provided abstract text. |
+| `Krauss_2017_PAGE.pdf` | Markus Krauss et al., Translational systems pharmacology for…, PAGE (2017) | popPK | 10 |  |  | The study describes a population PBPK analysis of torasemide in humans, but no numeric parameter values (CL, V, etc.) are provided in the text. |
 | `Barbanoj_2009.pdf` | Barbanoj MJ et al., A bioavailability/bioequivalence and ph…, Clinical and experimental p… (2009) | pd | 5 | [10.1111/j.1440-1681.2008.05089.x](https://doi.org/10.1111/j.1440-1681.2008.05089.x) | [19673928](https://www.ncbi.nlm.nih.gov/pubmed/19673928) | metadata signals extractable PD data (sigmoid) |
 | `Werner_2008.pdf` | Werner D et al., Determinants of steady-state torasemide…, Clinical pharmacokinetics (2008) | pgx | 8 | [10.2165/00003088-200847050-00003](https://doi.org/10.2165/00003088-200847050-00003) | [18399713](https://www.ncbi.nlm.nih.gov/pubmed/18399713) | metadata signals extractable PGX data (CYP2C9, PK/PD-context) |
 | `Bae_2004.pdf` | Bae SK et al., Effects of cysteine on the pharmacokine…, Journal of pharmaceutical s… (2004) | pgx | 7 | [10.1002/jps.20151](https://doi.org/10.1002/jps.20151) | [15295798](https://www.ncbi.nlm.nih.gov/pubmed/15295798) | metadata signals extractable PGX data (CYP2C9, PK/PD-context) |
@@ -84,7 +83,7 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Li_2020.pdf` | Li Y et al., Quality of oral anticoagulation control…, Current medical research an… (2020) | pgx | 5 | [10.1080/03007995.2020.1796611](https://doi.org/10.1080/03007995.2020.1796611) | [32677855](https://www.ncbi.nlm.nih.gov/pubmed/32677855) | metadata signals extractable PGX data (CYP2C9*3) |
 | `Yasar_1999.pdf` | Yasar U et al., Validation of methods for CYP2C9 genoty…, Biochemical and biophysical… (1999) | pgx | 5 | [10.1006/bbrc.1998.9992](https://doi.org/10.1006/bbrc.1998.9992) | [9920790](https://www.ncbi.nlm.nih.gov/pubmed/9920790) | metadata signals extractable PGX data (CYP2C9) |
 
-<sub>queue written 2026-10-06 19:40 UTC</sub>
+<sub>queue written 2026-12-07 18:24 UTC</sub>
 
 ## Screened and excluded
 
@@ -97,6 +96,7 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Hampel_2021 | relevant | 8 | 2 | The study reports PK-PD modeling of torasemide in mice, but specific numeric parameter values (CL, V, etc.) are not explicitly listed in the provided abstract text. |
 | popPK | Kipnowski_1986 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of ion transport in frog skin, not a pharmacokinetic study, and reports no disposition parameters for torasemide. |
 | PD | Kipnowski_1986 | not_relevant | 0 | 0 | The paper explicitly states that torasemide did not affect sodium transport, so no dose-response or concentration-effect relationship is reported for this drug. |
+| popPK | Krauss_2017_PAGE | relevant | 10 | 0 | The study describes a population PBPK analysis of torasemide in humans, but no numeric parameter values (CL, V, etc.) are provided in the text. |
 | PGx | Li_2020 | not_relevant | 0 | 0 | The paper studies warfarin pharmacogenomics (CYP2C9/VKORC1) and mentions torasemide only as a concomitant medication associated with poor anticoagulation control, not as the primary drug for which a pharmacogenomic effect is reported. |
 | PGx | Li_2025 | not_relevant | 0 | 0 | The paper investigates pharmacogenomic risk factors for methotrexate toxicity, not the pharmacokinetics or pharmacodynamics of torasemide. |
 | popPK | Löffler-Walz_1998 | irrelevant | 0 | 0 | The study investigates the interaction of torasemide with K(ATP) channels in rat aorta (mechanistic/pharmacodynamic) and does not report pharmacokinetic parameters. |
@@ -112,5 +112,5 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btorasemide%5D&body=Drug%3A%20torasemide%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_torasemide/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btorasemide%5D&amp;body=Drug%3A%20torasemide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_torasemide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-06 19:40 UTC</sub>

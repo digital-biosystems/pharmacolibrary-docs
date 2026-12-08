@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The model was rejected because the concentration unit micrograms per kilogram has dimension [mass], conflicting with the required volumetric dimension [mass]/[length]^3 for Cmax and AUC parameters.
 
 <div class="pk-model-meta" hidden drug="Prometryn" model-id="Prometryn_Peng2026_muscle_male" status="rejected" stale="false" population="red swamp crayfish (Procambarus clarkii)" measured-compound="Prometryn" parameterization="apparent" topology="1C"></div>
 
@@ -59,9 +59,13 @@ Peng J, Wan Y, Yu Y, Mao T, Zhou J, Zhang L et al. Comprehensive assessment of p
 
 ### Reviewer guidance
 
+**The model was rejected because the concentration unit micrograms per kilogram has dimension [mass], conflicting with the required volumetric dimension [mass]/[length]^3 for Cmax and AUC parameters.**
+
+The reported concentration unit µg/kg carries mass dimension, which is incompatible with the volume dimension expected for volumetric concentration parameters like Cmax. This mismatch propagates to the area-under-curve parameters AUCt and AUC∞, which combine time and concentration, causing their dimensional checks to fail. Because the unit µg/kg could not be converted to standard SI units, the model lacked valid SI values for these key pharmacokinetic parameters, leading to rejection. Extracted — prometryn: kel 0.127 1/h, t1/2z 5.46 h, tmax 12 h, Cmax 229 µg/kg, AUCt 5.68e+03 h·μg/kg, AUC∞ 5.69e+03 h·μg/kg, AUC/dose 592 h·μg·kg/L/mg, AUC%ext 0.166, … (+2).
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

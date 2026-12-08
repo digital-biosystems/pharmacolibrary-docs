@@ -100,7 +100,17 @@ window.pkdb = (function () {
         .then(function (meta) {
           if (!meta) return null;
           onStatus('Fetching the background texts (' + Math.round(meta.bytes / 1e6) + ' MB, once)…');
-          return bytes('data/' + meta.file).then(function (buf) { return new SQL.Database(new Uint8Array(buf)); });
+          // Above GitHub's file-size limit the database is published as byte parts
+          // (knowledge-<hash>.sqlite.001, .002 …, listed in `parts`); joined in order they are
+          // the SQLite image. Each part is cached under its own URL.
+          var parts = (meta.parts && meta.parts.length) ? meta.parts : [meta.file];
+          return Promise.all(parts.map(function (p) { return bytes('data/' + p); }))
+            .then(function (bufs) {
+              var size = bufs.reduce(function (n, b) { return n + b.byteLength; }, 0);
+              var whole = new Uint8Array(size), at = 0;
+              bufs.forEach(function (b) { whole.set(new Uint8Array(b), at); at += b.byteLength; });
+              return new SQL.Database(whole);
+            });
         });
     }).catch(function () { knowPromise = null; return null; });
     return knowPromise;

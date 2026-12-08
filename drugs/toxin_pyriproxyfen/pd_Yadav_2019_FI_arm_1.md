@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Pyriproxyfen exposure inhibits fertility (defined as the average number of eggs hatched per female) in *Aedes aegypti* mosquitoes, with the paper reporting a linear concentration-dependent decline in hatched eggs rather than specifying a mechanistic model for production or elimination. The record lists a linear model fit with a FI50 of 0.002% and a slope of 0.12, though the paper excerpts do not explicitly state these specific parameter values or define the mathematical form of the inhibition.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Yadav_2019`
 - **model family:** `linear`
 - **driver:** `not_resolved`

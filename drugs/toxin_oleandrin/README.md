@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Oleandrin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Oleandrin_Hong2014_reference&quot;,&quot;label&quot;:&quot;Hong_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_oleandrin/Oleandrin_Hong2014_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Oleandrin_Hong2014_reference&quot;,&quot;label&quot;:&quot;Hong_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_oleandrin/Oleandrin_Hong2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Oleandrin
 
@@ -33,7 +33,7 @@ Oleandrin is a plant toxin found in Oleander (Nerium oleander). It causes both g
 
 ## Start here
 
-> **Hong_2014_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> patients with advanced solid tumors, n = 46. [Run it in the simulator](drugs/toxin_oleandrin/Oleandrin_Hong2014_reference.md?tab=Simulation) · [record](drugs/toxin_oleandrin/Oleandrin_Hong2014_reference.md)
+> **Hong_2014_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> patients with advanced solid tumors, n = 46. [Run it in the simulator](drugs/toxin_oleandrin/Oleandrin_Hong2014_reference.md?tab=Simulation) · [record](drugs/toxin_oleandrin/Oleandrin_Hong2014_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -41,7 +41,7 @@ Oleandrin is a plant toxin found in Oleander (Nerium oleander). It causes both g
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hong_2014_reference](drugs/toxin_oleandrin/Oleandrin_Hong2014_reference.md) | ▶ model + simulator | retention, 1 pool | 3 | Hong DS et al., First-in-human study of pbi-05204, an o…, Investigational new drugs (2014) | [10.1007/s10637-014-0127-0](https://doi.org/10.1007/s10637-014-0127-0) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Hong_2014_reference](drugs/toxin_oleandrin/Oleandrin_Hong2014_reference.md) | ▶ model + simulator | retention, 1 pool | 3 | Hong DS et al., First-in-human study of pbi-05204, an o…, Investigational new drugs (2014) | [10.1007/s10637-014-0127-0](https://doi.org/10.1007/s10637-014-0127-0) |
 | <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Ni_2002_reference](drugs/toxin_oleandrin/Oleandrin_Ni2002_reference.md) | — | retention function (no model) | 2 | Ni D et al., Murine pharmacokinetics and metabolism…, Journal of experimental the… (2002) | [10.1046/j.1359-4117.2002.01052.x](https://doi.org/10.1046/j.1359-4117.2002.01052.x) |
 
 <details class="legend">
@@ -62,7 +62,7 @@ Oleandrin is a plant toxin found in Oleander (Nerium oleander). It causes both g
 
 - **PubMed hits:** 18 matched, 18 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 2  ·  extracted 1  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

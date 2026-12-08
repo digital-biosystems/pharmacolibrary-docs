@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> No volume or clearance — not a compartmental population PK model; c5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q3 unit l x h(-1) ([luminosity] / [length] ** 2 / [time]) vs [length] ** 3 / [mass] / [time].
+> No volume or clearance — not a compartmental population PK model; c5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q3 unit l x h(-1) ([luminosity] / [length] ** 2 / [time]) vs [length] ** 3 / [time] / [mass].
 
 <div class="pk-model-meta" hidden drug="dextromethorphan" model-id="Dextromethorphan_Moghadamnia2003_reference" status="rejected" stale="false" population="healthy adults" measured-compound="dextromethorphan" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -49,7 +49,7 @@ Moghadamnia AA, Rostami-Hodjegan A, Abdul-Manap R, Wright CE, Morice AH, Tucker 
 
 ### Reviewer guidance
 
-**No volume or clearance — not a compartmental population PK model; c5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q3 unit l x h(-1) ([luminosity] / [length] ** 2 / [time]) vs [length] ** 3 / [mass] / [time].**
+**No volume or clearance — not a compartmental population PK model; c5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q3 unit l x h(-1) ([luminosity] / [length] ** 2 / [time]) vs [length] ** 3 / [time] / [mass].**
 
 The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — dextromethorphan: CLint 59 l x h(-1).
 
@@ -124,7 +124,7 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 1 |  |
 | C0b_disposition_core | fail |  |  |  |
-| C5_dimension_Q3 | fail | [length] ** 3 / [mass] / [time] | l x h(-1) ([luminosity] / [length] ** 2 / [time]) | ['Moghadamnia_2003:abstract'] |
+| C5_dimension_Q3 | fail | [length] ** 3 / [time] / [mass] | l x h(-1) ([luminosity] / [length] ** 2 / [time]) | ['Moghadamnia_2003:abstract'] |
 | C8_topology | pass |  |  |  |
 
 <details class="legend">

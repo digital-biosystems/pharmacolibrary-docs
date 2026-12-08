@@ -32,6 +32,8 @@ Valgaeren B, Théron L, Croubels S, Devreese M, De Baere S, Van Pamel E et al. T
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="c0_deoxynivalenol_don_and_don_3_glucuronide auct_deoxynivalenol_don_and_don_3_glucuronide auc_deoxynivalenol_don_and_don_3_glucuronide clnorm_deoxynivalenol_don_and_don_3_glucuronide kel_deoxynivalenol_don_and_don_3_glucuronide t1_2z_deoxynivalenol_don_and_don_3_glucuronide v_deoxynivalenol_don_and_don_3_glucuronide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C_0 (ng/mL) | C0 | 23.4 | ng/mL |
@@ -41,6 +43,8 @@ Valgaeren B, Théron L, Croubels S, Devreese M, De Baere S, Van Pamel E et al. T
 | k_el (h^-1) | kel | 2.1 | h^-1 |
 | T_1/2e (h) | t1/2z | 0.4 | h |
 | V_d (L/kg) | V | 1.6 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_acetyldeoxynivalenol/Acetyldeoxynivalenol_Valgaeren2019_3_adon_rum/Acetyldeoxynivalenol_Valgaeren2019_3_adon_rum_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -186,5 +190,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bacetyldeoxynivalenol%5D%20Acetyldeoxynivalenol_Valgaeren2019_3_adon_rum&body=Drug%3A%20acetyldeoxynivalenol%0ARecord%3A%20Acetyldeoxynivalenol_Valgaeren2019_3_adon_rum%0APaper%3A%20Valgaeren_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_acetyldeoxynivalenol/Acetyldeoxynivalenol_Valgaeren2019_3_adon_rum%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bacetyldeoxynivalenol%5D%20Acetyldeoxynivalenol_Valgaeren2019_3_adon_rum&amp;body=Drug%3A%20acetyldeoxynivalenol%0ARecord%3A%20Acetyldeoxynivalenol_Valgaeren2019_3_adon_rum%0APaper%3A%20Valgaeren_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_acetyldeoxynivalenol%2FAcetyldeoxynivalenol_Valgaeren2019_3_adon_rum%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 06:55 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C02K&quot;,&quot;href&quot;:&quot;atc/C02K.md&quot;},{&quot;label&quot;:&quot;sotatercept&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Sotatercept_AitOudhia2024_reference&quot;,&quot;label&quot;:&quot;Ait-Oudhia_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sotatercept/Sotatercept_AitOudhia2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ait_Oudhia_2025_PVR&quot;,&quot;label&quot;:&quot;Ait-Oudhia_2025 \u00b7 PVR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_sotatercept/pd_Ait_Oudhia_2025_PVR.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ait_Oudhia_2025_Hgb&quot;,&quot;label&quot;:&quot;Ait-Oudhia_2025 \u00b7 Hgb&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_sotatercept/pd_Ait_Oudhia_2025_Hgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Sotatercept_AitOudhia2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Ait-Oudhia_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sotatercept/Sotatercept_AitOudhia2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sotatercept_AitOudhia2024_reference&quot;,&quot;label&quot;:&quot;Ait-Oudhia_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sotatercept/Sotatercept_AitOudhia2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ait_Oudhia_2025_PVR&quot;,&quot;label&quot;:&quot;Ait-Oudhia_2025 \u00b7 PVR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_sotatercept/pd_Ait_Oudhia_2025_PVR.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ait_Oudhia_2025_Hgb&quot;,&quot;label&quot;:&quot;Ait-Oudhia_2025 \u00b7 Hgb&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_sotatercept/pd_Ait_Oudhia_2025_Hgb.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # sotatercept
 
@@ -16,15 +16,22 @@ Sotatercept is a fusion protein medication used to treat pulmonary arterial hype
 
 ## Start here
 
-> **Ait-Oudhia_2024_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy participants and patients with pulmonary arterial hypertension, n = 350. [Run it in the simulator](drugs/drug_sotatercept/Sotatercept_AitOudhia2024_reference.md?tab=Simulation) · [record](drugs/drug_sotatercept/Sotatercept_AitOudhia2024_reference.md)
+> **Ait-Oudhia_2024_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Pooled healthy participants and patients with pulmonary arterial hypertension. The two phase 1 trials (a single-ascending-dose and a multiple-ascending-dose study) enrolled healthy post-menopausal women; the two phase 2 trials (PULSAR, SPECTRA) and the phase 3 trial (STELLAR) enrolled participants w, n = 350. [Run it in the simulator](drugs/drug_sotatercept/Sotatercept_AitOudhia2024_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_sotatercept/Sotatercept_AitOudhia2024_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.001</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">0.01</text><text x="184" y="34.0" font-size="11" text-anchor="end">Ait-Oudhia_2024 · CL</text><circle cx="493.7" cy="30.0" r="4" fill="#66bb6a"><title>Ait-Oudhia_2024 · CL: 0.007375 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Ait-Oudhia_2024 · CL</text><circle cx="493.7" cy="46.0" r="4" fill="#ef6c00"><title>Ait-Oudhia_2024 · CL: 0.007375 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Ait-Oudhia_2024 · V1</text><circle cx="384.7" cy="30.0" r="4" fill="#66bb6a"><title>Ait-Oudhia_2024 · V1: 3.6 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Ait-Oudhia_2024 · V1</text><circle cx="384.7" cy="46.0" r="4" fill="#ef6c00"><title>Ait-Oudhia_2024 · V1: 3.6 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_t_half_terminal</sub><br><sub>blocking: unreported model parameter default(s): F</sub> | [Ait-Oudhia_2024_reference](drugs/drug_sotatercept/Sotatercept_AitOudhia2024_reference.md) | ▶ model + simulator | 2-compartment, oral | 6 (+3 cov.) | Ait-Oudhia S et al., Population pharmacokinetic modeling of…, CPT: pharmacometrics & syst… (2024) | [10.1002/psp4.13166](https://doi.org/10.1002/psp4.13166) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Ait-Oudhia_2024_nlmixr2lib](drugs/drug_sotatercept/Sotatercept_AitOudhia2024_nlmixr2lib.md) | ▶ model + simulator | 2-compartment, oral | 6 | Ait-Oudhia S et al., Population pharmacokinetic modeling of…, CPT: pharmacometrics & syst… (2024) | [10.1002/psp4.13166](https://doi.org/10.1002/psp4.13166) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: unreported model parameter default(s): F</sub> | [↳ reference](drugs/drug_sotatercept/Sotatercept_AitOudhia2024_reference.md) | ▶ model + simulator | 2-compartment, oral | 6 (+3 cov.) |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -35,6 +42,15 @@ Sotatercept is a fusion protein medication used to treat pulmonary arterial hype
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Ait-Oudhia_2025_Hgb](drugs/drug_sotatercept/pd_Ait_Oudhia_2025_Hgb.md) | hemoglobin ← sotatercept · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Ait-Oudhia S et al., Population Pharmacokinetic/Pharmacodyna…, Clinical pharmacology and t… (2025) | [10.1002/cpt.3524](https://doi.org/10.1002/cpt.3524) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Ait-Oudhia_2025_NT_proBNP](drugs/drug_sotatercept/pd_Ait_Oudhia_2025_NT_proBNP.md) | time to NT‐proBNP &lt; 300 pg/mL ← sotatercept · time-to-event model | — | Ait-Oudhia S et al., Population Pharmacokinetic/Pharmacodyna…, Clinical pharmacology and t… (2025) | [10.1002/cpt.3524](https://doi.org/10.1002/cpt.3524) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Sherman_2013_hemoglobin](drugs/drug_sotatercept/pd_Sherman_2013_hemoglobin.md) | hemoglobin biomarker turnover ← sotatercept | — | Sherman ML et al., Multiple-dose, safety, pharmacokinetic,…, Journal of clinical pharmac… (2013) | [10.1002/jcph.160](https://doi.org/10.1002/jcph.160) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=sotatercept).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: ACVR1B (binder), ACVR2A (binder), GDF11 (binder), MSTN (binder).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -48,13 +64,13 @@ Sotatercept is a fusion protein medication used to treat pulmonary arterial hype
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 15:32 | 2:12 | 1/0/0 | 4/1/0 | 0/0/0 | 88,057/7,733 | einfracz / qwen3.8-27b | 4 | 0/4 | 4/0 | 0 |
+| 2026-10-07 15:32 | 2:12 | 2/0/0 | 4/1/0 | 0/0/0 | 88,057/7,733 | einfracz / qwen3.8-27b | 4 | 0/4 | 4/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 14 matched, 14 returned
 - **screened:** 2  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Screened and excluded

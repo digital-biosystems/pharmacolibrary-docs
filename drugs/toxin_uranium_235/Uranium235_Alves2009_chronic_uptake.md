@@ -31,11 +31,15 @@ Alves LC, Borgmann U, Dixon DG. Kinetics of uranium uptake in soft water and the
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_uranium vmax_uranium km_uranium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cbkg (nmol/g dw) | equation variable | 0.09 | nmol/g dw |
 | Vmax | Vmax | 880 |  |
 | K0.5 c (fixed) | Km | 563 | fixed |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_uranium_235/Uranium235_Alves2009_chronic_uptake/Uranium235_Alves2009_chronic_uptake_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -125,6 +129,7 @@ A model needs both clearance and volume; without the volume it could only be bui
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -136,5 +141,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Buranium_235%5D%20Uranium235_Alves2009_chronic_uptake&body=Drug%3A%20uranium_235%0ARecord%3A%20Uranium235_Alves2009_chronic_uptake%0APaper%3A%20Alves_2009%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_uranium_235/Uranium235_Alves2009_chronic_uptake%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Buranium_235%5D%20Uranium235_Alves2009_chronic_uptake&amp;body=Drug%3A%20uranium_235%0ARecord%3A%20Uranium235_Alves2009_chronic_uptake%0APaper%3A%20Alves_2009%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_uranium_235%2FUranium235_Alves2009_chronic_uptake%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-09 01:33 UTC</sub>

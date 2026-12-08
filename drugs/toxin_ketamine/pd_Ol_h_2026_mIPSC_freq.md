@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper does not provide a mechanistic pharmacodynamic model or potency values (e.g., IC50, EC50) for ketamine acting on mIPSC frequency; instead, it uses the GluN2D-selective negative allosteric modulator NAB14 at 10 mg/kg i.p. as a proxy to demonstrate that inhibiting GluN2D-NMDARs on PV-interneurons reduces mIPSC frequency.
+> The paper does not describe a pharmacodynamic model for ketamine concentration acting on mIPSC frequency; instead, it characterizes the mechanism of GluN2D-selective NMDAR negative allosteric modulators (e.g., (S)-DQP-997-74 with an IC50 of 50 nM) which inhibit the stochastic rate of GABAergic vesicular release. Ketamine is mentioned only as a comparator in vivo study involving a 10 mg/kg dose that enhanced LTP 24 hours later, with no direct dose-response relationship or kinetic parameters provided for its effect on mIPSC frequency.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Oláh_2026`
 - **model family:** `unknown`
@@ -50,6 +50,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -61,5 +62,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bketamine%5D%20pd_Ol_h_2026_mIPSC_freq&body=Drug%3A%20ketamine%0ARecord%3A%20pd_Ol_h_2026_mIPSC_freq%0APaper%3A%20Ol%C3%A1h_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ketamine/pd_Ol_h_2026_mIPSC_freq%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bketamine%5D%20pd_Ol_h_2026_mIPSC_freq&amp;body=Drug%3A%20ketamine%0ARecord%3A%20pd_Ol_h_2026_mIPSC_freq%0APaper%3A%20Ol%C3%A1h_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ketamine%2Fpd_Ol_h_2026_mIPSC_freq%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Ketamine](drugs/toxin_ketamine/)</sub>

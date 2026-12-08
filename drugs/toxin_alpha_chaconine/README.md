@@ -43,7 +43,7 @@ alpha-Chaconine is found in potato. alpha-Chaconine is an alkaloid from Solanum 
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Glynn_2017_TEER](drugs/toxin_alpha_chaconine/pd_Glynn_2017_TEER.md) | trans-epithelial resistance ← SC (solanine and chaconine) · model not identified | — | Glynn A et al., Are additive effects of dietary surfact…, Food and chemical toxicolog… (2017) | [10.1016/j.fct.2017.05.068](https://doi.org/10.1016/j.fct.2017.05.068) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Glynn_2017_TEER](drugs/toxin_alpha_chaconine/pd_Glynn_2017_TEER.md) | trans-epithelial resistance ← SC (solanine and chaconine) · model not identified | — | Glynn A et al., Are additive effects of dietary surfact…, Food and chemical toxicolog… (2017) | [10.1016/j.fct.2017.05.068](https://doi.org/10.1016/j.fct.2017.05.068) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span> | [Crawford_1993_Embryo_mortality](drugs/toxin_alpha_chaconine/pd_Crawford_1993_Embryo_mortality.md) | Embryo mortality ← alpha-chaconine · categorical (graded) response model | — | Crawford L et al., Steroidal alkaloid toxicity to fish emb…, Toxicology letters (1993) | [10.1016/0378-4274(93)90092-c](https://doi.org/10.1016/0378-4274(93)90092-c) |
 
 <details class="legend">

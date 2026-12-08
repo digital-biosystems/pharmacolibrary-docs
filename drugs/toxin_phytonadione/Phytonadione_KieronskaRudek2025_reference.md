@@ -29,11 +29,15 @@ Kieronska-Rudek A, Kij A, Bar A, Sternak M, Paterek A, Rolski F et al. Rapid Rep
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_phylloquinone_pk kabs_phylloquinone_pk cl_phylloquinone_pk"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T ½ (PK-Oil-HyC12) | t1/2z | 4 | h |
 | Ka (PK-Oil formulation) | kabs | 37.98 | h−1 |
 | total plasma clearance | CL | 3.3 | L/hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_phytonadione/Phytonadione_KieronskaRudek2025_reference/Phytonadione_KieronskaRudek2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -185,6 +189,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_phytonadione/Phytonadione_KieronskaRudek2025_reference/Phytonadione_KieronskaRudek2025_reference_sbml.zip" download>Phytonadione_KieronskaRudek2025_reference_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_phytonadione/Phytonadione_KieronskaRudek2025_reference/Phytonadione_KieronskaRudek2025_reference_cellml.zip" download>Phytonadione_KieronskaRudek2025_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -235,5 +240,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bphytonadione%5D%20Phytonadione_KieronskaRudek2025_reference&body=Drug%3A%20phytonadione%0ARecord%3A%20Phytonadione_KieronskaRudek2025_reference%0APaper%3A%20Kieronska-Rudek_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_phytonadione/Phytonadione_KieronskaRudek2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bphytonadione%5D%20Phytonadione_KieronskaRudek2025_reference&amp;body=Drug%3A%20phytonadione%0ARecord%3A%20Phytonadione_KieronskaRudek2025_reference%0APaper%3A%20Kieronska-Rudek_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_phytonadione%2FPhytonadione_KieronskaRudek2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 15:30 UTC</sub>

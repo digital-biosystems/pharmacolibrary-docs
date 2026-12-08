@@ -79,6 +79,28 @@ Amiodarone is a class III antiarrhythmic used to treat serious irregular heartbe
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=amiodarone).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inducer/inhibitor | DrugBank actor |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inducer/inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inducer/inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inducer/inhibitor | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor/metabolism | DrugBank actor |
+| metabolism | heart | `CYP2J2` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP1A2` inhibitor, `CYP2A6` inhibitor, `CYP2C19` inhibitor/substrate, `CYP2C8` metabolism/substrate, `CYP2C9` inhibitor, `CYP2D6` inhibitor/metabolism, `CYP3A4` inhibitor/metabolism/substrate | DrugBank actor |
+| metabolism | lung | `CYP1A1` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP1A1` substrate, `CYP2J2` inhibitor, `CYP3A4` inhibitor/metabolism/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inducer/inhibitor, `SLC22A2` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inducer/inhibitor, `ABCB11` inhibitor/substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ADRB1 (downregulator), ADRB1 (inhibitor), CACNA1C (inhibitor), CACNA1I (inhibitor), KCNH2 (inhibitor), PPARA (target), PPARG (target), PPARGC1B (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -91,7 +113,7 @@ Amiodarone is a class III antiarrhythmic used to treat serious irregular heartbe
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 01:50 | 0:02 | 9/7/0 | 2/0/0 | 0/0/3 | 5,685/114 | einfracz / qwen3.8-27b | 45 | 33/11 | 15/30 | 0 |
+| 2026-12-07 21:57 | 0:01 | 9/7/0 | 2/0/0 | 0/0/3 | 2,835/35 | einfracz / qwen3.8-27b | 45 | 33/11 | 15/30 | 0 |
 
 ## Coverage
 
@@ -99,6 +121,16 @@ Amiodarone is a class III antiarrhythmic used to treat serious irregular heartbe
 - **screened:** 45  ·  **relevant:** 7
 - **records:** 16  ·  extracted 1  ·  needs review 8  ·  rejected 7  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `RodriguezFernandez_2021_PAGE.pdf` | Karine Rodriguez-Fernandez et al., Pharmacometric characterization of ente…, PAGE (2021) | popPK | 8 |  |  | The study reports a population PK model for amiodarone in rats with some quantitative details (ka changes, bioavailability, IIV, k2), but the primary parameter estimates (CL, V, ka values) are not explicitly listed in the text evidence provided. |
+
+<sub>queue written 2026-12-07 11:30 UTC</sub>
 
 ## Screened and excluded
 
@@ -143,6 +175,7 @@ Amiodarone is a class III antiarrhythmic used to treat serious irregular heartbe
 | PGx | Nakagawa_2023 | not_relevant | 0 | 0 | The study reports pharmacogenomic associations for edoxaban (SLCO1B1), not amiodarone; amiodarone is only listed as a covariate for edoxaban PK. |
 | PGx | Pozo_2026 | not_relevant | 0 | 0 | The paper is about cell culture models for toxicity, not pharmacogenomics or gene variants affecting PK/PD. |
 | PD | Redpath_2019 | not_relevant | 1 | 0 | The paper is a general review of cardiac therapeutics in horses and mentions amiodarone qualitatively without providing any specific pharmacodynamic data, exposure-response curves, or numeric PD parameters. |
+| popPK | RodriguezFernandez_2021_PAGE | relevant | 8 | 3 | The study reports a population PK model for amiodarone in rats with some quantitative details (ka changes, bioavailability, IIV, k2), but the primary parameter estimates (CL, V, ka values) are not explicitly listed in the text evidence provided. |
 | PGx | Sennesael_2018 | not_relevant | 1 | 0 | The study investigates pharmacogenomics (ABCB1) of rivaroxaban, not amiodarone; amiodarone is only mentioned as a concurrent drug interaction. |
 | popPK | Sermsappasuk_2007 | irrelevant | 1 | 0 | The study investigates the PK/PD of verapamil in the perfused rat heart, using amiodarone solely as a P-glycoprotein modulator/comparator without reporting quantitative disposition parameters (CL, V, etc.) for amiodarone itself. |
 | PD | Stäubli_1988 | not_relevant | 1 | 0 | The paper is a qualitative review that explicitly states there is a lack of an established dose/response relationship and does not provide numeric PD parameters. |

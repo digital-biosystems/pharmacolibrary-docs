@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Metsulfuron-methyl doses inhibit the above-ground fresh weight of R. kamoji via a sigmoid Emax dose-response relationship, with the paper identifying reduced cytochrome P450 metabolism of the herbicide as the basis for observed tolerance. The recorded ED50 values are 51.3, 52.8, 53.3, and 55.1 g ai ha-1.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Tang_2021`
 - **model family:** `sigmoid_emax`
 - **driver:** `dose_only`
@@ -78,6 +82,7 @@ Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

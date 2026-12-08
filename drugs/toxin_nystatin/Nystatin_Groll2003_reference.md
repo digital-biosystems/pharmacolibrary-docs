@@ -32,11 +32,15 @@ Groll AH, Mickiene D, Petraitis V, Petraitiene R, Alfaro RM, King C et al. Compa
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_nystatin_total_lnys_concentrations auc_nystatin_total_lnys_concentrations clnorm_nystatin_total_lnys_concentrations"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (LNYS, plasma) | Cmax | 17 | microg/ml |
 | AUC(0-24) (LNYS, plasma) | AUC | 17 | microg.h/ml |
 | total clearance from plasma (LNYS) | CLnorm | 0.117 | liter/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_nystatin/Nystatin_Groll2003_reference/Nystatin_Groll2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -175,5 +179,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnystatin%5D%20Nystatin_Groll2003_reference&body=Drug%3A%20nystatin%0ARecord%3A%20Nystatin_Groll2003_reference%0APaper%3A%20Groll_2003%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_nystatin/Nystatin_Groll2003_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnystatin%5D%20Nystatin_Groll2003_reference&amp;body=Drug%3A%20nystatin%0ARecord%3A%20Nystatin_Groll2003_reference%0APaper%3A%20Groll_2003%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_nystatin%2FNystatin_Groll2003_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 09:59 UTC</sub>

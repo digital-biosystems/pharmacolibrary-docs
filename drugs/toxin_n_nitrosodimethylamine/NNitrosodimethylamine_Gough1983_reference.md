@@ -31,10 +31,14 @@ Gough TA, Webb KS, Swann PF. An examination of human blood for the presence of v
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_n_nitrosodimethylamine tlag_n_nitrosodimethylamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution | V | 1.2 | L |
 | delay in Tmax | tlag | 5.25 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_n_nitrosodimethylamine/NNitrosodimethylamine_Gough1983_reference/NNitrosodimethylamine_Gough1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -128,6 +132,7 @@ A model needs both clearance and volume; without the clearance it could only be 
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -139,5 +144,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bn_nitrosodimethylamine%5D%20NNitrosodimethylamine_Gough1983_reference&body=Drug%3A%20n_nitrosodimethylamine%0ARecord%3A%20NNitrosodimethylamine_Gough1983_reference%0APaper%3A%20Gough_1983%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_n_nitrosodimethylamine/NNitrosodimethylamine_Gough1983_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bn_nitrosodimethylamine%5D%20NNitrosodimethylamine_Gough1983_reference&amp;body=Drug%3A%20n_nitrosodimethylamine%0ARecord%3A%20NNitrosodimethylamine_Gough1983_reference%0APaper%3A%20Gough_1983%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_n_nitrosodimethylamine%2FNNitrosodimethylamine_Gough1983_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-12 22:14 UTC</sub>

@@ -33,6 +33,7 @@ Iloperidone is an atypical antipsychotic used to treat schizophrenia and bipolar
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ahadieh_2013_ACoP_PANSS_Total](drugs/drug_iloperidone/pd_Ahadieh_2013_ACoP_PANSS_Total.md) | PANSS Total ← iloperidone · inhibition effect | — | Sima Ahadieh et al., Longitudinal Model Based Meta Analysis… (2013) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span> | [An_2020_Kv](drugs/drug_iloperidone/pd_An_2020_Kv.md) | Kv current ← Iloperidone · direct sigmoid Emax (Hill) effect | — | An JR et al., Inhibition of voltage-dependent K, Journal of applied toxicolo… (2020) | [10.1002/jat.3986](https://doi.org/10.1002/jat.3986) |
 
 ## Pharmacogenomics (PGx)
@@ -60,7 +61,7 @@ Iloperidone is an atypical antipsychotic used to treat schizophrenia and bipolar
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 01:14 | 0:04 | 0/2/0 | 1/0/0 | 0/0/1 | 4,086/171 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
+| 2026-12-07 16:45 | 0:09 | 0/2/0 | 2/0/0 | 0/0/1 | 5,946/1,192 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
@@ -82,5 +83,5 @@ Iloperidone is an atypical antipsychotic used to treat schizophrenia and bipolar
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Biloperidone%5D&body=Drug%3A%20iloperidone%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_iloperidone/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Biloperidone%5D&amp;body=Drug%3A%20iloperidone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_iloperidone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-23 14:18 UTC</sub>

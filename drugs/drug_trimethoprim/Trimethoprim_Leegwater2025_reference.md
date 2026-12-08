@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01E&quot;,&quot;href&quot;:&quot;atc/J01E.md&quot;},{&quot;label&quot;:&quot;trimethoprim&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/&quot;},{&quot;label&quot;:&quot;Leegwater_2025 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Trimethoprim_Boulanger2024_reference&quot;,&quot;label&quot;:&quot;Boulanger_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trimethoprim_Tu1989_reference&quot;,&quot;label&quot;:&quot;Tu_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/Trimethoprim_Tu1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Mead_2026_CFU_mL_1&quot;,&quot;label&quot;:&quot;Mead_2026 \u00b7 CFU mL -1&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/pd_Mead_2026_CFU_mL_1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Trimethoprim_Chen2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Chen_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/Trimethoprim_Chen2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trimethoprim_Leegwater2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Leegwater_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/Trimethoprim_Leegwater2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trimethoprim_Boulanger2024_reference&quot;,&quot;label&quot;:&quot;Boulanger_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trimethoprim_Tu1989_reference&quot;,&quot;label&quot;:&quot;Tu_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/Trimethoprim_Tu1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trimethoprim_Leegwater2025_reference&quot;,&quot;label&quot;:&quot;Leegwater_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/Trimethoprim_Leegwater2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Mead_2026_CFU_mL_1&quot;,&quot;label&quot;:&quot;Mead_2026 \u00b7 CFU mL -1&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_trimethoprim/pd_Mead_2026_CFU_mL_1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # trimethoprim — `Trimethoprim_Leegwater2025_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--red" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Rejected</span>
 
-> CL_CRRT has no unit.
+> The covariate scenarios were not simulated; t3_output_variable (+1 more).
 
-<div class="pk-model-meta" hidden drug="trimethoprim" model-id="Trimethoprim_Leegwater2025_reference" status="needs_review" stale="false" population="hospitalized patients with renal insufficiency or receiving CRRT" measured-compound="trimethoprim" parameterization="apparent" topology="parent_metabolite"></div>
+<div class="pk-model-meta" hidden drug="trimethoprim" model-id="Trimethoprim_Leegwater2025_reference" status="rejected" stale="false" population="hospitalized patients with renal insufficiency or receiving CRRT" measured-compound="trimethoprim" parameterization="apparent" topology="parent_metabolite"></div>
 
 ## Citation
 Leegwater E, Baidjoe L, Wilms EB, Visser LG, Touw DJ, de Winter BCM et al. Population Pharmacokinetics of Trimethoprim/Sulfamethoxazole: Dosage Optimization for Patients with Renal Insufficiency or Receiving Continuous Renal Replacement Therapy. Clinical pharmacology and therapeutics 117(1):184–192 (2025).
@@ -23,15 +23,17 @@ Leegwater E, Baidjoe L, Wilms EB, Visser LG, Touw DJ, de Winter BCM et al. Popul
 
 ## Model
 
-**Structure:** parent + metabolite; no model was built for this record.  
+**Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted, plus 1 covariate effect.  
-**Availability:** No model was generated from this record.
+**Parameters:** 4 extracted, plus 1 covariate effect.  
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_trimethoprim/Trimethoprim_Leegwater2025_reference/Trimethoprim_Leegwater2025_reference.svg" alt="Trimethoprim_Leegwater2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="fab_trimethoprim kabs_trimethoprim cl_f_trimethoprim egfr_on_cl_trimethoprim cl_crrt_trimethoprim v_trimethoprim"></div>
+<div class="pk-prov-rows" hidden data-keys="fab_trimethoprim kabs_trimethoprim cl_f_trimethoprim egfr_on_cl_trimethoprim v_trimethoprim"></div>
 
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
@@ -39,14 +41,17 @@ Leegwater E, Baidjoe L, Wilms EB, Visser LG, Touw DJ, de Winter BCM et al. Popul
 | Absorption rate constant | kabs | 0.95 | 1/h | 45 |  |
 | Apparent clearance (L/hour)a | CL/F | 1.33 | L/h | 4 |  |
 | egfr_on_cl | egfr_on_cl | 0.79 |  | 7 |  |
-| CRRT on CL | CL_CRRT | 0.68 |  | 11 |  |
 | Volume of distribution (L) | V | 3.87 | L | 24 | 60.2 (11% RSE) |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trimethoprim/Trimethoprim_Leegwater2025_reference/Trimethoprim_Leegwater2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.125). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.125). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,23 +61,22 @@ Leegwater E, Baidjoe L, Wilms EB, Visser LG, Touw DJ, de Winter BCM et al. Popul
 
 ### Reviewer guidance
 
-**CL_CRRT has no unit.**
+**The covariate scenarios were not simulated; t3_output_variable (+1 more).**
 
-Without a unit the value cannot be converted, so the model cannot use it. Extracted — trimethoprim: Fab 1, kabs 0.95 1/h, CL/F 1.33 L/h, CL_CRRT 0.68, V 3.87 L.
+The base model was simulated, not the covariate effects the record defines. Extracted — trimethoprim: Fab 1, kabs 0.95 1/h, CL/F 1.33 L/h, V 3.87 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has cotrimoxazole, the second reading trimethoprim/sulfamethoxazole; it also differs on 13 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source | IIV |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Biological availability | `Q40` · Fab | 1 |  |  |  |  |  | llm (0.6) | cpt3421-tbl-0002:row2:col1, cpt3421-tbl-0002:row2:col3, Leegwater_2025_table_3:row1:col1, Leegwater_2025_table_3:row1:col3 |  |
+| Biological availability | `Q40` · Fab | 1 |  | 1 |  |  |  | llm (0.6) | cpt3421-tbl-0002:row2:col1, cpt3421-tbl-0002:row2:col3, Leegwater_2025_table_3:row1:col1, Leegwater_2025_table_3:row1:col3 |  |
 | Absorption rate constant | `Q49` · kabs | 0.95 | 1/h | 0.0002639 | 1/s | 1/h | 45 | exact (1) | cpt3421-tbl-0002:row3:col1, cpt3421-tbl-0002:row3:col2, cpt3421-tbl-0002:row3:col3, cpt3421-tbl-0002:row3:col4, Leegwater_2025_table_3:row2:col1, Leegwater_2025_table_3:row2:col2, Leegwater_2025_table_3:row2:col3, Leegwater_2025_table_3:row2:col4 |  |
 | Apparent clearance (L/hour)a | `Q27` · CL/F | 1.33 | L/h | 3.694e-07 | m3/s | L/h | 4 | llm_confirmed (0.6) | cpt3421-tbl-0002:row4:col1, cpt3421-tbl-0002:row4:col2, cpt3421-tbl-0002:row4:col3, cpt3421-tbl-0002:row4:col4, Leegwater_2025_table_3:row3:col1, Leegwater_2025_table_3:row3:col2, Leegwater_2025_table_3:row3:col3, Leegwater_2025_table_3:row3:col4, Leegwater_2025_table_3:row11:col1, Leegwater_2025_table_3:row11:col2, Leegwater_2025_table_3:row11:col3, Leegwater_2025_table_3:row11:col4 |  |
 | egfr_on_cl | `Q900` · egfr_on_cl | 0.79 |  |  |  |  | 7 |  | cpt3421-tbl-0002:row5:col1, cpt3421-tbl-0002:row5:col2, cpt3421-tbl-0002:row5:col3, cpt3421-tbl-0002:row5:col4, Leegwater_2025_table_3:row4:col1, Leegwater_2025_table_3:row4:col2, Leegwater_2025_table_3:row4:col3, Leegwater_2025_table_3:row4:col4, Leegwater_2025_table_3:row12:col1, Leegwater_2025_table_3:row12:col2, Leegwater_2025_table_3:row12:col3, Leegwater_2025_table_3:row12:col4 |  |
-| CRRT on CL | `Q357` · CL_CRRT | 0.68 |  |  |  |  | 11 | llm_corrected (0.6) | cpt3421-tbl-0002:row6:col1, cpt3421-tbl-0002:row6:col2, cpt3421-tbl-0002:row6:col3, cpt3421-tbl-0002:row6:col4, Leegwater_2025_table_3:row5:col1, Leegwater_2025_table_3:row5:col2, Leegwater_2025_table_3:row5:col3, Leegwater_2025_table_3:row5:col4, Leegwater_2025_table_3:row13:col1, Leegwater_2025_table_3:row13:col2, Leegwater_2025_table_3:row13:col3, Leegwater_2025_table_3:row13:col4 |  |
 | Volume of distribution (L) | `Q61` · V | 3.87 | L | 0.00387 | m3 | l | 24 | exact (1) | cpt3421-tbl-0002:row7:col1, cpt3421-tbl-0002:row7:col2, cpt3421-tbl-0002:row7:col3, cpt3421-tbl-0002:row7:col4, Leegwater_2025_table_3:row6:col1, Leegwater_2025_table_3:row6:col2, Leegwater_2025_table_3:row6:col3, Leegwater_2025_table_3:row6:col4, Leegwater_2025_table_3:row14:col1, Leegwater_2025_table_3:row14:col2, Leegwater_2025_table_3:row14:col3, Leegwater_2025_table_3:row14:col4 | 60.2 (11% RSE) |
 
 <details class="legend">
@@ -82,19 +86,25 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Departures & gaps
 
+**Deviations:**
+- `defaulted_parameters`: ['Tlag']
+- `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
+
 **Interpretation flags:**
 - covariate level 'eGFR on CL' → Q900:egfr_on_cl = 0.79 (linear_fractional on Q27)
+- dropped unlinked row (NIL): 'CRRT on CL' — extend the ontology if this is a real PK parameter (source ['cpt3421-tbl-0002:row6:col1', 'cpt3421-tbl-0002:row6:col2', 'cpt3421-tbl-0002:row6:col3', 'cpt3421-tbl-0002:row6:col4', 'Leegwater_2025_table_3:row5:col1', 'Leegwater_2025_table_3:row5:col2', 'Leegwater_2025_table_3:row5:col3', 'Leegwater_2025_table_3:row5:col4', 'Leegwater_2025_table_3:row13:col1', 'Leegwater_2025_table_3:row13:col2', 'Leegwater_2025_table_3:row13:col3', 'Leegwater_2025_table_3:row13:col4'])
 - dropped unlinked row (NIL): 'Trimethoprim' — extend the ontology if this is a real PK parameter (source ['cpt3421-tbl-0002:row12:col1', 'cpt3421-tbl-0002:row12:col2', 'cpt3421-tbl-0002:row12:col3', 'cpt3421-tbl-0002:row12:col4'])
 - dropped unlinked row (NIL): 'Sulfamethoxazole' — extend the ontology if this is a real PK parameter (source ['Leegwater_2025_table_3:row17:col1', 'Leegwater_2025_table_3:row17:col2', 'Leegwater_2025_table_3:row17:col3', 'Leegwater_2025_table_3:row17:col4'])
 - dropped unlinked row (NIL): 'N‐acetyl sulfamethoxazole' — extend the ontology if this is a real PK parameter (source ['Leegwater_2025_table_3:row18:col1', 'Leegwater_2025_table_3:row18:col2', 'Leegwater_2025_table_3:row18:col3', 'Leegwater_2025_table_3:row18:col4'])
-- implicit units: 'Absorption rate constant' → 1/h (from the popPK convention: 'The parameter is an absorption rate constant (kabs). First-order rate constants are conventionally expressed in reciproc')
-- implicit units: 'Apparent clearance (L/hour)a' → L/h (from the paper text: "The parameter label in the provided text for item 2 explicitly includes the unit: 'Apparent clearance (L/hour)a'.")
+- implicit units: 'Absorption rate constant' → 1/h (from the popPK convention: 'The parameter is an absorption rate constant (first-order), which is conventionally expressed in inverse time units. Giv')
+- implicit units: 'Apparent clearance (L/hour)a' → L/h (from the popPK convention: "The parameter is an apparent clearance. While the table header text provided in the prompt contains a typo or artifact '")
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=trimethoprim
 - template fit: PK_3M_9C — formed from central; parent 1, metabolites [0]
-- row roles (LLM): model_class=compartmental; 12/12 row label(s) assigned, 32 linked by role; re-tagged parent→trimethoprim ×84
+- row roles (LLM): model_class=compartmental; 12/12 row label(s) assigned, 32 linked by role; re-tagged parent→trimethoprim ×88, parent→sulfamethoxazole ×4, parent→N-acetyl sulfamethoxazole ×4
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
+- engineer: parent_metabolite composite downgraded to a 1C model of the measured compound — the paper reports the metabolite's own CL and V but neither the parent's disposition nor a formation rate, so the parent sub-component could not be populated; the parent's concentration-time course is NOT produced by this model
 
 **Extraction notes:**
 - companion parameter table 3 transcribed (58 record(s))
@@ -141,18 +151,31 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |
+| C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C2_reference | pass |  |  |  |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['cpt3421-tbl-0002:row4:col1', 'cpt3421-tbl-0002:row4:col2', 'cpt3421-tbl-0002:row4:col3', 'cpt3421-tbl-0002:row4:col4', 'Leegwater_2025_table_3:row3:col1', 'Leegwater_2025_table_3:row3:col2', 'Leegwater_2025_table_3:row3:col3', 'Leegwater_2025_table_3:row3:col4', 'Leegwater_2025_table_3:row11:col1', 'Leegwater_2025_table_3:row11:col2', 'Leegwater_2025_table_3:row11:col3', 'Leegwater_2025_table_3:row11:col4'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['cpt3421-tbl-0002:row3:col1', 'cpt3421-tbl-0002:row3:col2', 'cpt3421-tbl-0002:row3:col3', 'cpt3421-tbl-0002:row3:col4', 'Leegwater_2025_table_3:row2:col1', 'Leegwater_2025_table_3:row2:col2', 'Leegwater_2025_table_3:row2:col3', 'Leegwater_2025_table_3:row2:col4'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['cpt3421-tbl-0002:row7:col1', 'cpt3421-tbl-0002:row7:col2', 'cpt3421-tbl-0002:row7:col3', 'cpt3421-tbl-0002:row7:col4', 'Leegwater_2025_table_3:row6:col1', 'Leegwater_2025_table_3:row6:col2', 'Leegwater_2025_table_3:row6:col3', 'Leegwater_2025_table_3:row6:col4', 'Leegwater_2025_table_3:row14:col1', 'Leegwater_2025_table_3:row14:col2', 'Leegwater_2025_table_3:row14:col3', 'Leegwater_2025_table_3:row14:col4'] |
-| C5_unit_missing_Q357 | fail | [length] ** 3 / [time] |  | ['cpt3421-tbl-0002:row6:col1', 'cpt3421-tbl-0002:row6:col2', 'cpt3421-tbl-0002:row6:col3', 'cpt3421-tbl-0002:row6:col4', 'Leegwater_2025_table_3:row5:col1', 'Leegwater_2025_table_3:row5:col2', 'Leegwater_2025_table_3:row5:col3', 'Leegwater_2025_table_3:row5:col4', 'Leegwater_2025_table_3:row13:col1', 'Leegwater_2025_table_3:row13:col2', 'Leegwater_2025_table_3:row13:col3', 'Leegwater_2025_table_3:row13:col4'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 1.33 L/h | ['cpt3421-tbl-0002:row4:col1', 'cpt3421-tbl-0002:row4:col2', 'cpt3421-tbl-0002:row4:col3', 'cpt3421-tbl-0002:row4:col4', 'Leegwater_2025_table_3:row3:col1', 'Leegwater_2025_table_3:row3:col2', 'Leegwater_2025_table_3:row3:col3', 'Leegwater_2025_table_3:row3:col4', 'Leegwater_2025_table_3:row11:col1', 'Leegwater_2025_table_3:row11:col2', 'Leegwater_2025_table_3:row11:col3', 'Leegwater_2025_table_3:row11:col4'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 3.87 L | ['cpt3421-tbl-0002:row7:col1', 'cpt3421-tbl-0002:row7:col2', 'cpt3421-tbl-0002:row7:col3', 'cpt3421-tbl-0002:row7:col4', 'Leegwater_2025_table_3:row6:col1', 'Leegwater_2025_table_3:row6:col2', 'Leegwater_2025_table_3:row6:col3', 'Leegwater_2025_table_3:row6:col4', 'Leegwater_2025_table_3:row14:col1', 'Leegwater_2025_table_3:row14:col2', 'Leegwater_2025_table_3:row14:col3', 'Leegwater_2025_table_3:row14:col4'] |
+
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | note |
+|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
+| T3_output_variable |  | fail | Metabolite_C (measured=trimethoprim) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
+| T3_rate_constant_conversion |  | pass | Kfm (rate_constant) → CL = k·V | no explicit k·V edge found in model | rate constant must not be used raw as a clearance |
+| T3_topology_template |  | fail | parent_metabolite → PK_3M_9C* | PK_1C_enteral | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -164,23 +187,17 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-</tbody></table>
-<p>No model archives available.</p>
-</div></div>
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 400 mg, single dose, first-order absorption (ka 0.95 /h, F 1). _The paper's dose was not captured; the default is the WHO ATC DDD 400 mg oral (J01EA01) (defined daily dose)._
+
+<dbs-fmusim paramsurl="drugs/drug_trimethoprim/Trimethoprim_Leegwater2025_reference/Trimethoprim_Leegwater2025_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_trimethoprim/Trimethoprim_Leegwater2025_reference/Trimethoprim_Leegwater2025_reference_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_1C_enteral` · parameters `Trimethoprim_Leegwater2025_reference_params.json` · controls `Trimethoprim_Leegwater2025_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

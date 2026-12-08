@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Thiram concentration was associated with embryo mortality at 96 hpf, with an LC50 of 8.87 ± 2.09 μg/L. The paper does not specify the mechanism.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Vasamsetti_2022`
 - **model family:** `unknown`
 - **driver:** `conc_no_pk`
@@ -52,6 +56,7 @@ Vasamsetti BMK et al., Developmental Toxic Effects of Thiram o…, Toxics (2022)
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

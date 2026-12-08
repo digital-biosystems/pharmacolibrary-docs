@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.70).">human + animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> '0.276' is a column of the estimates table, not a study population; c5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q1 unit μM ([substance] / [length] ** 3) vs [mass] / [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="Senecionine" model-id="Senecionine_Widjaja2023_0_276" status="rejected" stale="false" population="Wistar rats and adult humans (PBK model predictions)" measured-compound="senecionine" parameterization="mechanistic" topology="1C"></div>
 
@@ -57,9 +57,13 @@ Widjaja F, Alhejji Y, Yangchen J, Wesseling S, Rietjens IMCM. Physiologically-Ba
 
 ### Reviewer guidance
 
+**'0.276' is a column of the estimates table, not a study population; c5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q1 unit μM ([substance] / [length] ** 3) vs [mass] / [length] ** 3.**
+
+The table was split into one record per column, and '0.276' holds a statistic rather than a second set of estimates. A reported unit could not be converted (kabs, Km and Fab), so that value has no SI equivalent. Extracted — senecionine: kabs 0.33 kS1 and kS2, Vmax 0.1, Km 31.4 μM, CLint 0.001, Fab 8.2 Seno, Yang et al. in vivo study.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has senecionine and senecionine N-oxide, the second reading senecionine (SEN) and senecionine N-oxide (SENO); it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

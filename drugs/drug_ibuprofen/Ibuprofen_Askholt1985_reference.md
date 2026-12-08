@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C01E&quot;,&quot;href&quot;:&quot;atc/C01E.md&quot;},{&quot;label&quot;:&quot;ibuprofen&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/&quot;},{&quot;label&quot;:&quot;Askholt_1985 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ibuprofen_DeGraves1993_reference&quot;,&quot;label&quot;:&quot;DeGraves_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_DeGraves1993_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_DeGraves1993v2_reference&quot;,&quot;label&quot;:&quot;DeGraves_1993_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_DeGraves1993v2_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Aranda1997_reference&quot;,&quot;label&quot;:&quot;Aranda_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Aranda1997_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Brown1998_ibu05&quot;,&quot;label&quot;:&quot;Brown_1998_ibu05&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Brown1998_ibu05.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Brown1998_ibu10&quot;,&quot;label&quot;:&quot;Brown_1998_ibu10&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Brown1998_ibu10.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Li2012_ibu_eff_400_mg&quot;,&quot;label&quot;:&quot;Li_2012_ibu_eff_400_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Li2012_ibu_eff_400_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Li2012_std_ibu_400_mg&quot;,&quot;label&quot;:&quot;Li_2012_std_ibu_400_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Li2012_std_ibu_400_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Morse2022_estimate&quot;,&quot;label&quot;:&quot;Morse_2022_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Morse2022_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Morse2022_sh&quot;,&quot;label&quot;:&quot;Morse_2022_sh&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Morse2022_sh.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Trocniz2000_reference&quot;,&quot;label&quot;:&quot;Troc\u00f3niz_2000_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Trocniz2000_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Clissold1987_reference&quot;,&quot;label&quot;:&quot;Clissold_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Clissold1987_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Gonzalez1987_reference&quot;,&quot;label&quot;:&quot;Gonzalez_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Gonzalez1987_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Todd1986_reference&quot;,&quot;label&quot;:&quot;Todd_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Todd1986_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hannam_2018_PPPM&quot;,&quot;label&quot;:&quot;Hannam_2018 \u00b7 PPPM&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/pd_Hannam_2018_PPPM.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hong_2008_R&quot;,&quot;label&quot;:&quot;Hong_2008 \u00b7 R&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/pd_Hong_2008_R.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kauffman_1992_temperature_response&quot;,&quot;label&quot;:&quot;Kauffman_1992 \u00b7 temperature response&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/pd_Kauffman_1992_temperature_response.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ibuprofen_DeGraves1993_reference&quot;,&quot;label&quot;:&quot;DeGraves_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_DeGraves1993_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_DeGraves1993v2_reference&quot;,&quot;label&quot;:&quot;DeGraves_1993_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_DeGraves1993v2_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Idkaidek2011_nlmixr2lib_microgravity&quot;,&quot;label&quot;:&quot;Idkaidek_2011_nlmixr2lib_microgravity&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Idkaidek2011_nlmixr2lib_microgravity.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Idkaidek2011_nlmixr2lib_normalgravity&quot;,&quot;label&quot;:&quot;Idkaidek_2011_nlmixr2lib_normalgravity&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Idkaidek2011_nlmixr2lib_normalgravity.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Aranda1997_reference&quot;,&quot;label&quot;:&quot;Aranda_1997_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Aranda1997_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Brown1998_ibu05&quot;,&quot;label&quot;:&quot;Brown_1998_ibu05&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Brown1998_ibu05.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Brown1998_ibu10&quot;,&quot;label&quot;:&quot;Brown_1998_ibu10&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Brown1998_ibu10.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Li2012_ibu_eff_400_mg&quot;,&quot;label&quot;:&quot;Li_2012_ibu_eff_400_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Li2012_ibu_eff_400_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Li2012_std_ibu_400_mg&quot;,&quot;label&quot;:&quot;Li_2012_std_ibu_400_mg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Li2012_std_ibu_400_mg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Morse2022_estimate&quot;,&quot;label&quot;:&quot;Morse_2022_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Morse2022_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Morse2022_sh&quot;,&quot;label&quot;:&quot;Morse_2022_sh&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Morse2022_sh.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Trocniz2000_reference&quot;,&quot;label&quot;:&quot;Troc\u00f3niz_2000_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Trocniz2000_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Clissold1987_reference&quot;,&quot;label&quot;:&quot;Clissold_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Clissold1987_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Gonzalez1987_reference&quot;,&quot;label&quot;:&quot;Gonzalez_1987_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Gonzalez1987_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ibuprofen_Todd1986_reference&quot;,&quot;label&quot;:&quot;Todd_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/Ibuprofen_Todd1986_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hannam_2018_PPPM&quot;,&quot;label&quot;:&quot;Hannam_2018 \u00b7 PPPM&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/pd_Hannam_2018_PPPM.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hong_2008_R&quot;,&quot;label&quot;:&quot;Hong_2008 \u00b7 R&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/pd_Hong_2008_R.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kauffman_1992_temperature_response&quot;,&quot;label&quot;:&quot;Kauffman_1992 \u00b7 temperature response&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ibuprofen/pd_Kauffman_1992_temperature_response.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -19,8 +19,6 @@ Askholt J, Nielsen-Kudsk F. Ibuprofen, pharmacokinetics and pharmacodynamics in 
 
 **Population:** isolated rabbit hearts · condition healthy.
 
-**Dosing:** 5 mg/min, iv, multiple.
-
 > **Species: rabbit.** This record comes from an animal study (rabbit), not from people. The values, the model and its simulation are shown as the paper reports them — they describe that system, not human pharmacology (read from the LLM relevance screen, p(non-human) 1.00).
 
 ## Model
@@ -33,20 +31,19 @@ Askholt J, Nielsen-Kudsk F. Ibuprofen, pharmacokinetics and pharmacodynamics in 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2_ibuprofen 2_ibuprofen t1_2_ibuprofen_2 equation_variable_ibuprofen kel_ibuprofen k12_ibuprofen k21_ibuprofen v1_ibuprofen v2_ibuprofen cl_ibuprofen kabs_ibuprofen tlag_ibuprofen"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2_ibuprofen 2_ibuprofen t1_2_ibuprofen_2 kel_ibuprofen k12_ibuprofen k21_ibuprofen v1_ibuprofen v2_ibuprofen cl_ibuprofen kabs_ibuprofen tlag_ibuprofen"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| α, min.-1 | t1/2α | 1.226 |  |
-| β, min.-1 | λ2 | 0.0488 | 1/min |
-| t½β, min. | t1/2β | 14.2 | min. |
-| A* and A', µg.ml-1 | equation variable | 216.67 | µg.ml-1 |
-| K10, min.-1 | kel | 1.2141 | 1/min |
-| K12, min.-1 | k12 | 0.0114 | 1/min |
-| K21, min.-1 | k21 | 0.0493 | 1/min |
-| Vc, ml | V1 | 18.82 | ml |
-| Vp, ml | V2 | 4.34 | ml |
-| Cl, ml.min.-1 | CL | 22.85 | ml/min |
+| t½α, min. | t1/2α | 0.59 | min. |
+| β, min.-1 | λ2 | 0.0540 | 1/min |
+| t½β, min. | t1/2β | 12.8 | min. |
+| K10, min.-1 | kel | 1.1190 | 1/min |
+| K12, min.-1 | k12 | 0.0467 | 1/min |
+| K21, min.-1 | k21 | 0.0563 | 1/min |
+| Vc, ml | V1 | 22.37 | ml |
+| Vp, ml | V2 | 18.56 | ml |
+| Cl, ml.min.-1 | CL | 25.03 | ml/min |
 | k a | kabs | 23.7 | h -1 |
 | T lag | tlag | 0.1 | hours |
 
@@ -66,7 +63,7 @@ Askholt J, Nielsen-Kudsk F. Ibuprofen, pharmacokinetics and pharmacodynamics in 
 
 **C8 unreachable/orphan compartment or unlinked metabolite; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-A reported unit could not be converted (equation variable), so that value has no SI equivalent. Extracted — ibuprofen: t1/2α 1.23, λ2 0.0488 1/min, t1/2β 14.2 min., kel 1.21 1/min, k12 0.0114 1/min, k21 0.0493 1/min, V1 18.8 ml, V2 4.34 ml, … (+3).
+Extracted — ibuprofen: t1/2α 0.59 min., λ2 0.054 1/min, t1/2β 12.8 min., kel 1.12 1/min, k12 0.0467 1/min, k21 0.0563 1/min, V1 22.4 ml, V2 18.6 ml, … (+3).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of a* and a': this record has 216.67, the second reading none; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -76,16 +73,15 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| α, min.-1 | `Q59` · t1/2α | 1.226 |  |  |  |  | llm (0.6) | Askholt_1985_table_1:row1:col1, Askholt_1985_table_1:row1:col2 |
-| β, min.-1 | `Q68` · λ2 | 0.0488 | 1/min | 0.0008133 | 1/s | 1/h | llm (0.6) | Askholt_1985_table_1:row3:col1, Askholt_1985_table_1:row3:col2 |
-| t½β, min. | `Q60` · t1/2β | 14.2 | min. | 852 | s | min | half_life_rule (0.95) | Askholt_1985_table_1:row4:col1, Askholt_1985_table_1:row4:col2 |
-| A* and A', µg.ml-1 | `Q900` · equation variable | 216.67 | µg.ml-1 |  |  | µg/ml | llm (0.6) | Askholt_1985_table_1:row6:col2 |
-| K10, min.-1 | `Q47` · kel | 1.2141 | 1/min | 0.02023 | 1/s | 1/h | llm_confirmed (0.6) | Askholt_1985_table_1:row9:col1, Askholt_1985_table_1:row9:col2 |
-| K12, min.-1 | `Q301` · k12 | 0.0114 | 1/min | 0.00019 | 1/s | 1/h | llm_confirmed (0.6) | Askholt_1985_table_1:row10:col1, Askholt_1985_table_1:row10:col2 |
-| K21, min.-1 | `Q302` · k21 | 0.0493 | 1/min | 0.0008217 | 1/s | 1/h | llm_confirmed (0.6) | Askholt_1985_table_1:row11:col1, Askholt_1985_table_1:row11:col2 |
-| Vc, ml | `Q63` · V1 | 18.82 | ml | 1.882e-05 | m3 | ml | exact (1) | Askholt_1985_table_1:row12:col1, Askholt_1985_table_1:row12:col2 |
-| Vp, ml | `Q64` · V2 | 4.34 | ml | 4.34e-06 | m3 | ml | exact (1) | Askholt_1985_table_1:row13:col1, Askholt_1985_table_1:row13:col2 |
-| Cl, ml.min.-1 | `Q22` · CL | 22.85 | ml/min | 3.808e-07 | m3/s | L/h | llm_confirmed (0.6) | Askholt_1985_table_1:row16:col1, Askholt_1985_table_1:row16:col2 |
+| t½α, min. | `Q59` · t1/2α | 0.59 | min. | 35.4 | s | min | half_life_rule (0.95) | Askholt_1985_table_1:row2:col1, Askholt_1985_table_1:row2:col2 |
+| β, min.-1 | `Q68` · λ2 | 0.0540 | 1/min | 0.0009 | 1/s | 1/h | llm (0.6) | Askholt_1985_table_1:row3:col1, Askholt_1985_table_1:row3:col2 |
+| t½β, min. | `Q60` · t1/2β | 12.8 | min. | 768 | s | min | half_life_rule (0.95) | Askholt_1985_table_1:row4:col1, Askholt_1985_table_1:row4:col2 |
+| K10, min.-1 | `Q47` · kel | 1.1190 | 1/min | 0.01865 | 1/s | 1/h | llm_confirmed (0.6) | Askholt_1985_table_1:row9:col1, Askholt_1985_table_1:row9:col2 |
+| K12, min.-1 | `Q301` · k12 | 0.0467 | 1/min | 0.0007783 | 1/s | 1/h | llm_confirmed (0.6) | Askholt_1985_table_1:row10:col1, Askholt_1985_table_1:row10:col2 |
+| K21, min.-1 | `Q302` · k21 | 0.0563 | 1/min | 0.0009383 | 1/s | 1/h | llm_confirmed (0.6) | Askholt_1985_table_1:row11:col1, Askholt_1985_table_1:row11:col2 |
+| Vc, ml | `Q63` · V1 | 22.37 | ml | 2.237e-05 | m3 | ml | exact (1) | Askholt_1985_table_1:row12:col1, Askholt_1985_table_1:row12:col2 |
+| Vp, ml | `Q64` · V2 | 18.56 | ml | 1.856e-05 | m3 | ml | exact (1) | Askholt_1985_table_1:row13:col1, Askholt_1985_table_1:row13:col2 |
+| Cl, ml.min.-1 | `Q22` · CL | 25.03 | ml/min | 4.172e-07 | m3/s | L/h | llm_confirmed (0.6) | Askholt_1985_table_1:row16:col1, Askholt_1985_table_1:row16:col2 |
 | k a | `Q49` · kabs | 23.7 | h -1 | 0.006583 | 1/s | 1/h | review_gapfill (0.7) | Li_2012:review |
 | T lag | `Q83` · tlag | 0.1 | hours | 360 | s | h | review_gapfill (0.7) | Li_2012:review |
 
@@ -97,17 +93,18 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 ## Departures & gaps
 
 **Interpretation flags:**
-- dropped duplicate Q59 ('t½α, min.', value '0.57') — already have one for this compound
-- dropped duplicate Q900 ("B* and B', µg.ml-1", value '1.97') — already have one for this compound
+- dropped unlinked row (NIL): 'α, min.-1' — extend the ontology if this is a real PK parameter (source ['Askholt_1985_table_1:row1:col1', 'Askholt_1985_table_1:row1:col2'])
+- dropped unlinked row (NIL): "A* and A', µg.ml-1" — extend the ontology if this is a real PK parameter (source ['Askholt_1985_table_1:row6:col2'])
+- dropped unlinked row (NIL): "B* and B', µg.ml-1" — extend the ontology if this is a real PK parameter (source ['Askholt_1985_table_1:row7:col2'])
 - dropped unlinked row (NIL): 'V4ss, ml' — extend the ontology if this is a real PK parameter (source ['Askholt_1985_table_1:row14:col1', 'Askholt_1985_table_1:row14:col2'])
 - dropped unlinked row (NIL): 'V4ß, ml' — extend the ontology if this is a real PK parameter (source ['Askholt_1985_table_1:row15:col1', 'Askholt_1985_table_1:row15:col2'])
 - dropped unlinked row (NIL): 'Moo, µg' — extend the ontology if this is a real PK parameter (source ['Askholt_1985_table_1:row17:col1', 'Askholt_1985_table_1:row17:col2'])
 - dropped unlinked row (NIL): 'P∞, µg' — extend the ontology if this is a real PK parameter (source ['Askholt_1985_table_1:row18:col1', 'Askholt_1985_table_1:row18:col2'])
-- implicit units: 'β, min.-1' → 1/min (from the printed half-life: 'β, min.-1 = 0.0488 and t½β, min. = 14.2 min.: λ·t½ = ln2 only in 1/min')
-- implicit units: 'K10, min.-1' → 1/min (from the paper text: "Table 1 lists the unit for the parameter klo (K10) as 'min.-l'.")
-- implicit units: 'K12, min.-1' → 1/min (from the paper text: "Table 1 lists the unit for the parameter k12 (K12) as 'min.-l'.")
-- implicit units: 'K21, min.-1' → 1/min (from the paper text: "Table 1 lists the unit for the parameter k21 (K21) as 'min.-l'.")
-- implicit units: 'Cl, ml.min.-1' → ml/min (from the paper text: "Table 1 lists the unit for the parameter C1 (Cl) as 'rnI.min.-'' which is an OCR error for 'ml.min.-1' (ml/min).")
+- implicit units: 'β, min.-1' → 1/min (from the printed half-life: 'β, min.-1 = 0.0540 and t½β, min. = 12.8 min.: λ·t½ = ln2 only in 1/min')
+- implicit units: 'K10, min.-1' → 1/min (from the paper text: "The parameter table lists 'klo, min.-l' (klo, min^-1) corresponding to the value 1.1190.")
+- implicit units: 'K12, min.-1' → 1/min (from the paper text: "The parameter table lists 'k12, min.-l' (k12, min^-1) corresponding to the value 0.0467.")
+- implicit units: 'K21, min.-1' → 1/min (from the paper text: "The parameter table lists 'k21, min.-l' (k21, min^-1) corresponding to the value 0.0563.")
+- implicit units: 'Cl, ml.min.-1' → ml/min (from the paper text: "The parameter table lists 'C1, rnl.min.-1' (Cl, ml.min^-1, where 'rnl' is an OCR error for 'ml') corresponding to the va")
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=ibuprofen
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
 - gap-filled Q49 (kabs) from Li_2012's review values (primary lacked it)
@@ -161,17 +158,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q302 | pass | 1 / [time] |  | ['Askholt_1985_table_1:row11:col1', 'Askholt_1985_table_1:row11:col2'] |
 | C5_dimension_Q47 | pass | 1 / [time] |  | ['Askholt_1985_table_1:row9:col1', 'Askholt_1985_table_1:row9:col2'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Li_2012:review'] |
+| C5_dimension_Q59 | pass | [time] |  | ['Askholt_1985_table_1:row2:col1', 'Askholt_1985_table_1:row2:col2'] |
 | C5_dimension_Q60 | pass | [time] |  | ['Askholt_1985_table_1:row4:col1', 'Askholt_1985_table_1:row4:col2'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Askholt_1985_table_1:row12:col1', 'Askholt_1985_table_1:row12:col2'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Askholt_1985_table_1:row13:col1', 'Askholt_1985_table_1:row13:col2'] |
 | C5_dimension_Q68 | pass | 1 / [time] |  | ['Askholt_1985_table_1:row3:col1', 'Askholt_1985_table_1:row3:col2'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Li_2012:review'] |
-| C5_unit_missing_Q59 | fail | [time] |  | ['Askholt_1985_table_1:row1:col1', 'Askholt_1985_table_1:row1:col2'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 22.85 | ['Askholt_1985_table_1:row16:col1', 'Askholt_1985_table_1:row16:col2'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 25.03 | ['Askholt_1985_table_1:row16:col1', 'Askholt_1985_table_1:row16:col2'] |
 | C8_topology | fail |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 1.37 L/h | ['Askholt_1985_table_1:row16:col1', 'Askholt_1985_table_1:row16:col2'] |
-| C9_phys_window_Q63 | fail | volume within physiological range | 0.0188 L | ['Askholt_1985_table_1:row12:col1', 'Askholt_1985_table_1:row12:col2'] |
-| C9_phys_window_Q64 | fail | volume within physiological range | 0.00434 L | ['Askholt_1985_table_1:row13:col1', 'Askholt_1985_table_1:row13:col2'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 1.5 L/h | ['Askholt_1985_table_1:row16:col1', 'Askholt_1985_table_1:row16:col2'] |
+| C9_phys_window_Q63 | fail | volume within physiological range | 0.0224 L | ['Askholt_1985_table_1:row12:col1', 'Askholt_1985_table_1:row12:col2'] |
+| C9_phys_window_Q64 | fail | volume within physiological range | 0.0186 L | ['Askholt_1985_table_1:row13:col1', 'Askholt_1985_table_1:row13:col2'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>

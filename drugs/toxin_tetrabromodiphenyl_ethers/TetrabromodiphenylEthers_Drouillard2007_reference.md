@@ -31,11 +31,15 @@ Drouillard KG, Fernie KJ, Letcher RJ, Shutt LJ, Whitehead M, Gebink W et al. Bio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_tetrabromodiphenyl_ethers ae_tetrabromodiphenyl_ethers t1_2z_tetrabromodiphenyl_ethers"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | congeners containing chlorine substitutions at 4,4'-, 3',4,5'-, 3,4',5-, or 3,3',5,5'-positions. A toxicokinetic model, initially parameterized using adult toxicokinetic parameters, was used to describe concentration trends in juveniles over time. The adult model overestimated PCB concentrations but provided an adequate fit when elimination rate constants were increased by a factor of | kel | 12.7 | 1/h |
 | to | Ae | 45.3 | mg |
 | Half-lives | t1/2z | 25.15 | d |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_tetrabromodiphenyl_ethers/TetrabromodiphenylEthers_Drouillard2007_reference/TetrabromodiphenylEthers_Drouillard2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -143,6 +147,7 @@ The model was constructed solely from the abstract, meaning reported summary sta
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_tetrabromodiphenyl_ethers/TetrabromodiphenylEthers_Drouillard2007_reference/TetrabromodiphenylEthers_Drouillard2007_reference_sbml.zip" download>TetrabromodiphenylEthers_Drouillard2007_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_tetrabromodiphenyl_ethers/TetrabromodiphenylEthers_Drouillard2007_reference/TetrabromodiphenylEthers_Drouillard2007_reference_cellml.zip" download>TetrabromodiphenylEthers_Drouillard2007_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -195,5 +200,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btetrabromodiphenyl_ethers%5D%20TetrabromodiphenylEthers_Drouillard2007_reference&body=Drug%3A%20tetrabromodiphenyl_ethers%0ARecord%3A%20TetrabromodiphenylEthers_Drouillard2007_reference%0APaper%3A%20Drouillard_2007%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_tetrabromodiphenyl_ethers/TetrabromodiphenylEthers_Drouillard2007_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btetrabromodiphenyl_ethers%5D%20TetrabromodiphenylEthers_Drouillard2007_reference&amp;body=Drug%3A%20tetrabromodiphenyl_ethers%0ARecord%3A%20TetrabromodiphenylEthers_Drouillard2007_reference%0APaper%3A%20Drouillard_2007%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_tetrabromodiphenyl_ethers%2FTetrabromodiphenylEthers_Drouillard2007_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 06:27 UTC</sub>

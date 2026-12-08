@@ -50,8 +50,13 @@ Sirolimus is an mTOR kinase inhibitor used to prevent organ transplant rejection
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Giménez_2023_CMV](drugs/drug_sirolimus/pd_Gim_nez_2023_CMV.md) | CMV replication inhibition ← sirolimus · inhibition effect | — | Giménez E et al., In vitro assessment of the combined eff…, Revista espanola de quimiot… (2023) | [10.37201/req/016.2023](https://doi.org/10.37201/req/016.2023) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Guiastrennec_2023_PAGE_GNTI_122_engraftment_on_Day_19_in_blood](drugs/drug_sirolimus/pd_Guiastrennec_2023_PAGE_GNTI_122_engraftment_on_Day_19_in_blo.md) | GNTI-122 engraftment on Day 19 in blood ← rapamycin · direct sigmoid Emax (Hill) effect | — | Benjamin Guiastrennec et al., Model-Based Translational Rapamycin Dos…, PAGE (2023) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Guiastrennec_2023_PAGE_MFI](drugs/drug_sirolimus/pd_Guiastrennec_2023_PAGE_MFI.md) | phosphorylated STAT5 MFI ← rapamycin · direct sigmoid Emax (Hill) effect | — | Benjamin Guiastrennec et al., Model-Based Translational Rapamycin Dos…, PAGE (2023) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Guiastrennec_2023_PAGE_fraction_of_cells_with_active_STAT5_signaling](drugs/drug_sirolimus/pd_Guiastrennec_2023_PAGE_fraction_of_cells_with_active_STAT5_s.md) | fraction of cells with active STAT5 signaling ← rapamycin · direct sigmoid Emax (Hill) effect | — | Benjamin Guiastrennec et al., Model-Based Translational Rapamycin Dos…, PAGE (2023) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Pasquereau_2021_HCoV_229E](drugs/drug_sirolimus/pd_Pasquereau_2021_HCoV_229E.md) | HCoV-229E replication ← rapamycin · direct sigmoid Emax (Hill) effect | — | Pasquereau S et al., Resveratrol Inhibits HCoV-229E and SARS…, Viruses (2021) | [10.3390/v13020354](https://doi.org/10.3390/v13020354) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Pasquereau_2021_cell_viability](drugs/drug_sirolimus/pd_Pasquereau_2021_cell_viability.md) | cell viability ← rapamycin · direct sigmoid Emax (Hill) effect | — | Pasquereau S et al., Resveratrol Inhibits HCoV-229E and SARS…, Viruses (2021) | [10.3390/v13020354](https://doi.org/10.3390/v13020354) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Guiastrennec_2023_PAGE_GNTI_122_cell_count](drugs/drug_sirolimus/pd_Guiastrennec_2023_PAGE_GNTI_122_cell_count.md) | GNTI-122 cell count ← rapamycin · direct sigmoid Emax (Hill) effect | — | Benjamin Guiastrennec et al., Model-Based Translational Rapamycin Dos…, PAGE (2023) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Guiastrennec_2023_PAGE_GNTI_122_viability](drugs/drug_sirolimus/pd_Guiastrennec_2023_PAGE_GNTI_122_viability.md) | GNTI-122 viability ← rapamycin · direct sigmoid Emax (Hill) effect | — | Benjamin Guiastrennec et al., Model-Based Translational Rapamycin Dos…, PAGE (2023) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Zimmerman_2004_probability_of_acute_rejection](drugs/drug_sirolimus/pd_Zimmerman_2004_probability_of_acute_rejection.md) | probability of acute rejection ← sirolimus · categorical (graded) response model | — | Zimmerman JJ, Exposure-response relationships and dru…, The AAPS journal (2004) | [10.1208/aapsj060428](https://doi.org/10.1208/aapsj060428) |
 
 ## Pharmacogenomics (PGx)
@@ -79,7 +84,7 @@ Sirolimus is an mTOR kinase inhibitor used to prevent organ transplant rejection
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:20 | 0:00 | 3/2/0 | 4/0/0 | 0/0/1 | 1,364/80 | einfracz / qwen3.8-27b | 8 | 7/1 | 8/0 | 0 |
+| 2026-12-07 19:43 | 0:08 | 3/2/0 | 9/0/0 | 0/0/1 | 4,584/183 | einfracz / qwen3.8-27b | 8 | 7/1 | 8/0 | 0 |
 
 ## Coverage
 
@@ -94,9 +99,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Jeong_2025_PAGE.pdf` | Seongmee Jeong et al., Model-based dosage optimization of siro…, PAGE (2025) | popPK | 9 |  |  | The paper describes a population PK study of sirolimus in pediatric patients, but specific numeric parameter values (CL, V, Q, etc.) are not reported in the evidence, appearing to be part of the model implementation not provided. |
+| `Mbatchi_2016_PAGE.pdf` | Litaty C. Mbatchi et al., Pharmacokinetics modelling of temsiroli…, PAGE (2016) | popPK | 7 |  |  | The paper models sirolimus as the active metabolite of temsirolimus, which is considered sirolimus pharmacokinetics, but no numeric parameter values are present in the provided evidence. |
 
-<sub>queue written 2026-12-07 03:20 UTC</sub>
+<sub>queue written 2026-12-07 19:43 UTC</sub>
 
 ## Screened and excluded
 
@@ -116,6 +121,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Giménez_2023 | irrelevant | 0 | 0 | This is an in-vitro antiviral activity study; it reports sirolimus EC50 values, not pharmacokinetic disposition parameters. |
 | popPK | Golubovic_2016 | irrelevant | 1 | 0 | The paper is a review of population pharmacokinetic models and does not report original quantitative parameter values for sirolimus in the provided evidence. |
 | PGx | Golubovic_2016 | not_relevant | 5 | 0 | This is a review article summarizing existing literature rather than a primary study reporting specific fitted pharmacogenomic parameter estimates. |
+| popPK | Golubovic_2016_PAGE | relevant | 9 | 4 | Reports a population PK model for sirolimus with a specific apparent clearance value (12.2 L/h), but other key parameters like Vd and ka are defined by literature priors rather than explicit numeric values in the text. |
+| popPK | Guiastrennec_2023_PAGE | relevant | 8 | 1 | The study models rapamycin (sirolimus) PK using published human models to guide dosing, but specific quantitative PK parameter values (CL, V, etc.) are not present in the text and are attributed to external references [4] and [5]. |
 | popPK | Jeong_2025_PAGE | relevant | 9 | 2 | The paper describes a population PK study of sirolimus in pediatric patients, but specific numeric parameter values (CL, V, Q, etc.) are not reported in the evidence, appearing to be part of the model implementation not provided. |
 | popPK | Jiang_2021 | irrelevant | 0 | 0 | The study investigates the antifungal activity of rapamycin (sirolimus) against a plant pathogen in vitro, not pharmacokinetics. |
 | PGx | Jiang_2021 | not_relevant | 0 | 0 | The paper studies the antifungal properties of rapamycin (sirolimus) against plant pathogens, not pharmacogenomics or human PK/PD. |
@@ -123,6 +130,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Kahan_2002 | not_relevant | 0 | 0 | The text discusses general pharmacokinetics and clinical trials of sirolimus and FTY720 but does not report on any gene variants or genotypes affecting sirolimus pharmacokinetics or pharmacodynamics. |
 | PGx | Lee_2015 | not_relevant | 0 | 0 | The paper describes the pharmacokinetics of sirolimus in neonates, but does not report any gene variants, genotypes, or pharmacogenomic effects. |
 | PGx | Li_2022 | not_relevant | 0 | 0 | The study describes a population pharmacokinetic model based on demographic covariates (body weight, dose) but does not report any effects of gene variants or genotypes on sirolimus PK or PD parameters. |
+| popPK | Mbatchi_2016_PAGE | relevant | 7 | 1 | The paper models sirolimus as the active metabolite of temsirolimus, which is considered sirolimus pharmacokinetics, but no numeric parameter values are present in the provided evidence. |
+| PGx | Mbatchi_2016_PAGE | not_relevant | 0 | 0 | The paper focuses on PK modeling of temsirolimus and its metabolite, and while pharmacogenetic markers are mentioned in the objectives, no actual results or associations involving the genetic variants and PK parameters are reported in the provided text. |
 | popPK | Methaneethorn_2022 | relevant | 6 | 4 | This is a systematic review of population PK studies for sirolimus that summarizes parameter ranges (e.g., CL/F, V/F) and covariates, but it does not report a single definitive population parameter estimate from an original study; specific numeric values are largely cited from referenced papers rather than provided as original model outputs in the text. |
 | popPK | Pasquereau_2021 | irrelevant | 0 | 0 | Sirolimus (rapamycin) is tested only for in-vitro antiviral activity and no disposition parameters are reported. |
 | popPK | Piraino_2025 | irrelevant | 0 | 0 | The paper is a study on radioprotection in salivary glands using a drug library screen, and while Rapamycin (sirolimus) is mentioned as a tested agent for radioprotection, no pharmacokinetic parameters are reported. |

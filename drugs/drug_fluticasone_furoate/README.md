@@ -60,7 +60,7 @@ Fluticasone furoate is a corticosteroid used to manage allergic rhinitis and chr
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 23:57 | 0:05 | 6/2/0 | 0/0/0 | 0/0/0 | 5,283/173 | einfracz / qwen3.8-27b | 4 | 0/4 | 4/0 | 0 |
+| 2026-12-07 08:48 | 0:01 | 6/2/0 | 0/0/0 | 0/0/0 | 3,214/34 | einfracz / qwen3.8-27b | 4 | 0/4 | 4/0 | 0 |
 
 ## Coverage
 

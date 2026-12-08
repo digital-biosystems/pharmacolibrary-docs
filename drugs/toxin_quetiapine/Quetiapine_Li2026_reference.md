@@ -31,11 +31,15 @@ Li X, Sale M, Craig J, Nieforth K, Mazur A, Bies RR. Multi-objective optimizatio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_quetiapine v_quetiapine kabs_quetiapine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance estimate lower bound | CL | 8.41 | L/hr |
 | Volume of distribution (clozapine/published) | V | 950.0 | L |
 | First-order absorption rate of the first formulation (ziprasidone/published model) | kabs | 0.5 | h⁻¹ |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_quetiapine/Quetiapine_Li2026_reference/Quetiapine_Li2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -118,16 +122,18 @@ The record provides no extracted values for bioavailability or lag time, implyin
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_quetiapine/Quetiapine_Li2026_reference/Quetiapine_Li2026_reference_modelica.zip" download>Quetiapine_Li2026_reference_modelica.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_quetiapine/Quetiapine_Li2026_reference/Quetiapine_Li2026_reference_fmi.zip" download>Quetiapine_Li2026_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_quetiapine/Quetiapine_Li2026_reference/Quetiapine_Li2026_reference_matlab.zip" download>Quetiapine_Li2026_reference_matlab.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_quetiapine/Quetiapine_Li2026_reference/Quetiapine_Li2026_reference_matlab_simbio.zip" download>Quetiapine_Li2026_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_quetiapine/Quetiapine_Li2026_reference/Quetiapine_Li2026_reference_sbml.zip" download>Quetiapine_Li2026_reference_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_quetiapine/Quetiapine_Li2026_reference/Quetiapine_Li2026_reference_cellml.zip" download>Quetiapine_Li2026_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_quetiapine/Quetiapine_Li2026_reference/Quetiapine_Li2026_reference_modelica.zip" download>Quetiapine_Li2026_reference_modelica.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_quetiapine/Quetiapine_Li2026_reference/Quetiapine_Li2026_reference_fmi.zip" download>Quetiapine_Li2026_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_quetiapine/Quetiapine_Li2026_reference/Quetiapine_Li2026_reference_matlab.zip" download>Quetiapine_Li2026_reference_matlab.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_quetiapine/Quetiapine_Li2026_reference/Quetiapine_Li2026_reference_matlab_simbio.zip" download>Quetiapine_Li2026_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_quetiapine/Quetiapine_Li2026_reference/Quetiapine_Li2026_reference_sbml.zip" download>Quetiapine_Li2026_reference_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_quetiapine/Quetiapine_Li2026_reference/Quetiapine_Li2026_reference_cellml.zip" download>Quetiapine_Li2026_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
 </div></div>
 
 ## Model interface
@@ -182,5 +188,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bquetiapine%5D%20Quetiapine_Li2026_reference&body=Drug%3A%20quetiapine%0ARecord%3A%20Quetiapine_Li2026_reference%0APaper%3A%20Li_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_quetiapine/Quetiapine_Li2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bquetiapine%5D%20Quetiapine_Li2026_reference&amp;body=Drug%3A%20quetiapine%0ARecord%3A%20Quetiapine_Li2026_reference%0APaper%3A%20Li_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_quetiapine%2FQuetiapine_Li2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 23:40 UTC</sub>

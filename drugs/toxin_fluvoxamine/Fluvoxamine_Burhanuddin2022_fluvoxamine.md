@@ -29,6 +29,8 @@ Burhanuddin K, Badhan R. Optimising Fluvoxamine Maternal/Fetal Exposure during G
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_fluvoxamine equation_variable_fluvoxamine fu_fluvoxamine vss_fluvoxamine kp_fluvoxamine kabs_fluvoxamine fab_fluvoxamine tlag_fluvoxamine clmp_fluvoxamine v_fluvoxamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Molecular weight (g/mol) | MW | 318.3 | g/mol |
@@ -41,6 +43,8 @@ Burhanuddin K, Badhan R. Optimising Fluvoxamine Maternal/Fetal Exposure during G
 | Lag time (h) | tlag | 0 | h |
 | CLPDM and CLPDF | CLmp | 0.253 |  |
 | Vz | V | 160.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_fluvoxamine/Fluvoxamine_Burhanuddin2022_fluvoxamine/Fluvoxamine_Burhanuddin2022_fluvoxamine_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -174,6 +178,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -185,5 +190,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfluvoxamine%5D%20Fluvoxamine_Burhanuddin2022_fluvoxamine&body=Drug%3A%20fluvoxamine%0ARecord%3A%20Fluvoxamine_Burhanuddin2022_fluvoxamine%0APaper%3A%20Burhanuddin_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_fluvoxamine/Fluvoxamine_Burhanuddin2022_fluvoxamine%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluvoxamine%5D%20Fluvoxamine_Burhanuddin2022_fluvoxamine&amp;body=Drug%3A%20fluvoxamine%0ARecord%3A%20Fluvoxamine_Burhanuddin2022_fluvoxamine%0APaper%3A%20Burhanuddin_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_fluvoxamine%2FFluvoxamine_Burhanuddin2022_fluvoxamine%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 13:17 UTC</sub>

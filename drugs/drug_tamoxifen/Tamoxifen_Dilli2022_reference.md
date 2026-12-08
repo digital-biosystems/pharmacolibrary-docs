@@ -41,7 +41,7 @@ Dilli Batcha JS, Raju AP, Matcha S, Raj S EA, Udupa KS, Gota V et al. Factors In
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.3). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.1). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,7 +55,7 @@ Dilli Batcha JS, Raju AP, Matcha S, Raj S EA, Udupa KS, Gota V et al. Factors In
 
 A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Extracted — tamoxifen: V1 753 L.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has tamoxifen → endoxifen (metabolism); tamoxifen → n-desmethyltamoxifen (metabolism), the second reading tamoxifen → endoxifen (metabolism); it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has tamoxifen, the second reading unknown; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -110,19 +110,21 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.3 (3/10 fields) | 7 |
+| `gpt-oss-120b` | not confirmed | 0.1 (1/10 fields) | 9 |
 
-<details><summary>7 field discrepancies</summary>
+<details><summary>9 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `model.links` | [['tamoxifen', 'endoxifen', 'metabolism'], ['tamoxifen', 'n-desmethyltamoxifen', 'metabolism']] | [['tamoxifen', 'endoxifen', 'metabolism']] | mismatch |
-| `gpt-oss-120b` | `parameters[schoell et al. 2020 [32]]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[tamoxifen’s volume of distribution (vd) during the steady state in the central compartment for the four-compartment model]` |  | 724 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[tamoxifen’s volume of distribution (vd) during the steady state in the central compartment for the two-compartment model ranged from]` | 753 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[ter heine et al. 2014 [15]]` |  |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[theta_q319_age]` |  |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[theta_q47_age]` |  |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[theta_q47_genotype]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | tamoxifen | unknown | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | tamoxifen | unknown | mismatch |
 
 </details>
 

@@ -47,6 +47,7 @@ It is administered via oral, nasal, intravenous, subcutaneous, sublingual, or in
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Callréus_2002_Uosm](drugs/drug_desmopressin/pd_Callr_us_2002_Uosm.md) | urine osmolarity ← desmopressin · indirect response — drug inhibits the loss of urine osmolarity | — | Callréus T et al., The influence of lithium on the antidiu…, The Journal of pharmacy and… (2002) | [10.1211/002235702320402134](https://doi.org/10.1211/002235702320402134) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Cloesmeijer_2021_PAGE_VWF_Act](drugs/drug_desmopressin/pd_Cloesmeijer_2021_PAGE_VWF_Act.md) | Von Willebrand factor activity ← desmopressin · indirect response — drug stimulates the production of Von Willebrand factor activity | — | Michael E. Cloesmeijer et al., Capped dosing of desmopressin in Von Wi…, PAGE (2021) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Odeberg_2004_urine_osmolality](drugs/drug_desmopressin/pd_Odeberg_2004_urine_osmolality.md) | urine osmolality ← desmopressin · indirect response — drug inhibits the production of urine osmolality | — | Odeberg JM et al., A pharmacokinetic and pharmacodynamic s…, The Journal of pharmacy and… (2004) | [10.1211/0022357044535](https://doi.org/10.1211/0022357044535) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Heijdra_2022_2_VWF_Act](drugs/drug_desmopressin/pd_Heijdra_2022_2_VWF_Act.md) | Von Willebrand factor activity ← desmopressin · indirect response — drug inhibits the loss of Von Willebrand factor activity | ▶ model + simulator | Heijdra JM et al., Quantification of the relationship betw…, Haemophilia : the official… (2022) | [10.1111/hae.14582](https://doi.org/10.1111/hae.14582) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Callréus_1999_Uosm](drugs/drug_desmopressin/pd_Callr_us_1999_Uosm.md) | urine osmolarity ← desmopressin · indirect response — drug inhibits the loss of urine osmolarity | model (no simulator) | Callréus T et al., Indirect-response modeling of desmopres…, Journal of pharmacokinetics… (1999) | [10.1023/a:1023238514015](https://doi.org/10.1023/a:1023238514015) |
@@ -65,7 +66,7 @@ It is administered via oral, nasal, intravenous, subcutaneous, sublingual, or in
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 09:11 | 2:52 | 2/0/0 | 3/3/0 | 0/0/0 | 260,214/20,099 | einfracz / qwen3.8-27b | 6 | 1/5 | 5/1 | 0 |
+| 2026-12-07 11:57 | 0:11 | 2/0/0 | 4/3/0 | 0/0/0 | 7,825/1,428 | einfracz / qwen3.8-27b | 6 | 1/5 | 5/1 | 0 |
 
 ## Coverage
 
@@ -76,18 +77,13 @@ It is administered via oral, nasal, intravenous, subcutaneous, sublingual, or in
 
 ## Full-text requests
 
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Callréus_1999.pdf` | Callréus T et al., Indirect-response modeling of desmopres…, Journal of pharmacokinetics… (1999) | popPK | 10 | [10.1023/a:1023238514015](https://doi.org/10.1023/a:1023238514015) | [10948696](https://pubmed.ncbi.nlm.nih.gov/10948696) | The study reports quantitative PK parameters (CL, Vc, Vss, t1/2) for desmopressin in humans with values explicitly listed in the abstract. |
-| `Dossche_2021.pdf` | Dossche L et al., Desmopressin oral lyophilisate in young…, Archives of disease in chil… (2021) | popPK | 10 | [10.1136/archdischild-2019-318225](https://doi.org/10.1136/archdischild-2019-318225) | [32737054](https://pubmed.ncbi.nlm.nih.gov/32737054) | The paper describes a pharmacokinetic study of desmopressin with relevant parameters (CL/F, Vd/F), but the specific numeric values are not present in the provided abstract text, only the covariate relationships and qualitative findings. |
-| `Guillet_2025.pdf` | Guillet B et al., F8 gene variants influence the response…, Blood (2025) | popPK | 10 | [10.1182/blood.2025029829](https://doi.org/10.1182/blood.2025029829) | [40845131](https://pubmed.ncbi.nlm.nih.gov/40845131) | The study reports a population PK/PD model for Factor VIII (the target compound released by Desmopressin) with specific numeric values for clearance, AUC, and half-life-related metrics in the abstract. |
-| `Michelet_2020.pdf` | Michelet R et al., An Integrated Paediatric Population PK/…, Clinical pharmacokinetics (2020) | popPK | 10 | [10.1007/s40262-019-00798-6](https://doi.org/10.1007/s40262-019-00798-6) | [31347012](https://pubmed.ncbi.nlm.nih.gov/31347012) | The paper describes a population PK/PD model for desmopressin in children, but specific numeric parameter values (CL, V, etc.) are not present in the provided abstract/text evidence. |
-| `Odeberg_2004.pdf` | Odeberg JM et al., A pharmacokinetic and pharmacodynamic s…, The Journal of pharmacy and… (2004) | popPK | 9 | [10.1211/0022357044535](https://doi.org/10.1211/0022357044535) | [15525445](https://pubmed.ncbi.nlm.nih.gov/15525445) | The paper is a PK/PD study of desmopressin in humans reporting two-compartmental analysis parameters, but no specific numeric values (CL, V, etc.) are present in the provided evidence text. |
-| `Heijdra_2022_2.pdf` | Heijdra JM et al., Quantification of the relationship betw…, Haemophilia : the official… (2022) | popPK | 8 | [10.1111/hae.14582](https://doi.org/10.1111/hae.14582) | [35526239](https://pubmed.ncbi.nlm.nih.gov/35526239) | The study describes a population PK model for desmopressin in humans, but specific quantitative PK parameter estimates (CL, V, etc.) are not present in the provided text, focusing instead on PD parameters and simulation outcomes. |
+| `Cloesmeijer_2021_PAGE.pdf` | Michael E. Cloesmeijer et al., Capped dosing of desmopressin in Von Wi…, PAGE (2021) | popPK | 10 |  |  | The paper describes a population PK model for desmopressin in humans, but specific numeric values for Clearance (CL) and Volume (V) are not listed in the text, only qualitative descriptions (allometric scaling, 27% female difference). |
 
-<sub>queue written 2026-10-07 09:09 UTC</sub>
+<sub>queue written 2026-12-07 11:56 UTC</sub>
 
 ## Screened and excluded
 
@@ -95,10 +91,12 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 |---|---|---|---|---|---|
 | popPK | Aldasoro_1997 | irrelevant | 0 | 0 | This is an in-vitro pharmacodynamic study measuring vascular relaxation and receptor mechanisms, not a pharmacokinetic study reporting quantitative disposition parameters like clearance or volume. |
 | popPK | Callréus_2002 | irrelevant | 2 | 0 | The study focuses on pharmacodynamic effects (antidiuresis) and interaction with lithium, without reporting quantitative pharmacokinetic parameters like clearance or volume for desmopressin. |
+| popPK | Cloesmeijer_2021_PAGE | relevant | 10 | 4 | The paper describes a population PK model for desmopressin in humans, but specific numeric values for Clearance (CL) and Volume (V) are not listed in the text, only qualitative descriptions (allometric scaling, 27% female difference). |
 | popPK | Dossche_2021 | relevant | 10 | 2 | The paper describes a pharmacokinetic study of desmopressin with relevant parameters (CL/F, Vd/F), but the specific numeric values are not present in the provided abstract text, only the covariate relationships and qualitative findings. |
 | popPK | Heijdra_2017 | irrelevant | 2 | 0 | The paper is a review of von Willebrand disease management that discusses desmopressin's mechanism and general use, but it does not report quantitative pharmacokinetic disposition parameters (e.g., clearance, volume, half-life) for desmopressin itself. |
 | popPK | Heijdra_2022 | irrelevant | 2 | 0 | This is a study protocol for a future trial to validate PK models, and it does not report original quantitative PK parameter values for desmopressin itself (it models VWF/FVIII response); any existing model parameters are in unpublished or referenced external sources. |
 | popPK | Heijdra_2022_2 | relevant | 8 | 2 | The study describes a population PK model for desmopressin in humans, but specific quantitative PK parameter estimates (CL, V, etc.) are not present in the provided text, focusing instead on PD parameters and simulation outcomes. |
+| popPK | Huang_2022_PAGE_2 | irrelevant | 1 | 0 | This is a methodology paper on model development tools (dTBS/AMD) that uses desmopressin data only as one of ten datasets to test software, and no specific PK parameter values (CL, V, ka, etc.) are reported in the evidence. |
 | popPK | Juul_2013 | irrelevant | 1 | 0 | The study reports PK/PD delay and effect variability but lacks quantitative compartmental PK parameters (clearance, volume, half-life) for desmopressin. |
 | popPK | Michelet_2018 | irrelevant | 2 | 0 | The study focuses on pharmacodynamic parameters (IC50, urine osmolality) and qualitative PK/PD modeling, without reporting specific numeric PK disposition parameters (CL, V, t1/2) for desmopressin. |
 | popPK | Michelet_2020 | relevant | 10 | 2 | The paper describes a population PK/PD model for desmopressin in children, but specific numeric parameter values (CL, V, etc.) are not present in the provided abstract/text evidence. |

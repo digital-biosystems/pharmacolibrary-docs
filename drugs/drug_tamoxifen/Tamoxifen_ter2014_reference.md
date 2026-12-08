@@ -53,7 +53,7 @@ ter Heine R, Binkhorst L, de Graan AJ, de Bruijn P, Beijnen JH, Mathijssen RH et
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.038). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -67,7 +67,7 @@ ter Heine R, Binkhorst L, de Graan AJ, de Bruijn P, Beijnen JH, Mathijssen RH et
 
 None of the extracted parameters is tamoxifen's own; they describe dextromethorphan, dextrorphan, 3-hydroxymorphinan and 3-methoxymorphinan. Extracted — dextromethorphan: V1 188 l, V2 1.66e+03 l, kabs 0.213 h -1, tlag 0.369 h, Q 415 l h -1, Q2 200 l h -1; dextrorphan: CL 1.56e+03 l h -1; 3-hydroxymorphinan: CL 362 l h -1, kel 1.11 h -1; 3-methoxymorphinan: CL 44.7 l h -1, kel 13.4 h -1.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has tamoxifen, dextromethorphan, the second reading tamoxifen; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has tamoxifen, dextromethorphan, the second reading tamoxifen; it also differs on 24 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -133,21 +133,35 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.667 (22/33 fields) | 11 |
+| `gpt-oss-120b` | not confirmed | 0.038 (1/26 fields) | 25 |
 
-<details><summary>11 field discrepancies</summary>
+<details><summary>25 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cl2d6,1].parameter_id` | Q22 | Q370 | mismatch |
-| `gpt-oss-120b` | `parameters[cl2d6,2].parameter_id` | Q22 | Q370 | mismatch |
-| `gpt-oss-120b` | `parameters[cl3a4,1].parameter_id` | Q22 | Q370 | mismatch |
+| `gpt-oss-120b` | `model.links` | [['tamoxifen', 'endoxifen', 'metabolism'], ['dextromethorphan', 'dextrorphan', 'metabolism'], ['dextromethorphan', '3-methoxymorphinan', 'metabolism'], ['dextrorphan', '3-hydroxymorphinan', 'metabolism'], ['3-methoxymorphinan', '3-hydroxymorphinan', 'metabolism']] | [] | mismatch |
+| `gpt-oss-120b` | `parameters[central vd dextromethorphan]` |  | 188 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[central vd dextromethorphan]` | 188 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl2d6,1]` |  | 1560 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl2d6,1]` | 1560 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl2d6,2]` | 362 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl3a4,1]` | 44.7 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[clhm]` |  | 5730 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k57]` | 1.11 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k12]` |  | 0.213 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k12]` | 0.213 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[k57]` |  | 1.11 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k68].parameter_id` | Q47 | Q305 | mismatch |
+| `gpt-oss-120b` | `parameters[k57]` | 1.11 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k68]` |  | 13.4 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k68]` | 13.4 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[k75]` |  | 0.0815 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k86]` |  | 0.0637 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[peripheral vd dextromethorphan]` |  | 1660 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[peripheral vd dextromethorphan]` | 1660 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[q1]` |  | 415 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[q1]` | 415 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[q2]` |  | 200 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[q2]` | 200 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[tlag]` |  | 0.369 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[tlag]` | 0.369 |  | only_one_extracted |
 | `gpt-oss-120b` | `screen.dose_compound` | tamoxifen, dextromethorphan | tamoxifen | mismatch |
 | `gpt-oss-120b` | `screen.primary_analyte` | tamoxifen, endoxifen | tamoxifen | mismatch |
 

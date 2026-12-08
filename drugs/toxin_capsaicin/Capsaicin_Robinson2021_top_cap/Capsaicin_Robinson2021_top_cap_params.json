@@ -12,6 +12,18 @@
  "paper_doses_mg": [
   3.381
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Robinson_2021:other_prose",
+    "value_si": 1.543e-06
+   },
+   {
+    "source": "Robinson_2021:prose",
+    "value_si": 0.00109
+   }
+  ]
+ },
  "parameters": {
   "A[1]": 1.0,
   "MM": 0.305418,

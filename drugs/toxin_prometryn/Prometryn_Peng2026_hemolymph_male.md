@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record was rejected because the apparent clearance unit, kg/h, dimensionally conflicts with the mass/length cubed volume dimension implied by the AUC parameters.
 
 <div class="pk-model-meta" hidden drug="Prometryn" model-id="Prometryn_Peng2026_hemolymph_male" status="rejected" stale="false" population="red swamp crayfish (Procambarus clarkii)" measured-compound="Prometryn" parameterization="apparent" topology="1C"></div>
 
@@ -59,9 +59,13 @@ Peng J, Wan Y, Yu Y, Mao T, Zhou J, Zhang L et al. Comprehensive assessment of p
 
 ### Reviewer guidance
 
+**The record was rejected because the apparent clearance unit, kg/h, dimensionally conflicts with the mass/length cubed volume dimension implied by the AUC parameters.**
+
+The extracted clearance value is 0.0010 kg/h, while the AUC and Cmax parameters are reported in mass-per-mass units (h·µg/kg and µg/kg). The system flagged a dimension mismatch, indicating that the clearance unit does not align with the volume-based dimensions derived from the other pharmacokinetic parameters. Extracted — prometryn: kel 0.0983 1/h, t1/2z 7.05 h, tmax 8 h, Cmax 390 µg/kg, AUCt 9.15e+03 h·μg/kg, AUC∞ 9.18e+03 h·μg/kg, AUC/dose 956 h·μg·kg/L/mg, AUC%ext 0.343, … (+2).
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

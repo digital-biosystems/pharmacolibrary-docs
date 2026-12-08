@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Benzyl cinnamate concentration acts on fourth-stage *Aedes aegypti* larval mortality, measured 24 h after exposure; the reported LC50 is 0.55 mM (0.13 mg/mL in the record). The paper gives no specific pharmacodynamic mechanism, noting only that molecular modeling suggests a multi-target mechanism.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Araújo_2020`
 - **model family:** `unknown`
 - **driver:** `conc_no_pk`
@@ -53,6 +57,7 @@ Araújo MO et al., Larvicidal Activity of Cinnamic Acid De…, Molecules (Basel,
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

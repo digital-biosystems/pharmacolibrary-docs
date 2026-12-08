@@ -1,0 +1,38 @@
+{
+ "dose_source": "library default",
+ "model_id": "Panobinostat_Savelieva2015_nlmixr2lib_allometric",
+ "molar_masses": {
+  "central.C": 0.349434
+ },
+ "note": "Values for the shared PK_3C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 8.009166666666666e-06,
+  "F": 0.194,
+  "MM": 0.349434,
+  "Tlag": 583.2,
+  "VdPerKg": 0.0004408857142857143,
+  "Vdp2PerKg": 0.011474185714285715,
+  "VdpPerKg": 0.0010267714285714285,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 9.097499999999999e-06,
+  "k13": 8.635555555555555e-06,
+  "k21": 9.097499999999999e-06,
+  "k31": 8.635555555555555e-06,
+  "ka": 0.00011666666666666667,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 4155.511022044088
+ },
+ "reference_peaks": {
+  "central.C": 6.732322794615064e-05
+ },
+ "stop_time": 86400.0,
+ "template": "PK_3C_enteral",
+ "template_fmu": "PK_3C_enteral.fmu"
+}

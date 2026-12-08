@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N01B&quot;,&quot;href&quot;:&quot;atc/N01B.md&quot;},{&quot;label&quot;:&quot;bupivacaine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bupivacaine_Venkatachalam2022_reference&quot;,&quot;label&quot;:&quot;Venkatachalam_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_bupivacaine/Bupivacaine_Venkatachalam2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Storgaard_2024_WDT&quot;,&quot;label&quot;:&quot;Storgaard_2024 \u00b7 WDT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_bupivacaine/pd_Storgaard_2024_WDT.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bupivacaine_Venkatachalam2022_reference&quot;,&quot;label&quot;:&quot;Venkatachalam_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_bupivacaine/Bupivacaine_Venkatachalam2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Storgaard_2024_WDT&quot;,&quot;label&quot;:&quot;Storgaard_2024 \u00b7 WDT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_bupivacaine/pd_Storgaard_2024_WDT.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Storgaard_2024_PAGE_WDT&quot;,&quot;label&quot;:&quot;Storgaard_2024_PAGE \u00b7 WDT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_bupivacaine/pd_Storgaard_2024_PAGE_WDT.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
 
 # bupivacaine
 
@@ -21,7 +21,7 @@ Bupivacaine is an amide local anesthetic used to manage pain. It is administered
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| bupivacaine | parent | 288.428 | C18H28N2O | DrugBank | [2474](https://pubchem.ncbi.nlm.nih.gov/compound/2474) | Araneda_2025, Eljebari_2014, Smeijsters_2025_PAGE, Storgaard_2024 |
+| bupivacaine | parent | 288.428 | C18H28N2O | DrugBank | [2474](https://pubchem.ncbi.nlm.nih.gov/compound/2474) | Araneda_2025, Eljebari_2014, Smeijsters_2025_PAGE, Storgaard_2024, Storgaard_2024_PAGE |
 | levobupivacaine | metabolite | 288.435 | C18H28N2O | PubChem | [92253](https://pubchem.ncbi.nlm.nih.gov/compound/92253) | Araneda_2025 |
 
 ## Start here
@@ -45,6 +45,7 @@ Bupivacaine is an amide local anesthetic used to manage pain. It is administered
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Eljebari_2014_reference](drugs/drug_bupivacaine/Bupivacaine_Eljebari2014_reference.md) | — | 1-compartment (no model) | 6 | Eljebari H et al., Population pharmacokinetics of bupivaca…, Indian journal of pharmacol… (2014) | [10.4103/0253-7613.129318](https://doi.org/10.4103/0253-7613.129318) |
 | <span class="pk-rf" hidden data-species="cattle" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (cattle), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cattle</span><br><sub>blocking: param_derived: model built from a non-compartmental / descriptive PK analysis,…</sub> | [Venkatachalam_2022_reference](drugs/drug_bupivacaine/Bupivacaine_Venkatachalam2022_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Venkatachalam D et al., Pharmacokinetics and efficacy of a nove…, Frontiers in veterinary sci… (2022) | [10.3389/fvets.2022.1060951](https://doi.org/10.3389/fvets.2022.1060951) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Storgaard_2024_reference](drugs/drug_bupivacaine/Bupivacaine_Storgaard2024_reference.md) | — | 1-compartment (no model) | 0 | Storgaard IK et al., Population pharmacokinetic-pharmacodyna…, Basic & clinical pharmacolo… (2024) | [10.1111/bcpt.14004](https://doi.org/10.1111/bcpt.14004) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Storgaard_2024_PAGE_reference](drugs/drug_bupivacaine/Bupivacaine_Storgaard2024_reference.md) | — | 1-compartment (no model) | 1 | Ida Klitzing Storgaard et al., Population pharmacokinetic-pharmacodyna…, PAGE (2024) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -57,6 +58,7 @@ Bupivacaine is an amide local anesthetic used to manage pain. It is administered
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Punke_2003_mp](drugs/drug_bupivacaine/pd_Punke_2003_mp.md) | membrane potential ← bupivacaine · direct sigmoid Emax (Hill) effect | — | Punke MA et al., Inhibition of human TREK-1 channels by…, Anesthesia and analgesia (2003) | [10.1213/01.ANE.0000062524.90936.1F](https://doi.org/10.1213/01.ANE.0000062524.90936.1F) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Schnider_1996_level_of_central_neural_blockade](drugs/drug_bupivacaine/pd_Schnider_1996_level_of_central_neural_blockade.md) | level of central neural blockade ← bupivacaine · direct Emax (saturable) effect | — | Schnider TW et al., Population pharmacodynamic modeling and…, Anesthesiology (1996) | [10.1097/00000542-199609000-00009](https://doi.org/10.1097/00000542-199609000-00009) |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Storgaard_2024_WDT](drugs/drug_bupivacaine/pd_Storgaard_2024_WDT.md) | warmth detection threshold ← bupivacaine · direct linear effect | ▶ model + simulator | Storgaard IK et al., Population pharmacokinetic-pharmacodyna…, Basic & clinical pharmacolo… (2024) | [10.1111/bcpt.14004](https://doi.org/10.1111/bcpt.14004) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Storgaard_2024_PAGE_WDT](drugs/drug_bupivacaine/pd_Storgaard_2024_PAGE_WDT.md) | Warmth detection threshold ← bupivacaine · direct linear effect | ▶ model + simulator | Ida Klitzing Storgaard et al., Population pharmacokinetic-pharmacodyna…, PAGE (2024) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [He_2026_Block_success](drugs/drug_bupivacaine/pd_He_2026_Block_success.md) | Block success ← liposomal bupivacaine · categorical (graded) response model | — | He T et al., Median effective concentration of lipos…, BMC anesthesiology (2026) | [10.1186/s12871-026-03834-8](https://doi.org/10.1186/s12871-026-03834-8) |
 
 <details class="legend">
@@ -71,13 +73,13 @@ Bupivacaine is an amide local anesthetic used to manage pain. It is administered
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 01:58 | 0:17 | 4/1/0 | 8/0/0 | 0/0/0 | 10,919/2,979 | einfracz / qwen3.8-27b | 7 | 1/6 | 7/0 | 0 |
+| 2026-12-07 05:47 | 0:34 | 4/2/0 | 9/0/0 | 0/0/0 | 14,855/5,297 | einfracz / qwen3.8-27b | 7 | 1/6 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 103 matched, 20 returned
-- **screened:** 5  ·  **relevant:** 5
-- **records:** 5  ·  extracted 1  ·  needs review 3  ·  rejected 1  ·  stale 0
+- **screened:** 6  ·  **relevant:** 6
+- **records:** 6  ·  extracted 1  ·  needs review 3  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -86,9 +88,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Smeijsters_2025_PAGE.pdf` | Erin H. Smeijsters et al., Population pharmacokinetic model for a…, PAGE (2025) | popPK | 10 |  |  | The paper presents a population pharmacokinetic model for bupivacaine in sheep, with specific numeric values for clearance (35.2 L/h), volume of distribution (435 L), and absorption rate constants provided directly in the text. |
+| `Storgaard_2024_PAGE.pdf` | Ida Klitzing Storgaard et al., Population pharmacokinetic-pharmacodyna…, PAGE (2024) | popPK | 10 |  |  | The study reports quantitative population pharmacokinetic parameters, including apparent clearance (35.4 L/h) and absorption rate constants, for bupivacaine in humans. |
 
-<sub>queue written 2026-12-07 01:58 UTC</sub>
+<sub>queue written 2026-12-07 05:46 UTC</sub>
 
 ## Screened and excluded
 
@@ -115,4 +117,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbupivacaine%5D&amp;body=Drug%3A%20bupivacaine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bupivacaine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-07 01:58 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 05:46 UTC</sub>

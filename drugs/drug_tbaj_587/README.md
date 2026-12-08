@@ -20,7 +20,14 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Leding_2025_PAGE_reference](drugs/drug_tbaj_587/Tbaj587_Leding2025_reference.md) | — | general linear (no model) | 2 | Albin Leding et al., Early phase 2a dose recommendation for…, PAGE (2025) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints pa…</sub><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Leding_2025_PAGE_reference](drugs/drug_tbaj_587/Tbaj587_Leding2025_reference.md) | — | general linear (no model) | 1 | Albin Leding et al., Early phase 2a dose recommendation for…, PAGE (2025) | — |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span> | [Grandoni_2022_PAGE_F](drugs/drug_tbaj_587/pd_Grandoni_2022_PAGE_F.md) | fast-growing bacteria (F) subpopulation biomarker turnover ← TBAJ-587 | — | Silvia Grandoni et al., Antitubercular effects of TBAJ-587 a ne…, PAGE (2022) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span> | [Grandoni_2022_PAGE_S](drugs/drug_tbaj_587/pd_Grandoni_2022_PAGE_S.md) | slow-growing bacteria (S) subpopulation biomarker turnover ← TBAJ-587 | — | Silvia Grandoni et al., Antitubercular effects of TBAJ-587 a ne…, PAGE (2022) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -34,13 +41,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:22 | 0:27 | 0/1/0 | 0/0/0 | 0/0/0 | 15,474/5,010 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 11:11 | 0:17 | 1/0/0 | 2/0/0 | 0/0/0 | 7,954/2,586 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -49,16 +56,19 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Leding_2025_PAGE.pdf` | Albin Leding et al., Early phase 2a dose recommendation for…, PAGE (2025) | popPK | 10 |  |  | The paper reports a population PK model for TBAJ-587 in humans with specific numeric values for apparent clearance and predicted AUC, but full parameter estimates (V, Q, half-lives) are not explicitly listed in the text. |
+| `Grandoni_2022_PAGE.pdf` | Silvia Grandoni et al., Antitubercular effects of TBAJ-587 a ne…, PAGE (2022) | popPK | 9 |  |  | The paper is a pharmacokinetic and antibacterial modeling study for tbaj_587, but specific quantitative disposition parameters (CL, V, Q) are not listed in the text; only in vivo exposure ($C_{ss,avg}$) and efficacy parameters (IC50, Emax) are provided, with PK model details likely in supplementary material or figures. |
 
-<sub>queue written 2026-12-07 03:21 UTC</sub>
+<sub>queue written 2026-12-07 11:11 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Boaretti_2026_PAGE | relevant | 8 | 0 | The paper describes a population PK/PBPK model for TBAJ-587 in rabbits and reports that parameter estimates (including clearance and absorption rates) were generated, but the specific numeric values are not present in the provided text. |
+| popPK | Ernest_2022_PAGE | relevant | 9 | 1 | The study describes a pharmacokinetic model for TBAJ-587 in rabbits, but the specific quantitative parameter values (CL, V, etc.) are not listed in the text; the abstract only summarizes concentration outcomes and model descriptions. |
+| popPK | Grandoni_2022_PAGE | relevant | 9 | 2 | The paper is a pharmacokinetic and antibacterial modeling study for tbaj_587, but specific quantitative disposition parameters (CL, V, Q) are not listed in the text; only in vivo exposure ($C_{ss,avg}$) and efficacy parameters (IC50, Emax) are provided, with PK model details likely in supplementary material or figures. |
 | popPK | Leding_2026_PAGE | irrelevant | 2 | 0 | The paper focuses on translational pharmacodynamic (PD) modeling and efficacy prediction, using PK data from a separate reference without reporting specific quantitative PK parameter values (CL, V, Q) in the provided text. |
+| popPK | Yang_2024_PAGE | irrelevant | 1 | 0 | This is a translational modeling poster describing the prediction of clinical efficacy using mouse PK data and a referenced human PK model, but it does not report any specific quantitative population pharmacokinetic parameter values (e.g., CL, V) for TBAJ-587. |
 
 
 </details>

@@ -54,6 +54,7 @@ Glycopyrronium is a muscarinic antagonist used to treat peptic ulcer disease and
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Penttilä_2001_HF_CCV](drugs/drug_glycopyrronium/pd_Penttil_2001_HF_CCV.md) | Hayano index of the high frequency variability of RRI (HF CCV) ← glycopyrrolate · direct sigmoid Emax (Hill) effect | — | Penttilä J et al., Pharmacokinetic-pharmacodynamic model f…, European journal of clinica… (2001) | [10.1007/s002280100288](https://doi.org/10.1007/s002280100288) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Penttilä_2001_RRI](drugs/drug_glycopyrronium/pd_Penttil_2001_RRI.md) | mean R-R interval (RRI) ← glycopyrrolate · direct sigmoid Emax (Hill) effect | — | Penttilä J et al., Pharmacokinetic-pharmacodynamic model f…, European journal of clinica… (2001) | [10.1007/s002280100288](https://doi.org/10.1007/s002280100288) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Vasyutin_2022_PAGE_HR](drugs/drug_glycopyrronium/pd_Vasyutin_2022_PAGE_HR.md) | Heart rate ← glycopyrrolate · direct linear effect | — | Igor Vasyutin et al., Deciphering the mechanisms of drug effe…, PAGE (2022) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -67,7 +68,7 @@ Glycopyrronium is a muscarinic antagonist used to treat peptic ulcer disease and
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 19:33 | 2:17 | 4/4/0 | 2/0/0 | 0/0/0 | 194,545/17,551 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 0 |
+| 2026-12-07 14:22 | 0:00 | 4/4/0 | 3/0/0 | 0/0/0 | 1,829/77 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 0 |
 
 ## Coverage
 
@@ -78,16 +79,13 @@ Glycopyrronium is a muscarinic antagonist used to treat peptic ulcer disease and
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Rumpler_2014_2.pdf` | Rumpler MJ et al., The pharmacokinetics of glycopyrrolate…, Journal of veterinary pharm… (2014) | popPK | 10 | [10.1111/jvp.12085](https://doi.org/10.1111/jvp.12085) | [24325462](https://pubmed.ncbi.nlm.nih.gov/24325462) | The paper provides explicit quantitative pharmacokinetic parameters (clearance, volume of distribution) for glycopyrrolate (glycopyrronium) in a three-compartment model. |
-| `Demin_2016.pdf` | Demin I et al., Population pharmacokinetics of IND/GLY…, International journal of cl… (2016) | popPK | 9 | [10.5414/CP202558](https://doi.org/10.5414/CP202558) | [27049057](https://pubmed.ncbi.nlm.nih.gov/27049057) | The study describes a population pharmacokinetic model for glycopyrronium in COPD patients and identifies covariates, but specific numeric parameter values (e.g., clearance, volume) are not present in the provided abstract. |
-| `Sechaud_2016.pdf` | Sechaud R et al., Pharmacokinetics of Glycopyrronium Foll…, European journal of drug me… (2016) | popPK | 9 | [10.1007/s13318-015-0300-7](https://doi.org/10.1007/s13318-015-0300-7) | [26428357](https://pubmed.ncbi.nlm.nih.gov/26428357) | The study reports quantitative non-compartmental pharmacokinetic parameters (Tmax, accumulation ratios, effective half-life) for glycopyrronium in humans, but it explicitly states that the elimination half-life (T1/2) was not reported, limiting the completeness of standard disposition parameters. |
-| `Penttilä_2001.pdf` | Penttilä J et al., Pharmacokinetic-pharmacodynamic model f…, European journal of clinica… (2001) | popPK | 5 | [10.1007/s002280100288](https://doi.org/10.1007/s002280100288) | [11417448](https://pubmed.ncbi.nlm.nih.gov/11417448) | The study develops a 3-compartment PK model for glycopyrrolate (glycopyrronium) in humans, but the provided evidence text only explicitly lists the PD parameters (EC50, t1/2 ke0, gamma) and qualitative descriptions, omitting the specific numeric values for clearance, volume, or half-life. |
+| `Kragh_2019_PAGE.pdf` | Åsa M Kragh et al., Population pharmacokinetic analysis of…, PAGE (2019) | popPK | 9 |  |  | The paper describes a population PK model for glycopyrronium in humans but only provides qualitative covariate descriptions and relative simulation changes, with no explicit numeric parameter values (CL, V, ka) present in the text. |
 
-<sub>queue written 2026-10-07 19:31 UTC</sub>
+<sub>queue written 2026-12-07 14:22 UTC</sub>
 
 ## Screened and excluded
 
@@ -99,6 +97,7 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Gong_2022 | irrelevant | 0 | 0 | This is a pharmacodynamic model-based meta-analysis focusing on lung function efficacy (FEV1), not a pharmacokinetic study, and contains no PK parameters for glycopyrronium. |
 | popPK | Herbert_2019 | irrelevant | 0 | 0 | The study reports pharmacodynamic efficacy (EC50 values) of glycopyrrolate in an in vitro organ slice model, not pharmacokinetic parameters. |
 | popPK | Jaklitsch_1990 | irrelevant | 0 | 0 | The paper is a simulation study of neuromuscular blocking agents where glycopyrrolate is only a co-administered anticholinergic agent, and no PK parameters for glycopyrronium are reported. |
+| popPK | Kragh_2019_PAGE | relevant | 9 | 2 | The paper describes a population PK model for glycopyrronium in humans but only provides qualitative covariate descriptions and relative simulation changes, with no explicit numeric parameter values (CL, V, ka) present in the text. |
 | popPK | Kume_2018 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological mechanism investigation in guinea pig trachealis, not a pharmacokinetic study, and contains no disposition parameters for glycopyrronium. |
 | popPK | Lau_1992 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological investigation of receptor interactions and does not report pharmacokinetic parameters like clearance or volume of distribution. |
 | popPK | Mathioudakis_2026 | irrelevant | 0 | 0 | The paper reports on exacerbation risk and discontinuation effects in a clinical trial, containing no pharmacokinetic parameters. |
@@ -106,6 +105,7 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Rumpler_2014 | irrelevant | 2 | 0 | The study describes the pharmacokinetics of glycopyrrolate in horses, but no quantitative numeric parameters (CL, V, t1/2, ka) are present in the provided text. |
 | popPK | Sechaud_2016 | relevant | 9 | 2 | The study reports quantitative non-compartmental pharmacokinetic parameters (Tmax, accumulation ratios, effective half-life) for glycopyrronium in humans, but it explicitly states that the elimination half-life (T1/2) was not reported, limiting the completeness of standard disposition parameters. |
 | popPK | Trifilieff_2015 | irrelevant | 3 | 0 | The study focuses on integrated pharmacodynamic and safety models (receptor occupancy, therapeutic indices) in rats rather than quantitative population pharmacokinetic parameter estimation (e.g., clearance, volume). |
+| popPK | Vasyutin_2022_PAGE | irrelevant | 4 | 1 | The study focuses on pharmacodynamic validation of cardiovascular effects, reporting PK parameters for glycopyrrolate (a different drug from glycopyrronium) only as input for a semi-mechanistic model, without providing explicit numeric disposition parameters in the text. |
 | popPK | Venkatasamy_2016 | irrelevant | 0 | 0 | This is an in vitro mechanistic study on guinea pig smooth muscle where glycopyrrolate is used only as a comparator for bronchodilation, not for pharmacokinetic analysis. |
 
 

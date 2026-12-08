@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;cis-1,3-Dichloropropene&quot;,&quot;href&quot;:&quot;drugs/toxin_cis_13_dichloropropene/&quot;},{&quot;label&quot;:&quot;Fisher_1989 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cis13Dichloropropene_Fisher1989_reference&quot;,&quot;label&quot;:&quot;Fisher_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Fisher1989_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Cis13Dichloropropene_Bartels2004_reference&quot;,&quot;label&quot;:&quot;Bartels_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Bartels2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cis13Dichloropropene_Bartels2004_reference&quot;,&quot;label&quot;:&quot;Bartels_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Bartels2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cis13Dichloropropene_Fisher1989_reference&quot;,&quot;label&quot;:&quot;Fisher_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Fisher1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # cis-1,3-Dichloropropene — `Cis13Dichloropropene_Fisher1989_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> The cis-1,3-dichloropropene elimination half-life of 17 h was disputed by a second reader during the review process.
 
-<div class="pk-model-meta" hidden drug="cis-1,3-Dichloropropene" model-id="Cis13Dichloropropene_Fisher1989_reference" status="extracted" stale="false" population="rats" measured-compound="S-[3-chloroprop-2-enyl]glutathione" parameterization="mechanistic" topology="retention"></div>
+<div class="pk-model-meta" hidden drug="cis-1,3-Dichloropropene" model-id="Cis13Dichloropropene_Fisher1989_reference" status="needs_review" stale="false" population="rats" measured-compound="S-[3-chloroprop-2-enyl]glutathione" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Fisher GD, Kilgore WW. Pharmacokinetics of S-[3-chloroprop-2-enyl]glutathione in rats following acute inhalation exposure to 1,3-dichloropropene. Xenobiotica; the fate of foreign compounds in biological systems 19(3):269–278 (1989).
@@ -31,6 +31,8 @@ Fisher GD, Kilgore WW. Pharmacokinetics of S-[3-chloroprop-2-enyl]glutathione in
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_s_3_chloroprop_2_enyl_glutathione"></div>
 
 | label | parameter | value | unit |
@@ -41,7 +43,7 @@ Fisher GD, Kilgore WW. Pharmacokinetics of S-[3-chloroprop-2-enyl]glutathione in
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.8). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.8). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,9 +53,13 @@ Fisher GD, Kilgore WW. Pharmacokinetics of S-[3-chloroprop-2-enyl]glutathione in
 
 ### Reviewer guidance
 
+**The cis-1,3-dichloropropene elimination half-life of 17 h was disputed by a second reader during the review process.**
+
+The record relied on abstract-only data, using summary statistics instead of a fitted model. A cross-check found one reader disagreed with the verdict, resulting in an agreement score of 0.8. This disagreement specifically concerned the identification of the primary analyte as S-[3-chloroprop-2-enyl]glutathione. Extracted — cis 13 dichloropropene: t1/2z 17 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has S-[3-chloroprop-2-enyl]glutathione, the second reading S-[3-chloroprop-2-enyl]glutathione (GSCP). That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 
@@ -118,6 +124,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q57 | pass | [time] |  | ['Fisher_1989:abstract'] |
 | C8_topology | pass |  |  |  |
 
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | retainedFraction (measured=S-[3-chloroprop-2-enyl]glutathione) | retainedFraction |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.8 (4 of 5 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.8 | cross-check contradicted by a second reader: verdict disputed; agreement 0.8 (4 of 5 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -138,6 +156,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Fisher1989_reference/Cis13Dichloropropene_Fisher1989_reference_sbml.zip" download>Cis13Dichloropropene_Fisher1989_reference_sbml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_cis_13_dichloropropene/Cis13Dichloropropene_Fisher1989_reference/Cis13Dichloropropene_Fisher1989_reference_cellml.zip" download>Cis13Dichloropropene_Fisher1989_reference_cellml.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

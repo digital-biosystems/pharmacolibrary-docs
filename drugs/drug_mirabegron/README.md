@@ -20,7 +20,7 @@ Mirabegron is a beta-3 adrenergic receptor agonist used to treat overactive blad
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| mirabegron | parent | 396.506 | C21H24N4O2S | DrugBank | [9865528](https://pubchem.ncbi.nlm.nih.gov/compound/9865528) | Rittig_2020 |
+| mirabegron | parent | 396.506 | C21H24N4O2S | DrugBank | [9865528](https://pubchem.ncbi.nlm.nih.gov/compound/9865528) | RiberaArmengol_2022_PAGE, RiberaArmengol_2023_PAGE, Rittig_2020 |
 
 ## Parameters across studies
 
@@ -32,12 +32,14 @@ Mirabegron is a beta-3 adrenergic receptor agonist used to treat overactive blad
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [RiberaArmengol_2023_PAGE_reference](drugs/drug_mirabegron/Mirabegron_RiberaArmengol2023_reference.md) | — | 1-compartment (no model) | 4 | Mar Ribera Armengol et al., Application of Structural Identifiabili…, PAGE (2023) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Rittig_2020_study_1_cohort_1_adolescents_low_dose_fed_tablets](drugs/drug_mirabegron/Mirabegron_Rittig2020_study_1_cohort_1_adolescents_low_dose.md) | — | 1-compartment (no model) | 1 | Rittig S et al., The pharmacokinetics, safety, and toler…, Journal of pediatric urology (2020) | [10.1016/j.jpurol.2019.10.009](https://doi.org/10.1016/j.jpurol.2019.10.009) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [↳ study_1_cohort_2_children_low_dose_fed_tablets](drugs/drug_mirabegron/Mirabegron_Rittig2020_study_1_cohort_2_children_low_dose_fed.md) | — | 1-compartment (no model) | 1 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [↳ study_1_cohort_3_adolescents_high_dose_fed_tablets](drugs/drug_mirabegron/Mirabegron_Rittig2020_study_1_cohort_3_adolescents_high_dose.md) | — | 1-compartment (no model) | 1 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [↳ study_1_cohort_4_children_high_dose_fed_tablets](drugs/drug_mirabegron/Mirabegron_Rittig2020_study_1_cohort_4_children_high_dose_fe.md) | — | 1-compartment (no model) | 1 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [↳ study_1_cohort_5_children_high_dose_fast_tablets](drugs/drug_mirabegron/Mirabegron_Rittig2020_study_1_cohort_5_children_high_dose_fa.md) | — | 1-compartment (no model) | 1 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [↳ study_2_cohort_6_high_dose_fed_oral_suspension](drugs/drug_mirabegron/Mirabegron_Rittig2020_study_2_cohort_6_high_dose_fed_oral_su.md) | — | 1-compartment (no model) | 1 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [RiberaArmengol_2022_PAGE_reference](drugs/drug_mirabegron/Mirabegron_RiberaArmengol2022_reference.md) | — | 1-compartment (no model) | 6 | Mar Ribera Armengol et al., A perspective on the kinetics of the or…, PAGE (2022) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -57,14 +59,24 @@ Mirabegron is a beta-3 adrenergic receptor agonist used to treat overactive blad
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 09:39 | 6:03 | 6/0/0 | 1/0/0 | 0/0/0 | 259,609/19,554 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 0 |
+| 2026-12-07 10:46 | 0:41 | 7/1/0 | 1/0/0 | 0/0/0 | 27,123/6,436 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 12 matched, 12 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 6  ·  extracted 0  ·  needs review 6  ·  rejected 0  ·  stale 0
+- **screened:** 3  ·  **relevant:** 3
+- **records:** 8  ·  extracted 1  ·  needs review 6  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `RiberaArmengol_2022_PAGE.pdf` | Mar Ribera Armengol et al., A perspective on the kinetics of the or…, PAGE (2022) | popPK | 10 |  |  | The paper reports a population pharmacokinetic model for mirabegron with specific numeric values for absorption rates, elimination rate, and plasma volume in the results section. |
+
+<sub>queue written 2026-12-07 10:45 UTC</sub>
 
 ## Screened and excluded
 
@@ -87,4 +99,4 @@ Mirabegron is a beta-3 adrenergic receptor agonist used to treat overactive blad
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmirabegron%5D&amp;body=Drug%3A%20mirabegron%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mirabegron%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 09:34 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 10:45 UTC</sub>

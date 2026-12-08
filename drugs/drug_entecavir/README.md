@@ -32,6 +32,8 @@ Entecavir is an antiviral medication in the nucleoside reverse transcriptase inh
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Chan_2015_ACoP_2_HBV_DNA](drugs/drug_entecavir/pd_Chan_2015_ACoP_2_HBV_DNA.md) | HBV DNA viral load ← entecavir · direct Emax (saturable) effect | — | Phyllis Chan et al., Population Pharmacokinetic and Pharmaco… (2015) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from keyword rules on the title and abstract — no LLM answer yet).">mouse</span> | [Gonçalves_2018_PAGE_viremia](drugs/drug_entecavir/pd_Gon_alves_2018_PAGE_viremia.md) | HBV DNA ← entecavir · disease-progression model | — | Antonio Gonçalves et al., Modelling hepatitis B kinetics in mice…, PAGE (2018) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Kumamoto_2023_CC50](drugs/drug_entecavir/pd_Kumamoto_2023_CC50.md) | cytotoxicity ← entecavir · stimulation effect | — | Kumamoto H et al., Synthesis of novel entecavir analogues…, RSC advances (2023) | [10.1039/d3ra01750h](https://doi.org/10.1039/d3ra01750h) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Kumamoto_2023_HBV_DNA](drugs/drug_entecavir/pd_Kumamoto_2023_HBV_DNA.md) | HBV DNA ← entecavir · inhibition effect | — | Kumamoto H et al., Synthesis of novel entecavir analogues…, RSC advances (2023) | [10.1039/d3ra01750h](https://doi.org/10.1039/d3ra01750h) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Zhao_2021_Gluc](drugs/drug_entecavir/pd_Zhao_2021_Gluc.md) | CoV-Gluc activity ← Entecavir · inhibition effect | — | Zhao J et al., A cell-based assay to discover inhibito…, Antiviral research (2021) | [10.1016/j.antiviral.2021.105078](https://doi.org/10.1016/j.antiviral.2021.105078) |
@@ -48,7 +50,7 @@ Entecavir is an antiviral medication in the nucleoside reverse transcriptase inh
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 20:55 | 0:21 | 1/0/0 | 3/0/0 | 0/0/0 | 10,182/2,004 | einfracz / qwen3.8-27b | 10 | 2/8 | 9/1 | 0 |
+| 2026-12-07 22:07 | 0:09 | 1/0/0 | 5/0/0 | 0/0/0 | 6,218/1,177 | einfracz / qwen3.8-27b | 10 | 2/8 | 9/1 | 0 |
 
 ## Coverage
 
@@ -63,14 +65,15 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Yoshitsugu_2011.pdf` | Yoshitsugu H et al., Pooled model-based approach to compare…, Diagnostic microbiology and… (2011) | popPK | 10 | [10.1016/j.diagmicrobio.2010.12.009](https://doi.org/10.1016/j.diagmicrobio.2010.12.009) | [21513847](https://pubmed.ncbi.nlm.nih.gov/21513847) | The abstract reports a specific population PK parameter (oral clearance of 26.4 L/h) and model structure, but other key parameters (V, Q) are not provided numerically in the text. |
+| `Chan_2015_ACoP_2.pdf` | Phyllis Chan et al., Population Pharmacokinetic and Pharmaco… (2015) | popPK | 10 |  |  | The paper describes a population PK model for entecavir in humans, but the specific numeric parameter estimates (CL, V, etc.) are not present in the provided abstract text, only the model structure. |
 
-<sub>queue written 2026-11-23 20:55 UTC</sub>
+<sub>queue written 2026-12-07 22:07 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Chan_2015_ACoP_2 | relevant | 10 | 0 | The paper describes a population PK model for entecavir in humans, but the specific numeric parameter estimates (CL, V, etc.) are not present in the provided abstract text, only the model structure. |
 | popPK | Chan_2016 | irrelevant | 1 | 0 | The provided evidence contains only demographic and covariate data (e.g., creatinine clearance, age, weight) and lacks any pharmacokinetic parameter estimates (CL, V, ka) for entecavir. |
 | PGx | Chan_2016 | not_relevant | 0 | 0 | The table lists demographic and clinical characteristics (age, dose, weight, etc.) but does not report any gene variants, genotypes, or phenotypes influencing PK or PD parameters. |
 | popPK | Huang_2020 | irrelevant | 0 | 0 | Entecavir is only an antiviral comparator, and no entecavir disposition parameters are reported. |

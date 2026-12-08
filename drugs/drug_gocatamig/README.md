@@ -11,7 +11,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Freshwater_2026_PAGE_reference](drugs/drug_gocatamig/Gocatamig_Freshwater2026_reference.md) | — | 1-compartment (no model) | 4 | Tomoko Freshwater et al., MODEL-INFORMED DOSAGE SELECTION FOR GOC…, PAGE (2026) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'serum exposure o…</sub> | [Freshwater_2026_PAGE_reference](drugs/drug_gocatamig/Gocatamig_Freshwater2026_reference.md) | — | 1-compartment (no model) | 3 | Tomoko Freshwater et al., MODEL-INFORMED DOSAGE SELECTION FOR GOC…, PAGE (2026) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -32,13 +32,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:12 | 0:42 | 0/1/0 | 2/0/0 | 0/0/0 | 25,664/7,878 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 00:12 | 0:42 | 1/0/0 | 2/0/0 | 0/0/0 | 25,664/7,878 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

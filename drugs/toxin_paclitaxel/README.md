@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Paclitaxel&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Paclitaxel_Fujita1994_reference&quot;,&quot;label&quot;:&quot;Fujita_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paclitaxel/Paclitaxel_Fujita1994_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Paclitaxel_Fujita1994_reference&quot;,&quot;label&quot;:&quot;Fujita_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paclitaxel/Paclitaxel_Fujita1994_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Paclitaxel
 
@@ -33,7 +33,7 @@ A cyclodecane isolated from the bark of the Pacific yew tree, TAXUS brevifolia. 
 
 ## Start here
 
-> **Fujita_1994_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> male mice bearing S180 tumor and female CDF1 mice bearing M109 tumor. [Run it in the simulator](drugs/toxin_paclitaxel/Paclitaxel_Fujita1994_reference.md?tab=Simulation) · [record](drugs/toxin_paclitaxel/Paclitaxel_Fujita1994_reference.md)
+> **Fujita_1994_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> male mice bearing S180 tumor and female CDF1 mice bearing M109 tumor. [Run it in the simulator](drugs/toxin_paclitaxel/Paclitaxel_Fujita1994_reference.md?tab=Simulation) · [record](drugs/toxin_paclitaxel/Paclitaxel_Fujita1994_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -41,10 +41,10 @@ A cyclodecane isolated from the bark of the Pacific yew tree, TAXUS brevifolia. 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="mouse" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Fujita_1994_reference](drugs/toxin_paclitaxel/Paclitaxel_Fujita1994_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Fujita H et al., [Pharmacokinetics of paclitaxel in expe…, Gan to kagaku ryoho. Cancer… (1994) | — |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zhou_2020_reference](drugs/toxin_paclitaxel/Paclitaxel_Zhou2020_reference.md) | held back | 3-compartment, IV | 6 | Zhou H et al., Population Pharmacokinetics and Exposur…, Frontiers in oncology (2020) | [10.3389/fonc.2020.01731](https://doi.org/10.3389/fonc.2020.01731) |
+| <span class="pk-rf" hidden data-species="mouse" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Fujita_1994_reference](drugs/toxin_paclitaxel/Paclitaxel_Fujita1994_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Fujita H et al., [Pharmacokinetics of paclitaxel in expe…, Gan to kagaku ryoho. Cancer… (1994) | — |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q59, Q60, Q61, Q302, Q47, Q301, Q18…</sub> | [Deng_2025_lmsns](drugs/toxin_paclitaxel/Paclitaxel_Deng2025_lmsns.md) | held back | 1-compartment, IV | 8 | Deng Y et al., Lipid-Coated Mesoporous Silica Particle…, Journal of Cancer (2025) | [10.7150/jca.117433](https://doi.org/10.7150/jca.117433) |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q59, Q60, Q61, Q302, Q47, Q301, Q18…</sub> | [↳ taxol](drugs/toxin_paclitaxel/Paclitaxel_Deng2025_taxol.md) | held back | 1-compartment, IV | 8 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl, Vd; periph…</sub> | [Zhou_2020_reference](drugs/toxin_paclitaxel/Paclitaxel_Zhou2020_reference.md) | held back | 3-compartment, IV | 6 | Zhou H et al., Population Pharmacokinetics and Exposur…, Frontiers in oncology (2020) | [10.3389/fonc.2020.01731](https://doi.org/10.3389/fonc.2020.01731) |
 | <span class="pk-rf" hidden data-species="mouse" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Cheng_2021_reference](drugs/toxin_paclitaxel/Paclitaxel_Cheng2021_reference.md) | — | 2-compartment (no model) | 10 | Cheng S et al., Pharmacokinetic-Pharmacodynamic Modelin…, Pharmaceutics (2021) | [10.3390/pharmaceutics13010092](https://doi.org/10.3390/pharmaceutics13010092) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Damoiseaux_2023_auc0_inf_m_h_large_intestine](drugs/toxin_paclitaxel/Paclitaxel_Damoiseaux2023_auc0_inf_m_h_large_intestine.md) | — | 1-compartment (no model) | 10 (+1 cov.) | Damoiseaux D et al., Physiologically-based pharmacokinetic m…, CPT: pharmacometrics & syst… (2023) | [10.1002/psp4.13043](https://doi.org/10.1002/psp4.13043) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [↳ auc0_inf_m_h_peripheral_blood](drugs/toxin_paclitaxel/Paclitaxel_Damoiseaux2023_auc0_inf_m_h_peripheral_blood.md) | — | 1-compartment (no model) | 8 (+1 cov.) |  |  |
@@ -105,6 +105,31 @@ A cyclodecane isolated from the bark of the Pacific yew tree, TAXUS brevifolia. 
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=paclitaxel).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `ABCC2` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate, `ABCC1` inhibitor | DrugBank actor |
+| distribution | lung | `ABCC1` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `CYP2C8` substrate, `CYP3A4` inducer/substrate, `CYP3A5` substrate, `CYP3A7` substrate, `SLCO1B3` substrate | DrugBank actor |
+| metabolism | lung | `CYP1B1` inhibitor | DrugBank actor |
+| metabolism | skin | `CYP1B1` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inducer/substrate, `CYP3A5` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor/substrate, `ABCC2` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCB11` inhibitor/substrate, `ABCC2` substrate | DrugBank actor |
+| — | adipose tissue | `CYP19A1` inhibitor | DrugBank actor |
+| — | ovary | `CYP19A1` inhibitor | DrugBank actor |
+| — | testis | `CYP19A1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ABCC10 (inhibitor), ABCC10 (substrate), BCL2 (inhibitor), BRCA1 (target), BRCA2 (target), GPR68 (target), GRID2 (unknown), NR1I2 (inducer), S1PR1 (target), SBF2 (target), TUBB1 (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -123,7 +148,7 @@ A cyclodecane isolated from the bark of the Pacific yew tree, TAXUS brevifolia. 
 
 - **PubMed hits:** 1257 matched, 187 returned
 - **screened:** 27  ·  **relevant:** 27
-- **records:** 45  ·  extracted 2  ·  needs review 2  ·  rejected 41  ·  stale 0
+- **records:** 45  ·  extracted 1  ·  needs review 3  ·  rejected 41  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

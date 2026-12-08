@@ -46,7 +46,7 @@ Pefloxacin is a fluoroquinolone antibiotic used to treat bacterial infections. I
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 11:52 | 6:51 | 4/2/0 | 0/0/0 | 0/0/0 | 110,627/45,396 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 10:52 | 0:00 | 4/2/0 | 0/0/0 | 0/0/0 | 1,352/75 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
@@ -55,21 +55,6 @@ Pefloxacin is a fluoroquinolone antibiotic used to treat bacterial infections. I
 - **records:** 6  ·  extracted 0  ·  needs review 4  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Abd_2002.pdf` | Abd El-Aty AM et al., Some pharmacokinetic parameters of pefl…, Veterinary research communi… (2002) | popPK | 10 | [10.1023/a:1020243615928](https://doi.org/10.1023/a:1020243615928) | [12416870](https://pubmed.ncbi.nlm.nih.gov/12416870) | The study reports quantitative compartmental PK parameters (CL, Vd, t1/2) for pefloxacin in goats with values clearly presented in the evidence. |
-| `Bruno_1991.pdf` | Bruno R et al., Evaluation of Bayesian estimation to di…, European journal of drug me… (1991) | popPK | 10 |  | [1820906](https://pubmed.ncbi.nlm.nih.gov/1820906) | The abstract provides specific numeric values for pefloxacin's half-life in renal/hepatic impairment and healthy volunteers, and describes a two-compartment model with reported clearance and volume of distribution metrics. |
-| `Bruno_1992.pdf` | Bruno R et al., Evaluation of Bayesian estimation in co…, Journal of pharmacokinetics… (1992) | popPK | 10 | [10.1007/BF01064424](https://doi.org/10.1007/BF01064424) | [1302767](https://pubmed.ncbi.nlm.nih.gov/1302767) | The paper reports specific quantitative population PK parameters for pefloxacin (e.g., median CL of 4.02 and 3.92 L/hr, effect sizes on CL) directly in the provided abstract text. |
-| `Malik_2002.pdf` | Malik JK et al., Pharmacokinetics of pefloxacin in goats…, Veterinary research communi… (2002) | popPK | 10 | [10.1023/a:1014047702196](https://doi.org/10.1023/a:1014047702196) | [11922483](https://pubmed.ncbi.nlm.nih.gov/11922483) | The study explicitly reports quantitative pharmacokinetic parameters (CL, Vd, half-lives, bioavailability) for pefloxacin in goats with all numeric values present in the text. |
-| `Pant_2005.pdf` | Pant S et al., Pharmacokinetics and tissue residues of…, British poultry science (2005) | popPK | 9 | [10.1080/00071660500255323](https://doi.org/10.1080/00071660500255323) | [16359117](https://pubmed.ncbi.nlm.nih.gov/16359117) | The paper reports quantitative PK parameters (half-life, MRT, Cmax) for pefloxacin in broiler chickens, explicitly describing a one-compartment model. |
-| `Delon_1999.pdf` | Delon A et al., Pharmacokinetic-pharmacodynamic contrib…, Antimicrobial agents and ch… (1999) | popPK | 6 | [10.1128/AAC.43.6.1511](https://doi.org/10.1128/AAC.43.6.1511) | [10348785](https://pubmed.ncbi.nlm.nih.gov/10348785) | The study reports pharmacokinetic data (CSF-to-plasma ratios) for pefloxacin in rats, but no specific numeric disposition parameters (CL, V, ka, t1/2) are provided in the evidence. |
-
-<sub>queue written 2026-10-07 11:46 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
@@ -77,10 +62,12 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Delon_1997 | irrelevant | 2 | 1 | The study is a PK-PD comparison focused on convulsant activity and reports plasma/CSF concentrations at specific endpoints rather than standard disposition parameters (CL, V, t1/2). |
 | popPK | Delon_1999 | relevant | 6 | 0 | The study reports pharmacokinetic data (CSF-to-plasma ratios) for pefloxacin in rats, but no specific numeric disposition parameters (CL, V, ka, t1/2) are provided in the evidence. |
 | popPK | Fantin_1991 | irrelevant | 1 | 0 | The study focuses on pharmacodynamic parameters (Emax, P50, static dose) and in vivo activity correlations rather than quantitative pharmacokinetic parameters (CL, V, ka) for pefloxacin. |
+| popPK | Huang_2022_PAGE_2 | irrelevant | 0 | 0 | The paper is a methodological study on data transformation where pefloxacin is only one of ten example drugs used to demonstrate the technique, and no specific PK parameter values for pefloxacin are reported. |
+| popPK | Mirasbekov_2023_PAGE | irrelevant | 3 | 0 | The paper is a methodological study using pefloxacin as one of four test datasets, and while it mentions parameter variability, it does not report specific numeric PK parameter values (CL, V, etc.) for pefloxacin in the evidence provided. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpefloxacin%5D&body=Drug%3A%20pefloxacin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_pefloxacin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpefloxacin%5D&amp;body=Drug%3A%20pefloxacin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pefloxacin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 11:50 UTC</sub>

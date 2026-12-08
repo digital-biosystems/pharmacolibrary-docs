@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Tralomethrin concentration (µM) is associated with stimulation of the sodium tail current, with apparent dissociation constants of 0.06 and 5 µM. The mechanism is not specified.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Brown_1987`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

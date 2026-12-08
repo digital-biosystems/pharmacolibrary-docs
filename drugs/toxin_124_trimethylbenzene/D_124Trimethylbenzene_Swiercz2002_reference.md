@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The 1,2,4-trimethylbenzene record was held back because volume of distribution is missing; its 3,4-DMBA pathway reports Km 28 mg/l and Vmax 96 mg/h/kg.
 
 <div class="pk-model-meta" hidden drug="1,2,4-Trimethylbenzene" model-id="D_124Trimethylbenzene_Swiercz2002_reference" status="needs_review" stale="false" population="male Wistar rats" measured-compound="1" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -54,7 +54,13 @@ Swiercz R, Rydzyński K, Wasowicz W, Majcherek W, Wesołowski W. Toxicokinetics 
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**The 1,2,4-trimethylbenzene record was held back because volume of distribution is missing; its 3,4-DMBA pathway reports Km 28 mg/l and Vmax 96 mg/h/kg.**
+
+Only clearance was extracted for 1,2,4-trimethylbenzene—no volume. A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. The metabolite pathways are enzyme-mediated and nonlinear, with Km/Vmax values of 28 mg/l and 96 mg/h/kg for 3,4-DMBA, 7 mg/l and 25 mg/h/kg for 2,4-DMBA, and 7 mg/l and 23 mg/h/kg for 2,5-DMBA. Only the abstract was read, so its summary statistics stood in for a fitted model. Extracted — 3,4-dimethylbenzoic acid (3,4-DMBA): Km 28 mg/l, Vmax 96 mg/h/kg; 2,4-dimethylbenzoic acid (2,4-DMBA): Km 7 mg/l, Vmax 25 mg/h/kg; 2,5-dimethylbenzoic acid (2,5-DMBA): Km 7 mg/l, Vmax 23 mg/h/kg.
+
+<sub>reviewed by gpt-6-luna</sub>
 
 ### All parameter columns
 
@@ -132,6 +138,7 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;abacavir&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/&quot;},{&quot;label&quot;:&quot;van_2021 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Abacavir_Cella2011_model_2_mean&quot;,&quot;label&quot;:&quot;Cella_2011_model_2_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Cella2011_model_2_mean.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Chupradit2023_reference&quot;,&quot;label&quot;:&quot;Chupradit_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Chupradit2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Fauchet2014_reference&quot;,&quot;label&quot;:&quot;Fauchet_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Fauchet2014_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Rabie2020_typical_value_value&quot;,&quot;label&quot;:&quot;Rabie_2020_typical_value_value&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Rabie2020_typical_value_value.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Zhao2012_reference&quot;,&quot;label&quot;:&quot;Zhao_2012_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Zhao2012_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Capparelli2005_reference&quot;,&quot;label&quot;:&quot;Capparelli_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Capparelli2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Cella2011_model_1_mean&quot;,&quot;label&quot;:&quot;Cella_2011_model_1_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Cella2011_model_1_mean.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Jullien2005_reference&quot;,&quot;label&quot;:&quot;Jullien_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Jullien2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Abacavir_Cella2011_model_2_mean&quot;,&quot;label&quot;:&quot;Cella_2011_model_2_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Cella2011_model_2_mean.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Chupradit2023_reference&quot;,&quot;label&quot;:&quot;Chupradit_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Chupradit2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Fauchet2014_reference&quot;,&quot;label&quot;:&quot;Fauchet_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Fauchet2014_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Rabie2020_typical_value_value&quot;,&quot;label&quot;:&quot;Rabie_2020_typical_value_value&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Rabie2020_typical_value_value.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Zhao2012_reference&quot;,&quot;label&quot;:&quot;Zhao_2012_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Zhao2012_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Capparelli2005_reference&quot;,&quot;label&quot;:&quot;Capparelli_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Capparelli2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Cella2011_model_1_mean&quot;,&quot;label&quot;:&quot;Cella_2011_model_1_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Cella2011_model_1_mean.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Jullien2005_reference&quot;,&quot;label&quot;:&quot;Jullien_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Jullien2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Archary2019_nlmixr2lib&quot;,&quot;label&quot;:&quot;Archary_2019_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Archary2019_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Chandasana2024v2_nlmixr2lib_chandasana_2024b&quot;,&quot;label&quot;:&quot;Chandasana_2024_2_nlmixr2lib_chandasana_2024b&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Chandasana2024v2_nlmixr2lib_chandasana_2024b.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Jullien2005_nlmixr2lib&quot;,&quot;label&quot;:&quot;Jullien_2005_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Jullien2005_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Rabie2020_nlmixr2lib&quot;,&quot;label&quot;:&quot;Rabie_2020_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Rabie2020_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Zhao2012_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhao_2012_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Zhao2012_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Zhao2013_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhao_2013_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Zhao2013_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -19,7 +19,7 @@ van der Laan LE, Garcia-Prats AJ, Schaaf HS, Winckler JL, Draper H, Norman J et 
 
 **Population:** HIV-positive children · age group child.
 
-**Dosing:** 280, 560 mg, oral, multiple, every 12 h.
+**Dosing:** 280, 560, 1120 mg, oral, multiple, every 12 h.
 
 ## Model
 
@@ -31,18 +31,19 @@ van der Laan LE, Garcia-Prats AJ, Schaaf HS, Winckler JL, Draper H, Norman J et 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="clb_abacavir v1_abacavir kabs_abacavir mtt_abacavir n_transit_abacavir fab_abacavir qb_abacavir v2_abacavir"></div>
+<div class="pk-prov-rows" hidden data-keys="clb_abacavir v1_abacavir kabs_abacavir mtt_abacavir n_transit_abacavir fab_abacavir qb_abacavir v2_abacavir equation_variable_abacavir"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| CL (L/h) b | CLb | 16.3 | L/h |
-| Vc (L) b | V1 | 21.7 | L |
-| ka (1/h) | kabs | 1.77 | 1/h |
-| MTT–tablet (h) | MTT | 0.458 | h |
-| NN ( ) | n_transit | 3.70 |  |
+| CL (L/h) b | CLb | 10.8 | L/h |
+| Vc (L) b | V1 | 26.5 | L |
+| ka (1/h) | kabs | 1.07 | 1/h |
+| MTT–tablet (h) | MTT | 0.643 | h |
+| NN ( ) | n_transit | 6.38 |  |
 | F ( ) | Fab | 1 |  |
-| Q (L/h) b | Qb | 1.42 | L/h |
-| Vp (L) b | V2 | 12.0 | L |
+| Q (L/h) b | Qb | 2.25 | L/h |
+| Vp (L) b | V2 | 69.8 | L |
+| PMAGE50 (months from conception) c | equation variable | 10.6 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abacavir/Abacavir_van2021_reference/Abacavir_van2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -60,7 +61,7 @@ van der Laan LE, Garcia-Prats AJ, Schaaf HS, Winckler JL, Draper H, Norman J et 
 
 **C8 unreachable/orphan compartment or unlinked metabolite.**
 
-Extracted — abacavir: CLb 16.3 L/h, V1 21.7 L, kabs 1.77 1/h, MTT 0.458 h, n_transit 3.7, Fab 1, Qb 1.42 L/h, V2 12 L.
+Extracted — abacavir: CLb 10.8 L/h, V1 26.5 L, kabs 1.07 1/h, MTT 0.643 h, n_transit 6.38, Fab 1, Qb 2.25 L/h, V2 69.8 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl (l/h) b].value`: this record has 16.3, the second reading 10.8; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -70,14 +71,15 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| CL (L/h) b | `Q23` · CLb | 16.3 | L/h | 4.528e-06 | m3/s | l/h | space_fold (0.95) | T2:row2:col1, T2:row2:col3 |
-| Vc (L) b | `Q63` · V1 | 21.7 | L | 0.0217 | m3 | l | llm_confirmed (0.6) | T2:row3:col1, T2:row3:col3 |
-| ka (1/h) | `Q49` · kabs | 1.77 | 1/h | 0.0004917 | 1/s | 1/h | exact (1) | T2:row4:col1, T2:row4:col3 |
-| MTT–tablet (h) | `Q81` · MTT | 0.458 | h | 1649 | s | h | llm_confirmed (0.6) | T2:row5:col1, T2:row5:col3 |
-| NN ( ) | `Q311` · n_transit | 3.70 |  | 3.7 |  |  | exact (1) | T2:row7:col1, T2:row7:col3 |
+| CL (L/h) b | `Q23` · CLb | 10.8 | L/h | 3e-06 | m3/s | l/h | space_fold (0.95) | T2:row2:col1, T2:row2:col3 |
+| Vc (L) b | `Q63` · V1 | 26.5 | L | 0.0265 | m3 | l | llm_confirmed (0.6) | T2:row3:col1, T2:row3:col3 |
+| ka (1/h) | `Q49` · kabs | 1.07 | 1/h | 0.0002972 | 1/s | 1/h | exact (1) | T2:row4:col1, T2:row4:col3 |
+| MTT–tablet (h) | `Q81` · MTT | 0.643 | h | 2315 | s | h | llm_confirmed (0.6) | T2:row5:col1, T2:row5:col3 |
+| NN ( ) | `Q311` · n_transit | 6.38 |  | 6.38 |  |  | exact (1) | T2:row7:col1, T2:row7:col3 |
 | F ( ) | `Q40` · Fab | 1 |  |  |  |  | exact (1) | T2:row8:col1, T2:row8:col3 |
-| Q (L/h) b | `Q54` · Qb | 1.42 | L/h | 3.944e-07 | m3/s | l/h | space_fold (0.95) | T2:row9:col1, T2:row9:col3 |
-| Vp (L) b | `Q64` · V2 | 12.0 | L | 0.012 | m3 | l | llm_confirmed (0.6) | T2:row10:col1, T2:row10:col3 |
+| Q (L/h) b | `Q54` · Qb | 2.25 | L/h | 6.25e-07 | m3/s | l/h | space_fold (0.95) | T2:row9:col1, T2:row9:col3 |
+| Vp (L) b | `Q64` · V2 | 69.8 | L | 0.0698 | m3 | l | llm_confirmed (0.6) | T2:row10:col1, T2:row10:col3 |
+| PMAGE50 (months from conception) c | `Q900` · equation variable | 10.6 |  | 10.6 |  |  | llm (0.6) | T2:row12:col1, T2:row12:col3 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -88,7 +90,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 **Interpretation flags:**
 - dropped unlinked row (NIL): 'Effect of suspension on MTT (%)' — extend the ontology if this is a real PK parameter (source ['T2:row6:col1', 'T2:row6:col3'])
-- dropped unlinked row (NIL): 'PMAGE50 (months from conception) c' — extend the ontology if this is a real PK parameter (source ['T2:row12:col1', 'T2:row12:col3'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=abacavir
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
@@ -138,11 +139,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['T2:row3:col1', 'T2:row3:col3'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['T2:row10:col1', 'T2:row10:col3'] |
 | C5_dimension_Q81 | pass | [time] |  | ['T2:row5:col1', 'T2:row5:col3'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 16.3 | ['T2:row2:col1', 'T2:row2:col3'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 10.8 | ['T2:row2:col1', 'T2:row2:col3'] |
 | C8_topology | fail |  |  |  |
-| C9_phys_window_Q23 | pass | clearance within physiological range | 16.3 L/h | ['T2:row2:col1', 'T2:row2:col3'] |
-| C9_phys_window_Q63 | pass | volume within physiological range | 21.7 L | ['T2:row3:col1', 'T2:row3:col3'] |
-| C9_phys_window_Q64 | pass | volume within physiological range | 12 L | ['T2:row10:col1', 'T2:row10:col3'] |
+| C9_phys_window_Q23 | pass | clearance within physiological range | 10.8 L/h | ['T2:row2:col1', 'T2:row2:col3'] |
+| C9_phys_window_Q63 | pass | volume within physiological range | 26.5 L | ['T2:row3:col1', 'T2:row3:col3'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 69.8 L | ['T2:row10:col1', 'T2:row10:col3'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 7 mg oral (A10BB01)",
+ "model_id": "Glibenclamide_Hof2021_nlmixr2lib_tlag",
+ "molar_masses": {
+  "central.C": 0.49400299999999997
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 9.685555555555557e-07,
+  "F": 0.63,
+  "MM": 0.49400299999999997,
+  "Tlag": 2808.0,
+  "VdPerKg": 5.414285714285714e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 7e-06,
+  "ka": 0.001575,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 4573.804390116338
+ },
+ "reference_peaks": {
+  "central.C": 0.0008132677409943675
+ },
+ "stop_time": 86400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

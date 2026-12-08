@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated. · molar_mass_missing:daunorubicinol: a molar mass is missing: the model forms 1 mg of metabolite per mg of parent converted, not one molecule per molecule">Needs review</span>
 
-> The covariate scenarios were not simulated; model_quarantined: core parameter(s) left to base-class default: Cl (+5 more).
+> The covariate scenarios were not simulated; model_quarantined: core parameter(s) left to base-class default: Cl (+4 more).
 
 <div class="pk-model-meta" hidden drug="daunorubicin" model-id="Daunorubicin_Drevin2022_reference" status="model_quarantined" stale="false" population="adults with acute myeloid leukaemia" measured-compound="daunorubicin and daunorubicinol" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -19,7 +19,7 @@ Drevin G, Briet M, Bazzoli C, Gyan E, Schmidt A, Dombret H et al. Daunorubicin a
 
 **Population:** adults with acute myeloid leukaemia · condition acute myeloid leukaemia · age group adult · n = 14.
 
-**Dosing:** 90 mg/m2/day, iv, multiple, every 24 h.
+**Dosing:** 90 mg/m2, iv, multiple, every 24 h.
 
 **Dosed compound ≠ measured compound:** dosed daunorubicin, measured daunorubicin and daunorubicinol.
 
@@ -33,21 +33,20 @@ Drevin G, Briet M, Bazzoli C, Gyan E, Schmidt A, Dombret H et al. Daunorubicin a
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v1_daunorubicin_and_daunorubicinol v2_daunorubicin_and_daunorubicinol v3_daunorubicin_and_daunorubicinol q_daunorubicin_and_daunorubicinol q2_daunorubicin_and_daunorubicinol q_daunorubicinol v2_daunorubicinol kfm_daunorubicinol cl_daunorubicinol equation_variable_daunorubicinol theta_q335_creatinine_daunorubicinol"></div>
+<div class="pk-prov-rows" hidden data-keys="v1_daunorubicin_and_daunorubicinol v2_daunorubicin_and_daunorubicinol v3_daunorubicin_and_daunorubicinol q_daunorubicin_and_daunorubicinol q2_daunorubicin_and_daunorubicinol q3_daunorubicinol v2_daunorubicinol kfm_daunorubicinol cl_daunorubicinol creatinine_mol_l_on_clm_daunorubicinol"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| V1 (L) | V1 | 21.1 | L |
-| V2 (L) | V2 | 1449 | L |
-| V3 (L) | V3 | 323 | L |
-| Q1 (L/h) | Q | 69.4 | L/h |
-| Q2 (L/h) | Q2 | 125 | L/h |
-| Q3 (L/h) | Q | 591 | L/h |
-| V5 (L) | V2 | 536 | L |
-| Kp1m (1/h) | kfm | 3.73 | 1/h |
-| Clm (L/h) | CL | 41.3 | L/h |
-| β BSA (m2) on Clm | equation variable | 1.04 |  |
-| theta_q335_creatinine | theta_q335_creatinine | -0.027 |  |
+| V1 (L) | V1 | 22.37 | L |
+| V2 (L) | V2 | 1393 | L |
+| V3 (L) | V3 | 330 | L |
+| Q1 (L/h) | Q | 75.1 | L/h |
+| Q2 (L/h) | Q2 | 135 | L/h |
+| Q3 (L/h) | Q3 | 573 | L/h |
+| V5 (L) | V2 | 79.2 | L |
+| Kp1m (1/h) | kfm | 3.9 | 1/h |
+| Clm (L/h) | CL | 35.8 | L/h |
+| creatinine_mol_l_on_clm | creatinine_mol_l_on_clm | -0.027 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_daunorubicin/Daunorubicin_Drevin2022_reference/Daunorubicin_Drevin2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,7 +57,7 @@ Drevin G, Briet M, Bazzoli C, Gyan E, Schmidt A, Dombret H et al. Daunorubicin a
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated. · molar_mass_missing:daunorubicinol: a molar mass is missing: the model forms 1 mg of metabolite per mg of parent converted, not one molecule per molecule">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by qwen3.8-27b (not confirmed, agreement 0.045), gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-check: disputed 1/2</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated. · molar_mass_missing:daunorubicinol: a molar mass is missing: the model forms 1 mg of metabolite per mg of parent converted, not one molecule per molecule">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by qwen3.8-27b (not confirmed, agreement 0.045), gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓ (majority) 1/2</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -68,9 +67,9 @@ Drevin G, Briet M, Bazzoli C, Gyan E, Schmidt A, Dombret H et al. Daunorubicin a
 
 ### Reviewer guidance
 
-**The covariate scenarios were not simulated; model_quarantined: core parameter(s) left to base-class default: Cl (+5 more).**
+**The covariate scenarios were not simulated; model_quarantined: core parameter(s) left to base-class default: Cl (+4 more).**
 
-The base model was simulated, not the covariate effects the record defines. Extracted — daunorubicin and daunorubicinol: V1 21.1 L; daunorubicin: V2 1.45e+03 L, V3 323 L, Q 69.4 L/h, Q2 125 L/h; daunorubicinol: Q 591 L/h, V2 536 L, kfm 3.73 1/h, CL 41.3 L/h.
+The base model was simulated, not the covariate effects the record defines. Extracted — daunorubicin: V1 22.4 L, V2 1.39e+03 L, V3 330 L, Q 75.1 L/h, Q2 135 L/h; daunorubicinol: Q3 573 L/h, V2 79.2 L, kfm 3.9 1/h, CL 35.8 L/h.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which molecule was measured: this record has daunorubicin and daunorubicinol, the second reading daunorubicin; it also differs on 20 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -80,17 +79,16 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which mo
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| V1 (L) | `Q63` · V1 | 21.1 | L | 0.0211 | m3 | l | exact (1) | pharmaceutics-14-00792-t002:row3:col1, pharmaceutics-14-00792-t002:row3:col2 |
-| V2 (L) | `Q64` · V2 | 1449 | L | 1.449 | m3 | l | exact (1) | pharmaceutics-14-00792-t002:row4:col1, pharmaceutics-14-00792-t002:row4:col2 |
-| V3 (L) | `Q77` · V3 | 323 | L | 0.323 | m3 | l | exact (1) | pharmaceutics-14-00792-t002:row5:col1, pharmaceutics-14-00792-t002:row5:col2 |
-| Q1 (L/h) | `Q30` · Q | 69.4 | L/h | 1.928e-05 | m3/s | l/h | exact (1) | pharmaceutics-14-00792-t002:row6:col1, pharmaceutics-14-00792-t002:row6:col2 |
-| Q2 (L/h) | `Q99` · Q2 | 125 | L/h | 3.472e-05 | m3/s | l/h | exact (1) | pharmaceutics-14-00792-t002:row7:col1, pharmaceutics-14-00792-t002:row7:col2 |
-| Q3 (L/h) | `Q30` · Q | 591 | L/h | 0.0001642 | m3/s | l/h | exact (1) | pharmaceutics-14-00792-t002:row8:col1, pharmaceutics-14-00792-t002:row8:col2 |
-| V5 (L) | `Q64` · V2 | 536 | L | 0.536 | m3 | l | exact (1) | pharmaceutics-14-00792-t002:row9:col1, pharmaceutics-14-00792-t002:row9:col2 |
-| Kp1m (1/h) | `Q305` · kfm | 3.73 | 1/h | 0.001036 | 1/s | 1/h | exact (1) | pharmaceutics-14-00792-t002:row11:col1, pharmaceutics-14-00792-t002:row11:col2 |
-| Clm (L/h) | `Q22` · CL | 41.3 | L/h | 1.147e-05 | m3/s | l/h | exact (1) | pharmaceutics-14-00792-t002:row12:col1, pharmaceutics-14-00792-t002:row12:col2 |
-| β BSA (m2) on Clm | `Q900` · equation variable | 1.04 |  |  |  |  | llm_corrected (0.6) | pharmaceutics-14-00792-t002:row14:col1 |
-| theta_q335_creatinine | `Q900` · theta_q335_creatinine | -0.027 |  |  |  |  |  | pharmaceutics-14-00792-t002:row13:col1 |
+| V1 (L) | `Q63` · V1 | 22.37 | L | 0.02237 | m3 | l | exact (1) | pharmaceutics-14-00792-t002:row3:col1, pharmaceutics-14-00792-t002:row3:col2 |
+| V2 (L) | `Q64` · V2 | 1393 | L | 1.393 | m3 | l | exact (1) | pharmaceutics-14-00792-t002:row4:col1, pharmaceutics-14-00792-t002:row4:col2 |
+| V3 (L) | `Q77` · V3 | 330 | L | 0.33 | m3 | l | exact (1) | pharmaceutics-14-00792-t002:row5:col1, pharmaceutics-14-00792-t002:row5:col2 |
+| Q1 (L/h) | `Q30` · Q | 75.1 | L/h | 2.086e-05 | m3/s | l/h | exact (1) | pharmaceutics-14-00792-t002:row6:col1, pharmaceutics-14-00792-t002:row6:col2 |
+| Q2 (L/h) | `Q99` · Q2 | 135 | L/h | 3.75e-05 | m3/s | l/h | exact (1) | pharmaceutics-14-00792-t002:row7:col1, pharmaceutics-14-00792-t002:row7:col2 |
+| Q3 (L/h) | `Q308` · Q3 | 573 | L/h | 0.0001592 | m3/s | l/h | exact (1) | pharmaceutics-14-00792-t002:row8:col1, pharmaceutics-14-00792-t002:row8:col2 |
+| V5 (L) | `Q64` · V2 | 79.2 | L | 0.0792 | m3 | l | exact (1) | pharmaceutics-14-00792-t002:row9:col1, pharmaceutics-14-00792-t002:row9:col2 |
+| Kp1m (1/h) | `Q305` · kfm | 3.9 | 1/h | 0.001083 | 1/s | 1/h | exact (1) | pharmaceutics-14-00792-t002:row11:col1, pharmaceutics-14-00792-t002:row11:col2 |
+| Clm (L/h) | `Q22` · CL | 35.8 | L/h | 9.944e-06 | m3/s | l/h | exact (1) | pharmaceutics-14-00792-t002:row12:col1, pharmaceutics-14-00792-t002:row12:col2 |
+| creatinine_mol_l_on_clm | `Q900` · creatinine_mol_l_on_clm | -0.027 |  |  |  |  |  | pharmaceutics-14-00792-t002:row13:col1 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -100,13 +98,18 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which mo
 ## Departures & gaps
 
 **Interpretation flags:**
+- 'Q3 (L/h)' kept its own link Q308 (Q3) over the row role 'Q': the label names a specific parameter
 - dropped unlinked row (NIL): 'β BSA (m2) on V5' — extend the ontology if this is a real PK parameter (source ['pharmaceutics-14-00792-t002:row10:col1'])
-- dropped duplicate Q305 ('Kp3m (1/h)', value '0.25') — already have one for this compound
-- covariate effect for Q335 has no base parameter row (kept as unattached equation-variable)
-- implicit units: 'Kp1m (1/h)' → 1/h (from the popPK convention: 'The paper describes Kp1m as a metabolite transformation rate but does not state its unit. As a first-order transformatio')
+- covariate level 'β creatinine (µmol/L) on Clm' → Q900:creatinine_mol_l_on_clm = -0.027 (linear_fractional on Q30)
+- dropped unlinked row (NIL): 'β BSA (m2) on Clm' — extend the ontology if this is a real PK parameter (source ['pharmaceutics-14-00792-t002:row14:col1'])
+- dropped duplicate Q305 ('Kp3m (1/h)', value '0.26') — already have one for this compound
+- conflicting Q305 for daunorubicinol: 'Kp3m (1/h)' = '0.26' vs 'Kp1m (1/h)' = '3.9' — route to review
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=daunorubicin and daunorubicinol
 - template fit: PK_3M_9C — formed from central; parent 3, metabolites [1]
-- row roles (LLM): model_class=compartmental; 14/14 row label(s) assigned, 20 linked by role; re-tagged parent→daunorubicin and daunorubicinol ×2, parent→daunorubicinol ×13
+- status held at "Needs review" — not promoted
+- row roles (LLM): model_class=compartmental; 14/14 row label(s) assigned, 20 linked by role; re-tagged parent→daunorubicinol ×13
+- molar mass: no plausible PubChem entry for 'daunorubicin and daunorubicinol' ('no full name in the paper') — left in mass units
+- molar mass: none found for 'daunorubicin and daunorubicinol' — its concentrations stay mass-only
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
@@ -114,7 +117,7 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which mo
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  ·  1 of 2 readers agree  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓ (majority)</span>  ·  1 of 2 readers agree  
 Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
@@ -163,37 +166,38 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 9 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
+| C2_reference | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['pharmaceutics-14-00792-t002:row12:col1', 'pharmaceutics-14-00792-t002:row12:col2'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['pharmaceutics-14-00792-t002:row6:col1', 'pharmaceutics-14-00792-t002:row6:col2'] |
-| C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['pharmaceutics-14-00792-t002:row8:col1', 'pharmaceutics-14-00792-t002:row8:col2'] |
 | C5_dimension_Q305 | pass | 1 / [time] |  | ['pharmaceutics-14-00792-t002:row11:col1', 'pharmaceutics-14-00792-t002:row11:col2'] |
+| C5_dimension_Q308 | pass | [length] ** 3 / [time] |  | ['pharmaceutics-14-00792-t002:row8:col1', 'pharmaceutics-14-00792-t002:row8:col2'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['pharmaceutics-14-00792-t002:row3:col1', 'pharmaceutics-14-00792-t002:row3:col2'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['pharmaceutics-14-00792-t002:row4:col1', 'pharmaceutics-14-00792-t002:row4:col2'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['pharmaceutics-14-00792-t002:row9:col1', 'pharmaceutics-14-00792-t002:row9:col2'] |
 | C5_dimension_Q77 | pass | [length] ** 3 |  | ['pharmaceutics-14-00792-t002:row5:col1', 'pharmaceutics-14-00792-t002:row5:col2'] |
 | C5_dimension_Q99 | pass | [length] ** 3 / [time] |  | ['pharmaceutics-14-00792-t002:row7:col1', 'pharmaceutics-14-00792-t002:row7:col2'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 41.3 | ['pharmaceutics-14-00792-t002:row12:col1', 'pharmaceutics-14-00792-t002:row12:col2'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 35.8 | ['pharmaceutics-14-00792-t002:row12:col1', 'pharmaceutics-14-00792-t002:row12:col2'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 41.3 L/h | ['pharmaceutics-14-00792-t002:row12:col1', 'pharmaceutics-14-00792-t002:row12:col2'] |
-| C9_phys_window_Q63 | pass | volume within physiological range | 21.1 L | ['pharmaceutics-14-00792-t002:row3:col1', 'pharmaceutics-14-00792-t002:row3:col2'] |
-| C9_phys_window_Q64 | pass | volume within physiological range | 1.45e+03 L | ['pharmaceutics-14-00792-t002:row4:col1', 'pharmaceutics-14-00792-t002:row4:col2'] |
-| C9_phys_window_Q64 | pass | volume within physiological range | 536 L | ['pharmaceutics-14-00792-t002:row9:col1', 'pharmaceutics-14-00792-t002:row9:col2'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 35.8 L/h | ['pharmaceutics-14-00792-t002:row12:col1', 'pharmaceutics-14-00792-t002:row12:col2'] |
+| C9_phys_window_Q63 | pass | volume within physiological range | 22.4 L | ['pharmaceutics-14-00792-t002:row3:col1', 'pharmaceutics-14-00792-t002:row3:col2'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 1.39e+03 L | ['pharmaceutics-14-00792-t002:row4:col1', 'pharmaceutics-14-00792-t002:row4:col2'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 79.2 L | ['pharmaceutics-14-00792-t002:row9:col1', 'pharmaceutics-14-00792-t002:row9:col2'] |
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|---|
-| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_metabolite_built[daunorubicinol] |  | fail | own V, CL and formation clearance &gt; 0 | {'V': 0, 'CL': 0, 'formation': 0} |  | daunorubicinol: V, CL, formation not set — the metabolite's compartment would be the template default |
-| T3_metabolite_output[daunorubicinol] |  | skipped |  |  |  | the simulation recorded no per-molecule outputs |
-| T3_molar_mass[daunorubicinol] |  | fail |  | {'MW': 0, 'MW_m1': 0} |  | a molar mass is missing: the model forms 1 mg of metabolite per mg of parent converted, not one molecule per molecule |
-| T3_param_coverage |  | pass | 7 scholar param(s) emitted or defaulted | 7 covered |  | all structural parameters accounted for |
-| T3_rate_constant_conversion |  | pass | none (rate_constant) → CL = k·V | no explicit k·V edge found in model |  | rate constant must not be used raw as a clearance |
-| T3_shared_parameters |  | pass | 7 shared param(s) bound once | bound once |  | shared params must bind one value to both compartments |
-| T3_topology_template |  | fail | parent_metabolite_central → PK_3M_9C* | PK_3C |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.045 (13 of 34 compared fields agree, 14 extracted by one reader only); 1 of 2 reader(s) without a contradiction (gpt-oss-120b, qwen3.8-27b) | 0.045 | cross-check contradicted by a second reader: verdict disputed; agreement 0.045 (13 of 34 compared fields agree, 14 extracted by one reader only); 1 of 2 reader(s) without a contradiction (gpt-oss-120b, qwen3.8-27b) |
+| check | scenario | status | expected | obtained | note |
+|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_metabolite_built[daunorubicinol] |  | fail | own V, CL and formation clearance &gt; 0 | {'V': 0, 'CL': 0, 'formation': 0} | daunorubicinol: V, CL, formation not set — the metabolite's compartment would be the template default |
+| T3_metabolite_output[daunorubicinol] |  | skipped |  |  | the simulation recorded no per-molecule outputs |
+| T3_molar_mass[daunorubicinol] |  | fail |  | {'MW': 0, 'MW_m1': 0} | a molar mass is missing: the model forms 1 mg of metabolite per mg of parent converted, not one molecule per molecule |
+| T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered | all structural parameters accounted for |
+| T3_rate_constant_conversion |  | pass | none (rate_constant) → CL = k·V | no explicit k·V edge found in model | rate constant must not be used raw as a clearance |
+| T3_shared_parameters |  | pass | 5 shared param(s) bound once | bound once | shared params must bind one value to both compartments |
+| T3_topology_template |  | fail | parent_metabolite_central → PK_3M_9C* | PK_3C | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -215,6 +219,7 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

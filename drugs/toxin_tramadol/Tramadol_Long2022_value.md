@@ -31,6 +31,8 @@ Long T, Cristofoletti R, Cicali B, Michaud V, Dow P, Turgeon J et al. Physiologi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_tramadol fu_tramadol clint_tramadol clr_tramadol blood_air_partition_tramadol fab_tramadol mw_o_desmethyltramadol fu_o_desmethyltramadol cl_o_desmethyltramadol v_o_desmethyltramadol theta_clint_cyp2d6_tramadol theta_q25_cyp3a4_tramadol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Molecular weight, g/mol | MW | 263.4 | g/mol |
@@ -45,6 +47,8 @@ Long T, Cristofoletti R, Cicali B, Michaud V, Dow P, Turgeon J et al. Physiologi
 | V, L/kg | V | 3.2 | L/kg |
 | theta_clint_cyp2d6 | theta_clint_cyp2d6 | 0.35 |  |
 | theta_q25_cyp3a4 | theta_q25_cyp3a4 | 0.1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_tramadol/Tramadol_Long2022_value/Tramadol_Long2022_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -186,6 +190,7 @@ Without a unit the value cannot be converted, so the model cannot use it. A repo
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -197,5 +202,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btramadol%5D%20Tramadol_Long2022_value&body=Drug%3A%20tramadol%0ARecord%3A%20Tramadol_Long2022_value%0APaper%3A%20Long_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_tramadol/Tramadol_Long2022_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btramadol%5D%20Tramadol_Long2022_value&amp;body=Drug%3A%20tramadol%0ARecord%3A%20Tramadol_Long2022_value%0APaper%3A%20Long_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_tramadol%2FTramadol_Long2022_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 04:52 UTC</sub>

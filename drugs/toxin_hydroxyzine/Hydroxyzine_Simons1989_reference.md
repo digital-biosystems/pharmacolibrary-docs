@@ -31,12 +31,16 @@ Simons FE, Watson WT, Chen XY, Minuk GY, Simons KJ. The pharmacokinetics and pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_hydroxyzine t1_2z_cetirizine cl_hydroxyzine v_hydroxyzine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The mean serum elimination half-life of hydroxyzine | t1/2z | 36.6 | hours |
 | the mean serum elimination half-life of cetirizine | t1/2z | 25.0 | hours |
 | The mean hydroxyzine clearance rate | CL | 8.65 | mL/min/kg |
 | the mean volume of distribution | V | 22.7 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_hydroxyzine/Hydroxyzine_Simons1989_reference/Hydroxyzine_Simons1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -144,5 +148,5 @@ The output variable was incorrectly assigned to the parent compartment, violatin
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bhydroxyzine%5D%20Hydroxyzine_Simons1989_reference&body=Drug%3A%20hydroxyzine%0ARecord%3A%20Hydroxyzine_Simons1989_reference%0APaper%3A%20Simons_1989%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_hydroxyzine/Hydroxyzine_Simons1989_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bhydroxyzine%5D%20Hydroxyzine_Simons1989_reference&amp;body=Drug%3A%20hydroxyzine%0ARecord%3A%20Hydroxyzine_Simons1989_reference%0APaper%3A%20Simons_1989%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_hydroxyzine%2FHydroxyzine_Simons1989_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 23:13 UTC</sub>

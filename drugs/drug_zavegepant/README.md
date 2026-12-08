@@ -48,7 +48,7 @@ It is administered as a nasal spray. It is approved for use in the United States
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 18:46 | 0:19 | 1/1/0 | 0/0/0 | 0/0/0 | 35,942/2,763 | einfracz / qwen3.8-27b | 4 | 0/3 | 4/0 | 1 |
+| 2026-12-07 07:36 | 0:01 | 1/1/0 | 0/0/0 | 0/0/0 | 1,521/84 | einfracz / qwen3.8-27b | 4 | 0/3 | 4/0 | 1 |
 
 ## Coverage
 
@@ -63,6 +63,7 @@ It is administered as a nasal spray. It is approved for use in the United States
 |---|---|---|---|---|---|
 | PD | Bhardwaj_2024 | not_relevant | 0 | 0 | The paper reports only pharmacokinetic (PK) parameters (AUC, Cmax) and safety data; it does not report any pharmacodynamic (PD) or exposure-response relationship. |
 | PGx | Bhardwaj_2024_2 | not_relevant | 0 | 0 | The study reports pharmacokinetic drug-drug interactions with rifampin and itraconazole, not pharmacogenomic effects based on genetic variants. |
+| popPK | Comisar_2024_PAGE | irrelevant | 2 | 0 | The study relies on allometric scaling of an adult model (cited as [2]) and reports only relative exposure ratios for pediatric dose selection without providing the specific numeric parameter values (CL, V, Q, ka) for zavegepant. |
 | popPK | Hughes_2024 | irrelevant | 2 | 0 | The study is a cardiac safety assessment focusing on QTc interval and concentration-QTc relationship, not a pharmacokinetic study reporting quantitative disposition parameters like clearance or volume of distribution. |
 | PGx | Lipton_2026 | not_relevant | 0 | 0 | The paper is a clinical review comparing triptans and gepants and does not report pharmacogenomic variants or their effects on zavegepant's PK/PD parameters. |
 | PGx | Takizawa_2023 | not_relevant | 0 | 0 | The paper is a narrative review regarding drug-drug interactions between gepants and COVID-19 treatments (Paxlovid), not a study on pharmacogenomic variants affecting zavegepant PK/PD. |

@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> Silver nanoparticle concentrations (mg/mL) inhibit microbial growth via a sigmoid Emax model, characterized by IC50 values ranging from 0.02081 mg/mL (Ag-GluPEG against *P. aeruginosa*) to 2.77 mg/mL (Ag-Kcap against *S. cerevisiae* 42300). The inhibitory effect exhibits variable cooperativity, with Hill slopes ranging from -1.036 to -7.179 depending on the nanoparticle preparation and microbial strain.
+> Silver nanoparticle concentrations (mg/mL) directly inhibit microbial growth via a sigmoidal Emax mechanism, with IC50 values ranging from 0.02081 mg/mL (Ag-GluPEG, P. aeruginosa) to 2.77 mg/mL (Ag-Kcap, S. cerevisiae 42300). The model incorporates Hill slopes between -1.036 and -7.179 to account for cooperative or non-cooperative interaction dynamics, as the paper attributes the inhibition to Ag+ ion release disrupting membrane permeability and cellular homeostasis.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Molina-Vera_2026`
 - **model family:** `sigmoid_emax`
@@ -72,6 +72,7 @@ Molina-Vera C et al., Antimicrobial Effect of Silver Nanopart…, Nanomaterials 
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -83,5 +84,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsilver%5D%20pd_Molina_Vera_2026_microbial_growth_inhibition&body=Drug%3A%20silver%0ARecord%3A%20pd_Molina_Vera_2026_microbial_growth_inhibition%0APaper%3A%20Molina-Vera_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_silver/pd_Molina_Vera_2026_microbial_growth_inhibition%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsilver%5D%20pd_Molina_Vera_2026_microbial_growth_inhibition&amp;body=Drug%3A%20silver%0ARecord%3A%20pd_Molina_Vera_2026_microbial_growth_inhibition%0APaper%3A%20Molina-Vera_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_silver%2Fpd_Molina_Vera_2026_microbial_growth_inhibition%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Silver](drugs/toxin_silver/)</sub>

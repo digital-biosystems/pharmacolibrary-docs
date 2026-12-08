@@ -39,7 +39,7 @@ Basu S, Lien YTK, Vozmediano V, Schlender JF, Eissing T, Schmidt S et al. Physio
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--neutral" title="gpt-oss-120b re-read this paper but extracted nothing for this record — no evidence for or against it. Primary extraction retained.">cross-check: no answer</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.0). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,6 +52,8 @@ Basu S, Lien YTK, Vozmediano V, Schlender JF, Eissing T, Schmidt S et al. Physio
 **The clearance plausibility check could not be computed.**
 
 The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — palivizumab: CL 198 ml/day, V 5.71 L.
+
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q21: this record has none, the second reading 20; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -75,14 +77,23 @@ The check had no reference to compare the clearance against, so the value is unv
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--neutral">unchecked</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | no answer | – | – (extracted nothing for this record) |
+| `gpt-oss-120b` | not confirmed | 0.0 (0/4 fields) | 4 |
 
-_No second reader extracted anything for this record; it is not cross-checked._
+<details><summary>4 field discrepancies</summary>
+
+| second reader | field | first reading | second reading | agreement |
+|---|---|---|---|---|
+| `gpt-oss-120b` | `values[Q21]` |  | 20 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q22]` | 198 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q57]` | 20 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q88]` | 20 | 80 | mismatch |
+
+</details>
 
 <details class="legend">
 <summary>Cross-check definitions</summary>
@@ -124,6 +135,7 @@ _No second reader extracted anything for this record; it is not cross-checked._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

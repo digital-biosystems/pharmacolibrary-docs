@@ -27,12 +27,16 @@ Gao J, Gao X, Xu Y, Feng Z, Wang P, Gong W et al. Population Pharmacokinetics an
 <figure class="pk-models-diagram"><img src="drugs/toxin_vancomycin/Vancomycin_Gao2026_basic_model_estimate_rse_estimate_rse_med/Vancomycin_Gao2026_basic_model_estimate_rse_estimate_rse_med.svg" alt="Vancomycin_Gao2026_basic_model_estimate_rse_estimate_rse_med diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_vancomycin v1_vancomycin v2_vancomycin q_vancomycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h) | CL | 3.37 | L/h |
 | V1 (L) | V1 | 11.5 | L |
 | V2 (L) | V2 | 53.9 | L |
 | Q (L/h) | Q | 7.16 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_vancomycin/Vancomycin_Gao2026_basic_model_estimate_rse_estimate_rse_med/Vancomycin_Gao2026_basic_model_estimate_rse_estimate_rse_med_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -130,6 +134,7 @@ Gao J, Gao X, Xu Y, Feng Z, Wang P, Gong W et al. Population Pharmacokinetics an
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_vancomycin/Vancomycin_Gao2026_basic_model_estimate_rse_estimate_rse_med/Vancomycin_Gao2026_basic_model_estimate_rse_estimate_rse_med_matlab_simbio.zip" download>Vancomycin_Gao2026_basic_model_estimate_rse_estimate_rse_med_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_vancomycin/Vancomycin_Gao2026_basic_model_estimate_rse_estimate_rse_med/Vancomycin_Gao2026_basic_model_estimate_rse_estimate_rse_med_sbml.zip" download>Vancomycin_Gao2026_basic_model_estimate_rse_estimate_rse_med_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_vancomycin/Vancomycin_Gao2026_basic_model_estimate_rse_estimate_rse_med/Vancomycin_Gao2026_basic_model_estimate_rse_estimate_rse_med_cellml.zip" download>Vancomycin_Gao2026_basic_model_estimate_rse_estimate_rse_med_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -148,8 +153,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 0.002 | kg |
 | input | model | `Cl` | 9.361e-07 | m3/s |
 | input | model | `VdPerKg` | 0.0001643 | m3/kg |
-| input | model | `k12` | 0.0001729 | 1/s |
-| input | model | `k21` | 3.69e-05 | 1/s |
+| input | model | `k12` | 0.0001729 | m3/s |
+| input | model | `k21` | 3.69e-05 | m3/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -187,5 +192,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvancomycin%5D%20Vancomycin_Gao2026_basic_model_estimate_rse_estimate_rse_med&body=Drug%3A%20vancomycin%0ARecord%3A%20Vancomycin_Gao2026_basic_model_estimate_rse_estimate_rse_med%0APaper%3A%20Gao_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_vancomycin/Vancomycin_Gao2026_basic_model_estimate_rse_estimate_rse_med%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvancomycin%5D%20Vancomycin_Gao2026_basic_model_estimate_rse_estimate_rse_med&amp;body=Drug%3A%20vancomycin%0ARecord%3A%20Vancomycin_Gao2026_basic_model_estimate_rse_estimate_rse_med%0APaper%3A%20Gao_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_vancomycin%2FVancomycin_Gao2026_basic_model_estimate_rse_estimate_rse_med%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 09:39 UTC</sub>

@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> Sertraline concentrations (μM) proportionally inhibit EBOV viral replication by reducing the production rate of virions (pI2) from reproductively infected cells, with the single-drug efficacy modeled via a Hill equation dependent on IC50 and Hill coefficients. Specific numerical values for IC50, Hill coefficient, or production rate constants (p, c) are referenced from external tables (Supplemental Table S4, Table 4) rather than stated verbatim in the provided text.
+> The model describes a direct Emax-like inhibition where sertraline concentrations act on viral replication, with efficacy calculated as a function of drug concentration, IC50, and a Hill coefficient (Equation 1). Although the paper references in vitro IC50s for sertraline in Supplemental Table S4 and notes that sertraline alone limited viral replication by ~30% when the in vivo IC50 was assumed to be 0.1 times the in vitro value, the specific numeric values for the IC50 and Hill coefficient are not stated in the provided excerpts.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Finch_2021`
 - **model family:** `emax`
@@ -50,6 +50,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -61,5 +62,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsertraline%5D%20pd_Finch_2021_efficacy&body=Drug%3A%20sertraline%0ARecord%3A%20pd_Finch_2021_efficacy%0APaper%3A%20Finch_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_sertraline/pd_Finch_2021_efficacy%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsertraline%5D%20pd_Finch_2021_efficacy&amp;body=Drug%3A%20sertraline%0ARecord%3A%20pd_Finch_2021_efficacy%0APaper%3A%20Finch_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_sertraline%2Fpd_Finch_2021_efficacy%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Sertraline](drugs/toxin_sertraline/)</sub>

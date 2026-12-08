@@ -30,12 +30,16 @@ Bredberg U, Paalzow L. Pharmacokinetics of methysergide and its metabolite methy
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_methysergide fu_methysergide kp_methysergide clfm_methylergometrine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The plasma clearance of MS | CL | 74.2 | ml/min per kg |
 | Protein binding | fu | 84.2 |  |
 | plasma/blood partitioning | Kp | 1.67 |  |
 | formation clearance of MEM | CLfm | 3.5 | ml/min per kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_methysergide/Methysergide_Bredberg1990_reference/Methysergide_Bredberg1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -124,6 +128,7 @@ A model needs both clearance and volume; without the volume it could only be bui
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -135,5 +140,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmethysergide%5D%20Methysergide_Bredberg1990_reference&body=Drug%3A%20methysergide%0ARecord%3A%20Methysergide_Bredberg1990_reference%0APaper%3A%20Bredberg_1990%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_methysergide/Methysergide_Bredberg1990_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmethysergide%5D%20Methysergide_Bredberg1990_reference&amp;body=Drug%3A%20methysergide%0ARecord%3A%20Methysergide_Bredberg1990_reference%0APaper%3A%20Bredberg_1990%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_methysergide%2FMethysergide_Bredberg1990_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 08:33 UTC</sub>

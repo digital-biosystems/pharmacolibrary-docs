@@ -31,6 +31,8 @@ Zhu Q, Qu H, Kang R, Zheng Y, Guo Q, Huang S et al. The Toxicokinetics, Excretio
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_ochratoxin_a cmax_ochratoxin_a t1_2z_ochratoxin_a auc_ochratoxin_a mrt_ochratoxin_a cl_ochratoxin_a v_ochratoxin_a tlag_ochratoxin_a"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tmax (h) | tmax | 12.00 | h |
@@ -41,6 +43,8 @@ Zhu Q, Qu H, Kang R, Zheng Y, Guo Q, Huang S et al. The Toxicokinetics, Excretio
 | Cl (L·kg·BW−1·h−1) | CL | 0.44 | L·kg·BW−1·h−1 |
 | Vd (L/kg BW) | V | 26.18 | L/kg BW |
 | GT | tlag | 6.32 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_ochratoxin_a/OchratoxinA_Zhu2024_value_of_ot/OchratoxinA_Zhu2024_value_of_ot_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -164,6 +168,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -175,5 +180,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bochratoxin_a%5D%20OchratoxinA_Zhu2024_value_of_ot&body=Drug%3A%20ochratoxin_a%0ARecord%3A%20OchratoxinA_Zhu2024_value_of_ot%0APaper%3A%20Zhu_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ochratoxin_a/OchratoxinA_Zhu2024_value_of_ot%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bochratoxin_a%5D%20OchratoxinA_Zhu2024_value_of_ot&amp;body=Drug%3A%20ochratoxin_a%0ARecord%3A%20OchratoxinA_Zhu2024_value_of_ot%0APaper%3A%20Zhu_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ochratoxin_a%2FOchratoxinA_Zhu2024_value_of_ot%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 15:43 UTC</sub>

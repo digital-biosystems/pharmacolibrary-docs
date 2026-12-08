@@ -37,6 +37,8 @@ Yamazaki H, Horiuchi K, Takano R, Nagano T, Shimizu M, Kitajima M et al. Human b
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kp_cotinine clm_f_cotinine clr_cotinine fu_cotinine vm_f_cotinine vh_cotinine qh_cotinine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Octanol-water partition coefficient | Kp | 0.040 |  |
@@ -46,6 +48,8 @@ Yamazaki H, Horiuchi K, Takano R, Nagano T, Shimizu M, Kitajima M et al. Human b
 | Volume of systemic circulation | Vm/F | 0.451 | L |
 | Hepatic volume | VH | 0.00850 | L |
 | Hepatic blood flow rate of systemic circulation to the tissue compartment | QH | 0.853 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_cotinine/Cotinine_Yamazaki2010_reference/Cotinine_Yamazaki2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -165,5 +169,5 @@ Absorption parameters ka and Tlag used library defaults rather than estimates fr
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcotinine%5D%20Cotinine_Yamazaki2010_reference&body=Drug%3A%20cotinine%0ARecord%3A%20Cotinine_Yamazaki2010_reference%0APaper%3A%20Yamazaki_2010%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_cotinine/Cotinine_Yamazaki2010_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcotinine%5D%20Cotinine_Yamazaki2010_reference&amp;body=Drug%3A%20cotinine%0ARecord%3A%20Cotinine_Yamazaki2010_reference%0APaper%3A%20Yamazaki_2010%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_cotinine%2FCotinine_Yamazaki2010_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-10 09:15 UTC</sub>

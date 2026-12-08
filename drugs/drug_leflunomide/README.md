@@ -20,15 +20,14 @@ Leflunomide is an immunosuppressive disease-modifying antirheumatic drug used to
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| leflunomide | parent | 270.207 | C12H9F3N2O2 | DrugBank | [3899](https://pubchem.ncbi.nlm.nih.gov/compound/3899) | Hopkins_2015, Li_2002 |
+| leflunomide | parent | 270.207 | C12H9F3N2O2 | DrugBank | [3899](https://pubchem.ncbi.nlm.nih.gov/compound/3899) | Hopkins_2015, Li_2002, Shin_2022_PAGE |
 | A77 1726 | metabolite | — (mass units only) | — | — | — | — |
-| A771726 | metabolite | — (mass units only) | — | — | — | — |
 | tereflunomide | metabolite | — (mass units only) | — | — | — | — |
-| teriflunomide | metabolite | 270.21 | C12H9F3N2O2 | PubChem | [54684141](https://pubchem.ncbi.nlm.nih.gov/compound/54684141) | Hopkins_2015 |
+| teriflunomide (A771726) | metabolite | 270.21 | C12H9F3N2O2 | PubChem | [54684141](https://pubchem.ncbi.nlm.nih.gov/compound/54684141) | Hopkins_2015, Shin_2022_PAGE |
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Hopkins_2015 · V ·/kg</text><circle cx="190.0" cy="30.0" r="4" fill="#ef6c00"><title>Hopkins_2015 · V ·/kg: 1 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Hopkins_2015 · V1 ·/kg</text><circle cx="496.3" cy="46.0" r="4" fill="#ef6c00"><title>Hopkins_2015 · V1 ·/kg: 7.5 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Hopkins_2015 · V ·/kg</text><circle cx="190.0" cy="30.0" r="4" fill="#ef6c00"><title>Hopkins_2015 · V ·/kg: 1 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Shin_2022_PAGE · V1</text><circle cx="482.0" cy="46.0" r="4" fill="#78909c"><title>Shin_2022_PAGE · V1: 6.83 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Hopkins_2015 · V1 ·/kg</text><circle cx="496.3" cy="62.0" r="4" fill="#ef6c00"><title>Hopkins_2015 · V1 ·/kg: 7.5 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -36,6 +35,7 @@ Leflunomide is an immunosuppressive disease-modifying antirheumatic drug used to
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Shin_2022_PAGE_reference](drugs/drug_leflunomide/Leflunomide_Shin2022_reference.md) | — | 2-compartment (no model) | 7 | Yesong Shin et al., Population pharmacokinetic modelling fo…, PAGE (2022) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Hopkins_2015_base](drugs/drug_leflunomide/Leflunomide_Hopkins2015_base.md) | — | parent + metabolite (no model) | 5 | Hopkins AM et al., Semiphysiologically Based Pharmacokinet…, CPT: pharmacometrics & syst… (2015) | [10.1002/psp4.46](https://doi.org/10.1002/psp4.46) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [↳ full](drugs/drug_leflunomide/Leflunomide_Hopkins2015_full.md) | — | parent + metabolite (no model) | 4 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q305 — no SI value to build from</sub> | [↳ initial_literature_estimate](drugs/drug_leflunomide/Leflunomide_Hopkins2015_initial_literature_estimate.md) | — | parent + metabolite (no model) | 13 |  |  |
@@ -56,30 +56,24 @@ Leflunomide is an immunosuppressive disease-modifying antirheumatic drug used to
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 00:02 | 4:30 | 3/4/0 | 0/0/0 | 0/0/0 | 337,549/33,389 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
+| 2026-12-07 10:35 | 1:01 | 4/4/0 | 0/0/0 | 0/0/0 | 22,282/9,683 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 14 matched, 14 returned
-- **screened:** 6  ·  **relevant:** 6
-- **records:** 7  ·  extracted 0  ·  needs review 3  ·  rejected 4  ·  stale 0
+- **screened:** 7  ·  **relevant:** 7
+- **records:** 8  ·  extracted 1  ·  needs review 3  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Bohanec_2009.pdf` | Bohanec Grabar P et al., Investigation of the influence of CYP1A…, Drug metabolism and disposi… (2009) | popPK | 10 | [10.1124/dmd.109.027482](https://doi.org/10.1124/dmd.109.027482) | [19581389](https://pubmed.ncbi.nlm.nih.gov/19581389) | The study models the pharmacokinetics of leflunomide's active metabolite (A77 1726), reporting quantitative estimates for oral clearance (CL/F) and volume of distribution (V/F) derived from a population model in humans. |
-| `Chan_2005.pdf` | Chan V et al., Population pharmacokinetics and associa…, British journal of clinical… (2005) | popPK | 10 | [10.1111/j.1365-2125.2005.02415.x](https://doi.org/10.1111/j.1365-2125.2005.02415.x) | [16120064](https://pubmed.ncbi.nlm.nih.gov/16120064) | The study is a population PK model of leflunomide (via its active metabolite A77 1726) in humans, and the specific numeric values for CL/F and variability are provided in the abstract text. |
-| `Li_2002.pdf` | Li J et al., Pharmacokinetics of leflunomide in Chin…, Acta pharmacologica Sinica (2002) | popPK | 10 |  | [12060531](https://pubmed.ncbi.nlm.nih.gov/12060531) | The study reports quantitative pharmacokinetic parameters for leflunomide's active metabolite A771726, including half-life, Cmax, and AUC. |
-| `Mehl_2012.pdf` | Mehl ML et al., Pharmacokinetics and pharmacodynamics o…, Journal of veterinary pharm… (2012) | popPK | 10 | [10.1111/j.1365-2885.2011.01306.x](https://doi.org/10.1111/j.1365-2885.2011.01306.x) | [21615755](https://pubmed.ncbi.nlm.nih.gov/21615755) | The abstract reports specific quantitative pharmacokinetic parameters (ka, kel, t1/2, AUC, Cmax, bioavailability) for leflunomide in cats. |
-| `Shi_2005.pdf` | Shi J et al., Population pharmacokinetics of the acti…, Journal of pharmacokinetics… (2005) | popPK | 10 | [10.1007/s10928-005-0049-8](https://doi.org/10.1007/s10928-005-0049-8) | [16284916](https://pubmed.ncbi.nlm.nih.gov/16284916) | The paper reports a population pharmacokinetic model for leflunomide's active metabolite M1 with specific equations for clearance and volume of distribution. |
-| `Shin_2023.pdf` | Shin Y et al., Development of a population pharmacokin…, European journal of pharmac… (2023) | popPK | 9 | [10.1016/j.ejps.2023.106402](https://doi.org/10.1016/j.ejps.2023.106402) | [36754259](https://pubmed.ncbi.nlm.nih.gov/36754259) | The paper is a population PK study of leflunomide's active metabolite (A771726) in humans, but the specific numeric parameter estimates (CL, V, etc.) are not explicitly listed in the provided evidence text, only the model structure and qualitative results. |
-| `Yao_2019.pdf` | Yao X et al., A population pharmacokinetic study to a…, European journal of pharmac… (2019) | popPK | 9 | [10.1016/j.ejps.2019.05.020](https://doi.org/10.1016/j.ejps.2019.05.020) | [31154006](https://pubmed.ncbi.nlm.nih.gov/31154006) | The study performs a population PK analysis of leflunomide (specifically for its metabolite teriflunomide) in humans, but the specific numeric parameter values are likely contained in the full text or tables not provided in the abstract evidence. |
+| `Shin_2022_PAGE.pdf` | Yesong Shin et al., Population pharmacokinetic modelling fo…, PAGE (2022) | popPK | 10 |  |  | The study reports a full population PK model for leflunomide's active metabolite A771726 with explicit numeric values for CL, V, Q, and KA in the text. |
 
-<sub>queue written 2026-10-06 23:58 UTC</sub>
+<sub>queue written 2026-12-07 10:34 UTC</sub>
 
 ## Screened and excluded
 
@@ -98,5 +92,5 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bleflunomide%5D&body=Drug%3A%20leflunomide%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_leflunomide/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-06 23:58 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bleflunomide%5D&amp;body=Drug%3A%20leflunomide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_leflunomide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 10:34 UTC</sub>

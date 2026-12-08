@@ -28,6 +28,8 @@ Salem F, Small BG, Johnson TN. Development and application of a pediatric mechan
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_cimetidine equation_variable_cimetidine fu_cimetidine fab_cimetidine kabs_cimetidine fu_tissue_cimetidine v_cimetidine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Molecular weighta | MW | 252.34 |  |
@@ -37,6 +39,8 @@ Salem F, Small BG, Johnson TN. Development and application of a pediatric mechan
 | Ka (h-1) | kabs | 0.7 | h-1 |
 | fukidney cell | fu_tissue | 1 |  |
 | mean Vz | V | 160.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_cimetidine/Cimetidine_Salem2022_reference/Cimetidine_Salem2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -163,6 +167,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -174,5 +179,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcimetidine%5D%20Cimetidine_Salem2022_reference&body=Drug%3A%20cimetidine%0ARecord%3A%20Cimetidine_Salem2022_reference%0APaper%3A%20Salem_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_cimetidine/Cimetidine_Salem2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcimetidine%5D%20Cimetidine_Salem2022_reference&amp;body=Drug%3A%20cimetidine%0ARecord%3A%20Cimetidine_Salem2022_reference%0APaper%3A%20Salem_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_cimetidine%2FCimetidine_Salem2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 07:13 UTC</sub>

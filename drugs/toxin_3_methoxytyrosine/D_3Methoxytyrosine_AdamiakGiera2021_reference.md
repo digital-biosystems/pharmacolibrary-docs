@@ -35,6 +35,8 @@ Adamiak-Giera U, Jawień W, Pierzchlińska A, Białecka M, Kobierski JD, Janus T
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_3_methoxytyrosine vm_f_3_methoxytyrosine clm_f_3_methoxytyrosine auc_3_methoxytyrosine tmax_3_methoxytyrosine cmax_3_methoxytyrosine mrt_3_methoxytyrosine kabs_3_methoxytyrosine kel_3_methoxytyrosine kfm_3_methoxytyrosine kel_3_methoxytyrosine_2 tmax_3_methoxytyrosine_2 cmax_3_methoxytyrosine_2 auc_3_methoxytyrosine_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | lag time (min) | tlag | 9.97 | min |
@@ -51,6 +53,8 @@ Adamiak-Giera U, Jawień W, Pierzchlińska A, Białecka M, Kobierski JD, Janus T
 | tmax 3-OMD (min) | tmax | 305 | min |
 | Cmax 3-OMD (mg/L) | Cmax | 0.476 | mg/L |
 | AUC3-OMD [0-∞] (mg × min/L) | AUC | 1993 | mg × min/L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_3_methoxytyrosine/D_3Methoxytyrosine_AdamiakGiera2021_reference/D_3Methoxytyrosine_AdamiakGiera2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -181,5 +185,5 @@ The topology described a parent-metabolite relationship, but the implemented mod
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5B3_methoxytyrosine%5D%20D_3Methoxytyrosine_AdamiakGiera2021_reference&body=Drug%3A%203_methoxytyrosine%0ARecord%3A%20D_3Methoxytyrosine_AdamiakGiera2021_reference%0APaper%3A%20Adamiak-Giera_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_3_methoxytyrosine/D_3Methoxytyrosine_AdamiakGiera2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5B3_methoxytyrosine%5D%20D_3Methoxytyrosine_AdamiakGiera2021_reference&amp;body=Drug%3A%203_methoxytyrosine%0ARecord%3A%20D_3Methoxytyrosine_AdamiakGiera2021_reference%0APaper%3A%20Adamiak-Giera_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_3_methoxytyrosine%2FD_3Methoxytyrosine_AdamiakGiera2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-09 15:28 UTC</sub>

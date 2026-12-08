@@ -1,0 +1,31 @@
+{
+ "dose_source": "library default",
+ "model_id": "Benralizumab_Jin2025_nlmixr2lib",
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.1134166666666665e-09,
+  "F": 0.539,
+  "Tlag": 0.0,
+  "VdPerKg": 4.314285714285715e-05,
+  "VdpPerKg": 3.814285714285714e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 1.2152777777777778e-08,
+  "k21": 1.2152777777777778e-08,
+  "ka": 2.6564694444444446e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 572075.3507014028
+ },
+ "reference_peaks": {
+  "C_central": 0.006311019697917026
+ },
+ "stop_time": 4838400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

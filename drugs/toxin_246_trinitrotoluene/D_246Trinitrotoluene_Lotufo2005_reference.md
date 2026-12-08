@@ -27,11 +27,15 @@ Lotufo GR, Lydy MJ. Comparative toxicokinetics of explosive compounds in sheepsh
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kfm_2_aminodinitrotoluene kel_2_aminodinitrotoluene kel_2_4_6_trinitrotoluene"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | rates of metabolite formation | kfm | 0.06 | h(-1) |
 | elimination | kel | 0.16 | h(-1) |
 | rate of elimination of the parent compound | kel | 0.8 | h(-1) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_246_trinitrotoluene/D_246Trinitrotoluene_Lotufo2005_reference/D_246Trinitrotoluene_Lotufo2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 
@@ -172,6 +176,7 @@ The base model was simulated, not the covariate effects the record defines. Only
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_246_trinitrotoluene/D_246Trinitrotoluene_Lotufo2005_reference/D_246Trinitrotoluene_Lotufo2005_reference_sbml.zip" download>D_246Trinitrotoluene_Lotufo2005_reference_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_246_trinitrotoluene/D_246Trinitrotoluene_Lotufo2005_reference/D_246Trinitrotoluene_Lotufo2005_reference_cellml.zip" download>D_246Trinitrotoluene_Lotufo2005_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -223,5 +228,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5B246_trinitrotoluene%5D%20D_246Trinitrotoluene_Lotufo2005_reference&body=Drug%3A%20246_trinitrotoluene%0ARecord%3A%20D_246Trinitrotoluene_Lotufo2005_reference%0APaper%3A%20Lotufo_2005%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_246_trinitrotoluene/D_246Trinitrotoluene_Lotufo2005_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5B246_trinitrotoluene%5D%20D_246Trinitrotoluene_Lotufo2005_reference&amp;body=Drug%3A%20246_trinitrotoluene%0ARecord%3A%20D_246Trinitrotoluene_Lotufo2005_reference%0APaper%3A%20Lotufo_2005%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_246_trinitrotoluene%2FD_246Trinitrotoluene_Lotufo2005_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 17:32 UTC</sub>

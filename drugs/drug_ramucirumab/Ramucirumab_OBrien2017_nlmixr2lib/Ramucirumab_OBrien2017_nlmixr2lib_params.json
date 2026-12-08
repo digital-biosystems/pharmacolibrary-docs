@@ -1,0 +1,29 @@
+{
+ "dose_source": "WHO ATC DDD 40 mg parenteral (L01FG02)",
+ "model_id": "Ramucirumab_OBrien2017_nlmixr2lib",
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 4.111111111111111e-09,
+  "F": 1.0,
+  "VdPerKg": 4.657142857142857e-05,
+  "VdpPerKg": 2.9142857142857146e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 4e-05,
+  "k12": 2.8333333333333335e-09,
+  "k21": 2.8333333333333335e-09,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662099
+ },
+ "reference_peaks": {
+  "C_central": 0.01226210166352496
+ },
+ "stop_time": 3024000.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

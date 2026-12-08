@@ -18,9 +18,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> Plasma concentrations of risperidone's active moiety produce a fractional reduction in PANSS total score via an additive Emax model with a fixed EC50 of 4.6 ng/mL and a drug-related Emax of -6.6%, in addition to a -11.7% maximal placebo effect. The drug effect includes a time-dependent development with a half-life of ~9 hours and a disease drift of -0.0929 PANSS points/day for active treatment.
+> Plasma concentrations of the active moiety of risperidone inhibit the PANSS total score via an Emax model where the drug effect reaches its maximum after a time delay (half-life ~9 h), with an EC50 of 4.6 ng/mL and a drug-related Emax of -6.6% (total maximal PANSS decrease of -18.3%). Active treatment was associated with a linear improvement (DRIFT) of -0.0929 PANSS points/day, while the placebo group showed a time-dependent placebo effect reaching a maximum of -11.7% within 8.3 days.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Lindauer_2025`
 - **model family:** `emax`
@@ -99,6 +99,7 @@ Advisory:
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_risperidone/Risperidone_Lindauer2025_PD_panss/Risperidone_Lindauer2025_PD_panss_sbml.zip" download>Risperidone_Lindauer2025_PD_panss_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_risperidone/Risperidone_Lindauer2025_PD_panss/Risperidone_Lindauer2025_PD_panss_cellml.zip" download>Risperidone_Lindauer2025_PD_panss_cellml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -124,5 +125,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brisperidone%5D%20pd_Lindauer_2025_PANSS&body=Drug%3A%20risperidone%0ARecord%3A%20pd_Lindauer_2025_PANSS%0APaper%3A%20Lindauer_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_risperidone/pd_Lindauer_2025_PANSS%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brisperidone%5D%20pd_Lindauer_2025_PANSS&amp;body=Drug%3A%20risperidone%0ARecord%3A%20pd_Lindauer_2025_PANSS%0APaper%3A%20Lindauer_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_risperidone%2Fpd_Lindauer_2025_PANSS%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Risperidone](drugs/toxin_risperidone/)</sub>

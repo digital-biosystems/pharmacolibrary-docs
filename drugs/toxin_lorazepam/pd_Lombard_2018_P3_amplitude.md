@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The record describes an additive inhibition Emax model where the dose of lorazepam (in mg) reduces P3 wave amplitude, with a half-maximum effect dose (EC50) of 1.2 mg. However, because the paper text is unavailable, it is not possible to confirm the specific pharmacodynamic mechanism (e.g., effect compartment or direct inhibition) or identify other kinetic parameters such as kout or gamma.
+> Lorazepam was administered as a dose (in mg) to inhibit the continuous response of P3 amplitude, fitting an additive Emax model. The dose for half-maximal effect was reported as 1.2 mg.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Lombard_2018`
 - **model family:** `emax`
@@ -55,6 +55,7 @@ Lombard A et al., Population Pharmacokinetic/ Pharmacodyn…, Basic & clinical p
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -66,5 +67,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blorazepam%5D%20pd_Lombard_2018_P3_amplitude&body=Drug%3A%20lorazepam%0ARecord%3A%20pd_Lombard_2018_P3_amplitude%0APaper%3A%20Lombard_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_lorazepam/pd_Lombard_2018_P3_amplitude%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blorazepam%5D%20pd_Lombard_2018_P3_amplitude&amp;body=Drug%3A%20lorazepam%0ARecord%3A%20pd_Lombard_2018_P3_amplitude%0APaper%3A%20Lombard_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_lorazepam%2Fpd_Lombard_2018_P3_amplitude%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Lorazepam](drugs/toxin_lorazepam/)</sub>

@@ -29,10 +29,14 @@ van den Brand AD, Hoogenveen R, Mengelers MJB, Zeilmaker M, Eriksen GS, Uhlig S 
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_don_15_glucuronide t1_2_don_15_glucuronide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life | t1/2z | 4.0 | h |
 | median of the estimated residence time (i.e., half-life of DON15GlcA elimination) using the gamma distribution | t1/2α | 3.97 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_deoxynivalenol/Deoxynivalenol_van2021_relative_heterogeneity_3/Deoxynivalenol_van2021_relative_heterogeneity_3_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -142,6 +146,7 @@ None of the extracted parameters is deoxynivalenol's own; they describe DON-15-g
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_deoxynivalenol/Deoxynivalenol_van2021_relative_heterogeneity_3/Deoxynivalenol_van2021_relative_heterogeneity_3_sbml.zip" download>Deoxynivalenol_van2021_relative_heterogeneity_3_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_deoxynivalenol/Deoxynivalenol_van2021_relative_heterogeneity_3/Deoxynivalenol_van2021_relative_heterogeneity_3_cellml.zip" download>Deoxynivalenol_van2021_relative_heterogeneity_3_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -192,5 +197,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdeoxynivalenol%5D%20Deoxynivalenol_van2021_relative_heterogeneity_3&body=Drug%3A%20deoxynivalenol%0ARecord%3A%20Deoxynivalenol_van2021_relative_heterogeneity_3%0APaper%3A%20van_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_deoxynivalenol/Deoxynivalenol_van2021_relative_heterogeneity_3%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdeoxynivalenol%5D%20Deoxynivalenol_van2021_relative_heterogeneity_3&amp;body=Drug%3A%20deoxynivalenol%0ARecord%3A%20Deoxynivalenol_van2021_relative_heterogeneity_3%0APaper%3A%20van_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_deoxynivalenol%2FDeoxynivalenol_van2021_relative_heterogeneity_3%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-19 00:13 UTC</sub>

@@ -4,11 +4,11 @@
 
 # sarilumab — `Sarilumab_Xu2019_estimate`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q66 unit mg/day ([mass] / [time]) vs [mass] / [time]; Q49 unit day ([time]) vs 1 / [time].
+> parameter(s) whose unit cannot belong to their code left out: 'Ka (day)' 0.136 day ≠ Q49.
 
-<div class="pk-model-meta" hidden drug="sarilumab" model-id="Sarilumab_Xu2019_estimate" status="rejected" stale="false" population="patients with rheumatoid arthritis" measured-compound="sarilumab" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="sarilumab" model-id="Sarilumab_Xu2019_estimate" status="needs_review" stale="false" population="patients with rheumatoid arthritis" measured-compound="sarilumab" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Xu C, Su Y, Paccaly A, Kanamaluru V. Population Pharmacokinetics of Sarilumab in Patients with Rheumatoid Arthritis. Clinical pharmacokinetics 58(11):1455–1467 (2019).
@@ -24,13 +24,13 @@ Xu C, Su Y, Paccaly A, Kanamaluru V. Population Pharmacokinetics of Sarilumab in
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 8 extracted, plus 5 covariate effects.  
+**Parameters:** 6 extracted, plus 5 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="vmax_sarilumab km_sarilumab v1_f_sarilumab cl_f_sarilumab kabs_sarilumab q_f_sarilumab v2_f_sarilumab wt_effect_on_clo_f_sarilumab wt_effect_on_vm_sarilumab ada_effect_on_clo_f_sarilumab sex_effect_on_clo_f_sarilumab vnorm_sarilumab theta_q367_crcl_sarilumab"></div>
+<div class="pk-prov-rows" hidden data-keys="vmax_sarilumab km_sarilumab v1_f_sarilumab cl_f_sarilumab q_f_sarilumab v2_f_sarilumab wt_effect_on_clo_f_sarilumab wt_effect_on_vm_sarilumab crcl_effect_on_vm_sarilumab ada_effect_on_clo_f_sarilumab sex_effect_on_clo_f_sarilumab"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -38,21 +38,19 @@ Xu C, Su Y, Paccaly A, Kanamaluru V. Population Pharmacokinetics of Sarilumab in
 | Km (mg/L) | Km | 0.939 | mg/L |
 | Vc/F (L) | V1/F | 2.08 | L |
 | CLO/F (L/day) | CL/F | 0.260 | L/day |
-| Ka (day) | kabs | 0.136 | day |
 | Q/F (L/day) | Q/F | 0.156 | L/day |
 | Vp/F (L) | V2/F | 5.23 | L |
 | wt_effect_on_clo_f | wt_effect_on_clo_f | 0.885 |  |
 | wt_effect_on_vm | wt_effect_on_vm | 0.516 |  |
+| crcl_effect_on_vm | crcl_effect_on_vm | 0.212 |  |
 | ada_effect_on_clo_f | ada_effect_on_clo_f | 1.43 |  |
 | sex_effect_on_clo_f | sex_effect_on_clo_f | 0.846 |  |
-| BLCRP effect on Vm | Vnorm | 0.0299 |  |
-| theta_q367_crcl | theta_q367_crcl | 0.212 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sarilumab/Sarilumab_Xu2019_estimate/Sarilumab_Xu2019_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.48). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.48). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,9 +60,9 @@ Xu C, Su Y, Paccaly A, Kanamaluru V. Population Pharmacokinetics of Sarilumab in
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q66 unit mg/day ([mass] / [time]) vs [mass] / [time]; Q49 unit day ([time]) vs 1 / [time].**
+**parameter(s) whose unit cannot belong to their code left out: 'Ka (day)' 0.136 day ≠ Q49.**
 
-A reported unit could not be converted (Vmax, Km and kabs), so that value has no SI equivalent. Extracted — sarilumab: Vmax 8.06 mg/day, Km 0.939 mg/L, V1/F 2.08 L, CL/F 0.26 L/day, kabs 0.136 day, Q/F 0.156 L/day, V2/F 5.23 L, Vnorm 0.0299.
+Extracted — sarilumab: Vmax 8.06 mg/day, Km 0.939 mg/L, V1/F 2.08 L, CL/F 0.26 L/day, Q/F 0.156 L/day, V2/F 5.23 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of ada_effect_on_clo_f: this record has 1.43, the second reading none; it also differs on 12 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -74,19 +72,17 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| Vm (mg/day) | `Q66` · Vmax | 8.06 | mg/day |  |  | mg/d | special_case (0.95) | Tab3:row2:col1 |
-| Km (mg/L) | `Q1` · Km | 0.939 | mg/L |  |  | mg/l | exact (1) | Tab3:row3:col1 |
+| Vm (mg/day) | `Q66` · Vmax | 8.06 | mg/day | 9.329e-11 | kg/s | mg/d | special_case (0.95) | Tab3:row2:col1 |
+| Km (mg/L) | `Q1` · Km | 0.939 | mg/L | 0.000939 | kg/m3 | mg/l | exact (1) | Tab3:row3:col1 |
 | Vc/F (L) | `Q290` · V1/F | 2.08 | L | 0.00208 | m3 | l | exact (1) | Tab3:row4:col1 |
 | CLO/F (L/day) | `Q27` · CL/F | 0.260 | L/day | 3.009e-09 | m3/s | l/d | llm (0.6) | Tab3:row5:col1 |
-| Ka (day) | `Q49` · kabs | 0.136 | day |  |  | d | exact (1) | Tab3:row6:col1 |
 | Q/F (L/day) | `Q69` · Q/F | 0.156 | L/day | 1.806e-09 | m3/s | l/d | exact (1) | Tab3:row7:col1 |
 | Vp/F (L) | `Q82` · V2/F | 5.23 | L | 0.00523 | m3 | l | exact (1) | Tab3:row8:col1 |
 | wt_effect_on_clo_f | `Q900` · wt_effect_on_clo_f | 0.885 |  |  |  |  |  | Tab3:row9:col1 |
 | wt_effect_on_vm | `Q900` · wt_effect_on_vm | 0.516 |  |  |  |  |  | Tab3:row10:col1 |
+| crcl_effect_on_vm | `Q900` · crcl_effect_on_vm | 0.212 |  |  |  |  |  | Tab3:row12:col1 |
 | ada_effect_on_clo_f | `Q900` · ada_effect_on_clo_f | 1.43 |  |  |  |  |  | Tab3:row14:col1 |
 | sex_effect_on_clo_f | `Q900` · sex_effect_on_clo_f | 0.846 |  |  |  |  |  | Tab3:row16:col1 |
-| BLCRP effect on Vm | `Q352` · Vnorm | 0.0299 |  |  |  |  | llm (0.6) | Tab3:row17:col1 |
-| theta_q367_crcl | `Q900` · theta_q367_crcl | 0.212 |  |  |  |  |  | Tab3:row12:col1 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -101,21 +97,19 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - table section iiv: 'Vc/Fa' routed out of structural estimates ('Inter-individual variability (CV%)')
 - table section iiv: 'Kaa' routed out of structural estimates ('Inter-individual variability (CV%)')
 - table section residual_error: 'σ2c' routed out of structural estimates ('Residual variability (CV%)')
-- unit_dimension_mismatch: 'Vm (mg/day)' → Q66 (unit '[mass] / [time]' vs ontology '[length] ** 3') — route to review
 - unit_dimension_mismatch: 'Ka (day)' → Q49 (unit '[time]' vs ontology '1 / [time]') — route to review
+- 'Ka (day)' left out of the parameters: its unit 'day' cannot be Q49 (kabs) — see dimension_conflicts
 - covariate level 'WT effect on CLO/F' → Q900:wt_effect_on_clo_f = 0.885 (linear_fractional on Q27)
 - covariate level 'WT effect on Vm' → Q900:wt_effect_on_vm = 0.516 (linear_fractional on Q27)
-- dropped duplicate Q49 ('DP2 effect on Ka', value '0.663') — already have one for this compound
+- covariate level 'CrCl effect on Vm' → Q900:crcl_effect_on_vm = 0.212 (linear_fractional on Q27)
+- dropped unlinked row (NIL): 'DP2 effect on Ka' — extend the ontology if this is a real PK parameter (source ['Tab3:row13:col1'])
 - covariate level 'ADA effect on CLO/F' → Q900:ada_effect_on_clo_f = 1.43 (linear_fractional on Q27)
 - dropped unlinked row (NIL): 'DP2 effect on CLO/F' — extend the ontology if this is a real PK parameter (source ['Tab3:row15:col1'])
 - covariate level 'Sex effect on CLO/F' → Q900:sex_effect_on_clo_f = 0.846 (linear_fractional on Q27)
-- covariate effect for Q367 has no base parameter row (kept as unattached equation-variable)
+- dropped unlinked row (NIL): 'BLCRP effect on Vm' — extend the ontology if this is a real PK parameter (source ['Tab3:row17:col1'])
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=sarilumab
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- status held at "Needs review" — not promoted
 - population split: 'estimate' subgroup of Xu_2019 (paper reports 3 populations: estimate, sarilumab150 mg q2w, sarilumab200 mg q2w)
 - molar mass: none found for 'sarilumab' — its concentrations stay mass-only
-- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - unparsed cell Tab3:row11:col1 = '− 0.844'
@@ -162,18 +156,16 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 8 |  |
+| C0_has_structural_params | pass |  | 6 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C2_reference | pass |  |  |  |
 | C5_dimension_Q1 | pass | [mass] / [length] ** 3 |  | ['Tab3:row3:col1'] |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Tab3:row5:col1'] |
 | C5_dimension_Q290 | pass | [length] ** 3 |  | ['Tab3:row4:col1'] |
-| C5_dimension_Q49 | fail | 1 / [time] | day ([time]) | ['Tab3:row6:col1'] |
-| C5_dimension_Q66 | fail | [mass] / [time] | mg/day ([mass] / [time]) | ['Tab3:row2:col1'] |
+| C5_dimension_Q66 | pass | [mass] / [time] |  | ['Tab3:row2:col1'] |
 | C5_dimension_Q69 | pass | [length] ** 3 / [time] |  | ['Tab3:row7:col1'] |
 | C5_dimension_Q82 | pass | [length] ** 3 |  | ['Tab3:row8:col1'] |
-| C5_unit_missing_Q352 | fail | [length] ** 3 |  | ['Tab3:row17:col1'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 0.0108 L/h | ['Tab3:row5:col1'] |
@@ -190,9 +182,20 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

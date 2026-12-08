@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01X&quot;,&quot;href&quot;:&quot;atc/L01X.md&quot;},{&quot;label&quot;:&quot;pamiparib&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pamiparib_Wickramasinghe2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wickramasinghe_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pamiparib/Pamiparib_Wickramasinghe2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pamiparib_Wickramasinghe2025_nlmixr2lib_unbound&quot;,&quot;label&quot;:&quot;Wickramasinghe_2025_nlmixr2lib_unbound&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pamiparib/Pamiparib_Wickramasinghe2025_nlmixr2lib_unbound.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # pamiparib
 
@@ -22,12 +23,26 @@ Pamiparib is a PARP inhibitor used to treat various types of cancer. The usual r
 |---|---|---|---|---|---|---|
 | pamiparib | parent | 298.321 | C16H15FN4O | DrugBank | — | Wickramasinghe_2025 |
 
+## Start here
+
+> **Wickramasinghe_2025_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Newly diagnosed or recurrent glioblastoma; ECOG performance status &lt;= 2; adequate bone marrow, hepatic and renal function., n = 41. [Run it in the simulator](drugs/drug_pamiparib/Pamiparib_Wickramasinghe2025_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_pamiparib/Pamiparib_Wickramasinghe2025_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Wickramasinghe_2025 · CL/F</text><circle cx="334.6" cy="30.0" r="4" fill="#66bb6a"><title>Wickramasinghe_2025 · CL/F: 2.588 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Wickramasinghe_2025 · CL/F</text><circle cx="336.5" cy="46.0" r="4" fill="#66bb6a"><title>Wickramasinghe_2025 · CL/F: 2.621 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Wickramasinghe_2025 · V1/F</text><circle cx="394.5" cy="30.0" r="4" fill="#66bb6a"><title>Wickramasinghe_2025 · V1/F: 38.4 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Wickramasinghe_2025 · V1/F</text><circle cx="401.9" cy="46.0" r="4" fill="#66bb6a"><title>Wickramasinghe_2025 · V1/F: 40.3 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Wickramasinghe_2025_total_pamiparib](drugs/drug_pamiparib/Pamiparib_Wickramasinghe2025_total_pamiparib.md) | — | 2-compartment (no model) | 7 (+1 cov.) | Wickramasinghe C et al., Population Pharmacokinetic Modeling of…, Pharmaceutics (2025) | [10.3390/pharmaceutics17040524](https://doi.org/10.3390/pharmaceutics17040524) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ unbound_pamiparib](drugs/drug_pamiparib/Pamiparib_Wickramasinghe2025_unbound_pamiparib.md) | — | 2-compartment (no model) | 7 (+1 cov.) |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Wickramasinghe_2025_nlmixr2lib](drugs/drug_pamiparib/Pamiparib_Wickramasinghe2025_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Wickramasinghe C et al., Population Pharmacokinetic Modeling of…, Pharmaceutics (2025) | [10.3390/pharmaceutics17040524](https://doi.org/10.3390/pharmaceutics17040524) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [↳ nlmixr2lib_unbound](drugs/drug_pamiparib/Pamiparib_Wickramasinghe2025_nlmixr2lib_unbound.md) | ▶ model + simulator | 1-compartment, oral | 3 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'β1 (PCC)' 0.0094…</sub> | [↳ total_pamiparib](drugs/drug_pamiparib/Pamiparib_Wickramasinghe2025_total_pamiparib.md) | — | 2-compartment (no model) | 8 (+2 cov.) |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'β1 (PCC)' 0.0087…</sub> | [↳ unbound_pamiparib](drugs/drug_pamiparib/Pamiparib_Wickramasinghe2025_unbound_pamiparib.md) | — | 2-compartment (no model) | 8 (+2 cov.) |  |  |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -41,18 +56,18 @@ Pamiparib is a PARP inhibitor used to treat various types of cancer. The usual r
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 22:35 | 0:34 | 0/2/0 | 0/0/0 | 0/0/0 | 69,300/2,452 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-10-06 22:35 | 0:34 | 2/2/0 | 0/0/0 | 0/0/0 | 69,300/2,452 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1 matched, 1 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 4  ·  extracted 2  ·  needs review 0  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpamiparib%5D&body=Drug%3A%20pamiparib%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_pamiparib/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpamiparib%5D&amp;body=Drug%3A%20pamiparib%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pamiparib%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-06 22:35 UTC</sub>

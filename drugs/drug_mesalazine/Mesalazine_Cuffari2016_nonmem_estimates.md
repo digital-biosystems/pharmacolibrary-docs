@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A07E&quot;,&quot;href&quot;:&quot;atc/A07E.md&quot;},{&quot;label&quot;:&quot;mesalazine&quot;,&quot;href&quot;:&quot;drugs/drug_mesalazine/&quot;},{&quot;label&quot;:&quot;Cuffari_2016 \u00b7 nonmem_estimates&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mesalazine_Cuffari2016_nonmem_estimates&quot;,&quot;label&quot;:&quot;Cuffari_2016_nonmem_estimates&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mesalazine/Mesalazine_Cuffari2016_nonmem_estimates.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Mesalazine_Cuffari2016_multimatrix_mesalamine&quot;,&quot;label&quot;:&quot;Cuffari_2016_multimatrix_mesalamine&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mesalazine/Mesalazine_Cuffari2016_multimatrix_mesalamine.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mesalazine_Cuffari2016_nonmem_estimates&quot;,&quot;label&quot;:&quot;Cuffari_2016_nonmem_estimates&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mesalazine/Mesalazine_Cuffari2016_nonmem_estimates.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Mesalazine_Cuffari2016_multimatrix_mesalamine&quot;,&quot;label&quot;:&quot;Cuffari_2016_multimatrix_mesalamine&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mesalazine/Mesalazine_Cuffari2016_multimatrix_mesalamine.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # mesalazine — `Mesalazine_Cuffari2016_nonmem_estimates`
 
-> ## <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span>
+> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="mesalazine" model-id="Mesalazine_Cuffari2016_nonmem_estimates" status="not_simulated" stale="false" population="children and adolescents with ulcerative colitis" measured-compound="5-ASA" parameterization="apparent" topology="parent_metabolite"></div>
+> The model does not reproduce the paper's time of the peak (tmax) (paper 6, model 9.42); the covariate scenarios were not simulated (+1 more).
+
+<div class="pk-model-meta" hidden drug="mesalazine" model-id="Mesalazine_Cuffari2016_nonmem_estimates" status="needs_review" stale="false" population="children and adolescents with ulcerative colitis" measured-compound="5-ASA" parameterization="apparent" topology="parent_metabolite"></div>
 
 ## Citation
 Cuffari C, Pierce D, Korczowski B, Fyderek K, Van Heusen H, Hossack S et al. Randomized clinical trial: pharmacokinetics and safety of multimatrix mesalamine for treatment of pediatric ulcerative colitis. Drug design, development and therapy 10:593–607 (2016).
@@ -31,26 +33,26 @@ Cuffari C, Pierce D, Korczowski B, Fyderek K, Van Heusen H, Hossack S et al. Ran
 <figure class="pk-models-diagram"><img src="drugs/drug_mesalazine/Mesalazine_Cuffari2016_nonmem_estimates/Mesalazine_Cuffari2016_nonmem_estimates.svg" alt="Mesalazine_Cuffari2016_nonmem_estimates diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="clr_5_asa clm_f_5_asa v1_f_5_asa cl_f_ac_5_asa v1_f_ac_5_asa kabs_5_asa tlag_5_asa fab_5_asa clr_f_wt_5_asa clrm_f_wt_ac_5_asa clnrm_f_wt_ac_5_asa vcm_f_wt_ac_5_asa theta_clm_f_wt_power_5_asa theta_v1_f_wt_power_5_asa"></div>
+<div class="pk-prov-rows" hidden data-keys="clr_5_asa clm_f_5_asa v1_f_5_asa cl_f_ac_5_asa v1_f_ac_5_asa kabs_5_asa tlag_5_asa fab_5_asa clnrm_f_wt_ac_5_asa vcm_f_wt_ac_5_asa theta_clr_wt_power_5_asa theta_clm_f_wt_power_5_asa theta_v1_f_wt_power_5_asa theta_q26_wt_power_ac_5_asa"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| CLR/F (L/h) | CLR | 1.01 | L/h |
-| CLM/F (L/h) | CLm/F | 75.9 | L/h |
-| Vc/F (L) | V1/F | 70.1 | L |
-| CLRM/F (L/h) | CL/F | 2.27 | L/h |
-| VcM/F (L) | V1/F | 5.31 | L |
-| Ka1 (h−1) | kabs | 0.0207 | h−1 |
-| ALAG1 (h) | tlag | 4.31 | h |
-| F1 | Fab | 0.413 |  |
-| clr_f_wt | clr_f_wt | 0.75 |  |
-| clrm_f_wt | clrm_f_wt | 0.75 |  |
+| CLR/F (L/h) | CLR | 1.15 | L/h |
+| CLM/F (L/h) | CLm/F | 85.6 | L/h |
+| Vc/F (L) | V1/F | 109 | L |
+| CLRM/F (L/h) | CL/F | 2.54 | L/h |
+| VcM/F (L) | V1/F | 7.10 | L |
+| Ka1 (h−1) | kabs | 0.0334 | h−1 |
+| ALAG1 (h) | tlag | 5.10 | h |
+| F1 | Fab | 0.734 |  |
 | clnrm_f_wt | clnrm_f_wt | 0.75 |  |
 | vcm_f_wt | vcm_f_wt | 1 |  |
+| theta_clr_wt_power | theta_clr_wt_power | 0.75 |  |
 | theta_clm_f_wt_power | theta_clm_f_wt_power | 0.75 |  |
 | theta_v1_f_wt_power | theta_v1_f_wt_power | 1 |  |
+| theta_q26_wt_power | theta_q26_wt_power | 0.75 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mesalazine/Mesalazine_Cuffari2016_nonmem_estimates/Mesalazine_Cuffari2016_nonmem_estimates_provenance.json" list="off"></dbs-provenance></details>
 
@@ -60,7 +62,7 @@ Cuffari C, Pierce D, Korczowski B, Fyderek K, Van Heusen H, Hossack S et al. Ran
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.167). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.167). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -70,9 +72,9 @@ Cuffari C, Pierce D, Korczowski B, Fyderek K, Van Heusen H, Hossack S et al. Ran
 
 ### Reviewer guidance
 
-**The model was built but has not been simulated yet; the covariate scenarios were not simulated (+2 more).**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 6, model 9.42); the covariate scenarios were not simulated (+1 more).**
 
-The base model was simulated, not the covariate effects the record defines. Extracted — mesalazine: CLR 1.01 L/h, CLm/F 75.9 L/h, V1/F 70.1 L, kabs 0.0207 h−1, tlag 4.31 h, Fab 0.413; Ac-5-ASA: CL/F 2.27 L/h, V1/F 5.31 L.
+Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — mesalazine: CLR 1.15 L/h, CLm/F 85.6 L/h, V1/F 109 L, kabs 0.0334 h−1, tlag 5.1 h, Fab 0.734; Ac-5-ASA: CL/F 2.54 L/h, V1/F 7.1 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has mesalazine, the second reading mesalamine; it also differs on 24 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -82,20 +84,20 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| CLR/F (L/h) | `Q26` · CLR | 1.01 | L/h | 2.806e-07 | m3/s | l/h | llm (0.6) | ts2-dddt-10-593:row2:col1, ts2-dddt-10-593:row2:col2, ts2-dddt-10-593:row2:col3, Cuffari_2016_table_5:row1:col1, Cuffari_2016_table_5:row1:col2, Cuffari_2016_table_5:row1:col3 |
-| CLM/F (L/h) | `Q351` · CLm/F | 75.9 | L/h | 2.108e-05 | m3/s | l/h | exact (1) | ts2-dddt-10-593:row3:col1, ts2-dddt-10-593:row3:col2, ts2-dddt-10-593:row3:col3, Cuffari_2016_table_5:row2:col1, Cuffari_2016_table_5:row2:col2, Cuffari_2016_table_5:row2:col3 |
-| Vc/F (L) | `Q290` · V1/F | 70.1 | L | 0.0701 | m3 | l | exact (1) | ts2-dddt-10-593:row4:col1, ts2-dddt-10-593:row4:col2, ts2-dddt-10-593:row4:col3, Cuffari_2016_table_5:row3:col1, Cuffari_2016_table_5:row3:col2, Cuffari_2016_table_5:row3:col3 |
-| CLRM/F (L/h) | `Q27` · CL/F | 2.27 | L/h | 6.306e-07 | m3/s | l/h | exact (1) | ts2-dddt-10-593:row5:col1, ts2-dddt-10-593:row5:col2, ts2-dddt-10-593:row5:col3, Cuffari_2016_table_5:row4:col1, Cuffari_2016_table_5:row4:col2, Cuffari_2016_table_5:row4:col3 |
-| VcM/F (L) | `Q290` · V1/F | 5.31 | L | 0.00531 | m3 | l | exact (1) | ts2-dddt-10-593:row7:col1, ts2-dddt-10-593:row7:col2, ts2-dddt-10-593:row7:col3, Cuffari_2016_table_5:row6:col1, Cuffari_2016_table_5:row6:col2, Cuffari_2016_table_5:row6:col3 |
-| Ka1 (h−1) | `Q49` · kabs | 0.0207 | h−1 | 5.75e-06 | 1/s | 1/h | exact (1) | ts2-dddt-10-593:row8:col1, ts2-dddt-10-593:row8:col2, ts2-dddt-10-593:row8:col3, Cuffari_2016_table_5:row7:col1, Cuffari_2016_table_5:row7:col2, Cuffari_2016_table_5:row7:col3 |
-| ALAG1 (h) | `Q83` · tlag | 4.31 | h | 1.552e+04 | s | h | exact (1) | ts2-dddt-10-593:row10:col1, ts2-dddt-10-593:row10:col2, ts2-dddt-10-593:row10:col3, Cuffari_2016_table_5:row9:col1, Cuffari_2016_table_5:row9:col2, Cuffari_2016_table_5:row9:col3 |
-| F1 | `Q40` · Fab | 0.413 |  |  |  |  | exact (1) | ts2-dddt-10-593:row12:col1, ts2-dddt-10-593:row12:col2, ts2-dddt-10-593:row12:col3, Cuffari_2016_table_5:row11:col1, Cuffari_2016_table_5:row11:col2, Cuffari_2016_table_5:row11:col3 |
-| clr_f_wt | `Q900` · clr_f_wt | 0.75 |  |  |  |  |  | ts2-dddt-10-593:row13:col1, Cuffari_2016_table_5:row12:col1 |
-| clrm_f_wt | `Q900` · clrm_f_wt | 0.75 |  |  |  |  |  | ts2-dddt-10-593:row16:col1, Cuffari_2016_table_5:row15:col1 |
+| CLR/F (L/h) | `Q26` · CLR | 1.15 | L/h | 3.194e-07 | m3/s | l/h | llm (0.6) | ts2-dddt-10-593:row2:col1, ts2-dddt-10-593:row2:col2, ts2-dddt-10-593:row2:col3, Cuffari_2016_table_5:row1:col1, Cuffari_2016_table_5:row1:col2, Cuffari_2016_table_5:row1:col3 |
+| CLM/F (L/h) | `Q351` · CLm/F | 85.6 | L/h | 2.378e-05 | m3/s | l/h | exact (1) | ts2-dddt-10-593:row3:col1, ts2-dddt-10-593:row3:col2, ts2-dddt-10-593:row3:col3, Cuffari_2016_table_5:row2:col1, Cuffari_2016_table_5:row2:col2, Cuffari_2016_table_5:row2:col3 |
+| Vc/F (L) | `Q290` · V1/F | 109 | L | 0.109 | m3 | l | exact (1) | ts2-dddt-10-593:row4:col1, ts2-dddt-10-593:row4:col2, ts2-dddt-10-593:row4:col3, Cuffari_2016_table_5:row3:col1, Cuffari_2016_table_5:row3:col2, Cuffari_2016_table_5:row3:col3 |
+| CLRM/F (L/h) | `Q27` · CL/F | 2.54 | L/h | 7.056e-07 | m3/s | l/h | exact (1) | ts2-dddt-10-593:row5:col1, ts2-dddt-10-593:row5:col2, ts2-dddt-10-593:row5:col3, Cuffari_2016_table_5:row4:col1, Cuffari_2016_table_5:row4:col2, Cuffari_2016_table_5:row4:col3 |
+| VcM/F (L) | `Q290` · V1/F | 7.10 | L | 0.0071 | m3 | l | exact (1) | ts2-dddt-10-593:row7:col1, ts2-dddt-10-593:row7:col2, ts2-dddt-10-593:row7:col3, Cuffari_2016_table_5:row6:col1, Cuffari_2016_table_5:row6:col2, Cuffari_2016_table_5:row6:col3 |
+| Ka1 (h−1) | `Q49` · kabs | 0.0334 | h−1 | 9.278e-06 | 1/s | 1/h | exact (1) | ts2-dddt-10-593:row8:col1, ts2-dddt-10-593:row8:col2, ts2-dddt-10-593:row8:col3, Cuffari_2016_table_5:row7:col1, Cuffari_2016_table_5:row7:col2, Cuffari_2016_table_5:row7:col3 |
+| ALAG1 (h) | `Q83` · tlag | 5.10 | h | 1.836e+04 | s | h | exact (1) | ts2-dddt-10-593:row10:col1, ts2-dddt-10-593:row10:col2, ts2-dddt-10-593:row10:col3, Cuffari_2016_table_5:row9:col1, Cuffari_2016_table_5:row9:col2, Cuffari_2016_table_5:row9:col3 |
+| F1 | `Q40` · Fab | 0.734 |  | 0.734 |  |  | exact (1) | ts2-dddt-10-593:row12:col1, ts2-dddt-10-593:row12:col2, ts2-dddt-10-593:row12:col3, Cuffari_2016_table_5:row11:col1, Cuffari_2016_table_5:row11:col2, Cuffari_2016_table_5:row11:col3 |
 | clnrm_f_wt | `Q900` · clnrm_f_wt | 0.75 |  |  |  |  |  | ts2-dddt-10-593:row17:col1, Cuffari_2016_table_5:row16:col1 |
 | vcm_f_wt | `Q900` · vcm_f_wt | 1 |  |  |  |  |  | ts2-dddt-10-593:row18:col1, Cuffari_2016_table_5:row17:col1 |
+| theta_clr_wt_power | `Q900` · theta_clr_wt_power | 0.75 |  |  |  |  |  | ts2-dddt-10-593:row13:col1, Cuffari_2016_table_5:row12:col1 |
 | theta_clm_f_wt_power | `Q900` · theta_clm_f_wt_power | 0.75 |  |  |  |  |  | ts2-dddt-10-593:row14:col1, Cuffari_2016_table_5:row13:col1 |
 | theta_v1_f_wt_power | `Q900` · theta_v1_f_wt_power | 1 |  |  |  |  |  | ts2-dddt-10-593:row15:col1, Cuffari_2016_table_5:row14:col1 |
+| theta_q26_wt_power | `Q900` · theta_q26_wt_power | 0.75 |  |  |  |  |  | ts2-dddt-10-593:row16:col1, Cuffari_2016_table_5:row15:col1 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -123,19 +125,18 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - table section residual_error: 'σ2prop, urine 5-ASA' routed out of structural estimates ('Residual variability')
 - table section residual_error: 'σ2prop, plasma Ac-5-ASA' routed out of structural estimates ('Residual variability')
 - table section residual_error: 'σ2prop, urine Ac-5-ASA' routed out of structural estimates ('Residual variability')
-- dropped duplicate Q27 ('CLNRM/F (L/h)', value '66.7') — already have one for this compound
-- dropped duplicate Q49 ('Ka3 (h−1)', value '0.165') — already have one for this compound
-- dropped duplicate Q83 ('ALAG3 (h)', value '14.0') — already have one for this compound
-- covariate level 'CLR/F~WT' → Q900:clr_f_wt = 0.75 (power on Q26)
-- covariate level 'CLRM/F~WT' → Q900:clrm_f_wt = 0.75 (power on Q26)
+- dropped duplicate Q27 ('CLNRM/F (L/h)', value '74.4') — already have one for this compound
+- dropped duplicate Q49 ('Ka3 (h−1)', value '0.273') — already have one for this compound
+- dropped duplicate Q83 ('ALAG3 (h)', value '15.0') — already have one for this compound
 - covariate level 'CLNRM/F~WT' → Q900:clnrm_f_wt = 0.75 (power on Q26)
 - covariate level 'VcM/F~WT' → Q900:vcm_f_wt = 1 (power on Q26)
+- covariate effect for Q26 has no base parameter row (kept as unattached equation-variable)
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=5-ASA
 - template fit: PK_3M_9C — formed from central; parent 1, metabolites [1]
 - population split: 'nonmem estimates' subgroup of Cuffari_2016 (paper reports 2 populations: multimatrix mesalamine, nonmem estimates)
 - row roles: 5 per-group rows of 5-ASA summary_statistic but 0 reference group(s) — kept as printed
-- row roles: 2 per-group rows of Ac-5-ASA summary_statistic but 0 reference group(s) — kept as printed
-- row roles (LLM): model_class=compartmental; 40/40 row label(s) assigned, 60 linked by role; re-tagged parent→5-ASA ×132, parent→Ac-5-ASA ×52
+- row roles: 2 per-group rows of none summary_statistic but 0 reference group(s) — kept as printed
+- row roles (LLM): model_class=compartmental; 40/40 row label(s) assigned, 60 linked by role; re-tagged parent→5-ASA ×132, parent→Ac-5-ASA ×46
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 
@@ -239,9 +240,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q83 | pass | [time] |  | ['ts2-dddt-10-593:row10:col1', 'ts2-dddt-10-593:row10:col2', 'ts2-dddt-10-593:row10:col3', 'Cuffari_2016_table_5:row9:col1', 'Cuffari_2016_table_5:row9:col2', 'Cuffari_2016_table_5:row9:col3'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 2.27 L/h | ['ts2-dddt-10-593:row5:col1', 'ts2-dddt-10-593:row5:col2', 'ts2-dddt-10-593:row5:col3', 'Cuffari_2016_table_5:row4:col1', 'Cuffari_2016_table_5:row4:col2', 'Cuffari_2016_table_5:row4:col3'] |
-| C9_phys_window_Q290 | pass | volume within physiological range | 70.1 L | ['ts2-dddt-10-593:row4:col1', 'ts2-dddt-10-593:row4:col2', 'ts2-dddt-10-593:row4:col3', 'Cuffari_2016_table_5:row3:col1', 'Cuffari_2016_table_5:row3:col2', 'Cuffari_2016_table_5:row3:col3'] |
-| C9_phys_window_Q290 | pass | volume within physiological range | 5.31 L | ['ts2-dddt-10-593:row7:col1', 'ts2-dddt-10-593:row7:col2', 'ts2-dddt-10-593:row7:col3', 'Cuffari_2016_table_5:row6:col1', 'Cuffari_2016_table_5:row6:col2', 'Cuffari_2016_table_5:row6:col3'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 2.54 L/h | ['ts2-dddt-10-593:row5:col1', 'ts2-dddt-10-593:row5:col2', 'ts2-dddt-10-593:row5:col3', 'Cuffari_2016_table_5:row4:col1', 'Cuffari_2016_table_5:row4:col2', 'Cuffari_2016_table_5:row4:col3'] |
+| C9_phys_window_Q290 | pass | volume within physiological range | 109 L | ['ts2-dddt-10-593:row4:col1', 'ts2-dddt-10-593:row4:col2', 'ts2-dddt-10-593:row4:col3', 'Cuffari_2016_table_5:row3:col1', 'Cuffari_2016_table_5:row3:col2', 'Cuffari_2016_table_5:row3:col3'] |
+| C9_phys_window_Q290 | pass | volume within physiological range | 7.1 L | ['ts2-dddt-10-593:row7:col1', 'ts2-dddt-10-593:row7:col2', 'ts2-dddt-10-593:row7:col3', 'Cuffari_2016_table_5:row6:col1', 'Cuffari_2016_table_5:row6:col2', 'Cuffari_2016_table_5:row6:col3'] |
 
 **Reviewer per-scenario checks:**
 
@@ -250,17 +251,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable |  | pass | C_central (measured=5-ASA) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
 | T3_shared_parameters |  | pass | 5 shared param(s) bound once | bound once |  | shared params must bind one value to both compartments |
 | T3_topology_template |  | fail | parent_metabolite_central → PK_3M_9C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.167 (5 of 30 compared fields agree, 22 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.167 | cross-check contradicted by a second reader: verdict disputed; agreement 0.167 (5 of 30 compared fields agree, 22 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_tmax | reference | skipped | 6 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_tmax | reference | skipped | 9 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_tmax | reference | skipped | 2 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_tmax | reference | skipped | 9 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_tmax | reference | skipped | 7.5 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_tmax | reference | skipped | 2 |  |  | no simulated metric for this quantity (single reference sim) |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_tmax | reference | fail | 6 | 9.42 | 1.57 | reported 6.0 hours→SI vs simulated h |
+| T1_tmax | reference | pass | 9 | 9.42 | 1.047 | reported 9.0 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 2 | 9.42 | 4.71 | reported 2.0 hours→SI vs simulated h |
+| T1_tmax | reference | pass | 9 | 9.42 | 1.047 | reported 9.0 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 7.5 | 9.42 | 1.256 | reported 7.5 hours→SI vs simulated h |
+| T1_tmax | reference | fail | 2 | 9.42 | 4.71 | reported 2.0 hours→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -277,15 +279,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_mesalazine/Mesalazine_Cuffari2016_nonmem_estimates/Mesalazine_Cuffari2016_nonmem_estimates_modelica.zip" download>Mesalazine_Cuffari2016_nonmem_estimates_modelica.zip</a> <span class="pk-size">(5.0 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_mesalazine/Mesalazine_Cuffari2016_nonmem_estimates/Mesalazine_Cuffari2016_nonmem_estimates_fmi.zip" download>Mesalazine_Cuffari2016_nonmem_estimates_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_mesalazine/Mesalazine_Cuffari2016_nonmem_estimates/Mesalazine_Cuffari2016_nonmem_estimates_fmi.zip" download>Mesalazine_Cuffari2016_nonmem_estimates_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_mesalazine/Mesalazine_Cuffari2016_nonmem_estimates/Mesalazine_Cuffari2016_nonmem_estimates_matlab.zip" download>Mesalazine_Cuffari2016_nonmem_estimates_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_mesalazine/Mesalazine_Cuffari2016_nonmem_estimates/Mesalazine_Cuffari2016_nonmem_estimates_matlab_simbio.zip" download>Mesalazine_Cuffari2016_nonmem_estimates_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_mesalazine/Mesalazine_Cuffari2016_nonmem_estimates/Mesalazine_Cuffari2016_nonmem_estimates_sbml.zip" download>Mesalazine_Cuffari2016_nonmem_estimates_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_mesalazine/Mesalazine_Cuffari2016_nonmem_estimates/Mesalazine_Cuffari2016_nonmem_estimates_cellml.zip" download>Mesalazine_Cuffari2016_nonmem_estimates_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_mesalazine/Mesalazine_Cuffari2016_nonmem_estimates/Mesalazine_Cuffari2016_nonmem_estimates_nlmixr2.zip" download>Mesalazine_Cuffari2016_nonmem_estimates_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -296,19 +299,20 @@ The parameters this record sets on the template, in the template's SI units, and
 |---|---|---|---|---|
 | input | compound | `MM` | 0.1531 | kg/mol |
 | input | dosing | `F` | 1 | 1 |
-| input | dosing | `Tlag` | 1.552e+04 | s |
+| input | dosing | `Tlag` | 1.836e+04 | s |
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 0.0021 | kg |
-| input | model | `Cl` | 2.108e-05 | m3/s |
-| input | model | `VdPerKg` | 0.001001 | m3/kg |
-| input | model | `ka` | 5.75e-06 | 1/s |
+| input | model | `Cl` | 2.378e-05 | m3/s |
+| input | model | `VdPerKg` | 0.001557 | m3/kg |
+| input | model | `ka` | 9.278e-06 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
 ## Tested with
 
 - Template `Pharmacolibrary.Pharmacokinetic.Models.PK_1C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
 - No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
 
 ## How to cite
@@ -330,7 +334,7 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 2100 mg, single dose, first-order absorption (ka 0.0207 /h, lag 259 min, F 1).
+**Administration: oral** — 2100 mg, single dose, first-order absorption (ka 0.0334 /h, lag 306 min, F 1). Doses in the paper: 2100, 4200, 7000 mg.
 
 <dbs-fmusim paramsurl="drugs/drug_mesalazine/Mesalazine_Cuffari2016_nonmem_estimates/Mesalazine_Cuffari2016_nonmem_estimates_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_mesalazine/Mesalazine_Cuffari2016_nonmem_estimates/Mesalazine_Cuffari2016_nonmem_estimates_sim_controls.json"></dbs-fmusim>
 

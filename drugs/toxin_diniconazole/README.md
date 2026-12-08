@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Diniconazole&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Diniconazole_Chen2013_reference&quot;,&quot;label&quot;:&quot;Chen_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_diniconazole/Diniconazole_Chen2013_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Diniconazole_Li2024_reference&quot;,&quot;label&quot;:&quot;Li_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_diniconazole/Diniconazole_Li2024_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Diniconazole_Chen2013_reference&quot;,&quot;label&quot;:&quot;Chen_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_diniconazole/Diniconazole_Chen2013_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Diniconazole_Li2024_reference&quot;,&quot;label&quot;:&quot;Li_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_diniconazole/Diniconazole_Li2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Diniconazole
 
@@ -28,7 +28,7 @@ Diniconazole is a conazole fungicide used to control a range of diseases includi
 
 ## Start here
 
-> **Chen_2013_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> quail (Coturnix coturnix japonica). [Run it in the simulator](drugs/toxin_diniconazole/Diniconazole_Chen2013_reference.md?tab=Simulation) · [record](drugs/toxin_diniconazole/Diniconazole_Chen2013_reference.md)
+> **Chen_2013_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> quail (Coturnix coturnix japonica). [Run it in the simulator](drugs/toxin_diniconazole/Diniconazole_Chen2013_reference.md?tab=Simulation) · [record](drugs/toxin_diniconazole/Diniconazole_Chen2013_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -36,8 +36,8 @@ Diniconazole is a conazole fungicide used to control a range of diseases includi
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="bird" data-age="unknown" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span> | [Chen_2013_reference](drugs/toxin_diniconazole/Diniconazole_Chen2013_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Chen JH et al., The enantioselective pharmacokinetics m…, Chirality (2013) | [10.1002/chir.22233](https://doi.org/10.1002/chir.22233) |
-| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Li_2024_reference](drugs/toxin_diniconazole/Diniconazole_Li2024_reference.md) | ▶ model + simulator | retention, 1 pool | 3 | Li H et al., Some evidence supporting the use of opt…, The Science of the total en… (2024) | [10.1016/j.scitotenv.2024.173475](https://doi.org/10.1016/j.scitotenv.2024.173475) |
+| <span class="pk-rf" hidden data-species="bird" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span> | [Chen_2013_reference](drugs/toxin_diniconazole/Diniconazole_Chen2013_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Chen JH et al., The enantioselective pharmacokinetics m…, Chirality (2013) | [10.1002/chir.22233](https://doi.org/10.1002/chir.22233) |
+| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: cross_check_disputed</sub> | [Li_2024_reference](drugs/toxin_diniconazole/Diniconazole_Li2024_reference.md) | ▶ model + simulator | retention, 1 pool | 3 | Li H et al., Some evidence supporting the use of opt…, The Science of the total en… (2024) | [10.1016/j.scitotenv.2024.173475](https://doi.org/10.1016/j.scitotenv.2024.173475) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,7 +57,7 @@ Diniconazole is a conazole fungicide used to control a range of diseases includi
 
 - **PubMed hits:** 6 matched, 6 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 2  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

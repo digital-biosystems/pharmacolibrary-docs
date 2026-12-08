@@ -31,6 +31,8 @@ Jacobs BAW, Deenen MJ, Joerger M, Rosing H, de Vries N, Meulendijks D et al. Pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_capecitabine clm_f_capecitabine v1_f_capecitabine q_f_capecitabine v3_f_capecitabine cl_f_5_deoxy_5_fluorocytidine_dfcr v1_f_5_deoxy_5_fluorocytidine_dfcr q_f_5_deoxy_5_fluorocytidine_dfcr v2_f_5_deoxy_5_fluorocytidine_dfcr kfm_5_fluorouracil_5_fu kfm_fluoro_alanine_fbal effect_of_dpyd_2a_heterozygous_mutation_5_fluorouracil_5_fu cl_f_fluoro_alanine_fbal effect_of_age_capecitabine effect_of_gender_female_capecitabine v1_f_fluoro_alanine_fbal q_f_fluoro_alanine_fbal v2_f_fluoro_alanine_fbal"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | k tr (hour−1) | kabs | 5.08 | hour−1 | 8.7 |
@@ -51,6 +53,8 @@ Jacobs BAW, Deenen MJ, Joerger M, Rosing H, de Vries N, Meulendijks D et al. Pha
 | Vc/F FBAL (L) | V1/F | 84.7 | L | 4.8 |
 | Qp/F FBAL (L/hour) | Q/F | 11.7 | L/hour | 11.7 |
 | Vp/F FBAL (L) | V2/F | 39 | L | 33.3 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_capecitabine/Capecitabine_Jacobs2019_reference/Capecitabine_Jacobs2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -177,5 +181,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcapecitabine%5D%20Capecitabine_Jacobs2019_reference&body=Drug%3A%20capecitabine%0ARecord%3A%20Capecitabine_Jacobs2019_reference%0APaper%3A%20Jacobs_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_capecitabine/Capecitabine_Jacobs2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcapecitabine%5D%20Capecitabine_Jacobs2019_reference&amp;body=Drug%3A%20capecitabine%0ARecord%3A%20Capecitabine_Jacobs2019_reference%0APaper%3A%20Jacobs_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_capecitabine%2FCapecitabine_Jacobs2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 18:33 UTC</sub>

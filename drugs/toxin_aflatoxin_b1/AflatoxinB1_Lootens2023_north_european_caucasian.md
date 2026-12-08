@@ -29,6 +29,8 @@ Lootens O, De Boevre M, Ning J, Gasthuys E, Van Bocxlaer J, De Saeger S et al. B
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_aflatoxin_b1 tmax_aflatoxin_b1 auc_aflatoxin_b1 cl_aflatoxin_b1 v_aflatoxin_b1"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean Cmax (pg/mL) | Cmax | 0.740 | pg/mL |
@@ -36,6 +38,8 @@ Lootens O, De Boevre M, Ning J, Gasthuys E, Van Bocxlaer J, De Saeger S et al. B
 | mean AUC0–24 h (pg/mL.h) | AUC | 6.78 | pg/mL.h |
 | mean CL (L/h) | CL | 6.52 | L/h |
 | volume tested | V | 500.0 | µL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_aflatoxin_b1/AflatoxinB1_Lootens2023_north_european_caucasian/AflatoxinB1_Lootens2023_north_european_caucasian_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -166,5 +170,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Baflatoxin_b1%5D%20AflatoxinB1_Lootens2023_north_european_caucasian&body=Drug%3A%20aflatoxin_b1%0ARecord%3A%20AflatoxinB1_Lootens2023_north_european_caucasian%0APaper%3A%20Lootens_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_aflatoxin_b1/AflatoxinB1_Lootens2023_north_european_caucasian%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baflatoxin_b1%5D%20AflatoxinB1_Lootens2023_north_european_caucasian&amp;body=Drug%3A%20aflatoxin_b1%0ARecord%3A%20AflatoxinB1_Lootens2023_north_european_caucasian%0APaper%3A%20Lootens_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_aflatoxin_b1%2FAflatoxinB1_Lootens2023_north_european_caucasian%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 07:32 UTC</sub>

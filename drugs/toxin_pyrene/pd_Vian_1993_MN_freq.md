@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> The provided records indicate that benzo[a]pyrene dose stimulates micronucleus frequency, but the specific pharmacodynamic mechanism and potency parameters (e.g., EC50, Emax) are not defined in the available excerpts.
+> The effect of benzo[a]pyrene dose on micronucleus frequency is described without a defined pharmacodynamic model. Because no full text is available, the specific mechanism, potency, and rate parameters are not provided.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Vian_1993`
 - **model family:** `unknown`
@@ -50,6 +50,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -61,5 +62,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpyrene%5D%20pd_Vian_1993_MN_freq&body=Drug%3A%20pyrene%0ARecord%3A%20pd_Vian_1993_MN_freq%0APaper%3A%20Vian_1993%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_pyrene/pd_Vian_1993_MN_freq%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpyrene%5D%20pd_Vian_1993_MN_freq&amp;body=Drug%3A%20pyrene%0ARecord%3A%20pd_Vian_1993_MN_freq%0APaper%3A%20Vian_1993%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_pyrene%2Fpd_Vian_1993_MN_freq%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Pyrene](drugs/toxin_pyrene/)</sub>

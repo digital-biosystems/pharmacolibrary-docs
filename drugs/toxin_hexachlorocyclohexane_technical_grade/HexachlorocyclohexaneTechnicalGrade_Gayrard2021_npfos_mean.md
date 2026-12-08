@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Phthalate metabolite parameters were attached to hexachlorocyclohexane, leaving the parent compound's compartments unreachable.
 
 <div class="pk-model-meta" hidden drug="Hexachlorocyclohexane, technical Grade" model-id="HexachlorocyclohexaneTechnicalGrade_Gayrard2021_npfos_mean" status="rejected" stale="false" population="rabbits" measured-compound="β-Hexachlorocyclohexane" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -55,9 +55,13 @@ Gayrard V, Moreau J, Picard-Hagen N, Helies V, Marchand P, Antignac JP et al. Us
 
 ### Reviewer guidance
 
+**Phthalate metabolite parameters were attached to hexachlorocyclohexane, leaving the parent compound's compartments unreachable.**
+
+All extracted pharmacokinetic parameters and the defined metabolite link belong to the phthalate compound, not the measured hexachlorocyclohexane. This mismatch creates an orphan compartment for the parent drug that lacks a path from the dose. The model was additionally hindered by a unit that could not be converted to SI, preventing the final parameter assignment. Extracted — 2,2′,4,4′-tetrabromodiphenyl ether (BDE-47): Fab 1, CL 0.00032 L/kg/h, V2 0.077 L/kg, AUC 355 μmol×h/L, Vss 0.37 L/kg, t1/2z 793 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has β-Hexachlorocyclohexane, the second reading β-HCH; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

@@ -20,9 +20,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> The provided text does not explicitly state the mechanism of action or link the drug concentrations to the measured response in a way that confirms the specific PD model details. While the record suggests a sigmoid Emax model with an EC50 of 195 ng/mL and an Emax of 9.16 units, the paper excerpts are unavailable to verify these parameters or the mechanism.
+> The record links meloxicam dose to the overall clinical lameness score via a sigmoidal Emax model, with a dose-dependent ED50 of 0.265 mg/kg and a concentration-dependent EC50 of 195 ng/mL, yielding a maximum effect (Emax) of 9.16 units. However, the specific mechanistic description of how the drug acts on the response is not provided in the available paper excerpts.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Toutain_2004`
 - **model family:** `sigmoid_emax`
@@ -95,6 +95,7 @@ Advisory:
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_meloxicam/Meloxicam_Toutain2004_PD_overall_clinical_lameness_score/Meloxicam_Toutain2004_PD_overall_clinical_lameness_score_sbml.zip" download>Meloxicam_Toutain2004_PD_overall_clinical_lameness_score_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_meloxicam/Meloxicam_Toutain2004_PD_overall_clinical_lameness_score/Meloxicam_Toutain2004_PD_overall_clinical_lameness_score_cellml.zip" download>Meloxicam_Toutain2004_PD_overall_clinical_lameness_score_cellml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -120,5 +121,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmeloxicam%5D%20pd_Toutain_2004_overall_clinical_lameness_score&body=Drug%3A%20meloxicam%0ARecord%3A%20pd_Toutain_2004_overall_clinical_lameness_score%0APaper%3A%20Toutain_2004%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_meloxicam/pd_Toutain_2004_overall_clinical_lameness_score%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmeloxicam%5D%20pd_Toutain_2004_overall_clinical_lameness_score&amp;body=Drug%3A%20meloxicam%0ARecord%3A%20pd_Toutain_2004_overall_clinical_lameness_score%0APaper%3A%20Toutain_2004%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_meloxicam%2Fpd_Toutain_2004_overall_clinical_lameness_score%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Meloxicam](drugs/toxin_meloxicam/)</sub>

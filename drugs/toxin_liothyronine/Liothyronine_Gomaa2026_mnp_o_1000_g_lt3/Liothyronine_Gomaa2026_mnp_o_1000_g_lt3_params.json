@@ -18,15 +18,15 @@
   "cmax": [
    {
     "source": "Gomaa_2026:other_prose",
-    "value_si": 8.0
+    "value_si": 8e-06
    },
    {
     "source": "Gomaa_2026:other_prose",
-    "value_si": 8.56
+    "value_si": 8.56e-06
    },
    {
     "source": "Gomaa_2026:other_prose",
-    "value_si": 987.0
+    "value_si": 0.000987
    }
   ]
  },

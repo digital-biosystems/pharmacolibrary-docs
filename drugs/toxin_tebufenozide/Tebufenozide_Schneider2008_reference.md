@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Tebufenozide record rejected because it lacks kinetic parameters like clearance or half-life, containing only a tissue unbound fraction.
 
 <div class="pk-model-meta" hidden drug="Tebufenozide" model-id="Tebufenozide_Schneider2008_reference" status="rejected" stale="false" population="Adults of the parasitoid Hyposoter didymator" measured-compound="Tebufenozide" parameterization="mechanistic" topology="1C"></div>
 
@@ -50,9 +50,13 @@ Schneider M, Smagghe G, Pineda S, Viñuela E. The ecological impact of four IGR 
 
 ### Reviewer guidance
 
+**Tebufenozide record rejected because it lacks kinetic parameters like clearance or half-life, containing only a tissue unbound fraction.**
+
+The record is an exposure paper with no half-life, rate constant, volume, or clearance extracted. A single parameter, the unbound fraction in tissue for Tebufenozide, is listed as 65. A second reader disputed this value, identifying it as null while citing 40 for a similar absorption parameter. Extracted — tebufenozide: fu_tissue 65.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of absorption in the adult body tissues: this record has 65, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

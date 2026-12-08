@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;P01B&quot;,&quot;href&quot;:&quot;atc/P01B.md&quot;},{&quot;label&quot;:&quot;chloroquine&quot;,&quot;href&quot;:&quot;drugs/drug_chloroquine/&quot;},{&quot;label&quot;:&quot;Karunajeewa_2010 \u00b7 final&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chloroquine_AbdRahman2020_reference&quot;,&quot;label&quot;:&quot;Abd-Rahman_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloroquine/Chloroquine_AbdRahman2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chloroquine_Yao2021_reference&quot;,&quot;label&quot;:&quot;Yao_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloroquine/Chloroquine_Yao2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chloroquine_AbdRahman2020_reference&quot;,&quot;label&quot;:&quot;Abd-Rahman_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloroquine/Chloroquine_AbdRahman2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chloroquine_BerjaChecaSandra2023_reference&quot;,&quot;label&quot;:&quot;BerjaChecaSandra_2023_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloroquine/Chloroquine_BerjaChecaSandra2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chloroquine_Yao2021_reference&quot;,&quot;label&quot;:&quot;Yao_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloroquine/Chloroquine_Yao2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,9 +7,9 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> model_quarantined: core parameter(s) left to base-class default: Vd; t3_topology_template (+2 more).
+> parameter(s) whose unit cannot belong to their code left out: 'Hemoglobin on VC CQ/F (liters/Hb unit)' 221 liters/Hb unit ≠ Q63.
 
-<div class="pk-model-meta" hidden drug="chloroquine" model-id="Chloroquine_Karunajeewa2010_final" status="model_quarantined" stale="false" population="pregnant and nonpregnant women" measured-compound="chloroquine" parameterization="apparent" topology="parent_metabolite"></div>
+<div class="pk-model-meta" hidden drug="chloroquine" model-id="Chloroquine_Karunajeewa2010_final" status="needs_review" stale="false" population="pregnant and nonpregnant women" measured-compound="chloroquine" parameterization="apparent" topology="parent_metabolite"></div>
 
 ## Citation
 Karunajeewa HA, Salman S, Mueller I, Baiwog F, Gomorrai S, Law I et al. Pharmacokinetics of chloroquine and monodesethylchloroquine in pregnancy. Antimicrobial agents and chemotherapy 54(3):1186–1192 (2010).
@@ -23,21 +23,20 @@ Karunajeewa HA, Salman S, Mueller I, Baiwog F, Gomorrai S, Law I et al. Pharmaco
 
 ## Model
 
-**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
+**Structure:** parent + metabolite; no model was built for this record.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 7 extracted.  
-**Availability:** Model withheld: a core parameter is unspecified.
+**Parameters:** 6 extracted.  
+**Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_chloroquine q_f_chloroquine cl_f_chloroquine cl_f_desethylchloroquine v1_f_desethylchloroquine q_f_desethylchloroquine v2_f_desethylchloroquine"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_chloroquine q_f_chloroquine cl_f_desethylchloroquine v1_f_desethylchloroquine q_f_desethylchloroquine v2_f_desethylchloroquine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | ka (h–1) | kabs | 1.4 | h–1 |
 | CLCQ/F (liters/h) | Q/F | 29.3 | liters/h |
-| Pregnancy on CLCQ/F (liters/h) | CL/F | 8.7 | liters/h |
 | CLDECQ/F (liters/h) | CL/F | 7.0 | liters/h |
 | VC DECQ/F (liters) | V1/F | 40.0 | liters |
 | QDECQ/F (liters/h) | Q/F | 3.6 | liters/h |
@@ -57,9 +56,9 @@ Karunajeewa HA, Salman S, Mueller I, Baiwog F, Gomorrai S, Law I et al. Pharmaco
 
 ### Reviewer guidance
 
-**model_quarantined: core parameter(s) left to base-class default: Vd; t3_topology_template (+2 more).**
+**parameter(s) whose unit cannot belong to their code left out: 'Hemoglobin on VC CQ/F (liters/Hb unit)' 221 liters/Hb unit ≠ Q63.**
 
-Extracted — chloroquine: kabs 1.4 h–1, Q/F 29.3 liters/h, CL/F 8.7 liters/h; desethylchloroquine: CL/F 7 liters/h, V1/F 40 liters, Q/F 3.6 liters/h, V2/F 840 liters.
+Extracted — chloroquine: kabs 1.4 h–1, Q/F 29.3 liters/h; desethylchloroquine: CL/F 7 liters/h, V1/F 40 liters, Q/F 3.6 liters/h, V2/F 840 liters.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[clcq/f].parameter_id`: this record has Q69, the second reading Q27; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -71,7 +70,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 |---|---|---|---|---|---|---|---|---|
 | ka (h–1) | `Q49` · kabs | 1.4 | h–1 | 0.0003889 | 1/s | 1/h | exact (1) | Karunajeewa_2010_table_p3_1:row2:col2 |
 | CLCQ/F (liters/h) | `Q69` · Q/F | 29.3 | liters/h | 8.139e-06 | m3/s | l/h | llm (0.6) | Karunajeewa_2010_table_p3_1:row3:col2 |
-| Pregnancy on CLCQ/F (liters/h) | `Q27` · CL/F | 8.7 | liters/h | 2.417e-06 | m3/s | l/h | llm (0.6) | Karunajeewa_2010_table_p3_1:row4:col2 |
 | CLDECQ/F (liters/h) | `Q27` · CL/F | 7.0 | liters/h | 1.944e-06 | m3/s | l/h | exact (1) | Karunajeewa_2010_table_p3_1:row9:col2 |
 | VC DECQ/F (liters) | `Q290` · V1/F | 40.0 | liters | 0.04 | m3 | l | exact (1) | Karunajeewa_2010_table_p3_1:row11:col2 |
 | QDECQ/F (liters/h) | `Q69` · Q/F | 3.6 | liters/h | 1e-06 | m3/s | l/h | exact (1) | Karunajeewa_2010_table_p3_1:row12:col2 |
@@ -93,9 +91,11 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - table section iiv: 'R (CLC CQ, VC CQ)' routed out of structural estimates ('Correlations between BSV pairs')
 - table section iiv: 'R (CLC CQ, CLC DECQ)' routed out of structural estimates ('Correlations between BSV pairs')
 - table section iiv: 'R (CLC DECQ, VC CQ)' routed out of structural estimates ('Correlations between BSV pairs')
-- dropped unlinked row (NIL): 'Hemoglobin on VC CQ/F (liters/Hb unit)' — extend the ontology if this is a real PK parameter (source ['Karunajeewa_2010_table_p3_1:row6:col2'])
+- dropped unlinked row (NIL): 'Pregnancy on CLCQ/F (liters/h)' — extend the ontology if this is a real PK parameter (source ['Karunajeewa_2010_table_p3_1:row4:col2'])
+- unit_dimension_mismatch: 'Hemoglobin on VC CQ/F (liters/Hb unit)' → Q63 (unit '[luminosity] / [length]' vs ontology '[length] ** 3') — route to review
+- 'Hemoglobin on VC CQ/F (liters/Hb unit)' left out of the parameters: its unit 'liters/Hb unit' cannot be Q63 (V1) — see dimension_conflicts
 - dropped duplicate Q69 ('QCQ/F (liters/h)', value '20') — already have one for this compound
-- dropped duplicate Q27 ('Pregnancy on CLDECQ/F (liters/h)', value '4.0') — already have one for this compound
+- dropped unlinked row (NIL): 'Pregnancy on CLDECQ/F (liters/h)' — extend the ontology if this is a real PK parameter (source ['Karunajeewa_2010_table_p3_1:row10:col2'])
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=chloroquine
 - template fit: none — only the metabolite is modelled — no parent compartment
 - model-stage split: 'value from: final covariate model' is the final model of Karunajeewa_2010 (paper reports 2 stages: value from: base model, value from: final covariate model); same population, different model-building step
@@ -137,10 +137,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 7 |  |
+| C0_has_structural_params | pass |  | 6 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Karunajeewa_2010_table_p3_1:row4:col2'] |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Karunajeewa_2010_table_p3_1:row9:col2'] |
 | C5_dimension_Q290 | pass | [length] ** 3 |  | ['Karunajeewa_2010_table_p3_1:row11:col2'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Karunajeewa_2010_table_p3_1:row2:col2'] |
@@ -149,27 +148,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q82 | pass | [length] ** 3 |  | ['Karunajeewa_2010_table_p3_1:row13:col2'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 8.7 L/h | ['Karunajeewa_2010_table_p3_1:row4:col2'] |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 7 L/h | ['Karunajeewa_2010_table_p3_1:row9:col2'] |
 | C9_phys_window_Q290 | pass | volume within physiological range | 40 L | ['Karunajeewa_2010_table_p3_1:row11:col2'] |
 | C9_phys_window_Q82 | pass | volume within physiological range | 840 L | ['Karunajeewa_2010_table_p3_1:row13:col2'] |
-
-**Reviewer per-scenario checks:**
-
-| check | scenario | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|---|
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
-| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_param_coverage |  | pass | 7 scholar param(s) emitted or defaulted | 7 covered |  | all structural parameters accounted for |
-| T3_shared_parameters |  | pass | 4 shared param(s) bound once | bound once |  | shared params must bind one value to both compartments |
-| T3_topology_template |  | fail | parent_metabolite → PK_3M_9C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.714 (10 of 14 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.714 | cross-check contradicted by a second reader: verdict disputed; agreement 0.714 (10 of 14 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_t_half_terminal | reference | skipped | 12.1 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 9.8 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 9 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 15 |  |  | no simulated metric for this quantity (single reference sim) |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -191,6 +172,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

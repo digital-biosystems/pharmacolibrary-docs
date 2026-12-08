@@ -31,6 +31,8 @@ Pilla Reddy V, Fretland AJ, Zhou D, Sharma S, Chen B, Vishwanathan K et al. Mech
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_vincristine fu_vincristine vss_vincristine km_vincristine theta_q66_cyp3a5_vincristine theta_q66_cyp3a5_vincristine_2 theta_km_cyp3a5_vincristine theta_km_cyp3a5_vincristine_2 theta_q66_cyp3a4_vincristine theta_km_cyp3a4_vincristine t1_2z_vincristine cl_vincristine v_vincristine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Molecular weight, g/mol | MW | 824.96 | g/mol |
@@ -46,6 +48,8 @@ Pilla Reddy V, Fretland AJ, Zhou D, Sharma S, Chen B, Vishwanathan K et al. Mech
 | median half-life of vincristine in poor CYP3A5 metabolizers | t1/2z | 79 | h |
 | estimated CL before Kenyan data inclusion | CL | 42.2 | L/h |
 | Vc70kg | V | 5.39 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_vincristine/Vincristine_Pilla2021_reference/Vincristine_Pilla2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -162,5 +166,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvincristine%5D%20Vincristine_Pilla2021_reference&body=Drug%3A%20vincristine%0ARecord%3A%20Vincristine_Pilla2021_reference%0APaper%3A%20Pilla_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_vincristine/Vincristine_Pilla2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvincristine%5D%20Vincristine_Pilla2021_reference&amp;body=Drug%3A%20vincristine%0ARecord%3A%20Vincristine_Pilla2021_reference%0APaper%3A%20Pilla_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_vincristine%2FVincristine_Pilla2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 14:42 UTC</sub>

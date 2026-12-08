@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C07A&quot;,&quot;href&quot;:&quot;atc/C07A.md&quot;},{&quot;label&quot;:&quot;propranolol&quot;,&quot;href&quot;:&quot;drugs/drug_propranolol/&quot;},{&quot;label&quot;:&quot;Takechi_2018 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Propranolol_Takechi2018_reference&quot;,&quot;label&quot;:&quot;Takechi_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_propranolol/Propranolol_Takechi2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Propranolol_DelFrari2018_nlmixr2lib&quot;,&quot;label&quot;:&quot;DelFrari_2018_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_propranolol/Propranolol_DelFrari2018_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Propranolol_Takechi2018_nlmixr2lib&quot;,&quot;label&quot;:&quot;Takechi_2018_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_propranolol/Propranolol_Takechi2018_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Propranolol_Takechi2018_reference&quot;,&quot;label&quot;:&quot;Takechi_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_propranolol/Propranolol_Takechi2018_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # propranolol — `Propranolol_Takechi2018_reference`
 
-> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-> The covariate scenarios were not simulated; cross_check_disputed (+1 more).
-
-<div class="pk-model-meta" hidden drug="propranolol" model-id="Propranolol_Takechi2018_reference" status="needs_review" stale="false" population="pediatric patients with infantile hemangioma" measured-compound="propranolol" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="propranolol" model-id="Propranolol_Takechi2018_reference" status="simulated" stale="false" population="pediatric patients with infantile hemangioma" measured-compound="propranolol" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Takechi T, Kumokawa T, Kato R, Higuchi T, Kaneko T, Ieiri I. Population Pharmacokinetics and Pharmacodynamics of Oral Propranolol in Pediatric Patients With Infantile Hemangioma. Journal of clinical pharmacology 58(10):1361–1370 (2018).
@@ -19,7 +17,7 @@ Takechi T, Kumokawa T, Kato R, Higuchi T, Kaneko T, Ieiri I. Population Pharmaco
 
 **Population:** pediatric patients with infantile hemangioma · condition infantile hemangioma · age group infant.
 
-**Dosing:** 70, 210 mg, oral, multiple, every 12 h.
+**Dosing:** 70, 140, 210 mg, oral, multiple, every 12 h.
 
 ## Model
 
@@ -31,17 +29,15 @@ Takechi T, Kumokawa T, Kato R, Higuchi T, Kaneko T, Ieiri I. Population Pharmaco
 <figure class="pk-models-diagram"><img src="drugs/drug_propranolol/Propranolol_Takechi2018_reference/Propranolol_Takechi2018_reference.svg" alt="Propranolol_Takechi2018_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
-
-<div class="pk-prov-rows" hidden data-keys="cl_f_propranolol v_f_propranolol kabs_propranolol powerage_for_cl_f_propranolol theta_q319_age_power_propranolol"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_propranolol v_f_propranolol kabs_propranolol power_age_for_cl_f_propranolol theta_q319_weight_power_propranolol"></div>
 
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
-| CL/F (L/h) | CL/F | 9.17 | L/h | 14.5 | 76.7 (29.6% RSE) |
-| V/F (L) | V/F | 134 | L | 31.2 |  |
+| CL/F (L/h) | CL/F | 9.43 | L/h | 13.4 | 76.7 (28.9% RSE) |
+| V/F (L) | V/F | 153 | L | 24.5 |  |
 | k a (h -1 ) | kabs | 1.03 | h -1 |  |  |
-| powerage_for_cl_f | powerage_for_cl_f | 1 |  |  |  |
-| theta_q319_age_power | theta_q319_age_power | 1 |  |  |  |
+| power_age_for_cl_f | power_age_for_cl_f | 1 |  |  |  |
+| theta_q319_weight_power | theta_q319_weight_power | 1 |  |  |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_propranolol/Propranolol_Takechi2018_reference/Propranolol_Takechi2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -51,7 +47,7 @@ Takechi T, Kumokawa T, Kato R, Higuchi T, Kaneko T, Ieiri I. Population Pharmaco
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.571). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by kimi-k3.1-pro (not confirmed, agreement 0.571), gpt-oss-120b (not confirmed, agreement 0.571). Primary extraction retained.">cross-check: disputed 0/2</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,23 +57,23 @@ Takechi T, Kumokawa T, Kato R, Higuchi T, Kaneko T, Ieiri I. Population Pharmaco
 
 ### Reviewer guidance
 
-**The covariate scenarios were not simulated; cross_check_disputed (+1 more).**
+**Simulated; the covariate scenarios were not simulated (advisory).**
 
-The base model was simulated, not the covariate effects the record defines. Extracted — propranolol: CL/F 9.17 L/h, V/F 134 L, kabs 1.03 h -1.
+The base model was simulated, not the covariate effects the record defines.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl/f].covariate_forms`: this record has ['power'], the second reading none; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`kimi-k3.1-pro`) disagrees on `parameters[cl/f].covariate_forms`: this record has ['power'], the second reading none; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source | IIV |
 |---|---|---|---|---|---|---|---|---|---|---|
-| CL/F (L/h) | `Q27` · CL/F | 9.17 | L/h | 2.547e-06 | m3/s | l/h | 14.5 | exact (1) | tab_1:row3:col1, Takechi_2018_table_S1:row1:col1, Takechi_2018_table_S1:row1:col4 | 76.7 (29.6% RSE) |
-| V/F (L) | `Q76` · V/F | 134 | L | 0.134 | m3 | l | 31.2 | exact (1) | tab_1:row4:col1, Takechi_2018_table_S1:row2:col1, Takechi_2018_table_S1:row2:col4 |  |
+| CL/F (L/h) | `Q27` · CL/F | 9.43 | L/h | 2.619e-06 | m3/s | l/h | 13.4 | exact (1) | tab_1:row3:col1, Takechi_2018_table_S1:row1:col1, Takechi_2018_table_S1:row1:col4 | 76.7 (28.9% RSE) |
+| V/F (L) | `Q76` · V/F | 153 | L | 0.153 | m3 | l | 24.5 | exact (1) | tab_1:row4:col1, Takechi_2018_table_S1:row2:col1, Takechi_2018_table_S1:row2:col4 |  |
 | k a (h -1 ) | `Q49` · kabs | 1.03 | h -1 | 0.0002861 | 1/s | 1/h |  | space_fold (0.95) | tab_1:row5:col1 |  |
-| powerage_for_cl_f | `Q900` · powerage_for_cl_f | 1 |  |  |  |  |  |  | Takechi_2018_table_S1:row4:col1, Takechi_2018_table_S1:row4:col4 |  |
-| theta_q319_age_power | `Q900` · theta_q319_age_power | 1 |  |  |  |  |  |  | tab_1:row6:col1 |  |
+| power_age_for_cl_f | `Q900` · power_age_for_cl_f | 1 |  |  |  |  |  |  | tab_1:row6:col1 |  |
+| theta_q319_weight_power | `Q900` · theta_q319_weight_power | 1 |  |  |  |  |  |  | Takechi_2018_table_S1:row4:col1, Takechi_2018_table_S1:row4:col4 |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -91,12 +87,12 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
 
 **Interpretation flags:**
+- covariate level 'Power AGE for CL/F' → Q900:power_age_for_cl_f = 1 (power on Q27)
 - dropped PD-category row 'Baseline' → Q324 (E0, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['tab_1:row10:col1'])
 - dropped PD-category row 'Slope' → Q335 (slope, category G13) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['tab_1:row11:col1'])
 - dropped unlinked row (NIL): 'Treatment duration (weeks)' — extend the ontology if this is a real PK parameter (source ['tab_1:row12:col1'])
 - dropped unlinked row (NIL): 'Gestational age (days) on' — extend the ontology if this is a real PK parameter (source ['tab_1:row14:col1'])
-- dropped duplicate Q49 ('ka (/h)', value '0.773') — already have one for this compound
-- covariate level 'PowerAGE for CL/F' → Q900:powerage_for_cl_f = 1 (power on Q27)
+- dropped duplicate Q49 ('ka (/h)', value '1.29') — already have one for this compound
 - covariate effect for Q319 has no base parameter row (kept as unattached equation-variable)
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=propranolol
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
@@ -111,14 +107,15 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  ·  0 of 2 readers agree  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
+| `kimi-k3.1-pro` | not confirmed | 0.571 (8/14 fields) | 6 |
 | `gpt-oss-120b` | not confirmed | 0.571 (8/14 fields) | 6 |
 
-<details><summary>6 field discrepancies</summary>
+<details><summary>12 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
@@ -128,6 +125,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | `gpt-oss-120b` | `parameters[powerage_for_cl_f]` | 1 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[theta_q319_age_power]` | 1 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[theta_q319_weight_power]` |  | 1 | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[cl/f].covariate_forms` | ['power'] | [] | mismatch |
+| `kimi-k3.1-pro` | `parameters[k a]` | 1.03 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[ka]` |  | 0.773 | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[powerage_for_cl_f]` | 1 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[theta_q319_age_power]` | 1 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[theta_q319_weight_power]` |  | 1 | only_one_extracted |
 
 </details>
 
@@ -150,21 +153,21 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q76 | pass | [length] ** 3 |  | ['tab_1:row4:col1', 'Takechi_2018_table_S1:row2:col1', 'Takechi_2018_table_S1:row2:col4'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 9.17 L/h | ['tab_1:row3:col1', 'Takechi_2018_table_S1:row1:col1', 'Takechi_2018_table_S1:row1:col4'] |
-| C9_phys_window_Q76 | pass | volume within physiological range | 134 L | ['tab_1:row4:col1', 'Takechi_2018_table_S1:row2:col1', 'Takechi_2018_table_S1:row2:col4'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 9.43 L/h | ['tab_1:row3:col1', 'Takechi_2018_table_S1:row1:col1', 'Takechi_2018_table_S1:row1:col4'] |
+| C9_phys_window_Q76 | pass | volume within physiological range | 153 L | ['tab_1:row4:col1', 'Takechi_2018_table_S1:row2:col1', 'Takechi_2018_table_S1:row2:col4'] |
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|---|
-| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_output_variable |  | pass | C_central (measured=propranolol) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.571 (8 of 14 compared fields agree, 5 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.571 | cross-check contradicted by a second reader: verdict disputed; agreement 0.571 (8 of 14 compared fields agree, 5 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| check | scenario | status | expected | obtained | note |
+|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
+| T3_output_variable |  | pass | C_central (measured=propranolol) | C_central | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -180,16 +183,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_propranolol/Propranolol_Takechi2018_reference/Propranolol_Takechi2018_reference_modelica.zip" download>Propranolol_Takechi2018_reference_modelica.zip</a> <span class="pk-size">(5.0 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_propranolol/Propranolol_Takechi2018_reference/Propranolol_Takechi2018_reference_modelica.zip" download>Propranolol_Takechi2018_reference_modelica.zip</a> <span class="pk-size">(4.9 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_propranolol/Propranolol_Takechi2018_reference/Propranolol_Takechi2018_reference_fmi.zip" download>Propranolol_Takechi2018_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_propranolol/Propranolol_Takechi2018_reference/Propranolol_Takechi2018_reference_matlab.zip" download>Propranolol_Takechi2018_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_propranolol/Propranolol_Takechi2018_reference/Propranolol_Takechi2018_reference_matlab_simbio.zip" download>Propranolol_Takechi2018_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_propranolol/Propranolol_Takechi2018_reference/Propranolol_Takechi2018_reference_sbml.zip" download>Propranolol_Takechi2018_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_propranolol/Propranolol_Takechi2018_reference/Propranolol_Takechi2018_reference_cellml.zip" download>Propranolol_Takechi2018_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_propranolol/Propranolol_Takechi2018_reference/Propranolol_Takechi2018_reference_nlmixr2.zip" download>Propranolol_Takechi2018_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-01).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -204,11 +208,11 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 7e-05 | kg |
-| input | model | `Cl` | 2.547e-06 | m3/s |
-| input | model | `VdPerKg` | 0.001914 | m3/kg |
+| input | model | `Cl` | 2.619e-06 | m3/s |
+| input | model | `VdPerKg` | 0.002186 | m3/kg |
 | input | model | `ka` | 0.0002861 | 1/s |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 
@@ -235,7 +239,7 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 70 mg, single dose, first-order absorption (ka 1.03 /h, F 1). Doses in the paper: 70, 210 mg.
+**Administration: oral** — 70 mg, single dose, first-order absorption (ka 1.03 /h, F 1). Doses in the paper: 70, 140, 210 mg.
 
 <dbs-fmusim paramsurl="drugs/drug_propranolol/Propranolol_Takechi2018_reference/Propranolol_Takechi2018_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_propranolol/Propranolol_Takechi2018_reference/Propranolol_Takechi2018_reference_sim_controls.json"></dbs-fmusim>
 

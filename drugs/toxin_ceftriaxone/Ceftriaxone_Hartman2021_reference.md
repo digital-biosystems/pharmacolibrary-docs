@@ -31,6 +31,8 @@ Hartman SJF, Upadhyay PJ, Hagedoorn NN, Mathôt RAA, Moll HA, van der Flier M et
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_ceftriaxone v1_ceftriaxone q_ceftriaxone v2_ceftriaxone bmax_ceftriaxone kd_ceftriaxone kabs_ceftriaxone"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLpop (L/h) | CL | 0.708 | L/h | 6.4 |
@@ -40,6 +42,8 @@ Hartman SJF, Upadhyay PJ, Hagedoorn NN, Mathôt RAA, Moll HA, van der Flier M et
 | BMAXpop (mg/L) | Bmax | 223 | mg/L | 22.3 |
 | Kd (mg/L) | KD | 30.3 | mg/L | 26.6 |
 | KASC, h−1 | kabs | 0.764 | h−1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_ceftriaxone/Ceftriaxone_Hartman2021_reference/Ceftriaxone_Hartman2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -153,6 +157,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_ceftriaxone/Ceftriaxone_Hartman2021_reference/Ceftriaxone_Hartman2021_reference_matlab_simbio.zip" download>Ceftriaxone_Hartman2021_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_ceftriaxone/Ceftriaxone_Hartman2021_reference/Ceftriaxone_Hartman2021_reference_sbml.zip" download>Ceftriaxone_Hartman2021_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_ceftriaxone/Ceftriaxone_Hartman2021_reference/Ceftriaxone_Hartman2021_reference_cellml.zip" download>Ceftriaxone_Hartman2021_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -172,8 +177,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 0.0001 | kg |
 | input | model | `Cl` | 1.967e-07 | m3/s |
 | input | model | `VdPerKg` | 4e-05 | m3/kg |
-| input | model | `k12` | 0.0001756 | 1/s |
-| input | model | `k21` | 0.0001695 | 1/s |
+| input | model | `k12` | 0.0001756 | m3/s |
+| input | model | `k21` | 0.0001695 | m3/s |
 | input | model | `ka` | 0.0002122 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
@@ -214,5 +219,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bceftriaxone%5D%20Ceftriaxone_Hartman2021_reference&body=Drug%3A%20ceftriaxone%0ARecord%3A%20Ceftriaxone_Hartman2021_reference%0APaper%3A%20Hartman_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ceftriaxone/Ceftriaxone_Hartman2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bceftriaxone%5D%20Ceftriaxone_Hartman2021_reference&amp;body=Drug%3A%20ceftriaxone%0ARecord%3A%20Ceftriaxone_Hartman2021_reference%0APaper%3A%20Hartman_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ceftriaxone%2FCeftriaxone_Hartman2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 02:28 UTC</sub>

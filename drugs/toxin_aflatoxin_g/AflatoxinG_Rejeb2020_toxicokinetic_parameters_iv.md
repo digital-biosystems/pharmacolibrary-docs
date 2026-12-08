@@ -35,6 +35,8 @@ Rejeb R, Baere S, Devreese M, Ducatelle R, Croubels S, Ayed MH et al. Calcinatio
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_afg1 auc_afg1 c0_afg1 kel_afg1 t1_2z_afg1 cl_afg1 v_afg1 fab_afg1"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0-t (h*ng/mL) | AUCt | 89.06 | h*ng/mL |
@@ -45,6 +47,8 @@ Rejeb R, Baere S, Devreese M, Ducatelle R, Croubels S, Ayed MH et al. Calcinatio
 | Cl (L/h/kg) | CL | 28.50 | L/h/kg |
 | Vd (L/kg) | V | 22.52 | L/kg |
 | F (%) | Fab | 100 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_aflatoxin_g/AflatoxinG_Rejeb2020_toxicokinetic_parameters_iv/AflatoxinG_Rejeb2020_toxicokinetic_parameters_iv_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -173,5 +177,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Baflatoxin_g%5D%20AflatoxinG_Rejeb2020_toxicokinetic_parameters_iv&body=Drug%3A%20aflatoxin_g%0ARecord%3A%20AflatoxinG_Rejeb2020_toxicokinetic_parameters_iv%0APaper%3A%20Rejeb_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_aflatoxin_g/AflatoxinG_Rejeb2020_toxicokinetic_parameters_iv%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baflatoxin_g%5D%20AflatoxinG_Rejeb2020_toxicokinetic_parameters_iv&amp;body=Drug%3A%20aflatoxin_g%0ARecord%3A%20AflatoxinG_Rejeb2020_toxicokinetic_parameters_iv%0APaper%3A%20Rejeb_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_aflatoxin_g%2FAflatoxinG_Rejeb2020_toxicokinetic_parameters_iv%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 08:19 UTC</sub>

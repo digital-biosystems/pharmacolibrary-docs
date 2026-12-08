@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01X&quot;,&quot;href&quot;:&quot;atc/L01X.md&quot;},{&quot;label&quot;:&quot;panobinostat&quot;,&quot;href&quot;:&quot;drugs/drug_panobinostat/&quot;},{&quot;label&quot;:&quot;Savelieva_2015 \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Panobinostat_Savelieva2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Savelieva_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_panobinostat/Panobinostat_Savelieva2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Panobinostat_Savelieva2015_nlmixr2lib_allometric&quot;,&quot;label&quot;:&quot;Savelieva_2015_nlmixr2lib_allometric&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_panobinostat/Panobinostat_Savelieva2015_nlmixr2lib_allometric.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -18,7 +19,7 @@ Savelieva M, Woo MM, Schran H, Mu S, Nedelman J, Capdeville R. Population pharma
 
 **Population:** patients with hematologic and solid tumors · condition hematologic and solid tumors · age group adult · n = 581.
 
-**Dosing:** 10, 80 mg, oral, multiple, every 72 h.
+**Dosing:** 1.2, 2.4, 4.8, 7.2, 9, 10, 20, 30, 40, 60, 80 mg/m2, iv, multiple, every 24 h.
 
 ## Model
 
@@ -30,14 +31,13 @@ Savelieva M, Woo MM, Schran H, Mu S, Nedelman J, Capdeville R. Population pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="equation_variable_panobinostat 1_final_1_add_dependence_on_bsa_age_and_race_to_cl_and_v2_add_dependence_on_formulation_to_k_a_panobinostat theta_q83_formulation_2_add_dependent_absorption_lag_panobinostat theta_q77_age_panobinostat cl_panobinostat"></div>
+<div class="pk-prov-rows" hidden data-keys="1_final_1_add_dependence_on_bsa_age_and_race_to_cl_and_v2_add_dependence_on_formulation_to_k_a_panobinostat 4_final_2_add_dependence_on_age_to_q3_v3_q4_v4_panobinostat theta_q83_formulation_2_add_dependent_absorption_lag_panobinostat cl_panobinostat"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| 1.9 | equation variable | 116.3 |  |
-| 1._final_1_add_dependence_on_bsa_age_and_race_to_cl_and_v2_add_dependence_on_formulation_to_k_a | 1._final_1_add_dependence_on_bsa_age_and_race_to_cl_and_v2_add_dependence_on_formulation_to_k_a | 33851 |  |
-| theta_q83_formulation_2._add_dependent_absorption_lag | theta_q83_formulation_2._add_dependent_absorption_lag | 33799 |  |
-| theta_q77_age | theta_q77_age | 32723 |  |
+| 1._final_1_add_dependence_on_bsa_age_and_race_to_cl_and_v2_add_dependence_on_formulation_to_k_a | 1._final_1_add_dependence_on_bsa_age_and_race_to_cl_and_v2_add_dependence_on_formulation_to_k_a | 24 |  |
+| 4._final_2_add_dependence_on_age_to_q3_v3_q4_v4. | 4._final_2_add_dependence_on_age_to_q3_v3_q4_v4. | 34 |  |
+| theta_q83_formulation_2._add_dependent_absorption_lag | theta_q83_formulation_2._add_dependent_absorption_lag | 26 |  |
 | median CL | CL | 33.1 | L/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_panobinostat/Panobinostat_Savelieva2015_reference/Panobinostat_Savelieva2015_reference_provenance.json" list="off"></dbs-provenance></details>
@@ -66,10 +66,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| 1.9 | `Q900` · equation variable | 116.3 |  |  |  |  | llm (0.6) | Savelieva_2015_table_3:row1:col1, Savelieva_2015_table_3:row1:col3, Savelieva_2015_table_3:row1:col4, Savelieva_2015_table_3:row1:col5, Savelieva_2015_table_3:row4:col1, Savelieva_2015_table_3:row4:col3, Savelieva_2015_table_3:row4:col4, Savelieva_2015_table_3:row4:col5, Savelieva_2015_table_3:row5:col1, Savelieva_2015_table_3:row5:col3, Savelieva_2015_table_3:row5:col4, Savelieva_2015_table_3:row5:col5, Savelieva_2015_table_3:row6:col1, Savelieva_2015_table_3:row6:col3, Savelieva_2015_table_3:row6:col4, Savelieva_2015_table_3:row6:col5, Savelieva_2015_table_3:row7:col1, Savelieva_2015_table_3:row7:col3, Savelieva_2015_table_3:row7:col4, Savelieva_2015_table_3:row7:col5, Savelieva_2015_table_3:row8:col1, Savelieva_2015_table_3:row8:col3, Savelieva_2015_table_3:row8:col4, Savelieva_2015_table_3:row8:col5 |
-| 1._final_1_add_dependence_on_bsa_age_and_race_to_cl_and_v2_add_dependence_on_formulation_to_k_a | `Q900` · 1._final_1_add_dependence_on_bsa_age_and_race_to_cl_and_v2_add_dependence_on_formulation_to_k_a | 33851 |  |  |  |  |  | Savelieva_2015_table_2:row1:col1, Savelieva_2015_table_2:row1:col2, Savelieva_2015_table_2:row1:col3, Savelieva_2015_table_2:row1:col4 |
-| theta_q83_formulation_2._add_dependent_absorption_lag | `Q900` · theta_q83_formulation_2._add_dependent_absorption_lag | 33799 |  |  |  |  |  | Savelieva_2015_table_2:row2:col1, Savelieva_2015_table_2:row2:col2, Savelieva_2015_table_2:row2:col3, Savelieva_2015_table_2:row2:col4 |
-| theta_q77_age | `Q900` · theta_q77_age | 32723 |  |  |  |  |  | Savelieva_2015_table_2:row4:col1, Savelieva_2015_table_2:row4:col2, Savelieva_2015_table_2:row4:col3, Savelieva_2015_table_2:row4:col4 |
+| 1._final_1_add_dependence_on_bsa_age_and_race_to_cl_and_v2_add_dependence_on_formulation_to_k_a | `Q900` · 1._final_1_add_dependence_on_bsa_age_and_race_to_cl_and_v2_add_dependence_on_formulation_to_k_a | 24 |  |  |  |  |  | Savelieva_2015_table_2:row1:col1, Savelieva_2015_table_2:row1:col2, Savelieva_2015_table_2:row1:col3, Savelieva_2015_table_2:row1:col4 |
+| 4._final_2_add_dependence_on_age_to_q3_v3_q4_v4. | `Q900` · 4._final_2_add_dependence_on_age_to_q3_v3_q4_v4. | 34 |  |  |  |  |  | Savelieva_2015_table_2:row4:col1, Savelieva_2015_table_2:row4:col2, Savelieva_2015_table_2:row4:col3, Savelieva_2015_table_2:row4:col4 |
+| theta_q83_formulation_2._add_dependent_absorption_lag | `Q900` · theta_q83_formulation_2._add_dependent_absorption_lag | 26 |  |  |  |  |  | Savelieva_2015_table_2:row2:col1, Savelieva_2015_table_2:row2:col2, Savelieva_2015_table_2:row2:col3, Savelieva_2015_table_2:row2:col4 |
 | median CL | `Q22` · CL | 33.1 | L/h | 9.194e-06 | m3/s | L/h | boundary (0.8) | Savelieva_2015:results_prose |
 
 <details class="legend">
@@ -80,20 +79,25 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 ## Departures & gaps
 
 **Interpretation flags:**
+- column 'number of parameters' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- column 'nonmem objective' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- column 'aic' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- column 'bic' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - dropped unlinked row (NIL): 'Body surface area (m2)' — extend the ontology if this is a real PK parameter (source ['Savelieva_2015_table_3:row0:col3', 'Savelieva_2015_table_3:row0:col4', 'Savelieva_2015_table_3:row0:col5'])
+- dropped unlinked row (NIL): '1.9' — extend the ontology if this is a real PK parameter (source ['Savelieva_2015_table_3:row1:col1', 'Savelieva_2015_table_3:row1:col3', 'Savelieva_2015_table_3:row1:col4', 'Savelieva_2015_table_3:row1:col5', 'Savelieva_2015_table_3:row4:col1', 'Savelieva_2015_table_3:row4:col3', 'Savelieva_2015_table_3:row4:col4', 'Savelieva_2015_table_3:row4:col5', 'Savelieva_2015_table_3:row5:col1', 'Savelieva_2015_table_3:row5:col3', 'Savelieva_2015_table_3:row5:col4', 'Savelieva_2015_table_3:row5:col5', 'Savelieva_2015_table_3:row6:col1', 'Savelieva_2015_table_3:row6:col3', 'Savelieva_2015_table_3:row6:col4', 'Savelieva_2015_table_3:row6:col5', 'Savelieva_2015_table_3:row7:col1', 'Savelieva_2015_table_3:row7:col3', 'Savelieva_2015_table_3:row7:col4', 'Savelieva_2015_table_3:row7:col5', 'Savelieva_2015_table_3:row8:col1', 'Savelieva_2015_table_3:row8:col3', 'Savelieva_2015_table_3:row8:col4', 'Savelieva_2015_table_3:row8:col5'])
 - dropped unlinked row (NIL): '1.8' — extend the ontology if this is a real PK parameter (source ['Savelieva_2015_table_3:row2:col1', 'Savelieva_2015_table_3:row2:col3', 'Savelieva_2015_table_3:row2:col4', 'Savelieva_2015_table_3:row2:col5'])
 - dropped unlinked row (NIL): '2.1' — extend the ontology if this is a real PK parameter (source ['Savelieva_2015_table_3:row3:col1', 'Savelieva_2015_table_3:row3:col3', 'Savelieva_2015_table_3:row3:col4', 'Savelieva_2015_table_3:row3:col5'])
 - dropped unlinked row (NIL): 'Weight (kg)' — extend the ontology if this is a real PK parameter (source ['Savelieva_2015_table_3:row10:col3', 'Savelieva_2015_table_3:row10:col4', 'Savelieva_2015_table_3:row10:col5'])
 - dropped unlinked row (NIL): '76.4' — extend the ontology if this is a real PK parameter (source ['Savelieva_2015_table_3:row11:col1', 'Savelieva_2015_table_3:row11:col3', 'Savelieva_2015_table_3:row11:col4', 'Savelieva_2015_table_3:row11:col5', 'Savelieva_2015_table_3:row14:col1', 'Savelieva_2015_table_3:row14:col3', 'Savelieva_2015_table_3:row14:col4', 'Savelieva_2015_table_3:row14:col5', 'Savelieva_2015_table_3:row15:col1', 'Savelieva_2015_table_3:row15:col3', 'Savelieva_2015_table_3:row15:col4', 'Savelieva_2015_table_3:row15:col5', 'Savelieva_2015_table_3:row16:col1', 'Savelieva_2015_table_3:row16:col3', 'Savelieva_2015_table_3:row16:col4', 'Savelieva_2015_table_3:row16:col5', 'Savelieva_2015_table_3:row17:col1', 'Savelieva_2015_table_3:row17:col3', 'Savelieva_2015_table_3:row17:col4', 'Savelieva_2015_table_3:row17:col5', 'Savelieva_2015_table_3:row18:col1', 'Savelieva_2015_table_3:row18:col3', 'Savelieva_2015_table_3:row18:col4', 'Savelieva_2015_table_3:row18:col5'])
 - dropped unlinked row (NIL): '64.8' — extend the ontology if this is a real PK parameter (source ['Savelieva_2015_table_3:row12:col1', 'Savelieva_2015_table_3:row12:col3', 'Savelieva_2015_table_3:row12:col4', 'Savelieva_2015_table_3:row12:col5'])
 - dropped unlinked row (NIL): '88.5' — extend the ontology if this is a real PK parameter (source ['Savelieva_2015_table_3:row13:col1', 'Savelieva_2015_table_3:row13:col3', 'Savelieva_2015_table_3:row13:col4', 'Savelieva_2015_table_3:row13:col5'])
-- covariate level '1. Final 1: Add dependence on BSA, age, and race to CL and V2; add dependence on formulation to K a' → Q900:1._final_1_add_dependence_on_bsa_age_and_race_to_cl_and_v2_add_dependence_on_formulation_to_k_a = 33851 (linear_fractional on the model)
+- covariate level '1. Final 1: Add dependence on BSA, age, and race to CL and V2; add dependence on formulation to K a' → Q900:1._final_1_add_dependence_on_bsa_age_and_race_to_cl_and_v2_add_dependence_on_formulation_to_k_a = 24 (linear_fractional on the model)
+- covariate level '4. Final 2: Add dependence on age to Q3, V3, Q4, V4.' → Q900:4._final_2_add_dependence_on_age_to_q3_v3_q4_v4. = 34 (linear_fractional on the model)
 - covariate effect for Q83 has no base parameter row (kept as unattached equation-variable)
-- covariate effect for Q77 has no base parameter row (kept as unattached equation-variable)
 - salvaged Q22 ('median CL'=33.1) from results prose — parameter table was unreadable
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=panobinostat
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- structure disagreement: deterministic 1C vs LLM 2C — review compartment count
+- structure disagreement: deterministic 1C vs LLM 3C — review compartment count
 - status held at "Needs review" — not promoted
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
@@ -162,6 +166,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

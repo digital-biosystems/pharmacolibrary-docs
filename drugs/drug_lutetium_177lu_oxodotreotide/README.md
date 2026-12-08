@@ -36,6 +36,7 @@ Lutetium (177Lu) oxodotreotide is a therapeutic radiopharmaceutical used for can
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Sood_2026_netter_1_estimate](drugs/drug_lutetium_177lu_oxodotreotide/Lutetium177luOxodotreotide_Sood2026_netter_1_estimate.md) | ▶ model + simulator | 2-compartment, IV | 4 | Sood M et al., [, Journal of nuclear medicine… (2026) | [10.2967/jnumed.125.270202](https://doi.org/10.2967/jnumed.125.270202) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [↳ netter_p_estimate](drugs/drug_lutetium_177lu_oxodotreotide/Lutetium177luOxodotreotide_Sood2026_netter_p_estimate.md) | ▶ model + simulator | 2-compartment, IV | 4 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ estimate_with_study_effect](drugs/drug_lutetium_177lu_oxodotreotide/Lutetium177luOxodotreotide_Sood2026_estimate_with_study_effe.md) | — | 1-compartment (no model) | 0 (+3 cov.) |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Lambert_2022_PAGE_reference](drugs/drug_lutetium_177lu_oxodotreotide/Lutetium177luOxodotreotide_Lambert2022_reference.md) | — | 1-compartment (no model) | 2 | Marie Lambert et al., A population approach to compare the im…, PAGE (2022) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Puszkiel_2019_reference](drugs/drug_lutetium_177lu_oxodotreotide/Lutetium177luOxodotreotide_Puszkiel2019_reference.md) | — | 1-compartment (no model) | 0 | Puszkiel A et al., Evaluation of the Interaction of Amino…, Clinical pharmacokinetics (2019) | [10.1007/s40262-018-0674-1](https://doi.org/10.1007/s40262-018-0674-1) |
 
 <details class="legend">
@@ -50,26 +51,24 @@ Lutetium (177Lu) oxodotreotide is a therapeutic radiopharmaceutical used for can
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 17:21 | 12:53 | 5/2/0 | 0/0/0 | 0/0/0 | 240,752/37,414 | ollama / qwen3.8:27b-mtp-q8_0 | 6 | 1/5 | 5/1 | 0 |
+| 2026-12-07 10:40 | 0:37 | 5/3/0 | 0/0/0 | 0/0/0 | 20,891/5,906 | einfracz / qwen3.8-27b | 6 | 1/5 | 5/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 263 matched, 20 returned
-- **screened:** 7  ·  **relevant:** 3
-- **records:** 7  ·  extracted 3  ·  needs review 2  ·  rejected 2  ·  stale 0
+- **screened:** 8  ·  **relevant:** 4
+- **records:** 8  ·  extracted 3  ·  needs review 2  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Puszkiel_2019.pdf` | Puszkiel A et al., Evaluation of the Interaction of Amino…, Clinical pharmacokinetics (2019) | popPK | 10 | [10.1007/s40262-018-0674-1](https://doi.org/10.1007/s40262-018-0674-1) | [29736841](https://pubmed.ncbi.nlm.nih.gov/29736841) | The study reports a population PK model for 177Lu-Dotatate (lutetium_177lu_oxodotreotide) with specific numeric values for the elimination rate constant (k10) and model structure provided in the abstract. |
-| `Lambert_2022.pdf` | Lambert M et al., Comparison of Two Types of Amino Acid S…, Current radiopharmaceuticals (2022) | popPK | 9 | [10.2174/1874471015666211228123525](https://doi.org/10.2174/1874471015666211228123525) | [35105299](https://pubmed.ncbi.nlm.nih.gov/35105299) | The study reports a population PK model for 177Lu-Dotatate (lutetium_177lu_oxodotreotide) in humans, but specific numeric parameter values (CL, V, etc.) are not present in the provided text, only relative changes in AUC. |
-| `Brolin_2015.pdf` | Brolin G et al., Pharmacokinetic digital phantoms for ac…, Physics in medicine and bio… (2015) | popPK | 8 | [10.1088/0031-9155/60/15/6131](https://doi.org/10.1088/0031-9155/60/15/6131) | [26215085](https://pubmed.ncbi.nlm.nih.gov/26215085) | The paper describes a compartmental PK model for Lu-177-DOTATATE fitted to patient data, but the specific numeric parameter values (CL, V, etc.) are not explicitly listed in the provided evidence text. |
+| `Lambert_2022_PAGE.pdf` | Marie Lambert et al., A population approach to compare the im…, PAGE (2022) | popPK | 10 |  |  | The paper reports a population pharmacokinetic model with specific quantitative parameters (theta values, IIV, AUC) for 177Lu-Dotatate. |
 
-<sub>queue written 2026-10-07 17:09 UTC</sub>
+<sub>queue written 2026-12-07 10:39 UTC</sub>
 
 ## Screened and excluded
 
@@ -84,6 +83,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Hemmingsson_2023 | irrelevant | 2 | 0 | The study reports dosimetry and biodistribution data (absorbed dose in Gy/GBq) rather than standard population pharmacokinetic parameters (CL, V, Q, ka) for the drug. |
 | PD | Ladrière_2023 | not_relevant | 1 | 0 | The paper is a clinical review focusing on safety, administration, and radiation protection, and does not report any quantitative pharmacodynamic or exposure-response modeling for lutetium-177 oxodotreotide. |
 | popPK | Lambert_2022 | relevant | 9 | 2 | The study reports a population PK model for 177Lu-Dotatate (lutetium_177lu_oxodotreotide) in humans, but specific numeric parameter values (CL, V, etc.) are not present in the provided text, only relative changes in AUC. |
+| popPK | Lambert_2023_PAGE | relevant | 10 | 4 | The paper presents a population PK model for 177Lu-Dotatate with specific parameter estimates for covariate effects (Q2, V2) and variability, but lacks the mean population central estimates (CL, V1) required for full parameter extraction. |
 | PD | Pomykala_2023 | not_relevant | 1 | 0 | The text is a general review of radiotheranostics and does not report specific pharmacodynamic or exposure-response data for lutetium (177Lu) oxodotreotide. |
 | PD | St_2021 | not_relevant | 1 | 0 | The text is a general review of radiopharmaceutical therapy and dosimetry principles; it does not report specific pharmacodynamic or exposure-response data for 177Lu-oxodotreotide. |
 | PD | Tran_2025 | not_relevant | 1 | 0 | The paper is a general review of the radiotheranostic landscape and does not report specific pharmacodynamic or exposure-response data for lutetium (177Lu) oxodotreotide. |
@@ -98,4 +98,4 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blutetium_177lu_oxodotreotide%5D&amp;body=Drug%3A%20lutetium_177lu_oxodotreotide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lutetium_177lu_oxodotreotide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 17:09 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 10:39 UTC</sub>

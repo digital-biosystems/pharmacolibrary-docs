@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Cyhalothrin&quot;,&quot;href&quot;:&quot;drugs/toxin_cyhalothrin/&quot;},{&quot;label&quot;:&quot;Anad\u00f3n_2006 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cyhalothrin_Chang2016_reference&quot;,&quot;label&quot;:&quot;Chang_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyhalothrin/Cyhalothrin_Chang2016_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cyhalothrin_Anadn2006_reference&quot;,&quot;label&quot;:&quot;Anad\u00f3n_2006_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyhalothrin/Cyhalothrin_Anadn2006_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Cyhalothrin_Khemiri2018_reference&quot;,&quot;label&quot;:&quot;Khemiri_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyhalothrin/Cyhalothrin_Khemiri2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cyhalothrin_Tu2014_reference&quot;,&quot;label&quot;:&quot;Tu_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyhalothrin/Cyhalothrin_Tu2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cyhalothrin_Chang2016_reference&quot;,&quot;label&quot;:&quot;Chang_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyhalothrin/Cyhalothrin_Chang2016_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cyhalothrin_Anadn2006_reference&quot;,&quot;label&quot;:&quot;Anad\u00f3n_2006_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyhalothrin/Cyhalothrin_Anadn2006_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Cyhalothrin_Khemiri2018_reference&quot;,&quot;label&quot;:&quot;Khemiri_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyhalothrin/Cyhalothrin_Khemiri2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cyhalothrin_Tu2014_reference&quot;,&quot;label&quot;:&quot;Tu_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyhalothrin/Cyhalothrin_Tu2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record was held back because a value printed only as a range was recorded as its midpoint.
 
 <div class="pk-model-meta" hidden drug="Cyhalothrin" model-id="Cyhalothrin_Anadn2006_reference" status="needs_review" stale="false" population="rats" measured-compound="lambda-cyhalothrin" parameterization="apparent" topology="1C"></div>
 
@@ -59,9 +59,13 @@ Anadón A, Martínez M, Martínez MA, Díaz MJ, Martínez-Larrañaga MR. Toxicok
 
 ### Reviewer guidance
 
+**The record was held back because a value printed only as a range was recorded as its midpoint.**
+
+The extraction relied on summary statistics from the abstract rather than a fitted model, so the single value 20 mg kg(-1) for dose represents the midpoint of the original range. This substitution obscures the variability present in the source data. Additionally, a second reader disagreed on the presence of several parameters, including the dose and terminal half-life, with the current record retaining them while the reader marked them as null. Extracted — cyhalothrin: t1/2β 7.55 h, MRT 8.55 h, CL 0.06 l h(-1)kg(-1), V/F 0.68 l kg(-1), Vss 0.53 l kg(-1), t1/2z 8.05 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of apparent volume at steady state: this record has none, the second reading 0.53; it also differs on 8 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 
@@ -184,6 +188,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_cyhalothrin/Cyhalothrin_Anadn2006_reference/Cyhalothrin_Anadn2006_reference_matlab_simbio.zip" download>Cyhalothrin_Anadn2006_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_cyhalothrin/Cyhalothrin_Anadn2006_reference/Cyhalothrin_Anadn2006_reference_sbml.zip" download>Cyhalothrin_Anadn2006_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_cyhalothrin/Cyhalothrin_Anadn2006_reference/Cyhalothrin_Anadn2006_reference_cellml.zip" download>Cyhalothrin_Anadn2006_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

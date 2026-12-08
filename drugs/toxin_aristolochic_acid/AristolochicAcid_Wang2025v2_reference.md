@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Aristolochic acid&quot;,&quot;href&quot;:&quot;drugs/toxin_aristolochic_acid/&quot;},{&quot;label&quot;:&quot;Wang_2025_2 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;AristolochicAcid_Huang2025_dosage_100_mg_kg&quot;,&quot;label&quot;:&quot;Huang_2025_dosage_100_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aristolochic_acid/AristolochicAcid_Huang2025_dosage_100_mg_kg.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AristolochicAcid_Huang2025_dosage_10_mg_kg&quot;,&quot;label&quot;:&quot;Huang_2025_dosage_10_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aristolochic_acid/AristolochicAcid_Huang2025_dosage_10_mg_kg.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AristolochicAcid_Huang2025_dosage_30_mg_kg&quot;,&quot;label&quot;:&quot;Huang_2025_dosage_30_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aristolochic_acid/AristolochicAcid_Huang2025_dosage_30_mg_kg.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;AristolochicAcid_Huang2025_dosage_100_mg_kg&quot;,&quot;label&quot;:&quot;Huang_2025_dosage_100_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aristolochic_acid/AristolochicAcid_Huang2025_dosage_100_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AristolochicAcid_Huang2025_dosage_10_mg_kg&quot;,&quot;label&quot;:&quot;Huang_2025_dosage_10_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aristolochic_acid/AristolochicAcid_Huang2025_dosage_10_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AristolochicAcid_Huang2025_dosage_30_mg_kg&quot;,&quot;label&quot;:&quot;Huang_2025_dosage_30_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aristolochic_acid/AristolochicAcid_Huang2025_dosage_30_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Aristolochic acid I clearance (7.5 L/min/kg) and distribution volume (232.9 L/kg) were flagged as physiologically implausible, consistent with a unit-scale extraction error.
 
 <div class="pk-model-meta" hidden drug="Aristolochic acid" model-id="AristolochicAcid_Wang2025v2_reference" status="rejected" stale="false" population="rats" measured-compound="Aristolochic acid I (AAI)" parameterization="mechanistic" topology="1C"></div>
 
@@ -56,7 +56,13 @@ Wang C, Jin H, Wang C, Wu J, Meng Q, Zhong M et al. Molecular pharmacokinetic me
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**Aristolochic acid I clearance (7.5 L/min/kg) and distribution volume (232.9 L/kg) were flagged as physiologically implausible, consistent with a unit-scale extraction error.**
+
+The record reports clearance of 7.5 L/min/kg and distribution volume of 232.9 L/kg for aristolochic acid I, both outside the physiological window. A reported unit could not be converted to SI, leaving a parameter without an SI value; the record does not identify which parameter had that unit. Extracted — Aristolochic acid I (AAI): AUC 496 ng·h/mL, AUC∞ 536 μg/L·min, t1/2β 96.6 min, CL 7.5 L/min/kg, CLR 1.24 L/min/kg, V 233 L/kg.
+
+<sub>reviewed by gpt-6-luna</sub>
 
 ### All parameter columns
 

@@ -65,7 +65,7 @@ Febuxostat is an xanthine oxidase inhibitor used to treat gout and hyperuricemia
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 03:25 | 2:46 | 5/0/0 | 3/0/0 | 0/0/0 | 299,246/18,385 | einfracz / qwen3.8-27b | 10 | 0/10 | 10/0 | 0 |
+| 2026-12-07 17:53 | 0:00 | 5/0/0 | 3/0/0 | 0/0/0 | 1,227/80 | einfracz / qwen3.8-27b | 10 | 0/10 | 10/0 | 0 |
 
 ## Coverage
 
@@ -76,18 +76,13 @@ Febuxostat is an xanthine oxidase inhibitor used to treat gout and hyperuricemia
 
 ## Full-text requests
 
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Hira_2015.pdf` | Hira D et al., Population Pharmacokinetics and Therape…, Pharmacology (2015) | popPK | 10 | [10.1159/000434633](https://doi.org/10.1159/000434633) | [26183164](https://pubmed.ncbi.nlm.nih.gov/26183164) | The paper describes a population pharmacokinetic model for febuxostat with specific covariates (body weight) affecting CL and V, but the abstract provided does not contain the specific numeric parameter estimates (e.g., mean CL value in L/h or V in L). |
-| `Rekić_2021.pdf` | Rekić D et al., Higher Febuxostat Exposure Observed in…, Clinical pharmacokinetics (2021) | popPK | 10 | [10.1007/s40262-020-00943-6](https://doi.org/10.1007/s40262-020-00943-6) | [32951150](https://pubmed.ncbi.nlm.nih.gov/32951150) | The study is a population PK model for febuxostat, but the specific numeric parameter values (CL, V, etc.) are not present in the provided text, only the model structure and a summary AUC ratio. |
-| `Kamel_2020.pdf` | Kamel B et al., A pharmacokinetic-pharmacodynamic study…, British journal of clinical… (2020) | popPK | 8 | [10.1111/bcp.14357](https://doi.org/10.1111/bcp.14357) | [32386239](https://pubmed.ncbi.nlm.nih.gov/32386239) | The paper reports quantitative PK parameters (t1/2, Cmax) and describes a two-compartment model for febuxostat in healthy human subjects, but specific clearance (CL) and volume (V) values are not listed in the provided abstract text. |
-| `Hirai_2018.pdf` | Hirai T et al., Evaluation of a pharmacokinetic-pharmac…, British journal of clinical… (2018) | popPK | 5 | [10.1111/bcp.13666](https://doi.org/10.1111/bcp.13666) | [29876951](https://pubmed.ncbi.nlm.nih.gov/29876951) | The paper describes a PK-PD model for febuxostat, but the specific quantitative PK parameter values (CL, V, ka) are not present in the provided evidence, which focuses on serum urate prediction performance. |
-| `Hoshide_2004.pdf` | Hoshide S et al., PK/PD and safety of a single dose of TM…, Nucleosides, nucleotides &… (2004) | popPK | 5 | [10.1081/NCN-200027377](https://doi.org/10.1081/NCN-200027377) | [15571212](https://pubmed.ncbi.nlm.nih.gov/15571212) | The study involves a PK/PD assessment of febuxostat in humans, but no specific quantitative parameter values (e.g., CL, V, t1/2) are provided in the evidence, only qualitative comparisons. |
-| `Kamel_2017.pdf` | Kamel B et al., Clinical Pharmacokinetics and Pharmacod…, Clinical pharmacokinetics (2017) | popPK | 5 | [10.1007/s40262-016-0466-4](https://doi.org/10.1007/s40262-016-0466-4) | [27753003](https://pubmed.ncbi.nlm.nih.gov/27753003) | The text is a review (Kamel 2017 is a known review paper) that reports quantitative PK parameters (CL/F, Vss/F, t1/2) for febuxostat in healthy human subjects, but lacks original primary data or a population model. |
+| `Smania_2017_PAGE.pdf` | G. Smania et al., The role of modelling and simulation in…, PAGE (2017) | popPK | 5 |  |  | The paper describes a modelling and simulation study for pediatric dose selection and references an adult pop-PK model, but it does not report the specific quantitative parameter values (CL, V, etc.) for febuxostat in the provided text. |
 
-<sub>queue written 2026-10-07 03:23 UTC</sub>
+<sub>queue written 2026-12-07 17:53 UTC</sub>
 
 ## Screened and excluded
 
@@ -96,6 +91,7 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Aksenov_2018 | irrelevant | 3 | 2 | The study models uric acid disposition with febuxostat as a co-administered drug of interest (not the subject), and specific numeric PK parameters for febuxostat are not provided in the text (referenced in Appendices not included). |
 | popPK | Fleischmann_2018 | irrelevant | 1 | 1 | The study focuses on the pharmacokinetics and pharmacodynamics of verinurad, using febuxostat as a co-administered comparator drug rather than the primary subject of PK parameter estimation. |
 | popPK | Fulton_2019 | irrelevant | 0 | 0 | The study uses febuxostat as a hit compound for receptor pharmacology (mGlu2/4 PAM) rather than reporting a pharmacokinetic model or quantitative disposition parameters for febuxostat itself. |
+| popPK | HillMcManus_2018_PAGE | irrelevant | 1 | 0 | The study is a pharmacoeconomic simulation using PK parameters obtained from the literature rather than a primary pharmacokinetic study reporting quantitative disposition parameters for febuxostat. |
 | popPK | Hira_2015 | relevant | 10 | 4 | The paper describes a population pharmacokinetic model for febuxostat with specific covariates (body weight) affecting CL and V, but the abstract provided does not contain the specific numeric parameter estimates (e.g., mean CL value in L/h or V in L). |
 | popPK | Hirai_2018 | relevant | 5 | 0 | The paper describes a PK-PD model for febuxostat, but the specific quantitative PK parameter values (CL, V, ka) are not present in the provided evidence, which focuses on serum urate prediction performance. |
 | popPK | Hoshide_2004 | relevant | 5 | 0 | The study involves a PK/PD assessment of febuxostat in humans, but no specific quantitative parameter values (e.g., CL, V, t1/2) are provided in the evidence, only qualitative comparisons. |
@@ -104,7 +100,10 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Muraki_2018 | irrelevant | 1 | 0 | The study reports a population pharmacodynamic (PPD) model for uric acid levels, not pharmacokinetic (PK) parameters for febuxostat. |
 | popPK | Park_2022 | irrelevant | 0 | 0 | The study is a retrospective clinical outcome analysis comparing renal progression in CKD patients treated with allopurinol vs. febuxostat, reporting no pharmacokinetic parameters such as clearance, volume, or half-life. |
 | popPK | Puhl_2022 | irrelevant | 0 | 0 | The paper is a mechanistic in-vitro study of adenosine receptor binding and signaling, not a pharmacokinetic study, and contains no disposition parameters (CL, V, etc.) for febuxostat. |
+| popPK | Rekić_2019_PAGE | relevant | 9 | 3 | The paper reports a population PK model for febuxostat and a specific covariate effect (1.63-fold AUC increase), but detailed numeric parameter estimates (CL, V, etc.) are not provided in the text, likely residing in the full conference poster or supplementary materials not included here. |
+| PGx | Rekić_2019_PAGE | not_relevant | 0 | 0 | The study attributes the pharmacokinetic differences between Japanese and Caucasian subjects to race/ethnicity rather than specific gene variants or genotypes. |
 | popPK | Rekić_2021 | relevant | 10 | 2 | The study is a population PK model for febuxostat, but the specific numeric parameter values (CL, V, etc.) are not present in the provided text, only the model structure and a summary AUC ratio. |
+| popPK | Smania_2017_PAGE | irrelevant | 5 | 0 | The paper describes a modelling and simulation study for pediatric dose selection and references an adult pop-PK model, but it does not report the specific quantitative parameter values (CL, V, etc.) for febuxostat in the provided text. |
 | popPK | Sun_2014 | irrelevant | 0 | 0 | This is a pharmacodynamic meta-analysis modeling urate-lowering response rates (Tmax, Emax), not a pharmacokinetic study reporting disposition parameters for febuxostat. |
 | popPK | Uematsu_2026 | irrelevant | 0 | 0 | The study is a retrospective cohort analysis of eGFR slopes comparing dotinurad and febuxostat, containing no pharmacokinetic parameters (CL, V, ka, etc.) for febuxostat. |
 
@@ -112,5 +111,5 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfebuxostat%5D&body=Drug%3A%20febuxostat%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_febuxostat/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfebuxostat%5D&amp;body=Drug%3A%20febuxostat%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_febuxostat%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 03:23 UTC</sub>

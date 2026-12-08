@@ -20,7 +20,7 @@ Delamanid is a nitroimidazole antitubercular medication used to treat active mul
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| delamanid | parent | 534.492 | C25H25F3N4O6 | DrugBank | — | Sawe_2026_PAGE, Wang_2020 |
+| delamanid | parent | 534.492 | C25H25F3N4O6 | DrugBank | — | Sawe_2026_PAGE, Tanneau_2021_PAGE, Wang_2020 |
 | DM-6705 | metabolite | — (mass units only) | — | — | — | — |
 
 ## Parameters across studies
@@ -36,6 +36,7 @@ Delamanid is a nitroimidazole antitubercular medication used to treat active mul
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Sawe_2026_PAGE_reference](drugs/drug_delamanid/Delamanid_Sawe2026_reference.md) | — | 1-compartment (no model) | 4 | Sharon Sawe et al., POPULATION PHARMACOKINETICS OF DELAMANI…, PAGE (2026) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q95 — no SI value to build from</sub> | [Wang_2020_reference](drugs/drug_delamanid/Delamanid_Wang2020_reference.md) | — | 2-compartment (no model) | 10 (+3 cov.) | Wang X et al., Population Pharmacokinetic Analysis of…, Antimicrobial agents and ch… (2020) | [10.1128/AAC.01202-20](https://doi.org/10.1128/AAC.01202-20) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Sasaki_2022_reference](drugs/drug_delamanid/Delamanid_Sasaki2022_reference.md) | — | parent + metabolite (no model) | 0 | Sasaki T et al., Population Pharmacokinetic and Concentr…, Antimicrobial agents and ch… (2022) | [10.1128/AAC.01608-21](https://doi.org/10.1128/AAC.01608-21) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Tanneau_2021_PAGE_reference](drugs/drug_delamanid/Delamanid_Tanneau2021_reference.md) | — | 1-compartment (no model) | 5 | Lénaïg Tanneau et al., Population pharmacokinetics of delamani…, PAGE (2021) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Tanneau_2022_reference](drugs/drug_delamanid/Delamanid_Tanneau2022_reference.md) | — | 1-compartment (no model) | 0 | Tanneau L et al., Population Pharmacokinetics of Delamani…, Clinical pharmacokinetics (2022) | [10.1007/s40262-022-01133-2](https://doi.org/10.1007/s40262-022-01133-2) |
 
 <details class="legend">
@@ -50,13 +51,13 @@ Delamanid is a nitroimidazole antitubercular medication used to treat active mul
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 23:54 | 3:35 | 2/2/0 | 0/0/0 | 0/0/0 | 14,958/26,140 | einfracz / qwen3.8-27b | 8 | 8/0 | 8/0 | 0 |
+| 2026-12-07 11:56 | 1:03 | 2/3/0 | 0/0/0 | 0/0/0 | 21,483/6,802 | einfracz / qwen3.8-27b | 8 | 8/0 | 8/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 10 matched, 10 returned
-- **screened:** 4  ·  **relevant:** 4
-- **records:** 4  ·  extracted 1  ·  needs review 1  ·  rejected 2  ·  stale 0
+- **screened:** 5  ·  **relevant:** 5
+- **records:** 5  ·  extracted 1  ·  needs review 1  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -65,9 +66,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Sawe_2026_PAGE.pdf` | Sharon Sawe et al., POPULATION PHARMACOKINETICS OF DELAMANI…, PAGE (2026) | popPK | 10 |  |  | The study reports quantitative population PK parameters (clearance, volume of distribution) for delamanid and its metabolite DM-6705 in humans with specific numeric values and CIs provided in the text. |
+| `Tanneau_2021_PAGE.pdf` | Lénaïg Tanneau et al., Population pharmacokinetics of delamani…, PAGE (2021) | popPK | 10 |  |  | The text explicitly provides population PK parameter estimates (CL, V, Tlag, half-life) for delamanid and its metabolite in human patients. |
 
-<sub>queue written 2026-12-06 23:50 UTC</sub>
+<sub>queue written 2026-12-07 11:55 UTC</sub>
 
 ## Screened and excluded
 
@@ -76,12 +77,17 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Alghamdi_2021 | relevant | 9 | 2 | The study reports delamanid pharmacokinetics using non-compartmental analysis, but only provides exposure metrics (AUC, Cmin) and lacks the specific quantitative disposition parameters (CL, V, ka, half-life) required. |
 | popPK | Boaretti_2026_PAGE | irrelevant | 1 | 0 | Delamanid is one of 16 drugs in a comparative rabbit PBPK study, and no specific quantitative PK parameter values for delamanid are present in the text (results are descriptive or refer to simulations). |
 | popPK | Dierig_2023 | irrelevant | 2 | 0 | The paper is a study protocol for the DECODE trial where delamanid is a co-administered background therapy, not the primary subject drug (which is delpazolid), and it contains no quantitative pharmacokinetic parameters for delamanid. |
+| popPK | Fochesato_2023_PAGE | relevant | 7 | 0 | The study models delamanid PK in rabbits but the specific numeric parameter values are not present in the provided evidence. |
+| popPK | Lin_2024_PAGE | irrelevant | 0 | 0 | This is a modeling/simulation study for dosing recommendations that utilizes existing population models but does not report original quantitative PK parameter estimates (CL, V, etc.) in the provided evidence. |
 | popPK | Montepiedra_2024 | irrelevant | 2 | 1 | The paper is a simulation study for optimal design and reports relative standard errors (RSE) for parameter estimation, not the actual quantitative population pharmacokinetic parameter values (e.g., mean CL, V) for delamanid. |
 | popPK | Rajoli_2018 | irrelevant | 2 | 0 | The paper is a PBPK modeling study that utilizes existing population PK data for delamanid but does not report original quantitative disposition parameter values (CL, V, etc.) within the provided text. |
+| popPK | Reali_2023_PAGE | relevant | 4 | 0 | The study develops a PBPK model for delamanid in mice, but the specific numeric parameter values are not provided in the evidence (likely in the web app or supplementary data). |
+| popPK | Sawe_2024_PAGE | relevant | 10 | 4 | Reports population PK model with typical clearance values (33.9 L/h delamanid, 160 L/h DM-6705) but lacks volume of distribution, intercompartmental clearance, and ka in the text. |
+| popPK | Zou_2022_PAGE | relevant | 6 | 4 | The study reports population PK modeling for delamanid in humans, providing specific numeric estimates for mean absorption time and relative bioavailability, but does not explicitly list the central population values for clearance, volume of distribution, or other structural PK parameters in the abstract. |
 
 
 </details>
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdelamanid%5D&amp;body=Drug%3A%20delamanid%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_delamanid%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-06 23:51 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 11:55 UTC</sub>

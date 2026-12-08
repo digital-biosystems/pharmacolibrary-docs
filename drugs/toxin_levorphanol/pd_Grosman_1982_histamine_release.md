@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper does not provide the specific mechanism, potency values, or rate constants for levorphanol's effect on histamine release. The record indicates levorphanol acts as the driver for histamine release using a continuous model, but details such as Imax, IC50, or ke0 are unavailable.
+> The paper does not provide a mechanism, effect form, or key potency and rate parameters for the effect of levorphanol on histamine release.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Grosman_1982`
 - **model family:** `unknown`
@@ -50,6 +50,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -61,5 +62,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevorphanol%5D%20pd_Grosman_1982_histamine_release&body=Drug%3A%20levorphanol%0ARecord%3A%20pd_Grosman_1982_histamine_release%0APaper%3A%20Grosman_1982%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_levorphanol/pd_Grosman_1982_histamine_release%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevorphanol%5D%20pd_Grosman_1982_histamine_release&amp;body=Drug%3A%20levorphanol%0ARecord%3A%20pd_Grosman_1982_histamine_release%0APaper%3A%20Grosman_1982%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_levorphanol%2Fpd_Grosman_1982_histamine_release%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Levorphanol](drugs/toxin_levorphanol/)</sub>

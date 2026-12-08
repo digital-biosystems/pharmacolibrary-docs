@@ -1,0 +1,129 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Atorvastatin_and_amlodipine_independent",
+ "combination": "drug_atorvastatin_and_amlodipine",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 4,
+   "dose_mg": 20.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_atorvastatin",
+   "drugbank_id": "DB01076",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Atorvastatin_Karvaly2021_reference",
+   "molar_mass_kg_per_mol": null,
+   "name": "atorvastatin",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_atorvastatin/Atorvastatin_Karvaly2021_reference",
+   "paramsurl": "drugs/drug_atorvastatin_and_amlodipine/combination/Atorvastatin_Karvaly2021_reference_params.json",
+   "population": "patients with hyperlipidemia",
+   "record_key": "Karvaly_2021::reference",
+   "review_status": "curated_candidate",
+   "route": "oral",
+   "runner_up": "Atorvastatin_Langeskov2022_reference",
+   "selection_reason": "ranked first: curated_candidate, patients with hyperlipidemia, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  }
+ ],
+ "generic_name": "atorvastatin and amlodipine",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "CYP3A4",
+    "drug_a": "amlodipine",
+    "drug_b": "atorvastatin",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor",
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "CYP3A5",
+    "drug_a": "amlodipine",
+    "drug_b": "atorvastatin",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor",
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "CYP2C8",
+    "drug_a": "amlodipine",
+    "drug_b": "atorvastatin",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor"
+    ],
+    "roles_b": [
+     "inhibitor",
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "CYP2B6",
+    "drug_a": "amlodipine",
+    "drug_b": "atorvastatin",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor",
+     "substrate"
+    ],
+    "roles_b": [
+     "inducer"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "ABCB1",
+    "drug_a": "amlodipine",
+    "drug_b": "atorvastatin",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor",
+     "substrate"
+    ],
+    "roles_b": [
+     "inhibitor",
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "reviewed",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 86400.0,
+ "warnings": [
+  "population differs: patients with hyperlipidemia vs virtual healthy adults",
+  "doses not from the product label: atorvastatin paper, amlodipine paper",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): ABCB1, CYP2B6, CYP2C8, CYP3A4, CYP3A5",
+  "no molar mass, molar view disabled for: atorvastatin"
+ ],
+ "weight_kg": 70.0
+}

@@ -44,6 +44,7 @@ Sodium stibogluconate is a pentavalent antimonial medication used to treat leish
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Mukhopadhyay_2011_sensitivity_towards_sodium_stibogluconate](drugs/drug_sodium_stibogluconate/pd_Mukhopadhyay_2011_sensitivity_towards_sodium_stibogluconate.md) | sensitivity towards sodium stibogluconate ← sodium stibogluconate · direct Emax (saturable) effect | — | Mukhopadhyay R et al., Characterisation of antimony-resistant…, International journal for p… (2011) | [10.1016/j.ijpara.2011.07.013](https://doi.org/10.1016/j.ijpara.2011.07.013) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Seifert_2010_percentage_inhibition_of_infected_macrophages](drugs/drug_sodium_stibogluconate/pd_Seifert_2010_percentage_inhibition_of_infected_macrophages.md) | percentage inhibition of infected macrophages ← sodium_stibogluconate · direct sigmoid Emax (Hill) effect | — | Seifert K et al., In vitro activity of anti-leishmanial d…, The Journal of antimicrobia… (2010) | [10.1093/jac/dkp500](https://doi.org/10.1093/jac/dkp500) |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Verrest_2024_parasite_load](drugs/drug_sodium_stibogluconate/pd_Verrest_2024_parasite_load.md) | blood parasite load (Leishmania kDNA by qPCR) ← sodium stibogluconate · direct linear effect | ▶ model + simulator | Verrest L et al., Leishmania blood parasite dynamics duri…, PLoS neglected tropical dis… (2024) | [10.1371/journal.pntd.0012078](https://doi.org/10.1371/journal.pntd.0012078) |
+| <span class="pk-badge pk-badge--red">Rejected</span> | [Verrest_2021_PAGE_Leishmania_kDNA](drugs/drug_sodium_stibogluconate/pd_Verrest_2021_PAGE_Leishmania_kDNA.md) | Leishmania blood parasite kinetics ← sodium stibogluconate · direct linear effect | — | Luka Verrest et al., Pharmacokinetic-pharmacodynamic modelli…, PAGE (2021) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,7 +58,7 @@ Sodium stibogluconate is a pentavalent antimonial medication used to treat leish
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 05:08 | 2:54 | 2/1/0 | 3/0/0 | 0/0/0 | 11,932/5,863 | einfracz / qwen3.8-27b | 4 | 0/4 | 4/0 | 0 |
+| 2026-12-07 12:50 | 0:12 | 2/1/0 | 3/1/0 | 0/0/0 | 6,312/1,486 | einfracz / qwen3.8-27b | 4 | 0/4 | 4/0 | 0 |
 
 ## Coverage
 

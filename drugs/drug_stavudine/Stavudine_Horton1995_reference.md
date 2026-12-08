@@ -5,11 +5,11 @@
 
 # stavudine — `Stavudine_Horton1995_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q49 unit liters/h ([length] ** 3 / [time]) vs 1 / [time].
+> parameter(s) whose unit cannot belong to their code left out: 'K a (liters/h)' 103 liters/h ≠ Q49.
 
-<div class="pk-model-meta" hidden drug="stavudine" model-id="Stavudine_Horton1995_reference" status="rejected" stale="false" population="patients with AIDS or AIDS-related complex" measured-compound="stavudine" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="stavudine" model-id="Stavudine_Horton1995_reference" status="needs_review" stale="false" population="patients with AIDS or AIDS-related complex" measured-compound="stavudine" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Horton CM, Dudley MN, Kaul S, Mayer KH, Squires K, Dunkle L et al. Population pharmacokinetics of stavudine (d4T) in patients with AIDS or advanced AIDS-related complex. Antimicrobial agents and chemotherapy 39(10):2309–2315 (1995).
@@ -25,31 +25,32 @@ Horton CM, Dudley MN, Kaul S, Mayer KH, Squires K, Dunkle L et al. Population ph
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** CL/F, Q/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 9 extracted.  
+**Parameters:** 10 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_stavudine vss_stavudine q_f_stavudine kabs_stavudine v1_f_stavudine fab_stavudine cl_stavudine v1_stavudine q_stavudine"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_stavudine vss_stavudine q_f_stavudine v1_f_stavudine fab_stavudine cl_stavudine v1_stavudine q_stavudine kabs_stavudine tlag_stavudine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| CL/F (liters/h) | CL/F | 30.9 | liters/h |
-| V ss /F (liters) | Vss | 68.9 | liters |
-| Q/F (liters/h) | Q/F | 12.4 | liters/h |
-| K a (liters/h) | kabs | 2.38 | liters/h |
+| CL/F (liters/h) | CL/F | 24.5 | liters/h |
+| V ss /F (liters) | Vss | 105 | liters |
+| Q/F (liters/h) | Q/F | 26 | liters/h |
 | V 1 /F (liters) | V1/F | 8.42 | liters |
-| F (% of dose) | Fab | 99.1 | % of dose |
-| CL (liters/h) | CL | 34.6 | liters/h |
+| F (% of dose) | Fab | 18.5 | 0.006 |
+| CL (liters/h) | CL | 20.6 | liters/h |
 | V 1 (liters) | V1 | 23.9 | liters |
-| Q (liters/h) | Q | 20.3 | liters/h |
+| Q (liters/h) | Q | 48 | liters/h |
+| first-order absorption rate constant | kabs | 11.1 | /h |
+| absorption lag time | tlag | 0.41 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_stavudine/Stavudine_Horton1995_reference/Stavudine_Horton1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.267). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.267). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,9 +60,9 @@ Horton CM, Dudley MN, Kaul S, Mayer KH, Squires K, Dunkle L et al. Population ph
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q49 unit liters/h ([length] ** 3 / [time]) vs 1 / [time].**
+**parameter(s) whose unit cannot belong to their code left out: 'K a (liters/h)' 103 liters/h ≠ Q49.**
 
-A reported unit could not be converted (kabs and Fab), so that value has no SI equivalent. Extracted — stavudine: CL/F 30.9 liters/h, Vss 68.9 liters, Q/F 12.4 liters/h, kabs 2.38 liters/h, V1/F 8.42 liters, Fab 99.1 % of dose, CL 34.6 liters/h, V1 23.9 liters, … (+1).
+A reported unit could not be converted (Fab), so that value has no SI equivalent. Extracted — stavudine: CL/F 24.5 liters/h, Vss 105 liters, Q/F 26 liters/h, V1/F 8.42 liters, Fab 18.5 0.006, CL 20.6 liters/h, V1 23.9 liters, Q 48 liters/h, … (+2).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on bioavailability: this record has 99.1, the second reading none; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -71,15 +72,16 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on bioavai
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| CL/F (liters/h) | `Q27` · CL/F | 30.9 | liters/h | 8.583e-06 | m3/s | l/h | exact (1) | tab_5:row6:col1, tab_5:row7:col1, Horton_1995_table_2:row0:col1, Horton_1995_table_2:row2:col1 |
-| V ss /F (liters) | `Q65` · Vss | 68.9 | liters | 0.0689 | m3 | l | llm (0.6) | tab_5:row7:col3, Horton_1995_table_2:row0:col3, Horton_1995_table_2:row2:col3 |
-| Q/F (liters/h) | `Q69` · Q/F | 12.4 | liters/h | 3.444e-06 | m3/s | l/h | exact (1) | tab_5:row7:col4, Horton_1995_table_2:row0:col4, Horton_1995_table_2:row2:col4 |
-| K a (liters/h) | `Q49` · kabs | 2.38 | liters/h |  |  | l/h | space_fold (0.95) | tab_5:row7:col5, Horton_1995_table_2:row0:col5, Horton_1995_table_2:row2:col5, Horton_1995_table_3:row0:col6, Horton_1995_table_3:row2:col6 |
+| CL/F (liters/h) | `Q27` · CL/F | 24.5 | liters/h | 6.806e-06 | m3/s | l/h | exact (1) | tab_5:row6:col1, tab_5:row7:col1, Horton_1995_table_2:row0:col1, Horton_1995_table_2:row2:col1 |
+| V ss /F (liters) | `Q65` · Vss | 105 | liters | 0.105 | m3 | l | llm (0.6) | tab_5:row7:col3, Horton_1995_table_2:row0:col3, Horton_1995_table_2:row2:col3 |
+| Q/F (liters/h) | `Q69` · Q/F | 26 | liters/h | 7.222e-06 | m3/s | l/h | exact (1) | tab_5:row7:col4, Horton_1995_table_2:row0:col4, Horton_1995_table_2:row2:col4 |
 | V 1 /F (liters) | `Q290` · V1/F | 8.42 | liters | 0.00842 | m3 | l | space_fold (0.95) | Horton_1995_table_2:row0:col2 |
-| F (% of dose) | `Q40` · Fab | 99.1 | % of dose |  |  |  | exact (1) | Horton_1995_table_3:row0:col1, Horton_1995_table_3:row2:col1 |
-| CL (liters/h) | `Q22` · CL | 34.6 | liters/h | 9.611e-06 | m3/s | l/h | exact (1) | Horton_1995_table_3:row0:col2, Horton_1995_table_3:row2:col2 |
+| F (% of dose) | `Q40` · Fab | 18.5 | 0.006 |  |  |  | exact (1) | Horton_1995_table_3:row0:col1, Horton_1995_table_3:row2:col1 |
+| CL (liters/h) | `Q22` · CL | 20.6 | liters/h | 5.722e-06 | m3/s | l/h | exact (1) | Horton_1995_table_3:row0:col2, Horton_1995_table_3:row2:col2 |
 | V 1 (liters) | `Q63` · V1 | 23.9 | liters | 0.0239 | m3 | l | space_fold (0.95) | Horton_1995_table_3:row0:col3 |
-| Q (liters/h) | `Q30` · Q | 20.3 | liters/h | 5.639e-06 | m3/s | l/h | exact (1) | Horton_1995_table_3:row0:col5, Horton_1995_table_3:row2:col5 |
+| Q (liters/h) | `Q30` · Q | 48 | liters/h | 1.333e-05 | m3/s | l/h | exact (1) | Horton_1995_table_3:row0:col5, Horton_1995_table_3:row2:col5 |
+| first-order absorption rate constant | `Q49` · kabs | 11.1 | /h | 0.003083 | 1/s | 1/h | review_gapfill (0.7) | Sinxadi_2010:review |
+| absorption lag time | `Q83` · tlag | 0.41 | h | 1476 | s | h | review_gapfill (0.7) | Sinxadi_2010:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -90,6 +92,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on bioavai
 
 **Interpretation flags:**
 - unit_dimension_mismatch: 'K a (liters/h)' → Q49 (unit '[length] ** 3 / [time]' vs ontology '1 / [time]') — route to review
+- 'K a (liters/h)' left out of the parameters: its unit 'liters/h' cannot be Q49 (kabs) — see dimension_conflicts
 - dropped unlinked row (NIL): 'ε1' — extend the ontology if this is a real PK parameter (source ['Horton_1995_table_2:row0:col6', 'Horton_1995_table_3:row0:col7'])
 - dropped unlinked row (NIL): 'ε2' — extend the ontology if this is a real PK parameter (source ['Horton_1995_table_2:row0:col7', 'Horton_1995_table_3:row0:col8'])
 - dropped duplicate Q65 ('V ss (liters)', value '56.1') — already have one for this compound
@@ -97,7 +100,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on bioavai
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=stavudine
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
-- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
+- gap-filled Q49 (kabs) from Sinxadi_2010's review values (primary lacked it)
+- gap-filled Q83 (tlag) from Sinxadi_2010's review values (primary lacked it)
 
 **Extraction notes:**
 - table tab_5: unparsed_numeric_cell
@@ -147,24 +151,25 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 9 |  |
+| C0_has_structural_params | pass |  | 8 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Horton_1995_table_3:row0:col2', 'Horton_1995_table_3:row2:col2'] |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['tab_5:row6:col1', 'tab_5:row7:col1', 'Horton_1995_table_2:row0:col1', 'Horton_1995_table_2:row2:col1'] |
 | C5_dimension_Q290 | pass | [length] ** 3 |  | ['Horton_1995_table_2:row0:col2'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Horton_1995_table_3:row0:col5', 'Horton_1995_table_3:row2:col5'] |
-| C5_dimension_Q49 | fail | 1 / [time] | liters/h ([length] ** 3 / [time]) | ['tab_5:row7:col5', 'Horton_1995_table_2:row0:col5', 'Horton_1995_table_2:row2:col5', 'Horton_1995_table_3:row0:col6', 'Horton_1995_table_3:row2:col6'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Sinxadi_2010:review'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Horton_1995_table_3:row0:col3'] |
 | C5_dimension_Q65 | pass | [length] ** 3 |  | ['tab_5:row7:col3', 'Horton_1995_table_2:row0:col3', 'Horton_1995_table_2:row2:col3'] |
 | C5_dimension_Q69 | pass | [length] ** 3 / [time] |  | ['tab_5:row7:col4', 'Horton_1995_table_2:row0:col4', 'Horton_1995_table_2:row2:col4'] |
+| C5_dimension_Q83 | pass | [time] |  | ['Sinxadi_2010:review'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 34.6 L/h | ['Horton_1995_table_3:row0:col2', 'Horton_1995_table_3:row2:col2'] |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 30.9 L/h | ['tab_5:row6:col1', 'tab_5:row7:col1', 'Horton_1995_table_2:row0:col1', 'Horton_1995_table_2:row2:col1'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 20.6 L/h | ['Horton_1995_table_3:row0:col2', 'Horton_1995_table_3:row2:col2'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 24.5 L/h | ['tab_5:row6:col1', 'tab_5:row7:col1', 'Horton_1995_table_2:row0:col1', 'Horton_1995_table_2:row2:col1'] |
 | C9_phys_window_Q290 | pass | volume within physiological range | 8.42 L | ['Horton_1995_table_2:row0:col2'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 23.9 L | ['Horton_1995_table_3:row0:col3'] |
-| C9_phys_window_Q65 | pass | volume within physiological range | 68.9 L | ['tab_5:row7:col3', 'Horton_1995_table_2:row0:col3', 'Horton_1995_table_2:row2:col3'] |
+| C9_phys_window_Q65 | pass | volume within physiological range | 105 L | ['tab_5:row7:col3', 'Horton_1995_table_2:row0:col3', 'Horton_1995_table_2:row2:col3'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -176,9 +181,20 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

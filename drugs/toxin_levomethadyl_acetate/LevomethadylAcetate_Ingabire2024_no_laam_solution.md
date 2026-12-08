@@ -33,6 +33,8 @@ Ingabire D, Qin C, Meng T, Raynold AAM, Sudarjat H, Townsend EA et al. Nor-LAAM 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_nor_levo_acetylmethadol auct_nor_levo_acetylmethadol cmax_nor_levo_acetylmethadol tmax_nor_levo_acetylmethadol t1_2z_nor_levo_acetylmethadol fab_nor_levo_acetylmethadol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUCinf (h×ng/mL) | AUC∞ | 343.8 | h×ng/mL |
@@ -41,6 +43,8 @@ Ingabire D, Qin C, Meng T, Raynold AAM, Sudarjat H, Townsend EA et al. Nor-LAAM 
 | tmax (h) | tmax | 0.25 | h |
 | t1/2 (h) | t1/2z | 13.7 | h |
 | F (%) | Fab | 27.6 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_levomethadyl_acetate/LevomethadylAcetate_Ingabire2024_no_laam_solution/LevomethadylAcetate_Ingabire2024_no_laam_solution_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -149,6 +153,7 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_levomethadyl_acetate/LevomethadylAcetate_Ingabire2024_no_laam_solution/LevomethadylAcetate_Ingabire2024_no_laam_solution_sbml.zip" download>LevomethadylAcetate_Ingabire2024_no_laam_solution_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_levomethadyl_acetate/LevomethadylAcetate_Ingabire2024_no_laam_solution/LevomethadylAcetate_Ingabire2024_no_laam_solution_cellml.zip" download>LevomethadylAcetate_Ingabire2024_no_laam_solution_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -199,5 +204,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevomethadyl_acetate%5D%20LevomethadylAcetate_Ingabire2024_no_laam_solution&body=Drug%3A%20levomethadyl_acetate%0ARecord%3A%20LevomethadylAcetate_Ingabire2024_no_laam_solution%0APaper%3A%20Ingabire_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_levomethadyl_acetate/LevomethadylAcetate_Ingabire2024_no_laam_solution%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevomethadyl_acetate%5D%20LevomethadylAcetate_Ingabire2024_no_laam_solution&amp;body=Drug%3A%20levomethadyl_acetate%0ARecord%3A%20LevomethadylAcetate_Ingabire2024_no_laam_solution%0APaper%3A%20Ingabire_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_levomethadyl_acetate%2FLevomethadylAcetate_Ingabire2024_no_laam_solution%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 08:13 UTC</sub>

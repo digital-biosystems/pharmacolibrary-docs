@@ -33,10 +33,14 @@ Lee FY, Workman P. Modification of CCNU pharmacokinetics by misonidazole--a majo
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_monohydroxylated_metabolites_of_ccnu auc_monohydroxylated_metabolites_of_ccnu"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Terminal t₁β* (min) | t1/2β | 86.4 | min |
 | AUC₀₋∞ (μgm l⁻¹ min) | AUC∞ | 370 | μgm l⁻¹ min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_lomustine/Lomustine_Lee1983_trans_4/Lomustine_Lee1983_trans_4_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -127,6 +131,7 @@ Without a unit the value cannot be converted, so the model cannot use it. A repo
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_lomustine/Lomustine_Lee1983_trans_4/Lomustine_Lee1983_trans_4_sbml.zip" download>Lomustine_Lee1983_trans_4_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_lomustine/Lomustine_Lee1983_trans_4/Lomustine_Lee1983_trans_4_cellml.zip" download>Lomustine_Lee1983_trans_4_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -180,5 +185,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blomustine%5D%20Lomustine_Lee1983_trans_4&body=Drug%3A%20lomustine%0ARecord%3A%20Lomustine_Lee1983_trans_4%0APaper%3A%20Lee_1983%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_lomustine/Lomustine_Lee1983_trans_4%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blomustine%5D%20Lomustine_Lee1983_trans_4&amp;body=Drug%3A%20lomustine%0ARecord%3A%20Lomustine_Lee1983_trans_4%0APaper%3A%20Lee_1983%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_lomustine%2FLomustine_Lee1983_trans_4%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 11:15 UTC</sub>

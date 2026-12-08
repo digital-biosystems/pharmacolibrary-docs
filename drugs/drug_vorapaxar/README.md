@@ -22,7 +22,28 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Gheyas_2015_ACoP_TIPA](drugs/drug_vorapaxar/pd_Gheyas_2015_ACoP_TIPA.md) | TRAP-induced platelet aggregation (TIPA) ← vorapaxar · direct sigmoid Emax (Hill) effect | — | Ferdous Gheyas et al., Pharmacokinetic and Pharmacokinetic/Pha… (2015) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Zhou_2025_FOXO1](drugs/drug_vorapaxar/pd_Zhou_2025_FOXO1.md) | FOXO1 biomarker turnover ← vorapaxar | — | Zhou Q et al., Vorapaxar enhanced mitochondria-associa…, Cell reports. Medicine (2025) | [10.1016/j.xcrm.2025.102371](https://doi.org/10.1016/j.xcrm.2025.102371) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=vorapaxar).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` unknown | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` unknown | DrugBank actor |
+| distribution | placenta | `ABCB1` unknown | DrugBank actor |
+| distribution | testis | `ABCB1` unknown | DrugBank actor |
+| metabolism | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | heart | `CYP2J2` substrate | DrugBank actor |
+| metabolism | liver | `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP2J2` substrate, `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` unknown | DrugBank actor |
+| excretion | liver | `ABCB1` unknown | DrugBank actor |
+
+<sub>Actors without a tissue in the table: F2R (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -36,7 +57,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 17:11 | 2:31 | 0/0/0 | 1/0/0 | 0/0/0 | 107,059/1,667 | ollama / qwen3.8:27b-mtp-q8_0 | 6 | 2/8 | 6/0 | 0 |
+| 2026-12-07 23:27 | 0:09 | 0/0/0 | 2/0/0 | 0/0/0 | 9,791/1,322 | einfracz / qwen3.8-27b | 6 | 2/8 | 6/0 | 0 |
 
 ## Coverage
 
@@ -47,14 +68,15 @@ _not available_
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Gheyas_2015_ACoP.pdf` | Ferdous Gheyas et al., Pharmacokinetic and Pharmacokinetic/Pha… (2015) | popPK | 10 |  |  | The paper describes a population PK model for vorapaxar but the specific numeric parameter estimates are not present in the provided evidence text, only in the abstract summary and a figure. |
 | `Komatsu_2023.pdf` | Komatsu H et al., Identification of SARS-CoV-2 main prote…, Journal of biomolecular str… (2023) | pd | 4 | [10.1080/07391102.2021.2024260](https://doi.org/10.1080/07391102.2021.2024260) | [34984963](https://www.ncbi.nlm.nih.gov/pubmed/34984963) | metadata signals extractable PD data (EC50) |
 | `Kosoglou_2013.pdf` | Kosoglou T et al., The effect of multiple doses of ketocon…, Journal of clinical pharmac… (2013) | pgx | 7 | [10.1002/jcph.20](https://doi.org/10.1002/jcph.20) | [23426761](https://www.ncbi.nlm.nih.gov/pubmed/23426761) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-05 17:09 UTC</sub>
+<sub>queue written 2026-12-07 23:27 UTC</sub>
 
 ## Screened and excluded
 
@@ -77,6 +99,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Fan_2020 | not_relevant | 3 | 2 | The paper reports IC50 values for vorapaxar and analogues in an in vitro assay, which is a potency metric, but does not provide an exposure-response or dose-response curve, Emax, or PK/PD model parameters for the drug in vivo or as a dynamic relationship. |
 | popPK | Franchi_2019 | irrelevant | 0 | 0 | The study is a pharmacodynamic investigation of vorapaxar's effect on platelet aggregation and does not report any pharmacokinetic parameters such as clearance, volume, or half-life. |
 | popPK | Franchi_2020 | irrelevant | 0 | 0 | The study reports pharmacodynamic effects (platelet aggregation) rather than pharmacokinetic parameters (CL, V, ka, etc.) for vorapaxar. |
+| popPK | Gheyas_2015_ACoP | relevant | 10 | 0 | The paper describes a population PK model for vorapaxar but the specific numeric parameter estimates are not present in the provided evidence text, only in the abstract summary and a figure. |
 | popPK | Ghosal_2011 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of CYP450 enzymes involved in vorapaxar metabolism and does not report quantitative pharmacokinetic disposition parameters (e.g., CL, V, ka). |
 | PD | Ghosal_2011 | not_relevant | 0 | 0 | The paper focuses on in vitro metabolic identification of CYP enzymes and does not report any pharmacodynamic or exposure-response data for vorapaxar. |
 | PGx | Ghosal_2011 | not_relevant | 0 | 0 | The paper identifies the CYP enzymes responsible for vorapaxar metabolism but does not report any pharmacogenomic effects (gene variant/genotype) on PK or PD parameters. |
@@ -127,5 +150,5 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvorapaxar%5D&body=Drug%3A%20vorapaxar%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_vorapaxar/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvorapaxar%5D&amp;body=Drug%3A%20vorapaxar%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vorapaxar%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

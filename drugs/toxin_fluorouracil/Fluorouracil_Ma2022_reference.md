@@ -33,6 +33,8 @@ Ma C, Almasan A, Gurkan-Cavusoglu E. Computational analysis of 5-fluorouracil an
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_ratio_5_fluorouracil v1_5_fluorouracil v2_5_fluorouracil km_5_fluorouracil kic_5_fluorouracil cl_ratio_5_fluorouracil vmax_5_fluorouracil equation_variable_5_fluorouracil kcomp_5_fluorouracil cl_5_fluorouracil kabs_5_fluorouracil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Q21 | AUC ratio | 0.038 |  |
@@ -46,6 +48,8 @@ Ma C, Almasan A, Gurkan-Cavusoglu E. Computational analysis of 5-fluorouracil an
 | k65 | kcomp | 0.089 |  |
 | CL5FUH2 | CL | 126.0 | L/h |
 | 5-FU K a | kabs | 0.551 | (1/h) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_fluorouracil/Fluorouracil_Ma2022_reference/Fluorouracil_Ma2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -217,5 +221,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfluorouracil%5D%20Fluorouracil_Ma2022_reference&body=Drug%3A%20fluorouracil%0ARecord%3A%20Fluorouracil_Ma2022_reference%0APaper%3A%20Ma_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_fluorouracil/Fluorouracil_Ma2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluorouracil%5D%20Fluorouracil_Ma2022_reference&amp;body=Drug%3A%20fluorouracil%0ARecord%3A%20Fluorouracil_Ma2022_reference%0APaper%3A%20Ma_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_fluorouracil%2FFluorouracil_Ma2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 07:05 UTC</sub>

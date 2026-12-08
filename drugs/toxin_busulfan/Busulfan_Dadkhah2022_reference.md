@@ -29,6 +29,8 @@ Dadkhah A, Wicha SG, Kröger N, Müller A, Pfaffendorf C, Riedner M et al. Popul
 <figure class="pk-models-diagram"><img src="drugs/toxin_busulfan/Busulfan_Dadkhah2022_reference/Busulfan_Dadkhah2022_reference.svg" alt="Busulfan_Dadkhah2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="clb_busulfan v1_busulfan cl_sulfolane v_sulfolane fm_sulfolane"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CLBu [L/h] | CLb | 16.3 | L/h | 3.6 |
@@ -36,6 +38,8 @@ Dadkhah A, Wicha SG, Kröger N, Müller A, Pfaffendorf C, Riedner M et al. Popul
 | CLSu [L/h] | CL | 1.61 | L/h | 37 |
 | VSu [L] | V | 48.8 | L | 35.2 |
 | MF | fm | 0.0704 |  | 28.6 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_busulfan/Busulfan_Dadkhah2022_reference/Busulfan_Dadkhah2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -145,6 +149,7 @@ Dadkhah A, Wicha SG, Kröger N, Müller A, Pfaffendorf C, Riedner M et al. Popul
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_busulfan/Busulfan_Dadkhah2022_reference/Busulfan_Dadkhah2022_reference_sbml.zip" download>Busulfan_Dadkhah2022_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_busulfan/Busulfan_Dadkhah2022_reference/Busulfan_Dadkhah2022_reference_cellml.zip" download>Busulfan_Dadkhah2022_reference_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_3M_9C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -173,7 +178,7 @@ The parameters this record sets on the template, in the template's SI units, and
 
 ## Tested with
 
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_3M_9C`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_3M_9C`, compiled by OpenModelica Compiler OpenModelica 1.26.7.
 - Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
 - Parent–metabolite exports (MATLAB, SBML, CellML) are checked against OpenModelica, Octave and roadrunner to 1e-5 in the generator's test suite (`test/test_three_m_formats.py`).
 
@@ -205,5 +210,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbusulfan%5D%20Busulfan_Dadkhah2022_reference&body=Drug%3A%20busulfan%0ARecord%3A%20Busulfan_Dadkhah2022_reference%0APaper%3A%20Dadkhah_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_busulfan/Busulfan_Dadkhah2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbusulfan%5D%20Busulfan_Dadkhah2022_reference&amp;body=Drug%3A%20busulfan%0ARecord%3A%20Busulfan_Dadkhah2022_reference%0APaper%3A%20Dadkhah_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_busulfan%2FBusulfan_Dadkhah2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 14:59 UTC</sub>

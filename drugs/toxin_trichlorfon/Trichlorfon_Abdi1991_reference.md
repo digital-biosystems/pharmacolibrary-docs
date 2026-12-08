@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Trichlorfon&quot;,&quot;href&quot;:&quot;drugs/toxin_trichlorfon/&quot;},{&quot;label&quot;:&quot;Abdi_1991 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Trichlorfon_Unni1994_reference&quot;,&quot;label&quot;:&quot;Unni_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trichlorfon/Trichlorfon_Unni1994_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trichlorfon_Woo2021_reference&quot;,&quot;label&quot;:&quot;Woo_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trichlorfon/Trichlorfon_Woo2021_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Trichlorfon_Unni1994_reference&quot;,&quot;label&quot;:&quot;Unni_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trichlorfon/Trichlorfon_Unni1994_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trichlorfon_Woo2021_reference&quot;,&quot;label&quot;:&quot;Woo_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trichlorfon/Trichlorfon_Woo2021_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Metrifonate’s AUC of 89.2 mumol.hr/l was rejected because its unit conflicts with the required mass-concentration dimension.
 
 <div class="pk-model-meta" hidden drug="Trichlorfon" model-id="Trichlorfon_Abdi1991_reference" status="rejected" stale="false" population="healthy male volunteers" measured-compound="metrifonate (Trichlorfon)" parameterization="apparent" topology="1C"></div>
 
@@ -49,7 +49,13 @@ Abdi YA, Villén T. Pharmacokinetics of metrifonate and its rearrangement produc
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**Metrifonate’s AUC of 89.2 mumol.hr/l was rejected because its unit conflicts with the required mass-concentration dimension.**
+
+The reported AUC unit has substance-by-time-per-volume dimensions, whereas the required dimension is mass-by-time-per-volume. Only the abstract was read, so reported summary statistics stood in for a fitted model. Extracted — metrifonate (Trichlorfon): t1/2z 2.07 hr, CL/F 0.34 l/hr/kg, AUC 89.2 mumol.hr/l.
+
+<sub>reviewed by gpt-6-luna</sub>
 
 ### All parameter columns
 

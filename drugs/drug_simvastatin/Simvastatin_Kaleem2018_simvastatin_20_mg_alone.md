@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> F use library defaults, not estimates from this paper; t6_deviations.
+> F use library defaults, not estimates from this paper; t6_deviations (+1 more).
 
 <div class="pk-model-meta" hidden drug="simvastatin" model-id="Simvastatin_Kaleem2018_simvastatin_20_mg_alone" status="needs_review" stale="false" population="healthy adult male subjects" measured-compound="simvastatin" parameterization="mechanistic" topology="1C"></div>
 
@@ -48,7 +48,7 @@ Kaleem Z, Khan JA, Mushtaq Z, Altaf S, Javed I. Assessment of potential interact
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.9). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.75). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,11 +58,11 @@ Kaleem Z, Khan JA, Mushtaq Z, Altaf S, Javed I. Assessment of potential interact
 
 ### Reviewer guidance
 
-**F use library defaults, not estimates from this paper; t6_deviations.**
+**F use library defaults, not estimates from this paper; t6_deviations (+1 more).**
 
 These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. A reported unit could not be converted (equation variable and AUC), so that value has no SI equivalent. Extracted — simvastatin: Cmax 2.47 ng mL -1, V 50.6 L kg -1, CLb 23.2 L hr -1 kg -1, AUC 15.1 ng.hr.mL-1, kabs 2.76 per hour, tlag 0.212 hr.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[b].parameter_id`: this record has Q900, the second reading Q86. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[b].parameter_id`: this record has Q900, the second reading Q86; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -115,13 +115,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.9 (9/10 fields) | 1 |
+| `gpt-oss-120b` | not confirmed | 0.75 (9/12 fields) | 3 |
 
-<details><summary>1 field discrepancy</summary>
+<details><summary>3 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[b].parameter_id` | Q900 | Q86 | mismatch |
+| `gpt-oss-120b` | `parameters[ka]` | 2.76 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[lag]` | 0.212 |  | only_one_extracted |
 
 </details>
 
@@ -151,23 +153,23 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates |  | skipped |  |  | no covariate effects in record |
-| T3_output_variable |  | pass | C_central (measured=simvastatin) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered | all structural parameters accounted for |
-| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
-| X1_cross_check |  | skipped |  |  | no second reading of this record |
-| T1_cmax | reference | skipped |  | 3.55e-06 | the transcribed record carries no number for this value |
-| T1_cmax | reference | skipped |  | 3.55e-06 | the transcribed record carries no number for this value |
-| T1_cmax | reference | skipped | 2.3 | 3.55e-06 | unresolved concentration unit (exp 'folds', sim 'kg/m3') |
-| T1_cmax | reference | skipped | 2.47 | 3.55e-06 | unresolved concentration unit (exp 'ng.mL -1', sim 'kg/m3') |
-| T1_cmax | reference | skipped | 5.66 | 3.55e-06 | unresolved concentration unit (exp 'ng.mL -1', sim 'kg/m3') |
-| T1_cmax | reference | skipped | 23.4 | 3.55e-06 | unresolved concentration unit (exp 'ng.mL -1', sim 'kg/m3') |
-| T1_cmax | reference | skipped | 4.16 | 3.55e-06 | unresolved concentration unit (exp 'ng.mL -1', sim 'kg/m3') |
-| T1_t_half_beta | reference | skipped |  | 1.224 | the transcribed record carries no number for this value |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | C_central (measured=simvastatin) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.75 (9 of 12 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.75 | cross-check contradicted by a second reader: verdict disputed; agreement 0.75 (9 of 12 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_cmax | reference | skipped |  | 3.55e-06 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped |  | 3.55e-06 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped | 2.3 | 3.55e-06 |  | unresolved concentration unit (exp 'folds', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 2.47 | 3.55e-06 |  | unresolved concentration unit (exp 'ng.mL -1', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 5.66 | 3.55e-06 |  | unresolved concentration unit (exp 'ng.mL -1', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 23.4 | 3.55e-06 |  | unresolved concentration unit (exp 'ng.mL -1', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 4.16 | 3.55e-06 |  | unresolved concentration unit (exp 'ng.mL -1', sim 'kg/m3') |
+| T1_t_half_beta | reference | skipped |  | 1.224 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>

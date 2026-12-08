@@ -28,6 +28,8 @@ Kearns CM, Blakley RL, Santana VM, Crom WR. Pharmacokinetics of cladribine (2-ch
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cladribine css_cladribine t1_2z_cladribine vss_cladribine clr_cladribine fe_cladribine kabs_cladribine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 39.4 | liters/h/m2 |
@@ -37,6 +39,8 @@ Kearns CM, Blakley RL, Santana VM, Crom WR. Pharmacokinetics of cladribine (2-ch
 | renal clearance | CLR | 317.9 | ml/min/m2 |
 | Renal clearance as a percentage of total systemic clearance | fe | 51.0 |  |
 | absorption rate constant | kabs | 1.31 | hour-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_cladribine/Cladribine_Kearns1994_reference/Cladribine_Kearns1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -172,5 +176,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcladribine%5D%20Cladribine_Kearns1994_reference&body=Drug%3A%20cladribine%0ARecord%3A%20Cladribine_Kearns1994_reference%0APaper%3A%20Kearns_1994%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_cladribine/Cladribine_Kearns1994_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcladribine%5D%20Cladribine_Kearns1994_reference&amp;body=Drug%3A%20cladribine%0ARecord%3A%20Cladribine_Kearns1994_reference%0APaper%3A%20Kearns_1994%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_cladribine%2FCladribine_Kearns1994_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 10:32 UTC</sub>

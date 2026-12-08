@@ -87,7 +87,8 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 - topology: transfer parameter unlinked (Q100) — add Kfm/formation-rate/rate-constant to the ontology; routing to review
 - template fit: PK_3M_9C — formed from central; parent 2, metabolites [0]
 - status held at "Needs review" — not promoted
-- row roles (LLM): model_class=compartmental; 10/10 row label(s) assigned, 5 linked by role; re-tagged ganciclovir→parent ×6
+- row roles (LLM): model_class=compartmental; 10/10 row label(s) assigned, 5 linked by role; re-tagged ganciclovir→parent ×14
+- molar mass: none found for 'valganciclovir' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
 **Extraction notes:**

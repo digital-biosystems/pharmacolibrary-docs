@@ -21,7 +21,7 @@ Treosulfan is an alkylating agent prescribed to prepare the body for bone marrow
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| treosulfan | parent | 278.29 | C6H14O8S2 | DrugBank | [9882105](https://pubchem.ncbi.nlm.nih.gov/compound/9882105) | Chiesa_2020, Danielak_2018, Danielak_2020, Rosser_2023, Ten_2014, van_2019 |
+| treosulfan | parent | 278.29 | C6H14O8S2 | DrugBank | [9882105](https://pubchem.ncbi.nlm.nih.gov/compound/9882105) | Chiesa_2020, Danielak_2018, Danielak_2020, Reijmers_2018_PAGE, Rosser_2023, Ten_2014, van_2019 |
 | EBDM | metabolite | — (mass units only) | — | — | — | — |
 
 ## Start here
@@ -51,6 +51,14 @@ Treosulfan is an alkylating agent prescribed to prepare the body for bone marrow
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: split column '1960' is a table statistic/structure column, not a study populati…</sub> | [↳ 1960](drugs/drug_treosulfan/Treosulfan_Gwka2008_1960.md) | — | 1-compartment (no model) | 6 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: split column '735' is a table statistic/structure column, not a study populatio…</sub> | [↳ 735](drugs/drug_treosulfan/Treosulfan_Gwka2008_735.md) | — | 1-compartment (no model) | 6 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Li_2023_reference](drugs/drug_treosulfan/Treosulfan_Li2023_reference.md) | — | 1-compartment (no model) | 0 | Li X et al., Population pharmacokinetic modeling of…, Drug metabolism and pharmac… (2023) | [10.1016/j.dmpk.2023.100515](https://doi.org/10.1016/j.dmpk.2023.100515) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Reijmers_2018_PAGE_reference](drugs/drug_treosulfan/Treosulfan_Reijmers2018_reference.md) | — | 1-compartment (no model) | 1 | Theo Reijmers et al., Population PK Modelling of Treosulfan i…, PAGE (2018) | — |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Solans_2018_PAGE_neutrophil_count](drugs/drug_treosulfan/pd_Solans_2018_PAGE_neutrophil_count.md) | neutrophil count ← treosulfan · direct Emax (saturable) effect | — | Belén P. Solans et al., Mechanistic model of the myeloablative…, PAGE (2018) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Solans_2019_PAGE_ANC](drugs/drug_treosulfan/pd_Solans_2019_PAGE_ANC.md) | neutrophil count ← treosulfan · disease-progression model | — | Belén P. Solans et al., Model-based characterization of neutrop…, PAGE (2019) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -64,27 +72,24 @@ Treosulfan is an alkylating agent prescribed to prepare the body for bone marrow
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 16:36 | 3:14 | 6/5/0 | 0/0/0 | 0/0/0 | 163,932/24,197 | einfracz / qwen3.8-27b | 8 | 1/5 | 7/1 | 0 |
+| 2026-12-07 17:21 | 1:02 | 6/6/0 | 2/0/0 | 0/0/0 | 21,275/5,967 | einfracz / qwen3.8-27b | 8 | 1/5 | 7/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 20 matched, 18 returned
-- **screened:** 8  ·  **relevant:** 8
-- **records:** 11  ·  extracted 5  ·  needs review 1  ·  rejected 5  ·  stale 0
+- **screened:** 9  ·  **relevant:** 9
+- **records:** 12  ·  extracted 5  ·  needs review 1  ·  rejected 6  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Danielak_2018_2.pdf` | Danielak D et al., Relationship between exposure to treosu…, European journal of pharmac… (2018) | popPK | 10 | [10.1016/j.ejps.2018.04.036](https://doi.org/10.1016/j.ejps.2018.04.036) | [29705215](https://pubmed.ncbi.nlm.nih.gov/29705215) | The paper describes a population pharmacokinetic model for treosulfan in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided text, only exposure comparisons. |
-| `Li_2023.pdf` | Li X et al., Population pharmacokinetic modeling of…, Drug metabolism and pharmac… (2023) | popPK | 10 | [10.1016/j.dmpk.2023.100515](https://doi.org/10.1016/j.dmpk.2023.100515) | [37481830](https://pubmed.ncbi.nlm.nih.gov/37481830) | The paper describes a population PK model for treosulfan with specific structural parameters (CL, V1, V2, Q) and BSA relationships, but the specific numeric parameter estimates (e.g., typical values, variability, covariate coefficients) are not listed in the provided evidence text, which focuses on the rationale and final dose recommendations. |
-| `Rosser_2023.pdf` | Rosser SPA et al., Evaluation of treosulfan cumulative exp…, British journal of clinical… (2023) | popPK | 10 | [10.1111/bcp.15599](https://doi.org/10.1111/bcp.15599) | [36369677](https://pubmed.ncbi.nlm.nih.gov/36369677) | The paper reports quantitative population PK parameters (CL and V) for treosulfan in humans directly in the provided evidence. |
-| `Ten_2014.pdf` | Ten Brink MH et al., Pharmacokinetics of treosulfan in pedia…, Therapeutic drug monitoring (2014) | popPK | 10 | [10.1097/FTD.0000000000000047](https://doi.org/10.1097/FTD.0000000000000047) | [24487253](https://pubmed.ncbi.nlm.nih.gov/24487253) | The study reports population PK model parameters (CL, V) for treosulfan in pediatric patients with numeric values provided in the abstract. |
+| `Reijmers_2018_PAGE.pdf` | Theo Reijmers et al., Population PK Modelling of Treosulfan i…, PAGE (2018) | popPK | 10 |  |  | The evidence provides a population PK model with specific allometric coefficients (CL-BSA, V1-BSA, V2-BSA) and qualitative descriptions of parameters like intercompartmental clearance, but lacks the absolute base values (e.g., CL in L/hr) which are likely in the supplementary material or not fully listed in this poster abstract. |
 
-<sub>queue written 2026-10-07 16:33 UTC</sub>
+<sub>queue written 2026-12-07 17:20 UTC</sub>
 
 ## Screened and excluded
 
@@ -92,10 +97,12 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 |---|---|---|---|---|---|
 | popPK | Danielak_2018_2 | relevant | 10 | 2 | The paper describes a population pharmacokinetic model for treosulfan in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided text, only exposure comparisons. |
 | popPK | McCune_2015 | irrelevant | 1 | 0 | The paper is a review that mentions treosulfan only in the context of limited existing data (N=7) and ongoing trials, without providing any original quantitative pharmacokinetic parameter values for treosulfan. |
+| popPK | Solans_2018_PAGE | irrelevant | 1 | 0 | The paper is a PK/PD modeling study focused on neutrophil dynamics; while it uses a two-compartment model for treosulfan, specific quantitative PK parameters (CL, V, Q, ka) are not reported in the text, being deferred to a previous study or supplementary material not included. |
+| popPK | Solans_2019_PAGE | relevant | 7 | 1 | The study reports a 2-compartment PK model for treosulfan but lacks numeric values for CL, V, Q, or half-life in the provided text, likely residing in supplementary material or figures not included. |
 
 
 </details>
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btreosulfan%5D&amp;body=Drug%3A%20treosulfan%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_treosulfan%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 16:33 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 17:20 UTC</sub>

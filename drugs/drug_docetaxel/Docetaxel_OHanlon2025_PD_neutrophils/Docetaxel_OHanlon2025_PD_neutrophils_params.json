@@ -1,0 +1,55 @@
+{
+ "model_id": "Docetaxel_OHanlon2025_PD_neutrophils",
+ "note": "Values for the shared PD_LinearSweep.fmu. A sweep is a static map: simulated time is the exposure (exposure = exposure_per_s * time), so plot `response` against `exposure`, not time. reference_points are the record's own algebra at exposure 0, EC50 and the end of the sweep.",
+ "observables": [
+  "response"
+ ],
+ "parameters": {
+  "E0": 4.14,
+  "exposure_per_s": 1.0,
+  "slope": 13.8
+ },
+ "reference_peaks": {},
+ "reference_points": {
+  "0": 4.14,
+  "1.0": 17.94
+ },
+ "stop_time": 1000.0,
+ "subtitle": "neutrophils against dose",
+ "template": "PD_LinearSweep",
+ "template_fmu": "PD_LinearSweep.fmu",
+ "title": "Dose–response simulated by the PD model",
+ "units": {
+  "E0": {
+   "display_only": true,
+   "display_unit": "cells9/L",
+   "factor": 1.0,
+   "si_unit": "1"
+  },
+  "exposure": {
+   "display_only": true,
+   "display_unit": "",
+   "factor": 1.0,
+   "si_unit": "1"
+  },
+  "response_unit": "cells9/L",
+  "slope": {
+   "display_only": true,
+   "display_unit": "",
+   "factor": 1.0,
+   "si_unit": "1"
+  }
+ },
+ "x_axis": {
+  "display_unit": "",
+  "factor": 1.0,
+  "label": "dose",
+  "per_s": 1.0,
+  "variable": "exposure"
+ },
+ "y_axis": {
+  "display_unit": "cells9/L",
+  "factor": 1.0,
+  "label": "neutrophils"
+ }
+}

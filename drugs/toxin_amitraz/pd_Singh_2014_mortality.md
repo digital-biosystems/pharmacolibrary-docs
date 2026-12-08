@@ -20,6 +20,10 @@
 
 **Model:** No model was generated from this record.
 
+> Amitraz concentration drives tick mortality through a log-probit dose-response relationship characterized by a slope of 2.36 ± 0.61, an LC50 of 332.52 ppm, and an LC95 of 1646.93 ppm. The paper does not describe a specific pharmacodynamic mechanism (such as Emax, inhibition of production/elimination, or effect compartment kinetics) for this categorical response.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Singh_2014`
 - **model family:** `categorical`
 - **driver:** `cited_pk`
@@ -78,6 +82,7 @@ Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

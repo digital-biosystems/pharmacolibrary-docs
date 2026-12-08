@@ -35,6 +35,8 @@ Francioso A, Fanelli S, d'Erme M, Lendaro E, Miraglia N, Fontana M et al. Pharma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_s_adenosyl_l_methionine tmax_s_adenosyl_l_methionine cl_s_adenosyl_l_methionine v_s_adenosyl_l_methionine kabs_s_adenosyl_l_methionine tlag_s_adenosyl_l_methionine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (μM) | Cmax | 13.37 | μM |
@@ -43,6 +45,8 @@ Francioso A, Fanelli S, d'Erme M, Lendaro E, Miraglia N, Fontana M et al. Pharma
 | VD of ca. | V | 0.2 | L/kg |
 | Ka | kabs | 1.11 | h−1 |
 | Tlag (h) | tlag | 0.34 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_s_adenosylmethionine/SAdenosylmethionine_Francioso2021_sam_phytate/SAdenosylmethionine_Francioso2021_sam_phytate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -137,5 +141,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bs_adenosylmethionine%5D%20SAdenosylmethionine_Francioso2021_sam_phytate&body=Drug%3A%20s_adenosylmethionine%0ARecord%3A%20SAdenosylmethionine_Francioso2021_sam_phytate%0APaper%3A%20Francioso_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_s_adenosylmethionine/SAdenosylmethionine_Francioso2021_sam_phytate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bs_adenosylmethionine%5D%20SAdenosylmethionine_Francioso2021_sam_phytate&amp;body=Drug%3A%20s_adenosylmethionine%0ARecord%3A%20SAdenosylmethionine_Francioso2021_sam_phytate%0APaper%3A%20Francioso_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_s_adenosylmethionine%2FSAdenosylmethionine_Francioso2021_sam_phytate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-10 21:26 UTC</sub>

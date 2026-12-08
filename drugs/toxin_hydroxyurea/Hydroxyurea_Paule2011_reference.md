@@ -33,6 +33,8 @@ Paule I, Sassi H, Habibi A, Pham KP, Bachir D, Galactéros F et al. Population p
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_hydroxyurea cl_f_hydroxyurea kabs_hydroxyurea k12_hydroxyurea k21_hydroxyurea"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Vc/F (L) (for a patient of 70 kg) | V/F | 45.3 | L | 0.34 (None% RSE) |
@@ -40,6 +42,8 @@ Paule I, Sassi H, Habibi A, Pham KP, Bachir D, Galactéros F et al. Population p
 | ka (h-1) | kabs | 3.29 | h-1 | 1.34 (None% RSE) |
 | kcp (h-1) | k12 | 0.027 | h-1 | 0.57 (None% RSE) |
 | kpc (h-1) (fixed) | k21 | 0.004 | h-1 | 0.004 (None% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_hydroxyurea/Hydroxyurea_Paule2011_reference/Hydroxyurea_Paule2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -192,6 +196,7 @@ The record specifies a two-compartment model for hydroxyurea with peripheral tra
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_hydroxyurea/Hydroxyurea_Paule2011_reference/Hydroxyurea_Paule2011_reference_matlab_simbio.zip" download>Hydroxyurea_Paule2011_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_hydroxyurea/Hydroxyurea_Paule2011_reference/Hydroxyurea_Paule2011_reference_sbml.zip" download>Hydroxyurea_Paule2011_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_hydroxyurea/Hydroxyurea_Paule2011_reference/Hydroxyurea_Paule2011_reference_cellml.zip" download>Hydroxyurea_Paule2011_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -249,5 +254,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bhydroxyurea%5D%20Hydroxyurea_Paule2011_reference&body=Drug%3A%20hydroxyurea%0ARecord%3A%20Hydroxyurea_Paule2011_reference%0APaper%3A%20Paule_2011%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_hydroxyurea/Hydroxyurea_Paule2011_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bhydroxyurea%5D%20Hydroxyurea_Paule2011_reference&amp;body=Drug%3A%20hydroxyurea%0ARecord%3A%20Hydroxyurea_Paule2011_reference%0APaper%3A%20Paule_2011%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_hydroxyurea%2FHydroxyurea_Paule2011_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 22:33 UTC</sub>

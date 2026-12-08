@@ -21,7 +21,7 @@ Albendazole is a benzimidazole antiparasitic used to treat various helminth and 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| albendazole | parent | 265.331 | C12H15N3O2S | DrugBank | [2082](https://pubchem.ncbi.nlm.nih.gov/compound/2082) | Castro_2009 |
+| albendazole | parent | 265.331 | C12H15N3O2S | DrugBank | [2082](https://pubchem.ncbi.nlm.nih.gov/compound/2082) | Castro_2009, PillayFuentesLorente_2024 |
 | albendazole sulfone (ABZSO2) | metabolite | 297.329 | C12H15N3O4S | PubChem | [53174](https://pubchem.ncbi.nlm.nih.gov/compound/53174) | Li_2024 |
 | albendazole sulfoxide (albendazole sulphoxide, albendazole sulphoxide (ABZSO)) | metabolite | 281.33 | C12H15N3O3S | PubChem | [83969](https://pubchem.ncbi.nlm.nih.gov/compound/83969) | Castro_2009, Li_2024 |
 
@@ -43,8 +43,9 @@ Albendazole is a benzimidazole antiparasitic used to treat various helminth and 
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Algorta_2022_reference](drugs/drug_albendazole/Albendazole_Algorta2022_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Algorta J et al., Pharmacokinetic Characterization and Co…, Frontiers in pharmacology (2022) | [10.3389/fphar.2022.914886](https://doi.org/10.3389/fphar.2022.914886) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Castro_2009_reference](drugs/drug_albendazole/Albendazole_Castro2009_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Castro N et al., Population pharmacokinetics of albendaz…, International journal of cl… (2009) | — |
-| <span class="pk-rf" hidden data-species="cattle" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (cattle), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cattle</span><br><sub>blocking: param_derived: model built from a non-compartmental / descriptive PK analysis,…</sub> | [Formentini_2001_reference](drugs/drug_albendazole/Albendazole_Formentini2001_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Formentini EA et al., Pharmacokinetics of ricobendazole in ca…, Journal of veterinary pharm… (2001) | [10.1046/j.1365-2885.2001.00328.x](https://doi.org/10.1046/j.1365-2885.2001.00328.x) |
+| <span class="pk-rf" hidden data-species="cattle" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (cattle), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cattle</span><br><sub>blocking: cross_check_disputed</sub> | [Formentini_2001_reference](drugs/drug_albendazole/Albendazole_Formentini2001_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Formentini EA et al., Pharmacokinetics of ricobendazole in ca…, Journal of veterinary pharm… (2001) | [10.1046/j.1365-2885.2001.00328.x](https://doi.org/10.1046/j.1365-2885.2001.00328.x) |
 | <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: model_quarantined: Cl, Vd, Tlag left at base-class defaults</sub> | [Li_2024_reference](drugs/drug_albendazole/Albendazole_Li2024_reference.md) | held back | 1-compartment, oral | 8 | Li Z et al., Pharmacokinetics and tissue residues of…, Veterinary medicine and sci… (2024) | [10.1002/vms3.1393](https://doi.org/10.1002/vms3.1393) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_abzson</sub> | [PillayFuentesLorente_2024_nlmixr2lib](drugs/drug_albendazole/Albendazole_PillayFuentesLorente2024_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | PillayFuentesLorente (2024) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -73,6 +74,26 @@ Albendazole is a benzimidazole antiparasitic used to treat various helminth and 
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=albendazole).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate | DrugBank actor |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP1A2` inducer, `CYP2C19` substrate, `CYP3A4` substrate | DrugBank actor |
+| metabolism | lung | `CYP1A1` inducer | DrugBank actor |
+| metabolism | small intestine | `CYP1A1` inducer, `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: SKN-1 (unknown), TUBA1A (inhibitor), TUBB4B (inhibitor), UGT-22 (metabolism).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -85,14 +106,24 @@ Albendazole is a benzimidazole antiparasitic used to treat various helminth and 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 17:27 | 0:03 | 4/0/0 | 7/1/0 | 0/0/2 | 3,939/156 | einfracz / qwen3.8-27b | 11 | 1/10 | 11/0 | 0 |
+| 2026-12-07 07:51 | 0:02 | 5/0/0 | 7/1/0 | 0/0/2 | 3,856/84 | einfracz / qwen3.8-27b | 11 | 1/10 | 11/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 70 matched, 20 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 4  ·  extracted 0  ·  needs review 4  ·  rejected 0  ·  stale 0
+- **records:** 5  ·  extracted 0  ·  needs review 5  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `PillayFuentesLorente_2023_PAGE_2.pdf` | Veshni Pillay-Fuentes Lorente et al., Pemba Island, Tanzania, versus Côte d’I…, PAGE (2023) | popPK | 9 |  |  | The paper describes a population PK model for albendazole metabolites in humans and reports relative clearance differences (75% and 46%), but specific absolute numeric parameter values (e.g., L/h) are not explicitly listed in the provided text. |
+
+<sub>queue written 2026-12-07 07:51 UTC</sub>
 
 ## Screened and excluded
 
@@ -120,11 +151,14 @@ Albendazole is a benzimidazole antiparasitic used to treat various helminth and 
 | PGx | Hofmann_2022 | not_relevant | 0 | 0 | The paper focuses on population pharmacokinetics and dosing optimization based on demographics (weight, height, age) and infection type, but does not report any genetic variants or pharmacogenomic effects. |
 | popPK | Li_2026 | irrelevant | 0 | 0 | The study evaluates albendazole as a fungicide against a rice pathogen (Ustilaginoidea virens) and reports EC50 values, which are not pharmacokinetic disposition parameters. |
 | PGx | Li_2026 | not_relevant | 0 | 0 | The paper reports in vitro fungicide resistance and sensitivity of U. virens to albendazole, not a pharmacogenomic effect on PK/PD parameters in a host. |
+| popPK | PillayFuentesLorente_2023_PAGE | relevant | 7 | 0 | The paper describes a population PK model for albendazole metabolites, but specific quantitative parameter values (e.g., CL, V) are not listed in the text, only relative differences (75% and 46% higher). |
+| popPK | PillayFuentesLorente_2023_PAGE_2 | relevant | 9 | 3 | The paper describes a population PK model for albendazole metabolites in humans and reports relative clearance differences (75% and 46%), but specific absolute numeric parameter values (e.g., L/h) are not explicitly listed in the provided text. |
 | popPK | Schärer_2023 | irrelevant | 0 | 0 | This is an in-vitro mechanistic study on Trichuris muris egg hatching and drug efficacy, not a pharmacokinetic study reporting disposition parameters for albendazole. |
 | PGx | Schärer_2023 | not_relevant | 0 | 0 | The paper describes a pharmacodynamic assay for anthelminthic drugs and does not report any pharmacogenomic effects on PK or PD parameters. |
 | popPK | Skinner-Adams_1997 | irrelevant | 0 | 0 | The study is an in-vitro efficacy investigation of albendazole against malaria parasites, not a pharmacokinetic study reporting disposition parameters. |
 | PGx | Skinner-Adams_1997 | not_relevant | 0 | 0 | The study investigates in vitro antiparasitic efficacy and does not report any human pharmacogenomic effects on albendazole PK or PD parameters. |
 | popPK | Sprecher_2026 | irrelevant | 0 | 0 | Efficacy/safety trial of ivermectin-albendazole with no PK parameters for albendazole reported. |
+| popPK | Steffens_2024_PAGE | irrelevant | 1 | 0 | The study focuses on the population pharmacokinetics of moxidectin, with albendazole serving only as a co-administered comparator and its metabolite (albendazole sulfoxide) used for exposure-response analysis without reporting its own PK parameter estimates. |
 
 
 </details>

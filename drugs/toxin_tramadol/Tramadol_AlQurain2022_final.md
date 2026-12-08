@@ -31,6 +31,8 @@ Al-Qurain AA, Upton RN, Tadros R, Roberts MS, Wiese MD. Population Pharmacokinet
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_tramadol v1_f_tramadol q_tramadol v2_f_tramadol cl_f_tramadol clfm_o_desmethyltramadol cl_f_o_desmethyltramadol fm_o_desmethyltramadol theta_v2_f_crcl_tramadol theta_cl_f_crcl_tramadol"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Ka, /h | kabs | 2.96 | /h | 63.7 | 0.378 (87.2% RSE) |
@@ -43,6 +45,8 @@ Al-Qurain AA, Upton RN, Tadros R, Roberts MS, Wiese MD. Population Pharmacokinet
 | O-desmethyltramadol, a (%) | fm | 5.19 | % | 20.5 |  |
 | theta_v2_f_crcl | theta_v2_f_crcl | 0.0119 |  | 33.6 |  |
 | theta_cl_f_crcl | theta_cl_f_crcl | 0.00498 |  | 14.3 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_tramadol/Tramadol_AlQurain2022_final/Tramadol_AlQurain2022_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -153,5 +157,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btramadol%5D%20Tramadol_AlQurain2022_final&body=Drug%3A%20tramadol%0ARecord%3A%20Tramadol_AlQurain2022_final%0APaper%3A%20Al-Qurain_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_tramadol/Tramadol_AlQurain2022_final%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btramadol%5D%20Tramadol_AlQurain2022_final&amp;body=Drug%3A%20tramadol%0ARecord%3A%20Tramadol_AlQurain2022_final%0APaper%3A%20Al-Qurain_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_tramadol%2FTramadol_AlQurain2022_final%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 04:51 UTC</sub>

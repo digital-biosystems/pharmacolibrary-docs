@@ -34,7 +34,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 01:47 | 0:00 | 0/0/0 | 0/0/0 | 0/0/0 | 2,651/103 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 13:22 | 0:00 | 0/0/0 | 0/0/0 | 0/0/0 | 1,261/68 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -49,15 +49,17 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Sun_2025_PAGE.pdf` | Ming Sun et al., LeiCNS-PK3.2: A Physiologically Based P…, PAGE (2025) | popPK | 9 |  |  | The paper reports a physiologically based pharmacokinetic (PBPK) model for acyclovir and ganciclovir in both human and rat species, providing quantitative model validation metrics (R², AAFE, RMSE) and simulation results, though specific disposition parameters like CL or V are not explicitly listed in the text. |
+| `Shin_2019_PAGE.pdf` | Shin et al., Novel population approach to establish…, PAGE (2019) | popPK | 9 |  |  | The paper describes a population PK model for acyclovir in dogs, but no numeric parameter values (CL, V, Q, ka) are provided in the evidence. |
 
-<sub>queue written 2026-12-07 01:47 UTC</sub>
+<sub>queue written 2026-12-07 13:22 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | DiazDeLeonOrtega_2026_PAGE | irrelevant | 1 | 0 | The study is a PBPK mechanistic modeling exercise focused on drug-drug interactions and physiological parameters, and does not report original quantitative disposition parameters (CL, V, etc.) for acyclovir. |
+| popPK | Shin_2019_PAGE | irrelevant | 9 | 0 | The paper describes a population PK model for acyclovir in dogs, but no numeric parameter values (CL, V, Q, ka) are provided in the evidence. |
+| popPK | Sun_2024_PAGE | irrelevant | 2 | 0 | The paper presents a Bayesian PBPK model but does not report specific numeric PK parameters (CL, V, Q, ka) in the text; it is a conference poster abstract without original parameter estimates. |
 | popPK | Sun_2025_PAGE | relevant | 9 | 3 | The paper reports a physiologically based pharmacokinetic (PBPK) model for acyclovir and ganciclovir in both human and rat species, providing quantitative model validation metrics (R², AAFE, RMSE) and simulation results, though specific disposition parameters like CL or V are not explicitly listed in the text. |
 
 

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;zanamivir&quot;,&quot;href&quot;:&quot;drugs/drug_zanamivir/&quot;},{&quot;label&quot;:&quot;Zuo_2020 \u00b7 final&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Zanamivir_Zuo2020_base&quot;,&quot;label&quot;:&quot;Zuo_2020_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zanamivir/Zanamivir_Zuo2020_base.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zanamivir_Zuo2020_final&quot;,&quot;label&quot;:&quot;Zuo_2020_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zanamivir/Zanamivir_Zuo2020_final.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Zanamivir_Singh2014_reference&quot;,&quot;label&quot;:&quot;Singh_2014_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zanamivir/Zanamivir_Singh2014_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zanamivir_Zuo2020_base&quot;,&quot;label&quot;:&quot;Zuo_2020_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zanamivir/Zanamivir_Zuo2020_base.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zanamivir_Zuo2020_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zuo_2020_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zanamivir/Zanamivir_Zuo2020_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zanamivir_Zuo2016_reference&quot;,&quot;label&quot;:&quot;Zuo_2016_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zanamivir/Zanamivir_Zuo2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zanamivir_Zuo2020_final&quot;,&quot;label&quot;:&quot;Zuo_2020_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zanamivir/Zanamivir_Zuo2020_final.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Zanamivir_Zuo2020_full&quot;,&quot;label&quot;:&quot;Zuo_2020_full&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zanamivir/Zanamivir_Zuo2020_full.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 3.2, model 2.35); the covariate scenarios were not simulated (+1 more).
+> The model does not reproduce the paper's terminal half-life (paper 3.2, model 2.35); the covariate scenarios were not simulated.
 
 <div class="pk-model-meta" hidden drug="zanamivir" model-id="Zanamivir_Zuo2020_final" status="needs_review" stale="false" population="healthy adults and hospitalized adult and pediatric subjects with influenza" measured-compound="zanamivir" parameterization="mechanistic" topology="2C"></div>
 
@@ -33,18 +33,18 @@ Zuo P, Collins J, Okour M, Barth A, Shortino D, Yates P et al. Population Pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_zanamivir v1_zanamivir q_zanamivir v2_zanamivir theta_cl_crcl_power_zanamivir theta_cl_crcl_power_zanamivir_2 theta_q312_wt_power_zanamivir theta_q900_wt_power_zanamivir"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_zanamivir v1_zanamivir q_zanamivir v2_zanamivir q_wt_zanamivir theta_cl_crcl_power_zanamivir theta_q335_crcl_power_zanamivir theta_q21_wt_power_zanamivir"></div>
 
-| label | parameter | value | unit | IIV |
-|---|---|---|---|---|
-| CL, L/hour | CL | 6.83 | L/hour | 3.12 (None% RSE) |
-| V1, L | V1 | 12.3 | L |  |
-| Q, L/hour | Q | 4.83 | L/hour |  |
-| V2, L | V2 | 6.54 | L |  |
-| theta_cl_crcl_power | theta_cl_crcl_power | 97.1 |  |  |
-| theta_cl_crcl_power | theta_cl_crcl_power | 0.00923 |  |  |
-| theta_q312_wt_power | theta_q312_wt_power | 0.712 |  |  |
-| theta_q900_wt_power | theta_q900_wt_power | 0.659 |  |  |
+| label | parameter | value | unit | RSE% | IIV |
+|---|---|---|---|---|---|
+| CL, L/hour | CL | 6.82 | L/hour | 2 | 3.10 (11% RSE) |
+| V1, L | V1 | 12.3 | L | 2 |  |
+| Q, L/hour | Q | 4.82 | L/hour | 8 |  |
+| V2, L | V2 | 6.52 | L | 4 |  |
+| q_wt | q_wt | 0.658 |  | 9 |  |
+| theta_cl_crcl_power | theta_cl_crcl_power | 97.0 |  | 2 |  |
+| theta_q335_crcl_power | theta_q335_crcl_power | 0.00929 |  | 7 |  |
+| theta_q21_wt_power | theta_q21_wt_power | 0.711 |  | 4 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zanamivir/Zanamivir_Zuo2020_final/Zanamivir_Zuo2020_final_provenance.json" list="off"></dbs-provenance></details>
 
@@ -64,30 +64,30 @@ Zuo P, Collins J, Okour M, Barth A, Shortino D, Yates P et al. Population Pharma
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 3.2, model 2.35); the covariate scenarios were not simulated (+1 more).**
+**The model does not reproduce the paper's terminal half-life (paper 3.2, model 2.35); the covariate scenarios were not simulated.**
 
-Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — zanamivir: CL 6.83 L/hour, V1 12.3 L, Q 4.83 L/hour, V2 6.54 L.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — zanamivir: CL 6.82 L/hour, V1 12.3 L, Q 4.82 L/hour, V2 6.52 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl].rse_percent`: this record has none, the second reading 2; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source | IIV |
-|---|---|---|---|---|---|---|---|---|---|
-| CL, L/hour | `Q22` · CL | 6.83 | L/hour | 1.897e-06 | m3/s | l/h | exact (1) | cts12697-tbl-0002:row2:col4, cts12697-tbl-0002:row2:col5 | 3.12 (None% RSE) |
-| V1, L | `Q63` · V1 | 12.3 | L | 0.0123 | m3 | l | exact (1) | cts12697-tbl-0002:row3:col4, cts12697-tbl-0002:row3:col5 |  |
-| Q, L/hour | `Q30` · Q | 4.83 | L/hour | 1.342e-06 | m3/s | l/h | exact (1) | cts12697-tbl-0002:row4:col4, cts12697-tbl-0002:row4:col5 |  |
-| V2, L | `Q64` · V2 | 6.54 | L | 0.00654 | m3 | l | exact (1) | cts12697-tbl-0002:row5:col4, cts12697-tbl-0002:row5:col5 |  |
-| theta_cl_crcl_power | `Q900` · theta_cl_crcl_power | 97.1 |  |  |  |  |  | cts12697-tbl-0002:row7:col4, cts12697-tbl-0002:row7:col5 |  |
-| theta_cl_crcl_power | `Q900` · theta_cl_crcl_power | 0.00923 |  |  |  |  |  | cts12697-tbl-0002:row8:col4, cts12697-tbl-0002:row8:col5 |  |
-| theta_q312_wt_power | `Q900` · theta_q312_wt_power | 0.712 |  |  |  |  |  | cts12697-tbl-0002:row12:col4, cts12697-tbl-0002:row12:col5 |  |
-| theta_q900_wt_power | `Q900` · theta_q900_wt_power | 0.659 |  |  |  |  |  | cts12697-tbl-0002:row14:col4, cts12697-tbl-0002:row14:col5 |  |
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source | IIV |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CL, L/hour | `Q22` · CL | 6.82 | L/hour | 1.894e-06 | m3/s | l/h | 2 | exact (1) | cts12697-tbl-0002:row2:col4, cts12697-tbl-0002:row2:col5 | 3.10 (11% RSE) |
+| V1, L | `Q63` · V1 | 12.3 | L | 0.0123 | m3 | l | 2 | exact (1) | cts12697-tbl-0002:row3:col4, cts12697-tbl-0002:row3:col5 |  |
+| Q, L/hour | `Q30` · Q | 4.82 | L/hour | 1.339e-06 | m3/s | l/h | 8 | exact (1) | cts12697-tbl-0002:row4:col4, cts12697-tbl-0002:row4:col5 |  |
+| V2, L | `Q64` · V2 | 6.52 | L | 0.00652 | m3 | l | 4 | exact (1) | cts12697-tbl-0002:row5:col4, cts12697-tbl-0002:row5:col5 |  |
+| q_wt | `Q900` · q_wt | 0.658 |  |  |  |  | 9 |  | cts12697-tbl-0002:row14:col4, cts12697-tbl-0002:row14:col5 |  |
+| theta_cl_crcl_power | `Q900` · theta_cl_crcl_power | 97.0 |  |  |  |  | 2 |  | cts12697-tbl-0002:row7:col4, cts12697-tbl-0002:row7:col5 |  |
+| theta_q335_crcl_power | `Q900` · theta_q335_crcl_power | 0.00929 |  |  |  |  | 7 |  | cts12697-tbl-0002:row8:col4, cts12697-tbl-0002:row8:col5 |  |
+| theta_q21_wt_power | `Q900` · theta_q21_wt_power | 0.711 |  |  |  |  | 4 |  | cts12697-tbl-0002:row12:col4, cts12697-tbl-0002:row12:col5 |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><td><code>IIV</code></td><td>Reported interindividual variability.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>RSE%</code></td><td>Reported relative standard error (%).</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><td><code>IIV</code></td><td>Reported interindividual variability.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ## Departures & gaps
@@ -97,10 +97,12 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - table section iiv: 'IIVV1, CV% (% η‐shrinkage)' routed out of structural estimates ('IIV')
 - table section residual_error: 'Proportional error, CV% (% RSE)' routed out of structural estimates ('Residual variability')
 - table section residual_error: 'Additive error (μg/mL), SD (% RSE)' routed out of structural estimates ('Residual variability')
-- dropped duplicate Q22 ('CL ~ FLU', value '0.760') — already have one for this compound
+- column 'final model / bootstrapa median (95% ci)' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- dropped duplicate Q22 ('CL ~ FLU', value '0.756') — already have one for this compound
 - dropped unlinked row (NIL): 'V1/V2 ~ Study (NAI114346)' — extend the ontology if this is a real PK parameter (source ['cts12697-tbl-0002:row13:col4', 'cts12697-tbl-0002:row13:col5'])
-- covariate effect for Q312 has no base parameter row (kept as unattached equation-variable)
-- covariate effect for Q900 has no base parameter row (kept as unattached equation-variable)
+- covariate level 'Q ~ WT' → Q900:q_wt = 0.658 (power on Q22)
+- covariate effect for Q335 has no base parameter row (kept as unattached equation-variable)
+- covariate effect for Q21 has no base parameter row (kept as unattached equation-variable)
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=zanamivir
 - model-stage split: 'final model / parameter estimate (% rse)' is the final model of Zuo_2020 (paper reports 3 stages: base model / parameter estimate (% rse), final model / parameter estimate (% rse), full model / parameter estimate (% rse)); same population, different model-building step
 
@@ -158,16 +160,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 4 |  |  |  |
 | C0b_disposition_core | pass |  |  |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |  |  |
-| C2_base_Q22 | pass | 6.83 | 6.82 | 0.9985 | 0.05 | footnote reference category |
+| C2_base_Q22 | pass | 6.82 | 6.82 | 1 | 0.05 | footnote reference category |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  |  |  | ['cts12697-tbl-0002:row2:col4', 'cts12697-tbl-0002:row2:col5'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  |  |  | ['cts12697-tbl-0002:row4:col4', 'cts12697-tbl-0002:row4:col5'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  |  |  | ['cts12697-tbl-0002:row3:col4', 'cts12697-tbl-0002:row3:col5'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  |  |  | ['cts12697-tbl-0002:row5:col4', 'cts12697-tbl-0002:row5:col5'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 6.83 |  |  | ['cts12697-tbl-0002:row2:col4', 'cts12697-tbl-0002:row2:col5'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 6.82 |  |  | ['cts12697-tbl-0002:row2:col4', 'cts12697-tbl-0002:row2:col5'] |
 | C8_topology | pass |  |  |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 6.83 L/h |  |  | ['cts12697-tbl-0002:row2:col4', 'cts12697-tbl-0002:row2:col5'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 6.82 L/h |  |  | ['cts12697-tbl-0002:row2:col4', 'cts12697-tbl-0002:row2:col5'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 12.3 L |  |  | ['cts12697-tbl-0002:row3:col4', 'cts12697-tbl-0002:row3:col5'] |
-| C9_phys_window_Q64 | pass | volume within physiological range | 6.54 L |  |  | ['cts12697-tbl-0002:row5:col4', 'cts12697-tbl-0002:row5:col5'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 6.52 L |  |  | ['cts12697-tbl-0002:row5:col4', 'cts12697-tbl-0002:row5:col5'] |
 
 **Reviewer per-scenario checks:**
 
@@ -175,12 +177,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 |---|---|---|---|---|---|---|
 | T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_output_variable |  | pass | C_central (measured=zanamivir) | central.C |  | output must be the measured/analyte compartment |
+| T3_output_variable |  | pass | C_central (measured=zanamivir) | C_central |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.476 (10 of 21 compared fields agree, 5 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.476 | cross-check contradicted by a second reader: verdict disputed; agreement 0.476 (10 of 21 compared fields agree, 5 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_t_half_terminal | reference | fail | 3.2 | 2.352 | 0.7349 | reported 3.2 hours→SI vs simulated h |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | fail | 3.2 | 2.351 | 0.7347 | reported 3.2 hours→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -202,6 +204,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_zanamivir/Zanamivir_Zuo2020_final/Zanamivir_Zuo2020_final_matlab_simbio.zip" download>Zanamivir_Zuo2020_final_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_zanamivir/Zanamivir_Zuo2020_final/Zanamivir_Zuo2020_final_sbml.zip" download>Zanamivir_Zuo2020_final_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_zanamivir/Zanamivir_Zuo2020_final/Zanamivir_Zuo2020_final_cellml.zip" download>Zanamivir_Zuo2020_final_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_zanamivir/Zanamivir_Zuo2020_final/Zanamivir_Zuo2020_final_nlmixr2.zip" download>Zanamivir_Zuo2020_final_nlmixr2.zip</a> <span class="pk-size">(2.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -219,13 +222,13 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 0.0001 | kg |
-| input | model | `Cl` | 1.897e-06 | m3/s |
+| input | model | `Cl` | 1.894e-06 | m3/s |
 | input | model | `VdPerKg` | 0.0001757 | m3/kg |
-| input | model | `VdpPerKg` | 9.343e-05 | m3/kg |
-| input | model | `k12` | 1.342e-06 | m3/s |
-| input | model | `k21` | 1.342e-06 | m3/s |
+| input | model | `VdpPerKg` | 9.314e-05 | m3/kg |
+| input | model | `k12` | 1.339e-06 | m3/s |
+| input | model | `k21` | 1.339e-06 | m3/s |
 | input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
+| output | concentration | `C_central` |  | kg/m3 |
 
 ## Tested with
 

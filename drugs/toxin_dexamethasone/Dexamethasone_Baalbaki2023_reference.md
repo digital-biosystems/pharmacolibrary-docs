@@ -31,10 +31,14 @@ Baalbaki N, Duijvelaar E, Said MM, Schippers J, Bet PM, Twisk J et al. Pharmacok
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clu_dexamethasone v_dexamethasone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/Fu (L/h) | CLu | 307.4 | L/h |
 | Vd/Fu (L) | V | 7785.3 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_dexamethasone/Dexamethasone_Baalbaki2023_reference/Dexamethasone_Baalbaki2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -126,6 +130,7 @@ The record lists CL/Fu as 307.4 L/h and Vd/Fu as 7785.3 L for dexamethasone, but
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_dexamethasone/Dexamethasone_Baalbaki2023_reference/Dexamethasone_Baalbaki2023_reference_matlab_simbio.zip" download>Dexamethasone_Baalbaki2023_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_dexamethasone/Dexamethasone_Baalbaki2023_reference/Dexamethasone_Baalbaki2023_reference_sbml.zip" download>Dexamethasone_Baalbaki2023_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_dexamethasone/Dexamethasone_Baalbaki2023_reference/Dexamethasone_Baalbaki2023_reference_cellml.zip" download>Dexamethasone_Baalbaki2023_reference_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -183,5 +188,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdexamethasone%5D%20Dexamethasone_Baalbaki2023_reference&body=Drug%3A%20dexamethasone%0ARecord%3A%20Dexamethasone_Baalbaki2023_reference%0APaper%3A%20Baalbaki_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_dexamethasone/Dexamethasone_Baalbaki2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdexamethasone%5D%20Dexamethasone_Baalbaki2023_reference&amp;body=Drug%3A%20dexamethasone%0ARecord%3A%20Dexamethasone_Baalbaki2023_reference%0APaper%3A%20Baalbaki_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_dexamethasone%2FDexamethasone_Baalbaki2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 10:47 UTC</sub>

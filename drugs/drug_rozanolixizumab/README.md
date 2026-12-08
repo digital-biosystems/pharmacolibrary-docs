@@ -25,6 +25,7 @@ Rozanolixizumab is a monoclonal antibody used to treat myasthenia gravis. It is 
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.30).">human + animal</span> | [Lledo-Garcia_2022_IgG](drugs/drug_rozanolixizumab/pd_Lledo_Garcia_2022_IgG.md) | IgG ← rozanolixizumab · indirect response — drug stimulates the loss of IgG | — | Lledo-Garcia R et al., Pharmacokinetic-pharmacodynamic modelli…, CPT: pharmacometrics & syst… (2022) | [10.1002/psp4.12739](https://doi.org/10.1002/psp4.12739) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [LledoGarcia_2026_PAGE_IgG](drugs/drug_rozanolixizumab/pd_LledoGarcia_2026_PAGE_IgG.md) | IgG ← rozanolixizumab · indirect response — drug inhibits the production of IgG | — | Rocio Lledo Garcia et al., MODEL-INFORMED FIXED DOSING OF ROZANOLI…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span> | [LledoGarcia_2017_PAGE_IgG](drugs/drug_rozanolixizumab/pd_LledoGarcia_2017_PAGE_IgG.md) | IgG ← UCB7665 · indirect response — drug stimulates the loss of IgG | — | Rocio Lledo-Garcia et al., PK/PD modelling of an anti-FcRn mAb to…, PAGE (2017) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -38,7 +39,7 @@ Rozanolixizumab is a monoclonal antibody used to treat myasthenia gravis. It is 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:48 | 0:25 | 0/1/0 | 2/0/0 | 0/0/0 | 9,737/4,579 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 18:17 | 0:09 | 0/1/0 | 3/0/0 | 0/0/0 | 6,234/1,211 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
@@ -47,20 +48,11 @@ Rozanolixizumab is a monoclonal antibody used to treat myasthenia gravis. It is 
 - **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `LledoGarcia_2026_PAGE.pdf` | Rocio Lledo Garcia et al., MODEL-INFORMED FIXED DOSING OF ROZANOLI…, PAGE (2026) | popPK | 9 |  |  | The paper describes a population PK model for rozanolixizumab but the evidence text only provides qualitative trends (e.g., % changes in Cmax/AUC) and model descriptions without specific numeric parameter estimates (CL, V, ka) which are likely in the full article or supplementary material. |
-
-<sub>queue written 2026-12-07 00:48 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | LledoGarcia_2017_PAGE | irrelevant | 0 | 0 | The study focuses on UCB7665 (nemolizumab), not rozanolixizumab. |
 | popPK | LledoGarcia_2026_PAGE | relevant | 9 | 2 | The paper describes a population PK model for rozanolixizumab but the evidence text only provides qualitative trends (e.g., % changes in Cmax/AUC) and model descriptions without specific numeric parameter estimates (CL, V, ka) which are likely in the full article or supplementary material. |
 | popPK | Menshykau_2026_PAGE | relevant | 6 | 1 | The paper describes a PBPK-PD model for rozanolixizumab PK, but the specific quantitative parameter values (CL, V, etc.) are not present in the provided text, which contains only model descriptions and simulation outcomes. |
 

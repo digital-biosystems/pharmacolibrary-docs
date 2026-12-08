@@ -14,15 +14,26 @@ Olopatadine is a histamine H1 antagonist used to treat allergic rhinitis, allerg
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q3267092](https://www.wikidata.org/wiki/Q3267092), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| olopatadine | parent | 337.412 | C21H23NO3 | DrugBank | [5281071](https://pubchem.ncbi.nlm.nih.gov/compound/5281071) | Fidler_2014_ACoP |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human + animal" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'CI (mL min/kg)'…</sub> | [Fidler_2014_ACoP_reference](drugs/drug_olopatadine/Olopatadine_Fidler2014_reference.md) | — | 1-compartment (no model) | 3 | Matthew Fidler et al., A Model-Based Approach to Describe Olop… (2014) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Fidler_2018_itching_score](drugs/drug_olopatadine/pd_Fidler_2018_itching_score.md) | ocular itching score ← olopatadine (KPD theoretical concentration) · direct Emax (saturable) effect | — | Fidler ML et al., Projected 24-hour post-dose ocular itch…, Journal of pharmacokinetics… (2018) | [10.1007/s10928-018-9588-7](https://doi.org/10.1007/s10928-018-9588-7) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span> | [Fidler_2014_ACoP_itching](drugs/drug_olopatadine/pd_Fidler_2014_ACoP_itching.md) | itching ← olopatadine · categorical (graded) response model | — | Matthew Fidler et al., A Model-Based Approach to Describe Olop… (2014) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Fidler_2018_itching_score](drugs/drug_olopatadine/pd_Fidler_2018_itching_score.md) | ocular itching score ← olopatadine (KPD theoretical concentration) · direct Emax (saturable) effect | — | Fidler ML et al., Projected 24-hour post-dose ocular itch…, Journal of pharmacokinetics… (2018) | [10.1007/s10928-018-9588-7](https://doi.org/10.1007/s10928-018-9588-7) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -36,14 +47,24 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 02:41 | 0:03 | 0/0/0 | 0/1/0 | 0/0/0 | 3,855/164 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 19:52 | 1:46 | 1/0/0 | 2/0/0 | 0/0/0 | 39,645/11,743 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 3 matched, 3 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 1  ·  **relevant:** 1
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Fidler_2014_ACoP.pdf` | Matthew Fidler et al., A Model-Based Approach to Describe Olop… (2014) | popPK | 9 |  |  | The paper reports quantitative PK parameters (Cl, Vss, T1/2) for olopatadine in a multispecies table, including predicted human values, although specific human clinical PK data might be limited to predictions or not fully detailed in the text. |
+
+<sub>queue written 2026-12-07 19:51 UTC</sub>
 
 ## Screened and excluded
 
@@ -57,5 +78,5 @@ _not available_
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bolopatadine%5D&body=Drug%3A%20olopatadine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_olopatadine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bolopatadine%5D&amp;body=Drug%3A%20olopatadine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_olopatadine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 19:51 UTC</sub>

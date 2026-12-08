@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> No full text was available to determine the mechanism, effect form, or specific potency and rate parameters for 2,4,6-trichlorophenol's effect on growth inhibition.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Jiang_2014`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

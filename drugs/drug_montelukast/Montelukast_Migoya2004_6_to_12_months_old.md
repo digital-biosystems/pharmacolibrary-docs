@@ -45,7 +45,7 @@ Migoya E, Kearns GL, Hartford A, Zhao J, van Adelsberg J, Tozzi CA et al. Pharma
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.636). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.4). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,7 +59,7 @@ Migoya E, Kearns GL, Hartford A, Zhao J, van Adelsberg J, Tozzi CA et al. Pharma
 
 A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — montelukast: Cmax 584 ng/mL, tmax 2.1 h, t1/2z 3.2 h, Ct 9.1 ng/mL, CL 20.7 mL/min.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has mechanistic, the second reading apparent; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl/f for montelukast clearance in pediatric patients: this record has 20.7, the second reading none; it also differs on 5 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -98,21 +98,23 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.636 (7/11 fields) | 4 |
+| `gpt-oss-120b` | partly confirmed | 0.4 (4/10 fields) | 6 |
 
-<details><summary>4 field discrepancies</summary>
+<details><summary>6 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.parameterization` | mechanistic | apparent | mismatch |
 | `gpt-oss-120b` | `parameters[cl/f for montelukast clearance in pediatric patients]` | 20.7 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[population cl/f values (adult) normalized for weight]` |  | 0.92 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[population estimate for cl/f for montelukast clearance]` |  | 20.7 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[observed c24 h]` | 9.1 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[pediatric ≥ 6 to &lt; 24 months old]` |  | 20.7 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[population cmax]` | 583.5 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[population t1/2]` | 3.2 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[population tmax]` | 2.1 |  | only_one_extracted |
 
 </details>
 
@@ -157,6 +159,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -34,6 +34,8 @@ Coelho L, Aguiar M, Souza M, Paiva M, Nascentes C, Miranda A et al. Liposomal En
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_antimony cmax_antimony auct_antimony auc_antimony mrt_antimony vm_norm_f_antimony clm_norm_f_antimony"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 (min) | t1/2z | 461.9 | min |
@@ -43,6 +45,8 @@ Coelho L, Aguiar M, Souza M, Paiva M, Nascentes C, Miranda A et al. Liposomal En
 | MRT0–inf (min) | MRT | 296.4 | min |
 | Vz (mg/kg)/(mg/L) | Vm,norm/F | 8.7 | (mg/kg)/(mg/L) |
 | Cl (mg/kg)/(mg/L)/min | CLm,norm/F | 0.01 | mg/L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_antimony_potassium_tartrate/AntimonyPotassiumTartrate_Coelho2025_lip_te/AntimonyPotassiumTartrate_Coelho2025_lip_te_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -140,5 +144,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bantimony_potassium_tartrate%5D%20AntimonyPotassiumTartrate_Coelho2025_lip_te&body=Drug%3A%20antimony_potassium_tartrate%0ARecord%3A%20AntimonyPotassiumTartrate_Coelho2025_lip_te%0APaper%3A%20Coelho_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_antimony_potassium_tartrate/AntimonyPotassiumTartrate_Coelho2025_lip_te%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bantimony_potassium_tartrate%5D%20AntimonyPotassiumTartrate_Coelho2025_lip_te&amp;body=Drug%3A%20antimony_potassium_tartrate%0ARecord%3A%20AntimonyPotassiumTartrate_Coelho2025_lip_te%0APaper%3A%20Coelho_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_antimony_potassium_tartrate%2FAntimonyPotassiumTartrate_Coelho2025_lip_te%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-17 14:27 UTC</sub>

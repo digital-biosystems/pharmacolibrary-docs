@@ -33,6 +33,8 @@ Matsota P, Karalis V, Saranteas T, Kiospe F, Markantonis SL. Ropivacaine pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kcomp_ropivacaine v_ropivacaine cl_ropivacaine kabs_ropivacaine tlag_ropivacaine"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | kb (min−1) | kcomp | 0.021 | min−1 |  |
@@ -40,6 +42,8 @@ Matsota P, Karalis V, Saranteas T, Kiospe F, Markantonis SL. Ropivacaine pharmac
 | Cl (ml/min)a | CL | 190.48 | ml/min | 0.2 (None% RSE) |
 | ka (h-1) 0.25% ropivacaine | kabs | 32.0 | h-1 |  |
 | ALAG2 (h) | tlag | 0.49 | h |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_ropivacaine/Ropivacaine_Matsota2024_reference/Ropivacaine_Matsota2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -146,6 +150,7 @@ The check had no reference to compare the clearance against, so the value is unv
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_ropivacaine/Ropivacaine_Matsota2024_reference/Ropivacaine_Matsota2024_reference_matlab_simbio.zip" download>Ropivacaine_Matsota2024_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_ropivacaine/Ropivacaine_Matsota2024_reference/Ropivacaine_Matsota2024_reference_sbml.zip" download>Ropivacaine_Matsota2024_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_ropivacaine/Ropivacaine_Matsota2024_reference/Ropivacaine_Matsota2024_reference_cellml.zip" download>Ropivacaine_Matsota2024_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -205,5 +210,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bropivacaine%5D%20Ropivacaine_Matsota2024_reference&body=Drug%3A%20ropivacaine%0ARecord%3A%20Ropivacaine_Matsota2024_reference%0APaper%3A%20Matsota_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ropivacaine/Ropivacaine_Matsota2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bropivacaine%5D%20Ropivacaine_Matsota2024_reference&amp;body=Drug%3A%20ropivacaine%0ARecord%3A%20Ropivacaine_Matsota2024_reference%0APaper%3A%20Matsota_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ropivacaine%2FRopivacaine_Matsota2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 15:39 UTC</sub>

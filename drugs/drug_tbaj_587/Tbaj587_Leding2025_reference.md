@@ -4,11 +4,11 @@
 
 # tbaj-587 — `Tbaj587_Leding2025_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
 > The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="tbaj-587" model-id="Tbaj587_Leding2025_reference" status="rejected" stale="false" population="healthy adults" measured-compound="tbaj_587" parameterization="apparent" topology="general_linear"></div>
+<div class="pk-model-meta" hidden drug="tbaj-587" model-id="Tbaj587_Leding2025_reference" status="needs_review" stale="false" population="healthy adults" measured-compound="tbaj_587" parameterization="apparent" topology="general_linear"></div>
 
 ## Citation
 Albin Leding, Paul Bruinenberg, Almari Conradie, Jerry Nedelman, Antonio Lombardi, Dean Hickman et al. Early phase 2a dose recommendation for 2nd generation diarylquinoline TBAJ-587. PAGE 33 (2025) (2025).
@@ -21,24 +21,24 @@ Albin Leding, Paul Bruinenberg, Almari Conradie, Jerry Nedelman, Antonio Lombard
 
 **Structure:** general linear; no model was built for this record.  
 **Parameterization:** CL/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 2 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_tbaj_587 auc_dose_tbaj_587"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_tbaj_587 equation_variable_tbaj_587"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance of 5.40 L/h after a 200 mg dose | CL/F | 5.4 | L/h |
-| 25 mg | AUC/dose | 2.08 | h×mg/L |
+| 200 mg | equation variable | 15.1 | h×mg/L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tbaj_587/Tbaj587_Leding2025_reference/Tbaj587_Leding2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.125). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.125). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,7 +57,7 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | apparent clearance of 5.40 L/h after a 200 mg dose | `Q27` · CL/F | 5.4 | L/h | 1.5e-06 | m3/s | l/h | exact (1) | Leding_2025_PAGE:abstract |
-| 25 mg | `Q189` · AUC/dose | 2.08 | h×mg/L | 7.488 | m3/s | (h·mg)/l | llm (0.6) | Leding_2025_PAGE:abstract, Leding_2025_PAGE:abstract, Leding_2025_PAGE:abstract |
+| 200 mg | `Q900` · equation variable | 15.1 | h×mg/L |  |  | (h·mg)/l | llm (0.6) | Leding_2025_PAGE:abstract, Leding_2025_PAGE:abstract, Leding_2025_PAGE:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -69,14 +69,16 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 **Interpretation flags:**
 - dropped duplicate Q27 ('dose-dependent apparent clearance of 34.1 L/h after a 200 mg dose', value 34.1) — already have one for this compound
 - dropped duplicate Q27 ('apparent clearance of 18.5 L/h', value 18.5) — already have one for this compound
-- unit_dimension_unknown: 'h×mg/L' (AUC/dose)
-- dropped duplicate Q189 ('200 mg', value 15.1) — already have one for this compound
+- dropped unlinked row (NIL): '25 mg' — extend the ontology if this is a real PK parameter (source ['Leding_2025_PAGE:abstract', 'Leding_2025_PAGE:abstract', 'Leding_2025_PAGE:abstract'])
+- unit_dimension_unknown: 'h×mg/L' (equation variable)
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=tbaj_587
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - topology: 2 first-order transfer(s) across 3 compounds → general_linear
 - template fit: none — noncompartmental model — not a compartmental parent–metabolite model
 - status held at "Needs review" — not promoted
 - row roles (LLM): model_class=noncompartmental; 5/5 row label(s) assigned, 3 linked by role; re-tagged tbaj_587→parent ×9
+- molar mass: no plausible PubChem entry for 'M3' ('no full name in the paper') — left in mass units
+- molar mass: none of 1 PubChem candidate(s) is 'M2' (LLM) — left in mass units
 - molar mass: none found for 'tbaj_587' — its concentrations stay mass-only
 - molar mass: none found for 'M2' — its concentrations stay mass-only
 - molar mass: none found for 'M3' — its concentrations stay mass-only
@@ -118,7 +120,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 2 |  |
+| C0_has_structural_params | pass |  | 1 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Leding_2025_PAGE:abstract'] |
@@ -136,9 +138,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

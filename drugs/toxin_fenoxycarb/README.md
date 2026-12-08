@@ -30,7 +30,7 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from keyword rules on the title and abstract — no LLM answer yet).">in vitro</span> | [Aupinel_2007_AE](drugs/toxin_fenoxycarb/pd_Aupinel_2007_AE.md) | Adult Emergence ← Fenoxycarb · inhibition effect | — | Aupinel P et al., Toxicity of dimethoate and fenoxycarb t…, Pest management science (2007) | [10.1002/ps.1446](https://doi.org/10.1002/ps.1446) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Data from bacteria, fungi or plants, not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">other organism</span> | [Aupinel_2007_AE](drugs/toxin_fenoxycarb/pd_Aupinel_2007_AE.md) | Adult Emergence ← Fenoxycarb · inhibition effect | — | Aupinel P et al., Toxicity of dimethoate and fenoxycarb t…, Pest management science (2007) | [10.1002/ps.1446](https://doi.org/10.1002/ps.1446) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

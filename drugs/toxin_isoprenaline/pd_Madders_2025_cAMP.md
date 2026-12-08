@@ -19,9 +19,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> Isoprenaline acts as a direct stimulatory agonist on cardiac beta-adrenergic receptors to increase intracellular cAMP levels via a direct Emmax model, characterized by an EC50 of 4.6 nM and a maximal effect (Emax) of 168.9%. The paper describes this mechanism as activation of adenylyl cyclases (AC) via Gαs, resulting in increased intracellular cAMP levels.
+> Isoprenaline (Iso) stimulates intracellular cAMP levels through a direct Emax mechanism without an explicit description of an effect compartment or indirect production model in the text. The paper identifies the fitted parameters as Emax = 168.9% and EC50 = 4.6 nM, consistent with Iso acting as a β-adrenergic receptor agonist to activate adenylyl cyclases.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Madders_2025`
 - **model family:** `emax`
@@ -94,6 +94,7 @@ Advisory:
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_isoprenaline/Isoprenaline_Madders2025_PD_camp/Isoprenaline_Madders2025_PD_camp_sbml.zip" download>Isoprenaline_Madders2025_PD_camp_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_isoprenaline/Isoprenaline_Madders2025_PD_camp/Isoprenaline_Madders2025_PD_camp_cellml.zip" download>Isoprenaline_Madders2025_PD_camp_cellml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -119,5 +120,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bisoprenaline%5D%20pd_Madders_2025_cAMP&body=Drug%3A%20isoprenaline%0ARecord%3A%20pd_Madders_2025_cAMP%0APaper%3A%20Madders_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_isoprenaline/pd_Madders_2025_cAMP%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bisoprenaline%5D%20pd_Madders_2025_cAMP&amp;body=Drug%3A%20isoprenaline%0ARecord%3A%20pd_Madders_2025_cAMP%0APaper%3A%20Madders_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_isoprenaline%2Fpd_Madders_2025_cAMP%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Isoprenaline](drugs/toxin_isoprenaline/)</sub>

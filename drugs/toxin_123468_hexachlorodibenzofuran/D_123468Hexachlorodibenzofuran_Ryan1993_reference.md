@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;1,2,3,4,6,8-Hexachlorodibenzofuran&quot;,&quot;href&quot;:&quot;drugs/toxin_123468_hexachlorodibenzofuran/&quot;},{&quot;label&quot;:&quot;Ryan_1993 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_123468Hexachlorodibenzofuran_Ryan1993_reference&quot;,&quot;label&quot;:&quot;Ryan_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_123468_hexachlorodibenzofuran/D_123468Hexachlorodibenzofuran_Ryan1993_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_123468Hexachlorodibenzofuran_Ryan1993_reference&quot;,&quot;label&quot;:&quot;Ryan_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_123468_hexachlorodibenzofuran/D_123468Hexachlorodibenzofuran_Ryan1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # 1,2,3,4,6,8-Hexachlorodibenzofuran — `D_123468Hexachlorodibenzofuran_Ryan1993_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span>
+> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> The record for 1,2,3,4,6,8-hexachlorodibenzofuran was held back because the 10-year half-life was not extracted by a second reader.
 
-<div class="pk-model-meta" hidden drug="1,2,3,4,6,8-Hexachlorodibenzofuran" model-id="D_123468Hexachlorodibenzofuran_Ryan1993_reference" status="extracted" stale="false" population="Yusho and Yu-Cheng rice oil poisoning patients" measured-compound="1,2,3,4,6,8-Hexachlorodibenzofuran" parameterization="mechanistic" topology="retention"></div>
+<div class="pk-model-meta" hidden drug="1,2,3,4,6,8-Hexachlorodibenzofuran" model-id="D_123468Hexachlorodibenzofuran_Ryan1993_reference" status="needs_review" stale="false" population="Yusho and Yu-Cheng rice oil poisoning patients" measured-compound="1,2,3,4,6,8-Hexachlorodibenzofuran" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Ryan JJ, Levesque D, Panopio LG, Sun WF, Masuda Y, Kuroki H. Elimination of polychlorinated dibenzofurans (PCDFs) and polychlorinated biphenyls (PCBs) from human blood in the Yusho and Yu-Cheng rice oil poisonings. Archives of environmental contamination and toxicology 24(4):504–512 (1993).
@@ -29,6 +29,8 @@ Ryan JJ, Levesque D, Panopio LG, Sun WF, Masuda Y, Kuroki H. Elimination of poly
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_1_2_3_4_6_8_hexachlorodibenzofuran"></div>
 
 | label | parameter | value | unit |
@@ -37,9 +39,13 @@ Ryan JJ, Levesque D, Panopio LG, Sun WF, Masuda Y, Kuroki H. Elimination of poly
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_123468_hexachlorodibenzofuran/D_123468Hexachlorodibenzofuran_Ryan1993_reference/D_123468Hexachlorodibenzofuran_Ryan1993_reference_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,9 +55,13 @@ Ryan JJ, Levesque D, Panopio LG, Sun WF, Masuda Y, Kuroki H. Elimination of poly
 
 ### Reviewer guidance
 
+**The record for 1,2,3,4,6,8-hexachlorodibenzofuran was held back because the 10-year half-life was not extracted by a second reader.**
+
+The model was built from the abstract alone, using a 10-year half-life to drive the retention pool. A second reader failed to extract this specific half-life value, instead attributing the figure 10 to a different median summary statistic. Consequently, only two of six compared fields agreed between the two readers, resulting in a 0.333 agreement score and a disputed verdict. Extracted — 123468 hexachlorodibenzofuran: t1/2z 10 year.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Polychlorinated dibenzofurans (PCDFs) and Polychlorinated biphenyls (PCBs) in contaminated rice oil, the second reading contaminated rice oil containing PCDFs and PCBs; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 
@@ -122,6 +132,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q57 | pass | [time] |  | ['Ryan_1993:abstract'] |
 | C8_topology | pass |  |  |  |
 
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_output_variable |  | pass | retainedFraction (measured=1,2,3,4,6,8-Hexachlorodibenzofuran) | retainedFraction |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.333 (2 of 6 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.333 | cross-check contradicted by a second reader: verdict disputed; agreement 0.333 (2 of 6 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -142,6 +164,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_123468_hexachlorodibenzofuran/D_123468Hexachlorodibenzofuran_Ryan1993_reference/D_123468Hexachlorodibenzofuran_Ryan1993_reference_sbml.zip" download>D_123468Hexachlorodibenzofuran_Ryan1993_reference_sbml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_123468_hexachlorodibenzofuran/D_123468Hexachlorodibenzofuran_Ryan1993_reference/D_123468Hexachlorodibenzofuran_Ryan1993_reference_cellml.zip" download>D_123468Hexachlorodibenzofuran_Ryan1993_reference_cellml.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

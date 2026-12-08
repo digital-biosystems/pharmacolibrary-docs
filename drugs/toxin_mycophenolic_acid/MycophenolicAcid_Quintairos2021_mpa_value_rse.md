@@ -33,6 +33,8 @@ Quintairos L, Colom H, Millán O, Fortuna V, Espinosa C, Guirado L et al. Early 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_mycophenolic_acid v1_mycophenolic_acid q_mycophenolic_acid v2_mycophenolic_acid kabs_mycophenolic_acid tlag_mycophenolic_acid"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL | CL | 11.8 | L/h/70 kg | 5 | None (None% RSE) |
@@ -41,6 +43,8 @@ Quintairos L, Colom H, Millán O, Fortuna V, Espinosa C, Guirado L et al. Early 
 | VP | V2 | 800 | L/70kg |  | 164.6 (14% RSE) |
 | KA | kabs | 1.79 | h-1 | 16 |  |
 | tLAG | tlag | 0.243 | h | 29 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_mycophenolic_acid/MycophenolicAcid_Quintairos2021_mpa_value_rse/MycophenolicAcid_Quintairos2021_mpa_value_rse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -172,6 +176,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_mycophenolic_acid/MycophenolicAcid_Quintairos2021_mpa_value_rse/MycophenolicAcid_Quintairos2021_mpa_value_rse_matlab_simbio.zip" download>MycophenolicAcid_Quintairos2021_mpa_value_rse_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_mycophenolic_acid/MycophenolicAcid_Quintairos2021_mpa_value_rse/MycophenolicAcid_Quintairos2021_mpa_value_rse_sbml.zip" download>MycophenolicAcid_Quintairos2021_mpa_value_rse_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_mycophenolic_acid/MycophenolicAcid_Quintairos2021_mpa_value_rse/MycophenolicAcid_Quintairos2021_mpa_value_rse_cellml.zip" download>MycophenolicAcid_Quintairos2021_mpa_value_rse_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -190,7 +195,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 0.002 | kg |
 | input | model | `Cl` | 3.278e-06 | m3/s |
 | input | model | `VdPerKg` | 0.001514 | m3/kg |
-| input | model | `k21` | 1.288e-05 | 1/s |
+| input | model | `k21` | 1.288e-05 | m3/s |
 | input | model | `ka` | 0.0004972 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
@@ -229,5 +234,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmycophenolic_acid%5D%20MycophenolicAcid_Quintairos2021_mpa_value_rse&body=Drug%3A%20mycophenolic_acid%0ARecord%3A%20MycophenolicAcid_Quintairos2021_mpa_value_rse%0APaper%3A%20Quintairos_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_mycophenolic_acid/MycophenolicAcid_Quintairos2021_mpa_value_rse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmycophenolic_acid%5D%20MycophenolicAcid_Quintairos2021_mpa_value_rse&amp;body=Drug%3A%20mycophenolic_acid%0ARecord%3A%20MycophenolicAcid_Quintairos2021_mpa_value_rse%0APaper%3A%20Quintairos_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_mycophenolic_acid%2FMycophenolicAcid_Quintairos2021_mpa_value_rse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 04:51 UTC</sub>

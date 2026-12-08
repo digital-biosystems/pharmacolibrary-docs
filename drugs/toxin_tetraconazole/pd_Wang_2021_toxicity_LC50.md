@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Tetraconazole concentration is associated with binary toxicity (LC50), with an LC50 of 258.7 μg a.i. mL-1. The mechanism is not specified in the available paper information.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Wang_2021`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

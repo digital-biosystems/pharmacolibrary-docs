@@ -33,12 +33,16 @@ Neri-Castro E, Bénard-Valle M, Paniagua D, V Boyer L, D Possani L, López-Casil
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_crotoxin v_f_crotoxin v2_crotoxin q_crotoxin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (l/h) | CL/F | 23.35 | l/h |
 | Vz/F (l) | V/F | 268.15 | l |
 | V2 (l) | V2 | 25.47 | l |
 | CL2 (l/h) | Q | 43.11 | l/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_crotoxin/Crotoxin_NeriCastro2020v2_reference/Crotoxin_NeriCastro2020v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -135,6 +139,7 @@ The two-compartment model for crotoxin includes volume parameters but lacks expl
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_crotoxin/Crotoxin_NeriCastro2020v2_reference/Crotoxin_NeriCastro2020v2_reference_matlab_simbio.zip" download>Crotoxin_NeriCastro2020v2_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_crotoxin/Crotoxin_NeriCastro2020v2_reference/Crotoxin_NeriCastro2020v2_reference_sbml.zip" download>Crotoxin_NeriCastro2020v2_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_crotoxin/Crotoxin_NeriCastro2020v2_reference/Crotoxin_NeriCastro2020v2_reference_cellml.zip" download>Crotoxin_NeriCastro2020v2_reference_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -154,8 +159,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 0.0001 | kg |
 | input | model | `Cl` | 6.486e-06 | m3/s |
 | input | model | `VdPerKg` | 0.003831 | m3/kg |
-| input | model | `k12` | 4.466e-05 | 1/s |
-| input | model | `k21` | 0.0004702 | 1/s |
+| input | model | `k12` | 4.466e-05 | m3/s |
+| input | model | `k21` | 0.0004702 | m3/s |
 | input | model | `ka` | 0.0001389 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
@@ -194,5 +199,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcrotoxin%5D%20Crotoxin_NeriCastro2020v2_reference&body=Drug%3A%20crotoxin%0ARecord%3A%20Crotoxin_NeriCastro2020v2_reference%0APaper%3A%20Neri-Castro_2020_2%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_crotoxin/Crotoxin_NeriCastro2020v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcrotoxin%5D%20Crotoxin_NeriCastro2020v2_reference&amp;body=Drug%3A%20crotoxin%0ARecord%3A%20Crotoxin_NeriCastro2020v2_reference%0APaper%3A%20Neri-Castro_2020_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_crotoxin%2FCrotoxin_NeriCastro2020v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-10 13:50 UTC</sub>

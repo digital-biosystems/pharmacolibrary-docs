@@ -4,11 +4,11 @@
 
 # paroxetine — `Paroxetine_Monfort2025_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--neutral">Not simulated</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
 
-<div class="pk-model-meta" hidden drug="paroxetine" model-id="Paroxetine_Monfort2025_reference" status="rejected" stale="false" population="pregnant and breastfeeding women" measured-compound="paroxetine" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="paroxetine" model-id="Paroxetine_Monfort2025_reference" status="extracted" stale="false" population="pregnant and breastfeeding women" measured-compound="paroxetine" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Anaëlle Monfort, Chin B. Eap, Nicolas Ansermot, Severine Crettol, Céline J. Fischer Fumeaux, Myriam Bickle Graz et al. Characterization of paroxetine pharmacokinetics during the perinatal period. PAGE 33 (2025) (2025).
@@ -21,17 +21,23 @@ Anaëlle Monfort, Chin B. Eap, Nicolas Ansermot, Severine Crettol, Céline J. Fi
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+<div class="pk-prov-rows" hidden data-keys="v_paroxetine cl_paroxetine kabs_paroxetine"></div>
 
-_No resolved parameters._
+| label | parameter | value | unit |
+|---|---|---|---|
+| typical paroxetine volume of distribution | V | 704 | L |
+| CL | CL | 62.7 | L/h |
+| absorption rate constant (ka) | kabs | 0.908 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paroxetine/Paroxetine_Monfort2025_reference/Paroxetine_Monfort2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -45,12 +51,23 @@ Independently confirmed by `gpt-oss-120b`.
 
 _No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
 
+### All parameter columns
+
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
+|---|---|---|---|---|---|---|---|---|
+| typical paroxetine volume of distribution | `Q61` · V | 704 | L | 0.704 | m3 | l | llm_confirmed (0.6) | Monfort_2025_PAGE:abstract |
+| CL | `Q22` · CL | 62.7 | L/h | 1.742e-05 | m3/s | l/h | exact (1) | Monfort_2025_PAGE:abstract, Monfort_2025_PAGE:abstract |
+| absorption rate constant (ka) | `Q49` · kabs | 0.908 | h-1 | 0.0002522 | 1/s | 1/h | exact (1) | Monfort_2025_PAGE:abstract |
+
+<details class="legend">
+<summary>Parameter definitions</summary>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+</details>
+
 ## Departures & gaps
 
 **Interpretation flags:**
-- table section iiv: 'typical paroxetine volume of distribution' routed out of structural estimates ('The typical paroxetine volume of distribution was estimated at 704 L, with a CL of 62.7 L/h and an associated IIV of 71%.')
-- table section iiv: 'CL' routed out of structural estimates ('The typical paroxetine volume of distribution was estimated at 704 L, with a CL of 62.7 L/h and an associated IIV of 71%.')
-- table section iiv: 'absorption rate constant (ka)' routed out of structural estimates ('The typical paroxetine volume of distribution was estimated at 704 L, with a CL of 62.7 L/h and an associated IIV of 71%.')
+- apparent-by-design (ADVISORY, codes unchanged): extravascular dosing with no identifiable F, so these reported disposition parameters are likely apparent unless the model puts first-pass in its structure — Q61 (typical paroxetine volume of distribution); Q22 (CL)
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=paroxetine
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
@@ -76,11 +93,18 @@ _All readers agree on the compared fields of this record._
 
 **Scholar closed-form checks:**
 
-| check | status | obtained |
-|---|---|---|
-| C0_has_structural_params | fail | 0 |
-| C0b_disposition_core | fail |  |
-| C8_topology | pass |  |
+| check | status | expected | obtained | source |
+|---|---|---|---|---|
+| C0_has_structural_params | pass |  | 3 |  |
+| C0b_disposition_core | pass |  |  |  |
+| C0c_disposition_complete | pass |  |  |  |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Monfort_2025_PAGE:abstract', 'Monfort_2025_PAGE:abstract'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Monfort_2025_PAGE:abstract'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Monfort_2025_PAGE:abstract'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 62.7 | ['Monfort_2025_PAGE:abstract', 'Monfort_2025_PAGE:abstract'] |
+| C8_topology | pass |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 62.7 L/h | ['Monfort_2025_PAGE:abstract', 'Monfort_2025_PAGE:abstract'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 704 L | ['Monfort_2025_PAGE:abstract'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -92,9 +116,19 @@ _All readers agree on the compared fields of this record._
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

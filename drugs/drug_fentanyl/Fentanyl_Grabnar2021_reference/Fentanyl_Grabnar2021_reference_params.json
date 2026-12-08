@@ -1,0 +1,33 @@
+{
+ "dose_source": "library default",
+ "model_id": "Fentanyl_Grabnar2021_reference",
+ "molar_masses": {
+  "central.C": 0.3364705
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 1.0166666666666667e-05,
+  "F": 1.0,
+  "MM": 0.3364705,
+  "VdPerKg": 0.0015571428571428572,
+  "VdpPerKg": 0.00057,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 2.4194444444444442e-05,
+  "k21": 2.4194444444444442e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.0000000662083
+ },
+ "reference_peaks": {
+  "central.C": 8.420693988177819e-05
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

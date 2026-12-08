@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper fits a precursor pool model where risperidone plasma concentrations drive dopamine D2 receptor occupancy, which stimulates prolactin production, rather than the record's direct indirect response III formulation. While system parameters like k_in (12.4 ng·mL−1·h−1) and k_base (0.060 h−1) are noted, the text does not specify a single drug-potency value like IC50 for the prolactin response in this excerpt, instead relying on RO50 derived from Ki.
+> Risperidone concentrations stimulate prolactin levels via a precursor pool mechanism, characterized by an Emax of 66, a formation rate (R form) of 12.4 ng·mL−1·h−1, a basal rate (K base) of 0.060 h−1, and an elimination rate (K out) of 1.67 h−1. The model also specifies a baseline precursor pool (C pool,0) of 207 ng·mL−1 and a baseline prolactin concentration (C prl,0) of 7.42 ng·mL−1.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Taneja_2017`
 - **model family:** `indirect_response_iii`
@@ -62,6 +62,7 @@ Taneja A et al., Modeling of prolactin response followin…, Pharmacology resear
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -73,5 +74,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brisperidone%5D%20pd_Taneja_2017_prl&body=Drug%3A%20risperidone%0ARecord%3A%20pd_Taneja_2017_prl%0APaper%3A%20Taneja_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_risperidone/pd_Taneja_2017_prl%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brisperidone%5D%20pd_Taneja_2017_prl&amp;body=Drug%3A%20risperidone%0ARecord%3A%20pd_Taneja_2017_prl%0APaper%3A%20Taneja_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_risperidone%2Fpd_Taneja_2017_prl%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Risperidone](drugs/toxin_risperidone/)</sub>

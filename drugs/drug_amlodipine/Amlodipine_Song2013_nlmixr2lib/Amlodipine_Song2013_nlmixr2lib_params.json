@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 5 mg oral (C08CA01)",
+ "model_id": "Amlodipine_Song2013_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.40887599999999996
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 7.070305555555555e-06,
+  "F": 1.0,
+  "MM": 0.40887599999999996,
+  "Tlag": 0.0,
+  "VdPerKg": 0.014029942857142857,
+  "VdpPerKg": 0.006642857142857143,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 5e-06,
+  "k12": 7.388888888888889e-06,
+  "k21": 7.388888888888889e-06,
+  "ka": 5.972222222222222e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 33936.67334669339
+ },
+ "reference_peaks": {
+  "C_central": 3.311368057775656e-06
+ },
+ "stop_time": 604800.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

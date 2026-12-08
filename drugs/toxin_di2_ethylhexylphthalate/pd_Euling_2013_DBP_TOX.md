@@ -17,9 +17,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper does not state the pharmacodynamic mechanism or parameters.
+> The paper does not specify the pharmacodynamic model, mechanism, or key parameters for the effect of di(2-ethylhexyl)phthalate on the DBP_TOX response.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Euling_2013`
 - **model family:** `unknown`
@@ -48,5 +48,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdi2_ethylhexylphthalate%5D%20pd_Euling_2013_DBP_TOX&body=Drug%3A%20di2_ethylhexylphthalate%0ARecord%3A%20pd_Euling_2013_DBP_TOX%0APaper%3A%20Euling_2013%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_di2_ethylhexylphthalate/pd_Euling_2013_DBP_TOX%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdi2_ethylhexylphthalate%5D%20pd_Euling_2013_DBP_TOX&amp;body=Drug%3A%20di2_ethylhexylphthalate%0ARecord%3A%20pd_Euling_2013_DBP_TOX%0APaper%3A%20Euling_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_di2_ethylhexylphthalate%2Fpd_Euling_2013_DBP_TOX%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Di(2-ethylhexyl)phthalate](drugs/toxin_di2_ethylhexylphthalate/)</sub>

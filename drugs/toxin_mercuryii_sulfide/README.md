@@ -85,5 +85,5 @@ Mercury sulfide or mercury(II) sulfide is a chemical compound composed of the ch
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmercuryii_sulfide%5D&body=Drug%3A%20mercuryii_sulfide%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_mercuryii_sulfide/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmercuryii_sulfide%5D&amp;body=Drug%3A%20mercuryii_sulfide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_mercuryii_sulfide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-09 13:19 UTC</sub>

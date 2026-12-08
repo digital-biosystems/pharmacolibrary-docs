@@ -47,7 +47,7 @@ Persson K, Hammarlund-Udenaes M, Mortimer O, Rane A. The postoperative pharmacok
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.571). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.4). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,7 +61,7 @@ Persson K, Hammarlund-Udenaes M, Mortimer O, Rane A. The postoperative pharmacok
 
 A reported unit could not be converted (CL and equation variable), so that value has no SI equivalent. Extracted — codeine: CL 10.8 h, V2 2.2 L/kg, tlag 2.35 h, fu 40 %, tmax 1.3 h, V 6 L/kg.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has codeine → morphine (metabolism); codeine → norcodeine (metabolism); codeine → codeine-6-glucuronide (metabolism), the second reading none; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has codeine, the second reading unknown; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -127,18 +127,21 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.571 (8/14 fields) | 6 |
+| `gpt-oss-120b` | not confirmed | 0.4 (6/15 fields) | 9 |
 
-<details><summary>6 field discrepancies</summary>
+<details><summary>9 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `model.links` | [['codeine', 'morphine', 'metabolism'], ['codeine', 'norcodeine', 'metabolism'], ['codeine', 'codeine-6-glucuronide', 'metabolism']] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[c- /].parameter_id` | Q900 | Q75 | mismatch |
-| `gpt-oss-120b` | `parameters[f /].parameter_id` | Q46 | Q44 | mismatch |
+| `gpt-oss-120b` | `parameters[c- /].parameter_id` | Q900 | Q71 | mismatch |
+| `gpt-oss-120b` | `parameters[f /].parameter_id` | Q46 | Q40 | mismatch |
+| `gpt-oss-120b` | `parameters[mean volume of distribution]` | 6.0 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[tla / no]` |  | 2.57 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[tlapo /]` | 2.35 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[vs- /].parameter_id` | Q64 | Q65 | mismatch |
+| `gpt-oss-120b` | `screen.dose_compound` | codeine | unknown | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | codeine | unknown | mismatch |
 
 </details>
 

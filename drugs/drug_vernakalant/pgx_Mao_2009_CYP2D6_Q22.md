@@ -69,5 +69,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvernakalant%5D%20pgx_Mao_2009_CYP2D6_Q22&body=Drug%3A%20vernakalant%0ARecord%3A%20pgx_Mao_2009_CYP2D6_Q22%0APaper%3A%20Mao_2009%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_vernakalant/pgx_Mao_2009_CYP2D6_Q22%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvernakalant%5D%20pgx_Mao_2009_CYP2D6_Q22&amp;body=Drug%3A%20vernakalant%0ARecord%3A%20pgx_Mao_2009_CYP2D6_Q22%0APaper%3A%20Mao_2009%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vernakalant%2Fpgx_Mao_2009_CYP2D6_Q22%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [vernakalant](drugs/drug_vernakalant/)</sub>

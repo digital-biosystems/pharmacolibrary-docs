@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The provided excerpts do not contain sufficient information to determine the specific pharmacodynamic mechanism, potency values, or rate constants for the effect of dexrazoxane on Top2b expression. It is noted that the dose is administered in mg/m2 and the general effect direction is inhibition, but the mathematical model and kinetic parameters are not described.
+> The provided record indicates that the dose of dexrazoxane (mg/m²) inhibits the continuous response of Top2b expression, but no specific model mechanism, potency, or rate parameters are stated. As no full text is available, the paper does not provide details on the specific pharmacodynamic mechanism or numerical values for parameters like IC50 or Emax.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Chang_2025`
 - **model family:** `unknown`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdexrazoxane%5D%20pd_Chang_2025_Top2b_expression&body=Drug%3A%20dexrazoxane%0ARecord%3A%20pd_Chang_2025_Top2b_expression%0APaper%3A%20Chang_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_dexrazoxane/pd_Chang_2025_Top2b_expression%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdexrazoxane%5D%20pd_Chang_2025_Top2b_expression&amp;body=Drug%3A%20dexrazoxane%0ARecord%3A%20pd_Chang_2025_Top2b_expression%0APaper%3A%20Chang_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_dexrazoxane%2Fpd_Chang_2025_Top2b_expression%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Dexrazoxane](drugs/toxin_dexrazoxane/)</sub>

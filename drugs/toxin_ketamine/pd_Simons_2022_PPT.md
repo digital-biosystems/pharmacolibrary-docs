@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> S-ketamine plasma concentrations follow a sigmoid Emax model to inhibit pressure pain perception, with a baseline response of 56 N and a half-maximal inhibitory concentration (C50) of 1.7 nmol/mL. The paper describes the mechanism as the attenuation of signal propagation and central nociceptive processing, requiring a Hill coefficient (gamma) of 1, and notes that this model captures the antinociceptive effect without establishing a clear dose-response relationship.
+> S-ketamine inhibits the pressure pain threshold via an inhibitory sigmoid Emax model, which the paper attributes to the attenuation of response through inhibition of signal propagation and central nociceptive processing. The model is characterized by a C50 of 1.7 nmol/mL and a gamma value of 1, with a baseline pressure pain threshold of 56 N.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Simons_2022`
 - **model family:** `sigmoid_emax`
@@ -57,6 +57,7 @@ Simons P et al., S-Ketamine oral thin film-Part 2: Popul…, Frontiers in pain r
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -68,5 +69,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bketamine%5D%20pd_Simons_2022_PPT&body=Drug%3A%20ketamine%0ARecord%3A%20pd_Simons_2022_PPT%0APaper%3A%20Simons_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ketamine/pd_Simons_2022_PPT%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bketamine%5D%20pd_Simons_2022_PPT&amp;body=Drug%3A%20ketamine%0ARecord%3A%20pd_Simons_2022_PPT%0APaper%3A%20Simons_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ketamine%2Fpd_Simons_2022_PPT%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Ketamine](drugs/toxin_ketamine/)</sub>

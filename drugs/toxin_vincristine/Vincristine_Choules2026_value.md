@@ -31,6 +31,8 @@ Choules MP, Desai A, Kovanda LL, Otsuka Y, Brüggemann RJ, Bonate PL. Physiologi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_vincristine fu_vincristine vss_vincristine kp_vincristine vmax_vincristine km_vincristine clr_vincristine clint_vincristine kout_peripheral_vincristine fu_tissue_vincristine fg_vincristine clb_vincristine theta_q43_category_vincristine theta_clint_cyp3a4_vincristine v_vincristine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Molecular weight | MW | 548.6 | g/mol |
@@ -48,6 +50,8 @@ Choules MP, Desai A, Kovanda LL, Otsuka Y, Brüggemann RJ, Bonate PL. Physiologi
 | theta_q43_category | theta_q43_category | 75 |  |
 | theta_clint_cyp3a4 | theta_clint_cyp3a4 | 0.0034 |  |
 | Vc70kg | V | 5.39 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_vincristine/Vincristine_Choules2026_value/Vincristine_Choules2026_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -196,5 +200,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvincristine%5D%20Vincristine_Choules2026_value&body=Drug%3A%20vincristine%0ARecord%3A%20Vincristine_Choules2026_value%0APaper%3A%20Choules_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_vincristine/Vincristine_Choules2026_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvincristine%5D%20Vincristine_Choules2026_value&amp;body=Drug%3A%20vincristine%0ARecord%3A%20Vincristine_Choules2026_value%0APaper%3A%20Choules_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_vincristine%2FVincristine_Choules2026_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 14:42 UTC</sub>

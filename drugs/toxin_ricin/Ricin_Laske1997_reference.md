@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Ricin&quot;,&quot;href&quot;:&quot;drugs/toxin_ricin/&quot;},{&quot;label&quot;:&quot;Laske_1997 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ricin_Hertler1989v2_reference&quot;,&quot;label&quot;:&quot;Hertler_1989_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ricin/Ricin_Hertler1989v2_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ricin_Kanellos1988_reference&quot;,&quot;label&quot;:&quot;Kanellos_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ricin/Ricin_Kanellos1988_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ricin_Schnell2003_reference&quot;,&quot;label&quot;:&quot;Schnell_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ricin/Ricin_Schnell2003_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ricin_Shah1993v2_reference&quot;,&quot;label&quot;:&quot;Shah_1993_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ricin/Ricin_Shah1993v2_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ricin_Kanellos1988_reference&quot;,&quot;label&quot;:&quot;Kanellos_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ricin/Ricin_Kanellos1988_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ricin_Schnell2003_reference&quot;,&quot;label&quot;:&quot;Schnell_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ricin/Ricin_Schnell2003_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ricin_Shah1993v2_reference&quot;,&quot;label&quot;:&quot;Shah_1993_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ricin/Ricin_Shah1993v2_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ricin_Hertler1989v2_reference&quot;,&quot;label&quot;:&quot;Hertler_1989_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ricin/Ricin_Hertler1989v2_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> disposition incomplete — retention function missing A1, A2 — TK_Retention cannot be filled.
 
 <div class="pk-model-meta" hidden drug="Ricin" model-id="Ricin_Laske1997_reference" status="needs_review" stale="false" population="patients with leptomeningeal spread of systemic neoplasia" measured-compound="454A12-rRA (recombinant ricin A chain immunotoxin)" parameterization="mechanistic" topology="retention"></div>
 
@@ -52,9 +52,13 @@ Laske DW, Muraszko KM, Oldfield EH, DeVroom HL, Sung C, Dedrick RL et al. Intrav
 
 ### Reviewer guidance
 
+**disposition incomplete — retention function missing A1, A2 — TK_Retention cannot be filled.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is ricin's own; they describe 454A12-rRA (recombinant ricin A chain immunotoxin). Extracted — 454A12-rRA (recombinant ricin A chain immunotoxin): t1/2α 44 minutes, t1/2γ 237 minutes.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has 454A12-rRA (anti-transferrin receptor antibody–recombinant ricin A chain immunotoxin), the second reading 454A12-rRA (recombinant ricin A chain immunotoxin); it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -145,6 +149,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

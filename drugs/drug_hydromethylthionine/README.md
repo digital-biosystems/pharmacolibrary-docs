@@ -13,9 +13,19 @@ Hydromethylthionine is an anti-dementia drug used to treat nervous system condit
 
 <small>⚠️ **Unverified** — written by `qwen3.8-27b` from general knowledge (no Wikidata entry found) and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| hydromethylthionine | parent | 285.409 | C16H19N3S | PubChem | [164695](https://pubchem.ncbi.nlm.nih.gov/compound/164695) | VanMaanen_2024_PAGE |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [VanMaanen_2024_PAGE_reference](drugs/drug_hydromethylthionine/Hydromethylthionine_VanMaanen2024_reference.md) | — | 1-compartment (no model) | 2 | Eline van Maanen et al., Time-dependent pharmacokinetics of hydr…, PAGE (2024) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -37,26 +47,24 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 13:37 | 8:05 | 0/0/0 | 3/0/0 | 0/0/0 | 162,431/11,579 | einfracz / qwen3.8-27b | 15 | 1/14 | 15/0 | 0 |
+| 2026-12-07 06:21 | 0:56 | 1/0/0 | 3/0/0 | 0/0/0 | 24,918/6,334 | einfracz / qwen3.8-27b | 15 | 1/14 | 15/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 193 matched, 55 returned
-- **screened:** 2  ·  **relevant:** 2
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 3  ·  **relevant:** 3
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `van_2026.pdf` | van Maanen E et al., Atypical population pharmacokinetics of…, British journal of clinical… (2026) | popPK | 10 | [10.1002/bcp.70539](https://doi.org/10.1002/bcp.70539) | [41917677](https://pubmed.ncbi.nlm.nih.gov/41917677) | Population PK (non-linear mixed effects) of HMT in humans is the paper's subject, but no numeric parameter values (CL, V, etc.) appear in the evidence — they presumably live in tables/figures not provided. |
-| `Burrows_1984.pdf` | Burrows GE, Methylene blue: effects and disposition…, Journal of veterinary pharm… (1984) | popPK | 8 | [10.1111/j.1365-2885.1984.tb00904.x](https://doi.org/10.1111/j.1365-2885.1984.tb00904.x) | [6492250](https://pubmed.ncbi.nlm.nih.gov/6492250) | The study reports the elimination rate constant for methylene blue (synonym for hydromethylthionine) in sheep, but clearance and volume values are not present in the provided text. |
-| `Peter_2000.pdf` | Peter C et al., Pharmacokinetics and organ distribution…, European journal of clinica… (2000) | popPK | 7 | [10.1007/s002280000124](https://doi.org/10.1007/s002280000124) | [10952480](https://pubmed.ncbi.nlm.nih.gov/10952480) | Study reports PK parameters (T1/2, AUC) for hydromethylthionine in humans, but lacks full compartmental parameters like CL and V. |
+| `VanMaanen_2024_PAGE.pdf` | Eline van Maanen et al., Time-dependent pharmacokinetics of hydr…, PAGE (2024) | popPK | 10 |  |  | The paper presents a population PK model for hydromethylthionine in humans with reported typical clearance values, although specific volumes and intercompartmental clearances are not explicitly listed in the abstract. |
 
-<sub>queue written 2026-10-13 13:37 UTC</sub>
+<sub>queue written 2026-12-07 06:20 UTC</sub>
 
 ## Screened and excluded
 
@@ -112,5 +120,5 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bhydromethylthionine%5D&body=Drug%3A%20hydromethylthionine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_hydromethylthionine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bhydromethylthionine%5D&amp;body=Drug%3A%20hydromethylthionine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_hydromethylthionine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 06:20 UTC</sub>

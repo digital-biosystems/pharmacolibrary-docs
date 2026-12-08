@@ -8,6 +8,14 @@
  "observables": [
   "central.C"
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Zhao_2026_2:other_prose",
+    "value_si": 0.695
+   }
+  ]
+ },
  "parameters": {
   "Cl": 7.305555555555556e-08,
   "F": 0.9,

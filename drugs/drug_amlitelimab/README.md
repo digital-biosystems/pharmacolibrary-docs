@@ -21,7 +21,7 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Tiraboschi_2025_PAGE_EASI](drugs/drug_amlitelimab/pd_Tiraboschi_2025_PAGE_EASI.md) | Eczema Area and Severity Index ← amlitelimab · indirect response — drug inhibits the production of Eczema Area and Severity Index | — | Gilles Tiraboschi et al., Population PK/PD Modeling to Predict Ef…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Tiraboschi_2025_PAGE_EASI](drugs/drug_amlitelimab/pd_Tiraboschi_2025_PAGE_EASI.md) | Eczema Area and Severity Index ← amlitelimab · indirect response — drug inhibits the production of Eczema Area and Severity Index | — | Gilles Tiraboschi et al., Population PK/PD Modeling to Predict Ef…, PAGE (2025) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -35,7 +35,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 01:50 | 0:06 | 0/0/0 | 0/1/0 | 0/0/0 | 7,876/1,100 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 01:50 | 0:06 | 0/0/0 | 1/0/0 | 0/0/0 | 7,876/1,100 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 

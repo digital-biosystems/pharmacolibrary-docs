@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper does not provide a pharmacodynamic mechanism or specific potency and rate values, as no full text is available. The record indicates levonorgestrel dose drives the incident depression response via a proportional stimulation effect, but lacks quantitative parameters such as EC50 or kout.
+> The model relates levonorgestrel dose to the time-to-event of incident depression, with the record indicating a proportional stimulation of the event rate. No mechanism or quantitative potency parameters (e.g., Imax, IC50, kout) are provided in the available excerpts.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Larsen_2024`
 - **model family:** `tte`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevonorgestrel%5D%20pd_Larsen_2024_incident_depression&body=Drug%3A%20levonorgestrel%0ARecord%3A%20pd_Larsen_2024_incident_depression%0APaper%3A%20Larsen_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_levonorgestrel/pd_Larsen_2024_incident_depression%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevonorgestrel%5D%20pd_Larsen_2024_incident_depression&amp;body=Drug%3A%20levonorgestrel%0ARecord%3A%20pd_Larsen_2024_incident_depression%0APaper%3A%20Larsen_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_levonorgestrel%2Fpd_Larsen_2024_incident_depression%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Levonorgestrel](drugs/toxin_levonorgestrel/)</sub>

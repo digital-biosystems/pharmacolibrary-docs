@@ -21,7 +21,7 @@ Varenicline is a nicotinic acetylcholine receptor partial agonist used to treat 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| varenicline | parent | 211.268 | C13H13N3 | DrugBank | [5310966](https://pubchem.ncbi.nlm.nih.gov/compound/5310966) | Faessel_2009, Fediuk_2021, Glatard_2019, Ravva_2009 |
+| varenicline | parent | 211.268 | C13H13N3 | DrugBank | [5310966](https://pubchem.ncbi.nlm.nih.gov/compound/5310966) | Faessel_2009, Fediuk_2021, Glatard_2016_PAGE, Glatard_2017_PAGE, Glatard_2019, Ravva_2009 |
 
 ## Start here
 
@@ -29,11 +29,19 @@ Varenicline is a nicotinic acetylcholine receptor partial agonist used to treat 
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Glatard_2016_PAGE · CL</text><circle cx="352.7" cy="30.0" r="4" fill="#78909c"><title>Glatard_2016_PAGE · CL: 8.51 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Glatard_2017_PAGE · CL</text><circle cx="352.7" cy="46.0" r="4" fill="#78909c"><title>Glatard_2017_PAGE · CL: 8.51 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Fediuk_2021 · CL/F</text><circle cx="382.0" cy="62.0" r="4" fill="#78909c"><title>Fediuk_2021 · CL/F: 12.5 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Glatard_2016_PAGE · V</text><circle cx="315.3" cy="30.0" r="4" fill="#78909c"><title>Glatard_2016_PAGE · V: 228 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Glatard_2017_PAGE · V</text><circle cx="315.3" cy="46.0" r="4" fill="#78909c"><title>Glatard_2017_PAGE · V: 228 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Fediuk_2021 · V/F</text><circle cx="317.3" cy="62.0" r="4" fill="#78909c"><title>Fediuk_2021 · V/F: 231 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Fediuk_2021_reference](drugs/drug_varenicline/Varenicline_Fediuk2021_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 (+4 cov.) | Fediuk DJ et al., Population pharmacokinetics and exposur…, CPT: pharmacometrics & syst… (2021) | [10.1002/psp4.12645](https://doi.org/10.1002/psp4.12645) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Glatard_2016_PAGE_reference](drugs/drug_varenicline/Varenicline_Glatard2016_reference.md) | — | 1-compartment (no model) | 3 | Anaïs Glatard et al., Influence of UGT2B7 polymorphism on var…, PAGE (2016) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Glatard_2017_PAGE_reference](drugs/drug_varenicline/Varenicline_Glatard2017_reference.md) | — | 1-compartment (no model) | 4 | Anais Glatard et al., Varenicline exposure is associated with…, PAGE (2017) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Faessel_2009_reference](drugs/drug_varenicline/Varenicline_Faessel2009_reference.md) | — | 1-compartment (no model) | 4 | Faessel H et al., Pharmacokinetics, safety, and tolerabil…, Clinical therapeutics (2009) | [10.1016/j.clinthera.2009.01.003](https://doi.org/10.1016/j.clinthera.2009.01.003) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: biomarker_kinetics_as_drug_pk</sub> | [Glatard_2019_reference](drugs/drug_varenicline/Varenicline_Glatard2019_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Glatard A et al., Influence of body weight and UGT2B7 pol…, European journal of clinica… (2019) | [10.1007/s00228-019-02662-9](https://doi.org/10.1007/s00228-019-02662-9) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Ravva_2009_reference](drugs/drug_varenicline/Varenicline_Ravva2009_reference.md) | — | 1-compartment (no model) | 8 | Ravva P et al., Population pharmacokinetic analysis of…, British journal of clinical… (2009) | [10.1111/j.1365-2125.2009.03520.x](https://doi.org/10.1111/j.1365-2125.2009.03520.x) |
@@ -56,9 +64,24 @@ Varenicline is a nicotinic acetylcholine receptor partial agonist used to treat 
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Lin_2023_virus_yield_2](drugs/drug_varenicline/pd_Lin_2023_virus_yield_2.md) | DENV-2 virus yield in A549 cells ← varenicline · inhibition effect | — | Lin CL et al., The Antiviral Activity of Varenicline a…, Biomedicines (2023) | [10.3390/biomedicines11102754](https://doi.org/10.3390/biomedicines11102754) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Lin_2023_virus_yield_3](drugs/drug_varenicline/pd_Lin_2023_virus_yield_3.md) | DENV-1 virus yield in Vero cells ← varenicline · inhibition effect | — | Lin CL et al., The Antiviral Activity of Varenicline a…, Biomedicines (2023) | [10.3390/biomedicines11102754](https://doi.org/10.3390/biomedicines11102754) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ravva_2015_craving](drugs/drug_varenicline/pd_Ravva_2015_craving.md) | craving ← varenicline · direct linear effect | — | Ravva P et al., Pharmacokinetic-pharmacodynamic modelin…, Nicotine & tobacco research… (2015) | [10.1093/ntr/ntu154](https://doi.org/10.1093/ntr/ntu154) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Glatard_2016_PAGE_abstinence](drugs/drug_varenicline/pd_Glatard_2016_PAGE_abstinence.md) | abstinence ← varenicline · categorical (graded) response model | — | Anaïs Glatard et al., Influence of UGT2B7 polymorphism on var…, PAGE (2016) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Glatard_2019_CO](drugs/drug_varenicline/pd_Glatard_2019_CO.md) | expired carbon monoxide ← varenicline · indirect response — drug stimulates the production of expired carbon monoxide | — | Glatard A et al., Influence of body weight and UGT2B7 pol…, European journal of clinica… (2019) | [10.1007/s00228-019-02662-9](https://doi.org/10.1007/s00228-019-02662-9) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 0.00).">in vitro</span> | [Lummis_2011_R_max](drugs/drug_varenicline/pd_Lummis_2011_R_max.md) | membrane potential-sensitive dye response (human 5-HT3 receptor) biomarker turnover ← varenicline | — | Lummis SC et al., Varenicline is a potent agonist of the…, The Journal of pharmacology… (2011) | [10.1124/jpet.111.185306](https://doi.org/10.1124/jpet.111.185306) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 0.00).">in vitro</span> | [Lummis_2011_R_max_2](drugs/drug_varenicline/pd_Lummis_2011_R_max_2.md) | membrane potential-sensitive dye response (mouse 5-HT3 receptor) biomarker turnover ← varenicline | — | Lummis SC et al., Varenicline is a potent agonist of the…, The Journal of pharmacology… (2011) | [10.1124/jpet.111.185306](https://doi.org/10.1124/jpet.111.185306) |
+
+## Pharmacogenomics (PGx)
+
+| status | gene | affects | mechanism | detail | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **UGT2B7** | `Q22` · Clearance | metabolism | [Glatard_2016_PAGE](drugs/drug_varenicline/pgx_Glatard_2016_PAGE_UGT2B7_Q22.md) | Anaïs Glatard et al., Influence of UGT2B7 polymorphism on var…, PAGE (2016) | — |
+| <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **UGT2B7** | `Q22` · clearance | metabolism | [Glatard_2017_PAGE](drugs/drug_varenicline/pgx_Glatard_2017_PAGE_UGT2B7_Q22.md) | Anais Glatard et al., Varenicline exposure is associated with…, PAGE (2017) | — |
+
+<details class="pk-legend"><summary>PGx evidence and model availability</summary><table><tbody><tr><td><span class="pk-badge pk-badge--green">quantitative</span></td><td>Phenotype/genotype-specific effect on a named model parameter (θ).</td></tr><tr><td><span class="pk-badge pk-badge--neutral">qualitative</span></td><td>Gene–drug association without a quantitative parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">guideline estimate</span></td><td>CPIC/DPWG-derived estimate, not a primary-paper estimate.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">safety allele</span></td><td>Adverse-reaction risk allele; no quantitative PK/PD parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--orange">needs review</span></td><td>the extraction is incomplete or inconsistent.</td></tr><tr><td><span class="pk-badge pk-badge--red">rejected</span></td><td>not accepted.</td></tr><tr><td><span class="pk-badge pk-badge--green">▶ simulatable</span></td><td>Phenotype-specific browser simulation and downloadable PGx model available.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">model only</span></td><td>PGx model available; browser simulation unavailable.</td></tr></tbody></table></details>
+
+<details class="legend">
+<summary>PGx field definitions</summary>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+</details>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -72,13 +95,13 @@ Varenicline is a nicotinic acetylcholine receptor partial agonist used to treat 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 07:14 | 0:15 | 1/3/0 | 17/0/0 | 0/0/0 | 6,035/1,233 | einfracz / qwen3.8-27b | 6 | 3/3 | 6/0 | 0 |
+| 2026-12-07 20:06 | 3:46 | 3/3/0 | 18/0/0 | 0/0/2 | 30,720/7,880 | einfracz / qwen3.8-27b | 6 | 3/3 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 23 matched, 20 returned
-- **screened:** 4  ·  **relevant:** 4
-- **records:** 4  ·  extracted 1  ·  needs review 0  ·  rejected 3  ·  stale 0
+- **screened:** 6  ·  **relevant:** 6
+- **records:** 6  ·  extracted 3  ·  needs review 0  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -87,9 +110,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Ravva_2015.pdf` | Ravva P et al., Pharmacokinetic-pharmacodynamic modelin…, Nicotine & tobacco research… (2015) | popPK | 8 | [10.1093/ntr/ntu154](https://doi.org/10.1093/ntr/ntu154) | [25145377](https://pubmed.ncbi.nlm.nih.gov/25145377) | The study is a PK/PD modeling study of varenicline in humans using a 2-compartment model, but the specific quantitative parameter values (CL, V, Q, etc.) are not explicitly listed in the provided abstract/evidence text. |
+| `Glatard_2016_PAGE.pdf` | Anaïs Glatard et al., Influence of UGT2B7 polymorphism on var…, PAGE (2016) | popPK | 10 |  |  | The paper is a population pharmacokinetic study of varenicline in humans that explicitly reports numeric values for clearance (8.51 L/h), volume of distribution (228 L), and absorption rate (0.98 h-1) in the results section. |
 
-<sub>queue written 2026-11-24 07:14 UTC</sub>
+<sub>queue written 2026-12-07 20:03 UTC</sub>
 
 ## Screened and excluded
 
@@ -130,4 +153,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvarenicline%5D&amp;body=Drug%3A%20varenicline%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_varenicline%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-24 07:12 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 20:03 UTC</sub>

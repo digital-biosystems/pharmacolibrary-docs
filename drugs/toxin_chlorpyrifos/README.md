@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Chlorpyrifos&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chlorpyrifos_Smith2010_reference&quot;,&quot;label&quot;:&quot;Smith_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpyrifos/Chlorpyrifos_Smith2010_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chlorpyrifos_Smith2010_reference&quot;,&quot;label&quot;:&quot;Smith_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpyrifos/Chlorpyrifos_Smith2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Chlorpyrifos
 
@@ -45,7 +45,7 @@ LC50: 560 mg/m3 over 4 hours (Inhalation, Rat)
 
 ## Start here
 
-> **Smith_2010_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> rats. [Run it in the simulator](drugs/toxin_chlorpyrifos/Chlorpyrifos_Smith2010_reference.md?tab=Simulation) · [record](drugs/toxin_chlorpyrifos/Chlorpyrifos_Smith2010_reference.md)
+> **Smith_2010_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> rats. [Run it in the simulator](drugs/toxin_chlorpyrifos/Chlorpyrifos_Smith2010_reference.md?tab=Simulation) · [record](drugs/toxin_chlorpyrifos/Chlorpyrifos_Smith2010_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -53,7 +53,7 @@ LC50: 560 mg/m3 over 4 hours (Inhalation, Rat)
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Smith_2010_reference](drugs/toxin_chlorpyrifos/Chlorpyrifos_Smith2010_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Smith JN et al., Pharmacokinetics of the chlorpyrifos me…, Toxicological sciences : an… (2010) | [10.1093/toxsci/kfp283](https://doi.org/10.1093/toxsci/kfp283) |
+| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: cross_check_disputed</sub> | [Smith_2010_reference](drugs/toxin_chlorpyrifos/Chlorpyrifos_Smith2010_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Smith JN et al., Pharmacokinetics of the chlorpyrifos me…, Toxicological sciences : an… (2010) | [10.1093/toxsci/kfp283](https://doi.org/10.1093/toxsci/kfp283) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no kinetic quantity — no half-life, rate constant, volume or clearance (exposur…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Algharably_2023_reference](drugs/toxin_chlorpyrifos/Chlorpyrifos_Algharably2023_reference.md) | — | 1-compartment (no model) | 2 | Algharably EA et al., Prediction of in vivo prenatal chlorpyr…, Frontiers in pharmacology (2023) | [10.3389/fphar.2023.1136174](https://doi.org/10.3389/fphar.2023.1136174) |
 | <span class="pk-rf" hidden data-species="other animal" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Cid_1995_reference](drugs/toxin_chlorpyrifos/Chlorpyrifos_Cid1995_reference.md) | — | 1-compartment (no model) | 0 | Cid Montañés J et al., Bioconcentration of chlorpyrifos by the…, Environmental pollution (Ba… (1995) | [10.1016/0269-7491(95)91437-p](https://doi.org/10.1016/0269-7491(95)91437-p) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no kinetic quantity — no half-life, rate constant, volume or clearance (exposur…</sub> | [Galea_2015_reference](drugs/toxin_chlorpyrifos/Chlorpyrifos_Galea2015_reference.md) | — | 1-compartment (no model) | 2 | Galea KS et al., Comparison of residents' pesticide expo…, Regulatory toxicology and p… (2015) | [10.1016/j.yrtph.2015.09.012](https://doi.org/10.1016/j.yrtph.2015.09.012) |
@@ -90,7 +90,7 @@ LC50: 560 mg/m3 over 4 hours (Inhalation, Rat)
 
 | status | gene | affects | mechanism | detail | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from keyword rules on the title and abstract — no LLM answer yet).">mouse</span> | **APOE** | `Q100` — no parameter target — an association/risk finding, not a parameter shift | target | [Guardia-Escote_2018](drugs/toxin_chlorpyrifos/pgx_Guardia_Escote_2018_APOE_Q100.md) | Guardia-Escote L et al., Postnatal exposure to chlorpyrifos prod…, Food and chemical toxicolog… (2018) | [10.1016/j.fct.2018.09.069](https://doi.org/10.1016/j.fct.2018.09.069) |
+| <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">mouse</span> | **APOE** | `Q100` — no parameter target — an association/risk finding, not a parameter shift | target | [Guardia-Escote_2018](drugs/toxin_chlorpyrifos/pgx_Guardia_Escote_2018_APOE_Q100.md) | Guardia-Escote L et al., Postnatal exposure to chlorpyrifos prod…, Food and chemical toxicolog… (2018) | [10.1016/j.fct.2018.09.069](https://doi.org/10.1016/j.fct.2018.09.069) |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span> | **PON1** | `Q27` · CL/F | metabolism | [Marsillach_2016](drugs/toxin_chlorpyrifos/pgx_Marsillach_2016_PON1_Q27.md) | Marsillach J et al., Paraoxonase-1 and Early-Life Environmen…, Annals of global health (2016) | [10.1016/j.aogh.2016.01.009](https://doi.org/10.1016/j.aogh.2016.01.009) |
 
 <details class="pk-legend"><summary>PGx evidence and model availability</summary><table><tbody><tr><td><span class="pk-badge pk-badge--green">quantitative</span></td><td>Phenotype/genotype-specific effect on a named model parameter (θ).</td></tr><tr><td><span class="pk-badge pk-badge--neutral">qualitative</span></td><td>Gene–drug association without a quantitative parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">guideline estimate</span></td><td>CPIC/DPWG-derived estimate, not a primary-paper estimate.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">safety allele</span></td><td>Adverse-reaction risk allele; no quantitative PK/PD parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--orange">needs review</span></td><td>the extraction is incomplete or inconsistent.</td></tr><tr><td><span class="pk-badge pk-badge--red">rejected</span></td><td>not accepted.</td></tr><tr><td><span class="pk-badge pk-badge--green">▶ simulatable</span></td><td>Phenotype-specific browser simulation and downloadable PGx model available.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">model only</span></td><td>PGx model available; browser simulation unavailable.</td></tr></tbody></table></details>
@@ -99,6 +99,15 @@ LC50: 560 mg/m3 over 4 hours (Inhalation, Rat)
 <summary>PGx field definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=chlorpyrifos).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: APOE (target), PON1 (metabolism).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -118,7 +127,7 @@ LC50: 560 mg/m3 over 4 hours (Inhalation, Rat)
 
 - **PubMed hits:** 1150 matched, 229 returned
 - **screened:** 11  ·  **relevant:** 11
-- **records:** 13  ·  extracted 1  ·  needs review 0  ·  rejected 12  ·  stale 0
+- **records:** 13  ·  extracted 0  ·  needs review 1  ·  rejected 12  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

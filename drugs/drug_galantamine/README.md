@@ -20,7 +20,7 @@ Galantamine is an acetylcholinesterase inhibitor used to treat Alzheimer's disea
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| galantamine | parent | 287.353 | C17H21NO3 | DrugBank | [9651](https://pubchem.ncbi.nlm.nih.gov/compound/9651) | Mihailova_1986, Piotrovsky_2003 |
+| galantamine | parent | 287.353 | C17H21NO3 | DrugBank | [9651](https://pubchem.ncbi.nlm.nih.gov/compound/9651) | Mihailova_1986, Piotrovsky_2003, Tjollyn_2016_PAGE |
 
 ## popPK records
 
@@ -28,6 +28,7 @@ Galantamine is an acetylcholinesterase inhibitor used to treat Alzheimer's disea
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Mihailova_1986_reference](drugs/drug_galantamine/Galantamine_Mihailova1986_reference.md) | — | 1-compartment (no model) | 0 | Mihailova D et al., Pharmacokinetics of galanthamine hydrob…, Pharmacology (1986) | [10.1159/000138184](https://doi.org/10.1159/000138184) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Piotrovsky_2003_reference](drugs/drug_galantamine/Galantamine_Piotrovsky2003_reference.md) | — | 1-compartment (no model) | 2 | Piotrovsky V et al., Galantamine population pharmacokinetics…, Journal of clinical pharmac… (2003) | — |
+| <span class="pk-rf" hidden data-species="rabbit" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Tjollyn_2016_PAGE_reference](drugs/drug_galantamine/Galantamine_Tjollyn2016_reference.md) | — | 1-compartment (no model) | 1 | H. T’jollyn et al., Pharmacokinetics of galantamine in plas…, PAGE (2016) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -41,26 +42,24 @@ Galantamine is an acetylcholinesterase inhibitor used to treat Alzheimer's disea
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 13:27 | 1:31 | 0/2/0 | 0/0/0 | 0/0/0 | 112,775/5,442 | einfracz / qwen3.8-27b | 9 | 0/9 | 9/0 | 0 |
+| 2026-12-07 18:59 | 0:27 | 0/3/0 | 0/0/0 | 0/0/0 | 11,091/3,431 | einfracz / qwen3.8-27b | 9 | 0/9 | 9/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 27 matched, 20 returned
-- **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **screened:** 3  ·  **relevant:** 3
+- **records:** 3  ·  extracted 0  ·  needs review 0  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Piotrovsky_2003.pdf` | Piotrovsky V et al., Galantamine population pharmacokinetics…, Journal of clinical pharmac… (2003) | popPK | 10 |  | [12751272](https://pubmed.ncbi.nlm.nih.gov/12751272) | Population PK (NONMEM) of galantamine with numeric CL values (14.8/12.4 L/h) reported in abstract; full parameter set may be in tables/supplements. |
-| `Mihailova_1986.pdf` | Mihailova D et al., Pharmacokinetics of galanthamine hydrob…, Pharmacology (1986) | popPK | 9 | [10.1159/000138184](https://doi.org/10.1159/000138184) | [3725886](https://pubmed.ncbi.nlm.nih.gov/3725886) | Original PK study in rats reporting t½, Vd, CL, and bioavailability values directly in the abstract. |
-| `Hing_2005.pdf` | Hing JP et al., Pharmacokinetic simulation for switchin…, Current medical research an… (2005) | popPK | 7 | [10.1185/030079905X38213](https://doi.org/10.1185/030079905X38213) | [15899095](https://pubmed.ncbi.nlm.nih.gov/15899095) | Population PK simulation for galantamine IR/ER in AD patients, but numeric model parameters (CL, V, ka) are not shown in the abstract, likely in figures/supplementary material. |
+| `Tjollyn_2016_PAGE.pdf` | H. T’jollyn et al., Pharmacokinetics of galantamine in plas…, PAGE (2016) | popPK | 10 |  |  | Study reports population PK model parameters for galantamine in rabbits, including specific numeric ranges for bioavailability and absorption rate constants. |
 
-<sub>queue written 2026-10-13 13:25 UTC</sub>
+<sub>queue written 2026-12-07 18:59 UTC</sub>
 
 ## Screened and excluded
 
@@ -89,5 +88,5 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bgalantamine%5D&body=Drug%3A%20galantamine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_galantamine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 01:57 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgalantamine%5D&amp;body=Drug%3A%20galantamine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_galantamine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 18:59 UTC</sub>

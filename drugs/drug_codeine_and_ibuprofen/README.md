@@ -13,6 +13,23 @@ This combination product is an opioid analgesic mixed with a non-steroidal anti-
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q10417385](https://www.wikidata.org/wiki/Q10417385) and the WHO ATC classification; not checked by a person.</small>
 
+## Combination simulation
+
+Simulated as 2 **independent components** from separately published models; no pharmacokinetic interaction is modelled. <span class="pk-badge pk-badge--orange">Needs review</span>
+
+| component | model | review | population | dose (mg) | dose source |
+|---|---|---|---|---|---|
+| codeine | [Codeine_KuKanich2016_reference](drugs/drug_codeine/Codeine_KuKanich2016_reference.md) | <span class="pk-badge pk-badge--orange">Needs review</span> | review reference | 100 | component ddd |
+| ibuprofen | [Ibuprofen_Morse2022_estimate](drugs/drug_ibuprofen/Ibuprofen_Morse2022_estimate.md) | <span class="pk-badge pk-badge--orange">Needs review</span> | healthy adults | 1000 | paper |
+
+
+- population differs: healthy adults vs review reference
+- doses not from the product label: codeine component_ddd, ibuprofen paper
+- shared metabolic or transport pathway (DrugBank roles, no magnitude): CYP3A4, UGT2B4, UGT2B7
+- needs review: codeine, ibuprofen
+
+[Open the combination simulation](drugs/drug_codeine_and_ibuprofen/combination.md)
+
 ## popPK records
 
 _not available_
@@ -68,5 +85,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcodeine_and_ibuprofen%5D&body=Drug%3A%20codeine_and_ibuprofen%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_codeine_and_ibuprofen/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcodeine_and_ibuprofen%5D&amp;body=Drug%3A%20codeine_and_ibuprofen%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_codeine_and_ibuprofen%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

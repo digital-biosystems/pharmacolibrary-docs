@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;2,4,5-Trichlorophenoxyacetic acid&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_245TrichlorophenoxyaceticAcid_Young1981_reference&quot;,&quot;label&quot;:&quot;Young_1981_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_245_trichlorophenoxyacetic_acid/D_245TrichlorophenoxyaceticAcid_Young1981_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_245TrichlorophenoxyaceticAcid_Young1981_reference&quot;,&quot;label&quot;:&quot;Young_1981_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_245_trichlorophenoxyacetic_acid/D_245TrichlorophenoxyaceticAcid_Young1981_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # 2,4,5-Trichlorophenoxyacetic acid
 
@@ -31,7 +31,7 @@
 
 ## Start here
 
-> **Young_1981_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> rats. [Run it in the simulator](drugs/toxin_245_trichlorophenoxyacetic_acid/D_245TrichlorophenoxyaceticAcid_Young1981_reference.md?tab=Simulation) · [record](drugs/toxin_245_trichlorophenoxyacetic_acid/D_245TrichlorophenoxyaceticAcid_Young1981_reference.md)
+> **Young_1981_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> rats. [Run it in the simulator](drugs/toxin_245_trichlorophenoxyacetic_acid/D_245TrichlorophenoxyaceticAcid_Young1981_reference.md?tab=Simulation) · [record](drugs/toxin_245_trichlorophenoxyacetic_acid/D_245TrichlorophenoxyaceticAcid_Young1981_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -39,7 +39,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Young_1981_reference](drugs/toxin_245_trichlorophenoxyacetic_acid/D_245TrichlorophenoxyaceticAcid_Young1981_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | Young JD et al., Pharmacokinetics of 2,4,5-T PGBE ester…, Journal of toxicology and e… (1981) | [10.1080/15287398109530078](https://doi.org/10.1080/15287398109530078) |
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: cross_check_disputed</sub> | [Young_1981_reference](drugs/toxin_245_trichlorophenoxyacetic_acid/D_245TrichlorophenoxyaceticAcid_Young1981_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | Young JD et al., Pharmacokinetics of 2,4,5-T PGBE ester…, Journal of toxicology and e… (1981) | [10.1080/15287398109530078](https://doi.org/10.1080/15287398109530078) |
 | <span class="pk-rf" hidden data-species="fish" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Guarino_1977_reference](drugs/toxin_245_trichlorophenoxyacetic_acid/D_245TrichlorophenoxyaceticAcid_Guarino1977_reference.md) | — | 1-compartment (no model) | 0 | Guarino AM et al., Fate and distribution of the herbicides…, Xenobiotica; the fate of fo… (1977) | [10.3109/00498257709038684](https://doi.org/10.3109/00498257709038684) |
 | <span class="pk-rf" hidden data-species="rabbit" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Kim_1993_reference](drugs/toxin_245_trichlorophenoxyacetic_acid/D_245TrichlorophenoxyaceticAcid_Kim1993_reference.md) | — | 1-compartment (no model) | 2 | Kim CS et al., Transport of 2,4,5-trichlorophenoxyacet…, The Journal of pharmacology… (1993) | — |
 
@@ -61,7 +61,7 @@
 
 - **PubMed hits:** 28 matched, 28 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 1  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

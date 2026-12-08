@@ -172,7 +172,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['jiaf279-T2:row5:col2', 'jiaf279-T2:row5:col3'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['jiaf279-T2:row7:col2', 'jiaf279-T2:row7:col3'] |
 | C5_unit_missing_Q66 | fail | [mass] / [time] |  | ['jiaf279-T2:row3:col2', 'jiaf279-T2:row3:col3'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 5.16 | ['jiaf279-T2:row17:col2', 'jiaf279-T2:row17:col3'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 10.7 | ['jiaf279-T2:row15:col2', 'jiaf279-T2:row15:col3'] |
 | C8_topology | fail | ontology-linked transfer parameter on every edge | ['none', 'none'] |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 5.16 L/h | ['jiaf279-T2:row17:col2', 'jiaf279-T2:row17:col3'] |
 | C9_phys_window_Q23 | pass | clearance within physiological range | 10.7 L/h | ['jiaf279-T2:row15:col2', 'jiaf279-T2:row15:col3'] |
@@ -200,5 +200,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfosravuconazole%5D%20Fosravuconazole_Chu2025_reference&body=Drug%3A%20fosravuconazole%0ARecord%3A%20Fosravuconazole_Chu2025_reference%0APaper%3A%20Chu_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_fosravuconazole/Fosravuconazole_Chu2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfosravuconazole%5D%20Fosravuconazole_Chu2025_reference&amp;body=Drug%3A%20fosravuconazole%0ARecord%3A%20Fosravuconazole_Chu2025_reference%0APaper%3A%20Chu_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fosravuconazole%2FFosravuconazole_Chu2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 22:14 UTC</sub>

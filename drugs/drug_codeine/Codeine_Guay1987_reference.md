@@ -44,7 +44,7 @@ Guay DR, Awni WM, Halstenson CE, Findlay JW, Opsahl JA, Abraham PA et al. Pharma
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.714). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.533). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,7 +58,7 @@ Guay DR, Awni WM, Halstenson CE, Findlay JW, Opsahl JA, Abraham PA et al. Pharma
 
 Extracted — codeine: CL 15.3 mL/min/kg, V 6 L/kg.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q18: this record has none, the second reading 855; it also differs on 3 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q21: this record has 19, the second reading none; it also differs on 6 more fields. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -83,20 +83,23 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.714 (10/14 fields) | 4 |
+| `gpt-oss-120b` | partly confirmed | 0.533 (8/15 fields) | 7 |
 
-<details><summary>4 field discrepancies</summary>
+<details><summary>7 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `values[Q18]` |  | 855 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q21]` | 19 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q32]` | 179.3 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q352]` | 6.0 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q40]` | 77.2 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q57]` | 4.5 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q72]` |  | 5.6 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q75]` |  | 179.3 | only_one_extracted |
 
 </details>
 
@@ -152,10 +155,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_codeine/Codeine_Guay1987_reference/Codeine_Guay1987_reference_matlab_simbio.zip" download>Codeine_Guay1987_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_codeine/Codeine_Guay1987_reference/Codeine_Guay1987_reference_sbml.zip" download>Codeine_Guay1987_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_codeine/Codeine_Guay1987_reference/Codeine_Guay1987_reference_cellml.zip" download>Codeine_Guay1987_reference_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_codeine/Codeine_Guay1987_reference/Codeine_Guay1987_reference_nlmixr2.zip" download>Codeine_Guay1987_reference_nlmixr2.zip</a> <span class="pk-size">(2.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface

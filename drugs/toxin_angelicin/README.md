@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Angelicin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Angelicin_Li2026_reference&quot;,&quot;label&quot;:&quot;Li_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_angelicin/Angelicin_Li2026_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Angelicin_Li2026_reference&quot;,&quot;label&quot;:&quot;Li_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_angelicin/Angelicin_Li2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Angelicin
 
@@ -31,7 +31,7 @@ Angelicin is found in coriander. Angelicin is a constituent of roots and leaves 
 
 ## Start here
 
-> **Li_2026_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> healthy female volunteers, n = 12. [Run it in the simulator](drugs/toxin_angelicin/Angelicin_Li2026_reference.md?tab=Simulation) · [record](drugs/toxin_angelicin/Angelicin_Li2026_reference.md)
+> **Li_2026_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> healthy female volunteers, n = 12. [Run it in the simulator](drugs/toxin_angelicin/Angelicin_Li2026_reference.md?tab=Simulation) · [record](drugs/toxin_angelicin/Angelicin_Li2026_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -39,7 +39,7 @@ Angelicin is found in coriander. Angelicin is a constituent of roots and leaves 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Li_2026_reference](drugs/toxin_angelicin/Angelicin_Li2026_reference.md) | ▶ model + simulator | retention, 1 pool | 3 | Li Z et al., Pharmacokinetic Study of Five Lead Comp…, Journal of separation scien… (2026) | [10.1002/jssc.70475](https://doi.org/10.1002/jssc.70475) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Li_2026_reference](drugs/toxin_angelicin/Angelicin_Li2026_reference.md) | ▶ model + simulator | retention, 1 pool | 3 | Li Z et al., Pharmacokinetic Study of Five Lead Comp…, Journal of separation scien… (2026) | [10.1002/jssc.70475](https://doi.org/10.1002/jssc.70475) |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Gao_2021_reference](drugs/toxin_angelicin/Angelicin_Gao2021_reference.md) | — | 1-compartment (no model) | 0 | Gao Y et al., [Pharmacokinetic characteristics of pso…, Zhongguo Zhong yao za zhi =… (2021) | [10.19540/j.cnki.cjcmm.20210318.202](https://doi.org/10.19540/j.cnki.cjcmm.20210318.202) |
 | <span class="pk-rf" hidden data-species="dog" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Li_2025_2_reference](drugs/toxin_angelicin/Angelicin_Li2025v2_reference.md) | — | 1-compartment (no model) | 0 | Li SP et al., [Pharmacokinetics of three pairs isomer…, Zhongguo Zhong yao za zhi =… (2025) | [10.19540/j.cnki.cjcmm.20250918.201](https://doi.org/10.19540/j.cnki.cjcmm.20250918.201) |
 
@@ -47,8 +47,8 @@ Angelicin is found in coriander. Angelicin is a constituent of roots and leaves 
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Calcagno_2002_feeding_deterrency_activity](drugs/toxin_angelicin/pd_Calcagno_2002_feeding_deterrency_activity.md) | feeding deterrency activity ← angelicin · direct sigmoid Emax (Hill) effect | — | Calcagno MP et al., Evaluation of synergism in the feeding…, Journal of chemical ecology (2002) | [10.1023/a:1013575121691](https://doi.org/10.1023/a:1013575121691) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Rahman_2012_cellular_cytotoxicity](drugs/toxin_angelicin/pd_Rahman_2012_cellular_cytotoxicity.md) | cellular cytotoxicity ← angelicin · inhibition effect | — | Rahman MA et al., Angelicin induces apoptosis through int…, Molecular and cellular bioc… (2012) | [10.1007/s11010-012-1372-1](https://doi.org/10.1007/s11010-012-1372-1) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">other animal</span> | [Calcagno_2002_feeding_deterrency_activity](drugs/toxin_angelicin/pd_Calcagno_2002_feeding_deterrency_activity.md) | feeding deterrency activity ← angelicin · direct sigmoid Emax (Hill) effect | — | Calcagno MP et al., Evaluation of synergism in the feeding…, Journal of chemical ecology (2002) | [10.1023/a:1013575121691](https://doi.org/10.1023/a:1013575121691) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Rahman_2012_cellular_cytotoxicity](drugs/toxin_angelicin/pd_Rahman_2012_cellular_cytotoxicity.md) | cellular cytotoxicity ← angelicin · inhibition effect | — | Rahman MA et al., Angelicin induces apoptosis through int…, Molecular and cellular bioc… (2012) | [10.1007/s11010-012-1372-1](https://doi.org/10.1007/s11010-012-1372-1) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

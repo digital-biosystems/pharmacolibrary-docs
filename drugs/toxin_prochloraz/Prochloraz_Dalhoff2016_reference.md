@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Record rejected because it contains no kinetic parameters, only summary statistics for prochloraz exposure.
 
 <div class="pk-model-meta" hidden drug="Prochloraz" model-id="Prochloraz_Dalhoff2016_reference" status="rejected" stale="false" population="Daphnia magna" measured-compound="Prochloraz" parameterization="mechanistic" topology="1C"></div>
 
@@ -51,9 +51,13 @@ Dalhoff K, Gottardi M, Kretschmann A, Cedergreen N. What causes the difference i
 
 ### Reviewer guidance
 
+**Record rejected because it contains no kinetic parameters, only summary statistics for prochloraz exposure.**
+
+The abstract provided exposure duration (18 h) and internal concentration (22.7 μmol/kg w.w.), but lacked half-life, rate constants, or clearance. Consequently, the model structure cannot support pharmacokinetic simulation of prochloraz elimination. These outcome metrics are not sufficient to define the absorption or distribution kinetics. Extracted — prochloraz: AUCt 18 h, Vnorm 22.7 μmolkg(-1)w.w..
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of dt95: this record has none, the second reading none; it also differs on 4 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;favipiravir&quot;,&quot;href&quot;:&quot;drugs/drug_favipiravir/&quot;},{&quot;label&quot;:&quot;Pertinez_2021 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Favipiravir_Irie2023_reference&quot;,&quot;label&quot;:&quot;Irie_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_favipiravir/Favipiravir_Irie2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Favipiravir_Prasanchaimontri2024_arithmetic_mean&quot;,&quot;label&quot;:&quot;Prasanchaimontri_2024_arithmetic_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_favipiravir/Favipiravir_Prasanchaimontri2024_arithmetic_mean.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Favipiravir_Prasanchaimontri2024_geometric_mean&quot;,&quot;label&quot;:&quot;Prasanchaimontri_2024_geometric_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_favipiravir/Favipiravir_Prasanchaimontri2024_geometric_mean.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Favipiravir_Agyeman2026_reference&quot;,&quot;label&quot;:&quot;Agyeman_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_favipiravir/Favipiravir_Agyeman2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Favipiravir_Pertinez2021_reference&quot;,&quot;label&quot;:&quot;Pertinez_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_favipiravir/Favipiravir_Pertinez2021_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Erameh_2026_Ct&quot;,&quot;label&quot;:&quot;Erameh_2026 \u00b7 Ct&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_favipiravir/pd_Erameh_2026_Ct.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Favipiravir_Irie2023_reference&quot;,&quot;label&quot;:&quot;Irie_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_favipiravir/Favipiravir_Irie2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Favipiravir_Prasanchaimontri2024_arithmetic_mean&quot;,&quot;label&quot;:&quot;Prasanchaimontri_2024_arithmetic_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_favipiravir/Favipiravir_Prasanchaimontri2024_arithmetic_mean.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Favipiravir_Prasanchaimontri2024_geometric_mean&quot;,&quot;label&quot;:&quot;Prasanchaimontri_2024_geometric_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_favipiravir/Favipiravir_Prasanchaimontri2024_geometric_mean.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Favipiravir_Agyeman2026_reference&quot;,&quot;label&quot;:&quot;Agyeman_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_favipiravir/Favipiravir_Agyeman2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Favipiravir_Cheng2023_reference&quot;,&quot;label&quot;:&quot;Cheng_2023_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_favipiravir/Favipiravir_Cheng2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Erameh_2026_Ct&quot;,&quot;label&quot;:&quot;Erameh_2026 \u00b7 Ct&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_favipiravir/pd_Erameh_2026_Ct.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # favipiravir — `Favipiravir_Pertinez2021_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
 
-> T3_output_variable; t3_topology_template (+1 more).
+> model_quarantined: core parameter(s) left to base-class default: Cl; t3_output_variable (+2 more).
 
-<div class="pk-model-meta" hidden drug="favipiravir" model-id="Favipiravir_Pertinez2021_reference" status="rejected" stale="false" population="Chinese patients" measured-compound="favipiravir ribofuranosyl-5′-triphosphate (FAVI-RTP)" parameterization="apparent" topology="parent_metabolite"></div>
+<div class="pk-model-meta" hidden drug="favipiravir" model-id="Favipiravir_Pertinez2021_reference" status="model_quarantined" stale="false" population="Chinese patients" measured-compound="favipiravir ribofuranosyl-5′-triphosphate (FAVI-RTP)" parameterization="apparent" topology="parent_metabolite"></div>
 
 ## Citation
 Pertinez H, Rajoli RKR, Khoo SH, Owen A. Pharmacokinetic modelling to estimate intracellular favipiravir ribofuranosyl-5'-triphosphate exposure to support posology for SARS-CoV-2. The Journal of antimicrobial chemotherapy 76(8):2121–2128 (2021).
@@ -29,20 +29,17 @@ Pertinez H, Rajoli RKR, Khoo SH, Owen A. Pharmacokinetic modelling to estimate i
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CLm/F, V/F, Vm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 7 extracted.  
-**Availability:** Model and browser simulation available in **Models** and **Simulation**.
-
-<figure class="pk-models-diagram"><img src="drugs/drug_favipiravir/Favipiravir_Pertinez2021_reference/Favipiravir_Pertinez2021_reference.svg" alt="Favipiravir_Pertinez2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
+**Parameters:** 6 extracted.  
+**Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kfm_favipiravir_ribofuranosyl_5_triphosphate_favi_rtp kel_favipiravir_ribofuranosyl_5_triphosphate_favi_rtp fab_favipiravir_ribofuranosyl_5_triphosphate_favi_rtp kabs_favipiravir_ribofuranosyl_5_triphosphate_favi_rtp clm_f_favipiravir_ribofuranosyl_5_triphosphate_favi_rtp vm_f_favipiravir_ribofuranosyl_5_triphosphate_favi_rtp v_f_favipiravir_ribofuranosyl_5_triphosphate_favi_rtp"></div>
+<div class="pk-prov-rows" hidden data-keys="kel_favipiravir_ribofuranosyl_5_triphosphate_favi_rtp fab_favipiravir_ribofuranosyl_5_triphosphate_favi_rtp kabs_favipiravir_ribofuranosyl_5_triphosphate_favi_rtp clm_f_favipiravir_ribofuranosyl_5_triphosphate_favi_rtp vm_f_favipiravir_ribofuranosyl_5_triphosphate_favi_rtp v_f_favipiravir_ribofuranosyl_5_triphosphate_favi_rtp"></div>
 
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
-| kin (h−1) | kfm | 0.048 | h−1 | 15.3 |  |
-| kout (h−1) | kel | 0.105 | h−1 | 14.3 |  |
+| kout (h−1) | kel | 0.126 | h−1 | 14.3 |  |
 | F (apparent, fractional) | Fab | 1 | apparent, fractional |  | 0.0921 (None% RSE) |
 | ka (h−1) | kabs | 1.5 | h−1 |  | 1.05 (None% RSE) |
 | CL/F (L/h) | CLm/F | 2.96 | L/h |  | 0.274 (None% RSE) |
@@ -53,7 +50,7 @@ Pertinez H, Rajoli RKR, Khoo SH, Owen A. Pharmacokinetic modelling to estimate i
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by qwen3.8-27b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by qwen3.8-27b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,9 +60,9 @@ Pertinez H, Rajoli RKR, Khoo SH, Owen A. Pharmacokinetic modelling to estimate i
 
 ### Reviewer guidance
 
-**T3_output_variable; t3_topology_template (+1 more).**
+**model_quarantined: core parameter(s) left to base-class default: Cl; t3_output_variable (+2 more).**
 
-A reported unit could not be converted (Fab), so that value has no SI equivalent. Extracted — favipiravir ribofuranosyl-5′-triphosphate (FAVI-RTP): kfm 0.048 h−1, kel 0.105 h−1, V/F 22.1 L; favipiravir: Fab 1 apparent, fractional, kabs 1.5 h−1, CLm/F 2.96 L/h, Vm/F 37.1 L.
+A reported unit could not be converted (Fab), so that value has no SI equivalent. Extracted — favipiravir ribofuranosyl-5′-triphosphate (FAVI-RTP): kel 0.126 h−1, V/F 22.1 L; favipiravir: Fab 1 apparent, fractional, kabs 1.5 h−1, CLm/F 2.96 L/h, Vm/F 37.1 L.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which molecule was measured: this record has favipiravir ribofuranosyl-5′-triphosphate (FAVI-RTP), the second reading favipiravir ribofuranosyl-5'-triphosphate; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -75,8 +72,7 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which mo
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source | IIV |
 |---|---|---|---|---|---|---|---|---|---|---|
-| kin (h−1) | `Q305` · kfm | 0.048 | h−1 | 1.333e-05 | 1/s | 1/h | 15.3 | exact (1) | dkab135-T2:row0:col3, dkab135-T2:row0:col4, dkab135-T2:row0:col6, dkab135-T2:row0:col7, dkab135-T2:row0:col9, dkab135-T2:row0:col10, dkab135-T2:row0:col12, dkab135-T2:row0:col13 |  |
-| kout (h−1) | `Q47` · kel | 0.105 | h−1 | 2.917e-05 | 1/s | 1/h | 14.3 | exact (1) | dkab135-T2:row1:col3, dkab135-T2:row1:col4, dkab135-T2:row1:col6, dkab135-T2:row1:col7, dkab135-T2:row1:col9, dkab135-T2:row1:col10, dkab135-T2:row1:col12, dkab135-T2:row1:col13 |  |
+| kout (h−1) | `Q47` · kel | 0.126 | h−1 | 3.5e-05 | 1/s | 1/h | 14.3 | exact (1) | dkab135-T2:row1:col3, dkab135-T2:row1:col4, dkab135-T2:row1:col6, dkab135-T2:row1:col7, dkab135-T2:row1:col9, dkab135-T2:row1:col10, dkab135-T2:row1:col12, dkab135-T2:row1:col13 |  |
 | F (apparent, fractional) | `Q40` · Fab | 1 | apparent, fractional |  |  |  |  | exact (1) | Pertinez_2021_table_1:row0:col1 | 0.0921 (None% RSE) |
 | ka (h−1) | `Q49` · kabs | 1.5 | h−1 | 0.0004167 | 1/s | 1/h |  | exact (1) | Pertinez_2021_table_1:row1:col1 | 1.05 (None% RSE) |
 | CL/F (L/h) | `Q351` · CLm/F | 2.96 | L/h | 8.222e-07 | m3/s | l/h |  | exact (1) | Pertinez_2021_table_1:row2:col1 | 0.274 (None% RSE) |
@@ -90,24 +86,22 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which mo
 
 ## Departures & gaps
 
-**Deviations:**
-- `defaulted_parameters`: ['Tlag']
-- `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
-
 **Interpretation flags:**
 - table section iiv: 'F (apparent, fractional)' routed out of structural estimates ('Inter-individual variance (ω2, log parameters)')
 - table section iiv: 'ka (h−1)' routed out of structural estimates ('Inter-individual variance (ω2, log parameters)')
 - table section iiv: 'CL/F (L/h)' routed out of structural estimates ('Inter-individual variance (ω2, log parameters)')
 - table section iiv: 'V/F (L)' routed out of structural estimates ('Inter-individual variance (ω2, log parameters)')
 - table section iiv: 'Inter-individual covariance for ka and V/F (ω2ka∼ω2V/F)' routed out of structural estimates ('Inter-individual variance (ω2, log parameters)')
-- dropped PD-category row 'Time-dependent effect on CL/F (% per day)' → Q335 (slope, category G13) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Pertinez_2021_table_1:row4:col1'])
+- dropped PD-category row 'kin (h−1)' → Q327 (kin, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['dkab135-T2:row0:col3', 'dkab135-T2:row0:col4', 'dkab135-T2:row0:col6', 'dkab135-T2:row0:col7', 'dkab135-T2:row0:col9', 'dkab135-T2:row0:col10', 'dkab135-T2:row0:col12', 'dkab135-T2:row0:col13'])
+- dropped unlinked row (NIL): 'Time-dependent effect on CL/F (% per day)' — extend the ontology if this is a real PK parameter (source ['Pertinez_2021_table_1:row4:col1'])
 - metabolite favipiravir ribofuranosyl-5′-triphosphate (favi-rtp): Q27→Q351 — only the metabolite is measured and fm is not identifiable, so its CL/V are apparent (fm-divided)
 - metabolite favipiravir ribofuranosyl-5′-triphosphate (favi-rtp): Q76→Q367 — only the metabolite is measured and fm is not identifiable, so its CL/V are apparent (fm-divided)
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=favipiravir ribofuranosyl-5′-triphosphate (FAVI-RTP)
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- template fit: PK_3M_9C — formed from central; parent 1, metabolites [0]
+- topology: transfer parameter unlinked (Q100) — add Kfm/formation-rate/rate-constant to the ontology; routing to review
+- template fit: none — turnover model — not a compartmental parent–metabolite model
 - status held at "Needs review" — not promoted
-- row roles (LLM): model_class=compartmental; 8/8 row label(s) assigned, 22 linked by role; re-tagged parent→favipiravir ribofuranosyl-5′-triphosphate (FAVI-RTP) ×16
+- row roles (LLM): model_class=turnover; 8/8 row label(s) assigned, 14 linked by role; re-tagged parent→favipiravir ribofuranosyl-5′-triphosphate (FAVI-RTP) ×16
 - molar mass: no plausible PubChem entry for 'favipiravir ribofuranosyl-5′-triphosphate (FAVI-RTP)' ('favipiravir ribofuranosyl-5′-triphosphate') — left in mass units
 - molar mass: none found for 'favipiravir ribofuranosyl-5′-triphosphate (FAVI-RTP)' — its concentrations stay mass-only
 - skipped review gap-fill of CL: primary's parameterization (rate-constant / ka-only) does not use it
@@ -115,7 +109,6 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which mo
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
-- engineer: parent_metabolite composite downgraded to a 1C model of the measured compound — the paper reports the metabolite's own CL and V but neither the parent's disposition nor a formation rate, so the parent sub-component could not be populated; the parent's concentration-time course is NOT produced by this model
 
 **Extraction notes:**
 - transposed table dkab135-T2: parameters were across the columns, populations/subgroups down the first column — transposed for parsing
@@ -157,10 +150,9 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 6 |  |
+| C0_has_structural_params | pass |  | 5 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q305 | pass | 1 / [time] |  | ['dkab135-T2:row0:col3', 'dkab135-T2:row0:col4', 'dkab135-T2:row0:col6', 'dkab135-T2:row0:col7', 'dkab135-T2:row0:col9', 'dkab135-T2:row0:col10', 'dkab135-T2:row0:col12', 'dkab135-T2:row0:col13'] |
 | C5_dimension_Q351 | pass | [length] ** 3 / [time] |  | ['Pertinez_2021_table_1:row2:col1'] |
 | C5_dimension_Q367 | pass | [length] ** 3 |  | ['Pertinez_2021_table_1:row3:col1'] |
 | C5_dimension_Q47 | pass | 1 / [time] |  | ['dkab135-T2:row1:col3', 'dkab135-T2:row1:col4', 'dkab135-T2:row1:col6', 'dkab135-T2:row1:col7', 'dkab135-T2:row1:col9', 'dkab135-T2:row1:col10', 'dkab135-T2:row1:col12', 'dkab135-T2:row1:col13'] |
@@ -172,18 +164,17 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_output_variable | fail | Metabolite_C (measured=favipiravir ribofuranosyl-5′-triphosphate (FAVI-RTP)) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
-| T3_rate_constant_conversion | pass | none (rate_constant) → CL = k·V | no explicit k·V edge found in model |  | rate constant must not be used raw as a clearance |
-| T3_shared_parameters | pass | 2 shared param(s) bound once | bound once |  | shared params must bind one value to both compartments |
-| T3_topology_template | fail | parent_metabolite → PK_3M_9C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.5 (7 of 14 compared fields agree, 5 extracted by one reader only); 0 of 1 reader(s) without a contradiction (qwen3.8-27b) | 0.5 | cross-check contradicted by a second reader: verdict disputed; agreement 0.5 (7 of 14 compared fields agree, 5 extracted by one reader only); 0 of 1 reader(s) without a contradiction (qwen3.8-27b) |
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
+| T3_output_variable | fail | Metabolite_C (measured=favipiravir ribofuranosyl-5′-triphosphate (FAVI-RTP)) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
+| T3_shared_parameters | pass | 1 shared param(s) bound once | bound once | shared params must bind one value to both compartments |
+| T3_topology_template | fail | parent_metabolite → PK_3M_9C* | PK_1C_enteral | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -195,17 +186,24 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 800 mg, single dose, first-order absorption (ka 0.048 /h, F 1). Doses in the paper: 800, 1200, 1600 mg.
-
-<dbs-fmusim paramsurl="drugs/drug_favipiravir/Favipiravir_Pertinez2021_reference/Favipiravir_Pertinez2021_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_favipiravir/Favipiravir_Pertinez2021_reference/Favipiravir_Pertinez2021_reference_sim_controls.json"></dbs-fmusim>
-
-<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_1C_enteral` · parameters `Favipiravir_Pertinez2021_reference_params.json` · controls `Favipiravir_Pertinez2021_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
+_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
 
 <div class="pk-tab-end"></div>
 

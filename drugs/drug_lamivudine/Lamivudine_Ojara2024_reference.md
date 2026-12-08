@@ -1,4 +1,4 @@
-<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;lamivudine&quot;,&quot;href&quot;:&quot;drugs/drug_lamivudine/&quot;},{&quot;label&quot;:&quot;Ojara_2024 \u00b7 reference&quot;}]"></div>
+<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;lamivudine&quot;,&quot;href&quot;:&quot;drugs/drug_lamivudine/&quot;},{&quot;label&quot;:&quot;Ojara_2024_PAGE \u00b7 reference&quot;}]"></div>
 <div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lamivudine_Chandasana2024v2_reference&quot;,&quot;label&quot;:&quot;Chandasana_2024_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lamivudine/Lamivudine_Chandasana2024v2_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
@@ -7,44 +7,40 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> CL has no unit.
+> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="lamivudine" model-id="Lamivudine_Ojara2024_reference" status="needs_review" stale="false" population="breastfeeding HIV-infected mothers" measured-compound="lamivudine" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="lamivudine" model-id="Lamivudine_Ojara2024_reference" status="needs_review" stale="false" population="mothers with HIV" measured-compound="lamivudine" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
-Ojara FW, Kawuma AN, Nakalema S, Kyohairwe I, Nakijoba R, Lamorde M et al. Population pharmacokinetic modeling of paired plasma-breast milk lamivudine data for estimation of infant exposure in breastfeeding mother-infant pairs. CPT: pharmacometrics & systems pharmacology 13(11):1978–1989 (2024).
-  ·  DOI: [10.1002/psp4.13274](https://doi.org/10.1002/psp4.13274)
+Francis W Ojara, Aida N Kawuma, Catriona Waitt. Population pharmacokinetic characterisation of plasma-to-breast milk transfer of lamivudine and subsequent infant exposure through breast milk. PAGE 32 (2024) (2024).
 
 ## Population and dosing
 
-**Population:** breastfeeding HIV-infected mothers · condition HIV · age group adult · n = 35.
-
-**Dosing:** 150, 300 mg, oral, multiple, every 12 h.
+**Population:** mothers with HIV · condition HIV · age group adult.
 
 ## Model
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_lamivudine v_lamivudine kabs_lamivudine kel_lamivudine"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_lamivudine cl_lamivudine v_lamivudine"></div>
 
-| label | parameter | value | unit | RSE% |
-|---|---|---|---|---|
-| CL (L•h−1) | CL | 19.4 | L•h−1 | 4.0 |
-| VC (L) | V | 184 | L | 7.00 |
-| Ka (h−1) | kabs | 1.87 | h−1 | 19.0 |
-| Kcb (h−1) | kel | 0.245 | h−1 | 12.0 |
+| label | parameter | value | unit |
+|---|---|---|---|
+| Ka | kabs | 1.81 | h-1 |
+| CL | CL | 19.6 | Lh-1 |
+| V | V | 184 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lamivudine/Lamivudine_Ojara2024_reference/Lamivudine_Ojara2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.769). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,74 +50,47 @@ Ojara FW, Kawuma AN, Nakalema S, Kyohairwe I, Nakijoba R, Lamorde M et al. Popul
 
 ### Reviewer guidance
 
-**CL has no unit.**
+Independently confirmed by `gpt-oss-120b`.
 
-Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (CL), so that value has no SI equivalent. Extracted — lamivudine: CL 19.4 L•h−1, V 184 L, kabs 1.87 h−1, kel 0.245 h−1.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has lamivudine, the second reading unknown; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>reviewed by rule template (no LLM)</sub>
+_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source |
-|---|---|---|---|---|---|---|---|---|---|
-| CL (L•h−1) | `Q22` · CL | 19.4 | L•h−1 |  |  | l/h | 4.0 | exact (1) | psp413274-tbl-0002:row1:col1 |
-| VC (L) | `Q61` · V | 184 | L | 0.184 | m3 | l | 7.00 | exact (1) | psp413274-tbl-0002:row2:col1 |
-| Ka (h−1) | `Q49` · kabs | 1.87 | h−1 | 0.0005194 | 1/s | 1/h | 19.0 | exact (1) | psp413274-tbl-0002:row3:col1 |
-| Kcb (h−1) | `Q47` · kel | 0.245 | h−1 | 6.806e-05 | 1/s | 1/h | 12.0 | llm (0.6) | psp413274-tbl-0002:row4:col1 |
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
+|---|---|---|---|---|---|---|---|---|
+| Ka | `Q49` · kabs | 1.81 | h-1 | 0.0005028 | 1/s | 1/h | exact (1) | Ojara_2024_PAGE:abstract |
+| CL | `Q22` · CL | 19.6 | Lh-1 |  |  | 1/(h·l) | exact (1) | Ojara_2024_PAGE:abstract |
+| V | `Q61` · V | 184 | L | 0.184 | m3 | l | exact (1) | Ojara_2024_PAGE:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>RSE%</code></td><td>Reported relative standard error (%).</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ## Departures & gaps
 
 **Interpretation flags:**
-- unit_dimension_unknown: 'L•h−1' (CL)
-- dropped unlinked row (NIL): 'Rcb' — extend the ontology if this is a real PK parameter (source ['psp413274-tbl-0002:row5:col1'])
-- apparent-by-design (ADVISORY, codes unchanged): extravascular dosing with no identifiable F, so these reported disposition parameters are likely apparent unless the model puts first-pass in its structure — Q22 (CL (L•h−1)); Q63 (VC (L))
+- unit_dimension_unknown: 'Lh-1' (CL)
+- dropped unlinked row (NIL): 'recommended 10% threshold of maternal exposure' — extend the ontology if this is a real PK parameter (source ['Ojara_2024_PAGE:abstract'])
+- apparent-by-design (ADVISORY, codes unchanged): extravascular dosing with no identifiable F, so these reported disposition parameters are likely apparent unless the model puts first-pass in its structure — Q22 (CL); Q61 (V)
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=lamivudine
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- 1C volume normalization: Q63→Q61 (single-compartment model has no central/peripheral split; 'VC (L)' is the general volume)
 - status held at "Needs review" — not promoted
-- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
-- skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
-- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
+- abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
 **Extraction notes:**
-- unparsed cell psp413274-tbl-0002:row1:col2 = '19.5 (17.5–21.5)'
-- unparsed cell psp413274-tbl-0002:row2:col2 = '180.1 (122.2–279.9)'
-- unparsed cell psp413274-tbl-0002:row3:col2 = '1.85 (1.25–2.53)'
-- unparsed cell psp413274-tbl-0002:row4:col2 = '0.251 (0.185–0.311)'
-- unparsed cell psp413274-tbl-0002:row5:col2 = '1.76 (1.58–1.95)'
-- unparsed cell psp413274-tbl-0002:row6:col2 = '20.2 (12.7–26.6)'
-- unparsed cell psp413274-tbl-0002:row7:col2 = '71.5 (15.5–137)'
-- unparsed cell psp413274-tbl-0002:row8:col1 = '42.0%'
-- unparsed cell psp413274-tbl-0002:row9:col2 = '16.0 (9.50–21.5)'
-- unparsed cell psp413274-tbl-0002:row10:col2 = '38.7 (33.2–43.5)'
-- unparsed cell psp413274-tbl-0002:row11:col2 = '31.1 (25.3–36.7)'
-- LLM selected parameter table(s) 2
+- no GROBID TEI available — transcribed from abstract in Ojara_2024_PAGE_metadata.yaml (4 record(s)); values are summary statistics, not a fitted model
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.769 (10/13 fields) | 3 |
+| `gpt-oss-120b` | confirmed | 1.0 (7/7 fields) | none |
 
-<details><summary>3 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[kcb].parameter_id` | Q47 | Q301 | mismatch |
-| `gpt-oss-120b` | `screen.dose_compound` | lamivudine | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | lamivudine | unknown | mismatch |
-
-</details>
+_All readers agree on the compared fields of this record._
 
 <details class="legend">
 <summary>Cross-check definitions</summary>
@@ -133,16 +102,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 4 |  |
+| C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q47 | pass | 1 / [time] |  | ['psp413274-tbl-0002:row4:col1'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['psp413274-tbl-0002:row3:col1'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['psp413274-tbl-0002:row2:col1'] |
-| C5_unit_missing_Q22 | fail | [length] ** 3 / [time] | L•h−1 | ['psp413274-tbl-0002:row1:col1'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 19.4 | ['psp413274-tbl-0002:row1:col1'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Ojara_2024_PAGE:abstract'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Ojara_2024_PAGE:abstract'] |
+| C5_unit_missing_Q22 | fail | [length] ** 3 / [time] | Lh-1 | ['Ojara_2024_PAGE:abstract'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 19.6 | ['Ojara_2024_PAGE:abstract'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | pass | volume within physiological range | 184 L | ['psp413274-tbl-0002:row2:col1'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 184 L | ['Ojara_2024_PAGE:abstract'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -164,6 +132,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -175,5 +144,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blamivudine%5D%20Lamivudine_Ojara2024_reference&amp;body=Drug%3A%20lamivudine%0ARecord%3A%20Lamivudine_Ojara2024_reference%0APaper%3A%20Ojara_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lamivudine%2FLamivudine_Ojara2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 13:08 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blamivudine%5D%20Lamivudine_Ojara2024_reference&amp;body=Drug%3A%20lamivudine%0ARecord%3A%20Lamivudine_Ojara2024_reference%0APaper%3A%20Ojara_2024_PAGE%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lamivudine%2FLamivudine_Ojara2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · extracted 2026-12-07 06:32 UTC</sub>

@@ -29,11 +29,15 @@ Wang z, Si Z, Qian X, Li Y, Hu S, Cheng Y et al. Population Pharmacokinetics of 
 <figure class="pk-models-diagram"><img src="drugs/toxin_clindamycin/Clindamycin_Wang2023_reference/Clindamycin_Wang2023_reference.svg" alt="Clindamycin_Wang2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="kabs_clindamycin v_f_clindamycin cl_f_clindamycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka | kabs | 2.69 | h-1 |
 | V/F | V/F | 76.74 | L |
 | CL/F | CL/F | 30.1 | L·h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_clindamycin/Clindamycin_Wang2023_reference/Clindamycin_Wang2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -162,6 +166,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_clindamycin/Clindamycin_Wang2023_reference/Clindamycin_Wang2023_reference_matlab_simbio.zip" download>Clindamycin_Wang2023_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_clindamycin/Clindamycin_Wang2023_reference/Clindamycin_Wang2023_reference_sbml.zip" download>Clindamycin_Wang2023_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_clindamycin/Clindamycin_Wang2023_reference/Clindamycin_Wang2023_reference_cellml.zip" download>Clindamycin_Wang2023_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -219,5 +224,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bclindamycin%5D%20Clindamycin_Wang2023_reference&body=Drug%3A%20clindamycin%0ARecord%3A%20Clindamycin_Wang2023_reference%0APaper%3A%20Wang_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_clindamycin/Clindamycin_Wang2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bclindamycin%5D%20Clindamycin_Wang2023_reference&amp;body=Drug%3A%20clindamycin%0ARecord%3A%20Clindamycin_Wang2023_reference%0APaper%3A%20Wang_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_clindamycin%2FClindamycin_Wang2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 12:50 UTC</sub>

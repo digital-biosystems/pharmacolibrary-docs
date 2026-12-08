@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper describes a descriptive exposure-toxicity relationship where higher linezolid AUC0-24 is associated with binary anaemia and neutropenia events, but does not provide a mechanistic PKPD model or specific pharmacodynamic parameters such as Imax, IC50, or Emax. The study utilized one-way ANOVA to assess the correlation between drug exposure and adverse events rather than fitting a quantitative model with rate constants or potency values.
+> Linezolid AUC0–24 (in mg*h/L) was correlated with the binary occurrence of grade ≥1 anaemia and neutropenia, with a trend of higher exposure in patients experiencing these adverse events compared to those without. The paper reports this statistical association but does not provide a specific PD model mechanism or potency parameters such as IC50, EC50, or Emax.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Nyangwa_2026`
 - **model family:** `unknown`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blinezolid%5D%20pd_Nyangwa_2026_AE&body=Drug%3A%20linezolid%0ARecord%3A%20pd_Nyangwa_2026_AE%0APaper%3A%20Nyangwa_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_linezolid/pd_Nyangwa_2026_AE%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blinezolid%5D%20pd_Nyangwa_2026_AE&amp;body=Drug%3A%20linezolid%0ARecord%3A%20pd_Nyangwa_2026_AE%0APaper%3A%20Nyangwa_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_linezolid%2Fpd_Nyangwa_2026_AE%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Linezolid](drugs/toxin_linezolid/)</sub>

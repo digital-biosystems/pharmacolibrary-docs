@@ -29,6 +29,8 @@ Khwarg J, Lee H, Yu KS, Seol E, Chung JY. Population Pharmacokinetic Modeling an
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_donepezil cl_donepezil v_donepezil q_donepezil tlag_donepezil fab_donepezil"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Absorption rate constant (depot 1) | kabs | 0.21 | depot 1 | 11.40 |  |
@@ -37,6 +39,8 @@ Khwarg J, Lee H, Yu KS, Seol E, Chung JY. Population Pharmacokinetic Modeling an
 | Intercompartmental clearance | Q | 86.514 |  | 9.60 |  |
 | Absorption lag time (depot 1) | tlag | 0.93 | depot 1 |  |  |
 | Fraction of dose (depot 4) | Fab | 0.748 | depot 4 |  | 0.013 (28.60% RSE) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_donepezil/Donepezil_Khwarg2024_bootsrap_a_median/Donepezil_Khwarg2024_bootsrap_a_median_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -160,6 +164,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -171,5 +176,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdonepezil%5D%20Donepezil_Khwarg2024_bootsrap_a_median&body=Drug%3A%20donepezil%0ARecord%3A%20Donepezil_Khwarg2024_bootsrap_a_median%0APaper%3A%20Khwarg_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_donepezil/Donepezil_Khwarg2024_bootsrap_a_median%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdonepezil%5D%20Donepezil_Khwarg2024_bootsrap_a_median&amp;body=Drug%3A%20donepezil%0ARecord%3A%20Donepezil_Khwarg2024_bootsrap_a_median%0APaper%3A%20Khwarg_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_donepezil%2FDonepezil_Khwarg2024_bootsrap_a_median%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 03:40 UTC</sub>

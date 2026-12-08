@@ -5,11 +5,11 @@
 
 # piperacillin — `Piperacillin_ElHassani2025_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
 > The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="piperacillin" model-id="Piperacillin_ElHassani2025_reference" status="rejected" stale="false" population="geriatric patients" measured-compound="piperacillin" parameterization="mechanistic" topology="3C"></div>
+<div class="pk-model-meta" hidden drug="piperacillin" model-id="Piperacillin_ElHassani2025_reference" status="needs_review" stale="false" population="geriatric patients" measured-compound="piperacillin" parameterization="mechanistic" topology="3C"></div>
 
 ## Citation
 Mehdi El Hassani, Daniel J.G. Thirion, Amélie Marsot. Population pharmacokinetics with sparse data: To develop or evaluate? A case study with piperacillin in geriatric patients. PAGE 33 (2025) (2025).
@@ -22,27 +22,27 @@ Mehdi El Hassani, Daniel J.G. Thirion, Amélie Marsot. Population pharmacokineti
 
 **Structure:** 3-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="clr_piperacillin v_piperacillin v1_piperacillin v2_piperacillin total_clearance_piperacillin"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_piperacillin clu_piperacillin v_piperacillin v1_piperacillin v2_piperacillin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| creatinine clearance (CLCr) | CLR | 75.0 | mL/min/1.73m² |
+| creatinine clearance (CLCr) values | CL | 44.0 | mL/min |
+| creatinine clearance (CLCr) | CLu | 75.0 | mL/min/1.73m² |
 | volume of distribution | V | 13.3 | L |
 | central volume of distribution | V1 | 5.39 | L |
 | peripheral volume of distribution | V2 | 6.96 | L |
-| total clearance | total clearance | 4.92 | L/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_piperacillin/Piperacillin_ElHassani2025_reference/Piperacillin_ElHassani2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,32 +60,25 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| creatinine clearance (CLCr) | `Q26` · CLR | 75.0 | mL/min/1.73m² | 2.163e-06 | m3/s | ml/(min·1.73m2) | llm_corrected (0.6) | ElHassani_2025_PAGE:abstract |
+| creatinine clearance (CLCr) values | `Q22` · CL | 44.0 | mL/min | 7.333e-07 | m3/s | ml/min | llm_confirmed (0.6) | ElHassani_2025_PAGE:abstract |
+| creatinine clearance (CLCr) | `Q24` · CLu | 75.0 | mL/min/1.73m² | 2.163e-06 | m3/s | ml/(min·1.73m2) | llm_corrected (0.6) | ElHassani_2025_PAGE:abstract |
 | volume of distribution | `Q61` · V | 13.3 | L | 0.0133 | m3 | l | exact (1) | ElHassani_2025_PAGE:abstract, ElHassani_2025_PAGE:abstract |
 | central volume of distribution | `Q63` · V1 | 5.39 | L | 0.00539 | m3 | l | boundary_compartment (0.9) | ElHassani_2025_PAGE:abstract |
 | peripheral volume of distribution | `Q64` · V2 | 6.96 | L | 0.00696 | m3 | l | boundary_compartment (0.9) | ElHassani_2025_PAGE:abstract |
-| total clearance | `Q900` · total clearance | 4.92 | L/h | 1.367e-06 | m3/s |  |  | ElHassani_2025_PAGE:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
-### Unresolved rows _(no Q-code or no value — not parameters)_
-
-| label (paper) | Q-code | link |
-|---|---|---|
-| total clearance (CL) | Q22 | exact |
-
 ## Departures & gaps
 
 **Interpretation flags:**
-- dropped unlinked row (NIL): 'creatinine clearance (CLCr) values' — extend the ontology if this is a real PK parameter (source ['ElHassani_2025_PAGE:abstract'])
-- dropped unlinked row (NIL): 'exponent' — extend the ontology if this is a real PK parameter (source ['ElHassani_2025_PAGE:abstract'])
+- dropped duplicate Q22 ('total clearance (CL)', value 4.92) — already have one for this compound
+- covariate weight for allometric_exponent from footnote/prose kept as documentation only (['ElHassani_2025_PAGE:abstract'])
 - dropped duplicate Q22 ('clearance', value 4.09) — already have one for this compound
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=piperacillin
 - structure disagreement: deterministic 3C vs LLM 2C — review compartment count
-- Q22 (CL) is equation-defined: value moved to equation-variable 'total clearance (CL)'; equation kept verbatim
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
 **Extraction notes:**
@@ -131,11 +124,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['ElHassani_2025_PAGE:abstract'] |
-| C5_dimension_Q26 | pass | [length] ** 3 / [time] |  | ['ElHassani_2025_PAGE:abstract'] |
+| C5_dimension_Q24 | pass | [length] ** 3 / [time] |  | ['ElHassani_2025_PAGE:abstract'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['ElHassani_2025_PAGE:abstract', 'ElHassani_2025_PAGE:abstract'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['ElHassani_2025_PAGE:abstract'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['ElHassani_2025_PAGE:abstract'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 75 | ['ElHassani_2025_PAGE:abstract'] |
 | C8_topology | fail |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 2.64 L/h | ['ElHassani_2025_PAGE:abstract'] |
+| C9_phys_window_Q24 | pass | clearance within physiological range | 7.79 L/h | ['ElHassani_2025_PAGE:abstract'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 13.3 L | ['ElHassani_2025_PAGE:abstract', 'ElHassani_2025_PAGE:abstract'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 5.39 L | ['ElHassani_2025_PAGE:abstract'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 6.96 L | ['ElHassani_2025_PAGE:abstract'] |
@@ -150,9 +146,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Paraquat dichloride&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/&quot;},{&quot;label&quot;:&quot;Li_2011 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;ParaquatDichloride_Breckenridge2013_reference&quot;,&quot;label&quot;:&quot;Breckenridge_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Breckenridge2013_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ParaquatDichloride_Lacher2014_reference&quot;,&quot;label&quot;:&quot;Lacher_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Lacher2014_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ParaquatDichloride_Wunnapuk2014_reference&quot;,&quot;label&quot;:&quot;Wunnapuk_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Wunnapuk2014_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ParaquatDichloride_Liu2011_reference&quot;,&quot;label&quot;:&quot;Liu_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Liu2011_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;ParaquatDichloride_Breckenridge2013_reference&quot;,&quot;label&quot;:&quot;Breckenridge_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Breckenridge2013_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ParaquatDichloride_Lacher2014_reference&quot;,&quot;label&quot;:&quot;Lacher_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Lacher2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ParaquatDichloride_Liu2011_reference&quot;,&quot;label&quot;:&quot;Liu_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Liu2011_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ParaquatDichloride_Wunnapuk2014_reference&quot;,&quot;label&quot;:&quot;Wunnapuk_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraquat_dichloride/ParaquatDichloride_Wunnapuk2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The parameter Q is a plasma perfusion rate, not a pharmacokinetic clearance, so the record contains no valid kinetic quantities for paraquat.
 
 <div class="pk-model-meta" hidden drug="Paraquat dichloride" model-id="ParaquatDichloride_Li2011_reference" status="rejected" stale="false" population="PQ-poisoned patients" measured-compound="Paraquat" parameterization="mechanistic" topology="1C"></div>
 
@@ -50,9 +50,13 @@ Li GQ, Wei LQ, Liu Y, Sun L, Li GF, Yan PB et al. [Paraquat (PQ) clearance throu
 
 ### Reviewer guidance
 
+**The parameter Q is a plasma perfusion rate, not a pharmacokinetic clearance, so the record contains no valid kinetic quantities for paraquat.**
+
+The extracted parameter Q with value 11.14 ml/min is defined as an intercompartmental clearance, but the label identifies it as a plasma perfusion rate. Consequently, the record lacks standard kinetic quantities such as half-life, rate constant, volume, or clearance. The abstract-only source resulted in summary statistics standing in for a fitted model, preventing valid estimation of these parameters. Extracted — paraquat dichloride: Q 11.1 ml/min.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has Paraquat, the second reading Paraquat dichloride; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

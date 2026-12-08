@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B02B&quot;,&quot;href&quot;:&quot;atc/B02B.md&quot;},{&quot;label&quot;:&quot;eltrombopag&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Eltrombopag_Gibiansky2011_reference&quot;,&quot;label&quot;:&quot;Gibiansky_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_eltrombopag/Eltrombopag_Gibiansky2011_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Eltrombopag_Gibiansky2011_reference&quot;,&quot;label&quot;:&quot;Gibiansky_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_eltrombopag/Eltrombopag_Gibiansky2011_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Gong_2013_ACoP_QT&quot;,&quot;label&quot;:&quot;Gong_2013_ACoP \u00b7 QT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_eltrombopag/pd_Gong_2013_ACoP_QT.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Gong_2013_ACoP_ddQTcF&quot;,&quot;label&quot;:&quot;Gong_2013_ACoP \u00b7 ddQTcF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_eltrombopag/pd_Gong_2013_ACoP_ddQTcF.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # eltrombopag
 
@@ -52,6 +52,8 @@ Eltrombopag is a thrombopoietin receptor agonist used to treat conditions includ
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Wu_2015_PLTC](drugs/drug_eltrombopag/pd_Wu_2015_PLTC.md) | platelet count ← eltrombopag · delayed effect through transit (transduction) compartments | — | Wu K et al., Population Pharmacokinetic and Pharmaco…, Clinical therapeutics (2015) | [10.1016/j.clinthera.2015.03.024](https://doi.org/10.1016/j.clinthera.2015.03.024) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zhang_2015_PLT](drugs/drug_eltrombopag/pd_Zhang_2015_PLT.md) | platelet counts ← eltrombopag · indirect response — drug stimulates the production of platelet counts | — | Zhang J et al., Modeling and simulation support eltromb…, Pharmaceutical research (2015) | [10.1007/s11095-014-1594-x](https://doi.org/10.1007/s11095-014-1594-x) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Farrell_2014_PLT](drugs/drug_eltrombopag/pd_Farrell_2014_PLT.md) | platelet count ← eltrombopag · indirect response — drug stimulates the production of platelet count | — | Farrell C et al., Population pharmacokinetic/pharmacodyna…, British journal of clinical… (2014) | [10.1111/bcp.12244](https://doi.org/10.1111/bcp.12244) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Gong_2013_ACoP_QT](drugs/drug_eltrombopag/pd_Gong_2013_ACoP_QT.md) | QT interval ← eltrombopag · direct linear effect | ▶ model + simulator | Xiaohua Gong et al., A Modiﬁed Approach to Assess the Relati… (2013) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Gong_2013_ACoP_ddQTcF](drugs/drug_eltrombopag/pd_Gong_2013_ACoP_ddQTcF.md) | ddQTcF ← eltrombopag · direct linear effect | ▶ model + simulator | Xiaohua Gong et al., A Modiﬁed Approach to Assess the Relati… (2013) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,7 +67,7 @@ Eltrombopag is a thrombopoietin receptor agonist used to treat conditions includ
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:17 | 0:01 | 2/1/0 | 5/0/0 | 0/0/0 | 2,921/28 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
+| 2026-12-07 16:40 | 0:19 | 2/1/0 | 7/0/0 | 0/0/0 | 7,146/2,178 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 

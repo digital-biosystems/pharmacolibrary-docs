@@ -31,12 +31,16 @@ Obach R, Valenti C, Valles J, Valles JM, Domenech J. Bioavailability of cyanamid
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_cyanamide v_cyanamide fab_cyanamide cl_cyanamide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t 1/2 beta | t1/2β | 1 | hour |
 | C1p | V | 0.02 | 1 kg-1 min-1 |
 | F | Fab | 93.3 | per cent |
 | CL (mL/min/kg) | CL | 100.374 | mL/min/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_cyanamide/Cyanamide_Obach1986_reference/Cyanamide_Obach1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -129,5 +133,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcyanamide%5D%20Cyanamide_Obach1986_reference&body=Drug%3A%20cyanamide%0ARecord%3A%20Cyanamide_Obach1986_reference%0APaper%3A%20Obach_1986%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_cyanamide/Cyanamide_Obach1986_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcyanamide%5D%20Cyanamide_Obach1986_reference&amp;body=Drug%3A%20cyanamide%0ARecord%3A%20Cyanamide_Obach1986_reference%0APaper%3A%20Obach_1986%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_cyanamide%2FCyanamide_Obach1986_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-19 08:30 UTC</sub>

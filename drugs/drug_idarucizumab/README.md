@@ -35,7 +35,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 00:06 | 0:03 | 0/0/0 | 0/1/0 | 0/0/0 | 3,984/191 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 14:34 | 0:01 | 0/0/0 | 0/1/0 | 0/0/0 | 1,531/68 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
@@ -43,6 +43,16 @@ _not available_
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Fuhr_2019_PAGE.pdf` | Laura Fuhr et al., Physiologically based pharmacokinetic m…, PAGE (2019) | popPK | 8 |  |  | The paper describes a PBPK model of idarucizumab but specific quantitative disposition parameters (CL, V, etc.) are not listed in the provided abstract/text. |
+
+<sub>queue written 2026-12-07 14:34 UTC</sub>
 
 ## Screened and excluded
 
@@ -54,10 +64,11 @@ _not available_
 | PGx | Di_2015 | not_relevant | 0 | 0 | The paper discusses the clinical management of gastrointestinal bleeding associated with DOACs and mentions Idarucizumab only as a potential antidote for dabigatran; it does not report on pharmacogenomic variants affecting the PK or PD of Idarucizumab. |
 | popPK | Eaton_2025 | irrelevant | 2 | 2 | Idarucizumab is the reversal agent; no idarucizumab concentrations were assayed and its PK was assumed from human literature values (CL 0.0394 L/min, V 6.47 L), while the quantitative PK model (CL, Q, V1, V2) is for dabigatran in sheep. |
 | popPK | Eaton_2025_2 | irrelevant | 3 | 5 | The PK model and parameters (CL, Q, V1, V2) are for dabigatran; idarucizumab is only a co-administered reversal agent with a single effect-model rate constant (KIDA 0.0218) reported, not a full disposition model for idarucizumab. |
+| popPK | Fuhr_2019_PAGE | relevant | 8 | 0 | The paper describes a PBPK model of idarucizumab but specific quantitative disposition parameters (CL, V, etc.) are not listed in the provided abstract/text. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bidarucizumab%5D&body=Drug%3A%20idarucizumab%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_idarucizumab/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bidarucizumab%5D&amp;body=Drug%3A%20idarucizumab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_idarucizumab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

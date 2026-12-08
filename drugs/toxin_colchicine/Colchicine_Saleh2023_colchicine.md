@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Colchicine&quot;,&quot;href&quot;:&quot;drugs/toxin_colchicine/&quot;},{&quot;label&quot;:&quot;Saleh_2023 \u00b7 colchicine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Colchicine_Rochdi1992_reference&quot;,&quot;label&quot;:&quot;Rochdi_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_colchicine/Colchicine_Rochdi1992_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Colchicine_Rochdi1992_reference&quot;,&quot;label&quot;:&quot;Rochdi_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_colchicine/Colchicine_Rochdi1992_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Colchicine central clearance of 2.09 ml/min was judged physiologically implausible relative to compartment volume, so the record was rejected.
 
 <div class="pk-model-meta" hidden drug="Colchicine" model-id="Colchicine_Saleh2023_colchicine" status="rejected" stale="false" population="healthy mice" measured-compound="colchicine" parameterization="mechanistic" topology="2C"></div>
 
@@ -57,7 +57,13 @@ Saleh MAA, Gülave B, Campagne O, Stewart CF, Elassaiss-Schaap J, de Lange ECM. 
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**Colchicine central clearance of 2.09 ml/min was judged physiologically implausible relative to compartment volume, so the record was rejected.**
+
+The record reports colchicine clearance of 2.09 ml/min and central compartment volume of 18.53 ml. The finding attributes the implausible clearance-to-volume magnitude to a unit or scale extraction error; no failing ratio or physiological threshold is provided. Extracted — colchicine: Kp 0.14, fu 0.26, CL 2.09 ml/min, Q 0.086 ml/min, V1 18.5 ml, V2 1.77 ml, kabs 0 1/min.
+
+<sub>reviewed by gpt-6-luna</sub>
 
 ### All parameter columns
 

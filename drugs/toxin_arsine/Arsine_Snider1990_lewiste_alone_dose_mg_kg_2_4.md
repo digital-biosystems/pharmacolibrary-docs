@@ -34,11 +34,15 @@ Snider TH, Wientjes MG, Joiner RL, Fisher GL. Arsenic distribution in rabbits af
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_arsenic vss_arsenic t1_2z_arsenic"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance, ml/min/kg | CL | 112 | ml/min/kg |
 | Volume of distribution (steady state), liters/kg | Vss | 7.67 | liters/kg |
 | Half-life, hr (terminal phase) | t1/2z | 54.7 | mg/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_arsine/Arsine_Snider1990_lewiste_alone_dose_mg_kg_2_4/Arsine_Snider1990_lewiste_alone_dose_mg_kg_2_4_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -124,5 +128,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Barsine%5D%20Arsine_Snider1990_lewiste_alone_dose_mg_kg_2_4&body=Drug%3A%20arsine%0ARecord%3A%20Arsine_Snider1990_lewiste_alone_dose_mg_kg_2_4%0APaper%3A%20Snider_1990%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_arsine/Arsine_Snider1990_lewiste_alone_dose_mg_kg_2_4%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Barsine%5D%20Arsine_Snider1990_lewiste_alone_dose_mg_kg_2_4&amp;body=Drug%3A%20arsine%0ARecord%3A%20Arsine_Snider1990_lewiste_alone_dose_mg_kg_2_4%0APaper%3A%20Snider_1990%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_arsine%2FArsine_Snider1990_lewiste_alone_dose_mg_kg_2_4%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-09 06:47 UTC</sub>

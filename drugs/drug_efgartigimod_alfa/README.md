@@ -21,7 +21,7 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Neyens_2026_PAGE_IgG](drugs/drug_efgartigimod_alfa/pd_Neyens_2026_PAGE_IgG.md) | Total Immunoglobulin G ← efgartigimod · indirect response — drug inhibits the production of Total Immunoglobulin G | — | Martine Neyens et al., Predicting Total Immunoglobulin G When…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Neyens_2026_PAGE_IgG](drugs/drug_efgartigimod_alfa/pd_Neyens_2026_PAGE_IgG.md) | Total Immunoglobulin G ← efgartigimod · indirect response — drug inhibits the production of Total Immunoglobulin G | — | Martine Neyens et al., Predicting Total Immunoglobulin G When…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -35,7 +35,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 23:58 | 0:09 | 0/0/0 | 0/1/0 | 0/0/0 | 10,267/1,887 | einfracz / qwen3.8-27b | 7 | 0/3 | 7/0 | 0 |
+| 2026-12-07 08:36 | 0:01 | 0/0/0 | 1/0/0 | 0/0/0 | 4,880/123 | einfracz / qwen3.8-27b | 7 | 0/3 | 7/0 | 0 |
 
 ## Coverage
 
@@ -44,11 +44,23 @@ _not available_
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Marostica_2023_PAGE.pdf` | Marostica E et al., Population PK/PD analysis for efgartigi…, PAGE (2023) | popPK | 10 |  |  | The paper describes a population PK/PD model for efgartigimod in humans with myasthenia gravis and identifies covariates, but specific quantitative parameter values (CL, V, etc.) are not explicitly listed in the text, only relative changes and simulation results are provided. |
+
+<sub>queue written 2026-12-07 08:36 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Krall_2026 | irrelevant | 0 | 0 | The paper is a retrospective clinical outcomes study reporting MG-ADL scores and dosing intervals, not a pharmacokinetic study with quantitative disposition parameters. |
+| popPK | Marostica_2023_PAGE | relevant | 10 | 3 | The paper describes a population PK/PD model for efgartigimod in humans with myasthenia gravis and identifies covariates, but specific quantitative parameter values (CL, V, etc.) are not explicitly listed in the text, only relative changes and simulation results are provided. |
+| popPK | Marostica_2024_PAGE | relevant | 7 | 0 | The study describes a population PK model (three-compartment, linear clearance) for efgartigimod in humans, but specific numeric parameter values (CL, V, etc.) are not provided in the abstract or text. |
 | popPK | Neyens_2026_PAGE | irrelevant | 4 | 0 | This is a mechanistic modeling study focused on switching between two FcRn blockers; it references an efgartigimod PK model (3-compartment) but does not report specific quantitative PK parameter values (CL, V, Q, ka) for efgartigimod in the text. |
 | popPK | Wang_2025 | irrelevant | 0 | 0 | The study investigates immunological responses (immune cell counts) and clinical efficacy, not pharmacokinetic parameters such as clearance, volume of distribution, or half-life. |
 

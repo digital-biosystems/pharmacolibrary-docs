@@ -17,7 +17,26 @@ Gantenerumab is a fully human IgG1κ monoclonal antibody derived from the Morpho
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states brain_cerebellum, brain_hippocampus, b…</sub> | [Grimm_2023_nlmixr2lib](drugs/drug_gantenerumab/Gantenerumab_Grimm2023_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Grimm (2023) | — |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Frey_2016_PAGE_PET](drugs/drug_gantenerumab/pd_Frey_2016_PAGE_PET.md) | brain amyloid plaque removal ← gantenerumab · delayed effect through an effect compartment | — | Nicolas Frey et al., Model-based meta-analysis of amyloid pl…, PAGE (2016) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Gieschke_2016_PAGE_ARIA_E](drugs/drug_gantenerumab/pd_Gieschke_2016_PAGE_ARIA_E.md) | ARIA-E ← gantenerumab · time-to-event model | — | Ronald Gieschke et al., Amyloid related imaging abnormalities (…, PAGE (2016) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=gantenerumab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | brain | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: APP (antibody), APP (binder), APP (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -31,14 +50,23 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| not captured | not captured | 0/0/0 | 0/0/0 | 0/0/0 | not captured | not captured | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 19:00 | 0:03 | 1/0/0 | 2/0/0 | 0/0/0 | 3,868/101 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Screened and excluded
+
+| domain | paper | verdict | relevance | extractability | reason |
+|---|---|---|---|---|---|
+| popPK | Frey_2016_PAGE | irrelevant | 2 | 0 | The paper reports a population PK/PD model of amyloid plaque reduction (PD/efficacy), not quantitative disposition parameters (CL, V, ka) for gantenerumab, and no such numeric PK values are present in the evidence. |
+| popPK | Gieschke_2016_PAGE | irrelevant | 0 | 0 | This is a clinical safety/toxicity modeling study (ARIA-E) that references a PK analysis but does not report quantitative PK parameters (CL, V, etc.) for gantenerumab in the provided evidence. |
+| popPK | Guhl_2021_PAGE | relevant | 8 | 0 | The paper describes a pharmacokinetic equivalence study for gantenerumab in humans, but the extracted evidence contains only qualitative descriptions of model selection (two-compartment vs one-compartment) and statistical performance metrics without any specific numeric parameter values (CL, V, ka, etc.). |
+| popPK | Retout_2016_PAGE | irrelevant | 1 | 0 | The paper focuses on disease progression modeling and exposure-response relationships in Alzheimer's disease, not on quantitative population pharmacokinetic parameter estimation for gantenerumab. |
 
 
 </details>

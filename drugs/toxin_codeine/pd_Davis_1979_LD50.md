@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> Codeine acts on the 24-hour intraperitoneal LD50 (mg/kg) via an unidentified mechanism, with the paper noting a potency ratio of 1.9 mg/kg and that the LD50 for morphine plus saline is 15-16 times greater than for morphine plus propranolol.
+> The record cites a potency ratio of 1.9 mg/kg for codeine's effect on the 24-h intraperitoneal LD50, but no full text is available to describe the underlying mechanism or specific parameter values like IC50 or Emax. The paper does not provide a mechanistic explanation for how codeine concentration alters the LD50 response in this record.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Davis_1979`
 - **model family:** `unknown`
@@ -58,6 +58,7 @@ Davis WM et al., Lethal synergism between morphine or ot…, Toxicology (1979)
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -69,5 +70,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcodeine%5D%20pd_Davis_1979_LD50&body=Drug%3A%20codeine%0ARecord%3A%20pd_Davis_1979_LD50%0APaper%3A%20Davis_1979%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_codeine/pd_Davis_1979_LD50%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcodeine%5D%20pd_Davis_1979_LD50&amp;body=Drug%3A%20codeine%0ARecord%3A%20pd_Davis_1979_LD50%0APaper%3A%20Davis_1979%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_codeine%2Fpd_Davis_1979_LD50%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Codeine](drugs/toxin_codeine/)</sub>

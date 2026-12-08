@@ -40,7 +40,7 @@ Meijer DK, Weert B, Vermeer GA. Pharmacokinetics of biliary excretion in man. VI
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.154). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,7 +54,7 @@ Meijer DK, Weert B, Vermeer GA. Pharmacokinetics of biliary excretion in man. VI
 
 Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — indocyanine green: t1/2z 5 min, CL 475 ml.min-1, V 32.6 mL.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has indocyanine_green, the second reading indocyanine green; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has indocyanine_green, the second reading indocyanine green; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -97,17 +97,20 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.2 (2/10 fields) | 8 |
+| `gpt-oss-120b` | not confirmed | 0.154 (2/13 fields) | 11 |
 
-<details><summary>8 field discrepancies</summary>
+<details><summary>11 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[clearance]` |  | 475 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ascending phase mean t1/2]` |  | 5 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[clearance]` |  |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[clearance]` | 475 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[dose]` |  | 0.5 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[t1/2]` |  | 67.6 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[icg distribution volume]` | 32.6 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[initial phase t1/2]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[secondary phase dose-dependent apparent t1/2]` |  | 67.6 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[t1/2]` | 5 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[time of maximal excretion]` |  |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[time of maximal excretion]` |  |  | only_one_extracted |
 | `gpt-oss-120b` | `screen.dose_compound` | indocyanine_green | indocyanine green | mismatch |
 | `gpt-oss-120b` | `screen.primary_analyte` | indocyanine_green | indocyanine green | mismatch |

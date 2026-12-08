@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Clearance and volume parameters have impossible units, and concentration metrics lack volume dimensions, rendering the record invalid for prometryn in crayfish.
 
 <div class="pk-model-meta" hidden drug="Prometryn" model-id="Prometryn_Peng2026_gill_female" status="rejected" stale="false" population="red swamp crayfish (Procambarus clarkii)" measured-compound="Prometryn" parameterization="apparent" topology="1C"></div>
 
@@ -59,9 +59,13 @@ Peng J, Wan Y, Yu Y, Mao T, Zhou J, Zhang L et al. Comprehensive assessment of p
 
 ### Reviewer guidance
 
+**Clearance and volume parameters have impossible units, and concentration metrics lack volume dimensions, rendering the record invalid for prometryn in crayfish.**
+
+The clearance value 0.0005 is reported in kg·h, which is dimensionally incorrect for a rate. Volume of distribution 0.0071 L/kg and AUC 19887.05 h·μg/kg lack the volume component required for concentration-based metrics. These unit errors caused the model to fail dimensional checks and fall outside physiological limits. Extracted — prometryn: kel 0.0674 1/h, t1/2z 10.3 h, tmax 2 h, Cmax 1.15e+03 µg/kg, AUCt 1.99e+04 h·μg/kg, AUC∞ 1.99e+04 h·μg/kg, AUC/dose 2.08e+03 h·μg·kg/L/mg, AUC%ext 0.283, … (+2).
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

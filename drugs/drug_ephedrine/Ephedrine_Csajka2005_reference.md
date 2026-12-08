@@ -43,7 +43,7 @@ Csajka C, Haller CA, Benowitz NL, Verotta D. Mechanistic pharmacokinetic modelli
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.538). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.571). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,7 +57,7 @@ Csajka C, Haller CA, Benowitz NL, Verotta D. Mechanistic pharmacokinetic modelli
 
 Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — caffeine: CL 0.083 l min(-1); ephedrine: V 38.6 l, kabs 0.064 l min(-1), CL 0.34 l min(-1), V 181 l, Frel 32 %.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on bioavailability: this record has 32, the second reading none; it also differs on 5 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of relative bioavailability: this record has 32, the second reading none; it also differs on 5 more fields. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -101,17 +101,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.538 (7/13 fields) | 6 |
+| `gpt-oss-120b` | partly confirmed | 0.571 (8/14 fields) | 6 |
 
 <details><summary>6 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.bioavailability.theta` | 32 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[absorption rate constant]` | 0.064 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[caffeine absorption rate constant]` |  | 0.064 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[caffeine volume of distribution]` |  | 38.6 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[relative bioavailability].value` | 32 |  | mismatch |
+| `gpt-oss-120b` | `parameters[relative bioavailability of herbal compared with pharmaceutical ephedrine]` |  | 32 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[relative bioavailability]` | 32 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[volume of distribution]` | 38.6 |  | only_one_extracted |
 
 </details>

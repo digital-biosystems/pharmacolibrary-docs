@@ -44,7 +44,7 @@ Tsamandouras N, Dickinson G, Guo Y, Hall S, Rostami-Hodjegan A, Galetin A et al.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.857). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.364). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,7 +58,7 @@ Tsamandouras N, Dickinson G, Guo Y, Hall S, Rostami-Hodjegan A, Galetin A et al.
 
 A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (CL), so that value has no SI equivalent. Extracted — simvastatin: tlag 0.231 h, Q/F 386 L/h, CL 0.0975 /h, kabs 2.76 per hour.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has simvastatin → simvastatin acid (metabolism), the second reading none. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has simvastatin → simvastatin acid (metabolism), the second reading none; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -101,13 +101,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.857 (6/7 fields) | 1 |
+| `gpt-oss-120b` | not confirmed | 0.364 (4/11 fields) | 7 |
 
-<details><summary>1 field discrepancy</summary>
+<details><summary>7 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `model.links` | [['simvastatin', 'simvastatin acid', 'metabolism']] | [] | mismatch |
+| `gpt-oss-120b` | `parameters[cl sh /vsa]` |  | 0.0975 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k a]` |  | 2.11 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ka]` | 2.76 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[q/f]` |  | 386 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[θ 2 : q/f]` | 386 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[θ 3 : cl sh /vsa]` | 0.0975 |  | only_one_extracted |
 
 </details>
 

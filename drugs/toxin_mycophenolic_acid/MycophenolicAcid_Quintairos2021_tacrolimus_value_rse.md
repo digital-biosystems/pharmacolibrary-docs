@@ -31,6 +31,8 @@ Quintairos L, Colom H, Millán O, Fortuna V, Espinosa C, Guirado L et al. Early 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_tacrolimus v1_tacrolimus q_tacrolimus v2_tacrolimus kabs_tacrolimus tlag_tacrolimus"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL | CL | 16.5 | L/h/70 kg | 10 | None (None% RSE) |
@@ -39,6 +41,8 @@ Quintairos L, Colom H, Millán O, Fortuna V, Espinosa C, Guirado L et al. Early 
 | VP | V2 | 56300 | L/70kg | 8 |  |
 | KA | kabs | 3.08 | h-1 | 39 |  |
 | tLAG | tlag | 0.295 | h | 22 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_mycophenolic_acid/MycophenolicAcid_Quintairos2021_tacrolimus_value_rse/MycophenolicAcid_Quintairos2021_tacrolimus_value_rse_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -157,5 +161,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmycophenolic_acid%5D%20MycophenolicAcid_Quintairos2021_tacrolimus_value_rse&body=Drug%3A%20mycophenolic_acid%0ARecord%3A%20MycophenolicAcid_Quintairos2021_tacrolimus_value_rse%0APaper%3A%20Quintairos_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_mycophenolic_acid/MycophenolicAcid_Quintairos2021_tacrolimus_value_rse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmycophenolic_acid%5D%20MycophenolicAcid_Quintairos2021_tacrolimus_value_rse&amp;body=Drug%3A%20mycophenolic_acid%0ARecord%3A%20MycophenolicAcid_Quintairos2021_tacrolimus_value_rse%0APaper%3A%20Quintairos_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_mycophenolic_acid%2FMycophenolicAcid_Quintairos2021_tacrolimus_value_rse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 04:51 UTC</sub>

@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 1.00).">human + animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Pendimethalin record lacked kinetic parameters like half-life, and its intrinsic clearance unit could not be converted to standard SI.
 
 <div class="pk-model-meta" hidden drug="Pendimethalin" model-id="Pendimethalin_Demuth2026_reference" status="rejected" stale="false" population="male rats and human virtual population" measured-compound="Pendimethalin" parameterization="mechanistic" topology="1C"></div>
 
@@ -54,9 +54,13 @@ Demuth P, Brandt JL, Fabian E, Bartel M, Grünschläger F, Frericks M et al. How
 
 ### Reviewer guidance
 
+**Pendimethalin record lacked kinetic parameters like half-life, and its intrinsic clearance unit could not be converted to standard SI.**
+
+The record lists molecular weight, intrinsic clearance, and unbound fraction, but omits half-life, rate constants, or volume of distribution. The intrinsic clearance unit 'µL/min * 106 cells' remained unconverted to standard SI units. A second reader identified a terminal serum half-life of 14 that was missing from the extracted record. Extracted — pendimethalin: MW 281 g/mol, CLint 13.4 µL/min * 106 cells, fu 0.5.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of terminal serum half-life: this record has none, the second reading 14. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

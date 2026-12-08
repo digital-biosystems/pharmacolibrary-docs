@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Thiodicarb concentration was related to larval mortality in a 48-hour probit concentration–response bioassay; the paper does not specify a pharmacodynamic mechanism. The record reports an LC50 of 6.42 mg/L and a slope of 2.681.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Tong_2013`
 - **model family:** `categorical`
 - **driver:** `dose_only`
@@ -53,6 +57,7 @@ Tong H et al., Field resistance of Spodoptera litura (…, Journal of pest scien
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

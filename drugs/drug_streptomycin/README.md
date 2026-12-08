@@ -39,7 +39,7 @@ Streptomycin is an aminoglycoside antibiotic used to treat tuberculosis and othe
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:20 | 0:01 | 1/0/0 | 2/0/0 | 0/0/0 | 3,170/39 | einfracz / qwen3.8-27b | 15 | 1/6 | 7/0 | 0 |
+| 2026-12-07 09:32 | 0:00 | 1/0/0 | 2/0/0 | 0/0/0 | 2,813/36 | einfracz / qwen3.8-27b | 15 | 1/6 | 7/0 | 0 |
 
 ## Coverage
 

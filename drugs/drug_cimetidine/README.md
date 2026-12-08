@@ -14,18 +14,54 @@ Cimetidine is a histamine H2 receptor antagonist used to treat conditions such a
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q409492](https://www.wikidata.org/wiki/Q409492), [Wikipedia](https://en.wikipedia.org/wiki/Cimetidine?oldid=1385218820) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| cimetidine | parent | 252.339 | C10H16N6S | DrugBank | [2756](https://pubchem.ncbi.nlm.nih.gov/compound/2756) | Hanke_2020, Nishiyama_2019 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states depot2</sub> | [Hanke_2020_nlmixr2lib](drugs/drug_cimetidine/Cimetidine_Hanke2020_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Hanke (2020) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states intestine_cim, a_feces_cim, blood_cim,…</sub> | [Nishiyama_2019_nlmixr2lib_metformin_ddi_pbpk](drugs/drug_cimetidine/Cimetidine_Nishiyama2019_nlmixr2lib_metformin_ddi_pbpk.md) | — | nonlinear / manual (no model) | 0 | Nishiyama (2019) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states intestine, a_feces, blood, muscle, ski…</sub> | [↳ nlmixr2lib_pbpk](drugs/drug_cimetidine/Cimetidine_Nishiyama2019_nlmixr2lib_pbpk.md) | — | nonlinear / manual (no model) | 0 |  |  |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Delasoud_2015_peroxidase_activity_of_human_erythrocyte_hemoglobin](drugs/drug_cimetidine/pd_Delasoud_2015_peroxidase_activity_of_human_erythrocyte_hemog.md) | peroxidase activity of human erythrocyte hemoglobin ← cimetidine · direct Emax (saturable) effect | — | Delasoud S et al., Enhancing effect of cimetidine on perox…, Drug metabolism and persona… (2015) | [10.1515/dmpt-2014-0032](https://doi.org/10.1515/dmpt-2014-0032) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Mody_2022_R](drugs/drug_cimetidine/pd_Mody_2022_R.md) | % cell viability ← cimetidine · direct Emax (saturable) effect | — | Mody H et al., Pharmacodynamic Modeling to Evaluate th…, Cells (2022) | [10.3390/cells12010057](https://doi.org/10.3390/cells12010057) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Mody_2022_R](drugs/drug_cimetidine/pd_Mody_2022_R.md) | % cell viability ← cimetidine · direct Emax (saturable) effect | — | Mody H et al., Pharmacodynamic Modeling to Evaluate th…, Cells (2022) | [10.3390/cells12010057](https://doi.org/10.3390/cells12010057) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Mody_2022_R_2](drugs/drug_cimetidine/pd_Mody_2022_R_2.md) | % cell viability ← cimetidine · delayed effect through transit (transduction) compartments | — | Mody H et al., Pharmacodynamic Modeling to Evaluate th…, Cells (2022) | [10.3390/cells12010057](https://doi.org/10.3390/cells12010057) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Romane_2025_MPP_uptake](drugs/drug_cimetidine/pd_Romane_2025_MPP_uptake.md) | 3H-MPP+ uptake ← cimetidine · direct Emax (saturable) effect | — | Romane K et al., Structural basis of drug recognition by…, Nature communications (2025) | [10.1038/s41467-025-64490-z](https://doi.org/10.1038/s41467-025-64490-z) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Rose_2017_ACoP_gastric_pH](drugs/drug_cimetidine/pd_Rose_2017_ACoP_gastric_pH.md) | gastric pH ← cimetidine · indirect response — drug inhibits the production of gastric pH | — | Rachel H. Rose et al., An Integrated PBPK/PD Feedback Model to… (2017) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=cimetidine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inducer/substrate, `SLC22A4` inhibitor, `SLC22A5` inhibitor | DrugBank actor |
+| distribution | blood | `ALB` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inducer/substrate | DrugBank actor |
+| distribution | liver | `SLC22A3` inhibitor/substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inducer/substrate, `SLC22A3` inhibitor/substrate | DrugBank actor |
+| distribution | skeletal muscle | `SLC22A3` inhibitor/substrate, `SLC22A5` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inducer/substrate | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor | DrugBank actor |
+| metabolism | kidney | `CYP3A5` inhibitor, `SLC22A7` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` inhibitor, `CYP2C19` inhibitor, `CYP2C8` inhibitor, `CYP2C9` inhibitor, `CYP2D6` inhibitor, `CYP2E1` inhibitor, `CYP3A4` inhibitor, `CYP3A5` inhibitor, `FMO3` substrate, `SLC22A1` inhibitor/substrate, `SLC22A7` inhibitor/substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor, `CYP3A5` inhibitor | DrugBank actor |
+| excretion | kidney | `ABCB1` inducer/substrate, `SLC22A2` inhibitor/substrate, `SLC22A4` inhibitor, `SLC22A5` inhibitor, `SLC22A6` inhibitor/substrate, `SLC22A8` inhibitor/substrate, `SLC47A1` inhibitor/substrate, `SLC47A2` inhibitor/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inducer/substrate, `ABCB11` inhibitor, `SLC47A1` inhibitor/substrate | DrugBank actor |
+| — | adrenal gland | `CYP11B1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: FMO1 (substrate), HRH2 (target), SLC22A11 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -39,24 +75,21 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 10:28 | 9:35 | 0/0/0 | 4/0/0 | 0/0/0 | 328,571/11,372 | ollama / qwen3.8:27b-mtp-q8_0 | 37 | 26/36 | 34/3 | 0 |
+| 2026-12-08 02:43 | 0:16 | 3/0/0 | 5/0/0 | 0/0/0 | 6,536/1,723 | einfracz / qwen3.8-27b | 37 | 26/36 | 34/3 | 1 |
 
 ## Coverage
 
 - **PubMed hits:** 1048 matched, 221 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_30 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_27 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Katrukha_1986.pdf` | Katrukha SP et al., [Cimetidine pharmacokinetics], Farmakologiia i toksikologi… (1986) | popPK | 10 |  | [3770173](https://pubmed.ncbi.nlm.nih.gov/3770173) | The evidence explicitly lists quantitative pharmacokinetic parameters (half-lives, volume of distribution, clearance, bioavailability) for cimetidine in patients. |
-| `Smyth_1990.pdf` | Smyth GB et al., Pharmacokinetic studies of cimetidine h…, Equine veterinary journal (1990) | popPK | 10 | [10.1111/j.2042-3306.1990.tb04206.x](https://doi.org/10.1111/j.2042-3306.1990.tb04206.x) | [2298190](https://pubmed.ncbi.nlm.nih.gov/2298190) | The study reports quantitative pharmacokinetic parameters (CL, Vss, Vc, half-lives) for cimetidine in horses, with all numeric values explicitly provided in the abstract. |
-| `Suttle_1992.pdf` | Suttle AB et al., Use of a pharmacokinetic model incorpor…, Pharmaceutical research (1992) | popPK | 8 | [10.1023/a:1015890918883](https://doi.org/10.1023/a:1015890918883) | [1614968](https://pubmed.ncbi.nlm.nih.gov/1614968) | The study fits cimetidine data to a PK model and reports obtaining realistic parameters, but the specific numeric values are not present in the provided evidence text. |
 | `Emami_1986.pdf` | Emami S et al., Desensitization by histamine of H2 rece…, Agents and actions (1986) | pd | 5 | [10.1007/BF01988002](https://doi.org/10.1007/BF01988002) | [2942011](https://www.ncbi.nlm.nih.gov/pubmed/2942011) | metadata signals extractable PD data (EC50) |
 | `Gugler_1981.pdf` | Gugler R et al., Cimetidine plasma concentration-respons…, Clinical pharmacology and t… (1981) | pd | 5 | [10.1038/clpt.1981.105](https://doi.org/10.1038/clpt.1981.105) | [7226706](https://www.ncbi.nlm.nih.gov/pubmed/7226706) | metadata signals extractable PD data (sigmoid) |
 | `Knop_2015.pdf` | Knop J et al., Renal tubular secretion of pramipexole, European journal of pharmac… (2015) | pd | 5 | [10.1016/j.ejps.2015.09.004](https://doi.org/10.1016/j.ejps.2015.09.004) | [26360835](https://www.ncbi.nlm.nih.gov/pubmed/26360835) | metadata signals extractable PD data (IC50) |
@@ -85,7 +118,7 @@ _30 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Rao_2007.pdf` | Rao N, The clinical pharmacokinetics of escita…, Clinical pharmacokinetics (2007) | pgx | 7 | [10.2165/00003088-200746040-00002](https://doi.org/10.2165/00003088-200746040-00002) | [17375980](https://www.ncbi.nlm.nih.gov/pubmed/17375980) | metadata signals extractable PGX data (CYP2C19, PK/PD-context) |
 | `von_1995.pdf` | von Rosensteil NA et al., Macrolide antibacterials. Drug interact…, Drug safety (1995) | pgx | 7 | [10.2165/00002018-199513020-00005](https://doi.org/10.2165/00002018-199513020-00005) | [7576262](https://www.ncbi.nlm.nih.gov/pubmed/7576262) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-04 10:23 UTC</sub>
+<sub>queue written 2026-12-08 02:43 UTC</sub>
 
 ## Screened and excluded
 
@@ -102,6 +135,7 @@ _30 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Blandizzi_2001 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological investigation of H3 receptor mechanisms in guinea pig ileum where cimetidine is used only as a negative control H2 antagonist, with no PK parameters reported. |
 | PD | Blandizzi_2001 | not_relevant | 0 | 0 | The paper reports that cimetidine had no effect on acetylcholine release and does not provide any numeric PD parameters or concentration-effect data for cimetidine. |
 | PGx | Boof_2020 | not_relevant | 0 | 0 | The study investigates a drug-drug interaction (cimetidine inhibiting OCT2) rather than a pharmacogenomic effect (gene variant/genotype) on pharmacokinetics. |
+| popPK | Brochot_2024_PAGE | irrelevant | 1 | 0 | The paper is a methodological simulation study using cimetidine as one of several example drugs to compare modeling approaches, and no specific numeric PK parameter values for cimetidine are reported in the text. |
 | popPK | Brussee_2026 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of lucerastat, not cimetidine. |
 | PD | Brussee_2026 | not_relevant | 0 | 0 | The paper describes a population pharmacokinetic (PK) model for lucerastat, not cimetidine, and focuses on exposure and dose adaptation based on renal function without reporting any pharmacodynamic (PD) or exposure-response parameters. |
 | popPK | Burgaud_1992 | irrelevant | 0 | 0 | no_text gate: only 125 chars of text extracted (&lt; 400) |
@@ -213,6 +247,8 @@ _30 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Liu_2022 | not_relevant | 0 | 0 | The paper reports a population pharmacokinetic (PopPK) model for escitalopram, not cimetidine, and contains no pharmacodynamic or exposure-response analysis. |
 | popPK | Lo_1987 | irrelevant | 0 | 0 | no_text gate: only 108 chars of text extracted (&lt; 400) |
 | PD | Lo_1987 | not_relevant | 0 | 0 | The paper focuses on histamine H1-receptor signaling in endothelial cells and does not mention cimetidine or report any pharmacodynamic parameters for it. |
+| popPK | Loer_2024_PAGE | irrelevant | 2 | 0 | Cimetidine is only a perpetrator in a CYP2D6 interaction network, not the subject of PK parameter extraction, and no quantitative disposition values for cimetidine are reported in the evidence. |
+| PGx | Loer_2024_PAGE | not_relevant | 0 | 0 | The paper focuses on CYP2D6 substrate/inhibitor networks and does not report pharmacogenomic effects on the pharmacokinetics of cimetidine. |
 | popPK | Ma_2023 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of valproic acid, not cimetidine. |
 | PD | Ma_2023 | not_relevant | 0 | 0 | The paper reports a population pharmacokinetic (PPK) model for valproic acid, not cimetidine, and contains no pharmacodynamic or exposure-response analysis. |
 | PD | Maideen_2021 | not_relevant | 1 | 0 | The paper is a qualitative review of drug interactions and mentions cimetidine only as a CYP inhibitor that increases beta-blocker plasma concentrations, without providing any numeric PD parameters or exposure-response curves. |
@@ -244,6 +280,7 @@ _30 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Prescott_1983 | not_relevant | 0 | 0 | The paper discusses drug-drug interactions involving cimetidine but does not report any pharmacogenomic effects (gene variants) on its PK or PD parameters. |
 | PGx | Rao_2007 | not_relevant | 0 | 0 | The paper describes the pharmacokinetics of escitalopram and mentions cimetidine only as a co-administered drug in a drug-drug interaction study, without reporting any pharmacogenomic effects (gene variants) on cimetidine's PK or PD. |
 | popPK | Romane_2025 | irrelevant | 0 | 0 | The paper is a structural biology study (cryo-EM) of the MATE1 transporter where cimetidine is used as a ligand/inhibitor, not a pharmacokinetic study reporting disposition parameters for cimetidine. |
+| popPK | Rose_2017_ACoP | irrelevant | 2 | 0 | Cimetidine is used only as a gastric acid-reducing agent to predict drug-drug interactions with ketoconazole, and no quantitative disposition parameters (CL, V, ka, etc.) for cimetidine itself are reported in the evidence. |
 | PGx | Rosell_1995 | not_relevant | 0 | 0 | The paper investigates the association between p53/K-ras mutations and paclitaxel response, not the pharmacokinetics or pharmacodynamics of cimetidine. |
 | PGx | Royer_1996 | not_relevant | 0 | 0 | The paper investigates the metabolism of docetaxel and paclitaxel, not cimetidine, and does not report pharmacogenomic effects on cimetidine's PK or PD parameters. |
 | popPK | Ryu_2007 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of the PET radioligand 18F-FCWAY, using cimetidine only as a CYP2E1 inhibitor/comparator agent, and does not report PK parameters for cimetidine itself. |
@@ -321,5 +358,5 @@ _30 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcimetidine%5D&body=Drug%3A%20cimetidine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cimetidine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcimetidine%5D&amp;body=Drug%3A%20cimetidine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cimetidine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

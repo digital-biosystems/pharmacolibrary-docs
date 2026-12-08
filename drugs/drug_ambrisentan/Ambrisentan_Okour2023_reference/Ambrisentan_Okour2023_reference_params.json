@@ -1,19 +1,12 @@
 {
- "dose_source": "paper",
+ "dose_source": "WHO ATC DDD 7.5 mg oral (C02KX02)",
  "model_id": "Ambrisentan_Okour2023_reference",
  "molar_masses": {
-  "central.C": 0.378428
+  "C_central": 0.378428
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
- ],
- "paper_doses_kind": "discrete",
- "paper_doses_mg": [
-  2.5,
-  5.0,
-  7.5,
-  10.0
+  "C_central"
  ],
  "parameters": {
   "Cl": 3.25e-07,
@@ -24,17 +17,17 @@
   "VdpPerKg": 0.0011614285714285713,
   "adminCount": 1.0,
   "adminDuration": 600.0,
-  "adminMass": 2.5e-06,
+  "adminMass": 7.5e-06,
   "k12": 1.2694444444444446e-07,
   "k21": 1.2694444444444446e-07,
   "ka": 0.0006833333333333333,
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 6807.047347649768
+  "C_central": 6791.35277523623
  },
  "reference_peaks": {
-  "central.C": 0.0001720960701207679
+  "C_central": 0.0005162924520703317
  },
  "stop_time": 136800.0,
  "template": "PK_2C_enteral",

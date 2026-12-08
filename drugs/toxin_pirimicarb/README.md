@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Pirimicarb&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pirimicarb_Hoffmann2008_reference&quot;,&quot;label&quot;:&quot;Hoffmann_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_pirimicarb/Pirimicarb_Hoffmann2008_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pirimicarb_Hoffmann2008_reference&quot;,&quot;label&quot;:&quot;Hoffmann_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_pirimicarb/Pirimicarb_Hoffmann2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Pirimicarb
 
@@ -31,7 +31,7 @@ Pirimicarb is a carbamate pesticide. Carbamate pesticides are derived from carba
 
 ## Start here
 
-> **Hoffmann_2008_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> adult male, n = 1. [Run it in the simulator](drugs/toxin_pirimicarb/Pirimicarb_Hoffmann2008_reference.md?tab=Simulation) · [record](drugs/toxin_pirimicarb/Pirimicarb_Hoffmann2008_reference.md)
+> **Hoffmann_2008_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> adult male, n = 1. [Run it in the simulator](drugs/toxin_pirimicarb/Pirimicarb_Hoffmann2008_reference.md?tab=Simulation) · [record](drugs/toxin_pirimicarb/Pirimicarb_Hoffmann2008_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -39,7 +39,7 @@ Pirimicarb is a carbamate pesticide. Carbamate pesticides are derived from carba
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hoffmann_2008_reference](drugs/toxin_pirimicarb/Pirimicarb_Hoffmann2008_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Hoffmann U et al., Acute poisoning by pirimicarb: clinical…, Clinical toxicology (Philad… (2008) | [10.1080/15563650701476961](https://doi.org/10.1080/15563650701476961) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Hoffmann_2008_reference](drugs/toxin_pirimicarb/Pirimicarb_Hoffmann2008_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Hoffmann U et al., Acute poisoning by pirimicarb: clinical…, Clinical toxicology (Philad… (2008) | [10.1080/15563650701476961](https://doi.org/10.1080/15563650701476961) |
 
 ## Pharmacodynamics (PD)
 

@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper excerpts do not contain a full text, and the record does not resolve a specific response, driver, or mechanism for oxyfluorfen.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Mittapalli_2022`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

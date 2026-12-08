@@ -33,6 +33,8 @@ Zhao Q, Jongsma MME, Vuijk SA, de Winter BCM, Martinez-Vinson C, Kolho KL et al.
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_infliximab v1_infliximab v2_infliximab q_infliximab kabs_infliximab"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL (L/day/65 kg) | CL | 0.804 | L/day/65 kg | 11 |
@@ -40,6 +42,8 @@ Zhao Q, Jongsma MME, Vuijk SA, de Winter BCM, Martinez-Vinson C, Kolho KL et al.
 | V2 (L/65 kg) | V2 | 1.21 | L/65 kg |  |
 | Q (L/day/65 kg) | Q | 0.0697 | L/day/65 kg |  |
 | absorption rate | kabs | 0.273 | day−1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_infliximab/Infliximab_Zhao2026_base/Infliximab_Zhao2026_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -143,6 +147,7 @@ The record lacks explicit values for bioavailability and absorption lag time, so
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_infliximab/Infliximab_Zhao2026_base/Infliximab_Zhao2026_base_matlab_simbio.zip" download>Infliximab_Zhao2026_base_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_infliximab/Infliximab_Zhao2026_base/Infliximab_Zhao2026_base_sbml.zip" download>Infliximab_Zhao2026_base_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_infliximab/Infliximab_Zhao2026_base/Infliximab_Zhao2026_base_cellml.zip" download>Infliximab_Zhao2026_base_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -161,8 +166,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 0.00035 | kg |
 | input | model | `Cl` | 1.002e-08 | m3/s |
 | input | model | `VdPerKg` | 0.0002708 | m3/kg |
-| input | model | `k12` | 4.584e-08 | 1/s |
-| input | model | `k21` | 6.667e-07 | 1/s |
+| input | model | `k12` | 4.584e-08 | m3/s |
+| input | model | `k21` | 6.667e-07 | m3/s |
 | input | model | `ka` | 3.16e-06 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
@@ -201,5 +206,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Binfliximab%5D%20Infliximab_Zhao2026_base&body=Drug%3A%20infliximab%0ARecord%3A%20Infliximab_Zhao2026_base%0APaper%3A%20Zhao_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_infliximab/Infliximab_Zhao2026_base%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Binfliximab%5D%20Infliximab_Zhao2026_base&amp;body=Drug%3A%20infliximab%0ARecord%3A%20Infliximab_Zhao2026_base%0APaper%3A%20Zhao_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_infliximab%2FInfliximab_Zhao2026_base%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-10 02:56 UTC</sub>

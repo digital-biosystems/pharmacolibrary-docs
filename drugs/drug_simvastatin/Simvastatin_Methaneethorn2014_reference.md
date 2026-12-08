@@ -44,7 +44,7 @@ Methaneethorn J, Kunyamee P, Jindasri W, Wattanasaovaluk W, Kraiboot A, Lohitnav
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.857). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.625). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,7 +58,7 @@ Methaneethorn J, Kunyamee P, Jindasri W, Wattanasaovaluk W, Kraiboot A, Lohitnav
 
 Extracted — simvastatin: kabs 0.7 h -1, V 161 L, CL 0.25 L/hr/kg.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has simvastatin → simvastatin hydroxy acid (metabolism); nelfinavir → nelfinavir m8 (metabolism), the second reading simvastatin → simvastatin hydroxy acid (metabolism); nelfinavir → m8 (metabolism). That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has simvastatin → simvastatin hydroxy acid (metabolism); nelfinavir → nelfinavir m8 (metabolism), the second reading simvastatin → simvastatin hydroxy acid (hydrolysis); nelfinavir → nelfinavir m8 (metabolism); it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -107,13 +107,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.857 (6/7 fields) | 1 |
+| `gpt-oss-120b` | not confirmed | 0.625 (5/8 fields) | 3 |
 
-<details><summary>1 field discrepancy</summary>
+<details><summary>3 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['simvastatin', 'simvastatin hydroxy acid', 'metabolism'], ['nelfinavir', 'nelfinavir m8', 'metabolism']] | [['simvastatin', 'simvastatin hydroxy acid', 'metabolism'], ['nelfinavir', 'm8', 'metabolism']] | mismatch |
+| `gpt-oss-120b` | `model.links` | [['simvastatin', 'simvastatin hydroxy acid', 'metabolism'], ['nelfinavir', 'nelfinavir m8', 'metabolism']] | [['simvastatin', 'simvastatin hydroxy acid', 'hydrolysis'], ['nelfinavir', 'nelfinavir m8', 'metabolism']] | mismatch |
+| `gpt-oss-120b` | `parameters[clearance]` | 0.25 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[s + n]` | 0.4 |  | only_one_extracted |
 
 </details>
 

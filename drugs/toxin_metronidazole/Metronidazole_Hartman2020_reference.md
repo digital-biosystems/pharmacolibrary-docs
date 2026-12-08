@@ -29,11 +29,15 @@ Hartman SJF, Brüggemann RJ, Orriëns L, Dia N, Schreuder MF, de Wildt SN. Pharm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_metronidazole v1_metronidazole v2_metronidazole"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Group 2 (6 mo–1 y): Cl | CL | 0.068 | l/kg/h |
 | Group 2 (6 mo–1 y): Vd central compartment | V1 | 0.18 | l/kg |
 | Group 2 (6 mo–1 y): Vd peripheral compartment | V2 | 0.32 | l/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_metronidazole/Metronidazole_Hartman2020_reference/Metronidazole_Hartman2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -111,5 +115,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmetronidazole%5D%20Metronidazole_Hartman2020_reference&body=Drug%3A%20metronidazole%0ARecord%3A%20Metronidazole_Hartman2020_reference%0APaper%3A%20Hartman_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_metronidazole/Metronidazole_Hartman2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmetronidazole%5D%20Metronidazole_Hartman2020_reference&amp;body=Drug%3A%20metronidazole%0ARecord%3A%20Metronidazole_Hartman2020_reference%0APaper%3A%20Hartman_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_metronidazole%2FMetronidazole_Hartman2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-19 13:41 UTC</sub>

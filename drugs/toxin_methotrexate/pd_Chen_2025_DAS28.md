@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> Methotrexate treatment effects on DAS28 are modeled as a time-dependent inhibitory effect, not driven by drug concentration, with a maximum reduction (Emax) of -54.9% and a time to 50% effect (ET50) of 20.6 weeks. Neither dosage nor patient covariates significantly influenced the efficacy parameters.
+> The model describes a time-dependent, dose-independent direct effect on the percentage change in DAS28, using an Emax form where the maximum effect (Emax) is -54.90% and the time to achieve 50% of the maximum effect (ET50) is 20.60 weeks. The paper does not specify a pharmacokinetic mechanism or drug concentration driver for this response.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Chen_2025`
 - **model family:** `unknown`
@@ -57,6 +57,7 @@ Chen S et al., Can Methotrexate Monotherapy Achieve Cl…, Journal of clinical p
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -68,5 +69,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmethotrexate%5D%20pd_Chen_2025_DAS28&body=Drug%3A%20methotrexate%0ARecord%3A%20pd_Chen_2025_DAS28%0APaper%3A%20Chen_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_methotrexate/pd_Chen_2025_DAS28%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmethotrexate%5D%20pd_Chen_2025_DAS28&amp;body=Drug%3A%20methotrexate%0ARecord%3A%20pd_Chen_2025_DAS28%0APaper%3A%20Chen_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_methotrexate%2Fpd_Chen_2025_DAS28%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Methotrexate](drugs/toxin_methotrexate/)</sub>

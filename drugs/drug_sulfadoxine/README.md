@@ -63,7 +63,7 @@ Sulfadoxine is a long-acting sulfonamide used to treat malaria and pneumocystosi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 06:23 | 0:04 | 4/0/0 | 2/0/0 | 0/0/0 | 3,951/171 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
+| 2026-12-07 19:45 | 0:02 | 4/0/0 | 2/0/0 | 0/0/0 | 1,295/70 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
 
 ## Coverage
 
@@ -72,10 +72,21 @@ Sulfadoxine is a long-acting sulfonamide used to treat malaria and pneumocystosi
 - **records:** 4  ·  extracted 0  ·  needs review 4  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `DeKock_2016_PAGE.pdf` | M de Kock et al., Pharmacokinetics of Sulfadoxine and Pyr…, PAGE (2016) | popPK | 8 |  |  | The paper describes a population PK model for sulfadoxine, but specific numeric parameter values (CL, V, Q) are not provided in the text, only percentage changes in clearance. |
+
+<sub>queue written 2026-12-07 19:45 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Abla_2018_PAGE | irrelevant | 2 | 0 | The paper describes the development of a PBPK model for sulfadoxine but is a poster summary that does not report specific quantitative PK parameters (e.g., CL, V) in the provided text. |
 | popPK | Arshad_2020 | irrelevant | 3 | 1 | The paper is a review/modeling study for drug repurposing against SARS-CoV-2 that uses existing pharmacokinetic data (like Cmax) for sulfadoxine to compare antiviral efficacy, rather than a primary study reporting new quantitative disposition parameters (CL, V, Q, ka) for sulfadoxine. |
 | PGx | Arshad_2020 | not_relevant | 0 | 0 | The paper evaluates PK/PD of drugs for SARS-CoV-2 but does not report pharmacogenomic effects of sulfadoxine. |
 | popPK | Bell_2011 | relevant | 10 | 2 | The study reports population pharmacokinetic parameters for sulfadoxine, but the specific numeric values for clearance, volume, and half-life are not present in the provided abstract text. |
@@ -83,6 +94,8 @@ Sulfadoxine is a long-acting sulfonamide used to treat malaria and pneumocystosi
 | popPK | Benito_1995 | irrelevant | 0 | 0 | The study reports in vitro drug susceptibility (MIC/EC50) for Plasmodium falciparum, not pharmacokinetic disposition parameters for sulfadoxine. |
 | PGx | Benito_1995 | not_relevant | 0 | 0 | The paper reports in vitro drug susceptibility of Plasmodium falciparum isolates to sulfadoxine, not pharmacogenomic effects of human genetic variants on the drug's pharmacokinetic or pharmacodynamic parameters. |
 | PGx | Corvaisier_2004 | not_relevant | 0 | 0 | The study analyzes population pharmacokinetics of sulfadoxine in children with congenital toxoplasmosis but does not report any pharmacogenomic effects (gene variants/genotypes) on PK or PD parameters. |
+| popPK | DeKock_2016_PAGE | relevant | 8 | 2 | The paper describes a population PK model for sulfadoxine, but specific numeric parameter values (CL, V, Q) are not provided in the text, only percentage changes in clearance. |
+| popPK | DeKock_2017_PAGE | relevant | 10 | 0 | The paper describes a population PK model for sulfadoxine, but specific numeric parameter values (CL, V, etc.) are not present in the provided abstract evidence. |
 | popPK | Del_1994 | irrelevant | 0 | 0 | The study reports in vitro drug susceptibility (EC50/EC99) of Plasmodium falciparum to sulfadoxine/pyrimethamine, not pharmacokinetic parameters for the drug in a host. |
 | PGx | Del_1994 | not_relevant | 0 | 0 | The paper investigates Plasmodium falciparum drug resistance, not the impact of human gene variants on the pharmacokinetics or pharmacodynamics of sulfadoxine. |
 | popPK | Elati_2026 | irrelevant | 0 | 0 | The paper is an in-vitro study screening purine nucleoside analogues against Toxoplasma gondii; sulfadoxine is only mentioned in the introduction as background context for current treatment and is not the subject of any pharmacokinetic analysis. |

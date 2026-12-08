@@ -14,6 +14,86 @@
   14.0,
   35.0
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Sun_2023:other_prose",
+    "value_si": 9.960000000000001e-06
+   },
+   {
+    "source": "Sun_2023:other_prose",
+    "value_si": 2.177e-05
+   },
+   {
+    "source": "Sun_2023:other_prose",
+    "value_si": 5.3859999999999996e-05
+   },
+   {
+    "source": "Sun_2023:other_prose",
+    "value_si": 71.03
+   },
+   {
+    "source": "Sun_2023:other_prose",
+    "value_si": 93.95
+   },
+   {
+    "source": "Sun_2023:other_prose",
+    "value_si": 226.78
+   },
+   {
+    "source": "Sun_2023:other_prose",
+    "value_si": 54.69
+   },
+   {
+    "source": "Sun_2023:other_prose",
+    "value_si": 199.81
+   },
+   {
+    "source": "Sun_2023:other_prose",
+    "value_si": 365.1
+   },
+   {
+    "source": "Sun_2023:other_prose",
+    "value_si": 99.16
+   },
+   {
+    "source": "Sun_2023:other_prose",
+    "value_si": 194.13
+   },
+   {
+    "source": "Sun_2023:other_prose",
+    "value_si": 375.91
+   },
+   {
+    "source": "Sun_2023:other_prose",
+    "value_si": 104.38
+   },
+   {
+    "source": "Sun_2023:other_prose",
+    "value_si": 250.13
+   },
+   {
+    "source": "Sun_2023:other_prose",
+    "value_si": 506.71
+   },
+   {
+    "source": "Sun_2023:other_prose",
+    "value_si": 41.71
+   },
+   {
+    "source": "Sun_2023:other_prose",
+    "value_si": 46.59
+   },
+   {
+    "source": "Sun_2023:other_prose",
+    "value_si": 358.22
+   },
+   {
+    "source": "Sun_2023:other_prose",
+    "value_si": 102.54
+   }
+  ]
+ },
  "parameters": {
   "A[1]": 1.0,
   "MM": 1.008256,

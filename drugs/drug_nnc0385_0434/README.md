@@ -15,7 +15,7 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Hollensen_2025_PAGE_PCSK9](drugs/drug_nnc0385_0434/pd_Hollensen_2025_PAGE_PCSK9.md) | total PCSK9 ← NNC0385-0434 · target-mediated drug disposition | — | Christian Hollensen, Leveraging Model-Informed Drug Developm…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Hollensen_2025_PAGE_PCSK9](drugs/drug_nnc0385_0434/pd_Hollensen_2025_PAGE_PCSK9.md) | total PCSK9 ← NNC0385-0434 · target-mediated drug disposition | — | Christian Hollensen, Leveraging Model-Informed Drug Developm…, PAGE (2025) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -29,7 +29,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:57 | 0:11 | 0/0/0 | 0/1/0 | 0/0/0 | 7,600/2,248 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 02:57 | 0:11 | 0/0/0 | 1/0/0 | 0/0/0 | 7,600/2,248 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 

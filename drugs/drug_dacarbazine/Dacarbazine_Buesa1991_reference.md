@@ -50,7 +50,7 @@ Buesa JM, Urréchaga E. Clinical pharmacokinetics of high-dose DTIC. Cancer chem
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.389). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -64,7 +64,7 @@ Buesa JM, Urréchaga E. Clinical pharmacokinetics of high-dose DTIC. Cancer chem
 
 A reported unit could not be converted (Cmax, V1, V2 and kel), so that value has no SI equivalent. Extracted — dacarbazine: Cmax 0.3 mM, V1 0.42 1 kg⁻¹, V2 1.49 1 kg⁻¹, t1/2α 0.17 h, kel 2 h, fe 54.9 %, CL 0.58 1 kg⁻¹ h⁻¹, CLu 0.09 1 kg⁻¹ h⁻¹; AICA: Cmax 3.04 μg ml⁻¹, kel 3.25 h, CL 0.15 1 kg⁻¹ h⁻¹.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has dacarbazine → aica (metabolism), the second reading none; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of creatinine clearance: this record has 0.09, the second reading none; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -124,22 +124,23 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.5 (10/20 fields) | 10 |
+| `gpt-oss-120b` | not confirmed | 0.389 (7/18 fields) | 11 |
 
-<details><summary>10 field discrepancies</summary>
+<details><summary>11 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['dacarbazine', 'aica', 'metabolism']] | [] | mismatch |
-| `gpt-oss-120b` | `model.parameterization` | mechanistic | apparent | mismatch |
-| `gpt-oss-120b` | `parameters[cmax]` | 3.04 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[creatinine clearance].parameter_id` | Q24 | Q26 | mismatch |
-| `gpt-oss-120b` | `parameters[renal aica clearance]` | 0.15 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[renal dtic clearance]` |  | 0.28 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[t1/2]` |  | 3.25 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[t1/2]` | 3.25 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[creatinine clearance]` | 0.09 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[dtic excreted as aica]` |  | 1.2 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[renal aica clearance].value` | 0.15 | 0.07 | mismatch |
+| `gpt-oss-120b` | `parameters[t1/2].parameter_id` | Q47 | Q57 | mismatch |
+| `gpt-oss-120b` | `parameters[t1/2].value` | 3.25 | 2.27 | mismatch |
+| `gpt-oss-120b` | `parameters[t1/2α].value` | 0.17 | 0.26 | mismatch |
 | `gpt-oss-120b` | `parameters[t1/2β].parameter_id` | Q47 | Q60 | mismatch |
-| `gpt-oss-120b` | `parameters[vb].parameter_id` | Q64 | Q76 | mismatch |
+| `gpt-oss-120b` | `parameters[t1/2β].value` | 2 | 2.56 | mismatch |
+| `gpt-oss-120b` | `parameters[total body clearance].value` | 0.58 | 0.37 | mismatch |
+| `gpt-oss-120b` | `parameters[vb].value` | 1.49 | 1.39 | mismatch |
+| `gpt-oss-120b` | `parameters[vc].value` | 0.42 | 0.36 | mismatch |
 
 </details>
 

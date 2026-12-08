@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B06A&quot;,&quot;href&quot;:&quot;atc/B06A.md&quot;},{&quot;label&quot;:&quot;lanadelumab&quot;,&quot;href&quot;:&quot;drugs/drug_lanadelumab/&quot;},{&quot;label&quot;:&quot;Wang_2020 \u00b7 base&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lanadelumab_Wang2020_final&quot;,&quot;label&quot;:&quot;Wang_2020_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lanadelumab/Lanadelumab_Wang2020_final.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Wang_2020_cHMWK&quot;,&quot;label&quot;:&quot;Wang_2020 \u00b7 cHMWK&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lanadelumab/pd_Wang_2020_cHMWK.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Wang_2020_HAE_attack_rate&quot;,&quot;label&quot;:&quot;Wang_2020 \u00b7 HAE attack rate&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lanadelumab/pd_Wang_2020_HAE_attack_rate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -6,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Only clearance was extracted — no volume; aUCSS has no unit.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="lanadelumab" model-id="Lanadelumab_Wang2020_base" status="needs_review" stale="false" population="healthy subjects and patients with hereditary angioedema" measured-compound="lanadelumab" parameterization="apparent" topology="1C"></div>
 
@@ -18,31 +19,31 @@ Wang Y, Marier JF, Kassir N, Chang C, Martin P. Pharmacokinetics, Pharmacodynami
 
 **Population:** healthy subjects and patients with hereditary angioedema · condition hereditary angioedema · age group mixed.
 
-**Dosing:** 150, 300, 400 mg, sc, multiple, every 168 h.
+**Dosing:** 150, 300, 400 mg, sc, multiple, every 14 h.
 
 ## Model
 
 **Structure:** 1-compartment; no model was built for this record.  
-**Parameterization:** CL/F, V/F, Vnorm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameterization:** CL/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
 **Parameters:** 9 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_lanadelumab aucss_lanadelumab cavg_lanadelumab cmax_lanadelumab cmin_lanadelumab tmax_lanadelumab t1_2z_lanadelumab kabs_lanadelumab vnorm_f_lanadelumab"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_lanadelumab aucss_lanadelumab cavg_lanadelumab cmax_lanadelumab cmin_lanadelumab tmax_lanadelumab t1_2z_lanadelumab kabs_lanadelumab vnorm_lanadelumab"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
-| CL/F (L/hour) | CL/F | 0.0337 | L/hour | 24.3 |
-| AUCtau,ss (µg × day/mL) | AUCSS | 408 | µg × day/mL | 24.3 |
-| Cave,ss (µg/mL) | Cavg | 29.2 | µg/mL | 24.3 |
+| CL/F (L/hour) | CL/F | 0.0278 | L/hour | 24.3 |
+| AUCtau,ss (µg × day/mL) | AUCSS | 233 | µg × day/mL | 24.3 |
+| Cave,ss (µg/mL) | Cavg | 8.31 | µg/mL | 24.3 |
 | Cmax,ss (µg/mL) | Cmax | 35.5 | µg/mL | 33.2 |
 | Cmin,ss (µg/mL) | Cmin | 24.6 | µg/mL | 33.3 |
-| Tmax (hour) | tmax | 98.6 | hour | 21.1 |
-| t 1/2 (hour) | t1/2z | 361 | hour | 13.5 |
+| Tmax (hour) | tmax | 124 | hour | 21.1 |
+| t 1/2 (hour) | t1/2z | 357 | hour | 13.5 |
 | Ka (1/h) | kabs | 0.0179 | 1/h |  |
-| V/F/BW(L) | Vnorm/F | 0.182 | L | 20.2 |
+| V/F/BW(L) | Vnorm | 0.182 | L | 20.2 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lanadelumab/Lanadelumab_Wang2020_base/Lanadelumab_Wang2020_base_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,9 +59,9 @@ Wang Y, Marier JF, Kassir N, Chang C, Martin P. Pharmacokinetics, Pharmacodynami
 
 ### Reviewer guidance
 
-**Only clearance was extracted — no volume; aUCSS has no unit.**
+**Only clearance was extracted — no volume.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (AUCSS, Cavg, Cmax and Cmin), so that value has no SI equivalent. Extracted — lanadelumab: CL/F 0.0337 L/hour, AUCSS 408 µg × day/mL, Cavg 29.2 µg/mL, Cmax 35.5 µg/mL, Cmin 24.6 µg/mL, tmax 98.6 hour, t1/2z 361 hour, kabs 0.0179 1/h, … (+1).
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — lanadelumab: CL/F 0.0278 L/hour, AUCSS 233 µg × day/mL, Cavg 8.31 µg/mL, Cmax 35.5 µg/mL, Cmin 24.6 µg/mL, tmax 124 hour, t1/2z 357 hour, kabs 0.0179 1/h, … (+1).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[auctau,ss].rse_percent`: this record has 24.3, the second reading none; it also differs on 12 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -70,15 +71,15 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source |
 |---|---|---|---|---|---|---|---|---|---|
-| CL/F (L/hour) | `Q27` · CL/F | 0.0337 | L/hour | 9.361e-09 | m3/s | l/h | 24.3 | exact (1) | cts12806-tbl-0001:row0:col4, cts12806-tbl-0001:row0:col8, cts12806-tbl-0001:row0:col12 |
-| AUCtau,ss (µg × day/mL) | `Q18` · AUCSS | 408 | µg × day/mL |  |  | (d·µg)/ml | 24.3 | llm (0.6) | cts12806-tbl-0001:row2:col4, cts12806-tbl-0001:row2:col8, cts12806-tbl-0001:row2:col12 |
-| Cave,ss (µg/mL) | `Q71` · Cavg | 29.2 | µg/mL |  |  | µg/ml | 24.3 | llm_confirmed (0.6) | cts12806-tbl-0001:row3:col4, cts12806-tbl-0001:row3:col8, cts12806-tbl-0001:row3:col12 |
-| Cmax,ss (µg/mL) | `Q32` · Cmax | 35.5 | µg/mL |  |  | µg/ml | 33.2 | llm_confirmed (0.6) | cts12806-tbl-0001:row4:col4, cts12806-tbl-0001:row4:col8, cts12806-tbl-0001:row4:col12, Wang_2020_table_S14:row8:col2, Wang_2020_table_S14:row8:col3, Wang_2020_table_S14:row8:col4, Wang_2020_table_S14:row8:col5, Wang_2020_table_S14:row8:col6, Wang_2020_table_S14:row8:col7, Wang_2020_table_S14:row8:col8, Wang_2020_table_S14:row8:col9, Wang_2020_table_S14:row8:col10, Wang_2020_table_S14:row8:col11 |
-| Cmin,ss (µg/mL) | `Q36` · Cmin | 24.6 | µg/mL |  |  | µg/ml | 33.3 | llm_confirmed (0.6) | cts12806-tbl-0001:row5:col4, cts12806-tbl-0001:row5:col8, cts12806-tbl-0001:row5:col12, Wang_2020_table_S14:row9:col2, Wang_2020_table_S14:row9:col3, Wang_2020_table_S14:row9:col4, Wang_2020_table_S14:row9:col5, Wang_2020_table_S14:row9:col6, Wang_2020_table_S14:row9:col7, Wang_2020_table_S14:row9:col8, Wang_2020_table_S14:row9:col9, Wang_2020_table_S14:row9:col10, Wang_2020_table_S14:row9:col11 |
-| Tmax (hour) | `Q56` · tmax | 98.6 | hour | 3.55e+05 | s | h | 21.1 | exact (1) | cts12806-tbl-0001:row6:col4, cts12806-tbl-0001:row6:col8, cts12806-tbl-0001:row6:col12 |
-| t 1/2 (hour) | `Q57` · t1/2z | 361 | hour | 1.3e+06 | s | h | 13.5 | space_fold (0.95) | cts12806-tbl-0001:row7:col1, cts12806-tbl-0001:row7:col4, cts12806-tbl-0001:row7:col8, cts12806-tbl-0001:row7:col12 |
+| CL/F (L/hour) | `Q27` · CL/F | 0.0278 | L/hour | 7.722e-09 | m3/s | l/h | 24.3 | exact (1) | cts12806-tbl-0001:row0:col4, cts12806-tbl-0001:row0:col8, cts12806-tbl-0001:row0:col12 |
+| AUCtau,ss (µg × day/mL) | `Q18` · AUCSS | 233 | µg × day/mL | 2.013e+04 | kg*s/m3 | (d·µg)/ml | 24.3 | llm (0.6) | cts12806-tbl-0001:row2:col4, cts12806-tbl-0001:row2:col8, cts12806-tbl-0001:row2:col12 |
+| Cave,ss (µg/mL) | `Q71` · Cavg | 8.31 | µg/mL | 0.00831 | kg/m3 | µg/ml | 24.3 | llm_confirmed (0.6) | cts12806-tbl-0001:row3:col4, cts12806-tbl-0001:row3:col8, cts12806-tbl-0001:row3:col12 |
+| Cmax,ss (µg/mL) | `Q32` · Cmax | 35.5 | µg/mL | 0.0355 | kg/m3 | µg/ml | 33.2 | llm_confirmed (0.6) | cts12806-tbl-0001:row4:col4, cts12806-tbl-0001:row4:col8, cts12806-tbl-0001:row4:col12, Wang_2020_table_S14:row8:col2, Wang_2020_table_S14:row8:col3, Wang_2020_table_S14:row8:col4, Wang_2020_table_S14:row8:col5, Wang_2020_table_S14:row8:col6, Wang_2020_table_S14:row8:col7, Wang_2020_table_S14:row8:col8, Wang_2020_table_S14:row8:col9, Wang_2020_table_S14:row8:col10, Wang_2020_table_S14:row8:col11 |
+| Cmin,ss (µg/mL) | `Q36` · Cmin | 24.6 | µg/mL | 0.0246 | kg/m3 | µg/ml | 33.3 | llm_confirmed (0.6) | cts12806-tbl-0001:row5:col4, cts12806-tbl-0001:row5:col8, cts12806-tbl-0001:row5:col12, Wang_2020_table_S14:row9:col2, Wang_2020_table_S14:row9:col3, Wang_2020_table_S14:row9:col4, Wang_2020_table_S14:row9:col5, Wang_2020_table_S14:row9:col6, Wang_2020_table_S14:row9:col7, Wang_2020_table_S14:row9:col8, Wang_2020_table_S14:row9:col9, Wang_2020_table_S14:row9:col10, Wang_2020_table_S14:row9:col11 |
+| Tmax (hour) | `Q56` · tmax | 124 | hour | 4.464e+05 | s | h | 21.1 | exact (1) | cts12806-tbl-0001:row6:col4, cts12806-tbl-0001:row6:col8, cts12806-tbl-0001:row6:col12 |
+| t 1/2 (hour) | `Q57` · t1/2z | 357 | hour | 1.285e+06 | s | h | 13.5 | half_life_rule (0.95) | cts12806-tbl-0001:row7:col1, cts12806-tbl-0001:row7:col4, cts12806-tbl-0001:row7:col8, cts12806-tbl-0001:row7:col12 |
 | Ka (1/h) | `Q49` · kabs | 0.0179 | 1/h | 4.972e-06 | 1/s | 1/h |  | exact (1) | Wang_2020_table_S7:row0:col1 |
-| V/F/BW(L) | `Q353` · Vnorm/F | 0.182 | L | 0.000182 | m3 | l | 20.2 | llm (0.6) | Wang_2020_table_S14:row3:col2, Wang_2020_table_S14:row3:col3, Wang_2020_table_S14:row3:col4, Wang_2020_table_S14:row3:col5, Wang_2020_table_S14:row3:col6, Wang_2020_table_S14:row3:col7, Wang_2020_table_S14:row3:col8, Wang_2020_table_S14:row3:col9, Wang_2020_table_S14:row3:col10, Wang_2020_table_S14:row3:col11 |
+| V/F/BW(L) | `Q352` · Vnorm | 0.182 | L | 0.000182 | m3 | l | 20.2 | llm (0.6) | Wang_2020_table_S14:row3:col2, Wang_2020_table_S14:row3:col3, Wang_2020_table_S14:row3:col4, Wang_2020_table_S14:row3:col5, Wang_2020_table_S14:row3:col6, Wang_2020_table_S14:row3:col7, Wang_2020_table_S14:row3:col8, Wang_2020_table_S14:row3:col9, Wang_2020_table_S14:row3:col10, Wang_2020_table_S14:row3:col11 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -96,7 +97,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 **Interpretation flags:**
 - table section iiv: 'Additive Error (µg/mL)' routed out of structural estimates ('IIV V/F, ω2 (shrinkage %)')
 - table section iiv: 'Proportional Error (%)' routed out of structural estimates ('IIV V/F, ω2 (shrinkage %)')
-- unit_dimension_unknown: 'µg × day/mL' (AUCSS)
 - dropped duplicate Q27 ('CL/F (L/h)', value None) — already have one for this compound
 - dropped duplicate Q27 ('CL/F(L/h)', value '0.0278') — already have one for this compound
 - dropped duplicate Q76 ('V/F(L)', value '14.4') — already have one for this compound
@@ -106,10 +106,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - dropped duplicate Q18 ('AUCtau,ss (µg·day/mL)', value '452') — already have one for this compound
 - dropped duplicate Q71 ('Cav,ss(µg/mL)', value '32.2') — already have one for this compound
 - dropped duplicate Q57 ('t1/2(h)', value '345') — already have one for this compound
-- implicit units: 'Ka (1/h)' → 1/h (from the popPK convention: 'Ka is a first-order absorption rate constant. The paper states the absorption half-life is 37 hours, and the value 0.017')
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=lanadelumab
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- status held at "Needs review" — not promoted
 - model-stage split: 'base' is the base model of Wang_2020 (paper reports 2 stages: base, final); same population, different model-building step
 - molar mass: none found for 'lanadelumab' — its concentrations stay mass-only
 
@@ -214,19 +211,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 9 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
+| C5_dimension_Q18 | pass | [mass] * [time] / [length] ** 3 |  | ['cts12806-tbl-0001:row2:col4', 'cts12806-tbl-0001:row2:col8', 'cts12806-tbl-0001:row2:col12'] |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['cts12806-tbl-0001:row0:col4', 'cts12806-tbl-0001:row0:col8', 'cts12806-tbl-0001:row0:col12'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['cts12806-tbl-0001:row4:col4', 'cts12806-tbl-0001:row4:col8', 'cts12806-tbl-0001:row4:col12', 'Wang_2020_table_S14:row8:col2', 'Wang_2020_table_S14:row8:col3', 'Wang_2020_table_S14:row8:col4', 'Wang_2020_table_S14:row8:col5', 'Wang_2020_table_S14:row8:col6', 'Wang_2020_table_S14:row8:col7', 'Wang_2020_table_S14:row8:col8', 'Wang_2020_table_S14:row8:col9', 'Wang_2020_table_S14:row8:col10', 'Wang_2020_table_S14:row8:col11'] |
-| C5_dimension_Q353 | pass | [length] ** 3 |  | ['Wang_2020_table_S14:row3:col2', 'Wang_2020_table_S14:row3:col3', 'Wang_2020_table_S14:row3:col4', 'Wang_2020_table_S14:row3:col5', 'Wang_2020_table_S14:row3:col6', 'Wang_2020_table_S14:row3:col7', 'Wang_2020_table_S14:row3:col8', 'Wang_2020_table_S14:row3:col9', 'Wang_2020_table_S14:row3:col10', 'Wang_2020_table_S14:row3:col11'] |
+| C5_dimension_Q352 | pass | [length] ** 3 |  | ['Wang_2020_table_S14:row3:col2', 'Wang_2020_table_S14:row3:col3', 'Wang_2020_table_S14:row3:col4', 'Wang_2020_table_S14:row3:col5', 'Wang_2020_table_S14:row3:col6', 'Wang_2020_table_S14:row3:col7', 'Wang_2020_table_S14:row3:col8', 'Wang_2020_table_S14:row3:col9', 'Wang_2020_table_S14:row3:col10', 'Wang_2020_table_S14:row3:col11'] |
 | C5_dimension_Q36 | pass | [mass] / [length] ** 3 |  | ['cts12806-tbl-0001:row5:col4', 'cts12806-tbl-0001:row5:col8', 'cts12806-tbl-0001:row5:col12', 'Wang_2020_table_S14:row9:col2', 'Wang_2020_table_S14:row9:col3', 'Wang_2020_table_S14:row9:col4', 'Wang_2020_table_S14:row9:col5', 'Wang_2020_table_S14:row9:col6', 'Wang_2020_table_S14:row9:col7', 'Wang_2020_table_S14:row9:col8', 'Wang_2020_table_S14:row9:col9', 'Wang_2020_table_S14:row9:col10', 'Wang_2020_table_S14:row9:col11'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Wang_2020_table_S7:row0:col1'] |
 | C5_dimension_Q56 | pass | [time] |  | ['cts12806-tbl-0001:row6:col4', 'cts12806-tbl-0001:row6:col8', 'cts12806-tbl-0001:row6:col12'] |
 | C5_dimension_Q57 | pass | [time] |  | ['cts12806-tbl-0001:row7:col1', 'cts12806-tbl-0001:row7:col4', 'cts12806-tbl-0001:row7:col8', 'cts12806-tbl-0001:row7:col12'] |
 | C5_dimension_Q71 | pass | [mass] / [length] ** 3 |  | ['cts12806-tbl-0001:row3:col4', 'cts12806-tbl-0001:row3:col8', 'cts12806-tbl-0001:row3:col12'] |
 | C5_dimension_Q76 | pass | [length] ** 3 |  | ['cts12806-tbl-0001:row1:col4', 'cts12806-tbl-0001:row1:col8', 'cts12806-tbl-0001:row1:col12', 'Wang_2020_table_S7:row2:col1'] |
-| C5_unit_missing_Q18 | fail | [mass] * [time] / [length] ** 3 | µg × day/mL | ['cts12806-tbl-0001:row2:col4', 'cts12806-tbl-0001:row2:col8', 'cts12806-tbl-0001:row2:col12'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 0.0337 L/h | ['cts12806-tbl-0001:row0:col4', 'cts12806-tbl-0001:row0:col8', 'cts12806-tbl-0001:row0:col12'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 0.0278 L/h | ['cts12806-tbl-0001:row0:col4', 'cts12806-tbl-0001:row0:col8', 'cts12806-tbl-0001:row0:col12'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -248,6 +245,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -259,5 +257,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blanadelumab%5D%20Lanadelumab_Wang2020_base&body=Drug%3A%20lanadelumab%0ARecord%3A%20Lanadelumab_Wang2020_base%0APaper%3A%20Wang_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_lanadelumab/Lanadelumab_Wang2020_base%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blanadelumab%5D%20Lanadelumab_Wang2020_base&amp;body=Drug%3A%20lanadelumab%0ARecord%3A%20Lanadelumab_Wang2020_base%0APaper%3A%20Wang_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lanadelumab%2FLanadelumab_Wang2020_base%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 01:16 UTC</sub>

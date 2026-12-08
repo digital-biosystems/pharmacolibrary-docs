@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 200 mg oral (J02AC05)",
+ "model_id": "Isavuconazole_Cojutti2021_nlmixr2lib",
+ "molar_masses": {
+  "central.C": 0.43747
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 3.6944444444444447e-07,
+  "F": 1.0,
+  "MM": 0.43747,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0014654285714285715,
+  "VdpPerKg": 0.0055132857142857145,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0002,
+  "k12": 1.4111111111111111e-06,
+  "k21": 1.4111111111111111e-06,
+  "ka": 0.006288888888888889,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 1386.048253838553
+ },
+ "reference_peaks": {
+  "central.C": 0.001915357996952196
+ },
+ "stop_time": 1036800.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

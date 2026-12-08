@@ -31,6 +31,8 @@ Richard B, Launay-Iliadis MC, Iliadis A, Just-Landi S, Blaise D, Stoppa AM et al
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="aumc_mitoxantrone auc_mitoxantrone d1_mitoxantrone e_mitoxantrone fab_mitoxantrone auc_mitoxantrone_2 cl_mitoxantrone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | B | AUMC | 1.04 | µg h ml-1 |
@@ -40,6 +42,8 @@ Richard B, Launay-Iliadis MC, Iliadis A, Just-Landi S, Blaise D, Stoppa AM et al
 | F | Fab | 2.39 | µg h ml-1 |
 | 4 | AUC∞ | 1.97 | µg h ml-1 |
 | The mean total plasma clearance (CL) | CL | 21.41 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_mitoxantrone/Mitoxantrone_Richard1992_reference/Mitoxantrone_Richard1992_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -144,5 +148,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmitoxantrone%5D%20Mitoxantrone_Richard1992_reference&body=Drug%3A%20mitoxantrone%0ARecord%3A%20Mitoxantrone_Richard1992_reference%0APaper%3A%20Richard_1992%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_mitoxantrone/Mitoxantrone_Richard1992_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmitoxantrone%5D%20Mitoxantrone_Richard1992_reference&amp;body=Drug%3A%20mitoxantrone%0ARecord%3A%20Mitoxantrone_Richard1992_reference%0APaper%3A%20Richard_1992%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_mitoxantrone%2FMitoxantrone_Richard1992_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 12:10 UTC</sub>

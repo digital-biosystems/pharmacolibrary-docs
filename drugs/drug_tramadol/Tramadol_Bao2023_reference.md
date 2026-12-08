@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">human + animal</span>
 
-> Ka use library defaults, not estimates from this paper; t6_deviations.
+> Ka use library defaults, not estimates from this paper; t6_deviations (+1 more).
 
 <div class="pk-model-meta" hidden drug="tramadol" model-id="Tramadol_Bao2023_reference" status="needs_review" stale="false" population="" measured-compound="tramadol" parameterization="apparent" topology="1C"></div>
 
@@ -44,7 +44,7 @@ Bao SS, Tang PF, Gao NY, Xiao ZX, Qian JC, Zheng L et al. Effect of apatinib on 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.35). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">human + animal</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.286). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">human + animal</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,11 +54,11 @@ Bao SS, Tang PF, Gao NY, Xiao ZX, Qian JC, Zheng L et al. Effect of apatinib on 
 
 ### Reviewer guidance
 
-**Ka use library defaults, not estimates from this paper; t6_deviations.**
+**Ka use library defaults, not estimates from this paper; t6_deviations (+1 more).**
 
 These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — tramadol: CL/F 28.3 L/h/kg, V/F 9.82 L/kg.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q17: this record has none, the second reading 7278.701; it also differs on 12 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q1: this record has 28.38, the second reading 64.25; it also differs on 14 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -89,29 +89,31 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.35 (7/20 fields) | 13 |
+| `gpt-oss-120b` | not confirmed | 0.286 (6/21 fields) | 15 |
 
-<details><summary>13 field discrepancies</summary>
+<details><summary>15 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `values[Q17]` |  | 7278.701 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q19]` |  | 7273.187 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q322]` | 2.039 | 1.927 | mismatch |
-| `gpt-oss-120b` | `values[Q32]` | 3.8 | 1555.169 | mismatch |
-| `gpt-oss-120b` | `values[Q330]` | 0.801 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q331]` |  | 0.801 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q3]` |  | 5.034 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q40]` | 68 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q47]` |  | 4.934 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q17]` |  | 724.840 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q19]` |  | 710.148 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q1]` | 28.38 | 64.25 | mismatch |
+| `gpt-oss-120b` | `values[Q27]` | 28.327 | 3.076 | mismatch |
+| `gpt-oss-120b` | `values[Q31]` |  | 2.264 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q322]` | 1.927 | 0.01 | mismatch |
+| `gpt-oss-120b` | `values[Q32]` | 1555.169 | 3.8 | mismatch |
+| `gpt-oss-120b` | `values[Q331]` |  | 28.38 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q350]` | 2.672 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q354]` | 3.076 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q3]` |  | 4.934 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q40]` |  | 68 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q67]` | 4.934 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q74]` |  | 710.148 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q75]` |  | 5.25 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q88]` | 7273.187 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q900]` | 3.952 |  | only_one_extracted |
 
 </details>
 
@@ -137,16 +139,16 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
-| T3_output_variable | pass | C_central (measured=tramadol) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable | pass | C_central (measured=tramadol) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.286 (6 of 21 compared fields agree, 11 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.286 | cross-check contradicted by a second reader: verdict disputed; agreement 0.286 (6 of 21 compared fields agree, 11 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

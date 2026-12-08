@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Paraoxon&quot;,&quot;href&quot;:&quot;drugs/toxin_paraoxon/&quot;},{&quot;label&quot;:&quot;Zdarova_2020 \u00b7 pox_cb_7&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Paraoxon_Abbas1996_reference&quot;,&quot;label&quot;:&quot;Abbas_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraoxon/Paraoxon_Abbas1996_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Paraoxon_Abbas1996_reference&quot;,&quot;label&quot;:&quot;Abbas_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_paraoxon/Paraoxon_Abbas1996_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The terminal elimination rate constant unit was recorded as L/min instead of min⁻¹, causing a dimension mismatch and rejection.
 
 <div class="pk-model-meta" hidden drug="Paraoxon" model-id="Paraoxon_Zdarova2020_pox_cb_7" status="rejected" stale="false" population="mice" measured-compound="Paraoxon" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -61,9 +61,13 @@ Zdarova Karasova J, Mzik M, Kucera T, Vecera Z, Kassa J, Sestak V. Interaction o
 
 ### Reviewer guidance
 
+**The terminal elimination rate constant unit was recorded as L/min instead of min⁻¹, causing a dimension mismatch and rejection.**
+
+The elimination rate constant was listed with a unit of L/min, which is dimensionally inconsistent with a first-order rate constant. This error triggered a failed structural check because the volume unit conflicts with the expected reciprocal time dimension. Additionally, a unit required for conversion was missing from the table, preventing the parameter from receiving a standardized SI value. Extracted — Atropine: Cmax 127 ng/mL, tmax 5 min, AUC∞ 1.52e+03 min × ng/mL, kel 0.063 L/min, t1/2z 14.8 min, MRT 13.7 min, CL 0.34 L/min/kg, V 7.39 L/kg, … (+1).
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Paraoxon, the second reading paraoxon-ethyl; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

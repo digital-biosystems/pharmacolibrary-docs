@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record is rejected because a phthalate metabolite is disconnected from the dose and a pharmacokinetic unit could not be converted to standard SI units.
 
 <div class="pk-model-meta" hidden drug="Hexachlorocyclohexane, technical Grade" model-id="HexachlorocyclohexaneTechnicalGrade_Gayrard2021_mehp_mean" status="rejected" stale="false" population="rabbits" measured-compound="β-Hexachlorocyclohexane" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -56,9 +56,13 @@ Gayrard V, Moreau J, Picard-Hagen N, Helies V, Marchand P, Antignac JP et al. Us
 
 ### Reviewer guidance
 
+**The record is rejected because a phthalate metabolite is disconnected from the dose and a pharmacokinetic unit could not be converted to standard SI units.**
+
+The model structure includes a metabolite of Di(2-ethylhexyl)phthalate, which is unrelated to the measured compound, β-Hexachlorocyclohexane. This creates an unlinked metabolite with no route from the administered dose. Additionally, the reported unit for the AUC could not be converted to standard SI units, leaving the parameter without a standard value. Extracted — 2,2′,4,4′-tetrabromodiphenyl ether (BDE-47): Fab 0.87, CL 0.47 L/kg/h, V2 3.5 L/kg, AUC 9 μmol×h/L, Vss 3.8 L/kg, t1/2z 31 h, MRT 8.2 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has β-Hexachlorocyclohexane, the second reading β-HCH; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

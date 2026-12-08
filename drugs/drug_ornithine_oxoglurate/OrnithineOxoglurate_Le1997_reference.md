@@ -55,7 +55,7 @@ Le Bricon T, Coudray-Lucas C, Lioret N, Lim SK, Plassart F, Schlegel L et al. Or
 
 Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ornithine oxoglurate: kabs 0.028 min-1, t1/2z 89 min.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ornithine_oxoglurate, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has ornithine_oxoglurate → ornithine (metabolism); ornithine_oxoglurate → proline (metabolism); ornithine_oxoglurate → glutamine (metabolism) …, the second reading none; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -103,12 +103,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['ornithine_oxoglurate', 'ornithine', 'metabolism'], ['ornithine_oxoglurate', 'proline', 'metabolism'], ['ornithine_oxoglurate', 'glutamine', 'metabolism'], ['ornithine_oxoglurate', 'arginine', 'metabolism']] | [['ornithine_alpha_ketoglutarate', 'ornithine', 'metabolism'], ['ornithine_alpha_ketoglutarate', 'proline', 'metabolism'], ['ornithine_alpha_ketoglutarate', 'glutamine', 'metabolism'], ['ornithine_alpha_ketoglutarate', 'arginine', 'metabolism']] | mismatch |
-| `gpt-oss-120b` | `parameters[auc0-7h: arginine]` |  | 7.3 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[auc0-7h: glutamine]` |  | 20.4 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[auc0-7h: proline]` |  | 41.4 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | ornithine_oxoglurate | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | ornithine | unknown | mismatch |
+| `gpt-oss-120b` | `model.links` | [['ornithine_oxoglurate', 'ornithine', 'metabolism'], ['ornithine_oxoglurate', 'proline', 'metabolism'], ['ornithine_oxoglurate', 'glutamine', 'metabolism'], ['ornithine_oxoglurate', 'arginine', 'metabolism']] | [] | mismatch |
+| `gpt-oss-120b` | `parameters[absorption constant]` | 0.028 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[absorption constant]` |  | 0.028 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[elimination half-life]` | 89 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[elimination half-life]` |  | 89 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[glutamine]` |  | 20.4 | only_one_extracted |
 
 </details>
 

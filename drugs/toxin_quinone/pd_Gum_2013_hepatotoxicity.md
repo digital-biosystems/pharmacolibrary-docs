@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> The provided records identify quinone as the driver compound for hepatotoxicity but lack a specific pharmacodynamic model equation, mechanism description, or potency parameters (e.g., IC50, Imax). No numerical values or kinetic rates are stated in the available excerpts to characterize the dose-response relationship.
+> The paper does not provide full text or specific details, so the mechanism and key potency values for the effect of quinone on hepatotoxicity are not available.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Gum_2013`
 - **model family:** `unknown`
@@ -50,6 +50,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -61,5 +62,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bquinone%5D%20pd_Gum_2013_hepatotoxicity&body=Drug%3A%20quinone%0ARecord%3A%20pd_Gum_2013_hepatotoxicity%0APaper%3A%20Gum_2013%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_quinone/pd_Gum_2013_hepatotoxicity%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bquinone%5D%20pd_Gum_2013_hepatotoxicity&amp;body=Drug%3A%20quinone%0ARecord%3A%20pd_Gum_2013_hepatotoxicity%0APaper%3A%20Gum_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_quinone%2Fpd_Gum_2013_hepatotoxicity%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Quinone](drugs/toxin_quinone/)</sub>

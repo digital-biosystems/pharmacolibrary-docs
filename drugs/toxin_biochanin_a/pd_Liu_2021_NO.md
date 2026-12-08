@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Biochanin A&quot;,&quot;href&quot;:&quot;drugs/toxin_biochanin_a/&quot;},{&quot;label&quot;:&quot;Liu_2021 \u00b7 PD NO production&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;BiochaninA_Wu2017_formulations_bca&quot;,&quot;label&quot;:&quot;Wu_2017_formulations_bca&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_biochanin_a/BiochaninA_Wu2017_formulations_bca.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BiochaninA_Wu2017_formulations_bca_fs&quot;,&quot;label&quot;:&quot;Wu_2017_formulations_bca_fs&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_biochanin_a/BiochaninA_Wu2017_formulations_bca_fs.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BiochaninA_He2023_bca_cse&quot;,&quot;label&quot;:&quot;He_2023_bca_cse&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_biochanin_a/BiochaninA_He2023_bca_cse.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BiochaninA_He2023_bca_inclusion_complex&quot;,&quot;label&quot;:&quot;He_2023_bca_inclusion_complex&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_biochanin_a/BiochaninA_He2023_bca_inclusion_complex.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;BiochaninA_He2023_bca_cse&quot;,&quot;label&quot;:&quot;He_2023_bca_cse&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_biochanin_a/BiochaninA_He2023_bca_cse.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BiochaninA_He2023_bca_inclusion_complex&quot;,&quot;label&quot;:&quot;He_2023_bca_inclusion_complex&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_biochanin_a/BiochaninA_He2023_bca_inclusion_complex.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BiochaninA_Wu2017_formulations_bca&quot;,&quot;label&quot;:&quot;Wu_2017_formulations_bca&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_biochanin_a/BiochaninA_Wu2017_formulations_bca.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BiochaninA_Wu2017_formulations_bca_fs&quot;,&quot;label&quot;:&quot;Wu_2017_formulations_bca_fs&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_biochanin_a/BiochaninA_Wu2017_formulations_bca_fs.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # NO production — PD  <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
@@ -19,6 +19,10 @@
 **As extracted:** Biochanin A (concentrations from the PK model of Moon_2006_2) drives NO production (inhibition; the model form was not identified).
 
 **Model:** No model was generated from this record.
+
+> Biochanin A concentration inhibits NO production, with an IC50 of 48.29 μM. The mechanism is not given in the available paper excerpt.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
 
 - **paper:** `Liu_2021`
 - **model family:** `unknown`
@@ -53,6 +57,7 @@ Liu XY et al., Simultaneous determination of twenty-fi…, Journal of pharmaceut
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

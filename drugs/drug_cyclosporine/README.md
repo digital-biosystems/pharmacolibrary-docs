@@ -24,7 +24,15 @@ Off-label, cyclosporine is commonly used for the treatment of various autoimmune
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Roganović_2021_PAGE_reference](drugs/drug_cyclosporine/Cyclosporine_Roganovi2021PAGE_reference.md) | — | 1-compartment (no model) | 0 | Maša Roganović et al., Population pharmacokinetic modelling of…, PAGE (2021) | — |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Albitar_2021_PAGE_eGFR](drugs/drug_cyclosporine/pd_Albitar_2021_PAGE_eGFR.md) | estimated glomerular filtration rate ← cyclosporine AUC · direct Emax (saturable) effect | — | Orwa Albitar et al., A Pharmacokinetic and Pharmacodynamic M…, PAGE (2021) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -38,25 +46,31 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:10 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 4,426/92 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 19:24 | 0:00 | 0/1/0 | 1/0/0 | 0/0/0 | 1,051/95 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 1  ·  **relevant:** 1
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Albitar_2021_PAGE | relevant | 8 | 2 | The study develops a PKPD model for cyclosporine in humans and reports PD parameters (Emax, EAUC50), but explicitly states that population PK parameters were "fixed to the published values" rather than reported as new quantitative estimates in this abstract. |
+| popPK | Alimpertis_2023_PAGE | irrelevant | 2 | 0 | The paper is a methodological review discussing absorption concepts, and while cyclosporine is listed as one of many drugs analyzed, no specific quantitative pharmacokinetic parameter values for it are provided in the text. |
 | popPK | Alimpertis_2025_PAGE | irrelevant | 3 | 0 | The paper is a software tool validation abstract that mentions cyclosporine only as a test case using previously published data, and no specific numeric PK parameters for cyclosporine are provided in the evidence. |
 | popPK | Alimpertis_2025_PAGE_2 | irrelevant | 1 | 0 | The paper is a conceptual review on the Finite Absorption Time concept, and while it mentions the application of PBFTPK models to cyclosporine bioequivalence data, no quantitative pharmacokinetic parameters (CL, V, ka) for cyclosporine are reported in the text. |
+| popPK | Bonnefois_2014_ACoP | irrelevant | 0 | 0 | The paper describes a general methodological web-based tool for Limited Sampling Strategy (LSS) and uses cyclosporine in pediatric stem cell transplant patients only as a case study to demonstrate the algorithm's performance, without reporting new quantitative PK parameter estimates (CL, V, ka, etc.) for the population. |
+| popPK | Chryssafidis_2022_PAGE | relevant | 4 | 2 | The paper reports a pharmacokinetic model fit for cyclosporine with specific absorption duration (tau) values, but lacks explicit numeric values for standard disposition parameters like clearance or volume of distribution in the text provided. |
+| popPK | CuquerellaGilabert_2022_PAGE | relevant | 8 | 3 | The study validates a PBPK model for cyclosporine using published in vivo data, reporting predictive ratios (Cmax, AUC) but lacking direct population PK parameter estimates (CL, V) in the evidence. |
+| popPK | Sarem_2014_ACoP | irrelevant | 2 | 0 | The paper is a simulation study on the impact of sampling time deviations on AUC prediction accuracy, not a primary source of quantitative PK parameter values (CL, V, etc.) for cyclosporine. |
 
 
 </details>
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcyclosporine%5D&amp;body=Drug%3A%20cyclosporine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cyclosporine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 11:52 UTC</sub>

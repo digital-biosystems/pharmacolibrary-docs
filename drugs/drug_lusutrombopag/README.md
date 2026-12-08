@@ -46,7 +46,7 @@ Lusutrombopag is a systemic hemostatic medication used to treat thrombocytopenia
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 19:54 | 7:01 | 0/1/0 | 1/0/0 | 0/0/0 | 133,419/19,733 | ollama / qwen3.8:27b-mtp-q8_0 | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 14:45 | 0:01 | 0/1/0 | 1/0/0 | 0/0/0 | 3,979/146 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
@@ -61,19 +61,22 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Katsube_2016.pdf` | Katsube T et al., Population Pharmacokinetic and Pharmaco…, Clinical pharmacokinetics (2016) | popPK | 10 | [10.1007/s40262-016-0411-6](https://doi.org/10.1007/s40262-016-0411-6) | [27209291](https://pubmed.ncbi.nlm.nih.gov/27209291) | The paper describes a population PK model for lusutrombopag, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence text. |
+| `Katsube_2019_PAGE.pdf` | Takayuki Katsube et al., Evaluation of Variance-based Global Sen…, PAGE (2019) | popPK | 10 |  |  | This is a pharmacokinetic study of lusutrombopag, and while specific parameter values (CL/F, V/F, EC50) are cited in the supplementary material or original source [5] rather than listed as raw numeric estimates here, the model structure and the quantitative contribution of covariates (e.g., 35% and 55% variance) are reported. |
 
-<sub>queue written 2026-10-05 19:48 UTC</sub>
+<sub>queue written 2026-12-07 14:45 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Katsube_2016 | relevant | 10 | 0 | The paper describes a population PK model for lusutrombopag, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence text. |
+| popPK | Katsube_2019_PAGE | relevant | 10 | 2 | This is a pharmacokinetic study of lusutrombopag, and while specific parameter values (CL/F, V/F, EC50) are cited in the supplementary material or original source [5] rather than listed as raw numeric estimates here, the model structure and the quantitative contribution of covariates (e.g., 35% and 55% variance) are reported. |
+| popPK | Katsube_2023_PAGE | irrelevant | 2 | 0 | The paper is a methodological study demonstrating a sensitivity analysis technique (Shapley values) using a QSP model of lusutrombopag as a test case, but it does not report original quantitative PK parameters (CL, V, t1/2) for lusutrombopag itself. |
+| popPK | Katsube_2024_PAGE | irrelevant | 4 | 0 | The paper describes a machine learning application to pharmacodynamic (platelet count) data and references a PK model structure but does not report quantitative PK parameter values (CL, V, etc.) for lusutrombopag. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blusutrombopag%5D&body=Drug%3A%20lusutrombopag%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_lusutrombopag/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blusutrombopag%5D&amp;body=Drug%3A%20lusutrombopag%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lusutrombopag%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-05 19:48 UTC</sub>

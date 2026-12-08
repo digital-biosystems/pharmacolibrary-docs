@@ -32,9 +32,13 @@ Honda H, Törnqvist M, Nishiyama N, Kasamatsu T. Characterization of glycidol-he
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kfm_n_2_3_dihydroxy_propyl_valine_adducts_to_hemoglobin_dihoprval"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | kval | kfm | 6.7 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_glycidol/Glycidol_Honda2014_reference/Glycidol_Honda2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -120,5 +124,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bglycidol%5D%20Glycidol_Honda2014_reference&body=Drug%3A%20glycidol%0ARecord%3A%20Glycidol_Honda2014_reference%0APaper%3A%20Honda_2014%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_glycidol/Glycidol_Honda2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bglycidol%5D%20Glycidol_Honda2014_reference&amp;body=Drug%3A%20glycidol%0ARecord%3A%20Glycidol_Honda2014_reference%0APaper%3A%20Honda_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_glycidol%2FGlycidol_Honda2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-12 17:37 UTC</sub>

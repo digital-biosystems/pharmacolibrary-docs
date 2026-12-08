@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record lacks kinetic parameters, containing only a bioaccumulation factor of 89.01 and a 30-day exposure period.
 
 <div class="pk-model-meta" hidden drug="Aldrin" model-id="Aldrin_Satyanarayan2004_reference" status="rejected" stale="false" population="Puntius ticto" measured-compound="Aldrin" parameterization="mechanistic" topology="1C"></div>
 
@@ -53,9 +53,13 @@ Satyanarayan S. Bioaccumulation kinetics and bioconcentration factor of chlorina
 
 ### Reviewer guidance
 
+**The record lacks kinetic parameters, containing only a bioaccumulation factor of 89.01 and a 30-day exposure period.**
+
+The source text is abstract-only, so summary statistics stand in for a fitted model. No half-life, rate constant, volume, or clearance was extracted for Aldrin in Puntius ticto. The dimension check failed because the exposure unit of days conflicted with the structural parameter's mass-volume-time dimension. Extracted — aldrin: body_burden 89 liver tissue of the fish exposed to 30 days, AUC 30 days.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Aldrin, Dieldrin, BHC, DDT, the second reading Aldrin; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

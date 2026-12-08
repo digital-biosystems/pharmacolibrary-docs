@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Chlorpyrifos oxon was rejected because its unit conversion failed and its metabolites are structurally unreachable.
 
 <div class="pk-model-meta" hidden drug="Chlorpyrifos oxon" model-id="ChlorpyrifosOxon_Zhao2019_chinese" status="rejected" stale="false" population="Caucasian and Chinese population" measured-compound="Chlorpyrifos oxon" parameterization="apparent" topology="general_linear"></div>
 
@@ -56,9 +56,13 @@ Zhao S, Kamelia L, Boonpawa R, Wesseling S, Spenkelink B, Rietjens IMCM. Physiol
 
 ### Reviewer guidance
 
+**Chlorpyrifos oxon was rejected because its unit conversion failed and its metabolites are structurally unreachable.**
+
+The unit for chlorpyrifos oxon's affinity constant could not be converted to SI, leaving the parameter without a valid physical value. Additionally, the model structure contains orphan compartments, meaning TCPy and DETP have no kinetic path from the administered dose. Extracted — chlorpyrifos oxon: Km 44.9 µM, Vmax 0.055 nmol / min / mg microsomal protein, kabs 0.46 /h, kel 0.026 /h, Vm/F 5.53 l; TCPy: Km 3.16 µM, Vmax 0.093 nmol / min / mg microsomal protein.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has chlorpyrifos → chlorpyrifos oxon (bioactivation); chlorpyrifos → tcpy (detoxification); chlorpyrifos → detp (detoxification) …, the second reading chlorpyrifos → chlorpyrifos oxon (bioactivation); chlorpyrifos oxon → tcpy (detoxification); chlorpyrifos oxon → dep (detoxification) …; it also differs on 12 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

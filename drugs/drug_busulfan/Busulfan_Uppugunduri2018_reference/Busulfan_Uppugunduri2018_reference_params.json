@@ -1,0 +1,33 @@
+{
+ "dose_source": "library default",
+ "model_id": "Busulfan_Uppugunduri2018_reference",
+ "molar_masses": {
+  "C_central": 0.246302
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 8.166666666666666e-07,
+  "F": 1.0,
+  "MM": 0.246302,
+  "VdPerKg": 0.00015000000000000001,
+  "VdpPerKg": 0.0007242857142857143,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 2.722222222222222e-07,
+  "k21": 2.722222222222222e-07,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662111
+ },
+ "reference_peaks": {
+  "C_central": 0.0009233641027692238
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

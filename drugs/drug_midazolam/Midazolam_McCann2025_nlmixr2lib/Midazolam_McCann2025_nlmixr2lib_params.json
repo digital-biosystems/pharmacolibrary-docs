@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 15 mg parenteral (N05CD08)",
+ "model_id": "Midazolam_McCann2025_nlmixr2lib",
+ "molar_masses": {
+  "central.C": 0.325767
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 4.138888888888889e-06,
+  "F": 1.0,
+  "MM": 0.325767,
+  "VdPerKg": 8.7e-05,
+  "VdpPerKg": 0.0004928571428571429,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1.5e-05,
+  "k12": 1.2694444444444446e-05,
+  "k21": 1.2694444444444446e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.0000000662046
+ },
+ "reference_peaks": {
+  "central.C": 0.00125270508512007
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

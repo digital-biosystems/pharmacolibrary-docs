@@ -29,6 +29,8 @@ Kearns GL, Robinson PK, Wilson JT, Wilson-Costello D, Knight GR, Ward RM et al. 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_cisapride cmax_cisapride t1_2z_cisapride cl_f_cisapride v_f_cisapride cl_cisapride"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t(max) | tmax | 4.4 | hours |
@@ -37,6 +39,8 @@ Kearns GL, Robinson PK, Wilson JT, Wilson-Costello D, Knight GR, Ward RM et al. 
 | Cl/F | CL/F | 0.62 | L.kg(-1) |
 | VD(ss)/F | V/F | 9.0 | L/kg |
 | CL(R) | CL | 0.003 | L. |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_cisapride/Cisapride_Kearns2003_reference/Cisapride_Kearns2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -188,5 +192,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcisapride%5D%20Cisapride_Kearns2003_reference&body=Drug%3A%20cisapride%0ARecord%3A%20Cisapride_Kearns2003_reference%0APaper%3A%20Kearns_2003%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_cisapride/Cisapride_Kearns2003_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcisapride%5D%20Cisapride_Kearns2003_reference&amp;body=Drug%3A%20cisapride%0ARecord%3A%20Cisapride_Kearns2003_reference%0APaper%3A%20Kearns_2003%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_cisapride%2FCisapride_Kearns2003_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 08:59 UTC</sub>

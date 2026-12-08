@@ -18,9 +18,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> Dexrazoxane concentrations (µM) exert a cardioprotective effect by inhibiting the doxorubicin-induced stimulation of cell death in AC16 cardiomyocytes via a non-linear (Hill) inhibition function. The potency parameters for this inhibition are an Imax of 0.0625 hour⁻¹ and an IC50 of 39 µM.
+> Dexrazoxane concentrations (µM) exert a direct, proportional Emax inhibition on the DOX-stimulated cell death rate constant (K_DOX, h⁻¹) via a Hill function, without an intermediate effect compartment. The estimated maximum inhibition (Imax,DEXi) is 0.0625 h⁻¹ with an IC50 of 39 µM.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Mody_2023`
 - **model family:** `emax`
@@ -94,6 +94,7 @@ Advisory:
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_dexrazoxane/Dexrazoxane_Mody2023_PD_k_dexi/Dexrazoxane_Mody2023_PD_k_dexi_sbml.zip" download>Dexrazoxane_Mody2023_PD_k_dexi_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_dexrazoxane/Dexrazoxane_Mody2023_PD_k_dexi/Dexrazoxane_Mody2023_PD_k_dexi_cellml.zip" download>Dexrazoxane_Mody2023_PD_k_dexi_cellml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -119,5 +120,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdexrazoxane%5D%20pd_Mody_2023_K_DEXi&body=Drug%3A%20dexrazoxane%0ARecord%3A%20pd_Mody_2023_K_DEXi%0APaper%3A%20Mody_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_dexrazoxane/pd_Mody_2023_K_DEXi%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdexrazoxane%5D%20pd_Mody_2023_K_DEXi&amp;body=Drug%3A%20dexrazoxane%0ARecord%3A%20pd_Mody_2023_K_DEXi%0APaper%3A%20Mody_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_dexrazoxane%2Fpd_Mody_2023_K_DEXi%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Dexrazoxane](drugs/toxin_dexrazoxane/)</sub>

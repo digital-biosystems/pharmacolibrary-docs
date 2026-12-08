@@ -49,7 +49,7 @@ Bonde J, Jensen NM, Pedersen LE, Angelo HR, Rasmussen SN, Trap-Jensen J et al. D
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (primary re-run, agreement 0.25). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.8). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,7 +63,7 @@ Bonde J, Jensen NM, Pedersen LE, Angelo HR, Rasmussen SN, Trap-Jensen J et al. D
 
 Extracted — disopyramide: kel 1.68 1/h, k12 15 1/h, k21 3.4 1/h, V1/F 18.7 L, V2 72 L, t1/2z 475 min, k13 5.8 1/h, k31 0.48 1/h, … (+1).
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has disopyramide, the second reading unknown; it also differs on 5 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has apparent, the second reading mechanistic; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -119,23 +119,20 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | primary re-run | 0.25 (2/8 fields) | 6 |
+| `gpt-oss-120b` | not confirmed | 0.8 (12/15 fields) | 3 |
 
-<details><summary>6 field discrepancies</summary>
+<details><summary>3 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[4]` |  | 2.34 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[5]` |  | 1.61 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[7]` |  | 3.29 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[8]` |  | 0.38 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | disopyramide | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | disopyramide | unknown | mismatch |
+| `gpt-oss-120b` | `model.parameterization` | apparent | mechanistic | mismatch |
+| `gpt-oss-120b` | `parameters[6.4]` |  | 14.0 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[v1 l].parameter_id` | Q290 | Q63 | mismatch |
 
 </details>
 

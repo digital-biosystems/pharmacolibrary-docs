@@ -35,6 +35,8 @@ Song L, Song J, Wang Y, Wei Y, Zhao Y, Liu D. Systematic Quantitative Analysis o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_dexamethasone cl_f_dexamethasone v1_f_dexamethasone v2_f_dexamethasone cl_pd_dexamethasone cl_dexamethasone vm_f_dexamethasone q_f_dexamethasone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka (h⁻¹) a | kabs | 25.1 | h⁻¹ |
@@ -45,6 +47,8 @@ Song L, Song J, Wang Y, Wei Y, Zhao Y, Liu D. Systematic Quantitative Analysis o
 | CL F−gp (L/h) | CL | 16.6 | L/h |
 | V f /F (L) | Vm/F | 0.492 | L |
 | CLd/F | Q/F | 19.72 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_dexamethasone/Dexamethasone_Song2024_pregnant_sheep_value/Dexamethasone_Song2024_pregnant_sheep_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -156,6 +160,7 @@ The review flagged that k12 and Tlag were not extracted from Song_2024, leading 
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_dexamethasone/Dexamethasone_Song2024_pregnant_sheep_value/Dexamethasone_Song2024_pregnant_sheep_value_matlab_simbio.zip" download>Dexamethasone_Song2024_pregnant_sheep_value_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_dexamethasone/Dexamethasone_Song2024_pregnant_sheep_value/Dexamethasone_Song2024_pregnant_sheep_value_sbml.zip" download>Dexamethasone_Song2024_pregnant_sheep_value_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_dexamethasone/Dexamethasone_Song2024_pregnant_sheep_value/Dexamethasone_Song2024_pregnant_sheep_value_cellml.zip" download>Dexamethasone_Song2024_pregnant_sheep_value_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -175,7 +180,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 5e-06 | kg |
 | input | model | `Cl` | 1.139e-05 | m3/s |
 | input | model | `VdPerKg` | 1.443e-05 | m3/kg |
-| input | model | `k21` | 4.603e-05 | 1/s |
+| input | model | `k21` | 4.603e-05 | m3/s |
 | input | model | `ka` | 0.006972 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
@@ -214,5 +219,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdexamethasone%5D%20Dexamethasone_Song2024_pregnant_sheep_value&body=Drug%3A%20dexamethasone%0ARecord%3A%20Dexamethasone_Song2024_pregnant_sheep_value%0APaper%3A%20Song_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_dexamethasone/Dexamethasone_Song2024_pregnant_sheep_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdexamethasone%5D%20Dexamethasone_Song2024_pregnant_sheep_value&amp;body=Drug%3A%20dexamethasone%0ARecord%3A%20Dexamethasone_Song2024_pregnant_sheep_value%0APaper%3A%20Song_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_dexamethasone%2FDexamethasone_Song2024_pregnant_sheep_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 10:57 UTC</sub>

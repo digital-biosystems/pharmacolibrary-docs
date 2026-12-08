@@ -5,6 +5,22 @@
  "observables": [
   "central.C"
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Jeong_2021:other_prose",
+    "value_si": 1.03
+   },
+   {
+    "source": "Jeong_2021:other_prose",
+    "value_si": 9.96
+   },
+   {
+    "source": "Jeong_2021:other_prose",
+    "value_si": 4.07
+   }
+  ]
+ },
  "parameters": {
   "Cl": 9.722222222222224e-07,
   "F": 1.0,

@@ -1,0 +1,83 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Lamivudine_and_raltegravir_independent",
+ "combination": "drug_lamivudine_and_raltegravir",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 50.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_lamivudine",
+   "drugbank_id": "DB00709",
+   "metaurl": "assets/fmu/PK_2C_enteral.vr.json",
+   "model_id": "Lamivudine_Chandasana2024v2_reference",
+   "molar_mass_kg_per_mol": 0.229256,
+   "name": "lamivudine",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_lamivudine/Lamivudine_Chandasana2024v2_reference",
+   "paramsurl": "drugs/drug_lamivudine_and_raltegravir/combination/Lamivudine_Chandasana2024v2_reference_params.json",
+   "population": "virologically suppressed adults living with HIV-1",
+   "record_key": "Chandasana_2024_2::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, virologically suppressed adults living with HIV-1, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 259200.0,
+   "template": "PK_2C_enteral",
+   "template_fmu": "PK_2C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_2C_enteral.js"
+  },
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 400.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_raltegravir",
+   "drugbank_id": "DB06817",
+   "metaurl": "assets/fmu/PK_2C_enteral.vr.json",
+   "model_id": "Raltegravir_Gurjar2023_reference",
+   "molar_mass_kg_per_mol": 0.4444163,
+   "name": "raltegravir",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_raltegravir/Raltegravir_Gurjar2023_reference",
+   "paramsurl": "drugs/drug_lamivudine_and_raltegravir/combination/Raltegravir_Gurjar2023_reference_params.json",
+   "population": "HIV-infected adults",
+   "record_key": "Gurjar_2023::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, HIV-infected adults, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_2C_enteral",
+   "template_fmu": "PK_2C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_2C_enteral.js"
+  }
+ ],
+ "generic_name": "lamivudine and raltegravir",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "none_recorded"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 259200.0,
+ "warnings": [
+  "population differs: HIV-infected adults vs virologically suppressed adults living with HIV-1",
+  "doses not from the product label: lamivudine paper, raltegravir paper",
+  "needs review: lamivudine, raltegravir"
+ ],
+ "weight_kg": 70.0
+}

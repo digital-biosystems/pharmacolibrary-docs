@@ -69,5 +69,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bentrectinib%5D%20pd_Mercier_2022_TEAEs_or_SAEs&body=Drug%3A%20entrectinib%0ARecord%3A%20pd_Mercier_2022_TEAEs_or_SAEs%0APaper%3A%20Mercier_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_entrectinib/pd_Mercier_2022_TEAEs_or_SAEs%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bentrectinib%5D%20pd_Mercier_2022_TEAEs_or_SAEs&amp;body=Drug%3A%20entrectinib%0ARecord%3A%20pd_Mercier_2022_TEAEs_or_SAEs%0APaper%3A%20Mercier_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_entrectinib%2Fpd_Mercier_2022_TEAEs_or_SAEs%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [entrectinib](drugs/drug_entrectinib/)</sub>

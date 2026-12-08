@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper does not describe a mechanistic pharmacodynamic model; it only reports that AUC(0,24 h) of (S)-citalopram is associated with a 0.112%/AUC(0,24 h) increase in the probability of the binary mADCS-CGIC response.
+> The record describes a relationship between the AUC(0,24 h) of (S)-citalopram and the binary response mADCS-CGIC, with a stated effect of 0.112 %/AUC(0,24 h). Because no full text is available, the specific pharmacodynamic mechanism (e.g., Emax, indirect response) and other potency or rate parameters are not described in the provided excerpts.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Ho_2016`
 - **model family:** `unknown`
@@ -56,5 +56,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcitalopram%5D%20pd_Ho_2016_mADCS_CGIC_2&body=Drug%3A%20citalopram%0ARecord%3A%20pd_Ho_2016_mADCS_CGIC_2%0APaper%3A%20Ho_2016%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_citalopram/pd_Ho_2016_mADCS_CGIC_2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcitalopram%5D%20pd_Ho_2016_mADCS_CGIC_2&amp;body=Drug%3A%20citalopram%0ARecord%3A%20pd_Ho_2016_mADCS_CGIC_2%0APaper%3A%20Ho_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_citalopram%2Fpd_Ho_2016_mADCS_CGIC_2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Citalopram](drugs/toxin_citalopram/)</sub>

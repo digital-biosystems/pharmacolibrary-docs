@@ -29,12 +29,16 @@ Tse FL, Jaffe JM, Bhuta S. Pharmacokinetics of orally administered tizanidine in
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_tizanidine fe_tizanidine d1_tizanidine cl_tizanidine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | terminal half-lives of tizanidine | t1/2z | 3 | hr |
 | administered radioactivity recovered within 120 hr | fe | 76 |  |
 | 4 mg regimen dose | D1 | 4 | mg |
 | Cl | CL | 0.71 | (mL/min) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_tizanidine/Tizanidine_Tse1987_reference/Tizanidine_Tse1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -170,5 +174,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btizanidine%5D%20Tizanidine_Tse1987_reference&body=Drug%3A%20tizanidine%0ARecord%3A%20Tizanidine_Tse1987_reference%0APaper%3A%20Tse_1987%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_tizanidine/Tizanidine_Tse1987_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btizanidine%5D%20Tizanidine_Tse1987_reference&amp;body=Drug%3A%20tizanidine%0ARecord%3A%20Tizanidine_Tse1987_reference%0APaper%3A%20Tse_1987%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_tizanidine%2FTizanidine_Tse1987_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 04:33 UTC</sub>

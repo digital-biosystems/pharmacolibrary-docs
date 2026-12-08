@@ -27,6 +27,8 @@ Kang M, Kim J, Lee Y, Shin JS, Park MS, Jiang Q et al. Population Pharmacokineti
 <figure class="pk-models-diagram"><img src="drugs/toxin_l_tyrosine/LTyrosine_Kang2025_reference/LTyrosine_Kang2025_reference.svg" alt="LTyrosine_Kang2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_l_tyrosine v_f_l_tyrosine v2_f_l_tyrosine q_f_l_tyrosine kabs_l_tyrosine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (typical, CML-CP) | CL/F | 23.0 | L/h |
@@ -34,6 +36,8 @@ Kang M, Kim J, Lee Y, Shin JS, Park MS, Jiang Q et al. Population Pharmacokineti
 | Vp/F | V2/F | 519.0 | L |
 | Q/F | Q/F | 132.0 | L/h |
 | ka | kabs | 1.59 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_l_tyrosine/LTyrosine_Kang2025_reference/LTyrosine_Kang2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -128,6 +132,7 @@ Kang M, Kim J, Lee Y, Shin JS, Park MS, Jiang Q et al. Population Pharmacokineti
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_l_tyrosine/LTyrosine_Kang2025_reference/LTyrosine_Kang2025_reference_matlab_simbio.zip" download>LTyrosine_Kang2025_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_l_tyrosine/LTyrosine_Kang2025_reference/LTyrosine_Kang2025_reference_sbml.zip" download>LTyrosine_Kang2025_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_l_tyrosine/LTyrosine_Kang2025_reference/LTyrosine_Kang2025_reference_cellml.zip" download>LTyrosine_Kang2025_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -147,8 +152,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 0.0001 | kg |
 | input | model | `Cl` | 6.389e-06 | m3/s |
 | input | model | `VdPerKg` | 0.01289 | m3/kg |
-| input | model | `k12` | 4.065e-05 | 1/s |
-| input | model | `k21` | 7.065e-05 | 1/s |
+| input | model | `k12` | 4.065e-05 | m3/s |
+| input | model | `k21` | 7.065e-05 | m3/s |
 | input | model | `ka` | 0.0004417 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
@@ -187,5 +192,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bl_tyrosine%5D%20LTyrosine_Kang2025_reference&body=Drug%3A%20l_tyrosine%0ARecord%3A%20LTyrosine_Kang2025_reference%0APaper%3A%20Kang_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_l_tyrosine/LTyrosine_Kang2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bl_tyrosine%5D%20LTyrosine_Kang2025_reference&amp;body=Drug%3A%20l_tyrosine%0ARecord%3A%20LTyrosine_Kang2025_reference%0APaper%3A%20Kang_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_l_tyrosine%2FLTyrosine_Kang2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-10 22:46 UTC</sub>

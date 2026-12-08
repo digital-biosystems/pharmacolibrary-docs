@@ -32,6 +32,8 @@ Abaimov DA, Kazanskaya RB, Ageldinov RA, Nesterov MS, Timoshina YA, Platova AI e
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_ouabain tmax_ouabain auct_ouabain auc_ouabain mrt_ouabain t1_2z_ouabain v_f_ouabain cl_f_ouabain kel_ouabain kp_ouabain"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax, ng/g | Cmax | 145.2 | ng/g |
@@ -44,6 +46,8 @@ Abaimov DA, Kazanskaya RB, Ageldinov RA, Nesterov MS, Timoshina YA, Platova AI e
 | Cl/F, g/kg/h | CL/F | 29144 | g/kg/h |
 | λz, h−1 | kel | 3.42 | h−1 |
 | Ft/p | Kp | 0.12 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_ouabain/Ouabain_Abaimov2024_cardiac/Ouabain_Abaimov2024_cardiac_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -172,5 +176,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bouabain%5D%20Ouabain_Abaimov2024_cardiac&body=Drug%3A%20ouabain%0ARecord%3A%20Ouabain_Abaimov2024_cardiac%0APaper%3A%20Abaimov_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ouabain/Ouabain_Abaimov2024_cardiac%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bouabain%5D%20Ouabain_Abaimov2024_cardiac&amp;body=Drug%3A%20ouabain%0ARecord%3A%20Ouabain_Abaimov2024_cardiac%0APaper%3A%20Abaimov_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ouabain%2FOuabain_Abaimov2024_cardiac%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 10:35 UTC</sub>

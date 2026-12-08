@@ -7,11 +7,17 @@
 - **DrugBank:** none · **PubChem:** none
 - **groups:** not captured
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.01</text><line x1="306.7" y1="18" x2="306.7" y2="58" stroke="#ddd"/><text x="306.7" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="423.3" y1="18" x2="423.3" y2="58" stroke="#ddd"/><text x="423.3" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Jeon_2026_PAGE · V</text><circle cx="280.3" cy="30.0" r="4" fill="#ef6c00"><title>Jeon_2026_PAGE · V: 0.0594 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Jeon_2026_PAGE · V1</text><circle cx="486.7" cy="46.0" r="4" fill="#ef6c00"><title>Jeon_2026_PAGE · V1: 3.49 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Jeon_2026_PAGE_reference](drugs/drug_imc_001/Imc001_Jeon2026_reference.md) | — | 2-compartment (no model) | 2 | Jiyeon Jeon et al., Exposure–response evaluation and simula…, PAGE (2026) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C9 clearance/volume outside the adult human window — check the species, the rou…</sub><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Jeon_2026_PAGE_reference](drugs/drug_imc_001/Imc001_Jeon2026_reference.md) | — | 2-compartment (no model) | 2 | Jiyeon Jeon et al., Exposure–response evaluation and simula…, PAGE (2026) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -31,13 +37,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:13 | 0:33 | 0/1/0 | 1/0/0 | 0/0/0 | 22,813/5,228 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 06:22 | 0:01 | 1/0/0 | 1/0/0 | 0/0/0 | 1,855/122 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -46,9 +52,15 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Jeon_2026_PAGE.pdf` | Jiyeon Jeon et al., Exposure–response evaluation and simula…, PAGE (2026) | popPK | 10 |  |  | The paper reports a population PK model for IMC-001 with specific numeric parameter values (V, rate constants) provided in the abstract, though some parameters are fixed and detailed tables are likely in the full text. |
+| `Sung_2024_PAGE.pdf` | Taewook Sung et al., Optimizing IMC-001 Dosage Regimens Usin…, PAGE (2024) | popPK | 8 |  |  | The paper reports a population PK model for imc_001 with specific numeric simulation outputs (AUC, Cmax, Ctrough) and some fixed model parameters, but it lacks the core structural parameters (CL, V, Q, ka) and the estimated population parameters (e.g., geometric mean CL or V) which are typically required for population PK extraction, likely residing in the full poster or supplementary data not fully provided. |
 
-<sub>queue written 2026-12-07 00:13 UTC</sub>
+<sub>queue written 2026-12-07 06:22 UTC</sub>
+
+## Screened and excluded
+
+| domain | paper | verdict | relevance | extractability | reason |
+|---|---|---|---|---|---|
+| popPK | Sung_2024_PAGE | relevant | 8 | 4 | The paper reports a population PK model for imc_001 with specific numeric simulation outputs (AUC, Cmax, Ctrough) and some fixed model parameters, but it lacks the core structural parameters (CL, V, Q, ka) and the estimated population parameters (e.g., geometric mean CL or V) which are typically required for population PK extraction, likely residing in the full poster or supplementary data not fully provided. |
 
 
 </details>

@@ -20,16 +20,16 @@ Paroxetine is an antidepressant belonging to the selective serotonin reuptake in
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| paroxetine | parent | 329.365 | C19H20FNO3 | DrugBank | [43815](https://pubchem.ncbi.nlm.nih.gov/compound/43815) | Feng_2006 |
+| paroxetine | parent | 329.365 | C19H20FNO3 | DrugBank | [43815](https://pubchem.ncbi.nlm.nih.gov/compound/43815) | Feng_2006, Monfort_2025_PAGE |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Monfort_2025_PAGE_reference](drugs/drug_paroxetine/Paroxetine_Monfort2025_reference.md) | — | 1-compartment (no model) | 3 | Anaëlle Monfort et al., Characterization of paroxetine pharmaco…, PAGE (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Feng_2006_base](drugs/drug_paroxetine/Paroxetine_Feng2006_base.md) | — | 1-compartment (no model) | 6 | Feng Y et al., Paroxetine: population pharmacokinetic…, British journal of clinical… (2006) | [10.1111/j.1365-2125.2006.02629.x](https://doi.org/10.1111/j.1365-2125.2006.02629.x) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ final](drugs/drug_paroxetine/Paroxetine_Feng2006_final.md) | — | 1-compartment (no model) | 6 (+2 cov.) |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Huang_2025_reference](drugs/drug_paroxetine/Paroxetine_Huang2025_reference.md) | — | 1-compartment (no model) | 0 | Huang W et al., Defining the therapeutic reference rang…, Journal of pharmaceutical s… (2025) | [10.1016/j.xphs.2025.103893](https://doi.org/10.1016/j.xphs.2025.103893) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Monfort_2025_PAGE_reference](drugs/drug_paroxetine/Paroxetine_Monfort2025_reference.md) | — | 1-compartment (no model) | 0 | Anaëlle Monfort et al., Characterization of paroxetine pharmaco…, PAGE (2025) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -53,24 +53,14 @@ Paroxetine is an antidepressant belonging to the selective serotonin reuptake in
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:02 | 0:19 | 0/4/0 | 5/0/0 | 0/0/0 | 10,453/2,955 | einfracz / qwen3.8-27b | 17 | 2/8 | 10/0 | 0 |
+| 2026-12-07 19:28 | 0:02 | 1/3/0 | 5/0/0 | 0/0/0 | 5,121/171 | einfracz / qwen3.8-27b | 17 | 2/8 | 10/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 79 matched, 20 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 4  ·  extracted 0  ·  needs review 0  ·  rejected 4  ·  stale 0
+- **records:** 4  ·  extracted 1  ·  needs review 0  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Monfort_2025_PAGE.pdf` | Anaëlle Monfort et al., Characterization of paroxetine pharmaco…, PAGE (2025) | popPK | 10 |  |  | The study presents a population PK model for paroxetine with specific numeric values for clearance, volume of distribution, and absorption rate constant provided in the text. |
-
-<sub>queue written 2026-12-07 03:02 UTC</sub>
 
 ## Screened and excluded
 
@@ -83,9 +73,12 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Cunningham_2004 | irrelevant | 0 | 0 | This is an environmental risk assessment focusing on aquatic fate and effects, not a pharmacokinetic study reporting disposition parameters for the drug. |
 | PD | Cunningham_2004 | not_relevant | 0 | 0 | The paper is an environmental risk assessment focusing on ecotoxicology (aquatic life) and fate, not human pharmacodynamics or exposure-response relationships. |
 | popPK | Ferreira_2023 | irrelevant | 0 | 0 | The study is an ecotoxicology assessment of paroxetine's behavioral and morphological effects on zebrafish, reporting LC50/EC50 values rather than pharmacokinetic disposition parameters. |
+| popPK | Hatley_2016_PAGE | irrelevant | 2 | 0 | The study is a PBPK simulation focused on drug-drug interaction (DDI) susceptibility and enzyme fractional contribution (fm), not on reporting quantitative disposition parameters like clearance, volume of distribution, or half-life for paroxetine. |
+| PGx | Hatley_2016_PAGE | not_relevant | 4 | 8 | The paper is a computer simulation (PBPK modeling) using a built-in library, not an empirical study reporting observed pharmacogenomic effects from clinical data. |
 | popPK | Kreilgaard_2008 | irrelevant | 4 | 1 | The study measures SERT occupancy and behavioral responses in mice rather than quantitative PK disposition parameters (CL, V, ka, Q) for paroxetine, and no such numeric PK values are reported in the evidence. |
 | popPK | Lee_2016 | irrelevant | 0 | 0 | The study is an in-vitro electrophysiological investigation of paroxetine's effect on Kv1.5 ion channels, reporting no pharmacokinetic disposition parameters such as clearance or volume. |
 | popPK | Li_2016 | irrelevant | 0 | 0 | The study focuses on the pharmacodynamic efficacy of drugs on hot flashes, not the pharmacokinetic parameters of paroxetine. |
+| popPK | Loer_2024_PAGE | relevant | 8 | 0 | The paper describes a PBPK network involving paroxetine as a victim and perpetrator, implying a PK model exists, but no specific quantitative PK parameter values (CL, V, ka, etc.) for paroxetine are listed in the provided text. |
 | popPK | Magalhães_2020 | irrelevant | 1 | 0 | The abstract describes a clinical cohort study focusing on phenotyping, adherence, and outcomes rather than estimating specific PK parameters (CL, V) for paroxetine, and no numeric PK values are provided in the text. |
 | PD | Magalhães_2020 | not_relevant | 2 | 0 | The text is a study characterization/abstract describing PK variability and clinical outcomes (remission rates) but does not report specific numeric PD parameters (e.g., EC50, Emax) or a quantitative exposure-response model for paroxetine. |
 | popPK | Préta_2025 | relevant | 8 | 4 | The study is a PBPK modeling study for paroxetine in humans, but the evidence provided contains only qualitative trends (e.g., percentage decreases) and cord blood-to-maternal plasma ratios, lacking specific numerical values for standard PK parameters like clearance (CL) or volume of distribution (V). |
@@ -95,6 +88,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Shigetome_2025 | relevant | 10 | 3 | The study reports a population PK model for paroxetine with specific numeric values for V/F (1010 L) and model structure, but key parameter estimates like Clearance (CL) are referenced in supplementary tables (Table S2) not included in the evidence. |
 | popPK | Simoons_2020 | irrelevant | 1 | 0 | The study is a pharmacogenetic analysis correlating single time-point serum concentrations with SERT occupancy and clinical response, and it does not report population pharmacokinetic parameters (e.g., CL, V, ka) for paroxetine. |
 | popPK | VanDijkman_2026_PAGE | irrelevant | 2 | 2 | This is a concentration-QT (C-QT) study focused on safety (QTc prolongation) which reports geometric mean concentrations but does not provide quantitative population pharmacokinetic disposition parameters (CL, V, Q, ka) or a PK model. |
+| popPK | Wojtyniak_2019_PAGE | irrelevant | 2 | 0 | Paroxetine is used solely as a CYP2D6 inhibitor to model drug-drug interactions with metoprolol (the subject drug), and no specific PK parameter values for paroxetine are reported in the text. |
+| PGx | Wojtyniak_2019_PAGE | not_relevant | 1 | 5 | The paper reports a pharmacokinetic gene-drug interaction for metoprolol (modulated by CYP2D6), not for paroxetine. |
 | popPK | Yan_2026 | irrelevant | 1 | 1 | The study is a population pharmacokinetic model of mirtazapine, where paroxetine is only a covariate (co-administered CYP2D6 inhibitor) affecting mirtazapine clearance, not the subject drug for which PK parameters are estimated. |
 | popPK | Zhang_2025 | irrelevant | 1 | 0 | The study models the pharmacokinetics of olanzapine, using paroxetine only as a covariate for a drug-drug interaction, rather than reporting PK parameters for paroxetine itself. |
 

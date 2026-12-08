@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Psoralen&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Psoralen_Feng2010_reference&quot;,&quot;label&quot;:&quot;Feng_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psoralen/Psoralen_Feng2010_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Psoralen_Feng2010_reference&quot;,&quot;label&quot;:&quot;Feng_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psoralen/Psoralen_Feng2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Psoralen
 
@@ -32,7 +32,7 @@ Psoralen is found in carrot. Psoralen is found in common vegetables, e.g. parsni
 
 ## Start here
 
-> **Feng_2010_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> Wistar rats. [Run it in the simulator](drugs/toxin_psoralen/Psoralen_Feng2010_reference.md?tab=Simulation) · [record](drugs/toxin_psoralen/Psoralen_Feng2010_reference.md)
+> **Feng_2010_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> Wistar rats. [Run it in the simulator](drugs/toxin_psoralen/Psoralen_Feng2010_reference.md?tab=Simulation) · [record](drugs/toxin_psoralen/Psoralen_Feng2010_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -40,7 +40,7 @@ Psoralen is found in carrot. Psoralen is found in common vegetables, e.g. parsni
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Feng_2010_reference](drugs/toxin_psoralen/Psoralen_Feng2010_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | Feng L et al., Pharmacokinetics, tissue distribution a…, Archives of pharmacal resea… (2010) | [10.1007/s12272-010-0206-5](https://doi.org/10.1007/s12272-010-0206-5) |
+| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: cross_check_disputed</sub> | [Feng_2010_reference](drugs/toxin_psoralen/Psoralen_Feng2010_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | Feng L et al., Pharmacokinetics, tissue distribution a…, Archives of pharmacal resea… (2010) | [10.1007/s12272-010-0206-5](https://doi.org/10.1007/s12272-010-0206-5) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q88, Q53, Q57, Q56, Q76, Q27, Q32 —…</sub> | [Yang_2020_reference](drugs/toxin_psoralen/Psoralen_Yang2020_reference.md) | held back | 1-compartment, oral | 7 | Yang L et al., The Accumulation of Psoralen Contribute…, ACS omega (2020) | [10.1021/acsomega.9b04153](https://doi.org/10.1021/acsomega.9b04153) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Gao_2021_reference](drugs/toxin_psoralen/Psoralen_Gao2021_reference.md) | — | 1-compartment (no model) | 0 | Gao Y et al., [Pharmacokinetic characteristics of pso…, Zhongguo Zhong yao za zhi =… (2021) | [10.19540/j.cnki.cjcmm.20210318.202](https://doi.org/10.19540/j.cnki.cjcmm.20210318.202) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Li_2022_reference](drugs/toxin_psoralen/Psoralen_Li2022_reference.md) | — | 1-compartment (no model) | 0 | Li S et al., Serum pharmacochemistry and pharmacokin…, Biomedical chromatography :… (2022) | [10.1002/bmc.5497](https://doi.org/10.1002/bmc.5497) |
@@ -54,7 +54,7 @@ Psoralen is found in carrot. Psoralen is found in common vegetables, e.g. parsni
 
 | status | gene | affects | mechanism | detail | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP1B1** | `Q51` · kmet | metabolism | [Deeni_2013](drugs/toxin_psoralen/pgx_Deeni_2013_CYP1B1_Q51.md) | Deeni YY et al., Cytochrome P450 CYP1B1 interacts with 8…, PloS one (2013) | [10.1371/journal.pone.0075494](https://doi.org/10.1371/journal.pone.0075494) |
+| <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by glm-5.3-flash, p(non-human) 1.00).">in vitro</span> | **CYP1B1** | `Q51` · kmet | metabolism | [Deeni_2013](drugs/toxin_psoralen/pgx_Deeni_2013_CYP1B1_Q51.md) | Deeni YY et al., Cytochrome P450 CYP1B1 interacts with 8…, PloS one (2013) | [10.1371/journal.pone.0075494](https://doi.org/10.1371/journal.pone.0075494) |
 
 <details class="pk-legend"><summary>PGx evidence and model availability</summary><table><tbody><tr><td><span class="pk-badge pk-badge--green">quantitative</span></td><td>Phenotype/genotype-specific effect on a named model parameter (θ).</td></tr><tr><td><span class="pk-badge pk-badge--neutral">qualitative</span></td><td>Gene–drug association without a quantitative parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">guideline estimate</span></td><td>CPIC/DPWG-derived estimate, not a primary-paper estimate.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">safety allele</span></td><td>Adverse-reaction risk allele; no quantitative PK/PD parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--orange">needs review</span></td><td>the extraction is incomplete or inconsistent.</td></tr><tr><td><span class="pk-badge pk-badge--red">rejected</span></td><td>not accepted.</td></tr><tr><td><span class="pk-badge pk-badge--green">▶ simulatable</span></td><td>Phenotype-specific browser simulation and downloadable PGx model available.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">model only</span></td><td>PGx model available; browser simulation unavailable.</td></tr></tbody></table></details>
 
@@ -62,6 +62,15 @@ Psoralen is found in carrot. Psoralen is found in common vegetables, e.g. parsni
 <summary>PGx field definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=psoralen).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | lung | `CYP1B1` metabolism | PGx paper |
+| metabolism | skin | `CYP1B1` metabolism | PGx paper |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -81,7 +90,7 @@ Psoralen is found in carrot. Psoralen is found in common vegetables, e.g. parsni
 
 - **PubMed hits:** 361 matched, 181 returned
 - **screened:** 11  ·  **relevant:** 11
-- **records:** 9  ·  extracted 1  ·  needs review 1  ·  rejected 7  ·  stale 0
+- **records:** 9  ·  extracted 0  ·  needs review 2  ·  rejected 7  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

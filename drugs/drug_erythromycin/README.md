@@ -14,10 +14,19 @@ Erythromycin is a macrolide antibiotic that treats various bacterial infections,
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q213511](https://www.wikidata.org/wiki/Q213511), [Wikipedia](https://en.wikipedia.org/wiki/Erythromycin?oldid=1375637318) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| erythromycin | parent | 733.927 | C37H67NO13 | DrugBank | [12560](https://pubchem.ncbi.nlm.nih.gov/compound/12560) | Nielsen_2011 |
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="in vitro" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states effect, bact_sensitive, bact_resting</sub> | [Nielsen_2011_nlmixr2lib](drugs/drug_erythromycin/Erythromycin_Nielsen2011_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Nielsen EI et al., Pharmacokinetic/pharmacodynamic (PK/PD)…, Antimicrobial agents and ch… (2011) | [10.1128/AAC.00182-11](https://doi.org/10.1128/AAC.00182-11) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Colburn_1977_reference](drugs/drug_erythromycin/Erythromycin_Colburn1977_reference.md) | — | 1-compartment (no model) | 0 | Colburn WA et al., Pharmacokinetics of erythromycin on rep…, Journal of clinical pharmac… (1977) | [10.1177/009127007701701006](https://doi.org/10.1177/009127007701701006) |
 | <span class="pk-rf" hidden data-species="rabbit" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Fukuda_2002_2_reference](drugs/drug_erythromycin/Erythromycin_Fukuda2002v2_reference.md) | — | 1-compartment (no model) | 0 | Fukuda M et al., [Antibiotic ophthalmic solutions evalua…, Nippon Ganka Gakkai zasshi (2002) | — |
 | <span class="pk-rf" hidden data-species="bird" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Goudah_2004_reference](drugs/drug_erythromycin/Erythromycin_Goudah2004_reference.md) | — | 1-compartment (no model) | 0 | Goudah A et al., Pharmacokinetics and tissue residue pro…, DTW. Deutsche tierarztliche… (2004) | — |
@@ -35,6 +44,25 @@ Erythromycin is a macrolide antibiotic that treats various bacterial infections,
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Hanada_1999_QT](drugs/drug_erythromycin/pd_Hanada_1999_QT.md) | QT interval ← erythromycin · delayed effect through an effect compartment | — | Hanada E et al., Pharmacodynamic analysis of the electro…, Journal of pharmaceutical s… (1999) | [10.1021/js980256r](https://doi.org/10.1021/js980256r) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Suominen_2020_GI](drugs/drug_erythromycin/pd_Suominen_2020_GI.md) | the response ← erythromycin · direct sigmoid Emax (Hill) effect | — | Suominen EN et al., Investigating the short- and long-term…, Heliyon (2020) | [10.1016/j.heliyon.2020.e04232](https://doi.org/10.1016/j.heliyon.2020.e04232) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=erythromycin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `ABCC2` substrate, `SLCO1A2` inhibitor/substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate, `SLCO1A2` inhibitor/substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate, `CYP3A7` inhibitor/substrate, `SLCO1B1` inhibitor/substrate, `SLCO1B3` inhibitor/substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` inhibitor/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor/substrate, `ABCC2` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCB11` inhibitor/substrate, `ABCC2` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: KCNH2 (inhibitor), MLNR (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -47,32 +75,24 @@ Erythromycin is a macrolide antibiotic that treats various bacterial infections,
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 08:21 | 33:50 | 0/5/0 | 6/0/0 | 0/0/0 | 1,238,560/51,038 | einfracz / qwen3.8-27b | 36 | 6/27 | 33/3 | 0 |
+| 2026-12-08 00:36 | 0:02 | 1/5/0 | 6/0/0 | 0/0/0 | 1,223/66 | einfracz / qwen3.8-27b | 36 | 6/27 | 33/3 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1639 matched, 215 returned
 - **screened:** 5  ·  **relevant:** 5
-- **records:** 5  ·  extracted 0  ·  needs review 0  ·  rejected 5  ·  stale 0
+- **records:** 6  ·  extracted 0  ·  needs review 1  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Goudah_2004.pdf` | Goudah A et al., Pharmacokinetics and tissue residue pro…, DTW. Deutsche tierarztliche… (2004) | popPK | 10 |  | [15171602](https://pubmed.ncbi.nlm.nih.gov/15171602) | The study reports quantitative pharmacokinetic parameters (half-lives, Cmax, MRT) for erythromycin in broiler chickens, with values explicitly stated in the provided abstract/text. |
-| `Prescott_1983.pdf` | Prescott JF et al., Pharmacokinetics of erythromycin in foa…, Journal of veterinary pharm… (1983) | popPK | 10 | [10.1111/j.1365-2885.1983.tb00456.x](https://doi.org/10.1111/j.1365-2885.1983.tb00456.x) | [6854734](https://pubmed.ncbi.nlm.nih.gov/6854734) | The paper reports quantitative pharmacokinetic parameters (half-life, volume of distribution, and clearance) for erythromycin in horses, with specific numeric ranges and peak concentration values provided in the abstract text. |
-| `Colburn_1977.pdf` | Colburn WA et al., Pharmacokinetics of erythromycin on rep…, Journal of clinical pharmac… (1977) | popPK | 9 | [10.1177/009127007701701006](https://doi.org/10.1177/009127007701701006) | [915023](https://pubmed.ncbi.nlm.nih.gov/915023) | Reports qualitative PK model characteristics and average half-lives (1.8 h, 2.6 h) for erythromycin, but lacks specific numeric values for clearance, volume, or rate constants in the provided evidence. |
-| `Hall_1982.pdf` | Hall KW et al., Pharmacokinetics of erythromycin in nor…, Journal of clinical pharmac… (1982) | popPK | 9 | [10.1002/j.1552-4604.1982.tb02682.x](https://doi.org/10.1002/j.1552-4604.1982.tb02682.x) | [7107981](https://pubmed.ncbi.nlm.nih.gov/7107981) | The study reports pharmacokinetic parameters (half-life, systemic availability) for erythromycin in humans, but specific clearance and volume values are not explicitly listed in the provided text. |
-| `Mäntylä_1978.pdf` | Mäntylä R et al., Bioavailability and effect of food on t…, Annals of clinical research (1978) | popPK | 9 |  | [367255](https://pubmed.ncbi.nlm.nih.gov/367255) | The study reports quantitative PK parameters for erythromycin including half-life, renal clearance, and urinary excretion percentages, though specific values for total clearance or volume of distribution are not explicitly provided in the text. |
-| `Austin_1980.pdf` | Austin KL et al., Intersubject and dose-related variabili…, British journal of clinical… (1980) | popPK | 8 | [10.1111/j.1365-2125.1980.tb01755.x](https://doi.org/10.1111/j.1365-2125.1980.tb01755.x) | [7437245](https://pubmed.ncbi.nlm.nih.gov/7437245) | The paper describes a human PK study of erythromycin using a two-compartment model and reports the existence of parameters like clearance and Vdss, but no specific numeric values are present in the provided abstract/text evidence. |
-| `Clarke_1993.pdf` | Clarke CR et al., Distribution of intramuscularly adminis…, Research in veterinary scie… (1993) | popPK | 8 | [10.1016/0034-5288(93)90137-5](https://doi.org/10.1016/0034-5288(93)90137-5) | [8337485](https://pubmed.ncbi.nlm.nih.gov/8337485) | The study describes a pharmacokinetic model for erythromycin in calves, but no specific numeric parameter values (CL, V, Ka, etc.) are provided in the extracted evidence text. |
-| `Fukuda_2002_2.pdf` | Fukuda M et al., [Antibiotic ophthalmic solutions evalua…, Nippon Ganka Gakkai zasshi (2002) | popPK | 7 |  | [11979978](https://pubmed.ncbi.nlm.nih.gov/11979978) | The study reports a single pharmacokinetic parameter (AQCmax) for erythromycin, but does not provide standard disposition parameters (CL, V, t1/2) or a population PK model. |
-| `Welling_1978.pdf` | Welling PG et al., Pharmacokinetics of intravenous erythro…, Journal of pharmaceutical s… (1978) | popPK | 5 | [10.1002/jps.2600670809](https://doi.org/10.1002/jps.2600670809) | [671237](https://pubmed.ncbi.nlm.nih.gov/671237) | The study reports pharmacokinetic parameters (half-life, mention of two-compartment model volumes) for erythromycin in humans, but the specific numeric values for clearance, volume, or intercompartmental clearance are described rather than listed in the provided text. |
+| `Zheng_2016_ACoP_3.pdf` | Songmao Zheng et al., Development of an Integrated Population… (2016) | popPK | 5 |  |  | Study reports a population PK model for erythromycin but specific numeric parameter values (CL, V, ka) are not visible in the provided text or tables. |
 
-<sub>queue written 2026-10-07 08:11 UTC</sub>
+<sub>queue written 2026-12-08 00:36 UTC</sub>
 
 ## Screened and excluded
 
@@ -135,6 +155,7 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Levin_2010 | not_relevant | 0 | 0 | The paper discusses a drug-drug interaction (diltiazem and fentanyl) and does not report on the pharmacogenomics of erythromycin. |
 | PGx | Levy_1995 | not_relevant | 1 | 2 | The paper discusses CYP3A4 as the enzyme metabolizing carbamazepine and its interaction with erythromycin, but it does not report how specific gene variants/genotypes change erythromycin's PK or PD parameters. |
 | popPK | Lewy_2022 | irrelevant | 0 | 0 | The study assesses antimicrobial resistance profiles of gut bacteria following tulathromycin treatment, not the pharmacokinetic disposition parameters of erythromycin. |
+| popPK | Li_2016_ACoP | irrelevant | 2 | 0 | Erythromycin is a comparator/inhibitor in a drug-drug interaction study of midazolam, and no original erythromycin PK parameter values are provided in the text. |
 | popPK | Li_2025 | irrelevant | 0 | 0 | The study focuses on the population pharmacokinetics of polymyxin B, not erythromycin. |
 | popPK | Lindim_2019 | irrelevant | 0 | 0 | This is an environmental risk assessment study regarding pharmaceuticals in water; erythromycin is only listed as a contributor to chronic toxic pressure, and no pharmacokinetic parameters are reported. |
 | popPK | Liu_2017 | irrelevant | 0 | 0 | The study is an in-vitro cardiotoxicity screening model where erythromycin is used as a probe drug to test the platform's validity, not to determine erythromycin's pharmacokinetic parameters. |
@@ -149,6 +170,7 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Miller_1998 | not_relevant | 0 | 0 | The paper discusses the clinical pharmacokinetics of fibrates and mentions erythromycin only as an example of a drug that interacts with fibrates via CYP3A4; it does not report a pharmacogenomic effect on the PK or PD of erythromycin itself. |
 | popPK | Minocha_1991 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological investigation of erythromycin's effect on gut muscle contractions, reporting functional potency (EC50) rather than pharmacokinetic disposition parameters. |
 | popPK | Muetter_2026 | irrelevant | 0 | 0 | The paper is a methodological study on quantifying bacterial population dynamics in E. coli using luminescence and CFU assays; it does not report pharmacokinetic parameters for erythromycin. |
+| popPK | Musther_2015_PAGE | irrelevant | 1 | 0 | The paper is a PBPK modeling validation study for erythromycin as one of six probe compounds, focusing on Cmax prediction at peripheral sampling sites rather than reporting population PK parameter values (CL, V, etc.). |
 | PGx | NOVICK_1965 | not_relevant | 0 | 0 | The paper focuses on plasmid genetics in Staphylococcus aureus and mentions erythromycin resistance only as a plasmid determinant, with no data on human pharmacokinetics or pharmacodynamics. |
 | PGx | Nagao_2020 | not_relevant | 0 | 0 | The paper reports a drug-drug interaction (CBD inhibiting erythromycin metabolism) in rats, not a pharmacogenomic effect (gene variant impact) on erythromycin PK. |
 | popPK | Nduka_2017 | irrelevant | 1 | 0 | Erythromycin is used only as a probe substrate for CYP3A enzyme inhibition, not as the subject drug for pharmacokinetic parameter determination. |
@@ -213,6 +235,7 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Zhang_2025 | irrelevant | 0 | 0 | The paper is a systematic review of population pharmacokinetic studies for azithromycin (AZM), a distinct drug from erythromycin. |
 | popPK | Zhang_2026 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for polymyxin B, not erythromycin. |
 | popPK | Zhang_2026_2 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for polymyxin B, not erythromycin. |
+| popPK | Zheng_2016_ACoP_3 | relevant | 5 | 0 | Study reports a population PK model for erythromycin but specific numeric parameter values (CL, V, ka) are not visible in the provided text or tables. |
 | PGx | Zhou_2004 | not_relevant | 0 | 0 | The paper discusses mechanism-based inhibition of CYP3A4 by erythromycin but does not report a pharmacogenomic effect (gene variant) on its PK/PD parameters. |
 | popPK | Zimmerman_2004 | irrelevant | 1 | 0 | The paper is a review on sirolimus pharmacokinetics where erythromycin is only mentioned as an interacting agent affecting sirolimus exposure, with no erythromycin PK parameters reported. |
 | popPK | Zou_2025 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for edoxaban, not erythromycin (which is only mentioned as a concomitant P-gp inhibitor affecting dosing). |

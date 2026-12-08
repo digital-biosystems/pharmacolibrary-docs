@@ -97,6 +97,7 @@ Advisory:
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_atenolol/Atenolol_Fu2022_PD_ctr/Atenolol_Fu2022_PD_ctr_sbml.zip" download>Atenolol_Fu2022_PD_ctr_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_atenolol/Atenolol_Fu2022_PD_ctr/Atenolol_Fu2022_PD_ctr_cellml.zip" download>Atenolol_Fu2022_PD_ctr_cellml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -122,5 +123,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Batenolol%5D%20pd_Fu_2022_CTR&body=Drug%3A%20atenolol%0ARecord%3A%20pd_Fu_2022_CTR%0APaper%3A%20Fu_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_atenolol/pd_Fu_2022_CTR%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Batenolol%5D%20pd_Fu_2022_CTR&amp;body=Drug%3A%20atenolol%0ARecord%3A%20pd_Fu_2022_CTR%0APaper%3A%20Fu_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_atenolol%2Fpd_Fu_2022_CTR%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Atenolol](drugs/toxin_atenolol/)</sub>

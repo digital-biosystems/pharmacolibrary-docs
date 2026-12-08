@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The apparent clearance of 0.02 g/hr for 2,2'-Dichlorobiphenyl has a mass unit, conflicting with the required volume dimension.
 
 <div class="pk-model-meta" hidden drug="2,2&#39;-Dichlorobiphenyl" model-id="D_22Dichlorobiphenyl_Wilbrink1990_reference" status="rejected" stale="false" population="pond snail Lymnaea stagnalis" measured-compound="2,2&#39;-Dichlorobiphenyl" parameterization="apparent" topology="1C"></div>
 
@@ -52,9 +52,13 @@ Wilbrink M, Treskes M, De Vlieger TA, Vermeulen NP. Comparative toxicokinetics o
 
 ### Reviewer guidance
 
+**The apparent clearance of 0.02 g/hr for 2,2'-Dichlorobiphenyl has a mass unit, conflicting with the required volume dimension.**
+
+The record defines apparent clearance as total clearance adjusted for bioavailability, which necessitates a volume-based dimension. The extracted value of 0.02 g/hr uses a mass unit that cannot be converted to the required volume dimension. Additionally, the second reader could not confirm the extracted values for elimination rate constant or half-life from the abstract. Extracted — 2,2'-Dichlorobiphenyl: kel 0.01 per hr, t1/2z 33 hr, CL/F 0.02 g/hr.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[apparent clearance].value`: this record has 0.02, the second reading none; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

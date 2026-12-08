@@ -25,24 +25,25 @@ Rebello J, Shukla S, Naidu K, Patil J, Morde N, Ducharme MP. Understanding Pulmo
 
 **Structure:** 3-compartment, oral mammillary model — template `PK_3C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F, V3/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 8 extracted.  
+**Parameters:** 9 extracted.  
 **Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v1_f_fluticasone_propionate v2_f_fluticasone_propionate v3_f_fluticasone_propionate cl_f_fluticasone_propionate q_f_fluticasone_propionate kabs_fluticasone_propionate tlag_fluticasone_propionate frel_fluticasone_propionate"></div>
+<div class="pk-prov-rows" hidden data-keys="v1_f_fluticasone_propionate v2_f_fluticasone_propionate v3_f_fluticasone_propionate cl_f_fluticasone_propionate q_f_fluticasone_propionate kabs_fluticasone_propionate auc_ext_fluticasone_propionate tlag_fluticasone_propionate frel_fluticasone_propionate"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| Vc/F (*) | V1/F | 70.3 | L |
-| Vp/F (*) | V2/F | 84.4 | L |
-| Vp2/F (*) | V3/F | 46.2 | L |
-| CL/F (*) | CL/F | 27.0 | L/h |
-| CLD/F (*) | Q/F | 60.2 | L/h |
-| kaINHD1c | kabs | 46.8 | 1/h |
-| TlagD1c | tlag | 31.6 | h |
-| Frel | Frel | 34.2 |  |
+| Vc/F (*) | V1/F | 111.0 | L |
+| Vp/F (*) | V2/F | 80.3 | L |
+| Vp2/F (*) | V3/F | 1070.0 | L |
+| CL/F (*) | CL/F | 145.0 | L/h |
+| CLD/F (*) | Q/F | 248.0 | L/h |
+| kaINHD1c | kabs | 1.15 | 1/h |
+| % Systemic exposure due to central lung absorption | AUC%ext | 20.0 |  |
+| TlagD1c | tlag | 0.04 | h |
+| Frel | Frel | 1.02 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluticasone/Fluticasone_Rebello2026_reference/Fluticasone_Rebello2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -60,7 +61,7 @@ Rebello J, Shukla S, Naidu K, Patil J, Morde N, Ducharme MP. Understanding Pulmo
 
 **The model does not reproduce the paper's peak concentration (Cmax) (paper 1.4e-07, model 0); the model does not reproduce the paper's time of the peak (tmax) (paper 1.84, model 0) (+3 more).**
 
-Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. None of the extracted parameters is fluticasone's own; they describe fluticasone propionate. Extracted — fluticasone propionate: V1/F 70.3 L, V2/F 84.4 L, V3/F 46.2 L, CL/F 27 L/h, Q/F 60.2 L/h, kabs 46.8 1/h, tlag 31.6 h, Frel 34.2.
+Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. None of the extracted parameters is fluticasone's own; they describe fluticasone propionate. Extracted — fluticasone propionate: V1/F 111 L, V2/F 80.3 L, V3/F 1.07e+03 L, CL/F 145 L/h, Q/F 248 L/h, kabs 1.15 1/h, AUC%ext 20, tlag 0.04 h, … (+1).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of % systemic exposure due to central lung absorption: this record has none, the second reading 34.5; it also differs on 1 more field. That field does not shape the model.
 
@@ -70,14 +71,15 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| Vc/F (*) | `Q290` · V1/F | 70.3 | L | 0.0703 | m3 | L | exact (1) | Tab5:row3:col2, Tab5:row3:col3, Tab5:row3:col4, Tab5:row3:col5 |
-| Vp/F (*) | `Q82` · V2/F | 84.4 | L | 0.0844 | m3 | L | exact (1) | Tab5:row4:col2, Tab5:row4:col3, Tab5:row4:col4, Tab5:row4:col5 |
-| Vp2/F (*) | `Q78` · V3/F | 46.2 | L | 0.0462 | m3 | L | exact (1) | Tab5:row5:col2, Tab5:row5:col3, Tab5:row5:col4, Tab5:row5:col5 |
-| CL/F (*) | `Q27` · CL/F | 27.0 | L/h | 7.5e-06 | m3/s | L/h | exact (1) | Tab5:row6:col2, Tab5:row6:col3, Tab5:row6:col4, Tab5:row6:col5 |
-| CLD/F (*) | `Q69` · Q/F | 60.2 | L/h | 1.672e-05 | m3/s | L/h | exact (1) | Tab5:row7:col2, Tab5:row7:col3, Tab5:row7:col4, Tab5:row7:col5 |
-| kaINHD1c | `Q49` · kabs | 46.8 | 1/h | 0.013 | 1/s | 1/h | llm (0.6) | Rebello_2026_table_4:row2:col2, Rebello_2026_table_4:row2:col3, Rebello_2026_table_4:row2:col4, Rebello_2026_table_4:row2:col5 |
-| TlagD1c | `Q83` · tlag | 31.6 | h | 1.138e+05 | s | h | llm (0.6) | Rebello_2026_table_4:row7:col2, Rebello_2026_table_4:row7:col3, Rebello_2026_table_4:row7:col4, Rebello_2026_table_4:row7:col5 |
-| Frel | `Q87` · Frel | 34.2 |  |  |  |  | exact (1) | Rebello_2026_table_4:row19:col2, Rebello_2026_table_4:row19:col3, Rebello_2026_table_4:row19:col4, Rebello_2026_table_4:row19:col5 |
+| Vc/F (*) | `Q290` · V1/F | 111.0 | L | 0.111 | m3 | L | exact (1) | Tab5:row3:col2, Tab5:row3:col3, Tab5:row3:col4, Tab5:row3:col5 |
+| Vp/F (*) | `Q82` · V2/F | 80.3 | L | 0.0803 | m3 | L | exact (1) | Tab5:row4:col2, Tab5:row4:col3, Tab5:row4:col4, Tab5:row4:col5 |
+| Vp2/F (*) | `Q78` · V3/F | 1070.0 | L | 1.07 | m3 | L | exact (1) | Tab5:row5:col2, Tab5:row5:col3, Tab5:row5:col4, Tab5:row5:col5 |
+| CL/F (*) | `Q27` · CL/F | 145.0 | L/h | 4.028e-05 | m3/s | L/h | exact (1) | Tab5:row6:col2, Tab5:row6:col3, Tab5:row6:col4, Tab5:row6:col5 |
+| CLD/F (*) | `Q69` · Q/F | 248.0 | L/h | 6.889e-05 | m3/s | L/h | exact (1) | Tab5:row7:col2, Tab5:row7:col3, Tab5:row7:col4, Tab5:row7:col5 |
+| kaINHD1c | `Q49` · kabs | 1.15 | 1/h | 0.0003194 | 1/s | 1/h | llm (0.6) | Rebello_2026_table_4:row2:col2, Rebello_2026_table_4:row2:col3, Rebello_2026_table_4:row2:col4, Rebello_2026_table_4:row2:col5 |
+| % Systemic exposure due to central lung absorption | `Q84` · AUC%ext | 20.0 |  | 20 |  |  | llm_corrected (0.6) | Rebello_2026_table_4:row5:col2, Rebello_2026_table_4:row5:col3, Rebello_2026_table_4:row5:col4, Rebello_2026_table_4:row5:col5, Rebello_2026_table_4:row14:col2, Rebello_2026_table_4:row14:col3, Rebello_2026_table_4:row14:col4, Rebello_2026_table_4:row14:col5 |
+| TlagD1c | `Q83` · tlag | 0.04 | h | 144 | s | h | llm (0.6) | Rebello_2026_table_4:row7:col2, Rebello_2026_table_4:row7:col3, Rebello_2026_table_4:row7:col4, Rebello_2026_table_4:row7:col5 |
+| Frel | `Q87` · Frel | 1.02 |  |  |  |  | exact (1) | Rebello_2026_table_4:row19:col2, Rebello_2026_table_4:row19:col3, Rebello_2026_table_4:row19:col4, Rebello_2026_table_4:row19:col5 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -89,26 +91,25 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 **Interpretation flags:**
 - column 'units' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - dropped unlinked row (NIL): 'Systemic parameters—Formulation 1/2' — extend the ontology if this is a real PK parameter (source ['Tab5:row2:col1', 'Tab5:row2:col2', 'Tab5:row2:col3', 'Tab5:row2:col4', 'Tab5:row2:col5'])
-- dropped duplicate Q69 ('CLD2/F (*)', value '61.9') — already have one for this compound
-- dropped duplicate Q49 ('kaINHD1p', value '51.2') — already have one for this compound
-- dropped duplicate Q49 ('kaINHGD1', value '9.6') — already have one for this compound
-- dropped unlinked row (NIL): '% Systemic exposure due to central lung absorption' — extend the ontology if this is a real PK parameter (source ['Rebello_2026_table_4:row5:col2', 'Rebello_2026_table_4:row5:col3', 'Rebello_2026_table_4:row5:col4', 'Rebello_2026_table_4:row5:col5', 'Rebello_2026_table_4:row14:col2', 'Rebello_2026_table_4:row14:col3', 'Rebello_2026_table_4:row14:col4', 'Rebello_2026_table_4:row14:col5'])
+- dropped duplicate Q69 ('CLD2/F (*)', value '2030.0') — already have one for this compound
+- dropped duplicate Q49 ('kaINHD1p', value '0.77') — already have one for this compound
+- dropped duplicate Q49 ('kaINHGD1', value '0.07') — already have one for this compound
 - dropped unlinked row (NIL): '% Systemic exposure due to peripheral lung absorption' — extend the ontology if this is a real PK parameter (source ['Rebello_2026_table_4:row6:col2', 'Rebello_2026_table_4:row6:col3', 'Rebello_2026_table_4:row6:col4', 'Rebello_2026_table_4:row6:col5', 'Rebello_2026_table_4:row15:col2', 'Rebello_2026_table_4:row15:col3', 'Rebello_2026_table_4:row15:col4', 'Rebello_2026_table_4:row15:col5'])
-- dropped duplicate Q83 ('TlagD1p', value '20.4') — already have one for this compound
-- dropped duplicate Q83 ('TlagGD1', value '47.5') — already have one for this compound
-- dropped duplicate Q49 ('kaINHD2c', value '44.7') — already have one for this compound
-- dropped duplicate Q49 ('kaINHD2p', value '56.8') — already have one for this compound
-- dropped duplicate Q49 ('kaINHGD2', value '17.9') — already have one for this compound
-- dropped duplicate Q83 ('TlagD2c', value '24.2') — already have one for this compound
-- dropped duplicate Q83 ('TlagD2p', value '50.7') — already have one for this compound
-- dropped duplicate Q83 ('TlagGD2', value '63.4') — already have one for this compound
-- implicit units: 'Vc/F (*)' → L (from the popPK convention: 'Vc/F is a volume of distribution parameter. In population PK, volumes are conventionally expressed in liters (L). The va')
-- implicit units: 'Vp/F (*)' → L (from the popPK convention: 'Vp/F is a volume of distribution parameter. In population PK, volumes are conventionally expressed in liters (L). The va')
-- implicit units: 'Vp2/F (*)' → L (from the popPK convention: 'Vp2/F is a volume of distribution parameter. In population PK, volumes are conventionally expressed in liters (L). The v')
-- implicit units: 'CL/F (*)' → L/h (from the popPK convention: 'CL/F is a clearance parameter. In population PK, clearances are conventionally expressed in liters per hour (L/h). The v')
-- implicit units: 'CLD/F (*)' → L/h (from the popPK convention: 'CLD/F is an intercompartmental clearance parameter. In population PK, intercompartmental clearances are conventionally e')
-- implicit units: 'kaINHD1c' → 1/h (from the paper text: "Table 4 explicitly lists the unit for 'kaINHD1c' as 'h−1' (which is equivalent to 1/h) in the 'Units' column.")
-- implicit units: 'TlagD1c' → h (from the popPK convention: 'TlagD1c is a lag time parameter. In population PK, lag times are conventionally expressed in hours (h). The value 31.6 i')
+- dropped duplicate Q83 ('TlagD1p', value '0.17') — already have one for this compound
+- dropped duplicate Q83 ('TlagGD1', value '0.60') — already have one for this compound
+- dropped duplicate Q49 ('kaINHD2c', value '0.76') — already have one for this compound
+- dropped duplicate Q49 ('kaINHD2p', value '0.59') — already have one for this compound
+- dropped duplicate Q49 ('kaINHGD2', value '0.07') — already have one for this compound
+- dropped duplicate Q83 ('TlagD2c', value '0.04') — already have one for this compound
+- dropped duplicate Q83 ('TlagD2p', value '0.14') — already have one for this compound
+- dropped duplicate Q83 ('TlagGD2', value '0.37') — already have one for this compound
+- implicit units: 'Vc/F (*)' → L (from the popPK convention: 'Vc/F is a central volume of distribution. In population PK, volumes are conventionally reported in L. The magnitude (111')
+- implicit units: 'Vp/F (*)' → L (from the popPK convention: 'Vp/F is a peripheral volume of distribution. In population PK, volumes are conventionally reported in L. The magnitude (')
+- implicit units: 'Vp2/F (*)' → L (from the popPK convention: 'Vp2/F is a second peripheral volume of distribution. In population PK, volumes are conventionally reported in L. The mag')
+- implicit units: 'CL/F (*)' → L/h (from the popPK convention: 'CL/F is a total plasma clearance. In population PK, clearances are conventionally reported in L/h. The magnitude (145.0)')
+- implicit units: 'CLD/F (*)' → L/h (from the popPK convention: 'CLD/F is an intercompartmental clearance. In population PK, intercompartmental clearances are conventionally reported in')
+- implicit units: 'kaINHD1c' → 1/h (from the paper text: "Table 4 explicitly lists 'h−1' in the 'Units' column for the parameter 'kaINHD1c' (Absorption rate constant—Formulation ")
+- implicit units: 'TlagD1c' → h (from the paper text: "The table caption for Table 4 defines 'h hour'. The parameters TlagD1c etc. are lag times. While the specific unit isn't")
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=fluticasone propionate
 - structure disagreement: deterministic 2C vs LLM 3C — review compartment count
 
@@ -150,7 +151,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 8 |  |
+| C0_has_structural_params | pass |  | 9 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Tab5:row6:col2', 'Tab5:row6:col3', 'Tab5:row6:col4', 'Tab5:row6:col5'] |
@@ -162,9 +163,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q83 | pass | [time] |  | ['Rebello_2026_table_4:row7:col2', 'Rebello_2026_table_4:row7:col3', 'Rebello_2026_table_4:row7:col4', 'Rebello_2026_table_4:row7:col5'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 27 L/h | ['Tab5:row6:col2', 'Tab5:row6:col3', 'Tab5:row6:col4', 'Tab5:row6:col5'] |
-| C9_phys_window_Q290 | pass | volume within physiological range | 70.3 L | ['Tab5:row3:col2', 'Tab5:row3:col3', 'Tab5:row3:col4', 'Tab5:row3:col5'] |
-| C9_phys_window_Q82 | pass | volume within physiological range | 84.4 L | ['Tab5:row4:col2', 'Tab5:row4:col3', 'Tab5:row4:col4', 'Tab5:row4:col5'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 145 L/h | ['Tab5:row6:col2', 'Tab5:row6:col3', 'Tab5:row6:col4', 'Tab5:row6:col5'] |
+| C9_phys_window_Q290 | pass | volume within physiological range | 111 L | ['Tab5:row3:col2', 'Tab5:row3:col3', 'Tab5:row3:col4', 'Tab5:row3:col5'] |
+| C9_phys_window_Q82 | pass | volume within physiological range | 80.3 L | ['Tab5:row4:col2', 'Tab5:row4:col3', 'Tab5:row4:col4', 'Tab5:row4:col5'] |
 
 **Reviewer per-scenario checks:**
 
@@ -177,7 +178,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | fail | 2C → PK_2C* | PK_3C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | pass |  | verdict partial; agreement 0.867 (13 of 15 compared fields agree, 2 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.867 | a second reader did not contradict the extraction |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_cmax | reference | fail | 1.403e-07 | 0 | 0 | reported 140.28 pg/ml→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 1.557e-07 | 0 | 0 | reported 155.69 pg/ml→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 1.313e-07 | 0 | 0 | reported 131.34 pg/ml→SI vs simulated kg/m3 |
@@ -209,6 +210,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

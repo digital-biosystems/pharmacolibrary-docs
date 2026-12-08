@@ -36,7 +36,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 08:58 | 0:54 | 0/0/0 | 1/0/0 | 0/0/0 | 91,731/2,718 | einfracz / qwen3.8-27b | 6 | 2/4 | 6/0 | 0 |
+| 2026-12-07 17:49 | 0:00 | 0/0/0 | 1/0/0 | 0/0/0 | 1,114/66 | einfracz / qwen3.8-27b | 6 | 2/4 | 6/0 | 0 |
 
 ## Coverage
 
@@ -44,6 +44,16 @@ _not available_
 - **screened:** 1  ·  **relevant:** 1
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Macheras_2017_PAGE.pdf` | Panos Macheras et al., Order in patch absorption rates?, PAGE (2017) | popPK | 8 |  |  | The study analyzes estradiol patch PK, but specific numeric disposition parameters for estradiol are not listed in the text (only rates for other drugs are given). |
+
+<sub>queue written 2026-12-07 17:49 UTC</sub>
 
 ## Screened and excluded
 
@@ -62,6 +72,7 @@ _not available_
 | popPK | Johansson_2025 | irrelevant | 0 | 0 | This study measures estradiol levels as a biomarker to predict treatment efficacy in a clinical trial, but it does not report pharmacokinetic parameters (CL, V, ka) for estradiol. |
 | popPK | Li_2015 | irrelevant | 1 | 0 | The paper is an efficacy meta-analysis of soy isoflavones versus estradiol, not a pharmacokinetic study of estradiol. |
 | popPK | Luo_2019 | irrelevant | 0 | 0 | The study analyzes the pharmacokinetics of ethinyl estradiol (EE) and levonorgestrel, not the subject drug estradiol (E2). |
+| popPK | Macheras_2017_PAGE | relevant | 8 | 2 | The study analyzes estradiol patch PK, but specific numeric disposition parameters for estradiol are not listed in the text (only rates for other drugs are given). |
 | popPK | Paris_2015 | irrelevant | 0 | 0 | The paper is an in-vitro pharmacological study of norgestimate's receptor binding and does not report pharmacokinetic parameters for estradiol. |
 | popPK | Ramírez-Montero_2022 | irrelevant | 0 | 0 | The study is a toxicology analysis of 17-alpha-ethinylestradiol (EE2) in zebrafish and does not report pharmacokinetic parameters for estradiol. |
 | popPK | Schlachter_2026 | irrelevant | 0 | 0 | The study reports population pharmacokinetic parameters for atogepant, not estradiol. |
@@ -73,5 +84,5 @@ _not available_
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bestradiol%5D&body=Drug%3A%20estradiol%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_estradiol/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bestradiol%5D&amp;body=Drug%3A%20estradiol%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_estradiol%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

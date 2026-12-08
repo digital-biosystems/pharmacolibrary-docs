@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J02A&quot;,&quot;href&quot;:&quot;atc/J02A.md&quot;},{&quot;label&quot;:&quot;isavuconazole&quot;,&quot;href&quot;:&quot;drugs/drug_isavuconazole/&quot;},{&quot;label&quot;:&quot;Darnaud_2018 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Isavuconazole_Kovanda2016_dimorphic_fungi&quot;,&quot;label&quot;:&quot;Kovanda_2016_dimorphic_fungi&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isavuconazole/Isavuconazole_Kovanda2016_dimorphic_fungi.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isavuconazole_Kovanda2016_ia_with_renal_impairment&quot;,&quot;label&quot;:&quot;Kovanda_2016_ia_with_renal_impairment&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isavuconazole/Isavuconazole_Kovanda2016_ia_with_renal_impairment.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isavuconazole_Kovanda2016_im&quot;,&quot;label&quot;:&quot;Kovanda_2016_im&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isavuconazole/Isavuconazole_Kovanda2016_im.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isavuconazole_Kovanda2016_mixed_infection&quot;,&quot;label&quot;:&quot;Kovanda_2016_mixed_infection&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isavuconazole/Isavuconazole_Kovanda2016_mixed_infection.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isavuconazole_Kovanda2016_non_candida_yeasts&quot;,&quot;label&quot;:&quot;Kovanda_2016_non_candida_yeasts&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isavuconazole/Isavuconazole_Kovanda2016_non_candida_yeasts.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isavuconazole_Kovanda2016_other_filamentous_fungi_and_molds&quot;,&quot;label&quot;:&quot;Kovanda_2016_other_filamentous_fungi_and_molds&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isavuconazole/Isavuconazole_Kovanda2016_other_filamentous_fungi_and_molds.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isavuconazole_Kovanda2016_overall&quot;,&quot;label&quot;:&quot;Kovanda_2016_overall&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isavuconazole/Isavuconazole_Kovanda2016_overall.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isavuconazole_Kovanda2016_patients_with_no_pathogen_identifi&quot;,&quot;label&quot;:&quot;Kovanda_2016_patients_with_no_pathogen_identified&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isavuconazole/Isavuconazole_Kovanda2016_patients_with_no_pathogen_identifi.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Caballero_2023_N&quot;,&quot;label&quot;:&quot;Caballero_2023 \u00b7 N&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_isavuconazole/pd_Caballero_2023_N.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Isavuconazole_Cojutti2021_nlmixr2lib&quot;,&quot;label&quot;:&quot;Cojutti_2021_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isavuconazole/Isavuconazole_Cojutti2021_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isavuconazole_Kovanda2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Kovanda_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isavuconazole/Isavuconazole_Kovanda2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isavuconazole_MartinCerezuela2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;MartinCerezuela_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isavuconazole/Isavuconazole_MartinCerezuela2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isavuconazole_Kovanda2016_dimorphic_fungi&quot;,&quot;label&quot;:&quot;Kovanda_2016_dimorphic_fungi&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isavuconazole/Isavuconazole_Kovanda2016_dimorphic_fungi.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isavuconazole_Kovanda2016_ia_with_renal_impairment&quot;,&quot;label&quot;:&quot;Kovanda_2016_ia_with_renal_impairment&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isavuconazole/Isavuconazole_Kovanda2016_ia_with_renal_impairment.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isavuconazole_Kovanda2016_im&quot;,&quot;label&quot;:&quot;Kovanda_2016_im&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isavuconazole/Isavuconazole_Kovanda2016_im.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isavuconazole_Kovanda2016_mixed_infection&quot;,&quot;label&quot;:&quot;Kovanda_2016_mixed_infection&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isavuconazole/Isavuconazole_Kovanda2016_mixed_infection.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isavuconazole_Kovanda2016_non_candida_yeasts&quot;,&quot;label&quot;:&quot;Kovanda_2016_non_candida_yeasts&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isavuconazole/Isavuconazole_Kovanda2016_non_candida_yeasts.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isavuconazole_Kovanda2016_other_filamentous_fungi_and_molds&quot;,&quot;label&quot;:&quot;Kovanda_2016_other_filamentous_fungi_and_molds&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isavuconazole/Isavuconazole_Kovanda2016_other_filamentous_fungi_and_molds.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isavuconazole_Kovanda2016_overall&quot;,&quot;label&quot;:&quot;Kovanda_2016_overall&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isavuconazole/Isavuconazole_Kovanda2016_overall.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isavuconazole_Kovanda2016_patients_with_no_pathogen_identifi&quot;,&quot;label&quot;:&quot;Kovanda_2016_patients_with_no_pathogen_identified&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isavuconazole/Isavuconazole_Kovanda2016_patients_with_no_pathogen_identifi.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Caballero_2023_N&quot;,&quot;label&quot;:&quot;Caballero_2023 \u00b7 N&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_isavuconazole/pd_Caballero_2023_N.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The paper reports none of the model's key parameters.
+> No volume or clearance — not a compartmental population PK model.
 
 <div class="pk-model-meta" hidden drug="isavuconazole" model-id="Isavuconazole_Darnaud2018_reference" status="rejected" stale="false" population="adults with invasive fungal infections" measured-compound="isavuconazole" parameterization="mechanistic" topology="1C"></div>
 
@@ -25,17 +25,17 @@ Darnaud L, Lamoureux F, Godet C, Pontier S, Debard A, Venisse N et al. Isavucona
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="equation_variable_isavuconazole"></div>
+<div class="pk-prov-rows" hidden data-keys="q2_isavuconazole"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| 4 | equation variable | 134.40 |  |
+| 2 | Q2 | 52 | L/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_isavuconazole/Isavuconazole_Darnaud2018_reference/Isavuconazole_Darnaud2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -51,9 +51,9 @@ Darnaud L, Lamoureux F, Godet C, Pontier S, Debard A, Venisse N et al. Isavucona
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters.**
+**No volume or clearance — not a compartmental population PK model.**
 
-No clearance, volume or rate constant of the model is reported in it. No parameter values were extracted.
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 2: this record has none, the second reading 52; it also differs on 2 more fields. That field does not shape the model.
 
@@ -61,28 +61,33 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | link | source |
-|---|---|---|---|---|---|
-| 4 | `Q900` · equation variable | 134.40 |  | llm (0.6) | Tab1:row5:col2, Tab1:row5:col7, Tab1:row5:col8, Tab1:row5:col9, Tab1:row5:col10, Tab1:row5:col11, Tab1:row5:col12 |
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
+|---|---|---|---|---|---|---|---|---|
+| 2 | `Q99` · Q2 | 52 | L/h | 1.444e-05 | m3/s | L/h | llm (0.6) | Tab1:row3:col2, Tab1:row3:col4, Tab1:row3:col7, Tab1:row3:col8, Tab1:row3:col9, Tab1:row3:col10, Tab1:row3:col11 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - column 'clinical information' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- column 'pharmacokinetic parameters' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - column 'pharmacogenetics' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- column 'individualized dose adjustment' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - dropped unlinked row (NIL): 'Sex' — extend the ontology if this is a real PK parameter (source ['Tab1:row1:col3', 'Tab1:row1:col6', 'Tab1:row1:col10'])
 - dropped unlinked row (NIL): '1' — extend the ontology if this is a real PK parameter (source ['Tab1:row2:col2', 'Tab1:row2:col4', 'Tab1:row2:col7', 'Tab1:row2:col8', 'Tab1:row2:col9', 'Tab1:row2:col10', 'Tab1:row2:col11'])
-- dropped unlinked row (NIL): '2' — extend the ontology if this is a real PK parameter (source ['Tab1:row3:col2', 'Tab1:row3:col4', 'Tab1:row3:col7', 'Tab1:row3:col8', 'Tab1:row3:col9', 'Tab1:row3:col10', 'Tab1:row3:col11'])
 - dropped unlinked row (NIL): '3' — extend the ontology if this is a real PK parameter (source ['Tab1:row4:col2', 'Tab1:row4:col7', 'Tab1:row4:col8', 'Tab1:row4:col9', 'Tab1:row4:col10', 'Tab1:row4:col11', 'Tab1:row4:col12'])
+- dropped unlinked row (NIL): '4' — extend the ontology if this is a real PK parameter (source ['Tab1:row5:col2', 'Tab1:row5:col7', 'Tab1:row5:col8', 'Tab1:row5:col9', 'Tab1:row5:col10', 'Tab1:row5:col11', 'Tab1:row5:col12'])
 - table mostly unlinked (4/5 table-cell rows NIL) — likely the wrong table was located, not 1 genuinely-missing ontology parameter(s); "Needs review" instead of building a model from the residual linked cell(s)
+- implicit units: '2' → L/h (from the popPK convention: "The parameter is defined as 'Apparent intercompartment clearance'. In population pharmacokinetics, intercompartmental cl")
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=isavuconazole
+- structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - status held at "Needs review" — not promoted
-- review gap-fill skipped: this record carries no value of its own, and a model assembled entirely from other papers is not this paper's model
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
 **Extraction notes:**
 - LLM selected parameter table(s) 1
@@ -114,11 +119,12 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Scholar closed-form checks:**
 
-| check | status | obtained |
-|---|---|---|
-| C0_has_structural_params | fail | 0 |
-| C0b_disposition_core | fail |  |
-| C8_topology | pass |  |
+| check | status | expected | obtained | source |
+|---|---|---|---|---|
+| C0_has_structural_params | pass |  | 1 |  |
+| C0b_disposition_core | fail |  |  |  |
+| C5_dimension_Q99 | pass | [length] ** 3 / [time] |  | ['Tab1:row3:col2', 'Tab1:row3:col4', 'Tab1:row3:col7', 'Tab1:row3:col8', 'Tab1:row3:col9', 'Tab1:row3:col10', 'Tab1:row3:col11'] |
+| C8_topology | pass |  |  |  |
 
 <details class="legend">
 <summary>Validation definitions</summary>

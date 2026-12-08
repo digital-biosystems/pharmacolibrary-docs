@@ -42,7 +42,7 @@ Oishi M, Maeda S, Hashida N, Ohguro N, Tano Y, Kurokawa N. Pharmacokinetic behav
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.714). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,7 +56,7 @@ Oishi M, Maeda S, Hashida N, Ohguro N, Tano Y, Kurokawa N. Pharmacokinetic behav
 
 Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — triamcinolone: t1/2z 6.08 days, CL 0.0001 mL/h/kg, V 0.0497 mL/kg.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has triamcinolone acetonide, the second reading unknown; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of gm clearance: this record has 0.0001, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -88,21 +88,19 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.333 (2/6 fields) | 4 |
+| `gpt-oss-120b` | partly confirmed | 0.714 (5/7 fields) | 2 |
 
-<details><summary>4 field discrepancies</summary>
+<details><summary>2 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[elimination half-life]` | 6.08 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[elimination half-life]` |  | 6.08 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | triamcinolone acetonide | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | triamcinolone acetonide | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[gm clearance]` | 0.0001 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[v (ss) (observed)]` | 0.0497 |  | only_one_extracted |
 
 </details>
 

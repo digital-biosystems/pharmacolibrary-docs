@@ -51,14 +51,24 @@ Fluoxetine is a selective serotonin reuptake inhibitor antidepressant used to tr
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 22:05 | 0:05 | 0/2/0 | 5/0/0 | 0/0/0 | 3,897/171 | einfracz / qwen3.8-27b | 18 | 1/6 | 7/0 | 0 |
+| 2026-12-07 16:41 | 0:01 | 0/2/0 | 5/0/0 | 0/0/0 | 2,900/32 | einfracz / qwen3.8-27b | 18 | 1/6 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 178 matched, 20 returned
-- **screened:** 2  ·  **relevant:** 1
+- **screened:** 3  ·  **relevant:** 2
 - **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Chetty_2018_PAGE.pdf` | Manoranjenni Chetty et al., Antidepressants, anxiolytics and statin…, PAGE (2018) | popPK | 6 |  |  | The study reports a PBPK simulation for fluoxetine providing a predicted/observed ratio for clearance/exposure (1.3) but lacks absolute quantitative parameter values like CL or V. |
+
+<sub>queue written 2026-12-07 16:16 UTC</sub>
 
 ## Screened and excluded
 

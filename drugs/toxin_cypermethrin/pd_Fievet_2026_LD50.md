@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper does not provide a pharmacodynamic mechanism or rate constants, instead modeling the effect of administered cypermethrin doses (range 0.46–3.94 µg/bee) on mortality at 96 hours using log-logistic regression. The reported LD50 values are 3.94 µg/bee for workers, 1.99 µg/bee for males, and 0.62 µg/bee and 0.46 µg/bee for other exposure scenarios.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Fievet_2026`
 - **model family:** `categorical`
 - **driver:** `dose_only`
@@ -70,6 +74,7 @@ _No second reader extracted anything for this PD record; it is not cross-checked
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

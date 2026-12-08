@@ -1,0 +1,49 @@
+{
+ "model_id": "Moxifloxacin_VanderGraaf2011_PD_qtc",
+ "note": "Values for the shared PD_LinearSweep.fmu. A sweep is a static map: simulated time is the exposure (exposure = exposure_per_s * time), so plot `response` against `exposure`, not time. reference_points are the record's own algebra at exposure 0, EC50 and the end of the sweep.",
+ "observables": [
+  "response"
+ ],
+ "parameters": {
+  "E0": 0.0,
+  "exposure_per_s": 0.001,
+  "slope": 1.5
+ },
+ "reference_peaks": {},
+ "reference_points": {
+  "0": 0.0,
+  "0.0009999999999999998": 0.0015000000000000002
+ },
+ "stop_time": 1000.0,
+ "subtitle": "QTc against Moxifloxacin concentration",
+ "template": "PD_LinearSweep",
+ "template_fmu": "PD_LinearSweep.fmu",
+ "title": "Exposure–response simulated by the PD model",
+ "units": {
+  "exposure": {
+   "display_only": false,
+   "display_unit": "µM",
+   "factor": 0.0009999999999999998,
+   "si_unit": "mol/m3"
+  },
+  "response_unit": "msec",
+  "slope": {
+   "display_only": false,
+   "display_unit": "msec/µM",
+   "factor": 1.0000000000000002,
+   "si_unit": "meter ** 3 * second / mole"
+  }
+ },
+ "x_axis": {
+  "display_unit": "µM",
+  "factor": 0.0009999999999999998,
+  "label": "Moxifloxacin concentration",
+  "per_s": 0.001,
+  "variable": "exposure"
+ },
+ "y_axis": {
+  "display_unit": "msec",
+  "factor": 1.0,
+  "label": "QTc"
+ }
+}

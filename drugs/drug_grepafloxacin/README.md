@@ -46,7 +46,7 @@ Grepafloxacin was a fluoroquinolone antibiotic used to treat bacterial infection
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 12:45 | 3:07 | 0/1/0 | 1/0/0 | 0/0/0 | 14,675/10,296 | ollama / qwen3.8:27b-mtp-q8_0 | 1 | 1/0 | 1/0 | 0 |
+| 2026-12-07 14:27 | 0:00 | 0/1/0 | 1/0/0 | 0/0/0 | 1,470/77 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
@@ -55,20 +55,11 @@ Grepafloxacin was a fluoroquinolone antibiotic used to treat bacterial infection
 - **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Forrest_1997.pdf` | Forrest A et al., Pharmacokinetics and pharmacodynamics o…, The Journal of antimicrobia… (1997) | popPK | 8 | [10.1093/jac/40.suppl_1.45](https://doi.org/10.1093/jac/40.suppl_1.45) | [9484873](https://pubmed.ncbi.nlm.nih.gov/9484873) | The paper describes a population PK study for grepafloxacin in humans, but the evidence provided contains only qualitative model descriptions and AUIC ranges without explicit numeric parameter values like clearance or volume of distribution. |
-
-<sub>queue written 2026-10-13 12:42 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Aulin_2019_PAGE | irrelevant | 2 | 0 | This is a PBPK modeling study using grepafloxacin only as one of several test cases to validate a lung distribution model, without reporting unique population PK parameters (CL, V) for grepafloxacin itself. |
 | popPK | Bischoff_2000 | irrelevant | 0 | 0 | The study is an in-vitro electrophysiology experiment measuring HERG channel inhibition, not a pharmacokinetic study. |
 | popPK | Ernst_2002 | irrelevant | 1 | 0 | This is a pharmacodynamic efficacy study in mice that measures survival and AUC:MIC ratios rather than reporting quantitative disposition parameters (CL, V, ka) for grepafloxacin. |
 | popPK | Esposito_2000 | irrelevant | 0 | 0 | The paper is an in vitro pharmacodynamic study comparing bactericidal activity, not a pharmacokinetic study reporting quantitative disposition parameters. |
@@ -80,5 +71,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bgrepafloxacin%5D&body=Drug%3A%20grepafloxacin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_grepafloxacin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgrepafloxacin%5D&amp;body=Drug%3A%20grepafloxacin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_grepafloxacin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 12:25 UTC</sub>

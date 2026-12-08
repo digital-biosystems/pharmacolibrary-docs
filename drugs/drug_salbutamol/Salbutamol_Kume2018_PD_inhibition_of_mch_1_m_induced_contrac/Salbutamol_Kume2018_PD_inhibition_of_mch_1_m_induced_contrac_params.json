@@ -6,15 +6,15 @@
  ],
  "parameters": {
   "E0": 0.0,
-  "EC50": 18.6,
+  "EC50": 1.86e-05,
   "Emax": -0.786,
-  "exposure_per_s": 1.0,
+  "exposure_per_s": 1e-06,
   "gamma": 1.0
  },
  "reference_peaks": {},
  "reference_points": {
   "0": 0.0,
-  "18.6": -0.39299999999999996
+  "1.86e-05": -0.39299999999999996
  },
  "stop_time": 190.0,
  "subtitle": "inhibition of MCh (1 μM)-induced contraction against salbutamol concentration",
@@ -23,10 +23,10 @@
  "title": "Concentration–response simulated by the PD model",
  "units": {
   "EC50": {
-   "display_only": true,
+   "display_only": false,
    "display_unit": "nM",
-   "factor": 1.0,
-   "si_unit": "1"
+   "factor": 1e-06,
+   "si_unit": "mol/m3"
   },
   "Emax": {
    "display_only": false,
@@ -35,18 +35,18 @@
    "si_unit": "1"
   },
   "exposure": {
-   "display_only": true,
+   "display_only": false,
    "display_unit": "nM",
-   "factor": 1.0,
-   "si_unit": "1"
+   "factor": 1e-06,
+   "si_unit": "mol/m3"
   },
   "response_unit": "%"
  },
  "x_axis": {
   "display_unit": "nM",
-  "factor": 1.0,
+  "factor": 1e-06,
   "label": "salbutamol concentration",
-  "per_s": 1.0,
+  "per_s": 1e-06,
   "variable": "exposure"
  },
  "y_axis": {

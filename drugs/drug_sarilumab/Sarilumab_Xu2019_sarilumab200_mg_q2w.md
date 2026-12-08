@@ -58,7 +58,7 @@ Xu C, Su Y, Paccaly A, Kanamaluru V. Population Pharmacokinetics of Sarilumab in
 
 **Only volume was extracted — no clearance; kabs has no unit.**
 
-A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (AUCt, Ctrough, Cmax and kabs), so that value has no SI equivalent. Extracted — sarilumab: AUCt 395 day·mg/L, Ctrough 16.5 mg/L, Cmax 35.6 mg/L, V1/F 2.08 L, kabs 0.136 day, Q/F 0.156 L/day, V2/F 5.23 L.
+A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (kabs), so that value has no SI equivalent. Extracted — sarilumab: AUCt 395 day·mg/L, Ctrough 16.5 mg/L, Cmax 35.6 mg/L, V1/F 2.08 L, kabs 0.136 day, Q/F 0.156 L/day, V2/F 5.23 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[ka].value`: this record has 0.136, the second reading 0.13; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
@@ -68,9 +68,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| AUC0–14d (day·mg/L) | `Q19` · AUCt | 395 | day·mg/L |  |  | (d·mg)/l | llm (0.6) | Xu_2019_table_4:row0:col2 |
-| Ctrough (mg/L) | `Q37` · Ctrough | 16.5 | mg/L |  |  | mg/l | exact (1) | Xu_2019_table_4:row1:col2 |
-| Cmax (mg/L) | `Q32` · Cmax | 35.6 | mg/L |  |  | mg/l | exact (1) | Xu_2019_table_4:row2:col2 |
+| AUC0–14d (day·mg/L) | `Q19` · AUCt | 395 | day·mg/L | 3.413e+04 | kg*s/m3 | (d·mg)/l | llm (0.6) | Xu_2019_table_4:row0:col2 |
+| Ctrough (mg/L) | `Q37` · Ctrough | 16.5 | mg/L | 0.0165 | kg/m3 | mg/l | exact (1) | Xu_2019_table_4:row1:col2 |
+| Cmax (mg/L) | `Q32` · Cmax | 35.6 | mg/L | 0.0356 | kg/m3 | mg/l | exact (1) | Xu_2019_table_4:row2:col2 |
 | Vc/F (L) | `Q290` · V1/F | 2.08 | L | 0.00208 | m3 | L | exact (1) | Xu_2019:other_prose |
 | Ka (day) | `Q49` · kabs | 0.136 | day |  |  | day | exact (1) | Xu_2019:other_prose |
 | Q/F (L/day) | `Q69` · Q/F | 0.156 | L/day | 1.806e-09 | m3/s | L/h | exact (1) | Xu_2019:other_prose |
@@ -161,6 +161,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

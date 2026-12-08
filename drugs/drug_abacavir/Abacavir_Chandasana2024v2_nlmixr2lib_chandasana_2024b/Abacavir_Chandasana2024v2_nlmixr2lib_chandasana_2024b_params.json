@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 600 mg oral (J05AF06)",
+ "model_id": "Abacavir_Chandasana2024v2_nlmixr2lib_chandasana_2024b",
+ "molar_masses": {
+  "C_central": 0.2863323
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 4.527777777777778e-06,
+  "F": 1.0,
+  "MM": 0.2863323,
+  "Tlag": 0.0,
+  "VdPerKg": 0.00014428571428571428,
+  "VdpPerKg": 0.00032857142857142856,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0006,
+  "k12": 4.694444444444444e-07,
+  "k21": 4.694444444444444e-07,
+  "ka": 0.0002361111111111111,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 3241.128639792089
+ },
+ "reference_peaks": {
+  "C_central": 0.01442692213365609
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

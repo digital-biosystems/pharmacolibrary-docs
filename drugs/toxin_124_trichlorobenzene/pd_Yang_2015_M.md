@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper does not describe the specific mechanism of action (e.g., direct effect, production, or elimination) for the effect of 1,2,4-trichlorobenzene on mortality. It reports two 96-hour LC50 values for 1,2,4-trichlorobenzene on mortality (71.88 mg x L(-1) and 15.58 mg x L(-1)).
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Yang_2015`
 - **model family:** `emax`
 - **driver:** `not_resolved`

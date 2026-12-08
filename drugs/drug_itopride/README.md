@@ -14,9 +14,44 @@ Itopride is a prokinetic benzamide derivative used to treat functional dyspepsia
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q4409774](https://www.wikidata.org/wiki/Q4409774), [Wikipedia](https://en.wikipedia.org/wiki/Itopride?oldid=1370506520) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| itopride | parent | 358.431 | C20H26N2O4 | DrugBank | [3792](https://pubchem.ncbi.nlm.nih.gov/compound/3792) | Zhou_2016_ACoP |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Zhou_2016_ACoP_reference](drugs/drug_itopride/Itopride_Zhou2016_reference.md) | — | 1-compartment (no model) | 2 | Wangda Zhou et al., Development of a Physiologically Based… (2016) | — |
+
+## Pharmacogenomics (PGx)
+
+| status | gene | affects | mechanism | detail | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **FMO3** | `Q88` · AUC | metabolism | [Zhou_2016_ACoP](drugs/drug_itopride/pgx_Zhou_2016_ACoP_FMO3_Q88.md) | Wangda Zhou et al., Development of a Physiologically Based… (2016) | — |
+
+<details class="pk-legend"><summary>PGx evidence and model availability</summary><table><tbody><tr><td><span class="pk-badge pk-badge--green">quantitative</span></td><td>Phenotype/genotype-specific effect on a named model parameter (θ).</td></tr><tr><td><span class="pk-badge pk-badge--neutral">qualitative</span></td><td>Gene–drug association without a quantitative parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">guideline estimate</span></td><td>CPIC/DPWG-derived estimate, not a primary-paper estimate.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">safety allele</span></td><td>Adverse-reaction risk allele; no quantitative PK/PD parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--orange">needs review</span></td><td>the extraction is incomplete or inconsistent.</td></tr><tr><td><span class="pk-badge pk-badge--red">rejected</span></td><td>not accepted.</td></tr><tr><td><span class="pk-badge pk-badge--green">▶ simulatable</span></td><td>Phenotype-specific browser simulation and downloadable PGx model available.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">model only</span></td><td>PGx model available; browser simulation unavailable.</td></tr></tbody></table></details>
+
+<details class="legend">
+<summary>PGx field definitions</summary>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+</details>
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=itopride).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | `FMO3` metabolism | PGx paper |
+| — | blood | `ACHE` inhibitor | DrugBank actor |
+| — | neuromuscular junction | `ACHE` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: DRD2 (unknown).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -30,27 +65,25 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 13:53 | 1:04 | 0/0/0 | 0/0/0 | 0/0/0 | 28,733/1,193 | ollama / qwen3.8:27b-mtp-q8_0 | 4 | 0/9 | 4/0 | 0 |
+| 2026-12-08 00:54 | 0:16 | 0/1/0 | 0/0/0 | 0/0/1 | 10,558/2,129 | einfracz / qwen3.8-27b | 4 | 0/9 | 4/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 38 matched, 31 returned
-- **screened:** 5  ·  **relevant:** 4
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 6  ·  **relevant:** 5
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Zhou_2017.pdf` | Zhou W et al., Development of a physiologically based…, Biopharmaceutics & drug dis… (2017) | popPK | 9 | [10.1002/bdd.2074](https://doi.org/10.1002/bdd.2074) | [28255999](https://pubmed.ncbi.nlm.nih.gov/28255999) | The paper reports quantitative PK parameters (clearance 52-69 l/h, CLint) for itopride in humans within a PBPK model. |
-| `Nasiri_2019.pdf` | Nasiri MI et al., Comparative pharmacokinetic evaluation…, Drug development and indust… (2019) | popPK | 8 | [10.1080/03639045.2018.1546312](https://doi.org/10.1080/03639045.2018.1546312) | [30457018](https://pubmed.ncbi.nlm.nih.gov/30457018) | The study reports PK parameters for itopride in humans, but the evidence only provides relative bioavailability ratios and qualitative statements about Cmax/AUC, lacking specific numeric values for clearance, volume, or half-life. |
-| `Safhi_2023.pdf` | Safhi AY et al., Statistically Optimized Polymeric Bucca…, Pharmaceuticals (Basel, Swi… (2023) | popPK | 8 | [10.3390/ph16111551](https://doi.org/10.3390/ph16111551) | [38004417](https://pubmed.ncbi.nlm.nih.gov/38004417) | The study reports in vivo PK parameters (Cmax, AUC, t1/2) for itopride in rabbits, but specific numeric values for clearance, volume, or half-life are not explicitly listed in the provided text, only Cmax comparisons. |
+| `Zhou_2016_ACoP.pdf` | Wangda Zhou et al., Development of a Physiologically Based… (2016) | popPK | 9 |  |  | The study develops a PBPK model for itopride in humans and reports specific quantitative parameters such as absorption constant (4/h) and lag time (0.4 h), although full disposition parameters like CL and V are primarily derived via simulation and referenced in figures. |
 | `Mushiroda_2000.pdf` | Mushiroda T et al., The involvement of flavin-containing mo…, Drug metabolism and disposi… (2000) | pgx | 7 |  | [10997945](https://www.ncbi.nlm.nih.gov/pubmed/10997945) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-04 13:53 UTC</sub>
+<sub>queue written 2026-12-08 00:53 UTC</sub>
 
 ## Screened and excluded
 
@@ -92,5 +125,5 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bitopride%5D&body=Drug%3A%20itopride%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_itopride/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bitopride%5D&amp;body=Drug%3A%20itopride%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_itopride%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-08 00:53 UTC</sub>

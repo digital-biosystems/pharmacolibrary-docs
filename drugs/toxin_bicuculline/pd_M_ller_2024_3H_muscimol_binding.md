@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Varying bicuculline concentrations competitively displace ³H-muscimol from binding sites, reducing measured ³H-muscimol binding (%). The supplied excerpts give no potency or rate values (such as IC50 or Emax).
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Müller_2024`
 - **model family:** `sigmoid_emax`
 - **driver:** `not_resolved`

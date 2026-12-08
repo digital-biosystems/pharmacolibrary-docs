@@ -17,7 +17,7 @@ Béguin J, Mahfoudhi S, Uzel M, Rostang A, Ibish C, Ferran AA et al. Population 
 
 **Population:** client owned dogs · condition solid tumors · age group adult.
 
-**Dosing:** 300 mg/m2, iv, multiple.
+**Dosing:** 300 mg/m2, iv, single.
 
 > **Species: dog.** This record comes from an animal study (dog), not from people. The values, the model and its simulation are shown as the paper reports them — they describe that system, not human pharmacology (read from the LLM relevance screen, p(non-human) 1.00).
 
@@ -31,14 +31,14 @@ Béguin J, Mahfoudhi S, Uzel M, Rostang A, Ibish C, Ferran AA et al. Population 
 <figure class="pk-models-diagram"><img src="drugs/drug_carboplatin/Carboplatin_Bguin2024_reference/Carboplatin_Bguin2024_reference.svg" alt="Carboplatin_Bguin2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-<div class="pk-prov-rows" hidden data-keys="v_carboplatin cl_carboplatin coefficient_for_the_effect_of_creatinine_plasma_concentration_log_transformed_on_clearance_carboplatin theta_cl_category_carboplatin"></div>
+<div class="pk-prov-rows" hidden data-keys="v_carboplatin cl_carboplatin coefficient_for_the_effect_of_sterilization_status_on_clearance_carboplatin theta_q335_creatinine_carboplatin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| Volume of distribution (L/kg) | V | 6.04 | L/kg |
-| Clearance (L/h/kg) | CL | 24.7 | L/h/kg |
-| coefficient_for_the_effect_of_creatinine_plasma_concentration_log_transformed_on_clearance | coefficient_for_the_effect_of_creatinine_plasma_concentration_log_transformed_on_clearance | 50.3 |  |
-| theta_cl_category | theta_cl_category | 34.2 | L/h/kg |
+| Volume of distribution (L/kg) | V | 4.05 | L/kg |
+| Clearance (L/h/kg) | CL | 6.9 | L/h/kg |
+| coefficient_for_the_effect_of_sterilization_status_on_clearance | coefficient_for_the_effect_of_sterilization_status_on_clearance | -0.22 |  |
+| theta_q335_creatinine | theta_q335_creatinine | -0.25 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carboplatin/Carboplatin_Bguin2024_reference/Carboplatin_Bguin2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -60,7 +60,7 @@ Béguin J, Mahfoudhi S, Uzel M, Rostang A, Ibish C, Ferran AA et al. Population 
 
 **Simulated; the covariate scenarios were not simulated (advisory).**
 
-The base model was simulated, not the covariate effects the record defines. A reported unit could not be converted (theta_cl_category), so that value has no SI equivalent.
+The base model was simulated, not the covariate effects the record defines.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on `parameters[clearance].value`: this record has -1.1, the second reading 24.7; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -70,10 +70,10 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on `paramet
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| Volume of distribution (L/kg) | `Q61` · V | 6.04 | L/kg | 0.4228 | m3 | l/kg | exact (1) | Tab1:row2:col2, Tab1:row2:col3 |
-| Clearance (L/h/kg) | `Q22` · CL | 24.7 | L/h/kg | 0.0004803 | m3/s | l/(h·kg) | exact (1) | Tab1:row3:col2, Tab1:row3:col3 |
-| coefficient_for_the_effect_of_creatinine_plasma_concentration_log_transformed_on_clearance | `Q900` · coefficient_for_the_effect_of_creatinine_plasma_concentration_log_transformed_on_clearance | 50.3 |  |  |  |  |  | Tab1:row5:col2, Tab1:row5:col3 |
-| theta_cl_category | `Q900` · theta_cl_category | 34.2 | L/h/kg |  |  |  |  | Tab1:row6:col2, Tab1:row6:col3 |
+| Volume of distribution (L/kg) | `Q61` · V | 4.05 | L/kg | 0.2835 | m3 | l/kg | exact (1) | Tab1:row2:col2, Tab1:row2:col3 |
+| Clearance (L/h/kg) | `Q22` · CL | 6.9 | L/h/kg | 0.0001342 | m3/s | l/(h·kg) | exact (1) | Tab1:row3:col2, Tab1:row3:col3 |
+| coefficient_for_the_effect_of_sterilization_status_on_clearance | `Q900` · coefficient_for_the_effect_of_sterilization_status_on_clearance | -0.22 |  |  |  |  |  | Tab1:row6:col2, Tab1:row6:col3 |
+| theta_q335_creatinine | `Q900` · theta_q335_creatinine | -0.25 |  |  |  |  |  | Tab1:row5:col2, Tab1:row5:col3 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -87,10 +87,9 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on `paramet
 - table section iov: 'IOV of Cl' routed out of structural estimates ('IOV of V γV 0.1a -')
 - table section residual_error: 'Additive constant of the combined error model' routed out of structural estimates ('Residual error model')
 - table section residual_error: 'Proportional constant of the combined error model' routed out of structural estimates ('Residual error model')
-- covariate level 'Coefficient for the effect of creatinine plasma concentration (log-transformed) on clearance' → Q900:coefficient_for_the_effect_of_creatinine_plasma_concentration_log_transformed_on_clearance = 50.3 (additive_shift on Q22)
+- covariate level 'Coefficient for the effect of sterilization status on clearance' → Q900:coefficient_for_the_effect_of_sterilization_status_on_clearance = -0.22 (additive_shift on Q22)
+- covariate effect for Q335 has no base parameter row (kept as unattached equation-variable)
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=carboplatin
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- status held at "Needs review" — not promoted
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -139,22 +138,22 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C2_reference | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Tab1:row3:col2', 'Tab1:row3:col3'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Tab1:row2:col2', 'Tab1:row2:col3'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 24.7 | ['Tab1:row3:col2', 'Tab1:row3:col3'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 6.9 | ['Tab1:row3:col2', 'Tab1:row3:col3'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 1.73e+03 L/h | ['Tab1:row3:col2', 'Tab1:row3:col3'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 423 L | ['Tab1:row2:col2', 'Tab1:row2:col3'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 483 L/h | ['Tab1:row3:col2', 'Tab1:row3:col3'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 284 L | ['Tab1:row2:col2', 'Tab1:row2:col3'] |
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|---|
-| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_output_variable |  | pass | C_central (measured=carboplatin) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (9 of 9 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
+| check | scenario | status | expected | obtained | note |
+|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_output_variable |  | pass | C_central (measured=carboplatin) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  |  | no engineer deviations to adjudicate |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -170,16 +169,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_carboplatin/Carboplatin_Bguin2024_reference/Carboplatin_Bguin2024_reference_modelica.zip" download>Carboplatin_Bguin2024_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_carboplatin/Carboplatin_Bguin2024_reference/Carboplatin_Bguin2024_reference_modelica.zip" download>Carboplatin_Bguin2024_reference_modelica.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_carboplatin/Carboplatin_Bguin2024_reference/Carboplatin_Bguin2024_reference_fmi.zip" download>Carboplatin_Bguin2024_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_carboplatin/Carboplatin_Bguin2024_reference/Carboplatin_Bguin2024_reference_matlab.zip" download>Carboplatin_Bguin2024_reference_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_carboplatin/Carboplatin_Bguin2024_reference/Carboplatin_Bguin2024_reference_matlab.zip" download>Carboplatin_Bguin2024_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_carboplatin/Carboplatin_Bguin2024_reference/Carboplatin_Bguin2024_reference_matlab_simbio.zip" download>Carboplatin_Bguin2024_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_carboplatin/Carboplatin_Bguin2024_reference/Carboplatin_Bguin2024_reference_sbml.zip" download>Carboplatin_Bguin2024_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_carboplatin/Carboplatin_Bguin2024_reference/Carboplatin_Bguin2024_reference_cellml.zip" download>Carboplatin_Bguin2024_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_carboplatin/Carboplatin_Bguin2024_reference/Carboplatin_Bguin2024_reference_nlmixr2.zip" download>Carboplatin_Bguin2024_reference_nlmixr2.zip</a> <span class="pk-size">(2.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -193,8 +193,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 1e-05 | kg |
-| input | model | `Cl` | 0.0004803 | m3/s |
-| input | model | `VdPerKg` | 0.00604 | m3/kg |
+| input | model | `Cl` | 0.0001342 | m3/s |
+| input | model | `VdPerKg` | 0.00405 | m3/kg |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 

@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01C&quot;,&quot;href&quot;:&quot;atc/J01C.md&quot;},{&quot;label&quot;:&quot;sulbactam&quot;,&quot;href&quot;:&quot;drugs/drug_sulbactam/&quot;},{&quot;label&quot;:&quot;Cammarata_2025 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Sulbactam_Abouelhassan2024v2_100_mg_kg&quot;,&quot;label&quot;:&quot;Abouelhassan_2024_2_100_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sulbactam/Sulbactam_Abouelhassan2024v2_100_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sulbactam_Abouelhassan2024v2_10_mg_kg&quot;,&quot;label&quot;:&quot;Abouelhassan_2024_2_10_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sulbactam/Sulbactam_Abouelhassan2024v2_10_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sulbactam_Abouelhassan2024v2_200_mg_kg&quot;,&quot;label&quot;:&quot;Abouelhassan_2024_2_200_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sulbactam/Sulbactam_Abouelhassan2024v2_200_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sulbactam_Jaruratanasirikul2019_reference&quot;,&quot;label&quot;:&quot;Jaruratanasirikul_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sulbactam/Sulbactam_Jaruratanasirikul2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sulbactam_Onita2025_reference&quot;,&quot;label&quot;:&quot;Onita_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sulbactam/Sulbactam_Onita2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yokoyama_2014_killing_effect_of_sulbactam_log_10_CFU_of_the_&quot;,&quot;label&quot;:&quot;Yokoyama_2014 \u00b7 killing effect of sulbactam (log 10 CFU of the A. baumannii per thigh or lung at 24 h)&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_sulbactam/pd_Yokoyama_2014_killing_effect_of_sulbactam_log_10_CFU_of_the_.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yokoyama_2014_killing_effect_of_sulbactam_log_10_CFU_of_the_&quot;,&quot;label&quot;:&quot;Yokoyama_2014 \u00b7 killing effect of sulbactam (log 10 CFU of the A. baumannii per thigh or lung at 24 h)&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_sulbactam/pd_Yokoyama_2014_killing_effect_of_sulbactam_log_10_CFU_of_the_.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Sulbactam_Onita2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Onita_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sulbactam/Sulbactam_Onita2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sulbactam_Setiawan2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Setiawan_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sulbactam/Sulbactam_Setiawan2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sulbactam_Abouelhassan2024v2_100_mg_kg&quot;,&quot;label&quot;:&quot;Abouelhassan_2024_2_100_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sulbactam/Sulbactam_Abouelhassan2024v2_100_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sulbactam_Abouelhassan2024v2_10_mg_kg&quot;,&quot;label&quot;:&quot;Abouelhassan_2024_2_10_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sulbactam/Sulbactam_Abouelhassan2024v2_10_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sulbactam_Abouelhassan2024v2_200_mg_kg&quot;,&quot;label&quot;:&quot;Abouelhassan_2024_2_200_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sulbactam/Sulbactam_Abouelhassan2024v2_200_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sulbactam_Jaruratanasirikul2019_reference&quot;,&quot;label&quot;:&quot;Jaruratanasirikul_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sulbactam/Sulbactam_Jaruratanasirikul2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sulbactam_Onita2025_reference&quot;,&quot;label&quot;:&quot;Onita_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sulbactam/Sulbactam_Onita2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yokoyama_2014_killing_effect_of_sulbactam_log_10_CFU_of_the_&quot;,&quot;label&quot;:&quot;Yokoyama_2014 \u00b7 killing effect of sulbactam (log 10 CFU of the A. baumannii per thigh or lung at 24 h)&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_sulbactam/pd_Yokoyama_2014_killing_effect_of_sulbactam_log_10_CFU_of_the_.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Yokoyama_2014_killing_effect_of_sulbactam_log_10_CFU_of_the_&quot;,&quot;label&quot;:&quot;Yokoyama_2014 \u00b7 killing effect of sulbactam (log 10 CFU of the A. baumannii per thigh or lung at 24 h)&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_sulbactam/pd_Yokoyama_2014_killing_effect_of_sulbactam_log_10_CFU_of_the_.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # sulbactam — `Sulbactam_Cammarata2025_reference`
 
-> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The covariate scenarios were not simulated; model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: k13, k31 (+2 more).
+> Cmin has no unit.
 
-<div class="pk-model-meta" hidden drug="sulbactam" model-id="Sulbactam_Cammarata2025_reference" status="model_quarantined" stale="false" population="healthy adults and patients with HABP, VABP, or cUTI/AP" measured-compound="sulbactam" parameterization="apparent" topology="3C"></div>
+<div class="pk-model-meta" hidden drug="sulbactam" model-id="Sulbactam_Cammarata2025_reference" status="needs_review" stale="false" population="healthy adults and patients with HABP, VABP, or cUTI/AP" measured-compound="sulbactam" parameterization="apparent" topology="3C"></div>
 
 ## Citation
 Cammarata AP, Safir MC, Trang M, Larson KB, O'Donnell JP, Bhavnani SM et al. Population pharmacokinetic analyses for sulbactam-durlobactam using Phase 1, 2, and 3 data. Antimicrobial agents and chemotherapy 69(1):e0048524 (2025).
@@ -25,39 +25,36 @@ Cammarata AP, Safir MC, Trang M, Larson KB, O'Donnell JP, Bhavnani SM et al. Pop
 
 ## Model
 
-**Structure:** 3-compartment, oral mammillary model — template `PK_3C_enteral`.  
+**Structure:** 3-compartment; no model was built for this record.  
 **Parameterization:** V3/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 10 extracted, plus 1 covariate effect.  
-**Availability:** Model withheld: a core parameter is unspecified.
+**Parameters:** 11 extracted, plus 1 covariate effect.  
+**Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_sulbactam v1_sulbactam q_sulbactam v2_sulbactam fe_sulbactam qd_sulbactam v_sulbactam v3_sulbactam v3_f_sulbactam theta_q26_weight_power_sulbactam kabs_sulbactam"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_sulbactam v1_sulbactam q_sulbactam v2_sulbactam fe_sulbactam k14_sulbactam v_sulbactam cmin_sulbactam v3_f_sulbactam v3_sulbactam theta_q26_weight_power_sulbactam kabs_sulbactam"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| CL (L/h) | CL | 14.0 | L/h |
-| Vc (L) | V1 | 8.90 | L |
-| Q (L/h) | Q | 18.9 | L/h |
-| Vp (L) | V2 | 9.29 | L |
-| FE (%) | fe | 0.479 |  |
-| CLEASIAFL1 | Qd | 31.7 | mL/min |
-| V1EASIAFL1 | V | 49.2 | L |
-| V3INFTYPN1 (HABP) | V3 | 25.3 | L |
-| V3INFTYPN2 (VABP) | V3/F | 19.5 | L |
-| theta_q26_weight_power | theta_q26_weight_power | 20.8 |  |
+| CL (L/h) | CL | 9.33 | L/h |
+| Vc (L) | V1 | 12.5 | L |
+| Q (L/h) | Q | 4.43 | L/h |
+| Vp (L) | V2 | 5.83 | L |
+| FE (%) | fe | 0.479 | % |
+| CLWTKG1 | k14 | 0.646 | 1/h |
+| V1INFTYPN1&2 (HABP and VABP) | V | 1.52 | L |
+| V1INFTYPN3 (cUTI) | Cmin | 0.343 | cUTI |
+| V3INFTYPN1 (HABP) | V3/F | 0.836 | L |
+| V3INFTYPN3 (cUTI) | V3 | 0.17 | L |
+| theta_q26_weight_power | theta_q26_weight_power | 0.875 |  |
 | K a | kabs | 8.28 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulbactam/Sulbactam_Cammarata2025_reference/Sulbactam_Cammarata2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
-## Caveats
-
-- Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
-
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.444). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.444). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -67,28 +64,29 @@ Cammarata AP, Safir MC, Trang M, Larson KB, O'Donnell JP, Bhavnani SM et al. Pop
 
 ### Reviewer guidance
 
-**The covariate scenarios were not simulated; model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: k13, k31 (+2 more).**
+**Cmin has no unit.**
 
-The base model was simulated, not the covariate effects the record defines. Extracted — sulbactam: CL 14 L/h, V1 8.9 L, Q 18.9 L/h, V2 9.29 L, fe 0.479, Qd 31.7 mL/min, V 49.2 L, V3 25.3 L, … (+2).
+Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (Cmin), so that value has no SI equivalent. Extracted — sulbactam: CL 9.33 L/h, V1 12.5 L, Q 4.43 L/h, V2 5.83 L, fe 0.479 %, k14 0.646 1/h, V 1.52 L, Cmin 0.343 cUTI, … (+3).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has sulbactam–durlobactam, the second reading sulbactam/durlobactam; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| CL (L/h) | `Q22` · CL | 14.0 | L/h | 3.889e-06 | m3/s | l/h | exact (1) | T1:row3:col1, T1:row3:col2, T1:row3:col4, T1:row3:col5, T1:row3:col6, T1:row26:col1, T1:row26:col2, T1:row26:col4, T1:row26:col5, T1:row26:col6 |
-| Vc (L) | `Q63` · V1 | 8.90 | L | 0.0089 | m3 | l | exact (1) | T1:row5:col1, T1:row5:col2, T1:row5:col4, T1:row5:col5, T1:row5:col6, T1:row28:col1, T1:row28:col2, T1:row28:col4, T1:row28:col5, T1:row28:col6 |
-| Q (L/h) | `Q30` · Q | 18.9 | L/h | 5.25e-06 | m3/s | l/h | exact (1) | T1:row6:col1, T1:row6:col2, T1:row6:col4, T1:row6:col5, T1:row6:col6, T1:row29:col1, T1:row29:col2, T1:row29:col4, T1:row29:col5, T1:row29:col6 |
-| Vp (L) | `Q64` · V2 | 9.29 | L | 0.00929 | m3 | l | exact (1) | T1:row7:col1, T1:row7:col2, T1:row7:col4, T1:row7:col5, T1:row7:col6, T1:row30:col1, T1:row30:col2, T1:row30:col4, T1:row30:col5, T1:row30:col6 |
-| FE (%) | `Q44` · fe | 0.479 |  |  |  |  | exact (1) | T1:row8:col1, T1:row31:col1 |
-| CLEASIAFL1 | `Q364` · Qd | 31.7 | mL/min | 5.283e-07 | m3/s | L/h | llm (0.6) | T1:row9:col1, T1:row9:col2, T1:row9:col4, T1:row9:col5, T1:row9:col6 |
-| V1EASIAFL1 | `Q61` · V | 49.2 | L | 0.0492 | m3 | L | llm (0.6) | T1:row15:col1, T1:row15:col2, T1:row15:col4, T1:row15:col5, T1:row15:col6 |
-| V3INFTYPN1 (HABP) | `Q77` · V3 | 25.3 | L | 0.0253 | m3 | L | llm (0.6) | T1:row38:col1, T1:row38:col2, T1:row38:col4, T1:row38:col5, T1:row38:col6 |
-| V3INFTYPN2 (VABP) | `Q78` · V3/F | 19.5 | L | 0.0195 | m3 | L | llm (0.6) | T1:row39:col1, T1:row39:col2, T1:row39:col4, T1:row39:col5, T1:row39:col6 |
-| theta_q26_weight_power | `Q900` · theta_q26_weight_power | 20.8 |  |  |  |  |  | T1:row4:col1, T1:row4:col2, T1:row4:col4, T1:row4:col5, T1:row4:col6, T1:row27:col1, T1:row27:col2, T1:row27:col4, T1:row27:col5, T1:row27:col6 |
+| CL (L/h) | `Q22` · CL | 9.33 | L/h | 2.592e-06 | m3/s | l/h | exact (1) | T1:row3:col1, T1:row3:col2, T1:row3:col4, T1:row3:col5, T1:row3:col6, T1:row26:col1, T1:row26:col2, T1:row26:col4, T1:row26:col5, T1:row26:col6 |
+| Vc (L) | `Q63` · V1 | 12.5 | L | 0.0125 | m3 | l | exact (1) | T1:row5:col1, T1:row5:col2, T1:row5:col4, T1:row5:col5, T1:row5:col6, T1:row28:col1, T1:row28:col2, T1:row28:col4, T1:row28:col5, T1:row28:col6 |
+| Q (L/h) | `Q30` · Q | 4.43 | L/h | 1.231e-06 | m3/s | l/h | exact (1) | T1:row6:col1, T1:row6:col2, T1:row6:col4, T1:row6:col5, T1:row6:col6, T1:row29:col1, T1:row29:col2, T1:row29:col4, T1:row29:col5, T1:row29:col6 |
+| Vp (L) | `Q64` · V2 | 5.83 | L | 0.00583 | m3 | l | exact (1) | T1:row7:col1, T1:row7:col2, T1:row7:col4, T1:row7:col5, T1:row7:col6, T1:row30:col1, T1:row30:col2, T1:row30:col4, T1:row30:col5, T1:row30:col6 |
+| FE (%) | `Q44` · fe | 0.479 | % | 0.00479 |  | % | exact (1) | T1:row8:col1, T1:row31:col1 |
+| CLWTKG1 | `Q347` · k14 | 0.646 | 1/h | 0.0001794 | 1/s | 1/h | llm (0.6) | T1:row10:col1, T1:row10:col2, T1:row10:col4, T1:row10:col5, T1:row10:col6, T1:row37:col1, T1:row37:col2, T1:row37:col4, T1:row37:col5, T1:row37:col6 |
+| V1INFTYPN1&2 (HABP and VABP) | `Q61` · V | 1.52 | L | 0.00152 | m3 | L | llm (0.6) | T1:row11:col1, T1:row11:col2, T1:row11:col4, T1:row11:col5, T1:row11:col6 |
+| V1INFTYPN3 (cUTI) | `Q36` · Cmin | 0.343 | cUTI |  |  | cuti | llm (0.6) | T1:row12:col1, T1:row12:col2, T1:row12:col4, T1:row12:col5, T1:row12:col6 |
+| V3INFTYPN1 (HABP) | `Q78` · V3/F | 0.836 | L | 0.000836 | m3 | L | llm (0.6) | T1:row38:col1, T1:row38:col2, T1:row38:col4, T1:row38:col5, T1:row38:col6 |
+| V3INFTYPN3 (cUTI) | `Q77` · V3 | 0.17 | L | 0.00017 | m3 | L | llm (0.6) | T1:row40:col1, T1:row40:col2, T1:row40:col4, T1:row40:col5, T1:row40:col6 |
+| theta_q26_weight_power | `Q900` · theta_q26_weight_power | 0.875 |  |  |  |  |  | T1:row4:col1, T1:row4:col2, T1:row4:col4, T1:row4:col5, T1:row4:col6, T1:row27:col1, T1:row27:col2, T1:row27:col4, T1:row27:col5, T1:row27:col6 |
 | K a | `Q49` · kabs | 8.28 | 1/h | 0.0023 | 1/s | 1/h | review_gapfill (0.7) | Abouelhassan_2024_2:review |
 
 <details class="legend">
@@ -100,37 +98,35 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 **Interpretation flags:**
 - column 'resample statistics' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
-- column 'durlobactam' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
-- column 'sulbactam' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
-- dropped unlinked row (NIL): 'CLWTKG1' — extend the ontology if this is a real PK parameter (source ['T1:row10:col1', 'T1:row10:col2', 'T1:row10:col4', 'T1:row10:col5', 'T1:row10:col6', 'T1:row37:col1', 'T1:row37:col2', 'T1:row37:col4', 'T1:row37:col5', 'T1:row37:col6'])
-- unit_dimension_unknown: 'HABP and VABP' (V1)
-- dropped duplicate Q63 ('V1INFTYPN1&2 (HABP and VABP)', value '26.5') — already have one for this compound
-- unit_dimension_unknown: 'cUTI' (V1)
-- dropped duplicate Q63 ('V1INFTYPN3 (cUTI)', value '62.3') — already have one for this compound
+- dropped unlinked row (NIL): 'CLEASIAFL1' — extend the ontology if this is a real PK parameter (source ['T1:row9:col1', 'T1:row9:col2', 'T1:row9:col4', 'T1:row9:col5', 'T1:row9:col6'])
+- unit_dimension_unknown: 'HABP and VABP' (V)
+- unit_dimension_unknown: 'cUTI' (Cmin)
 - dropped unlinked row (NIL): 'V1INFTYPN4 (bacteremia)' — extend the ontology if this is a real PK parameter (source ['T1:row13:col1', 'T1:row13:col2', 'T1:row13:col4', 'T1:row13:col5', 'T1:row13:col6'])
 - dropped unlinked row (NIL): 'V1WTKG1' — extend the ontology if this is a real PK parameter (source ['T1:row14:col1', 'T1:row14:col2', 'T1:row14:col4', 'T1:row14:col5', 'T1:row14:col6'])
+- dropped unlinked row (NIL): 'V1EASIAFL1' — extend the ontology if this is a real PK parameter (source ['T1:row15:col1', 'T1:row15:col2', 'T1:row15:col4', 'T1:row15:col5', 'T1:row15:col6'])
 - dropped unlinked row (NIL): 'BCLCRNLT30' — extend the ontology if this is a real PK parameter (source ['T1:row16:col1', 'T1:row16:col2', 'T1:row16:col4', 'T1:row16:col5', 'T1:row16:col6', 'T1:row44:col1', 'T1:row44:col2', 'T1:row44:col4', 'T1:row44:col5', 'T1:row44:col6'])
 - dropped unlinked row (NIL): 'CLINFTYPN1 (HABP)' — extend the ontology if this is a real PK parameter (source ['T1:row32:col1', 'T1:row32:col2', 'T1:row32:col4', 'T1:row32:col5', 'T1:row32:col6'])
 - dropped unlinked row (NIL): 'CLINFTYPN2 (VABP)' — extend the ontology if this is a real PK parameter (source ['T1:row33:col1', 'T1:row33:col2', 'T1:row33:col4', 'T1:row33:col5', 'T1:row33:col6'])
 - dropped unlinked row (NIL): 'CLINFTYPN3 (cUTI)' — extend the ontology if this is a real PK parameter (source ['T1:row34:col1', 'T1:row34:col2', 'T1:row34:col4', 'T1:row34:col5', 'T1:row34:col6'])
 - dropped unlinked row (NIL): 'CLINFTYPN4 (bacteremia)' — extend the ontology if this is a real PK parameter (source ['T1:row35:col1', 'T1:row35:col2', 'T1:row35:col4', 'T1:row35:col5', 'T1:row35:col6'])
 - dropped unlinked row (NIL): 'CLINFTYPN5 (AP)' — extend the ontology if this is a real PK parameter (source ['T1:row36:col1', 'T1:row36:col2', 'T1:row36:col4', 'T1:row36:col5', 'T1:row36:col6'])
-- unit_dimension_unknown: 'HABP' (V3)
-- unit_dimension_unknown: 'VABP' (V3/F)
+- unit_dimension_unknown: 'HABP' (V3/F)
+- dropped unlinked row (NIL): 'V3INFTYPN2 (VABP)' — extend the ontology if this is a real PK parameter (source ['T1:row39:col1', 'T1:row39:col2', 'T1:row39:col4', 'T1:row39:col5', 'T1:row39:col6'])
 - unit_dimension_unknown: 'cUTI' (V3)
-- dropped duplicate Q77 ('V3INFTYPN3 (cUTI)', value '89.8') — already have one for this compound
-- unit_dimension_unknown: 'bacteremia' (V3)
-- dropped duplicate Q77 ('V3INFTYPN4 (bacteremia)', value '44.7') — already have one for this compound
-- unit_dimension_unknown: 'AP' (V3)
-- dropped duplicate Q77 ('V3INFTYPN5 (AP)', value '13.2') — already have one for this compound
-- dropped duplicate Q77 ('V3WTKG1', value '26.7') — already have one for this compound
+- dropped unlinked row (NIL): 'V3INFTYPN4 (bacteremia)' — extend the ontology if this is a real PK parameter (source ['T1:row41:col1', 'T1:row41:col2', 'T1:row41:col4', 'T1:row41:col5', 'T1:row41:col6'])
+- dropped 'V3INFTYPN5 (AP)' → Q78 = -0.704: a volume of -0.704 is not a parameter value (source ['T1:row42:col1', 'T1:row42:col2', 'T1:row42:col4', 'T1:row42:col5', 'T1:row42:col6'])
+- dropped unlinked row (NIL): 'V3WTKG1' — extend the ontology if this is a real PK parameter (source ['T1:row43:col1', 'T1:row43:col2', 'T1:row43:col4', 'T1:row43:col5', 'T1:row43:col6'])
 - dropped unlinked row (NIL): 'Phase 2(n = 52)' — extend the ontology if this is a real PK parameter (source ['Cammarata_2025_table_2:row0:col1', 'Cammarata_2025_table_2:row0:col2', 'Cammarata_2025_table_2:row0:col3', 'Cammarata_2025_table_2:row0:col4', 'Cammarata_2025_table_2:row0:col5'])
 - covariate effect for Q26 has no base parameter row (kept as unattached equation-variable)
-- implicit units: 'CLEASIAFL1' → mL/min (from the popPK convention: "Dialysate flow rate (Qd) is a rate of flow; the description text explicitly states 'Typical 500-800 mL/min'. While this ")
-- implicit units: 'V1EASIAFL1' → L (from the popPK convention: 'V1 (or Vc) is the volume of distribution of the central compartment. In population PK studies for antibiotics like sulba')
-- implicit units: 'V3INFTYPN1 (HABP)' → L (from the popPK convention: 'V3 is the volume of distribution of the second (peripheral) compartment. Standard units for peripheral volumes in popula')
-- implicit units: 'V3INFTYPN2 (VABP)' → L (from the popPK convention: 'V3/F is the apparent volume of distribution of the second peripheral compartment. The unit is liters (L), consistent wit')
+- implicit units: 'CLWTKG1' → 1/h (from the popPK convention: "The parameter description identifies it as a 'First-order transfer rate constant'. First-order rate constants in populat")
+- implicit units: 'V1INFTYPN1&2 (HABP and VABP)' → L (from the popPK convention: "The parameter description identifies it as 'Volume of distribution'. Volumes of distribution in population PK are standa")
+- implicit units: 'V1INFTYPN3 (cUTI)' — the LLM proposed 'L', whose dimension does not fit Q36; left unset
+- implicit units: 'V3INFTYPN1 (HABP)' → L (from the popPK convention: "The parameter description explicitly identifies it as 'Volume of distribution of second peripheral compartment'. Volumes")
+- implicit units: 'V3INFTYPN3 (cUTI)' → L (from the popPK convention: "The parameter description explicitly identifies it as 'Volume of distribution of the second peripheral compartment'. Vol")
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=sulbactam
+- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
+- structure disagreement: deterministic 3C vs LLM 2C — review compartment count
+- status held at "Needs review" — not promoted
 - gap-filled Q49 (kabs) from Abouelhassan_2024_2's review values (primary lacked it)
 
 **Extraction notes:**
@@ -228,37 +224,26 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 9 |  |
+| C0_has_structural_params | pass |  | 10 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['T1:row3:col1', 'T1:row3:col2', 'T1:row3:col4', 'T1:row3:col5', 'T1:row3:col6', 'T1:row26:col1', 'T1:row26:col2', 'T1:row26:col4', 'T1:row26:col5', 'T1:row26:col6'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['T1:row6:col1', 'T1:row6:col2', 'T1:row6:col4', 'T1:row6:col5', 'T1:row6:col6', 'T1:row29:col1', 'T1:row29:col2', 'T1:row29:col4', 'T1:row29:col5', 'T1:row29:col6'] |
-| C5_dimension_Q364 | pass | [length] ** 3 / [time] |  | ['T1:row9:col1', 'T1:row9:col2', 'T1:row9:col4', 'T1:row9:col5', 'T1:row9:col6'] |
+| C5_dimension_Q347 | pass | 1 / [time] |  | ['T1:row10:col1', 'T1:row10:col2', 'T1:row10:col4', 'T1:row10:col5', 'T1:row10:col6', 'T1:row37:col1', 'T1:row37:col2', 'T1:row37:col4', 'T1:row37:col5', 'T1:row37:col6'] |
+| C5_dimension_Q44 | pass | dimensionless |  | ['T1:row8:col1', 'T1:row31:col1'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Abouelhassan_2024_2:review'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['T1:row15:col1', 'T1:row15:col2', 'T1:row15:col4', 'T1:row15:col5', 'T1:row15:col6'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['T1:row11:col1', 'T1:row11:col2', 'T1:row11:col4', 'T1:row11:col5', 'T1:row11:col6'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['T1:row5:col1', 'T1:row5:col2', 'T1:row5:col4', 'T1:row5:col5', 'T1:row5:col6', 'T1:row28:col1', 'T1:row28:col2', 'T1:row28:col4', 'T1:row28:col5', 'T1:row28:col6'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['T1:row7:col1', 'T1:row7:col2', 'T1:row7:col4', 'T1:row7:col5', 'T1:row7:col6', 'T1:row30:col1', 'T1:row30:col2', 'T1:row30:col4', 'T1:row30:col5', 'T1:row30:col6'] |
-| C5_dimension_Q77 | pass | [length] ** 3 |  | ['T1:row38:col1', 'T1:row38:col2', 'T1:row38:col4', 'T1:row38:col5', 'T1:row38:col6'] |
-| C5_dimension_Q78 | pass | [length] ** 3 |  | ['T1:row39:col1', 'T1:row39:col2', 'T1:row39:col4', 'T1:row39:col5', 'T1:row39:col6'] |
+| C5_dimension_Q77 | pass | [length] ** 3 |  | ['T1:row40:col1', 'T1:row40:col2', 'T1:row40:col4', 'T1:row40:col5', 'T1:row40:col6'] |
+| C5_dimension_Q78 | pass | [length] ** 3 |  | ['T1:row38:col1', 'T1:row38:col2', 'T1:row38:col4', 'T1:row38:col5', 'T1:row38:col6'] |
+| C5_unit_missing_Q36 | fail | [mass] / [length] ** 3 | cUTI | ['T1:row12:col1', 'T1:row12:col2', 'T1:row12:col4', 'T1:row12:col5', 'T1:row12:col6'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 14 L/h | ['T1:row3:col1', 'T1:row3:col2', 'T1:row3:col4', 'T1:row3:col5', 'T1:row3:col6', 'T1:row26:col1', 'T1:row26:col2', 'T1:row26:col4', 'T1:row26:col5', 'T1:row26:col6'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 49.2 L | ['T1:row15:col1', 'T1:row15:col2', 'T1:row15:col4', 'T1:row15:col5', 'T1:row15:col6'] |
-| C9_phys_window_Q63 | pass | volume within physiological range | 8.9 L | ['T1:row5:col1', 'T1:row5:col2', 'T1:row5:col4', 'T1:row5:col5', 'T1:row5:col6', 'T1:row28:col1', 'T1:row28:col2', 'T1:row28:col4', 'T1:row28:col5', 'T1:row28:col6'] |
-| C9_phys_window_Q64 | pass | volume within physiological range | 9.29 L | ['T1:row7:col1', 'T1:row7:col2', 'T1:row7:col4', 'T1:row7:col5', 'T1:row7:col6', 'T1:row30:col1', 'T1:row30:col2', 'T1:row30:col4', 'T1:row30:col5', 'T1:row30:col6'] |
-
-**Reviewer per-scenario checks:**
-
-| check | scenario | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|---|
-| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_output_variable |  | pass | C_central (measured=sulbactam) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | pass | 3C → PK_3C* | PK_3C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.444 (8 of 18 compared fields agree, 8 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.444 | cross-check contradicted by a second reader: verdict disputed; agreement 0.444 (8 of 18 compared fields agree, 8 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 9.33 L/h | ['T1:row3:col1', 'T1:row3:col2', 'T1:row3:col4', 'T1:row3:col5', 'T1:row3:col6', 'T1:row26:col1', 'T1:row26:col2', 'T1:row26:col4', 'T1:row26:col5', 'T1:row26:col6'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 1.52 L | ['T1:row11:col1', 'T1:row11:col2', 'T1:row11:col4', 'T1:row11:col5', 'T1:row11:col6'] |
+| C9_phys_window_Q63 | pass | volume within physiological range | 12.5 L | ['T1:row5:col1', 'T1:row5:col2', 'T1:row5:col4', 'T1:row5:col5', 'T1:row5:col6', 'T1:row28:col1', 'T1:row28:col2', 'T1:row28:col4', 'T1:row28:col5', 'T1:row28:col6'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 5.83 L | ['T1:row7:col1', 'T1:row7:col2', 'T1:row7:col4', 'T1:row7:col5', 'T1:row7:col6', 'T1:row30:col1', 'T1:row30:col2', 'T1:row30:col4', 'T1:row30:col5', 'T1:row30:col6'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -280,6 +265,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Lumefantrine_Maganda2015_nlmixr2lib",
+ "molar_masses": {
+  "central.C": 0.5289400000000001
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 1.261111111111111e-06,
+  "F": 1.0,
+  "MM": 0.5289400000000001,
+  "Tlag": 5220.0,
+  "VdPerKg": 0.00036571428571428573,
+  "VdpPerKg": 0.0029000000000000002,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 3.4166666666666664e-07,
+  "k21": 3.4166666666666664e-07,
+  "ka": 8.888888888888888e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 42420.84168336674
+ },
+ "reference_peaks": {
+  "central.C": 0.0004035617659768357
+ },
+ "stop_time": 432000.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

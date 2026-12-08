@@ -15,8 +15,8 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Suram_2026_PAGE_MC_depletion](drugs/drug_thb_001/pd_Suram_2026_PAGE_MC_depletion.md) | mast cell depletion ← THB-001 · disease-progression model | — | Anitha Suram et al., A QUANTITATIVE SYSTEMS PHARMACOLOGY (QS…, PAGE (2026) | — |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Suram_2026_PAGE_serum_tryptase](drugs/drug_thb_001/pd_Suram_2026_PAGE_serum_tryptase.md) | serum tryptase ← THB-001 · disease-progression model | — | Anitha Suram et al., A QUANTITATIVE SYSTEMS PHARMACOLOGY (QS…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Suram_2026_PAGE_MC_depletion](drugs/drug_thb_001/pd_Suram_2026_PAGE_MC_depletion.md) | mast cell depletion ← THB-001 · disease-progression model | — | Anitha Suram et al., A QUANTITATIVE SYSTEMS PHARMACOLOGY (QS…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Suram_2026_PAGE_serum_tryptase](drugs/drug_thb_001/pd_Suram_2026_PAGE_serum_tryptase.md) | serum tryptase ← THB-001 · disease-progression model | — | Anitha Suram et al., A QUANTITATIVE SYSTEMS PHARMACOLOGY (QS…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -30,7 +30,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:58 | 0:07 | 0/0/0 | 0/2/0 | 0/0/0 | 7,043/1,574 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 00:58 | 0:07 | 0/0/0 | 2/0/0 | 0/0/0 | 7,043/1,574 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 

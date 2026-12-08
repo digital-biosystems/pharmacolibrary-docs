@@ -37,6 +37,27 @@ Neratinib is a tyrosine kinase inhibitor used to treat breast cancer. It is give
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Husiev_2025_cell_growth_inhibition_3](drugs/drug_neratinib/pd_Husiev_2025_cell_growth_inhibition_3.md) | cell-growth inhibition ← [11]Cl2 (Neratinib prodrug) · inhibition effect | — | Husiev Y et al., A Sterically Open Ruthenium-Based Photo…, Journal of the American Che… (2025) | [10.1021/jacs.5c14772](https://doi.org/10.1021/jacs.5c14772) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Husiev_2025_cell_growth_inhibition_4](drugs/drug_neratinib/pd_Husiev_2025_cell_growth_inhibition_4.md) | cell-growth inhibition ← [11]Cl2 (Neratinib prodrug) · inhibition effect | — | Husiev Y et al., A Sterically Open Ruthenium-Based Photo…, Journal of the American Che… (2025) | [10.1021/jacs.5c14772](https://doi.org/10.1021/jacs.5c14772) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Sauvey_2021_percentage_inhibition_of_E_histolytica_trophozoites](drugs/drug_neratinib/pd_Sauvey_2021_percentage_inhibition_of_E_histolytica_trophozoi.md) | percentage inhibition of E. histolytica trophozoites ← neratinib · inhibition effect | — | Sauvey C et al., Antineoplastic kinase inhibitors: A new…, PLoS neglected tropical dis… (2021) | [10.1371/journal.pntd.0008425](https://doi.org/10.1371/journal.pntd.0008425) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Reddy_2017_ACoP_2_pHER2i](drugs/drug_neratinib/pd_Reddy_2017_ACoP_2_pHER2i.md) | pHER2i ← Neratinib · direct Emax (saturable) effect | — | Venkatesh Pilla Reddy et al., Pharmacokinetic-pharmacodynamic modelin… (2017) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=neratinib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor | DrugBank actor |
+| absorption | stomach | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| distribution | blood | `ALB` substrate, `ORM1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP3A4` substrate, `FMO3` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: EGFR (inhibitor), ERBB2 (inhibitor), KDR (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,7 +71,7 @@ Neratinib is a tyrosine kinase inhibitor used to treat breast cancer. It is give
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 03:12 | 5:46 | 1/0/0 | 5/0/0 | 0/0/0 | 160,013/20,677 | openai / gpt-6-luna | 3 | 0/3 | 3/0 | 0 |
+| 2026-12-08 03:37 | 0:13 | 1/0/0 | 6/0/0 | 0/0/0 | 6,281/1,776 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
 
 ## Coverage
 
@@ -64,6 +85,7 @@ Neratinib is a tyrosine kinase inhibitor used to treat breast cancer. It is give
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Husiev_2025 | irrelevant | 0 | 0 | Neratinib is a photocaged drug in a chemical and in-vitro study, with no quantitative disposition parameters reported. |
+| popPK | Reddy_2017_ACoP_2 | irrelevant | 3 | 0 | The paper is a PK/PD/efficacy modeling study in mouse xenografts that does not report specific quantitative disposition parameters (CL, V, Q) for neratinib in the provided text. |
 | popPK | Sauvey_2021 | irrelevant | 0 | 0 | The study reports in-vitro anti-amoebic EC50 values, not neratinib pharmacokinetic parameters. |
 
 

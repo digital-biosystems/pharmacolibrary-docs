@@ -31,11 +31,15 @@ Escudero-Ortiz V, Rodríguez-Lucena FJ, Estan-Cerezo G, Mancheño-Maciá E, Cone
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_acetonitrile v_f_acetonitrile q_acetonitrile"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 2.8 | L/h |
 | V/F (derived from CL·t½/ln2) | V/F | 101.3926 | L |
 | constant flow rate | Q | 1.7 | mL·min−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_acetonitrile/Acetonitrile_EscuderoOrtiz2023_reference/Acetonitrile_EscuderoOrtiz2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -129,6 +133,7 @@ These values affect the simulated profile but are not supported by this paper; t
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_acetonitrile/Acetonitrile_EscuderoOrtiz2023_reference/Acetonitrile_EscuderoOrtiz2023_reference_matlab_simbio.zip" download>Acetonitrile_EscuderoOrtiz2023_reference_matlab_simbio.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_acetonitrile/Acetonitrile_EscuderoOrtiz2023_reference/Acetonitrile_EscuderoOrtiz2023_reference_sbml.zip" download>Acetonitrile_EscuderoOrtiz2023_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_acetonitrile/Acetonitrile_EscuderoOrtiz2023_reference/Acetonitrile_EscuderoOrtiz2023_reference_cellml.zip" download>Acetonitrile_EscuderoOrtiz2023_reference_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -148,7 +153,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 0.0001 | kg |
 | input | model | `Cl` | 7.778e-07 | m3/s |
 | input | model | `VdPerKg` | 0.001448 | m3/kg |
-| input | model | `k12` | 2.794e-07 | 1/s |
+| input | model | `k12` | 2.794e-07 | m3/s |
 | input | model | `ka` | 0.0001389 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
@@ -187,5 +192,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bacetonitrile%5D%20Acetonitrile_EscuderoOrtiz2023_reference&body=Drug%3A%20acetonitrile%0ARecord%3A%20Acetonitrile_EscuderoOrtiz2023_reference%0APaper%3A%20Escudero-Ortiz_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_acetonitrile/Acetonitrile_EscuderoOrtiz2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bacetonitrile%5D%20Acetonitrile_EscuderoOrtiz2023_reference&amp;body=Drug%3A%20acetonitrile%0ARecord%3A%20Acetonitrile_EscuderoOrtiz2023_reference%0APaper%3A%20Escudero-Ortiz_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_acetonitrile%2FAcetonitrile_EscuderoOrtiz2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-09 02:43 UTC</sub>

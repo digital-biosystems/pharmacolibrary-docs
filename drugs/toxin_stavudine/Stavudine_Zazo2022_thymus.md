@@ -33,6 +33,8 @@ Zazo H, Colino CI, Gutiérrez-Millán C, Cordero AA, Bartneck M, Lanao JM. Physi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_dose_stavudine mrt_stavudine t1_2z_stavudine kabs_stavudine tlag_stavudine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 1 AUC∞0 | AUC/dose | 193 |  |
@@ -40,6 +42,8 @@ Zazo H, Colino CI, Gutiérrez-Millán C, Cordero AA, Bartneck M, Lanao JM. Physi
 | t1/2(h) | t1/2z | 1.54 | h |
 | typical value of ka for stavudine triphosphate (prior) | kabs | 2.38 | 1/h |
 | absorption lag time | tlag | 0.41 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_stavudine/Stavudine_Zazo2022_thymus/Stavudine_Zazo2022_thymus_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -172,6 +176,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_stavudine/Stavudine_Zazo2022_thymus/Stavudine_Zazo2022_thymus_sbml.zip" download>Stavudine_Zazo2022_thymus_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_stavudine/Stavudine_Zazo2022_thymus/Stavudine_Zazo2022_thymus_cellml.zip" download>Stavudine_Zazo2022_thymus_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -225,5 +230,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bstavudine%5D%20Stavudine_Zazo2022_thymus&body=Drug%3A%20stavudine%0ARecord%3A%20Stavudine_Zazo2022_thymus%0APaper%3A%20Zazo_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_stavudine/Stavudine_Zazo2022_thymus%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bstavudine%5D%20Stavudine_Zazo2022_thymus&amp;body=Drug%3A%20stavudine%0ARecord%3A%20Stavudine_Zazo2022_thymus%0APaper%3A%20Zazo_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_stavudine%2FStavudine_Zazo2022_thymus%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-12 19:57 UTC</sub>

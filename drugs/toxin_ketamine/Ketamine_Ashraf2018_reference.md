@@ -31,6 +31,8 @@ Ashraf MW, Peltoniemi MA, Olkkola KT, Neuvonen PJ, Saari TI. Semimechanistic Pop
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clint_s_ketamine kabs_s_ketamine v3_s_ketamine v2_s_ketamine q_s_ketamine q2_s_ketamine vh_s_ketamine cl_norketamine v1_norketamine q_norketamine v2_norketamine equation_variable_norketamine clint_ticlopidine kabs_ticlopidine v_ticlopidine v2_ticlopidine q_ticlopidine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CLINT,H,SK (L/h) | CLint | 301 | L/h | 14.2 | 0.25 (11.9% RSE) |
@@ -50,6 +52,8 @@ Ashraf MW, Peltoniemi MA, Olkkola KT, Neuvonen PJ, Saari TI. Semimechanistic Pop
 | V C,TIC (L) | V | 50.3 | L | 13.9 |  |
 | V PER1,TIC (L) | V2 | 191 | L | 67 |  |
 | Q PER1,TIC (L/h) | Q | 26.3 | L/h | 24.4 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_ketamine/Ketamine_Ashraf2018_reference/Ketamine_Ashraf2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -179,5 +183,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bketamine%5D%20Ketamine_Ashraf2018_reference&body=Drug%3A%20ketamine%0ARecord%3A%20Ketamine_Ashraf2018_reference%0APaper%3A%20Ashraf_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ketamine/Ketamine_Ashraf2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bketamine%5D%20Ketamine_Ashraf2018_reference&amp;body=Drug%3A%20ketamine%0ARecord%3A%20Ketamine_Ashraf2018_reference%0APaper%3A%20Ashraf_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ketamine%2FKetamine_Ashraf2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 04:06 UTC</sub>

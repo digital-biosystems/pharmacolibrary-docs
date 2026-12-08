@@ -30,6 +30,8 @@ Fernandez C, Maradeix V, Gimenez F, Thuillier A, Farinotti R. Pharmacokinetics o
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_zopiclone_s_zopiclone_eszopiclone_and_zopiclone cmax_zopiclone_s_zopiclone_eszopiclone_and_zopiclone cl_f_zopiclone_s_zopiclone_eszopiclone_and_zopiclone v1_f_zopiclone_s_zopiclone_eszopiclone_and_zopiclone v_f_zopiclone_s_zopiclone_eszopiclone_and_zopiclone t1_2z_zopiclone_s_zopiclone_eszopiclone_and_zopiclone fe_zopiclone_s_zopiclone_eszopiclone_and_zopiclone ae_zopiclone_s_zopiclone_eszopiclone_and_zopiclone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0--&gt;infinity (+)-zopiclone | AUC∞ | 691.3 | ng.ml-1.hr |
@@ -40,6 +42,8 @@ Fernandez C, Maradeix V, Gimenez F, Thuillier A, Farinotti R. Pharmacokinetics o
 | elimination half-life (+)-zopiclone | t1/2z | 399.2 | min |
 | 3.6% of unchanged zopiclone excreted in 48-hr urine | fe | 3.6 |  |
 | N-desmethylzopiclone in 48-hr urine | Ae | 14.2 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_eszopiclone/Eszopiclone_Fernandez1993_reference/Eszopiclone_Fernandez1993_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -199,5 +203,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Beszopiclone%5D%20Eszopiclone_Fernandez1993_reference&body=Drug%3A%20eszopiclone%0ARecord%3A%20Eszopiclone_Fernandez1993_reference%0APaper%3A%20Fernandez_1993%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_eszopiclone/Eszopiclone_Fernandez1993_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Beszopiclone%5D%20Eszopiclone_Fernandez1993_reference&amp;body=Drug%3A%20eszopiclone%0ARecord%3A%20Eszopiclone_Fernandez1993_reference%0APaper%3A%20Fernandez_1993%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_eszopiclone%2FEszopiclone_Fernandez1993_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 06:00 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Propetamphos&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Propetamphos_Garfitt2002_reference&quot;,&quot;label&quot;:&quot;Garfitt_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_propetamphos/Propetamphos_Garfitt2002_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Propetamphos_Garfitt2002_reference&quot;,&quot;label&quot;:&quot;Garfitt_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_propetamphos/Propetamphos_Garfitt2002_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Propetamphos
 
@@ -30,7 +30,7 @@ Propetamphos is an organophosphate, household and public health insecticide desi
 
 ## Start here
 
-> **Garfitt_2002_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> human volunteers, n = 5. [Run it in the simulator](drugs/toxin_propetamphos/Propetamphos_Garfitt2002_reference.md?tab=Simulation) · [record](drugs/toxin_propetamphos/Propetamphos_Garfitt2002_reference.md)
+> **Garfitt_2002_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> human volunteers, n = 5. [Run it in the simulator](drugs/toxin_propetamphos/Propetamphos_Garfitt2002_reference.md?tab=Simulation) · [record](drugs/toxin_propetamphos/Propetamphos_Garfitt2002_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -38,7 +38,7 @@ Propetamphos is an organophosphate, household and public health insecticide desi
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Garfitt_2002_reference](drugs/toxin_propetamphos/Propetamphos_Garfitt2002_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Garfitt SJ et al., Development of a urinary biomarker for…, Biomarkers : biochemical in… (2002) | [10.1080/13547500110112775](https://doi.org/10.1080/13547500110112775) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Garfitt_2002_reference](drugs/toxin_propetamphos/Propetamphos_Garfitt2002_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Garfitt SJ et al., Development of a urinary biomarker for…, Biomarkers : biochemical in… (2002) | [10.1080/13547500110112775](https://doi.org/10.1080/13547500110112775) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Dix_1992_reference](drugs/toxin_propetamphos/Propetamphos_Dix1992_reference.md) | held back | 1-compartment, IV | 1 | Dix K et al., Pharmacokinetics of propetamphos follow…, Journal of biochemical toxi… (1992) | [10.1002/jbt.2570070402](https://doi.org/10.1002/jbt.2570070402) |
 
 <details class="legend">

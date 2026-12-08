@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The provided record indicates that ibandronate acts on Bone Mineral Density (BMD) change at the Total Hip via an additive stimulation effect within an Emax model framework, utilizing cited pharmacokinetics. However, the paper excerpts are unavailable, so the specific biological mechanism and quantitative potency or rate parameters (e.g., Emax, IC50, EC50, kin, kout) are not stated.
+> The record indicates an additive Emax stimulation model where cited ibandronate concentrations drive changes in Total Hip Bone Mineral Density. No mechanism details, potency, or rate constants are provided in the available paper excerpts.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Mandema_2014`
 - **model family:** `emax`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bibandronate%5D%20pd_Mandema_2014_BMD_TH&body=Drug%3A%20ibandronate%0ARecord%3A%20pd_Mandema_2014_BMD_TH%0APaper%3A%20Mandema_2014%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ibandronate/pd_Mandema_2014_BMD_TH%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bibandronate%5D%20pd_Mandema_2014_BMD_TH&amp;body=Drug%3A%20ibandronate%0ARecord%3A%20pd_Mandema_2014_BMD_TH%0APaper%3A%20Mandema_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ibandronate%2Fpd_Mandema_2014_BMD_TH%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Ibandronate](drugs/toxin_ibandronate/)</sub>

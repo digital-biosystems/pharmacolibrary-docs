@@ -33,6 +33,8 @@ Scala C, Marsot A, Limoges MJ, Locatelli Y, Simon N, Alvarez JC. Population phar
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_methadone v1_methadone v2_methadone v1_eddp v2_eddp v_methadone t1_2z_methadone kabs_methadone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination clearance | CL | 17.3 | L hour(-1) |
@@ -43,6 +45,8 @@ Scala C, Marsot A, Limoges MJ, Locatelli Y, Simon N, Alvarez JC. Population phar
 | total volume of distribution | V | 600.0 | L |
 | terminal elimination half-life | t1/2z | 8.19 | hours |
 | absorption rate constant (KA) | kabs | 2.72 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_methadone/Methadone_Scala2015_reference/Methadone_Scala2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -156,5 +160,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmethadone%5D%20Methadone_Scala2015_reference&body=Drug%3A%20methadone%0ARecord%3A%20Methadone_Scala2015_reference%0APaper%3A%20Scala_2015%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_methadone/Methadone_Scala2015_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmethadone%5D%20Methadone_Scala2015_reference&amp;body=Drug%3A%20methadone%0ARecord%3A%20Methadone_Scala2015_reference%0APaper%3A%20Scala_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_methadone%2FMethadone_Scala2015_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 02:37 UTC</sub>

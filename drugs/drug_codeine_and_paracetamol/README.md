@@ -13,6 +13,23 @@ Co-codamol is a compound analgesic that combines an opioid with paracetamol to t
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q4357608](https://www.wikidata.org/wiki/Q4357608), [Wikipedia](https://en.wikipedia.org/wiki/Codeine/paracetamol?oldid=1378660738) (CC BY-SA 4.0) and the WHO ATC classification; not checked by a person.</small>
 
+## Combination simulation
+
+Simulated as 2 **independent components** from separately published models; no pharmacokinetic interaction is modelled. <span class="pk-badge pk-badge--orange">Needs review</span>
+
+| component | model | review | population | dose (mg) | dose source |
+|---|---|---|---|---|---|
+| codeine | [Codeine_KuKanich2016_reference](drugs/drug_codeine/Codeine_KuKanich2016_reference.md) | <span class="pk-badge pk-badge--orange">Needs review</span> | review reference | 100 | component ddd |
+| paracetamol | [Paracetamol_Brown1998_reference](drugs/drug_paracetamol/Paracetamol_Brown1998_reference.md) | <span class="pk-badge pk-badge--green">Reproduces paper</span> | febrile children | 350 | paper |
+
+
+- population differs: febrile children vs review reference
+- doses not from the product label: codeine component_ddd, paracetamol paper
+- shared metabolic or transport pathway (DrugBank roles, no magnitude): CYP2D6, CYP3A4
+- needs review: codeine
+
+[Open the combination simulation](drugs/drug_codeine_and_paracetamol/combination.md)
+
 ## popPK records
 
 _not available_
@@ -84,5 +101,5 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcodeine_and_paracetamol%5D&body=Drug%3A%20codeine_and_paracetamol%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_codeine_and_paracetamol/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcodeine_and_paracetamol%5D&amp;body=Drug%3A%20codeine_and_paracetamol%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_codeine_and_paracetamol%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

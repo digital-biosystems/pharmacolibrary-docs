@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A10B&quot;,&quot;href&quot;:&quot;atc/A10B.md&quot;},{&quot;label&quot;:&quot;glibenclamide&quot;,&quot;href&quot;:&quot;drugs/drug_glibenclamide/&quot;},{&quot;label&quot;:&quot;Comin_2025 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Glibenclamide_Rambiritch2016v2_final_final_two_compartment_m&quot;,&quot;label&quot;:&quot;Rambiritch_2016_2_final_final_two_compartment_model_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_glibenclamide/Glibenclamide_Rambiritch2016v2_final_final_two_compartment_m.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Rambiritch_2016_FBG_2&quot;,&quot;label&quot;:&quot;Rambiritch_2016 \u00b7 FBG&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_glibenclamide/pd_Rambiritch_2016_FBG_2.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Rambiritch_2016_full_glucose_profile_2&quot;,&quot;label&quot;:&quot;Rambiritch_2016 \u00b7 full glucose profile&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_glibenclamide/pd_Rambiritch_2016_full_glucose_profile_2.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Rambiritch_2016_mean_glucose_concentration_2&quot;,&quot;label&quot;:&quot;Rambiritch_2016 \u00b7 mean glucose concentration&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_glibenclamide/pd_Rambiritch_2016_mean_glucose_concentration_2.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Glibenclamide_Hof2021_nlmixr2lib_tlag&quot;,&quot;label&quot;:&quot;Hof_2021_nlmixr2lib_tlag&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_glibenclamide/Glibenclamide_Hof2021_nlmixr2lib_tlag.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glibenclamide_Rambiritch2016v2_nlmixr2lib&quot;,&quot;label&quot;:&quot;Rambiritch_2016_2_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_glibenclamide/Glibenclamide_Rambiritch2016v2_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Glibenclamide_Rambiritch2016v2_final_final_two_compartment_m&quot;,&quot;label&quot;:&quot;Rambiritch_2016_2_final_final_two_compartment_model_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_glibenclamide/Glibenclamide_Rambiritch2016v2_final_final_two_compartment_m.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Rambiritch_2016_FBG_2&quot;,&quot;label&quot;:&quot;Rambiritch_2016 \u00b7 FBG&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_glibenclamide/pd_Rambiritch_2016_FBG_2.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Rambiritch_2016_full_glucose_profile_2&quot;,&quot;label&quot;:&quot;Rambiritch_2016 \u00b7 full glucose profile&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_glibenclamide/pd_Rambiritch_2016_full_glucose_profile_2.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Rambiritch_2016_mean_glucose_concentration_2&quot;,&quot;label&quot;:&quot;Rambiritch_2016 \u00b7 mean glucose concentration&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_glibenclamide/pd_Rambiritch_2016_mean_glucose_concentration_2.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # glibenclamide — `Glibenclamide_Comin2025_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q301 unit h ([time]) vs 1 / [time]; Q30 unit h⁻¹ (1 / [time]) vs [length] ** 3 / [time]; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
+> model_quarantined: the record is a 2C model but reports no peripheral parameter (Q, Vp): its parameters fill 1 compartment(s); core parameter(s) left to base-class default: Cl; t3_param_coverage (+2 more).
 
-<div class="pk-model-meta" hidden drug="glibenclamide" model-id="Glibenclamide_Comin2025_reference" status="rejected" stale="false" population="healthy adults" measured-compound="glibenclamide" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="glibenclamide" model-id="Glibenclamide_Comin2025_reference" status="model_quarantined" stale="false" population="healthy adults" measured-compound="glibenclamide" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Comin L, Marie S, Ursino M, Zohar S, Tournier N, Comets E. Modeling Whole-Body Dynamic PET Microdosing Data to Predict the Whole-Body Pharmacokinetics of Glyburide in Humans. Clinical pharmacokinetics 64(11):1709–1722 (2025).
@@ -23,31 +23,32 @@ Comin L, Marie S, Ursino M, Zohar S, Tournier N, Comets E. Modeling Whole-Body D
 
 ## Model
 
-**Structure:** 1-compartment; no model was built for this record.  
+**Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted.  
-**Availability:** No model was generated from this record.
+**Parameters:** 8 extracted.  
+**Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v_glibenclamide kel_glibenclamide k12_glibenclamide k21_glibenclamide q_glibenclamide kuptake_glibenclamide kout_peripheral_glibenclamide"></div>
+<div class="pk-prov-rows" hidden data-keys="v1_glibenclamide kic_glibenclamide t1_2_glibenclamide v_glibenclamide kel_glibenclamide k21_glibenclamide k12_glibenclamide kcomp_glibenclamide"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
-| V_Bpop (L) | V | 0.062 | L |  |
-| k_Epop (h⁻¹) | kel | 0.26 | h⁻¹ |  |
-| Tk0_pop (h) | k12 | 0.46 | h |  |
+| V_Bpop (L) | V1 | 3.6 | L |  |
+| k_Epop (h⁻¹) | kic | 0.79 | h⁻¹ |  |
+| Tk0_pop (h) | t1/2α | 0.015 | h |  |
+| V_Lpop (L) | V | 1.1 | L |  |
+| k_L1B_pop (h⁻¹) | kel | 21 | h⁻¹ |  |
 | k_L1L2_pop (h⁻¹) | k21 | 8.2 | h⁻¹ | 9.6 |
-| k_K1B_pop (h⁻¹) | Q | 179 | h⁻¹ | 10 |
-| k_BS_pop (h⁻¹) | kuptake | 0.24 | h⁻¹ |  |
-| k_BF_pop (h⁻¹) | kout_peripheral | 0.19 | h⁻¹ |  |
+| k_K1K2_pop (h⁻¹) | k12 | 19 | h⁻¹ |  |
+| k_PB_pop (h⁻¹) | kcomp | 138 | h⁻¹ |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_glibenclamide/Glibenclamide_Comin2025_reference/Glibenclamide_Comin2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.588). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.4). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,11 +58,11 @@ Comin L, Marie S, Ursino M, Zohar S, Tournier N, Comets E. Modeling Whole-Body D
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q301 unit h ([time]) vs 1 / [time]; Q30 unit h⁻¹ (1 / [time]) vs [length] ** 3 / [time]; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
+**model_quarantined: the record is a 2C model but reports no peripheral parameter (Q, Vp): its parameters fill 1 compartment(s); core parameter(s) left to base-class default: Cl; t3_param_coverage (+2 more).**
 
-A reported unit could not be converted (k12 and Q), so that value has no SI equivalent. Extracted — glibenclamide: V 0.062 L, kel 0.26 h⁻¹, k12 0.46 h, k21 8.2 h⁻¹, Q 179 h⁻¹, kuptake 0.24 h⁻¹, kout_peripheral 0.19 h⁻¹.
+Extracted — glibenclamide: V1 3.6 L, kic 0.79 h⁻¹, t1/2α 0.015 h, V 1.1 L, kel 21 h⁻¹, k21 8.2 h⁻¹, k12 19 h⁻¹, kcomp 138 h⁻¹.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of k_k1b_pop: this record has none, the second reading 0.23; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has glibenclamide, the second reading glyburide; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -69,13 +70,14 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source |
 |---|---|---|---|---|---|---|---|---|---|
-| V_Bpop (L) | `Q61` · V | 0.062 | L | 6.2e-05 | m3 | l |  | llm (0.6) | Comin_2025_table_2:row0:col1, Comin_2025_table_2:row0:col4, Comin_2025_table_2:row0:col8 |
-| k_Epop (h⁻¹) | `Q47` · kel | 0.26 | h⁻¹ | 7.222e-05 | 1/s | 1/h |  | llm (0.6) | Comin_2025_table_2:row1:col1, Comin_2025_table_2:row1:col4, Comin_2025_table_2:row1:col8 |
-| Tk0_pop (h) | `Q301` · k12 | 0.46 | h |  |  | h |  | llm (0.6) | Comin_2025_table_2:row2:col1, Comin_2025_table_2:row2:col4 |
+| V_Bpop (L) | `Q63` · V1 | 3.6 | L | 0.0036 | m3 | l |  | llm (0.6) | Comin_2025_table_2:row0:col1, Comin_2025_table_2:row0:col4, Comin_2025_table_2:row0:col8 |
+| k_Epop (h⁻¹) | `Q350` · kic | 0.79 | h⁻¹ | 0.0002194 | 1/s | 1/h |  | llm (0.6) | Comin_2025_table_2:row1:col1, Comin_2025_table_2:row1:col4, Comin_2025_table_2:row1:col8 |
+| Tk0_pop (h) | `Q59` · t1/2α | 0.015 | h | 54 | s | h |  | llm (0.6) | Comin_2025_table_2:row2:col1, Comin_2025_table_2:row2:col4 |
+| V_Lpop (L) | `Q61` · V | 1.1 | L | 0.0011 | m3 | l |  | llm (0.6) | Comin_2025_table_2:row3:col1, Comin_2025_table_2:row3:col4, Comin_2025_table_2:row3:col8 |
+| k_L1B_pop (h⁻¹) | `Q47` · kel | 21 | h⁻¹ | 0.005833 | 1/s | 1/h |  | llm (0.6) | Comin_2025_table_2:row4:col1, Comin_2025_table_2:row4:col4 |
 | k_L1L2_pop (h⁻¹) | `Q302` · k21 | 8.2 | h⁻¹ | 0.002278 | 1/s | 1/h | 9.6 | llm (0.6) | Comin_2025_table_2:row7:col1 |
-| k_K1B_pop (h⁻¹) | `Q30` · Q | 179 | h⁻¹ |  |  | 1/h | 10 | llm (0.6) | Comin_2025_table_2:row10:col1 |
-| k_BS_pop (h⁻¹) | `Q349` · kuptake | 0.24 | h⁻¹ | 6.667e-05 | 1/s | 1/h |  | llm (0.6) | Comin_2025_table_2:row15:col1, Comin_2025_table_2:row15:col4, Comin_2025_table_2:row15:col8 |
-| k_BF_pop (h⁻¹) | `Q346` · kout_peripheral | 0.19 | h⁻¹ | 5.278e-05 | 1/s | 1/h |  | llm (0.6) | Comin_2025_table_2:row18:col1, Comin_2025_table_2:row18:col4, Comin_2025_table_2:row18:col8 |
+| k_K1K2_pop (h⁻¹) | `Q301` · k12 | 19 | h⁻¹ | 0.005278 | 1/s | 1/h |  | llm (0.6) | Comin_2025_table_2:row12:col1, Comin_2025_table_2:row12:col4 |
+| k_PB_pop (h⁻¹) | `Q48` · kcomp | 138 | h⁻¹ | 0.03833 | 1/s | 1/h |  | llm (0.6) | Comin_2025_table_2:row19:col1, Comin_2025_table_2:row19:col4 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -85,28 +87,21 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 ## Departures & gaps
 
 **Interpretation flags:**
-- unit_dimension_mismatch: 'Tk0_pop (h)' → Q301 (unit '[time]' vs ontology '1 / [time]') — route to review
-- dropped duplicate Q61 ('V_Lpop (L)', value '0.12') — already have one for this compound
-- dropped unlinked row (NIL): 'k_L1B_pop (h⁻¹)' — extend the ontology if this is a real PK parameter (source ['Comin_2025_table_2:row4:col1', 'Comin_2025_table_2:row4:col4'])
 - dropped unlinked row (NIL): 'β_L1Brif' — extend the ontology if this is a real PK parameter (source ['Comin_2025_table_2:row5:col1'])
 - dropped unlinked row (NIL): 'k_B1L_pop (h⁻¹)' — extend the ontology if this is a real PK parameter (source ['Comin_2025_table_2:row6:col1', 'Comin_2025_table_2:row6:col4'])
-- dropped duplicate Q302 ('k_L2L1_pop (h⁻¹)', value '0.22') — already have one for this compound
-- dropped duplicate Q61 ('V_Kpop (L)', value '0.23') — already have one for this compound
-- unit_dimension_mismatch: 'k_K1B_pop (h⁻¹)' → Q30 (unit '1 / [time]' vs ontology '[length] ** 3 / [time]') — route to review
-- dropped duplicate Q47 ('k_BK1_pop (h⁻¹)', value '0.26') — already have one for this compound
-- dropped duplicate Q301 ('k_K1K2_pop (h⁻¹)', value '0.15') — already have one for this compound
-- dropped duplicate Q302 ('k_K2K1_pop (h⁻¹)', value '0.12') — already have one for this compound
-- dropped duplicate Q61 ('V_Spop (L)', value '0.038') — already have one for this compound
+- dropped duplicate Q302 ('k_L2L1_pop (h⁻¹)', value '4.5') — already have one for this compound
+- dropped duplicate Q61 ('V_Kpop (L)', value '1.6') — already have one for this compound
+- dropped unlinked row (NIL): 'k_K1B_pop (h⁻¹)' — extend the ontology if this is a real PK parameter (source ['Comin_2025_table_2:row10:col1'])
+- dropped unlinked row (NIL): 'k_BK1_pop (h⁻¹)' — extend the ontology if this is a real PK parameter (source ['Comin_2025_table_2:row11:col1', 'Comin_2025_table_2:row11:col4'])
+- dropped duplicate Q302 ('k_K2K1_pop (h⁻¹)', value '8.2') — already have one for this compound
+- dropped duplicate Q61 ('V_Spop (L)', value '0.34') — already have one for this compound
+- dropped duplicate Q47 ('k_BS_pop (h⁻¹)', value '5.9') — already have one for this compound
 - dropped unlinked row (NIL): 'k_SB_pop (h⁻¹)' — extend the ontology if this is a real PK parameter (source ['Comin_2025_table_2:row16:col1'])
-- dropped duplicate Q61 ('V_Ppop (L)', value '0.026') — already have one for this compound
-- dropped duplicate Q301 ('k_PB_pop (h⁻¹)', value '0.30') — already have one for this compound
+- dropped duplicate Q61 ('V_Ppop (L)', value '0.23') — already have one for this compound
+- dropped duplicate Q47 ('k_BF_pop (h⁻¹)', value '5.9') — already have one for this compound
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=glibenclamide
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- structure disagreement: deterministic 1C vs LLM 3C — review compartment count
-- amount-only peripheral compartment: a peripheral output rate (kout_peripheral) is present with no reported volume — model its AMOUNT; concentration is not identifiable without an assumed volume
-- status held at "Needs review" — not promoted
 - skipped review gap-fill of CL: primary's parameterization (rate-constant / ka-only) does not use it
-- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - table Comin_2025_table_2: ambiguous_uncertainty_binding
@@ -119,19 +114,21 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.588 (10/17 fields) | 7 |
+| `gpt-oss-120b` | not confirmed | 0.4 (6/15 fields) | 9 |
 
-<details><summary>7 field discrepancies</summary>
+<details><summary>9 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[k_k1b_pop]` |  | 0.23 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k_k1k2_pop]` | 0.23 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k_bf_pop]` | 0.19 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k_bs_pop]` | 0.24 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k_k1b_pop]` | 179 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[k_l1l2_pop].parameter_id` | Q302 | Q301 | mismatch |
-| `gpt-oss-120b` | `parameters[k_l2l1_pop]` |  | 0.12 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[tk0_pop]` |  | 0.26 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v_lpop]` | 0.12 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k_l2l1_pop]` |  | 0.22 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[tk0_pop]` | 0.46 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v_ppop]` |  | 0.026 | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | glibenclamide | glyburide | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | glibenclamide | glyburide | mismatch |
 
 </details>
 
@@ -145,18 +142,31 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 7 |  |
+| C0_has_structural_params | pass |  | 8 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q30 | fail | [length] ** 3 / [time] | h⁻¹ (1 / [time]) | ['Comin_2025_table_2:row10:col1'] |
-| C5_dimension_Q301 | fail | 1 / [time] | h ([time]) | ['Comin_2025_table_2:row2:col1', 'Comin_2025_table_2:row2:col4'] |
+| C5_dimension_Q301 | pass | 1 / [time] |  | ['Comin_2025_table_2:row12:col1', 'Comin_2025_table_2:row12:col4'] |
 | C5_dimension_Q302 | pass | 1 / [time] |  | ['Comin_2025_table_2:row7:col1'] |
-| C5_dimension_Q346 | pass | 1 / [time] |  | ['Comin_2025_table_2:row18:col1', 'Comin_2025_table_2:row18:col4', 'Comin_2025_table_2:row18:col8'] |
-| C5_dimension_Q349 | pass | 1 / [time] |  | ['Comin_2025_table_2:row15:col1', 'Comin_2025_table_2:row15:col4', 'Comin_2025_table_2:row15:col8'] |
-| C5_dimension_Q47 | pass | 1 / [time] |  | ['Comin_2025_table_2:row1:col1', 'Comin_2025_table_2:row1:col4', 'Comin_2025_table_2:row1:col8'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Comin_2025_table_2:row0:col1', 'Comin_2025_table_2:row0:col4', 'Comin_2025_table_2:row0:col8'] |
+| C5_dimension_Q350 | pass | 1 / [time] |  | ['Comin_2025_table_2:row1:col1', 'Comin_2025_table_2:row1:col4', 'Comin_2025_table_2:row1:col8'] |
+| C5_dimension_Q47 | pass | 1 / [time] |  | ['Comin_2025_table_2:row4:col1', 'Comin_2025_table_2:row4:col4'] |
+| C5_dimension_Q48 | pass | 1 / [time] |  | ['Comin_2025_table_2:row19:col1', 'Comin_2025_table_2:row19:col4'] |
+| C5_dimension_Q59 | pass | [time] |  | ['Comin_2025_table_2:row2:col1', 'Comin_2025_table_2:row2:col4'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Comin_2025_table_2:row3:col1', 'Comin_2025_table_2:row3:col4', 'Comin_2025_table_2:row3:col8'] |
+| C5_dimension_Q63 | pass | [length] ** 3 |  | ['Comin_2025_table_2:row0:col1', 'Comin_2025_table_2:row0:col4', 'Comin_2025_table_2:row0:col8'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | fail | volume within physiological range | 0.062 L | ['Comin_2025_table_2:row0:col1', 'Comin_2025_table_2:row0:col4', 'Comin_2025_table_2:row0:col8'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 1.1 L | ['Comin_2025_table_2:row3:col1', 'Comin_2025_table_2:row3:col4', 'Comin_2025_table_2:row3:col8'] |
+| C9_phys_window_Q63 | pass | volume within physiological range | 3.6 L | ['Comin_2025_table_2:row0:col1', 'Comin_2025_table_2:row0:col4', 'Comin_2025_table_2:row0:col8'] |
+
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_param_coverage | fail | 6 scholar param(s) emitted or defaulted | 3 covered | neither emitted nor in defaulted[]: ['k21', 'k12', 'kcomp'] |
+| T3_topology_template | fail | 2C → PK_2C* | PK_1C | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -168,9 +178,20 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

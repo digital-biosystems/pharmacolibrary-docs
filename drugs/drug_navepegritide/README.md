@@ -21,7 +21,7 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Timmermann_2026_PAGE_AGV](drugs/drug_navepegritide/pd_Timmermann_2026_PAGE_AGV.md) | annualized growth velocity ← active CNP · direct sigmoid Emax (Hill) effect | — | Stine Timmermann et al., POPULATION PHARMACOKINETICS AND EXPOSUR…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Timmermann_2026_PAGE_AGV](drugs/drug_navepegritide/pd_Timmermann_2026_PAGE_AGV.md) | annualized growth velocity ← active CNP · direct sigmoid Emax (Hill) effect | — | Stine Timmermann et al., POPULATION PHARMACOKINETICS AND EXPOSUR…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -35,7 +35,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:32 | 0:10 | 0/0/0 | 0/1/0 | 0/0/0 | 9,363/1,791 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 06:44 | 0:00 | 0/0/0 | 1/0/0 | 0/0/0 | 1,649/91 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -50,14 +50,15 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Timmermann_2026_PAGE.pdf` | Stine Timmermann et al., POPULATION PHARMACOKINETICS AND EXPOSUR…, PAGE (2026) | popPK | 5 |  |  | The paper describes a population PK model for navepegritide but provides no specific numeric parameter values (e.g., CL, V, ka) in the text, stating only that the model was consistent with previous reports. |
+| `CarlssonPetri_2024_PAGE.pdf` | Kristin C. Carlsson Petri et al., TransCon CNP (Navepegritide): A semi-me…, PAGE (2024) | popPK | 9 |  |  | The paper describes a population PK model for navepegritide but only reports the linker cleavage half-life (8.2 days) in the text, while specific disposition parameters (CL, V, ka) for the prodrug and released CNP are not provided in the evidence. |
 
-<sub>queue written 2026-12-07 00:32 UTC</sub>
+<sub>queue written 2026-12-07 06:44 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | CarlssonPetri_2024_PAGE | relevant | 9 | 2 | The paper describes a population PK model for navepegritide but only reports the linker cleavage half-life (8.2 days) in the text, while specific disposition parameters (CL, V, ka) for the prodrug and released CNP are not provided in the evidence. |
 | popPK | Timmermann_2026_PAGE | relevant | 5 | 0 | The paper describes a population PK model for navepegritide but provides no specific numeric parameter values (e.g., CL, V, ka) in the text, stating only that the model was consistent with previous reports. |
 
 

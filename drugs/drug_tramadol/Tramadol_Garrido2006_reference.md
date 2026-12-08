@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Ka use library defaults, not estimates from this paper; t3_output_variable (+2 more).
+> Ka use library defaults, not estimates from this paper; t3_output_variable (+3 more).
 
 <div class="pk-model-meta" hidden drug="tramadol" model-id="Tramadol_Garrido2006_reference" status="rejected" stale="false" population="pediatric patients" measured-compound="tramadol" parameterization="apparent" topology="parent_metabolite"></div>
 
@@ -43,7 +43,7 @@ Garrido MJ, Habre W, Rombout F, Trocóniz IF. Population pharmacokinetic/pharmac
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.091). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.3). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,11 +53,11 @@ Garrido MJ, Habre W, Rombout F, Trocóniz IF. Population pharmacokinetic/pharmac
 
 ### Reviewer guidance
 
-**Ka use library defaults, not estimates from this paper; t3_output_variable (+2 more).**
+**Ka use library defaults, not estimates from this paper; t3_output_variable (+3 more).**
 
 These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — tramadol: V1/F 8 l, Vss 46.2 l, CL 15.2 l/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has tramadol, the second reading unknown; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has tramadol → o-demethyltramadol (metabolism), the second reading none; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -97,26 +97,23 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.091 (1/11 fields) | 10 |
+| `gpt-oss-120b` | not confirmed | 0.3 (3/10 fields) | 7 |
 
-<details><summary>10 field discrepancies</summary>
+<details><summary>7 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['tramadol', 'o-demethyltramadol (m1)', 'metabolism']] | [['tramadol', 'o-demethyltramadol', 'metabolism']] | mismatch |
+| `gpt-oss-120b` | `model.links` | [['tramadol', 'o-demethyltramadol', 'metabolism']] | [] | mismatch |
+| `gpt-oss-120b` | `parameters[apparent volume at steady state]` |  | 46.2 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[apparent volume of distribution of the central compartment]` |  | 8 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[apparent volumes of distribution ... at steady state]` | 46.2 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[apparent volumes of distribution at steady state]` |  | 46.2 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[apparent volumes of distribution of the central compartment]` | 8 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[apparent volumes of distribution of the central compartment]` |  | 8 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` | 0.65 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[total plasma clearance of t]` | 15.2 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[total plasma clearance of t]` |  | 15.2 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | tramadol | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | tramadol | unknown | mismatch |
 
 </details>
 
@@ -144,16 +141,16 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
-| T3_output_variable | fail | Metabolite_C (measured=tramadol) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
-| T3_topology_template | fail | parent_metabolite → PK_3M_9C* | PK_1C_enteral | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable | fail | Metabolite_C (measured=tramadol) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template | fail | parent_metabolite → PK_3M_9C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.3 (3 of 10 compared fields agree, 6 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.3 | cross-check contradicted by a second reader: verdict disputed; agreement 0.3 (3 of 10 compared fields agree, 6 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

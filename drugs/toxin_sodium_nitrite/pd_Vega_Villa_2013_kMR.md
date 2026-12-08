@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> Sodium nitrite administration leads to methemoglobin formation, which acts as the driver to linearly stimulate the production of methemoglobin reductase activity (kMR) via an indirect response type III mechanism. The sensitivity of this stimulation is defined by the slope factor SMetHb with a population mean of 0.045, while baseline methemoglobin formation rates were estimated at 0.155 min⁻¹ and 0.090 min⁻¹.
+> Methemoglobin, the driver, linearly stimulates the production of methemoglobin reductase activity (kMR) via an indirect response model (IDR III), characterized by a population mean sensitivity term (SMetHb) of 0.045. The model describes this enzyme activity turnover through production and loss terms, noting that lower SMetHb values (e.g., 73% or 88% below mean) correspond to reduced enzyme induction and higher methemoglobin concentrations.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Vega-Villa_2013`
 - **model family:** `indirect_response_iii`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsodium_nitrite%5D%20pd_Vega_Villa_2013_kMR&body=Drug%3A%20sodium_nitrite%0ARecord%3A%20pd_Vega_Villa_2013_kMR%0APaper%3A%20Vega-Villa_2013%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_sodium_nitrite/pd_Vega_Villa_2013_kMR%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsodium_nitrite%5D%20pd_Vega_Villa_2013_kMR&amp;body=Drug%3A%20sodium_nitrite%0ARecord%3A%20pd_Vega_Villa_2013_kMR%0APaper%3A%20Vega-Villa_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_sodium_nitrite%2Fpd_Vega_Villa_2013_kMR%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Sodium nitrite](drugs/toxin_sodium_nitrite/)</sub>

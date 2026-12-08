@@ -21,7 +21,7 @@ Encorafenib is a protein kinase inhibitor used to treat melanoma and colorectal 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| encorafenib | parent | 540.01 | C22H27ClFN7O4S | DrugBank | [50922675](https://pubchem.ncbi.nlm.nih.gov/compound/50922675) | Yang_2026 |
+| encorafenib | parent | 540.01 | C22H27ClFN7O4S | DrugBank | [50922675](https://pubchem.ncbi.nlm.nih.gov/compound/50922675) | Pétermann_2024_PAGE, Yang_2026 |
 
 ## Start here
 
@@ -29,10 +29,17 @@ Encorafenib is a protein kinase inhibitor used to treat melanoma and colorectal 
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Pétermann_2024_PAGE · CL</text><circle cx="319.2" cy="30.0" r="4" fill="#78909c"><title>Pétermann_2024_PAGE · CL: 23.4 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Yang_2026 · CL/F</text><circle cx="220.7" cy="46.0" r="4" fill="#ef6c00"><title>Yang_2026 · CL/F: 12.24 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Pétermann_2024_PAGE · V</text><circle cx="383.2" cy="30.0" r="4" fill="#78909c"><title>Pétermann_2024_PAGE · V: 127 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Yang_2026 · V1/F</text><circle cx="328.3" cy="46.0" r="4" fill="#ef6c00"><title>Yang_2026 · V1/F: 61.73 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Pétermann_2024_PAGE_reference](drugs/drug_encorafenib/Encorafenib_Ptermann2024PAGE_reference.md) | — | 1-compartment (no model) | 5 | Yuan J. Pétermann et al., Population pharmacokinetic model of enc…, PAGE (2024) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_t_half_terminal</sub> | [Yang_2026_reference](drugs/drug_encorafenib/Encorafenib_Yang2026_reference.md) | ▶ model + simulator | 2-compartment, oral | 6 | Yang DZ et al., Population Pharmacokinetic Modeling of…, Clinical pharmacokinetics (2026) | [10.1007/s40262-025-01608-y](https://doi.org/10.1007/s40262-025-01608-y) |
 
 ## Pharmacodynamics (PD)
@@ -53,14 +60,24 @@ Encorafenib is a protein kinase inhibitor used to treat melanoma and colorectal 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 23:58 | 0:01 | 1/0/0 | 1/0/0 | 0/0/0 | 4,518/111 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 14:09 | 0:00 | 2/0/0 | 1/0/0 | 0/0/0 | 2,867/29 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 4 matched, 4 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Pétermann_2024_PAGE.pdf` | Yuan J. Pétermann et al., Population pharmacokinetic model of enc…, PAGE (2024) | popPK | 10 |  |  | The paper reports a population pharmacokinetic model for encorafenib with specific numeric parameter estimates (CL 27 L/h, V 112 L, fixed ka 2.15 h-1) clearly visible in the results text. |
+
+<sub>queue written 2026-12-07 06:06 UTC</sub>
 
 ## Screened and excluded
 
@@ -76,4 +93,4 @@ Encorafenib is a protein kinase inhibitor used to treat melanoma and colorectal 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bencorafenib%5D&amp;body=Drug%3A%20encorafenib%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_encorafenib%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-06 23:38 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 06:06 UTC</sub>

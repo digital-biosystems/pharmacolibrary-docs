@@ -12,6 +12,14 @@
  "paper_doses_mg": [
   350.0
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Koush_2025:other_prose",
+    "value_si": 0.0125
+   }
+  ]
+ },
  "parameters": {
   "A[1]": 1.0,
   "MM": 0.35779,

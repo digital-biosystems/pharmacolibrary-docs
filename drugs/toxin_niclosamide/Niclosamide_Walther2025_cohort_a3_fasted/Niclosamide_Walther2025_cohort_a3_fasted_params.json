@@ -16,6 +16,14 @@
   1600.0,
   2000.0
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Walther_2025:discussion_prose",
+    "value_si": 0.00277
+   }
+  ]
+ },
  "parameters": {
   "A[1]": 1.0,
   "MM": 0.327117,

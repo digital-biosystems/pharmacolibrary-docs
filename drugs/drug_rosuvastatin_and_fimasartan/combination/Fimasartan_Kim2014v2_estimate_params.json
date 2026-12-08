@@ -1,0 +1,39 @@
+{
+ "dose_source": "paper",
+ "model_id": "Fimasartan_Kim2014v2_estimate",
+ "molar_masses": {
+  "central.C": 0.5016499999999999
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  120.0
+ ],
+ "parameters": {
+  "Cl": 2.138888888888889e-05,
+  "F": 0.9,
+  "MM": 0.5016499999999999,
+  "Tlag": 0.0,
+  "VdPerKg": 0.004085714285714286,
+  "VdpPerKg": 0.0029000000000000002,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.00012,
+  "k12": 5.388888888888889e-06,
+  "k21": 5.388888888888889e-06,
+  "ka": 0.0010555555555555555,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 2907.675245662407
+ },
+ "reference_peaks": {
+  "central.C": 0.0002981309176721829
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record describes β-hexachlorocyclohexane but lists unrelated BDE-47 parameters and a phthalate metabolite path, causing structural mismatch and rejection.
 
 <div class="pk-model-meta" hidden drug="Hexachlorocyclohexane, technical Grade" model-id="HexachlorocyclohexaneTechnicalGrade_Gayrard2021_hch_mean" status="rejected" stale="false" population="rabbits" measured-compound="β-Hexachlorocyclohexane" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -58,9 +58,13 @@ Gayrard V, Moreau J, Picard-Hagen N, Helies V, Marchand P, Antignac JP et al. Us
 
 ### Reviewer guidance
 
+**The record describes β-hexachlorocyclohexane but lists unrelated BDE-47 parameters and a phthalate metabolite path, causing structural mismatch and rejection.**
+
+All pharmacokinetic parameters, including clearance of 0.087 L/kg/h and volume of 28 L/kg, are attributed to 2,2′,4,4′-tetrabromodiphenyl ether (BDE-47) rather than the measured β-hexachlorocyclohexane. A metabolic link from DEHP to MEHP was recorded despite the absence of these compounds in the study. A second reader disputed the presence of any metabolite links and the validity of the AUC∞ value of 87 μmol×h/L. Extracted — 2,2′,4,4′-tetrabromodiphenyl ether (BDE-47): Fab 0.88, CL 0.087 L/kg/h, V2 28 L/kg, AUC 20 μmol×h/L, AUC∞ 87 μmol×h/L, AUC/dose 12.5 μmol×h/L per μmol/kg BW, Vss 33 L/kg, t1/2z 318 h, … (+1).
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has β-Hexachlorocyclohexane, the second reading β-HCH; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

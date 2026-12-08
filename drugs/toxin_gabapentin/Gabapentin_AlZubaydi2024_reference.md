@@ -33,12 +33,16 @@ Al-Zubaydi F, Wassef A, Kagan L, Brunetti L. Development of a Population Pharmac
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_gabapentin v_gabapentin cl_gabapentin theta_cl_scr_gabapentin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | ka (h−1) | kabs | 0.778 | h−1 |  |  |
 | Vd (L) | V | 44.61 | L | 15.94 | 0.77 (19.98% RSE) |
 | Cl (L/h) | CL | 5.73 | L/h | 17.62 | 0.28 (28.59% RSE) |
 | theta_cl_scr | theta_cl_scr | -0.89 |  | 16.94 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_gabapentin/Gabapentin_AlZubaydi2024_reference/Gabapentin_AlZubaydi2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 
@@ -164,6 +168,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_gabapentin/Gabapentin_AlZubaydi2024_reference/Gabapentin_AlZubaydi2024_reference_matlab_simbio.zip" download>Gabapentin_AlZubaydi2024_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_gabapentin/Gabapentin_AlZubaydi2024_reference/Gabapentin_AlZubaydi2024_reference_sbml.zip" download>Gabapentin_AlZubaydi2024_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_gabapentin/Gabapentin_AlZubaydi2024_reference/Gabapentin_AlZubaydi2024_reference_cellml.zip" download>Gabapentin_AlZubaydi2024_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -221,5 +226,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bgabapentin%5D%20Gabapentin_AlZubaydi2024_reference&body=Drug%3A%20gabapentin%0ARecord%3A%20Gabapentin_AlZubaydi2024_reference%0APaper%3A%20Al-Zubaydi_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_gabapentin/Gabapentin_AlZubaydi2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgabapentin%5D%20Gabapentin_AlZubaydi2024_reference&amp;body=Drug%3A%20gabapentin%0ARecord%3A%20Gabapentin_AlZubaydi2024_reference%0APaper%3A%20Al-Zubaydi_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_gabapentin%2FGabapentin_AlZubaydi2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 11:59 UTC</sub>

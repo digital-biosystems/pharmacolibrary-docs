@@ -2,11 +2,11 @@
  "dose_source": "library default",
  "model_id": "Alfaxalone_Goodchild2020_reference",
  "molar_masses": {
-  "central.C": 0.332484
+  "C_central": 0.332484
  },
  "note": "Values for the shared PK_3C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 1.8e-05,
@@ -25,10 +25,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662066
+  "C_central": 660.0000000662066
  },
  "reference_peaks": {
-  "central.C": 0.0005640955304662962
+  "C_central": 0.0005640955304662962
  },
  "stop_time": 86400.0,
  "template": "PK_3C",

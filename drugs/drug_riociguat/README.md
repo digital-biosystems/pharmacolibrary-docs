@@ -45,6 +45,13 @@ Riociguat is a stimulator of soluble guanylyl cyclase used to treat pulmonary ar
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — clearance/elimination from this paper; review-gap-fill…</sub> | [Saleh_2016_2_reference](drugs/drug_riociguat/Riociguat_Saleh2016v2_reference.md) | — | 1-compartment (no model) | 4 | Saleh S et al., Population pharmacokinetics of single-d…, Pulmonary circulation 6(Sup… (2016) | [10.1086/685647](https://doi.org/10.1086/685647) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Willmann_2023_reference](drugs/drug_riociguat/Riociguat_Willmann2023_reference.md) | — | parent + metabolite (no model) | 1 | Willmann S et al., Population pharmacokinetics of riocigua…, Pediatric pulmonology (2023) | [10.1002/ppul.26277](https://doi.org/10.1002/ppul.26277) |
 
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Marathe_2014_ACoP_6MWD](drugs/drug_riociguat/pd_Marathe_2014_ACoP_6MWD.md) | change in 6-minute walk distance ← riociguat · model not identified | — | Dhananjay Marathe et al., Riociguat Dosing Recommendations in Pul… (2014) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Marathe_2014_ACoP_hypotension](drugs/drug_riociguat/pd_Marathe_2014_ACoP_hypotension.md) | SBP &lt;90 mmHg ← riociguat · categorical (graded) response model | — | Dhananjay Marathe et al., Riociguat Dosing Recommendations in Pul… (2014) | — |
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -57,7 +64,7 @@ Riociguat is a stimulator of soluble guanylyl cyclase used to treat pulmonary ar
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 16:31 | 13:37 | 4/0/0 | 0/0/0 | 0/0/0 | 181,583/46,214 | ollama / qwen3.8:27b-mtp-q8_0 | 4 | 0/4 | 4/0 | 0 |
+| 2026-12-07 20:02 | 0:18 | 4/0/0 | 2/0/0 | 0/0/0 | 7,618/1,735 | einfracz / qwen3.8-27b | 4 | 0/4 | 4/0 | 0 |
 
 ## Coverage
 
@@ -68,21 +75,21 @@ Riociguat is a stimulator of soluble guanylyl cyclase used to treat pulmonary ar
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Saleh_2016.pdf` | Saleh S et al., Population pharmacokinetics and the pha…, Pulmonary circulation 6(Sup… (2016) | popPK | 10 | [10.1086/685404](https://doi.org/10.1086/685404) | [27162632](https://pubmed.ncbi.nlm.nih.gov/27162632) | The abstract explicitly reports quantitative population PK parameters (ka, CL, V) for riociguat and its metabolite M1 in human patients. |
-| `Saleh_2016_2.pdf` | Saleh S et al., Population pharmacokinetics of single-d…, Pulmonary circulation 6(Sup… (2016) | popPK | 10 | [10.1086/685647](https://doi.org/10.1086/685647) | [27162631](https://pubmed.ncbi.nlm.nih.gov/27162631) | The paper reports a population PK model for riociguat with specific numeric values for total clearance (1.912 L/h), metabolic clearance (1.2 L/h), and renal clearance (0.242 L/h) directly in the abstract. |
-| `Willmann_2023.pdf` | Willmann S et al., Population pharmacokinetics of riocigua…, Pediatric pulmonology (2023) | popPK | 10 | [10.1002/ppul.26277](https://doi.org/10.1002/ppul.26277) | [36507572](https://pubmed.ncbi.nlm.nih.gov/36507572) | The paper reports a population PK model for riociguat in humans, but the evidence only provides median apparent clearance values, lacking specific model parameter estimates (V, Q, ka) or full numeric parameter tables. |
+| `Marathe_2014_ACoP.pdf` | Dhananjay Marathe et al., Riociguat Dosing Recommendations in Pul… (2014) | popPK | 6 |  |  | The paper describes the use of a population-PK model and reports qualitative/relative exposure differences (smokers have half the exposure), but specific numeric PK parameters (CL, V, t1/2) are not explicitly listed in the evidence. |
 
-<sub>queue written 2026-10-06 16:19 UTC</sub>
+<sub>queue written 2026-12-07 20:02 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Frey_2018 | irrelevant | 2 | 3 | The paper is a clinical review summarizing pharmacokinetic properties (clearance, half-life, bioavailability) rather than reporting original quantitative population-PK model parameters (e.g., typical CL, V, Q, ka estimates with variability). |
+| popPK | Marathe_2014_ACoP | relevant | 6 | 1 | The paper describes the use of a population-PK model and reports qualitative/relative exposure differences (smokers have half the exposure), but specific numeric PK parameters (CL, V, t1/2) are not explicitly listed in the evidence. |
+| PGx | Marathe_2014_ACoP | not_relevant | 3 | 5 | The paper analyzes pharmacokinetic and pharmacodynamic effects of smoking (a phenotypic/exposure factor) on riociguat, but it does not report pharmacogenomic effects (gene variants/genotypes). |
 | PD | Saleh_2016 | not_relevant | 4 | 2 | The abstract describes a PK/PD analysis but only reports qualitative correlations (6MWD vs. hemodynamics) and PK parameters, without providing specific numeric PD parameters (e.g., Emax, EC50) or a defined concentration-effect curve. |
 | popPK | Shimokawahara_2023 | irrelevant | 0 | 0 | The paper is a clinical trial protocol for a hemodynamic efficacy study (peak cardiac index) and does not report pharmacokinetic parameters such as clearance or volume of distribution. |
 | popPK | Smith_2016 | relevant | 4 | 6 | The paper is a review that cites specific PK parameters (Vd, t1/2, Tmax) for riociguat in CTEPH patients from a Phase II study, but lacks a full compartmental model or clearance values. |

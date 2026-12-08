@@ -20,19 +20,30 @@ Decitabine is a pyrimidine analogue antineoplastic agent used to treat acute mye
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| decitabine | parent | 228.205 | C8H12N4O4 | DrugBank | [451668](https://pubchem.ncbi.nlm.nih.gov/compound/451668) | Faraj_2026_PAGE |
+| decitabine | parent | 228.205 | C8H12N4O4 | DrugBank | [451668](https://pubchem.ncbi.nlm.nih.gov/compound/451668) | Faraj_2026_PAGE, Han_2015 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Faraj_2026_PAGE_reference](drugs/drug_decitabine/Decitabine_Faraj2026_reference.md) | — | 1-compartment (no model) | 2 | Alan Faraj et al., Population pharmacokinetics of an oral…, PAGE (2026) | — |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states precursor1_anc, precursor2_anc, precur…</sub> | [Han_2015_nlmixr2lib](drugs/drug_decitabine/Decitabine_Han2015_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Han (2015) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Faraj_2026_PAGE_reference](drugs/drug_decitabine/Decitabine_Faraj2026_reference.md) | — | 1-compartment (no model) | 3 | Alan Faraj et al., Population pharmacokinetics of an oral…, PAGE (2026) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Fujimoto_2010_inhibition](drugs/drug_decitabine/pd_Fujimoto_2010_inhibition.md) | cell growth inhibition ← decitabine · direct Emax (saturable) effect | — | Fujimoto J et al., Validation of a novel statistical model…, Cancer prevention research… (2010) | [10.1158/1940-6207.CAPR-10-0129](https://doi.org/10.1158/1940-6207.CAPR-10-0129) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=decitabine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: CDA (substrate), CMPK1 (substrate), DCK (substrate), DNA (other/unknown), DNMT1 (inhibitor), DNMT3A (inhibitor), DNMT3B (inhibitor), HDAC1 (inhibitor), NME1 (substrate), SLC28A1 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,22 +57,21 @@ Decitabine is a pyrimidine analogue antineoplastic agent used to treat acute mye
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 23:50 | 0:47 | 0/1/0 | 1/0/0 | 0/0/0 | 36,602/8,089 | einfracz / qwen3.8-27b | 31 | 18/26 | 28/3 | 0 |
+| 2026-12-08 02:48 | 0:03 | 1/1/0 | 1/0/0 | 0/0/0 | 3,913/91 | einfracz / qwen3.8-27b | 31 | 18/26 | 28/3 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 297 matched, 128 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Faraj_2026_PAGE.pdf` | Alan Faraj et al., Population pharmacokinetics of an oral…, PAGE (2026) | popPK | 10 |  |  | The paper is a population PK study for decitabine in humans, reporting IIV values (CV% 28, 40, 55) and simulated exposure metrics (Cmax, AUC), though specific point estimates for clearance and volume are not explicitly listed in the text. |
 | `Agarwal_2019.pdf` | Agarwal S et al., Optimizing venetoclax dose in combinati…, Hematological oncology (2019) | pd | 5 | [10.1002/hon.2646](https://doi.org/10.1002/hon.2646) | [31251400](https://www.ncbi.nlm.nih.gov/pubmed/31251400) | metadata signals extractable PD data (exposure-response) |
 | `Anders_2016.pdf` | Anders NM et al., Simultaneous quantitative determination…, Journal of chromatography.… (2016) | pd | 5 | [10.1016/j.jchromb.2016.03.029](https://doi.org/10.1016/j.jchromb.2016.03.029) | [27082761](https://www.ncbi.nlm.nih.gov/pubmed/27082761) | metadata signals extractable PD data (exposure-response) |
 | `Minocha_2016.pdf` | Minocha M et al., Blockade of the High-Affinity Interleuk…, Clinical pharmacokinetics (2016) | pd | 5 | [10.1007/s40262-015-0305-z](https://doi.org/10.1007/s40262-015-0305-z) | [26242380](https://www.ncbi.nlm.nih.gov/pubmed/26242380) | metadata signals extractable PD data (sigmoid) |
@@ -71,7 +81,7 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Shirai_2024.pdf` | Shirai K et al., Air-liquid interface culture and modifi…, Drug metabolism and pharmac… (2024) | pgx | 7 | [10.1016/j.dmpk.2023.100994](https://doi.org/10.1016/j.dmpk.2023.100994) | [38452616](https://www.ncbi.nlm.nih.gov/pubmed/38452616) | metadata signals extractable PGX data (CYP2C9, PK/PD-context) |
 | `Tran_2016.pdf` | Tran JQ et al., Therapeutic protein-drug interaction as…, British journal of clinical… (2016) | pgx | 7 | [10.1111/bcp.12936](https://doi.org/10.1111/bcp.12936) | [26991517](https://www.ncbi.nlm.nih.gov/pubmed/26991517) | metadata signals extractable PGX data (CYP1A2, PK/PD-context) |
 
-<sub>queue written 2026-12-06 23:49 UTC</sub>
+<sub>queue written 2026-12-08 02:48 UTC</sub>
 
 ## Screened and excluded
 
@@ -168,6 +178,7 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Müller_2022 | irrelevant | 0 | 0 | The paper studies an antimicrobial peptide, not decitabine, and contains no PK parameters for the target drug. |
 | PD | Müller_2022 | not_relevant | 0 | 0 | The paper studies an antimicrobial peptide (peptide 6027), not decitabine, and focuses on protein binding targets rather than pharmacodynamic modeling. |
 | popPK | Nguyen_2010 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic analysis of cell viability and gene expression in NSCLC cell lines, reporting no pharmacokinetic disposition parameters for decitabine. |
+| popPK | Nikitich_2017_ACoP | irrelevant | 4 | 0 | The paper describes a systems pharmacology model and simulation, but no specific numeric PK parameter values for decitabine are provided in the evidence text. |
 | PGx | Oda_2013 | not_relevant | 0 | 0 | The paper describes the tissue-specific expression of UGT1A1 and its epigenetic regulation but does not report pharmacogenomic effects on the pharmacokinetics or pharmacodynamics of decitabine. |
 | PGx | Oki_2008 | not_relevant | 1 | 5 | The study monitors disease markers and drug mechanism in a small cohort but does not report a genetic variant determining PK or PD parameters. |
 | PGx | Onda_2012 | not_relevant | 1 | 1 | The paper studies the effect of decitabine on drug resistance mechanisms (ABCB1/P-gp) in cell lines, but does not report how a human gene variant changes decitabine's own PK/PD parameters. |

@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Alcuronium&quot;,&quot;href&quot;:&quot;drugs/toxin_alcuronium/&quot;},{&quot;label&quot;:&quot;Walker_1980 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Alcuronium_Walker1983_reference&quot;,&quot;label&quot;:&quot;Walker_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alcuronium/Alcuronium_Walker1983_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Alcuronium_Walker1983_reference&quot;,&quot;label&quot;:&quot;Walker_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_alcuronium/Alcuronium_Walker1983_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Alcuronium — `Alcuronium_Walker1980_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> Alcuronium’s reported 2C model lacks peripheral parameters: it reports CL 90.22 ml/min but no Q or Vp, so it was quarantined.
 
-<div class="pk-model-meta" hidden drug="Alcuronium" model-id="Alcuronium_Walker1980_reference" status="extracted" stale="false" population="nineteen patients undergoing anaesthesia for elective surgery" measured-compound="Alcuronium" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="Alcuronium" model-id="Alcuronium_Walker1980_reference" status="model_quarantined" stale="false" population="nineteen patients undergoing anaesthesia for elective surgery" measured-compound="Alcuronium" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Walker J, Shanks CA, Triggs EJ. Clinical pharmacokinetics of alcuronium chloride in man. European journal of clinical pharmacology 17(6):449–457 (1980).
@@ -29,6 +29,8 @@ Walker J, Shanks CA, Triggs EJ. Clinical pharmacokinetics of alcuronium chloride
 **Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="t1_2z_alcuronium v_f_alcuronium vss_alcuronium v1_alcuronium cl_alcuronium"></div>
 
 | label | parameter | value | unit |
@@ -43,7 +45,7 @@ Walker J, Shanks CA, Triggs EJ. Clinical pharmacokinetics of alcuronium chloride
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,7 +53,13 @@ Walker J, Shanks CA, Triggs EJ. Clinical pharmacokinetics of alcuronium chloride
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**Alcuronium’s reported 2C model lacks peripheral parameters: it reports CL 90.22 ml/min but no Q or Vp, so it was quarantined.**
+
+Although the structure is 2C, the reported parameters fill only 1 compartment; no peripheral Q or Vp is reported, and the model was built as 1C. The source was abstract-only, so summary statistics stood in for a fitted model; ka and Tlag were defaulted, and first-order depot absorption was assumed although ka was not reported. The builder also assumed F=1 and Fm=1, with no molar correction. Extracted — alcuronium: t1/2z 199 min, V/F 24.3 L, Vss 20.9 L, V1 8.18 L, CL 90.2 ml/min.
+
+<sub>reviewed by gpt-6-luna</sub>
 
 ### All parameter columns
 
@@ -108,6 +116,18 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 | C9_phys_window_Q65 | pass | volume within physiological range | 20.9 L | ['Walker_1980:abstract'] |
 | C9_phys_window_Q76 | pass | volume within physiological range | 24.3 L | ['Walker_1980:abstract'] |
 
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
+| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
+| T3_topology_template | fail | 2C → PK_2C* | PK_1C_enteral | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -128,6 +148,7 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

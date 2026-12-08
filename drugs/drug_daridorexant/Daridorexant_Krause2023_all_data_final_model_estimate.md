@@ -4,11 +4,11 @@
 
 # daridorexant — `Daridorexant_Krause2023_all_data_final_model_estimate`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> C7 apparent-parameter coherence violated (double correction).
+> Only volume was extracted — no clearance; t1/2ka  and V have no unit (+1 more).
 
-<div class="pk-model-meta" hidden drug="daridorexant" model-id="Daridorexant_Krause2023_all_data_final_model_estimate" status="rejected" stale="false" population="healthy adults and patients with insomnia" measured-compound="daridorexant" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="daridorexant" model-id="Daridorexant_Krause2023_all_data_final_model_estimate" status="needs_review" stale="false" population="healthy adults and patients with insomnia" measured-compound="daridorexant" parameterization="mechanistic" topology="3C"></div>
 
 ## Citation
 Krause A, Lott D, Brussee JM, Muehlan C, Dingemanse J. Population pharmacokinetic modeling of daridorexant, a novel dual orexin receptor antagonist. CPT: pharmacometrics & systems pharmacology 12(1):74–86 (2023).
@@ -22,33 +22,32 @@ Krause A, Lott D, Brussee JM, Muehlan C, Dingemanse J. Population pharmacokineti
 
 ## Model
 
-**Structure:** 2-compartment; no model was built for this record.  
-**Parameterization:** Vm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 10 extracted, plus 7 covariate effects.  
+**Structure:** 3-compartment; no model was built for this record.  
+**Parameterization:** mechanistic.  
+**Parameters:** 9 extracted, plus 7 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="fab_daridorexant tlag_daridorexant kabs_daridorexant v1_daridorexant lean_body_weight_on_v_c_daridorexant v2_daridorexant q_daridorexant fm_daridorexant vmax_daridorexant km_daridorexant vm_f_daridorexant theta_tlag_food_daridorexant theta_tlag_food_daridorexant_2 theta_kabs_food_daridorexant theta_q95_food_daridorexant theta_km_age_daridorexant theta_km_body_weight_daridorexant"></div>
+<div class="pk-prov-rows" hidden data-keys="fab_daridorexant tlag_daridorexant kabs_daridorexant t1_2ka_daridorexant v1_daridorexant lean_body_weight_on_v_c_daridorexant v2_daridorexant q_daridorexant km_daridorexant v_daridorexant theta_tlag_food_daridorexant theta_tlag_food_daridorexant_2 theta_kabs_food_daridorexant theta_kabs_food_daridorexant_2 theta_km_age_daridorexant theta_km_body_weight_daridorexant"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | F | Fab | 0.41 |  |  |
 | t_lag (h) | tlag | 0.41 | h |  |
 | k_a (1/h) | kabs | 1.05 | 1/h |  |
+| Morning administration on k_a | t1/2ka | 1.05 |  |  |
 | V_c (L) | V1 | 14.60 | L |  |
 | lean_body_weight_on_v_c | lean_body_weight_on_v_c | 0.49 |  | 13.86 |
 | V_p (L) | V2 | 13.70 | L |  |
 | Q (L/h) | Q | 3.58 | L/h |  |
-| Fat mass on Q | fm | 1.47 |  | 6.48 |
-| V_m (mg/h) | Vmax | 6.94 | mg/h |  |
 | K_m (μg/ml) | Km | 2.36 | μg/ml |  |
-| SD(V_m) | Vm/F | 0.09 | V_m |  |
+| SD(V_c) | V | 0.17 | V_c |  |
 | theta_tlag_food | theta_tlag_food | -0.51 |  |  |
 | theta_tlag_food | theta_tlag_food | 0.62 |  |  |
 | theta_kabs_food | theta_kabs_food | 0.09 |  |  |
-| theta_q95_food | theta_q95_food | -1.19 |  |  |
+| theta_kabs_food | theta_kabs_food | -1.19 |  |  |
 | theta_km_age | theta_km_age | 0.30 |  | 6.87 |
 | theta_km_body_weight | theta_km_body_weight | -0.20 |  | 25.95 |
 
@@ -56,7 +55,7 @@ Krause A, Lott D, Brussee JM, Muehlan C, Dingemanse J. Population pharmacokineti
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.767). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.767). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -66,9 +65,9 @@ Krause A, Lott D, Brussee JM, Muehlan C, Dingemanse J. Population pharmacokineti
 
 ### Reviewer guidance
 
-**C7 apparent-parameter coherence violated (double correction).**
+**Only volume was extracted — no clearance; t1/2ka  and V have no unit (+1 more).**
 
-A reported unit could not be converted (Vm/F), so that value has no SI equivalent. Extracted — daridorexant: Fab 0.41, tlag 0.41 h, kabs 1.05 1/h, V1 14.6 L, V2 13.7 L, Q 3.58 L/h, fm 1.47, Vmax 6.94 mg/h, … (+2).
+A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (V), so that value has no SI equivalent. Extracted — daridorexant: Fab 0.41, tlag 0.41 h, kabs 1.05 1/h, t1/2ka 1.05, V1 14.6 L, V2 13.7 L, Q 3.58 L/h, Km 2.36 μg/ml, … (+1).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has apparent, the second reading mechanistic; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -81,18 +80,17 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 | F | `Q40` · Fab | 0.41 |  |  |  |  |  | exact (1) | Krause_2023_table_2:row0:col7 |
 | t_lag (h) | `Q83` · tlag | 0.41 | h | 1476 | s | h |  | exact (1) | Krause_2023_table_2:row2:col7 |
 | k_a (1/h) | `Q49` · kabs | 1.05 | 1/h | 0.0002917 | 1/s | 1/h |  | exact (1) | Krause_2023_table_2:row5:col7 |
+| Morning administration on k_a | `Q95` · t1/2ka | 1.05 |  |  |  |  |  | llm_corrected (0.6) | Krause_2023_table_2:row8:col7 |
 | V_c (L) | `Q63` · V1 | 14.60 | L | 0.0146 | m3 | l |  | exact (1) | Krause_2023_table_2:row9:col7 |
 | lean_body_weight_on_v_c | `Q900` · lean_body_weight_on_v_c | 0.49 |  |  |  |  | 13.86 |  | Krause_2023_table_2:row10:col7 |
 | V_p (L) | `Q64` · V2 | 13.70 | L | 0.0137 | m3 | l |  | exact (1) | Krause_2023_table_2:row11:col7 |
 | Q (L/h) | `Q30` · Q | 3.58 | L/h | 9.944e-07 | m3/s | l/h |  | exact (1) | Krause_2023_table_2:row13:col7 |
-| Fat mass on Q | `Q45` · fm | 1.47 |  | 0.0147 |  |  | 6.48 | llm (0.6) | Krause_2023_table_2:row14:col7 |
-| V_m (mg/h) | `Q66` · Vmax | 6.94 | mg/h | 1.928e-09 | kg/s | mg/h |  | llm (0.6) | Krause_2023_table_2:row15:col7 |
 | K_m (μg/ml) | `Q1` · Km | 2.36 | μg/ml | 0.00236 | kg/m3 | µg/ml |  | exact (1) | Krause_2023_table_2:row16:col7 |
-| SD(V_m) | `Q367` · Vm/F | 0.09 | V_m |  |  | m·v_ |  | llm (0.6) | Krause_2023_table_2:row28:col7 |
+| SD(V_c) | `Q61` · V | 0.17 | V_c |  |  | c·v_ |  | llm (0.6) | Krause_2023_table_2:row25:col7 |
 | theta_tlag_food | `Q900` · theta_tlag_food | -0.51 |  |  |  |  |  |  | Krause_2023_table_2:row3:col7 |
 | theta_tlag_food | `Q900` · theta_tlag_food | 0.62 |  |  |  |  |  |  | Krause_2023_table_2:row4:col7 |
 | theta_kabs_food | `Q900` · theta_kabs_food | 0.09 |  |  |  |  |  |  | Krause_2023_table_2:row6:col7 |
-| theta_q95_food | `Q900` · theta_q95_food | -1.19 |  |  |  |  |  |  | Krause_2023_table_2:row7:col7 |
+| theta_kabs_food | `Q900` · theta_kabs_food | -1.19 |  |  |  |  |  |  | Krause_2023_table_2:row7:col7 |
 | theta_km_age | `Q900` · theta_km_age | 0.30 |  |  |  |  | 6.87 |  | Krause_2023_table_2:row17:col7 |
 | theta_km_body_weight | `Q900` · theta_km_body_weight | -0.20 |  |  |  |  | 25.95 |  | Krause_2023_table_2:row19:col7 |
 
@@ -105,26 +103,29 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 
 **Interpretation flags:**
 - dropped unlinked row (NIL): 'Dose' — extend the ontology if this is a real PK parameter (source ['Krause_2023_table_2:row1:col7'])
-- dropped duplicate Q49 ('Morning administration on k_a', value '1.05') — already have one for this compound
 - covariate level 'Lean body weight on V_c' → Q900:lean_body_weight_on_v_c = 0.49 (linear_fractional on the model)
 - dropped unlinked row (NIL): 'Fat mass on V_p' — extend the ontology if this is a real PK parameter (source ['Krause_2023_table_2:row12:col7'])
-- 'Fat mass on Q' → Q45: printed without a unit and above 1 — read as a percentage
-- dropped duplicate Q1 ('ALP on K_m', value '0.34') — already have one for this compound
+- dropped unlinked row (NIL): 'Fat mass on Q' — extend the ontology if this is a real PK parameter (source ['Krause_2023_table_2:row14:col7'])
+- unit_dimension_mismatch: 'V_m (mg/h)' → Q1 (unit '[mass] / [time]' vs ontology '[mass] / [length] ** 3') — route to review
+- 'V_m (mg/h)' left out of the parameters: its unit 'mg/h' cannot be Q1 (Km) — see dimension_conflicts
+- dropped unlinked row (NIL): 'ALP on K_m' — extend the ontology if this is a real PK parameter (source ['Krause_2023_table_2:row18:col7'])
 - 'SD(F)': unit 'F' is a parameter symbol — dropped
 - dropped unlinked row (NIL): 'SD(F)' — extend the ontology if this is a real PK parameter (source ['Krause_2023_table_2:row22:col7'])
 - dropped duplicate Q83 ('SD(t_lag)', value '0.26') — already have one for this compound
-- unit_dimension_unknown: 'k_a' (kabs)
-- dropped duplicate Q49 ('SD(k_a)', value '0.59') — already have one for this compound
-- routed 'SD(V_c)' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
-- dropped unlinked row (NIL): 'SD(V_p)' — extend the ontology if this is a real PK parameter (source ['Krause_2023_table_2:row26:col7'])
-- dropped duplicate Q30 ('SD(Q)', value '0.50') — already have one for this compound
-- unit_dimension_unknown: 'V_m' (Vm/F)
+- unit_dimension_unknown: 'k_a' (t1/2ka )
+- dropped duplicate Q95 ('SD(k_a)', value '0.59') — already have one for this compound
+- unit_dimension_unknown: 'V_c' (V)
+- unit_dimension_unknown: 'V_p' (V)
+- dropped duplicate Q61 ('SD(V_p)', value '0.23') — already have one for this compound
+- dropped unlinked row (NIL): 'SD(Q)' — extend the ontology if this is a real PK parameter (source ['Krause_2023_table_2:row27:col7'])
+- unit_dimension_unknown: 'V_m' (V)
+- dropped duplicate Q61 ('SD(V_m)', value '0.09') — already have one for this compound
 - unit_dimension_unknown: 'K_m' (Km)
 - dropped duplicate Q1 ('SD(K_m)', value '0.36') — already have one for this compound
-- dropped unlinked row (NIL): 'Multiplicative error' — extend the ontology if this is a real PK parameter (source ['Krause_2023_table_2:row35:col7'])
-- covariate effect for Q95 has no base parameter row (kept as unattached equation-variable)
-- apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=daridorexant
+- routed 'Multiplicative error' → Q315 (sigma) to residual_error — variability estimate, not a structural parameter
+- apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=daridorexant
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
+- structure disagreement: deterministic 3C vs LLM 2C — review compartment count
 - status held at "Needs review" — not promoted
 - population split: 'all data, final model estimate' subgroup of Krause_2023 (paper reports 4 populations: all data, final model estimate, all phase i data estimate, food, phase i data (intense pk) estimate)
 
@@ -164,19 +165,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 10 |  |
+| C0_has_structural_params | pass |  | 9 |  |
 | C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | pass |  |  |  |
+| C0c_disposition_complete | fail |  |  |  |
 | C2_reference | pass |  |  |  |
 | C5_dimension_Q1 | pass | [mass] / [length] ** 3 |  | ['Krause_2023_table_2:row16:col7'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Krause_2023_table_2:row13:col7'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Krause_2023_table_2:row5:col7'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Krause_2023_table_2:row9:col7'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Krause_2023_table_2:row11:col7'] |
-| C5_dimension_Q66 | pass | [mass] / [time] |  | ['Krause_2023_table_2:row15:col7'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Krause_2023_table_2:row2:col7'] |
-| C5_unit_missing_Q367 | fail | [length] ** 3 | V_m | ['Krause_2023_table_2:row28:col7'] |
-| C7_apparent_coherence | fail | F==1, Fm==1, no molar corr. | Fm=1.47 present with apparent parameterization; absolute F=0.41 with apparent parameterization |  |
+| C5_unit_missing_Q61 | fail | [length] ** 3 | V_c | ['Krause_2023_table_2:row25:col7'] |
+| C5_unit_missing_Q95 | fail | [time] |  | ['Krause_2023_table_2:row8:col7'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q63 | pass | volume within physiological range | 14.6 L | ['Krause_2023_table_2:row9:col7'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 13.7 L | ['Krause_2023_table_2:row11:col7'] |
@@ -191,9 +191,20 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -202,5 +213,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdaridorexant%5D%20Daridorexant_Krause2023_all_data_final_model_estimate&body=Drug%3A%20daridorexant%0ARecord%3A%20Daridorexant_Krause2023_all_data_final_model_estimate%0APaper%3A%20Krause_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_daridorexant/Daridorexant_Krause2023_all_data_final_model_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdaridorexant%5D%20Daridorexant_Krause2023_all_data_final_model_estimate&amp;body=Drug%3A%20daridorexant%0ARecord%3A%20Daridorexant_Krause2023_all_data_final_model_estimate%0APaper%3A%20Krause_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_daridorexant%2FDaridorexant_Krause2023_all_data_final_model_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 12:26 UTC</sub>

@@ -22,7 +22,7 @@ Ganciclovir is a nucleoside analogue antiviral used to treat cytomegalovirus inf
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
 | ganciclovir | parent | 255.231 | C9H13N5O4 | DrugBank | [3454](https://pubchem.ncbi.nlm.nih.gov/compound/3454) | Dvořáčková_2026, Itohara_2025, Li_2020_2, Märtson_2022, Sudarsono_2026, Wenker_2026_PAGE |
-| valganciclovir | metabolite | 354.367 | C14H22N6O5 | PubChem | [135413535](https://pubchem.ncbi.nlm.nih.gov/compound/135413535) | Itohara_2025, Wenker_2026_PAGE |
+| valganciclovir | metabolite | 354.367 | C14H22N6O5 | PubChem | [135413535](https://pubchem.ncbi.nlm.nih.gov/compound/135413535) | Itohara_2025 |
 
 ## Start here
 

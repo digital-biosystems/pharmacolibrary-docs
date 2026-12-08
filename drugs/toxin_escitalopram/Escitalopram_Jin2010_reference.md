@@ -27,11 +27,15 @@ Jin Y, Pollock BG, Frank E, Cassano GB, Rucci P, Müller DJ et al. Effect of age
 <figure class="pk-models-diagram"><img src="drugs/toxin_escitalopram/Escitalopram_Jin2010_reference/Escitalopram_Jin2010_reference.svg" alt="Escitalopram_Jin2010_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_escitalopram v_escitalopram kabs_escitalopram"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Apparent clearance (CL/F) | CL/F | 23.5 | L/h |
 | volume of distribution (V/F) | V | 884 | L |
 | Ka (/h) | kabs | 0.16 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_escitalopram/Escitalopram_Jin2010_reference/Escitalopram_Jin2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 
@@ -154,6 +158,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_escitalopram/Escitalopram_Jin2010_reference/Escitalopram_Jin2010_reference_matlab_simbio.zip" download>Escitalopram_Jin2010_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_escitalopram/Escitalopram_Jin2010_reference/Escitalopram_Jin2010_reference_sbml.zip" download>Escitalopram_Jin2010_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_escitalopram/Escitalopram_Jin2010_reference/Escitalopram_Jin2010_reference_cellml.zip" download>Escitalopram_Jin2010_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -211,5 +216,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bescitalopram%5D%20Escitalopram_Jin2010_reference&body=Drug%3A%20escitalopram%0ARecord%3A%20Escitalopram_Jin2010_reference%0APaper%3A%20Jin_2010%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_escitalopram/Escitalopram_Jin2010_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bescitalopram%5D%20Escitalopram_Jin2010_reference&amp;body=Drug%3A%20escitalopram%0ARecord%3A%20Escitalopram_Jin2010_reference%0APaper%3A%20Jin_2010%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_escitalopram%2FEscitalopram_Jin2010_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 05:18 UTC</sub>

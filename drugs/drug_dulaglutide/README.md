@@ -35,6 +35,15 @@ Dulaglutide is a glucagon-like peptide-1 analogue used to treat type 2 diabetes.
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">monkey</span> | [Zheng_2023_BW](drugs/drug_dulaglutide/pd_Zheng_2023_BW.md) | body weight ← dulaglutide · disease-progression model | — | Zheng S et al., A long-acting GDF15 analog causes robus…, Clinical and translational… (2023) | [10.1111/cts.13543](https://doi.org/10.1111/cts.13543) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">monkey</span> | [Zheng_2023_EI](drugs/drug_dulaglutide/pd_Zheng_2023_EI.md) | energy intake ← dulaglutide · delayed effect through an effect compartment | ▶ model + simulator | Zheng S et al., A long-acting GDF15 analog causes robus…, Clinical and translational… (2023) | [10.1111/cts.13543](https://doi.org/10.1111/cts.13543) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=dulaglutide).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: GLP1R (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -47,7 +56,7 @@ Dulaglutide is a glucagon-like peptide-1 analogue used to treat type 2 diabetes.
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 09:35 | 20:56 | 1/2/0 | 2/0/0 | 0/0/0 | 750,897/42,511 | einfracz / qwen3.8-27b | 27 | 5/28 | 26/1 | 0 |
+| 2026-12-08 00:36 | 0:02 | 1/2/0 | 2/0/0 | 0/0/0 | 2,545/31 | einfracz / qwen3.8-27b | 27 | 5/28 | 26/1 | 0 |
 
 ## Coverage
 
@@ -58,14 +67,13 @@ Dulaglutide is a glucagon-like peptide-1 analogue used to treat type 2 diabetes.
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Geiser_2016.pdf` | Geiser JS et al., Clinical Pharmacokinetics of Dulaglutid…, Clinical pharmacokinetics (2016) | popPK | 10 | [10.1007/s40262-015-0338-3](https://doi.org/10.1007/s40262-015-0338-3) | [26507721](https://pubmed.ncbi.nlm.nih.gov/26507721) | The abstract reports population clearance (0.126 L/h) and half-life (5 days) for dulaglutide in a two-compartment model, but other specific numeric values for volume or intercompartmental clearance are not explicitly stated in the provided text. |
 | `Tang_2024.pdf` | Tang CC et al., Practical Applications of a Nausea and…, Journal of clinical pharmac… (2024) | pd | 5 | [10.1002/jcph.2373](https://doi.org/10.1002/jcph.2373) | [37853524](https://www.ncbi.nlm.nih.gov/pubmed/37853524) | metadata signals extractable PD data (pharmacodynamicmodel) |
 
-<sub>queue written 2026-10-22 09:17 UTC</sub>
+<sub>queue written 2026-12-07 23:24 UTC</sub>
 
 ## Screened and excluded
 
@@ -76,6 +84,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Al-Horani_2023 | irrelevant | 0 | 0 | The paper is a review focused on tirzepatide, not dulaglutide, and contains no quantitative PK parameters for the subject drug. |
 | popPK | Araki_2015 | irrelevant | 0 | 0 | The paper is a Phase III clinical trial reporting efficacy (HbA1c reduction) and safety outcomes, with no pharmacokinetic parameters (clearance, volume, half-life) reported. |
 | popPK | Barrett_2025 | irrelevant | 0 | 0 | This is a health economics and outcomes research study comparing weight loss and costs of bariatric surgery vs. GLP-1 RAs; it contains no pharmacokinetic data. |
+| popPK | Bosch_2018_PAGE | irrelevant | 0 | 0 | The paper describes a QSP model for glucose regulation and uses dulaglutide only for external validation without reporting new quantitative PK parameters for dulaglutide. |
 | popPK | Bosch_2022 | irrelevant | 1 | 0 | The paper describes a QSP model for glucose regulation where dulaglutide is used only as a validation agent using published PK data, not as the subject of a PK parameter estimation study. |
 | popPK | Chang_2025 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics and pharmacodynamics of various insulin analogs, not dulaglutide. |
 | popPK | Choi_2025 | irrelevant | 0 | 0 | The study characterizes the pharmacokinetics of efpeglenatide, not dulaglutide, which is only mentioned in the discussion as a comparator with cited clearance values. |
@@ -89,6 +98,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Gentilella_2019 | irrelevant | 0 | 0 | This is a narrative review discussing pharmacodynamic properties and clinical efficacy of GLP-1 RAs, containing no original quantitative pharmacokinetic parameter values for dulaglutide. |
 | popPK | Gonzalez_2026 | irrelevant | 0 | 0 | The study is a clinical retrospective cohort analyzing glycemic and weight outcomes, not a pharmacokinetic study reporting disposition parameters for dulaglutide. |
 | popPK | Guo_2025 | irrelevant | 0 | 0 | The study is a model-based meta-analysis of pharmacodynamic efficacy (weight reduction) for GLP-1 receptor agonists, not a pharmacokinetic study reporting disposition parameters for dulaglutide. |
+| popPK | Heathman_2013_PAGE | irrelevant | 0 | 0 | The paper focuses on adaptive trial design and pharmacodynamic modeling for dulaglutide, with no reported quantitative pharmacokinetic parameters (CL, V, ka, etc.). |
 | popPK | Hernández-Gago_2026 | irrelevant | 0 | 0 | The paper is a systematic review of high-alert medications in obese pediatrics and does not mention dulaglutide or report any PK parameters for it. |
 | PD | Hernández-Gago_2026 | not_relevant | 0 | 0 | The paper is a systematic review of dosing strategies in obese pediatric patients and does not report specific pharmacodynamic or exposure-response data for dulaglutide. |
 | popPK | Inoue_2019 | irrelevant | 0 | 0 | The study reports pharmacodynamic efficacy (FPG and HbA1c reductions) via a model-based meta-analysis, not pharmacokinetic disposition parameters (CL, V, ka) for dulaglutide. |

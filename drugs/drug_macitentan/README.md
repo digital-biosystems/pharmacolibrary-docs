@@ -34,7 +34,9 @@ Macitentan is an endothelin receptor antagonist used to treat pulmonary arterial
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Bartolucci_2023_PAGE_NT_proBNP](drugs/drug_macitentan/pd_Bartolucci_2023_PAGE_NT_proBNP.md) | NT-proBNP ← macitentan AUC0-24h,ss · direct linear effect | — | Roberta Bartolucci et al., Exposure-Response Analysis of the Macit…, PAGE (2023) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Liu_2020_SBP](drugs/drug_macitentan/pd_Liu_2020_SBP.md) | SBP ← macitentan · indirect response — drug inhibits the production of SBP | — | Liu HC et al., PK/PD modeling based on NO-ET homeostas…, Acta pharmacologica Sinica (2020) | [10.1038/s41401-019-0331-8](https://doi.org/10.1038/s41401-019-0331-8) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Bartolucci_2023_PAGE_WHO_FC](drugs/drug_macitentan/pd_Bartolucci_2023_PAGE_WHO_FC.md) | WHO FC ← macitentan AUC0-24h,ss · categorical (graded) response model | — | Roberta Bartolucci et al., Exposure-Response Analysis of the Macit…, PAGE (2023) | — |
 
 ## Pharmacogenomics (PGx)
 
@@ -62,7 +64,7 @@ Macitentan is an endothelin receptor antagonist used to treat pulmonary arterial
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 15:57 | 4:56 | 0/1/0 | 1/0/0 | 1/0/1 | 83,303/11,331 | ollama / qwen3.8:27b-mtp-q8_0 | 10 | 1/9 | 10/0 | 0 |
+| 2026-12-07 14:46 | 0:00 | 0/1/0 | 3/0/0 | 1/0/1 | 1,510/59 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
 
 ## Coverage
 
@@ -73,12 +75,10 @@ Macitentan is an endothelin receptor antagonist used to treat pulmonary arterial
 
 ## Full-text requests
 
-_8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Bartolucci_2021.pdf` | Bartolucci R et al., A Population Pharmacokinetic Model of M…, Clinical pharmacokinetics (2021) | popPK | 10 | [10.1007/s40262-021-01049-3](https://doi.org/10.1007/s40262-021-01049-3) | [34159557](https://pubmed.ncbi.nlm.nih.gov/34159557) | The abstract provides specific quantitative PK parameters (Vd 34 L, CL 1.39 L/h) for macitentan in a population model, though full model parameter tables are likely in the main text or supplementary material not fully shown. |
-| `Ahn_2014.pdf` | Ahn LY et al., Pharmacokinetic-pharmacodynamic relatio…, American journal of cardiov… (2014) | popPK | 8 | [10.1007/s40256-014-0081-4](https://doi.org/10.1007/s40256-014-0081-4) | [24906252](https://pubmed.ncbi.nlm.nih.gov/24906252) | The study reports PK parameters for macitentan in humans, but only provides ranges for half-life and qualitative descriptions for Cmax/AUC without specific numeric values for clearance or volume. |
 | `Angus_2017.pdf` | Angus JA et al., Distortion of K, Pharmacology research & per… (2017) | pd | 5 | [10.1002/prp2.374](https://doi.org/10.1002/prp2.374) | [29226623](https://www.ncbi.nlm.nih.gov/pubmed/29226623) | metadata signals extractable PD data (EC50) |
 | `Li_2019.pdf` | Li YH et al., Functional characterization of 27 CYP3A…, The Journal of pharmacy and… (2019) | pgx | 8 | [10.1111/jphp.13153](https://doi.org/10.1111/jphp.13153) | [31441067](https://www.ncbi.nlm.nih.gov/pubmed/31441067) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Atsmon_2013.pdf` | Atsmon J et al., Investigation of the effects of ketocon…, Clinical pharmacokinetics (2013) | pgx | 7 | [10.1007/s40262-013-0063-8](https://doi.org/10.1007/s40262-013-0063-8) | [23568224](https://www.ncbi.nlm.nih.gov/pubmed/23568224) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
@@ -86,7 +86,7 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Huppertz_2018.pdf` | Huppertz A et al., Rivaroxaban and macitentan can be coadm…, British journal of clinical… (2018) | pgx | 7 | [10.1111/bcp.13757](https://doi.org/10.1111/bcp.13757) | [30192025](https://www.ncbi.nlm.nih.gov/pubmed/30192025) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `de_2016.pdf` | de Kanter R et al., Physiologically-Based Pharmacokinetic M…, Clinical pharmacokinetics (2016) | pgx | 7 | [10.1007/s40262-015-0322-y](https://doi.org/10.1007/s40262-015-0322-y) | [26385839](https://www.ncbi.nlm.nih.gov/pubmed/26385839) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-06 15:53 UTC</sub>
+<sub>queue written 2026-12-07 14:46 UTC</sub>
 
 ## Screened and excluded
 
@@ -97,6 +97,7 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Angus_2017 | irrelevant | 0 | 0 | no_text gate: only 15 chars of text extracted (&lt; 400) |
 | PD | Angus_2017 | not_relevant | 0 | 0 | The provided text is a fragment ("Distortion of K") and contains no information regarding macitentan, pharmacodynamics, or exposure-response relationships. |
 | PGx | Atsmon_2013 | not_relevant | 0 | 0 | The study investigates a drug-drug interaction (ketoconazole) rather than a pharmacogenomic effect (gene variant/genotype). |
+| popPK | Bartolucci_2019_PAGE | irrelevant | 0 | 0 | This is an optimal experimental design study that references a literature model but does not report new quantitative PK parameter values for macitentan. |
 | PGx | Csonka_2026 | not_relevant | 0 | 0 | The study evaluates drug-drug interactions (macitentan with sildenafil, riociguat, rosuvastatin) and does not report any pharmacogenomic effects (gene variants) on PK or PD parameters. |
 | PGx | Dai_2024 | not_relevant | 0 | 0 | The paper investigates drug-drug interactions (saxagliptin with macitentan/sildenafil) and does not report any pharmacogenomic effects (gene variants) on macitentan's PK or PD parameters. |
 | PGx | Gatfield_2014 | not_relevant | 0 | 0 | The paper investigates the molecular binding mode of macitentan to the ETA receptor using site-directed mutagenesis of the receptor, not human genetic variants affecting pharmacokinetics or pharmacodynamics. |

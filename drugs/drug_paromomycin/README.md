@@ -21,7 +21,7 @@ Paromomycin is an aminoglycoside antibiotic used to treat parasitic infections s
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| paromomycin | parent | 615.629 | C23H45N5O14 | DrugBank | [165580](https://pubchem.ncbi.nlm.nih.gov/compound/165580) | Lentzen_1981, Verrest_2021_2, Verrest_2023 |
+| paromomycin | parent | 615.629 | C23H45N5O14 | DrugBank | [165580](https://pubchem.ncbi.nlm.nih.gov/compound/165580) | Lentzen_1981, Verrest_2019_PAGE, Verrest_2021_2, Verrest_2022_PAGE, Verrest_2023 |
 
 ## Start here
 
@@ -29,10 +29,18 @@ Paromomycin is an aminoglycoside antibiotic used to treat parasitic infections s
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Verrest_2023 · CL</text><circle cx="336.4" cy="30.0" r="4" fill="#ef6c00"><title>Verrest_2023 · CL: 2.62 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Verrest_2019_PAGE · CL</text><circle cx="395.3" cy="46.0" r="4" fill="#78909c"><title>Verrest_2019_PAGE · CL: 3.86 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Verrest_2022_PAGE · CL/F</text><circle cx="363.4" cy="62.0" r="4" fill="#78909c"><title>Verrest_2022_PAGE · CL/F: 3.13 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Verrest_2019_PAGE · V</text><circle cx="231.0" cy="30.0" r="4" fill="#78909c"><title>Verrest_2019_PAGE · V: 13.1 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Verrest_2022_PAGE · V1</text><circle cx="194.5" cy="46.0" r="4" fill="#78909c"><title>Verrest_2022_PAGE · V1: 10.3 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Verrest_2023 · V1</text><circle cx="236.7" cy="62.0" r="4" fill="#ef6c00"><title>Verrest_2023 · V1: 13.6 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Verrest_2019_PAGE_reference](drugs/drug_paromomycin/Paromomycin_Verrest2019_reference.md) | — | 1-compartment (no model) | 5 | Luka Verrest et al., Exploring variability in paromomycin ph…, PAGE (2019) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Verrest_2022_PAGE_reference](drugs/drug_paromomycin/Paromomycin_Verrest2022_reference.md) | — | 2-compartment (no model) | 5 | Luka Verrest et al., Paromomycin population pharmacokinetic…, PAGE (2022) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Lentzen_1981_reference](drugs/drug_paromomycin/Paromomycin_Lentzen1981_reference.md) | — | 1-compartment (no model) | 2 | Lentzen H et al., [Comparative study of serum levels and…, Arzneimittel-Forschung (1981) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: unreported model parameter default(s): F</sub> | [Verrest_2023_reference](drugs/drug_paromomycin/Paromomycin_Verrest2023_reference.md) | ▶ model + simulator | 2-compartment, oral | 6 (+1 cov.) | Verrest L et al., Population pharmacokinetics of a combin…, The Journal of antimicrobia… (2023) | [10.1093/jac/dkad286](https://doi.org/10.1093/jac/dkad286) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Verrest_2021_2_reference](drugs/drug_paromomycin/Paromomycin_Verrest2021v2_reference.md) | — | nonlinear / manual (no model) | 0 | Verrest L et al., Geographical Variability in Paromomycin…, Clinical pharmacokinetics (2021) | [10.1007/s40262-021-01036-8](https://doi.org/10.1007/s40262-021-01036-8) |
@@ -41,6 +49,8 @@ Paromomycin is an aminoglycoside antibiotic used to treat parasitic infections s
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Chu_2024_PAGE_qPCR_isc](drugs/drug_paromomycin/pd_Chu_2024_PAGE_qPCR_isc.md) | skin parasite qPCR ← paromomycin · indirect response — drug inhibits the production of skin parasite qPCR | — | Wan-Yu Chu et al., Optimizing dosing strategies for post-k…, PAGE (2024) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Chu_2024_PAGE_qPCR_sudan](drugs/drug_paromomycin/pd_Chu_2024_PAGE_qPCR_sudan.md) | skin parasite qPCR ← paromomycin · indirect response — drug inhibits the production of skin parasite qPCR | — | Wan-Yu Chu et al., Optimizing dosing strategies for post-k…, PAGE (2024) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Schupfner_2013_development_of_C_parvum](drugs/drug_paromomycin/pd_Schupfner_2013_development_of_C_parvum.md) | development of C. parvum ← paromomycin · direct sigmoid Emax (Hill) effect | — | Schupfner M et al., Evaluation of putative anti-cryptospori…, Parasitology research 112 S… (2013) | [10.1007/s00436-013-3439-7](https://doi.org/10.1007/s00436-013-3439-7) |
 
 <details class="legend">
@@ -55,30 +65,31 @@ Paromomycin is an aminoglycoside antibiotic used to treat parasitic infections s
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 18:37 | 12:14 | 2/1/0 | 1/0/0 | 0/0/0 | 220,944/37,151 | ollama / qwen3.8:27b-mtp-q8_0 | 13 | 1/2 | 3/0 | 1 |
+| 2026-12-07 15:00 | 2:25 | 4/1/0 | 3/0/0 | 0/0/0 | 22,362/42,050 | einfracz / qwen3.8-27b | 13 | 1/2 | 3/0 | 1 |
 
 ## Coverage
 
 - **PubMed hits:** 22 matched, 14 returned
-- **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
+- **screened:** 5  ·  **relevant:** 5
+- **records:** 5  ·  extracted 2  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Lentzen_1981.pdf` | Lentzen H et al., [Comparative study of serum levels and…, Arzneimittel-Forschung (1981) | popPK | 9 |  | [7198477](https://pubmed.ncbi.nlm.nih.gov/7198477) | The study reports quantitative PK parameters (half-life, Cmax, Tmax, AUC comparison) for paromomycin in humans using a one-compartment model. |
-| `Chu_2026.pdf` | Chu WY et al., Skin pharmacokinetics and pharmacodynam…, International journal of an… (2026) | popPK | 8 | [10.1016/j.ijantimicag.2026.107713](https://doi.org/10.1016/j.ijantimicag.2026.107713) | [41519406](https://pubmed.ncbi.nlm.nih.gov/41519406) | The study reports skin target site pharmacokinetics for paromomycin, but specific quantitative disposition parameters (CL, V, ka) are not explicitly listed in the provided text, only relative ratios and qualitative attainment data. |
+| `Verrest_2019_PAGE.pdf` | Luka Verrest et al., Exploring variability in paromomycin ph…, PAGE (2019) | popPK | 10 |  |  | The paper reports a population PK model for paromomycin in humans with explicit numeric values for clearance (3.86 L/h), volume of distribution (13.1 L), and absorption rate (1.31 h-1). |
 
-<sub>queue written 2026-10-04 18:26 UTC</sub>
+<sub>queue written 2026-12-07 14:57 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Chu_2023_PAGE | relevant | 10 | 3 | The paper describes a population PK study for paromomycin with specific model details (3-compartment, saturable distribution) and effect sizes (1.7-fold higher capacity), but key structural parameter values (CL, V, Q) are not explicitly listed in the provided text. |
+| popPK | Chu_2024_PAGE | relevant | 9 | 4 | The study is a population PK/PD modeling study for paromomycin in humans, but the specific numeric PK parameter values (CL, V, etc.) are not explicitly listed in the abstract, only model structures and PD/other drug ratios. |
 | popPK | Chu_2026 | relevant | 8 | 2 | The study reports skin target site pharmacokinetics for paromomycin, but specific quantitative disposition parameters (CL, V, ka) are not explicitly listed in the provided text, only relative ratios and qualitative attainment data. |
 | popPK | Donegatti_2020 | irrelevant | 0 | 0 | The paper describes an analytical method (CZE-UV) for quantifying paromomycin in pharmaceutical formulations and a release study, not a pharmacokinetic study in a biological species. |
 | PD | Donegatti_2020 | not_relevant | 0 | 0 | The paper describes a chromatographic analytical method (CZE-UV) for quantifying aminoglycosides and mentions a controlled release experiment fitted with a Hill equation, but it does not report any pharmacodynamic (exposure-response or dose-response) relationship or PD parameters for paromomycin. |
@@ -101,4 +112,4 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bparomomycin%5D&amp;body=Drug%3A%20paromomycin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_paromomycin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-04 18:26 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 14:59 UTC</sub>

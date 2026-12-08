@@ -31,9 +31,13 @@ Storelli F, Ladumor MK, Liang X, Lai Y, Chothe PP, Enogieru OJ et al. Toward imp
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_atorvastatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Atorvastatin | equation variable | 9.8 | &gt;80% |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_atorvastatin/Atorvastatin_Storelli2024_aucrhi_cp_b/Atorvastatin_Storelli2024_aucrhi_cp_b_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -125,5 +129,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Batorvastatin%5D%20Atorvastatin_Storelli2024_aucrhi_cp_b&body=Drug%3A%20atorvastatin%0ARecord%3A%20Atorvastatin_Storelli2024_aucrhi_cp_b%0APaper%3A%20Storelli_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_atorvastatin/Atorvastatin_Storelli2024_aucrhi_cp_b%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Batorvastatin%5D%20Atorvastatin_Storelli2024_aucrhi_cp_b&amp;body=Drug%3A%20atorvastatin%0ARecord%3A%20Atorvastatin_Storelli2024_aucrhi_cp_b%0APaper%3A%20Storelli_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_atorvastatin%2FAtorvastatin_Storelli2024_aucrhi_cp_b%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 00:13 UTC</sub>

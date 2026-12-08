@@ -30,10 +30,14 @@ Hughes S. The distribution of 99mTc-EHDP in the tissues of the dog and its appli
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clr_99mtc_ehdp_technetium_99m_labelled_etidronic_acid v_99mtc_ehdp_technetium_99m_labelled_etidronic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | renal clearance of 99mTc-EHDP | CLR | 24 | ml/min |
 | volume | V | 50.0 | µL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_etidronic_acid/EtidronicAcid_Hughes1977_reference/EtidronicAcid_Hughes1977_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -139,5 +143,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Betidronic_acid%5D%20EtidronicAcid_Hughes1977_reference&body=Drug%3A%20etidronic_acid%0ARecord%3A%20EtidronicAcid_Hughes1977_reference%0APaper%3A%20Hughes_1977%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_etidronic_acid/EtidronicAcid_Hughes1977_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Betidronic_acid%5D%20EtidronicAcid_Hughes1977_reference&amp;body=Drug%3A%20etidronic_acid%0ARecord%3A%20EtidronicAcid_Hughes1977_reference%0APaper%3A%20Hughes_1977%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_etidronic_acid%2FEtidronicAcid_Hughes1977_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 08:52 UTC</sub>

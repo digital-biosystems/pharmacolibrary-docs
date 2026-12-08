@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C07A&quot;,&quot;href&quot;:&quot;atc/C07A.md&quot;},{&quot;label&quot;:&quot;atenolol&quot;,&quot;href&quot;:&quot;drugs/drug_atenolol/&quot;},{&quot;label&quot;:&quot;Sowinski_1995 \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;pd_van_2007_HR&quot;,&quot;label&quot;:&quot;van_2007 \u00b7 HR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_atenolol/pd_van_2007_HR.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_van_2007_HR_2&quot;,&quot;label&quot;:&quot;van_2007 \u00b7 HR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_atenolol/pd_van_2007_HR_2.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Baek_2008_DBP&quot;,&quot;label&quot;:&quot;Baek_2008 \u00b7 DBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_atenolol/pd_Baek_2008_DBP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Fu_2021_PAGE_CTRM&quot;,&quot;label&quot;:&quot;Fu_2021_PAGE \u00b7 CTRM&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_atenolol/pd_Fu_2021_PAGE_CTRM.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Fu_2021_PAGE_HR&quot;,&quot;label&quot;:&quot;Fu_2021_PAGE \u00b7 HR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_atenolol/pd_Fu_2021_PAGE_HR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_McCoy_1994_HR&quot;,&quot;label&quot;:&quot;McCoy_1994 \u00b7 HR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_atenolol/pd_McCoy_1994_HR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Baek_2008_SBP&quot;,&quot;label&quot;:&quot;Baek_2008 \u00b7 SBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_atenolol/pd_Baek_2008_SBP.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -6,9 +7,9 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> CL/F, Q and CLR have no unit.
+> model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t3_topology_template (+1 more).
 
-<div class="pk-model-meta" hidden drug="atenolol" model-id="Atenolol_Sowinski1995_reference" status="needs_review" stale="false" population="young and elderly healthy men" measured-compound="atenolol" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="atenolol" model-id="Atenolol_Sowinski1995_reference" status="model_quarantined" stale="false" population="young and elderly healthy men" measured-compound="atenolol" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Sowinski KM, Forrest A, Wilton JH, Taylor AM, Wilson MF, Kazierad DJ. Effect of aging on atenolol pharmacokinetics and pharmacodynamics. Journal of clinical pharmacology 35(8):807–814 (1995).
@@ -22,10 +23,10 @@ Sowinski KM, Forrest A, Wilton JH, Taylor AM, Wilson MF, Kazierad DJ. Effect of 
 
 ## Model
 
-**Structure:** 1-compartment; no model was built for this record.  
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
 **Parameters:** 7 extracted.  
-**Availability:** No model was generated from this record.
+**Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
@@ -35,10 +36,10 @@ Sowinski KM, Forrest A, Wilton JH, Taylor AM, Wilson MF, Kazierad DJ. Effect of 
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/hr/1.73 m²) | CL/F | 11.15 | L/hr/1.73 m² |
-| CLd (L/hr/1.73 m²) | Q | 8.58 | L/hr/1.73 m² |
+| CLd (L/hr/1.73 m²) | Q | 10.96 | L/hr/1.73 m² |
 | CLr (L/hr/1.73 m²) | CLR | 7.67 | L/hr/1.73 m² |
-| Vss/F (L/kg) | Vss | 1.43 | L/kg |
-| Vc/F (L/kg) | V/F | 1.17 | L/kg |
+| Vss/F (L/kg) | Vss | 1.68 | L/kg |
+| Vc/F (L/kg) | V/F | 0.86 | L/kg |
 | ka (hr⁻¹) | kabs | 1.32 | hr⁻¹ |
 | Cmax (ng/mL) | Cmax | 780 | ng/mL |
 
@@ -56,25 +57,25 @@ Sowinski KM, Forrest A, Wilton JH, Taylor AM, Wilson MF, Kazierad DJ. Effect of 
 
 ### Reviewer guidance
 
-**CL/F, Q and CLR have no unit.**
+**model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t3_topology_template (+1 more).**
 
-Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (CL/F, Q, CLR and Cmax), so that value has no SI equivalent. Extracted — atenolol: CL/F 11.2 L/hr/1.73 m², Q 8.58 L/hr/1.73 m², CLR 7.67 L/hr/1.73 m², Vss 1.43 L/kg, V/F 1.17 L/kg, kabs 1.32 hr⁻¹, Cmax 780 ng/mL.
+Extracted — atenolol: CL/F 11.2 L/hr/1.73 m², Q 11 L/hr/1.73 m², CLR 7.67 L/hr/1.73 m², Vss 1.68 L/kg, V/F 0.86 L/kg, kabs 1.32 hr⁻¹, Cmax 780 ng/mL.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has atenolol, the second reading unknown; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| CL/F (L/hr/1.73 m²) | `Q27` · CL/F | 11.15 | L/hr/1.73 m² |  |  | l/(h·1.73m2) | exact (1) | Sowinski_1995_table_1:row0:col2, Sowinski_1995_table_1:row0:col3, Sowinski_1995_table_1:row0:col4, Sowinski_1995_table_1:row0:col5, Sowinski_1995_table_1:row0:col6, Sowinski_1995_table_1:row0:col7, Sowinski_1995_table_1:row0:col9, Sowinski_1995_table_1:row0:col11, Sowinski_1995_table_1:row0:col12, Sowinski_1995_table_1:row0:col13, Sowinski_1995_table_1:row0:col14, Sowinski_1995_table_1:row0:col15, Sowinski_1995_table_1:row0:col16, Sowinski_1995_table_1:row0:col17, Sowinski_1995_table_1:row0:col18 |
-| CLd (L/hr/1.73 m²) | `Q30` · Q | 8.58 | L/hr/1.73 m² |  |  | l/(h·1.73m2) | exact (1) | Sowinski_1995_table_1:row1:col2, Sowinski_1995_table_1:row1:col3, Sowinski_1995_table_1:row1:col4, Sowinski_1995_table_1:row1:col5, Sowinski_1995_table_1:row1:col6, Sowinski_1995_table_1:row1:col7, Sowinski_1995_table_1:row1:col8, Sowinski_1995_table_1:row1:col9, Sowinski_1995_table_1:row1:col11, Sowinski_1995_table_1:row1:col13, Sowinski_1995_table_1:row1:col15, Sowinski_1995_table_1:row1:col16, Sowinski_1995_table_1:row1:col17, Sowinski_1995_table_1:row1:col18 |
-| CLr (L/hr/1.73 m²) | `Q26` · CLR | 7.67 | L/hr/1.73 m² |  |  | l/(h·1.73m2) | exact (1) | Sowinski_1995_table_1:row2:col2, Sowinski_1995_table_1:row2:col3, Sowinski_1995_table_1:row2:col4, Sowinski_1995_table_1:row2:col5, Sowinski_1995_table_1:row2:col6, Sowinski_1995_table_1:row2:col7, Sowinski_1995_table_1:row2:col9, Sowinski_1995_table_1:row2:col11, Sowinski_1995_table_1:row2:col12, Sowinski_1995_table_1:row2:col13, Sowinski_1995_table_1:row2:col14, Sowinski_1995_table_1:row2:col15, Sowinski_1995_table_1:row2:col16, Sowinski_1995_table_1:row2:col17, Sowinski_1995_table_1:row2:col18 |
-| Vss/F (L/kg) | `Q65` · Vss | 1.43 | L/kg | 0.1001 | m3 | l/kg | llm (0.6) | Sowinski_1995_table_1:row3:col2, Sowinski_1995_table_1:row3:col3, Sowinski_1995_table_1:row3:col4, Sowinski_1995_table_1:row3:col5, Sowinski_1995_table_1:row3:col6, Sowinski_1995_table_1:row3:col7, Sowinski_1995_table_1:row3:col8, Sowinski_1995_table_1:row3:col9, Sowinski_1995_table_1:row3:col11, Sowinski_1995_table_1:row3:col12, Sowinski_1995_table_1:row3:col13, Sowinski_1995_table_1:row3:col14, Sowinski_1995_table_1:row3:col15, Sowinski_1995_table_1:row3:col16, Sowinski_1995_table_1:row3:col17, Sowinski_1995_table_1:row3:col18 |
-| Vc/F (L/kg) | `Q76` · V/F | 1.17 | L/kg | 0.0819 | m3 | l/kg | exact (1) | Sowinski_1995_table_1:row4:col2, Sowinski_1995_table_1:row4:col3, Sowinski_1995_table_1:row4:col4, Sowinski_1995_table_1:row4:col5, Sowinski_1995_table_1:row4:col6, Sowinski_1995_table_1:row4:col7, Sowinski_1995_table_1:row4:col8, Sowinski_1995_table_1:row4:col9, Sowinski_1995_table_1:row4:col11, Sowinski_1995_table_1:row4:col12, Sowinski_1995_table_1:row4:col13, Sowinski_1995_table_1:row4:col14, Sowinski_1995_table_1:row4:col15, Sowinski_1995_table_1:row4:col16, Sowinski_1995_table_1:row4:col17, Sowinski_1995_table_1:row4:col18 |
+| CL/F (L/hr/1.73 m²) | `Q27` · CL/F | 11.15 | L/hr/1.73 m² | 5.358e-06 | m3/s | l/(h·1.73m2) | exact (1) | Sowinski_1995_table_1:row0:col2, Sowinski_1995_table_1:row0:col3, Sowinski_1995_table_1:row0:col4, Sowinski_1995_table_1:row0:col5, Sowinski_1995_table_1:row0:col6, Sowinski_1995_table_1:row0:col7, Sowinski_1995_table_1:row0:col9, Sowinski_1995_table_1:row0:col11, Sowinski_1995_table_1:row0:col12, Sowinski_1995_table_1:row0:col13, Sowinski_1995_table_1:row0:col14, Sowinski_1995_table_1:row0:col15, Sowinski_1995_table_1:row0:col16, Sowinski_1995_table_1:row0:col17, Sowinski_1995_table_1:row0:col18 |
+| CLd (L/hr/1.73 m²) | `Q30` · Q | 10.96 | L/hr/1.73 m² | 5.267e-06 | m3/s | l/(h·1.73m2) | exact (1) | Sowinski_1995_table_1:row1:col2, Sowinski_1995_table_1:row1:col3, Sowinski_1995_table_1:row1:col4, Sowinski_1995_table_1:row1:col5, Sowinski_1995_table_1:row1:col6, Sowinski_1995_table_1:row1:col7, Sowinski_1995_table_1:row1:col8, Sowinski_1995_table_1:row1:col9, Sowinski_1995_table_1:row1:col11, Sowinski_1995_table_1:row1:col13, Sowinski_1995_table_1:row1:col15, Sowinski_1995_table_1:row1:col16, Sowinski_1995_table_1:row1:col17, Sowinski_1995_table_1:row1:col18 |
+| CLr (L/hr/1.73 m²) | `Q26` · CLR | 7.67 | L/hr/1.73 m² | 3.686e-06 | m3/s | l/(h·1.73m2) | exact (1) | Sowinski_1995_table_1:row2:col2, Sowinski_1995_table_1:row2:col3, Sowinski_1995_table_1:row2:col4, Sowinski_1995_table_1:row2:col5, Sowinski_1995_table_1:row2:col6, Sowinski_1995_table_1:row2:col7, Sowinski_1995_table_1:row2:col9, Sowinski_1995_table_1:row2:col11, Sowinski_1995_table_1:row2:col12, Sowinski_1995_table_1:row2:col13, Sowinski_1995_table_1:row2:col14, Sowinski_1995_table_1:row2:col15, Sowinski_1995_table_1:row2:col16, Sowinski_1995_table_1:row2:col17, Sowinski_1995_table_1:row2:col18 |
+| Vss/F (L/kg) | `Q65` · Vss | 1.68 | L/kg | 0.1176 | m3 | l/kg | llm_corrected (0.6) | Sowinski_1995_table_1:row3:col2, Sowinski_1995_table_1:row3:col3, Sowinski_1995_table_1:row3:col4, Sowinski_1995_table_1:row3:col5, Sowinski_1995_table_1:row3:col6, Sowinski_1995_table_1:row3:col7, Sowinski_1995_table_1:row3:col8, Sowinski_1995_table_1:row3:col9, Sowinski_1995_table_1:row3:col11, Sowinski_1995_table_1:row3:col12, Sowinski_1995_table_1:row3:col13, Sowinski_1995_table_1:row3:col14, Sowinski_1995_table_1:row3:col15, Sowinski_1995_table_1:row3:col16, Sowinski_1995_table_1:row3:col17, Sowinski_1995_table_1:row3:col18 |
+| Vc/F (L/kg) | `Q76` · V/F | 0.86 | L/kg | 0.0602 | m3 | l/kg | exact (1) | Sowinski_1995_table_1:row4:col2, Sowinski_1995_table_1:row4:col3, Sowinski_1995_table_1:row4:col4, Sowinski_1995_table_1:row4:col5, Sowinski_1995_table_1:row4:col6, Sowinski_1995_table_1:row4:col7, Sowinski_1995_table_1:row4:col8, Sowinski_1995_table_1:row4:col9, Sowinski_1995_table_1:row4:col11, Sowinski_1995_table_1:row4:col12, Sowinski_1995_table_1:row4:col13, Sowinski_1995_table_1:row4:col14, Sowinski_1995_table_1:row4:col15, Sowinski_1995_table_1:row4:col16, Sowinski_1995_table_1:row4:col17, Sowinski_1995_table_1:row4:col18 |
 | ka (hr⁻¹) | `Q49` · kabs | 1.32 | hr⁻¹ | 0.0003667 | 1/s | 1/h | exact (1) | Sowinski_1995_table_1:row5:col2, Sowinski_1995_table_1:row5:col3, Sowinski_1995_table_1:row5:col4, Sowinski_1995_table_1:row5:col5, Sowinski_1995_table_1:row5:col6, Sowinski_1995_table_1:row5:col7, Sowinski_1995_table_1:row5:col9, Sowinski_1995_table_1:row5:col11, Sowinski_1995_table_1:row5:col12, Sowinski_1995_table_1:row5:col13, Sowinski_1995_table_1:row5:col14, Sowinski_1995_table_1:row5:col15, Sowinski_1995_table_1:row5:col16, Sowinski_1995_table_1:row5:col17, Sowinski_1995_table_1:row5:col18 |
-| Cmax (ng/mL) | `Q32` · Cmax | 780 | ng/mL |  |  | ng/ml | exact (1) | Sowinski_1995_table_1:row6:col2, Sowinski_1995_table_1:row6:col3, Sowinski_1995_table_1:row6:col4, Sowinski_1995_table_1:row6:col5, Sowinski_1995_table_1:row6:col6, Sowinski_1995_table_1:row6:col7, Sowinski_1995_table_1:row6:col9, Sowinski_1995_table_1:row6:col11, Sowinski_1995_table_1:row6:col12, Sowinski_1995_table_1:row6:col13, Sowinski_1995_table_1:row6:col14, Sowinski_1995_table_1:row6:col15, Sowinski_1995_table_1:row6:col16, Sowinski_1995_table_1:row6:col17, Sowinski_1995_table_1:row6:col18 |
+| Cmax (ng/mL) | `Q32` · Cmax | 780 | ng/mL | 0.00078 | kg/m3 | ng/ml | exact (1) | Sowinski_1995_table_1:row6:col2, Sowinski_1995_table_1:row6:col3, Sowinski_1995_table_1:row6:col4, Sowinski_1995_table_1:row6:col5, Sowinski_1995_table_1:row6:col6, Sowinski_1995_table_1:row6:col7, Sowinski_1995_table_1:row6:col9, Sowinski_1995_table_1:row6:col11, Sowinski_1995_table_1:row6:col12, Sowinski_1995_table_1:row6:col13, Sowinski_1995_table_1:row6:col14, Sowinski_1995_table_1:row6:col15, Sowinski_1995_table_1:row6:col16, Sowinski_1995_table_1:row6:col17, Sowinski_1995_table_1:row6:col18 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -96,17 +97,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - column '10' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - column '11' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - column '12' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
-- unit_dimension_unknown: 'L/hr/1.73 m²' (CL/F)
-- unit_dimension_unknown: 'L/hr/1.73 m²' (Q)
-- unit_dimension_unknown: 'L/hr/1.73 m²' (CLR)
-- implicit units: 'CL/F (L/hr/1.73 m²)' — the LLM proposed 'L/hr/1.73 m²', whose dimension does not fit Q27; left unset
-- implicit units: 'CLd (L/hr/1.73 m²)' — the LLM proposed 'L/hr/1.73 m²', whose dimension does not fit Q30; left unset
-- implicit units: 'CLr (L/hr/1.73 m²)' — the LLM proposed 'L/hr/1.73 m²', whose dimension does not fit Q26; left unset
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=atenolol
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - 1C volume normalization: Q290→Q76 (single-compartment model has no central/peripheral split; 'Vc/F (L/kg)' is the general volume)
-- status held at "Needs review" — not promoted
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
@@ -151,17 +144,30 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 7 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
+| C5_dimension_Q26 | pass | [length] ** 3 / [time] |  | ['Sowinski_1995_table_1:row2:col2', 'Sowinski_1995_table_1:row2:col3', 'Sowinski_1995_table_1:row2:col4', 'Sowinski_1995_table_1:row2:col5', 'Sowinski_1995_table_1:row2:col6', 'Sowinski_1995_table_1:row2:col7', 'Sowinski_1995_table_1:row2:col9', 'Sowinski_1995_table_1:row2:col11', 'Sowinski_1995_table_1:row2:col12', 'Sowinski_1995_table_1:row2:col13', 'Sowinski_1995_table_1:row2:col14', 'Sowinski_1995_table_1:row2:col15', 'Sowinski_1995_table_1:row2:col16', 'Sowinski_1995_table_1:row2:col17', 'Sowinski_1995_table_1:row2:col18'] |
+| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Sowinski_1995_table_1:row0:col2', 'Sowinski_1995_table_1:row0:col3', 'Sowinski_1995_table_1:row0:col4', 'Sowinski_1995_table_1:row0:col5', 'Sowinski_1995_table_1:row0:col6', 'Sowinski_1995_table_1:row0:col7', 'Sowinski_1995_table_1:row0:col9', 'Sowinski_1995_table_1:row0:col11', 'Sowinski_1995_table_1:row0:col12', 'Sowinski_1995_table_1:row0:col13', 'Sowinski_1995_table_1:row0:col14', 'Sowinski_1995_table_1:row0:col15', 'Sowinski_1995_table_1:row0:col16', 'Sowinski_1995_table_1:row0:col17', 'Sowinski_1995_table_1:row0:col18'] |
+| C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Sowinski_1995_table_1:row1:col2', 'Sowinski_1995_table_1:row1:col3', 'Sowinski_1995_table_1:row1:col4', 'Sowinski_1995_table_1:row1:col5', 'Sowinski_1995_table_1:row1:col6', 'Sowinski_1995_table_1:row1:col7', 'Sowinski_1995_table_1:row1:col8', 'Sowinski_1995_table_1:row1:col9', 'Sowinski_1995_table_1:row1:col11', 'Sowinski_1995_table_1:row1:col13', 'Sowinski_1995_table_1:row1:col15', 'Sowinski_1995_table_1:row1:col16', 'Sowinski_1995_table_1:row1:col17', 'Sowinski_1995_table_1:row1:col18'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Sowinski_1995_table_1:row6:col2', 'Sowinski_1995_table_1:row6:col3', 'Sowinski_1995_table_1:row6:col4', 'Sowinski_1995_table_1:row6:col5', 'Sowinski_1995_table_1:row6:col6', 'Sowinski_1995_table_1:row6:col7', 'Sowinski_1995_table_1:row6:col9', 'Sowinski_1995_table_1:row6:col11', 'Sowinski_1995_table_1:row6:col12', 'Sowinski_1995_table_1:row6:col13', 'Sowinski_1995_table_1:row6:col14', 'Sowinski_1995_table_1:row6:col15', 'Sowinski_1995_table_1:row6:col16', 'Sowinski_1995_table_1:row6:col17', 'Sowinski_1995_table_1:row6:col18'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Sowinski_1995_table_1:row5:col2', 'Sowinski_1995_table_1:row5:col3', 'Sowinski_1995_table_1:row5:col4', 'Sowinski_1995_table_1:row5:col5', 'Sowinski_1995_table_1:row5:col6', 'Sowinski_1995_table_1:row5:col7', 'Sowinski_1995_table_1:row5:col9', 'Sowinski_1995_table_1:row5:col11', 'Sowinski_1995_table_1:row5:col12', 'Sowinski_1995_table_1:row5:col13', 'Sowinski_1995_table_1:row5:col14', 'Sowinski_1995_table_1:row5:col15', 'Sowinski_1995_table_1:row5:col16', 'Sowinski_1995_table_1:row5:col17', 'Sowinski_1995_table_1:row5:col18'] |
 | C5_dimension_Q65 | pass | [length] ** 3 |  | ['Sowinski_1995_table_1:row3:col2', 'Sowinski_1995_table_1:row3:col3', 'Sowinski_1995_table_1:row3:col4', 'Sowinski_1995_table_1:row3:col5', 'Sowinski_1995_table_1:row3:col6', 'Sowinski_1995_table_1:row3:col7', 'Sowinski_1995_table_1:row3:col8', 'Sowinski_1995_table_1:row3:col9', 'Sowinski_1995_table_1:row3:col11', 'Sowinski_1995_table_1:row3:col12', 'Sowinski_1995_table_1:row3:col13', 'Sowinski_1995_table_1:row3:col14', 'Sowinski_1995_table_1:row3:col15', 'Sowinski_1995_table_1:row3:col16', 'Sowinski_1995_table_1:row3:col17', 'Sowinski_1995_table_1:row3:col18'] |
 | C5_dimension_Q76 | pass | [length] ** 3 |  | ['Sowinski_1995_table_1:row4:col2', 'Sowinski_1995_table_1:row4:col3', 'Sowinski_1995_table_1:row4:col4', 'Sowinski_1995_table_1:row4:col5', 'Sowinski_1995_table_1:row4:col6', 'Sowinski_1995_table_1:row4:col7', 'Sowinski_1995_table_1:row4:col8', 'Sowinski_1995_table_1:row4:col9', 'Sowinski_1995_table_1:row4:col11', 'Sowinski_1995_table_1:row4:col12', 'Sowinski_1995_table_1:row4:col13', 'Sowinski_1995_table_1:row4:col14', 'Sowinski_1995_table_1:row4:col15', 'Sowinski_1995_table_1:row4:col16', 'Sowinski_1995_table_1:row4:col17', 'Sowinski_1995_table_1:row4:col18'] |
-| C5_unit_missing_Q26 | fail | [length] ** 3 / [time] | L/hr/1.73 m² | ['Sowinski_1995_table_1:row2:col2', 'Sowinski_1995_table_1:row2:col3', 'Sowinski_1995_table_1:row2:col4', 'Sowinski_1995_table_1:row2:col5', 'Sowinski_1995_table_1:row2:col6', 'Sowinski_1995_table_1:row2:col7', 'Sowinski_1995_table_1:row2:col9', 'Sowinski_1995_table_1:row2:col11', 'Sowinski_1995_table_1:row2:col12', 'Sowinski_1995_table_1:row2:col13', 'Sowinski_1995_table_1:row2:col14', 'Sowinski_1995_table_1:row2:col15', 'Sowinski_1995_table_1:row2:col16', 'Sowinski_1995_table_1:row2:col17', 'Sowinski_1995_table_1:row2:col18'] |
-| C5_unit_missing_Q27 | fail | [length] ** 3 / [time] | L/hr/1.73 m² | ['Sowinski_1995_table_1:row0:col2', 'Sowinski_1995_table_1:row0:col3', 'Sowinski_1995_table_1:row0:col4', 'Sowinski_1995_table_1:row0:col5', 'Sowinski_1995_table_1:row0:col6', 'Sowinski_1995_table_1:row0:col7', 'Sowinski_1995_table_1:row0:col9', 'Sowinski_1995_table_1:row0:col11', 'Sowinski_1995_table_1:row0:col12', 'Sowinski_1995_table_1:row0:col13', 'Sowinski_1995_table_1:row0:col14', 'Sowinski_1995_table_1:row0:col15', 'Sowinski_1995_table_1:row0:col16', 'Sowinski_1995_table_1:row0:col17', 'Sowinski_1995_table_1:row0:col18'] |
-| C5_unit_missing_Q30 | fail | [length] ** 3 / [time] | L/hr/1.73 m² | ['Sowinski_1995_table_1:row1:col2', 'Sowinski_1995_table_1:row1:col3', 'Sowinski_1995_table_1:row1:col4', 'Sowinski_1995_table_1:row1:col5', 'Sowinski_1995_table_1:row1:col6', 'Sowinski_1995_table_1:row1:col7', 'Sowinski_1995_table_1:row1:col8', 'Sowinski_1995_table_1:row1:col9', 'Sowinski_1995_table_1:row1:col11', 'Sowinski_1995_table_1:row1:col13', 'Sowinski_1995_table_1:row1:col15', 'Sowinski_1995_table_1:row1:col16', 'Sowinski_1995_table_1:row1:col17', 'Sowinski_1995_table_1:row1:col18'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q65 | pass | volume within physiological range | 100 L | ['Sowinski_1995_table_1:row3:col2', 'Sowinski_1995_table_1:row3:col3', 'Sowinski_1995_table_1:row3:col4', 'Sowinski_1995_table_1:row3:col5', 'Sowinski_1995_table_1:row3:col6', 'Sowinski_1995_table_1:row3:col7', 'Sowinski_1995_table_1:row3:col8', 'Sowinski_1995_table_1:row3:col9', 'Sowinski_1995_table_1:row3:col11', 'Sowinski_1995_table_1:row3:col12', 'Sowinski_1995_table_1:row3:col13', 'Sowinski_1995_table_1:row3:col14', 'Sowinski_1995_table_1:row3:col15', 'Sowinski_1995_table_1:row3:col16', 'Sowinski_1995_table_1:row3:col17', 'Sowinski_1995_table_1:row3:col18'] |
-| C9_phys_window_Q76 | pass | volume within physiological range | 81.9 L | ['Sowinski_1995_table_1:row4:col2', 'Sowinski_1995_table_1:row4:col3', 'Sowinski_1995_table_1:row4:col4', 'Sowinski_1995_table_1:row4:col5', 'Sowinski_1995_table_1:row4:col6', 'Sowinski_1995_table_1:row4:col7', 'Sowinski_1995_table_1:row4:col8', 'Sowinski_1995_table_1:row4:col9', 'Sowinski_1995_table_1:row4:col11', 'Sowinski_1995_table_1:row4:col12', 'Sowinski_1995_table_1:row4:col13', 'Sowinski_1995_table_1:row4:col14', 'Sowinski_1995_table_1:row4:col15', 'Sowinski_1995_table_1:row4:col16', 'Sowinski_1995_table_1:row4:col17', 'Sowinski_1995_table_1:row4:col18'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 19.3 L/h | ['Sowinski_1995_table_1:row0:col2', 'Sowinski_1995_table_1:row0:col3', 'Sowinski_1995_table_1:row0:col4', 'Sowinski_1995_table_1:row0:col5', 'Sowinski_1995_table_1:row0:col6', 'Sowinski_1995_table_1:row0:col7', 'Sowinski_1995_table_1:row0:col9', 'Sowinski_1995_table_1:row0:col11', 'Sowinski_1995_table_1:row0:col12', 'Sowinski_1995_table_1:row0:col13', 'Sowinski_1995_table_1:row0:col14', 'Sowinski_1995_table_1:row0:col15', 'Sowinski_1995_table_1:row0:col16', 'Sowinski_1995_table_1:row0:col17', 'Sowinski_1995_table_1:row0:col18'] |
+| C9_phys_window_Q65 | pass | volume within physiological range | 118 L | ['Sowinski_1995_table_1:row3:col2', 'Sowinski_1995_table_1:row3:col3', 'Sowinski_1995_table_1:row3:col4', 'Sowinski_1995_table_1:row3:col5', 'Sowinski_1995_table_1:row3:col6', 'Sowinski_1995_table_1:row3:col7', 'Sowinski_1995_table_1:row3:col8', 'Sowinski_1995_table_1:row3:col9', 'Sowinski_1995_table_1:row3:col11', 'Sowinski_1995_table_1:row3:col12', 'Sowinski_1995_table_1:row3:col13', 'Sowinski_1995_table_1:row3:col14', 'Sowinski_1995_table_1:row3:col15', 'Sowinski_1995_table_1:row3:col16', 'Sowinski_1995_table_1:row3:col17', 'Sowinski_1995_table_1:row3:col18'] |
+| C9_phys_window_Q76 | pass | volume within physiological range | 60.2 L | ['Sowinski_1995_table_1:row4:col2', 'Sowinski_1995_table_1:row4:col3', 'Sowinski_1995_table_1:row4:col4', 'Sowinski_1995_table_1:row4:col5', 'Sowinski_1995_table_1:row4:col6', 'Sowinski_1995_table_1:row4:col7', 'Sowinski_1995_table_1:row4:col8', 'Sowinski_1995_table_1:row4:col9', 'Sowinski_1995_table_1:row4:col11', 'Sowinski_1995_table_1:row4:col12', 'Sowinski_1995_table_1:row4:col13', 'Sowinski_1995_table_1:row4:col14', 'Sowinski_1995_table_1:row4:col15', 'Sowinski_1995_table_1:row4:col16', 'Sowinski_1995_table_1:row4:col17', 'Sowinski_1995_table_1:row4:col18'] |
+
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
+| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered | all structural parameters accounted for |
+| T3_topology_template | fail | 1C → PK_1C* | PK_2C_enteral | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -183,6 +189,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

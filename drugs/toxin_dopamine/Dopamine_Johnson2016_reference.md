@@ -29,6 +29,8 @@ Johnson M, Kozielska M, Pilla Reddy V, Vermeulen A, Barton HA, Grimwood S et al.
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_dopamine v1_dopamine v2_dopamine q_dopamine kabs_dopamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL bev (L/h) derived from Papp Haloperidol | CL/F | 2.06 | L/h |
@@ -36,6 +38,8 @@ Johnson M, Kozielska M, Pilla Reddy V, Vermeulen A, Barton HA, Grimwood S et al.
 | Vp (L) Clozapine | V2 | -1500.0 | L |
 | Q (L/h) Clozapine | Q | -140.0 | L/h |
 | Ka (h -1 ) Clozapine | kabs | 1.37 | h -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_dopamine/Dopamine_Johnson2016_reference/Dopamine_Johnson2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -118,5 +122,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdopamine%5D%20Dopamine_Johnson2016_reference&body=Drug%3A%20dopamine%0ARecord%3A%20Dopamine_Johnson2016_reference%0APaper%3A%20Johnson_2016%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_dopamine/Dopamine_Johnson2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdopamine%5D%20Dopamine_Johnson2016_reference&amp;body=Drug%3A%20dopamine%0ARecord%3A%20Dopamine_Johnson2016_reference%0APaper%3A%20Johnson_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_dopamine%2FDopamine_Johnson2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-10 03:42 UTC</sub>

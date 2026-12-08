@@ -28,11 +28,15 @@ Kerbusch T, Wählby U, Milligan PA, Karlsson MO. Population pharmacokinetic mode
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_darifenacin v1_darifenacin auc_hydroxylated_metabolite_of_darifenacin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 40.2 | l h-1 |
 | volume of distribution of the central compartment | V1 | 34.7 | l h-1 |
 | exposure to the metabolite | AUC | -61.2 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_darifenacin/Darifenacin_Kerbusch2003_reference/Darifenacin_Kerbusch2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -128,5 +132,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdarifenacin%5D%20Darifenacin_Kerbusch2003_reference&body=Drug%3A%20darifenacin%0ARecord%3A%20Darifenacin_Kerbusch2003_reference%0APaper%3A%20Kerbusch_2003%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_darifenacin/Darifenacin_Kerbusch2003_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdarifenacin%5D%20Darifenacin_Kerbusch2003_reference&amp;body=Drug%3A%20darifenacin%0ARecord%3A%20Darifenacin_Kerbusch2003_reference%0APaper%3A%20Kerbusch_2003%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_darifenacin%2FDarifenacin_Kerbusch2003_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 08:26 UTC</sub>

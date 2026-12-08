@@ -20,9 +20,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> The provided excerpts state that Stat3 expression was associated with Levetiracetam concentration and sex using multi-linear regression but do not describe a specific pharmacodynamic mechanism such as inhibition of production or direct Emax effect. No potency parameters (IC50, EC50) or rate constants are reported in the text, only regression coefficients of 0.001 for AUC and -0.11 for sex on Log2 intensity.
+> Levetiracetam AUC is associated with increased Stat3 expression (Log2 intensity) in a linear model, with a beta coefficient of 0.001 per unit AUC and a sex effect of -0.11. The paper does not specify a mechanism (e.g. effect on production or elimination) or other potency parameters.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Burton_2023`
 - **model family:** `linear`
@@ -91,6 +91,7 @@ Advisory:
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_levetiracetam/Levetiracetam_Burton2023_PD_stat3/Levetiracetam_Burton2023_PD_stat3_sbml.zip" download>Levetiracetam_Burton2023_PD_stat3_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_levetiracetam/Levetiracetam_Burton2023_PD_stat3/Levetiracetam_Burton2023_PD_stat3_cellml.zip" download>Levetiracetam_Burton2023_PD_stat3_cellml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -116,5 +117,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevetiracetam%5D%20pd_Burton_2023_Stat3&body=Drug%3A%20levetiracetam%0ARecord%3A%20pd_Burton_2023_Stat3%0APaper%3A%20Burton_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_levetiracetam/pd_Burton_2023_Stat3%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevetiracetam%5D%20pd_Burton_2023_Stat3&amp;body=Drug%3A%20levetiracetam%0ARecord%3A%20pd_Burton_2023_Stat3%0APaper%3A%20Burton_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_levetiracetam%2Fpd_Burton_2023_Stat3%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Levetiracetam](drugs/toxin_levetiracetam/)</sub>

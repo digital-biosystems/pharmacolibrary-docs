@@ -1,13 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J04A&quot;,&quot;href&quot;:&quot;atc/J04A.md&quot;},{&quot;label&quot;:&quot;rifampicin&quot;,&quot;href&quot;:&quot;drugs/drug_rifampicin/&quot;},{&quot;label&quot;:&quot;Velickovic_2025_PAGE \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rifampicin_Srivastava2022_reference&quot;,&quot;label&quot;:&quot;Srivastava_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rifampicin/Rifampicin_Srivastava2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Srivastava_2022_CFU&quot;,&quot;label&quot;:&quot;Srivastava_2022 \u00b7 CFU&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_rifampicin/pd_Srivastava_2022_CFU.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rifampicin_Ptermann2025PAGE_reference&quot;,&quot;label&quot;:&quot;P\u00e9termann_2025_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rifampicin/Rifampicin_Ptermann2025PAGE_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifampicin_Clewe2013_reference&quot;,&quot;label&quot;:&quot;Clewe_2013_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rifampicin/Rifampicin_Clewe2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifampicin_Srivastava2022_reference&quot;,&quot;label&quot;:&quot;Srivastava_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rifampicin/Rifampicin_Srivastava2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Srivastava_2022_CFU&quot;,&quot;label&quot;:&quot;Srivastava_2022 \u00b7 CFU&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_rifampicin/pd_Srivastava_2022_CFU.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # rifampicin — `Rifampicin_Velickovic2025_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from the LLM popPK screen).">monkey</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">monkey</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> No volume or clearance — not a compartmental population PK model; parameter(s) whose unit cannot belong to their code left out: 'Pa' 50 mg/Kg ≠ Q30; 'M' 60 mg/Kg ≠ Q1; 'H' 28.2 mg*h/L ≠ Q368.
 
 <div class="pk-model-meta" hidden drug="rifampicin" model-id="Rifampicin_Velickovic2025_reference" status="rejected" stale="false" population="uninfected cynomolgus macaques" measured-compound="isoniazid" parameterization="mechanistic" topology="1C"></div>
 
@@ -20,32 +20,30 @@ Peter Velickovic, Salvatore D'Agate, Sally Babiker, Elsa Smith, Andrew White, Sa
 
 **Dosed compound ≠ measured compound:** dosed isoniazid, rifampicin, pyrazinamide, ethambutol, bedaquiline, pretomanid, moxifloxacin, measured isoniazid.
 
-> **Species: monkey.** This record comes from an animal study (monkey), not from people. The values, the model and its simulation are shown as the paper reports them — they describe that system, not human pharmacology (read from the LLM popPK screen).
+> **Species: monkey.** This record comes from an animal study (monkey), not from people. The values, the model and its simulation are shown as the paper reports them — they describe that system, not human pharmacology (read from the LLM relevance screen, p(non-human) 1.00).
 
 ## Model
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="vnorm_isoniazid km_isoniazid equation_variable_isoniazid e_isoniazid"></div>
+<div class="pk-prov-rows" hidden data-keys="equation_variable_isoniazid e_isoniazid"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| B | Vnorm | 20 | mg/Kg |
-| M | Km | 60 | mg/Kg |
-| H | equation variable | 28.2 | mg*h/L |
+| B | equation variable | 20 | mg/Kg |
 | E | E | 36.6 | mg*h/L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rifampicin/Rifampicin_Velickovic2025_reference/Rifampicin_Velickovic2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.455). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from the LLM popPK screen).">monkey</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.455). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">monkey</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,17 +53,19 @@ Peter Velickovic, Salvatore D'Agate, Sally Babiker, Elsa Smith, Andrew White, Sa
 
 ### Reviewer guidance
 
+**No volume or clearance — not a compartmental population PK model; parameter(s) whose unit cannot belong to their code left out: 'Pa' 50 mg/Kg ≠ Q30; 'M' 60 mg/Kg ≠ Q1; 'H' 28.2 mg*h/L ≠ Q368.**
+
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is rifampicin's own; they describe isoniazid. Extracted — isoniazid: E 36.6 mg*h/L.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has isoniazid, rifampicin, pyrazinamide, ethambutol, bedaquiline, pretomanid, moxifloxacin, the second reading rifampicin; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | unit_canonical | link | source |
 |---|---|---|---|---|---|---|
-| B | `Q352` · Vnorm | 20 | mg/Kg | mg/kg | llm (0.6) | Velickovic_2025_PAGE:abstract, Velickovic_2025_PAGE:abstract |
-| M | `Q1` · Km | 60 | mg/Kg | mg/kg | llm (0.6) | Velickovic_2025_PAGE:abstract, Velickovic_2025_PAGE:abstract |
-| H | `Q900` · equation variable | 28.2 | mg*h/L | (h·mg)/l | llm (0.6) | Velickovic_2025_PAGE:abstract |
+| B | `Q900` · equation variable | 20 | mg/Kg | mg/kg | llm (0.6) | Velickovic_2025_PAGE:abstract, Velickovic_2025_PAGE:abstract |
 | E | `Q38` · E | 36.6 | mg*h/L | (h·mg)/l | exact (1) | Velickovic_2025_PAGE:abstract |
 
 <details class="legend">
@@ -76,14 +76,15 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 ## Departures & gaps
 
 **Interpretation flags:**
-- unit_dimension_mismatch: 'B' → Q352 (unit '[mass]' vs ontology '[length] ** 3') — route to review
-- dropped unlinked row (NIL): 'Pa' — extend the ontology if this is a real PK parameter (source ['Velickovic_2025_PAGE:abstract', 'Velickovic_2025_PAGE:abstract'])
+- unit_dimension_mismatch: 'Pa' → Q30 (unit '[mass]' vs ontology '[length] ** 3 / [time]') — route to review
+- 'Pa' left out of the parameters: its unit 'mg/Kg' cannot be Q30 (Q) — see dimension_conflicts
 - unit_dimension_mismatch: 'M' → Q1 (unit '[mass]' vs ontology '[mass] / [length] ** 3') — route to review
+- 'M' left out of the parameters: its unit 'mg/Kg' cannot be Q1 (Km) — see dimension_conflicts
 - dropped unlinked row (NIL): 'Z' — extend the ontology if this is a real PK parameter (source ['Velickovic_2025_PAGE:abstract', 'Velickovic_2025_PAGE:abstract'])
+- unit_dimension_mismatch: 'H' → Q368 (unit '[mass] * [time] / [length] ** 3' vs ontology '[length] ** 3') — route to review
+- 'H' left out of the parameters: its unit 'mg*h/L' cannot be Q368 (VH) — see dimension_conflicts
 - dropped unlinked row (NIL): 'R' — extend the ontology if this is a real PK parameter (source ['Velickovic_2025_PAGE:abstract'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=isoniazid
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- status held at "Needs review" — not promoted
 - molar mass: no plausible PubChem entry for 'isoniazid' ('isoniazid') — left in mass units
 - molar mass: none found for 'isoniazid' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
@@ -121,13 +122,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Scholar closed-form checks:**
 
-| check | status | expected | obtained | source |
-|---|---|---|---|---|
-| C0_has_structural_params | pass |  | 3 |  |
-| C0b_disposition_core | fail |  |  |  |
-| C5_dimension_Q1 | fail | [mass] / [length] ** 3 | mg/Kg ([mass]) | ['Velickovic_2025_PAGE:abstract', 'Velickovic_2025_PAGE:abstract'] |
-| C5_dimension_Q352 | fail | [length] ** 3 | mg/Kg ([mass]) | ['Velickovic_2025_PAGE:abstract', 'Velickovic_2025_PAGE:abstract'] |
-| C8_topology | pass |  |  |  |
+| check | status | obtained |
+|---|---|---|
+| C0_has_structural_params | pass | 1 |
+| C0b_disposition_core | fail |  |
+| C8_topology | pass |  |
 
 <details class="legend">
 <summary>Validation definitions</summary>

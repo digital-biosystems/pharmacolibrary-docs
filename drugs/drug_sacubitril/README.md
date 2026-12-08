@@ -30,12 +30,12 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 08:53 | 8:38 | 0/0/0 | 0/0/0 | 0/0/0 | 223,536/2,502 | ollama / qwen3.8:27b-mtp-q8_0 | 17 | 3/10 | 17/0 | 0 |
+| 2026-12-07 09:29 | 0:08 | 0/0/0 | 0/0/0 | 0/0/0 | 22,500/2,106 | einfracz / qwen3.8-27b | 17 | 3/10 | 17/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 69 matched, 41 returned
-- **screened:** 0  ·  **relevant:** 0
+- **screened:** 1  ·  **relevant:** 1
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
@@ -45,9 +45,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Jin_2026.pdf` | Jin Y et al., Population Pharmacokinetics of Sacubitr…, Clinical pharmacokinetics (2026) | popPK | 10 | [10.1007/s40262-026-01647-z](https://doi.org/10.1007/s40262-026-01647-z) | [42053769](https://pubmed.ncbi.nlm.nih.gov/42053769) | The study reports a population PK model for sacubitril's active metabolite (LBQ657) in humans, but specific numeric parameter values (CL, V, etc.) are not present in the provided text, only relative covariate effects. |
+| `Bui_2023_PAGE.pdf` | Tham Thi Bui et al., Development of a physiological-based ph…, PAGE (2023) | popPK | 10 |  |  | The study reports a PBPK model for sacubitril with specific quantitative parameters (e.g., CES1 Vmax, permeability, logP) optimized from 42 human clinical profiles. |
 
-<sub>queue written 2026-10-07 08:51 UTC</sub>
+<sub>queue written 2026-12-07 09:29 UTC</sub>
 
 ## Screened and excluded
 
@@ -84,5 +84,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsacubitril%5D&body=Drug%3A%20sacubitril%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_sacubitril/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsacubitril%5D&amp;body=Drug%3A%20sacubitril%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sacubitril%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

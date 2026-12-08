@@ -51,7 +51,7 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 10:28 | 6:41 | 0/5/0 | 2/0/0 | 0/0/0 | 398,352/20,255 | einfracz / qwen3.8-27b | 13 | 1/11 | 13/0 | 0 |
+| 2026-12-07 06:28 | 0:00 | 0/5/0 | 2/0/0 | 0/0/0 | 1,400/79 | einfracz / qwen3.8-27b | 13 | 1/11 | 13/0 | 0 |
 
 ## Coverage
 
@@ -62,17 +62,18 @@
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Selvaggio_2024_PAGE.pdf` | Gianluca Selvaggio et al., Physiologically based pharmacokinetic m…, PAGE (2024) | popPK | 9 |  |  | The paper describes a PBPK model for islatravir in rats and humans, but specific numeric disposition parameters (CL, V, etc.) are not listed in the evidence, only simulated concentration targets and accumulation ratios. |
 | `Barrett_2018.pdf` | Barrett SE et al., Extended-Duration MK-8591-Eluting Impla…, Antimicrobial agents and ch… (2018) | pd | 5 | [10.1128/AAC.01058-18](https://doi.org/10.1128/AAC.01058-18) | [30012772](https://www.ncbi.nlm.nih.gov/pubmed/30012772) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Lai_2022.pdf` | Lai MT et al., Doravirine and Islatravir Have Compleme…, Antimicrobial agents and ch… (2022) | pd | 4 | [10.1128/aac.02223-21](https://doi.org/10.1128/aac.02223-21) | [35491829](https://www.ncbi.nlm.nih.gov/pubmed/35491829) | metadata signals extractable PD data (IC50) |
 | `Takamatsu_2015.pdf` | Takamatsu Y et al., 4'-modified nucleoside analogs: potent…, Hepatology (Baltimore, Md.) (2015) | pd | 4 | [10.1002/hep.27962](https://doi.org/10.1002/hep.27962) | [26122273](https://www.ncbi.nlm.nih.gov/pubmed/26122273) | metadata signals extractable PD data (IC50) |
 | `Wu_2017.pdf` | Wu VH et al., MK-8591 (4'-Ethynyl-2-Fluoro-2'-Deoxyad…, Antimicrobial agents and ch… (2017) | pd | 4 | [10.1128/AAC.00744-17](https://doi.org/10.1128/AAC.00744-17) | [28559249](https://www.ncbi.nlm.nih.gov/pubmed/28559249) | metadata signals extractable PD data (EC50) |
 | `Zhang_2014.pdf` | Zhang W et al., In vitro transport characteristics of E…, European journal of pharmac… (2014) | pgx | 8 | [10.1016/j.ejphar.2014.03.022](https://doi.org/10.1016/j.ejphar.2014.03.022) | [24690257](https://www.ncbi.nlm.nih.gov/pubmed/24690257) | metadata signals extractable PGX data (ABCB1, PK/PD-context) |
 
-<sub>queue written 2026-10-22 10:23 UTC</sub>
+<sub>queue written 2026-12-07 06:28 UTC</sub>
 
 ## Screened and excluded
 
@@ -90,6 +91,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Nakata_2007 | not_relevant | 0 | 0 | The paper reports in vitro metabolism and efficacy of EFdA in standard cell lines without examining the impact of any specific gene variant or genotype. |
 | popPK | Paci_2026 | irrelevant | 0 | 0 | The paper describes a general drug delivery device and does not contain pharmacokinetic parameters for islatravir. |
 | popPK | Parang_2020 | irrelevant | 0 | 0 | The study evaluates the antiviral activity of remdesivir and other NRTIs (including EFdA) against HCoV-229E in vitro, but does not report any pharmacokinetic parameters or data for islatravir. |
+| popPK | Selvaggio_2024_PAGE | relevant | 9 | 2 | The paper describes a PBPK model for islatravir in rats and humans, but specific numeric disposition parameters (CL, V, etc.) are not listed in the evidence, only simulated concentration targets and accumulation ratios. |
 | popPK | Tompkins_2025 | irrelevant | 1 | 0 | This paper describes the development of a data repository and minimum information standards for pharmacokinetic studies, without reporting specific quantitative PK parameter values for islatravir. |
 | popPK | Vanangamudi_2023 | irrelevant | 0 | 0 | The paper is a review of Non-Nucleoside Reverse Transcriptase Inhibitors (NNRTIs) and does not contain pharmacokinetic data for islatravir (an NRTI). |
 | PGx | VanderVeen_2026 | not_relevant | 0 | 0 | The paper analyzes HIV resistance mutations in a single patient and does not report on human gene variants affecting pharmacokinetics or pharmacodynamics. |

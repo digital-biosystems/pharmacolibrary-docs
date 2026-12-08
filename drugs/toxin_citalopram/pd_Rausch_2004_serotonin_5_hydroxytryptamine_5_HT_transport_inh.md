@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper does not provide sufficient detail to determine the pharmacodynamic mechanism or potency parameters for citalopram's effect on serotonin transport inhibition. No key rate or potency values are stated in the available excerpts.
+> The paper does not specify the pharmacodynamic mechanism or key potency parameters for citalopram's inhibition of serotonin transport. No quantitative model details are available in the provided excerpts.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Rausch_2004`
 - **model family:** `unknown`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcitalopram%5D%20pd_Rausch_2004_serotonin_5_hydroxytryptamine_5_HT_transport_inh&body=Drug%3A%20citalopram%0ARecord%3A%20pd_Rausch_2004_serotonin_5_hydroxytryptamine_5_HT_transport_inh%0APaper%3A%20Rausch_2004%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_citalopram/pd_Rausch_2004_serotonin_5_hydroxytryptamine_5_HT_transport_inh%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcitalopram%5D%20pd_Rausch_2004_serotonin_5_hydroxytryptamine_5_HT_transport_inh&amp;body=Drug%3A%20citalopram%0ARecord%3A%20pd_Rausch_2004_serotonin_5_hydroxytryptamine_5_HT_transport_inh%0APaper%3A%20Rausch_2004%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_citalopram%2Fpd_Rausch_2004_serotonin_5_hydroxytryptamine_5_HT_transport_inh%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Citalopram](drugs/toxin_citalopram/)</sub>

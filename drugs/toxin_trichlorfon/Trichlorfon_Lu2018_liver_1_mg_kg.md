@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Trichlorfon&quot;,&quot;href&quot;:&quot;drugs/toxin_trichlorfon/&quot;},{&quot;label&quot;:&quot;Lu_2018 \u00b7 liver_1_mg_kg&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Trichlorfon_Unni1994_reference&quot;,&quot;label&quot;:&quot;Unni_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trichlorfon/Trichlorfon_Unni1994_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trichlorfon_Woo2021_reference&quot;,&quot;label&quot;:&quot;Woo_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trichlorfon/Trichlorfon_Woo2021_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Trichlorfon_Unni1994_reference&quot;,&quot;label&quot;:&quot;Unni_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trichlorfon/Trichlorfon_Unni1994_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trichlorfon_Woo2021_reference&quot;,&quot;label&quot;:&quot;Woo_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trichlorfon/Trichlorfon_Woo2021_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Trichlorfon was rejected because its peak concentration, Cmax 24.912 μg/g, and elimination rate constant, kel 0.583 h, have incompatible units.
 
 <div class="pk-model-meta" hidden drug="Trichlorfon" model-id="Trichlorfon_Lu2018_liver_1_mg_kg" status="rejected" stale="false" population="Carassius auratus gibelio" measured-compound="Trichlorfon" parameterization="mechanistic" topology="1C"></div>
 
@@ -58,7 +58,13 @@ Lu J, Zhang M, Lu L. Tissue Metabolism, Hematotoxicity, and Hepatotoxicity of Tr
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**Trichlorfon was rejected because its peak concentration, Cmax 24.912 μg/g, and elimination rate constant, kel 0.583 h, have incompatible units.**
+
+Cmax is reported in μg/g, a mass-per-mass unit, although concentration requires mass per volume. The elimination rate constant kel is reported in h, a time unit, rather than inverse time. A reported unit could not be converted to SI, but the record does not identify which parameter had that unit. Extracted — trichlorfon: Cmax 24.9 μg/g, tmax 2.65 h, t1/2α 0.123 h, t1/2ka 1.81 h, kel 0.583 h, CL 10.5 L/h⋅kg, AUC 191 μg/L⋅h, kabs 0.383 1/h.
+
+<sub>reviewed by gpt-6-luna</sub>
 
 ### All parameter columns
 

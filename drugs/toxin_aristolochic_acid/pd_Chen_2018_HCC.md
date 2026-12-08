@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Aristolochic acid&quot;,&quot;href&quot;:&quot;drugs/toxin_aristolochic_acid/&quot;},{&quot;label&quot;:&quot;Chen_2018 \u00b7 PD hepatocellular carcinoma&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;AristolochicAcid_Huang2025_dosage_100_mg_kg&quot;,&quot;label&quot;:&quot;Huang_2025_dosage_100_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aristolochic_acid/AristolochicAcid_Huang2025_dosage_100_mg_kg.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AristolochicAcid_Huang2025_dosage_10_mg_kg&quot;,&quot;label&quot;:&quot;Huang_2025_dosage_10_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aristolochic_acid/AristolochicAcid_Huang2025_dosage_10_mg_kg.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AristolochicAcid_Huang2025_dosage_30_mg_kg&quot;,&quot;label&quot;:&quot;Huang_2025_dosage_30_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aristolochic_acid/AristolochicAcid_Huang2025_dosage_30_mg_kg.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;AristolochicAcid_Huang2025_dosage_100_mg_kg&quot;,&quot;label&quot;:&quot;Huang_2025_dosage_100_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aristolochic_acid/AristolochicAcid_Huang2025_dosage_100_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AristolochicAcid_Huang2025_dosage_10_mg_kg&quot;,&quot;label&quot;:&quot;Huang_2025_dosage_10_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aristolochic_acid/AristolochicAcid_Huang2025_dosage_10_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AristolochicAcid_Huang2025_dosage_30_mg_kg&quot;,&quot;label&quot;:&quot;Huang_2025_dosage_30_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aristolochic_acid/AristolochicAcid_Huang2025_dosage_30_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # hepatocellular carcinoma — PD  <span class="pk-badge pk-badge--orange">Needs review</span>
@@ -17,6 +17,10 @@
 **As extracted:** Aristolochic acid (the dose) drives hepatocellular carcinoma: time-to-event model.
 
 **Model:** No model was generated from this record.
+
+> Aristolochic acid dose (mg) is associated with time to hepatocellular carcinoma, with adjusted hazard ratios of 1.13, 1.21, 1.37, and 1.61. The excerpt does not state the pharmacologic mechanism or provide potency or rate parameters.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
 
 - **paper:** `Chen_2018`
 - **model family:** `tte`
@@ -54,6 +58,7 @@ Chen CJ et al., Herbal medicine containing aristolochic…, International journa
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

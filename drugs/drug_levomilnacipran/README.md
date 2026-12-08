@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N06A&quot;,&quot;href&quot;:&quot;atc/N06A.md&quot;},{&quot;label&quot;:&quot;levomilnacipran&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Levomilnacipran_Carrothers2013_reference&quot;,&quot;label&quot;:&quot;Carrothers_2013_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_levomilnacipran/Levomilnacipran_Carrothers2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # levomilnacipran
 
@@ -14,14 +15,31 @@ The medication is administered orally in capsule form. It is authorised for medi
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q6535779](https://www.wikidata.org/wiki/Q6535779), [Wikipedia](https://en.wikipedia.org/wiki/Levomilnacipran?oldid=1373241809) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| levomilnacipran | parent | 246.348 | C15H22N2O | DrugBank | [6917779](https://pubchem.ncbi.nlm.nih.gov/compound/6917779) | Carrothers_2013_ACoP |
+
+## Start here
+
+> **Carrothers_2013_ACoP_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy subjects and patients with major depressive disorder. [Run it in the simulator](drugs/drug_levomilnacipran/Levomilnacipran_Carrothers2013_reference.md?tab=Simulation) · [record](drugs/drug_levomilnacipran/Levomilnacipran_Carrothers2013_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Carrothers_2013_ACoP_reference](drugs/drug_levomilnacipran/Levomilnacipran_Carrothers2013_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Timothy J Carrothers et al., Population Pharmacokinetic Model for Le… (2013) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Carrothers_2014_ACoP_3_MADRS_CR](drugs/drug_levomilnacipran/pd_Carrothers_2014_ACoP_3_MADRS_CR.md) | Montgomery-Åsberg Depression Rating Scale, Clinician Rated (MADRS-CR) score ← levomilnacipran · direct linear effect | — | Carrothers et al., Relationship of Levomilnacipran Exposur… (2014) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Chun_2025_pain](drugs/drug_levomilnacipran/pd_Chun_2025_pain.md) | pain ← (1R,2R)-M1 · direct Emax (saturable) effect | — | Chun D et al., Enhanced Sensitivity to Tramadol in Dia…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.13315](https://doi.org/10.1002/psp4.13315) |
 
 ## Pharmacogenomics (PGx)
@@ -53,24 +71,25 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 02:06 | 0:04 | 0/0/0 | 0/1/0 | 0/0/5 | 4,260/133 | einfracz / qwen3.8-27b | 13 | 3/7 | 5/0 | 0 |
+| 2026-12-07 19:33 | 0:43 | 1/0/0 | 1/1/0 | 0/0/5 | 5,139/4,305 | einfracz / qwen3.8-27b | 13 | 3/7 | 5/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 60 matched, 42 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 1  ·  **relevant:** 1
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Carrothers_2013_ACoP.pdf` | Timothy J Carrothers et al., Population Pharmacokinetic Model for Le… (2013) | popPK | 10 |  |  | The paper provides a population pharmacokinetic model for levomilnacipran in humans with all key parameter estimates (CL/F, Vc/F, Ka, Tlag) explicitly listed in Table 1. |
 | `Bundgaard_2016.pdf` | Bundgaard C et al., P-glycoprotein differentially affects e…, Neuropharmacology (2016) | pd | 5 | [10.1016/j.neuropharm.2015.12.009](https://doi.org/10.1016/j.neuropharm.2015.12.009) | [26700248](https://www.ncbi.nlm.nih.gov/pubmed/26700248) | metadata signals extractable PD data (EC50) |
 
-<sub>queue written 2026-11-24 02:06 UTC</sub>
+<sub>queue written 2026-12-07 16:48 UTC</sub>
 
 ## Screened and excluded
 
@@ -170,5 +189,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevomilnacipran%5D&body=Drug%3A%20levomilnacipran%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_levomilnacipran/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevomilnacipran%5D&amp;body=Drug%3A%20levomilnacipran%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levomilnacipran%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 16:48 UTC</sub>

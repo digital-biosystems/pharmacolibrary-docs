@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 1.00).">human + animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Convallatoxin’s Km of 1.1 mM is an affinity measure, not a kinetic exposure quantity, so the record lacked a half-life, rate constant, volume, or clearance.
 
 <div class="pk-model-meta" hidden drug="Convallatoxin" model-id="Convallatoxin_Gozalpour2014_reference" status="rejected" stale="false" population="rats in vivo; human P-glycoprotein-overexpressing HEK293 membrane vesicles" measured-compound="Convallatoxin" parameterization="mechanistic" topology="1C"></div>
 
@@ -48,7 +48,13 @@ Gozalpour E, Greupink R, Bilos A, Verweij V, van den Heuvel JJ, Masereeuw R et a
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**Convallatoxin’s Km of 1.1 mM is an affinity measure, not a kinetic exposure quantity, so the record lacked a half-life, rate constant, volume, or clearance.**
+
+Km describes enzyme affinity for its substrate; its mM unit is an amount-concentration unit, conflicting with the required mass-concentration dimension. Only the abstract was read, so reported summary statistics stood in for a fitted model. Extracted — convallatoxin: Km 1.1 mM.
+
+<sub>reviewed by gpt-6-luna</sub>
 
 ### All parameter columns
 

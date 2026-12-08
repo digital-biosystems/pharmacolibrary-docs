@@ -22,8 +22,8 @@ Itraconazole is a triazole antifungal medication used to treat various fungal in
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
 | fosravuconazole | metabolite | 547.473 | C23H20F2N5O5PS | PubChem | [9807507](https://pubchem.ncbi.nlm.nih.gov/compound/9807507) | Chu_2025 |
-| hydroxyitraconazole | metabolite | 721.64 | C35H38Cl2N8O5 | PubChem | [108222](https://pubchem.ncbi.nlm.nih.gov/compound/108222) | Chu_2025 |
-| itraconazole, hydroxyitraconazole | metabolite | 705.641 | C35H38Cl2N8O4 | PubChem | [55283](https://pubchem.ncbi.nlm.nih.gov/compound/55283) | Chu_2025 |
+| hydroxyitraconazole (hydroxy-itraconazole) | metabolite | 721.64 | C35H38Cl2N8O5 | PubChem | [108222](https://pubchem.ncbi.nlm.nih.gov/compound/108222) | Chu_2025, Jansen_2022_PAGE |
+| itraconazole, hydroxyitraconazole (itraconazole) | metabolite | 705.641 | C35H38Cl2N8O4 | PubChem | [55283](https://pubchem.ncbi.nlm.nih.gov/compound/55283) | Chu_2025, Jansen_2022_PAGE |
 | ravuconazole | metabolite | 437.468 | C22H17F2N5OS | PubChem | [467825](https://pubchem.ncbi.nlm.nih.gov/compound/467825) | Chu_2025 |
 
 ## Start here
@@ -32,11 +32,18 @@ Itraconazole is a triazole antifungal medication used to treat various fungal in
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Jansen_2022_PAGE · CL</text><circle cx="288.0" cy="30.0" r="4" fill="#ef6c00"><title>Jansen_2022_PAGE · CL: 3.63 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Comisar_2025 · CL/F</text><circle cx="431.9" cy="46.0" r="4" fill="#ef6c00"><title>Comisar_2025 · CL/F: 24.1 L/h</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a non-compartmental / descriptive PK analysis,…</sub> | [Comisar_2025_reference](drugs/drug_itraconazole/Itraconazole_Comisar2025_reference.md) | ▶ model + simulator | 2-compartment, oral | 5 | Comisar CM et al., Population Pharmacokinetic Modeling of…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.70051](https://doi.org/10.1002/psp4.70051) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Jansen_2022_PAGE_reference](drugs/drug_itraconazole/Itraconazole_Jansen2022_reference.md) | — | parent + metabolite (no model) | 3 | Anouk M.E. Jansen et al., Population pharmacokinetics of itracona…, PAGE (2022) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Chu_2025_reference](drugs/drug_itraconazole/Itraconazole_Chu2025_reference.md) | — | general linear (no model) | 8 (+2 cov.) | Chu WY et al., Pharmacokinetics and Pharmacodynamics o…, The Journal of infectious d… (2025) | [10.1093/infdis/jiaf279](https://doi.org/10.1093/infdis/jiaf279) |
 
 ## Pharmacodynamics (PD)
@@ -57,34 +64,54 @@ Itraconazole is a triazole antifungal medication used to treat various fungal in
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:35 | 0:01 | 1/1/0 | 1/0/0 | 0/0/0 | 1,988/69 | einfracz / qwen3.8-27b | 10 | 2/8 | 10/0 | 0 |
+| 2026-12-07 17:59 | 0:00 | 2/1/0 | 1/0/0 | 0/0/0 | 1,080/75 | einfracz / qwen3.8-27b | 10 | 2/8 | 10/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 76 matched, 20 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Back_2017_PAGE.pdf` | Hyun-moon Back et al., Development of a Semi-mechanistic absor…, PAGE (2017) | popPK | 9 |  |  | The study develops a population PK/PBPK model for itraconazole in humans, but specific numeric parameter values (CL, V, Q, ka) are not explicitly listed in the provided evidence text. |
+
+<sub>queue written 2026-12-07 17:59 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Back_2017_PAGE | relevant | 9 | 3 | The study develops a population PK/PBPK model for itraconazole in humans, but specific numeric parameter values (CL, V, Q, ka) are not explicitly listed in the provided evidence text. |
 | popPK | Castillo_2025_PAGE | irrelevant | 2 | 0 | This is a PBPK simulation study comparing dosing strategies (BWT vs BSA) and reports only AUC comparability percentages, not quantitative PK parameters like clearance or volume. |
+| popPK | Cleary_2022_PAGE | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of basmisanil, with itraconazole serving only as a CYP3A inhibitor comparator in drug-drug interaction analysis, and no PK parameters for itraconazole are reported. |
+| PGx | Cleary_2022_PAGE | not_relevant | 0 | 0 | The paper reports pharmacokinetic modeling of a drug-drug interaction (basmisanil and itraconazole) and does not investigate the effect of gene variants on PK parameters. |
 | popPK | DiazDeLeonOrtega_2026_PAGE | irrelevant | 1 | 0 | The study is a PBPK DDI simulation where itraconazole is a victim co-administered drug, not a PK study reporting intrinsic disposition parameters for itraconazole. |
 | popPK | Fuhr_2022 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of felodipine (a CYP3A4 substrate), where itraconazole is used only as a perpetrator drug for drug-drug interaction modeling, not as the subject drug. |
+| popPK | Fuhr_2022_PAGE | irrelevant | 2 | 0 | Itraconazole is used only as a victim drug to validate a grapefruit juice PBPK interaction model, with no specific quantitative PK parameters (CL, V, etc.) for itraconazole reported in the text. |
 | popPK | Hagihara_2011 | irrelevant | 2 | 0 | The study reports pharmacokinetic descriptors (AUC, Cmax, Cmin) rather than standard disposition parameters like clearance, volume of distribution, or half-life, and the specific numeric values for these descriptors are not provided in the evidence text. |
+| popPK | Howgate_2017_PAGE | irrelevant | 0 | 0 | The study focuses on P-gp inhibition of digoxin (victim drug) and uses itraconazole only as a perpetrator compound to discuss DDI model parameters (Ki), not to report itraconazole's pharmacokinetic parameters (CL, V, etc.). |
 | popPK | Iga_2017 | irrelevant | 1 | 0 | The paper is a review of DDI prediction methods where itraconazole is mentioned as a perpetrator/inhibitor (comparator) for other drugs like midazolam, not as the subject drug for which PK parameters are being reported. |
 | popPK | Jaminion_2020 | irrelevant | 1 | 0 | Itraconazole is used only as a co-administered inhibitor for a DDI study on basmisanil, with no report of itraconazole's own quantitative disposition parameters. |
 | popPK | Jansen_2023 | relevant | 10 | 2 | The paper describes a population PK model for itraconazole, but the specific numeric parameter estimates are in Table 2 which is not included in the provided evidence. |
 | popPK | Junkert_2024 | irrelevant | 0 | 0 | The study is a scoping review of ciprofloxacin pharmacokinetics, and itraconazole is only mentioned as a co-administered drug interaction. |
 | popPK | Kilford_2025_PAGE | irrelevant | 0 | 0 | Itraconazole is included only as a modulator/probe inhibitor in a general network-based PBPK model development study, not as the subject of a dedicated pharmacokinetic analysis reporting its specific disposition parameters. |
 | PGx | Kilford_2025_PAGE | not_relevant | 0 | 0 | The paper focuses on PBPK modeling for drug-drug interactions and does not report any pharmacogenomic effects (gene variants) on itraconazole PK or PD parameters. |
+| popPK | Lang_2021_PAGE | irrelevant | 0 | 0 | The study focuses on dabigatran, with itraconazole serving only as a co-administered P-gp inhibitor for drug-drug interaction modeling, not as the subject of PK parameter estimation. |
+| popPK | LunaPrietoGarcia_2019_PAGE | relevant | 8 | 2 | This is a PBPK modeling study for itraconazole, but the specific quantitative parameter values (clearance, volume, etc.) are not listed in the text, only model performance metrics (f1, fold error). |
+| popPK | Plait_2022_PAGE | irrelevant | 0 | 0 | Itraconazole is used as a probe drug (CYP3A4 inhibitor) to assess the DDI potential of an undisclosed "new compound," not as the subject of PK parameter extraction. |
+| PGx | Plait_2022_PAGE | not_relevant | 0 | 0 | The paper models DDI via CYP3A4 enzyme activity modulation, not the effect of a specific human gene variant/genotype on pharmacokinetics. |
 | popPK | Varghese_2022 | irrelevant | 0 | 0 | The study is an in-vitro virology investigation of posaconazole's antiviral mechanism; itraconazole is only a comparative agent, and no pharmacokinetic parameters are reported. |
+| popPK | Yang_2022_PAGE | relevant | 5 | 2 | The paper presents a PBPK model for itraconazole but reports derived exposure changes (percentage reductions) rather than explicit numeric values for standard PK parameters like CL, V, or Ka. |
 
 
 </details>
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bitraconazole%5D&amp;body=Drug%3A%20itraconazole%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_itraconazole%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 12:32 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 10:31 UTC</sub>

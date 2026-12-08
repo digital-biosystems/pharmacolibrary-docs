@@ -41,7 +41,7 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:10 | 0:43 | 1/0/0 | 0/0/0 | 0/0/0 | 21,105/7,046 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 18:49 | 0:01 | 1/0/0 | 0/0/0 | 0/0/0 | 1,183/80 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -50,20 +50,12 @@
 - **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `PillayFuentesLorente_2025_PAGE.pdf` | Veshni Pillay-Fuentes Lorente et al., Population pharmacokinetics of colistim…, PAGE (2025) | popPK | 10 |  |  | The paper reports a population PK model for colistimethate sodium in humans with clear numeric values for clearance, volume, and intercompartmental clearance provided in the text. |
-
-<sub>queue written 2026-12-07 02:09 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Bouchene_2013_ACoP | relevant | 10 | 1 | The paper reports a whole-body PBPK model for CMS in humans and animals, but the specific numeric parameter values are located in Table 1 which is not included in the provided evidence. |
+| popPK | Kristoffersson_2016_PAGE | irrelevant | 2 | 0 | The paper describes a sparse sampling design and evaluates the precision of parameter estimates (e.g., reduction in uncertainty) rather than reporting quantitative population pharmacokinetic parameter values (population CL, V, etc.) for colistimethate. |
 | popPK | PillayfuentesLorente_2026_PAGE | irrelevant | 2 | 0 | This is a simulation-based study optimizing sampling design; it does not report new quantitative PK parameter values (CL, V, etc.) for colistimethate sodium, only biases and precision of estimation. |
 
 

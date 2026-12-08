@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> The record indicates that p,p'-DDE acts on fasting plasma glucose via a linear stimulation mechanism, but because no full text is available, the paper does not describe the specific pharmacodynamic mechanism or provide key potency and rate values such as Emax, IC50, or ke0.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Han_2020`
 - **model family:** `linear`
 - **driver:** `not_resolved`

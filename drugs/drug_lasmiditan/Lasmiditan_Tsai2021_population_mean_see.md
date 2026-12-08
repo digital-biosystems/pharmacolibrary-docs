@@ -1,13 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N02C&quot;,&quot;href&quot;:&quot;atc/N02C.md&quot;},{&quot;label&quot;:&quot;lasmiditan&quot;,&quot;href&quot;:&quot;drugs/drug_lasmiditan/&quot;},{&quot;label&quot;:&quot;Tsai_2021 \u00b7 population_mean_see&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv&quot;,&quot;label&quot;:&quot;Tsai_2021_lasmiditan_geometric_mean_cv&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lasmiditan/Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv&quot;,&quot;label&quot;:&quot;Tsai_2021_lasmiditan_geometric_mean_cv&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lasmiditan/Lasmiditan_Tsai2021_lasmiditan_geometric_mean_cv.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lasmiditan_Tsai2021_population_mean_see&quot;,&quot;label&quot;:&quot;Tsai_2021_population_mean_see&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lasmiditan/Lasmiditan_Tsai2021_population_mean_see.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # lasmiditan — `Lasmiditan_Tsai2021_population_mean_see`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> MTT has no unit; the model does not reproduce the paper's terminal half-life (model/paper ratio 0.423).
+> The model does not reproduce the paper's terminal half-life (paper 4, model 5.14); the covariate scenarios were not simulated (+1 more).
 
 <div class="pk-model-meta" hidden drug="lasmiditan" model-id="Lasmiditan_Tsai2021_population_mean_see" status="needs_review" stale="false" population="pediatric patients with migraine" measured-compound="lasmiditan" parameterization="apparent" topology="1C"></div>
 
@@ -23,15 +23,17 @@ Tsai M, Nery ESM, Kerr L, Khanna R, Komori M, Dennehy EB et al. Pharmacokinetics
 
 ## Model
 
-**Structure:** 1-compartment; no model was built for this record.  
-**Parameterization:** CL/F, Q/F, V/F, V2/F, V3/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 7 extracted, plus 2 covariate effects.  
-**Availability:** No model was generated from this record.
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
+**Parameterization:** CL/F, Q/F, V2/F, V3/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 6 extracted, plus 1 covariate effect.  
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_lasmiditan/Lasmiditan_Tsai2021_population_mean_see/Lasmiditan_Tsai2021_population_mean_see.svg" alt="Lasmiditan_Tsai2021_population_mean_see diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_lasmiditan cl_f_lasmiditan v2_f_lasmiditan q_f_lasmiditan v3_f_lasmiditan mtt_lasmiditan theta_q319_body_weight_lasmiditan theta_v2_f_body_weight_lasmiditan v_f_lasmiditan"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_lasmiditan cl_f_lasmiditan v2_f_lasmiditan q_f_lasmiditan v3_f_lasmiditan mtt_lasmiditan theta_q319_body_weight_lasmiditan"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -41,15 +43,17 @@ Tsai M, Nery ESM, Kerr L, Khanna R, Komori M, Dennehy EB et al. Pharmacokinetics
 | Q/F, L/h | Q/F | 21.2 | L/h |
 | V3/F, L | V3/F | 172 | L |
 | MTT, h | MTT | 0.436 | h |
-| theta_q319_body_weight | theta_q319_body_weight | 0.877 |  |
-| theta_v2_f_body_weight | theta_v2_f_body_weight | 1.15 | L |
-| Vz/F, L | V/F | 261.0 | L |
+| theta_q319_body_weight | theta_q319_body_weight | 1.15 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lasmiditan/Lasmiditan_Tsai2021_population_mean_see/Lasmiditan_Tsai2021_population_mean_see_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.571). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.571). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,13 +63,13 @@ Tsai M, Nery ESM, Kerr L, Khanna R, Komori M, Dennehy EB et al. Pharmacokinetics
 
 ### Reviewer guidance
 
-**MTT has no unit; the model does not reproduce the paper's terminal half-life (model/paper ratio 0.423).**
+**The model does not reproduce the paper's terminal half-life (paper 4, model 5.14); the covariate scenarios were not simulated (+1 more).**
 
-Without a unit the value cannot be converted, so the model cannot use it. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (MTT and theta_v2_f_body_weight), so that value has no SI equivalent. Extracted — lasmiditan: kabs 0.295 1/h, CL/F 107 L/h, V2/F 127 L, Q/F 21.2 L/h, V3/F 172 L, MTT 0.436 h, V/F 261 L.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — lasmiditan: kabs 0.295 1/h, CL/F 107 L/h, V2/F 127 L, Q/F 21.2 L/h, V3/F 172 L, MTT 0.436 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl/f].rse_percent`: this record has none, the second reading 22.7; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -76,10 +80,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 | V2/F, L | `Q82` · V2/F | 127 | L | 0.127 | m3 | l | exact (1) | Tab3:row3:col1 |
 | Q/F, L/h | `Q69` · Q/F | 21.2 | L/h | 5.889e-06 | m3/s | l/h | exact (1) | Tab3:row4:col1 |
 | V3/F, L | `Q78` · V3/F | 172 | L | 0.172 | m3 | l | exact (1) | Tab3:row5:col1 |
-| MTT, h | `Q81` · MTT | 0.436 | h |  |  | h | exact (1) | Tab3:row7:col1 |
-| theta_q319_body_weight | `Q900` · theta_q319_body_weight | 0.877 |  |  |  |  |  | Tab3:row8:col1 |
-| theta_v2_f_body_weight | `Q900` · theta_v2_f_body_weight | 1.15 | L |  |  |  |  | Tab3:row9:col1 |
-| Vz/F, L | `Q76` · V/F | 261.0 | L | 0.261 | m3 | L | review_gapfill (0.7) | Tsai_2021:review |
+| MTT, h | `Q81` · MTT | 0.436 | h | 1570 | s | h | exact (1) | Tab3:row7:col1 |
+| theta_q319_body_weight | `Q900` · theta_q319_body_weight | 1.15 |  |  |  |  |  | Tab3:row9:col1 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -88,16 +90,20 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 ## Departures & gaps
 
+**Deviations:**
+- `defaulted_parameters`: ['Tlag']
+- `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
+- `topology_from_parameters`: topology 1C but the record's peripheral parameters describe 2 compartment(s) — built as 2C
+
 **Interpretation flags:**
 - dropped unlinked row (NIL): 'Ntr' — extend the ontology if this is a real PK parameter (source ['Tab3:row6:col1'])
+- dropped unlinked row (NIL): 'Covariate for body weight on CL/Fb' — extend the ontology if this is a real PK parameter (source ['Tab3:row8:col1'])
 - covariate effect for Q319 has no base parameter row (kept as unattached equation-variable)
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=lasmiditan
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- structure disagreement: deterministic 1C vs LLM 2C — review compartment count
-- status held at "Needs review" — not promoted
+- structure disagreement: deterministic 1C vs LLM 3C — review compartment count
 - population split: 'population mean (%see)' subgroup of Tsai_2021 (paper reports 2 populations: lasmiditan geometric mean (cv%), population mean (%see))
-- gap-filled Q76 (V/F) from Tsai_2021's review values (primary lacked it)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
+- nonmem_v2_central: 'V2/F, L' read as the central volume and 'V3/F, L' as the peripheral one (ADVAN4 numbering, no V1/Vc reported)
 
 **Extraction notes:**
 - unparsed cell Tsai_2021_table_2:row4:col2 = '2590 (13.7)c'
@@ -140,25 +146,38 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Scholar closed-form checks:**
 
-| check | status | expected | obtained | ratio | tol | source |
+| check | status | expected | obtained | source |
+|---|---|---|---|---|
+| C0_has_structural_params | pass |  | 6 |  |
+| C0b_disposition_core | pass |  |  |  |
+| C0c_disposition_complete | pass |  |  |  |
+| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Tab3:row2:col1'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Tab3:row1:col1'] |
+| C5_dimension_Q69 | pass | [length] ** 3 / [time] |  | ['Tab3:row4:col1'] |
+| C5_dimension_Q78 | pass | [length] ** 3 |  | ['Tab3:row5:col1'] |
+| C5_dimension_Q81 | pass | [time] |  | ['Tab3:row7:col1'] |
+| C5_dimension_Q82 | pass | [length] ** 3 |  | ['Tab3:row3:col1'] |
+| C7_apparent_coherence | pass |  |  |  |
+| C8_topology | pass |  |  |  |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 107 L/h | ['Tab3:row2:col1'] |
+| C9_phys_window_Q82 | pass | volume within physiological range | 127 L | ['Tab3:row3:col1'] |
+
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
 |---|---|---|---|---|---|---|
-| C0_has_structural_params | pass |  | 7 |  |  |  |
-| C0b_disposition_core | pass |  |  |  |  |  |
-| C0c_disposition_complete | pass |  |  |  |  |  |
-| C1_half_life_beta | fail | 4 | 1.691 | 0.4228 | 0.25 | reported t½β |
-| C2_reference | pass |  |  |  |  |  |
-| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  |  |  | ['Tab3:row2:col1'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  |  |  | ['Tab3:row1:col1'] |
-| C5_dimension_Q69 | pass | [length] ** 3 / [time] |  |  |  | ['Tab3:row4:col1'] |
-| C5_dimension_Q76 | pass | [length] ** 3 |  |  |  | ['Tsai_2021:review'] |
-| C5_dimension_Q78 | pass | [length] ** 3 |  |  |  | ['Tab3:row5:col1'] |
-| C5_dimension_Q82 | pass | [length] ** 3 |  |  |  | ['Tab3:row3:col1'] |
-| C5_unit_missing_Q81 | fail | [time] | h |  |  | ['Tab3:row7:col1'] |
-| C7_apparent_coherence | pass |  |  |  |  |  |
-| C8_topology | pass |  |  |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 107 L/h |  |  | ['Tab3:row2:col1'] |
-| C9_phys_window_Q76 | pass | volume within physiological range | 261 L |  |  | ['Tsai_2021:review'] |
-| C9_phys_window_Q82 | pass | volume within physiological range | 127 L |  |  | ['Tab3:row3:col1'] |
+| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable |  | pass | C_central (measured=lasmiditan) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | fail | 1C → PK_1C* | PK_2C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_beta | reference | fail | 4 | 5.141 | 1.285 | reported 4.0 h→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 4 | 5.141 | 1.285 | reported 4.0 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 1.876 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | skipped |  | 1.876 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -173,20 +192,71 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_lasmiditan/Lasmiditan_Tsai2021_population_mean_see/Lasmiditan_Tsai2021_population_mean_see_modelica.zip" download>Lasmiditan_Tsai2021_population_mean_see_modelica.zip</a> <span class="pk-size">(4.9 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_lasmiditan/Lasmiditan_Tsai2021_population_mean_see/Lasmiditan_Tsai2021_population_mean_see_fmi.zip" download>Lasmiditan_Tsai2021_population_mean_see_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_lasmiditan/Lasmiditan_Tsai2021_population_mean_see/Lasmiditan_Tsai2021_population_mean_see_matlab.zip" download>Lasmiditan_Tsai2021_population_mean_see_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_lasmiditan/Lasmiditan_Tsai2021_population_mean_see/Lasmiditan_Tsai2021_population_mean_see_matlab_simbio.zip" download>Lasmiditan_Tsai2021_population_mean_see_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_lasmiditan/Lasmiditan_Tsai2021_population_mean_see/Lasmiditan_Tsai2021_population_mean_see_sbml.zip" download>Lasmiditan_Tsai2021_population_mean_see_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_lasmiditan/Lasmiditan_Tsai2021_population_mean_see/Lasmiditan_Tsai2021_population_mean_see_cellml.zip" download>Lasmiditan_Tsai2021_population_mean_see_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_lasmiditan/Lasmiditan_Tsai2021_population_mean_see/Lasmiditan_Tsai2021_population_mean_see_nlmixr2.zip" download>Lasmiditan_Tsai2021_population_mean_see_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
-<p>No model archives available.</p>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | compound | `MM` | 0.3774 | kg/mol |
+| input | dosing | `F` | 1 | 1 |
+| input | dosing | `Tlag` | 0 | s |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 0.0001 | kg |
+| input | model | `Cl` | 2.972e-05 | m3/s |
+| input | model | `VdPerKg` | 0.001814 | m3/kg |
+| input | model | `VdpPerKg` | 0.002457 | m3/kg |
+| input | model | `k12` | 5.889e-06 | m3/s |
+| input | model | `k21` | 5.889e-06 | m3/s |
+| input | model | `ka` | 8.194e-05 | 1/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `central.C` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Tsai M, Nery ESM, Kerr L, Khanna R, Komori M, Dennehy EB et al. Pharmacokinetics, Safety, and Tolerability of Lasmiditan in Pediatric Patients with Migraine. Clinical pharmacokinetics 60(6):819-828 (2021). [doi:10.1007/s40262-020-00966-z](https://doi.org/10.1007/s40262-020-00966-z)
+
+**This record:** Pharmacolibrary, model `Lasmiditan_Tsai2021_population_mean_see`. <https://pharmacolibrary.github.io/#/drugs/drug_lasmiditan/Lasmiditan_Tsai2021_population_mean_see>
+
+```bibtex
+@misc{pharmacolibrary_LasmiditanTsai2021populationmeansee,
+  title  = {{Pharmacolibrary model Lasmiditan_Tsai2021_population_mean_see}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_lasmiditan/Lasmiditan_Tsai2021_population_mean_see},
+  note   = {Parameters from doi:10.1007/s40262-020-00966-z},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 100 mg, single dose, first-order absorption (ka 0.295 /h, F 1). Doses in the paper: 100, 200 mg.
+
+<dbs-fmusim paramsurl="drugs/drug_lasmiditan/Lasmiditan_Tsai2021_population_mean_see/Lasmiditan_Tsai2021_population_mean_see_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_lasmiditan/Lasmiditan_Tsai2021_population_mean_see/Lasmiditan_Tsai2021_population_mean_see_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `Lasmiditan_Tsai2021_population_mean_see_params.json` · controls `Lasmiditan_Tsai2021_population_mean_see_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

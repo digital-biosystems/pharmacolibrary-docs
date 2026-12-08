@@ -48,7 +48,7 @@ Octreotide is a somatostatin analogue used to treat acromegaly, carcinoid syndro
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 09:49 | 18:48 | 2/1/0 | 2/0/0 | 0/0/0 | 712,235/24,480 | einfracz / qwen3.8-27b | 27 | 4/22 | 27/0 | 0 |
+| 2026-12-07 14:51 | 0:00 | 2/1/0 | 2/0/0 | 0/0/0 | 1,681/56 | einfracz / qwen3.8-27b | 27 | 4/22 | 27/0 | 0 |
 
 ## Coverage
 
@@ -56,20 +56,6 @@ Octreotide is a somatostatin analogue used to treat acromegaly, carcinoid syndro
 - **screened:** 3  ·  **relevant:** 3
 - **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Ma_2005.pdf` | Ma P et al., Pharmacokinetic-pharmacodynamic compari…, Clinical pharmacology and t… (2005) | popPK | 10 | [10.1016/j.clpt.2005.04.003](https://doi.org/10.1016/j.clpt.2005.04.003) | [16003295](https://pubmed.ncbi.nlm.nih.gov/16003295) | The paper reports quantitative PK parameters (clearance 15.8 L/h, half-life 2.3 h) for octreotide in the abstract. |
-| `Zhou_2000.pdf` | Zhou H et al., Population PK and PK/PD modelling of mi…, British journal of clinical… (2000) | popPK | 10 | [10.1046/j.1365-2125.2000.00297.x](https://doi.org/10.1046/j.1365-2125.2000.00297.x) | [11136293](https://pubmed.ncbi.nlm.nih.gov/11136293) | The paper is a population PK study of octreotide in humans, but while specific rate constants (Ke, KIR, KSR) are provided in the abstract, the central parameters (Clearance, Volume of Distribution) are described qualitatively with respect to covariates without explicit numeric values in the text. |
-| `Comets_1999.pdf` | Comets E et al., Nonparametric analysis of the absorptio…, Journal of controlled relea… (1999) | popPK | 9 | [10.1016/s0168-3659(98)00194-1](https://doi.org/10.1016/s0168-3659(98)00194-1) | [10332054](https://pubmed.ncbi.nlm.nih.gov/10332054) | The study reports a two-compartment PK model for octreotide in rabbits, but specific numeric parameter values (CL, V, ka) are not provided in the evidence text. |
-| `Ding_2004.pdf` | Ding JS et al., [Determination of octreotide in human p…, Yao xue xue bao = Acta phar… (2004) | popPK | 9 |  | [15493847](https://pubmed.ncbi.nlm.nih.gov/15493847) | The study reports quantitative pharmacokinetic parameters (Cmax, Tmax, T1/2, AUC) for octreotide in humans using a one-compartment model. |
-| `Daddabbo_1995.pdf` | D'addabbo A et al., Description of a multicompartmental mod…, The quarterly journal of nu… (1995) | popPK | 8 |  | [9002758](https://pubmed.ncbi.nlm.nih.gov/9002758) | The paper describes a compartmental PK model for a radiolabeled octreotide analogue in humans, but no specific numeric parameter values (CL, V, etc.) are provided in the evidence text. |
-
-<sub>queue written 2026-10-07 09:41 UTC</sub>
 
 ## Screened and excluded
 
@@ -103,6 +89,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Jaquet_2005 | irrelevant | 0 | 0 | The study is an in vitro pharmacodynamic assay measuring hormone suppression in tumor cell cultures, not a pharmacokinetic study, and octreotide is used only as a comparator. |
 | popPK | Jaquet_2005_2 | irrelevant | 0 | 0 | The study is an in vitro investigation of drug efficacy (GH suppression) in cell cultures, not a pharmacokinetic study, and reports no disposition parameters. |
 | popPK | Kapralos_2021 | relevant | 10 | 4 | The paper reports a population PK model for octreotide LAR, but the specific numeric values for clearance (CL) and volume (V) are explicitly stated to be in Table S1 (supplementary material), which is not provided in the evidence; only ka, AUC, and Cmax values are visible. |
+| popPK | Kapralos_2021_PAGE | irrelevant | 9 | 0 | The paper describes a population PK model for octreotide LAR in humans, but the specific numeric parameter values (CL, V, ka, etc.) are not provided in the text, likely residing in figures or tables not included in the evidence. |
 | PGx | Kasuki_2016 | not_relevant | 2 | 10 | The study investigates gene variants (d3GHR) for the drug pegvisomant, not octreotide, and reports no pharmacokinetic or pharmacodynamic effects on octreotide. |
 | popPK | Kidd_2006 | irrelevant | 0 | 0 | The study is an in-vitro functional characterization of enterochromaffin cells using octreotide as an inhibitory ligand, not a pharmacokinetic study. |
 | popPK | Lambert_2022 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of the radiopharmaceutical 177Lu-Dotatate, not octreotide. |
@@ -140,6 +127,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Tian_2016 | irrelevant | 1 | 1 | The study is a methodological paper on bioequivalence testing in dogs for octreotide that reports only AUCs and confidence intervals, lacking the compartmental PK parameters (CL, V, Q, ka) required for the extraction. |
 | PGx | Tiberg_2015 | not_relevant | 0 | 0 | The paper reports pharmacokinetics and pharmacodynamics of octreotide depot formulations in healthy volunteers but contains no data on genetic variants or genotypes. |
 | popPK | Toffoletto_2016 | irrelevant | 0 | 0 | The study evaluates the pharmacokinetics of recombinant human growth hormone (r-hGH), using octreotide only as a suppressive agent to lower endogenous GH levels, rather than as the subject drug. |
+| popPK | Uster_2019_PAGE | irrelevant | 0 | 0 | The study concerns the pharmacokinetics of coagulation factor VIII in hemophilia A, not octreotide. |
 | popPK | Vasović_2026 | irrelevant | 0 | 0 | The paper is a general review on oral peptide delivery technologies and does not contain specific pharmacokinetic data or models for octreotide. |
 | PGx | Zhu_2014 | not_relevant | 0 | 0 | The paper investigates drug-drug interactions and cancer cell biology in vitro; it does not study pharmacogenomics (gene variants influencing drug PK/PD). |
 

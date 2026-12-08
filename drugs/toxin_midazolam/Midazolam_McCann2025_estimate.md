@@ -33,6 +33,8 @@ McCann S, Helfer VE, Balevic SJ, Muller WJ, van den Anker JN, Al-Uzri A et al. P
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_midazolam v1_midazolam q_midazolam v2_midazolam kabs_midazolam"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (L/h/70 kg) | CL | 14.9 | L/h/70 kg | 14 | 185.4 (9% RSE) |
@@ -40,6 +42,8 @@ McCann S, Helfer VE, Balevic SJ, Muller WJ, van den Anker JN, Al-Uzri A et al. P
 | Q (L/h/70 kg) | Q | 45.7 | L/h/70 kg | 23 |  |
 | V2 (L/70 kg) | V2 | 34.5 | L/70 kg | 17 |  |
 | Ka | kabs | 6.4 | h−1 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_midazolam/Midazolam_McCann2025_estimate/Midazolam_McCann2025_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -142,16 +146,18 @@ The model relies on default values for the absorption bioavailability and lag ti
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_midazolam/Midazolam_McCann2025_estimate/Midazolam_McCann2025_estimate_modelica.zip" download>Midazolam_McCann2025_estimate_modelica.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_midazolam/Midazolam_McCann2025_estimate/Midazolam_McCann2025_estimate_fmi.zip" download>Midazolam_McCann2025_estimate_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_midazolam/Midazolam_McCann2025_estimate/Midazolam_McCann2025_estimate_matlab.zip" download>Midazolam_McCann2025_estimate_matlab.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_midazolam/Midazolam_McCann2025_estimate/Midazolam_McCann2025_estimate_matlab_simbio.zip" download>Midazolam_McCann2025_estimate_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_midazolam/Midazolam_McCann2025_estimate/Midazolam_McCann2025_estimate_sbml.zip" download>Midazolam_McCann2025_estimate_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_midazolam/Midazolam_McCann2025_estimate/Midazolam_McCann2025_estimate_cellml.zip" download>Midazolam_McCann2025_estimate_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_midazolam/Midazolam_McCann2025_estimate/Midazolam_McCann2025_estimate_modelica.zip" download>Midazolam_McCann2025_estimate_modelica.zip</a> <span class="pk-size">(4.3 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_midazolam/Midazolam_McCann2025_estimate/Midazolam_McCann2025_estimate_fmi.zip" download>Midazolam_McCann2025_estimate_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_midazolam/Midazolam_McCann2025_estimate/Midazolam_McCann2025_estimate_matlab.zip" download>Midazolam_McCann2025_estimate_matlab.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-fail" title="Cmax and AUC against the .mo run in OpenModelica, tolerance 2 %">FAIL</span> <span class="pk-check-why">Cmax +1.74e+03 %, AUC +59.6 %</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_midazolam/Midazolam_McCann2025_estimate/Midazolam_McCann2025_estimate_matlab_simbio.zip" download>Midazolam_McCann2025_estimate_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_midazolam/Midazolam_McCann2025_estimate/Midazolam_McCann2025_estimate_sbml.zip" download>Midazolam_McCann2025_estimate_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-fail" title="Cmax and AUC against the .mo run in OpenModelica, tolerance 2 %">FAIL</span> <span class="pk-check-why">Cmax +1.75e+03 %, AUC +59.6 %</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_midazolam/Midazolam_McCann2025_estimate/Midazolam_McCann2025_estimate_cellml.zip" download>Midazolam_McCann2025_estimate_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-check pk-check-fail" title="Cmax and AUC against the .mo run in OpenModelica, tolerance 2 %">FAIL</span> <span class="pk-check-why">Cmax +1.75e+03 %, AUC +59.6 %</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-01).</p>
 </div></div>
 
 ## Model interface
@@ -168,8 +174,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 1.5e-05 | kg |
 | input | model | `Cl` | 4.139e-06 | m3/s |
 | input | model | `VdPerKg` | 8.7e-05 | m3/kg |
-| input | model | `k12` | 0.002084 | 1/s |
-| input | model | `k21` | 0.000368 | 1/s |
+| input | model | `k12` | 0.002084 | m3/s |
+| input | model | `k21` | 0.000368 | m3/s |
 | input | model | `ka` | 0.001778 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
@@ -208,5 +214,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmidazolam%5D%20Midazolam_McCann2025_estimate&body=Drug%3A%20midazolam%0ARecord%3A%20Midazolam_McCann2025_estimate%0APaper%3A%20McCann_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_midazolam/Midazolam_McCann2025_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmidazolam%5D%20Midazolam_McCann2025_estimate&amp;body=Drug%3A%20midazolam%0ARecord%3A%20Midazolam_McCann2025_estimate%0APaper%3A%20McCann_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_midazolam%2FMidazolam_McCann2025_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 09:26 UTC</sub>

@@ -13,9 +13,33 @@
 
 <p><small>Source: <a href="https://go.drugbank.com/drugs/DB17448">DrugBank DB17448</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></p>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| DM4 | metabolite | 780.371 | C38H54ClN3O10S | PubChem | [11686439](https://pubchem.ncbi.nlm.nih.gov/compound/11686439) | Pouzin_2022_PAGE |
+| MeDM4 | metabolite | — (mass units only) | — | — | — | — |
+| naked antibody | metabolite | — (mass units only) | — | — | — | — |
+| naked_antibody | metabolite | — (mass units only) | — | — | — | — |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Pouzin_2021_PAGE_reference](drugs/drug_tusamitamab_ravtansine/TusamitamabRavtansine_Pouzin2021_reference.md) | — | general linear (no model) | 0 | Clemence Pouzin et al., Integrated multiple analytes and semi-m…, PAGE (2021) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Pouzin_2022_PAGE_reference](drugs/drug_tusamitamab_ravtansine/TusamitamabRavtansine_Pouzin2022_reference.md) | — | general linear (no model) | 1 | Clemence Pouzin et al., Modelling approaches to support tusamit…, PAGE (2022) | — |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Cerou_2024_PAGE_PFS](drugs/drug_tusamitamab_ravtansine/pd_Cerou_2024_PAGE_PFS.md) | progression-free survival ← tusamitamab_ravtansine · time-to-event model | — | Marc Cerou et al., A novel drug disease model in oncology…, PAGE (2024) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Cerou_2024_PAGE_duration_of_corneal_event](drugs/drug_tusamitamab_ravtansine/pd_Cerou_2024_PAGE_duration_of_corneal_event.md) | duration of corneal event ← tusamitamab_ravtansine · direct linear effect | — | Marc Cerou et al., A novel drug disease model in oncology…, PAGE (2024) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Cerou_2024_PAGE_duration_of_noncorneal_event](drugs/drug_tusamitamab_ravtansine/pd_Cerou_2024_PAGE_duration_of_noncorneal_event.md) | duration of noncorneal event ← tusamitamab_ravtansine · direct linear effect | — | Marc Cerou et al., A novel drug disease model in oncology…, PAGE (2024) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Cerou_2024_PAGE_risk_of_corneal_event](drugs/drug_tusamitamab_ravtansine/pd_Cerou_2024_PAGE_risk_of_corneal_event.md) | risk of corneal event ← tusamitamab_ravtansine · time-to-event model | — | Marc Cerou et al., A novel drug disease model in oncology…, PAGE (2024) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Cerou_2024_PAGE_risk_of_noncorneal_event](drugs/drug_tusamitamab_ravtansine/pd_Cerou_2024_PAGE_risk_of_noncorneal_event.md) | risk of noncorneal event ← tusamitamab_ravtansine · time-to-event model | — | Marc Cerou et al., A novel drug disease model in oncology…, PAGE (2024) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -29,13 +53,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 17:04 | 0:00 | 0/0/0 | 0/0/0 | 0/0/0 | 1,342/78 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 13:00 | 1:07 | 0/2/0 | 5/0/0 | 0/0/0 | 10,549/8,820 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -44,14 +68,15 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Pouzin_2022_WCoP.pdf` | Clémence Pouzin et al., Population pharmacokinetics modeling of…, CPT: Pharmacometrics & Syst… (2022) | popPK | 10 |  |  | The paper describes a population PK model for tusamitamab ravtansine, but the specific numeric parameter values are not provided in the text, tables, or evidence (only qualitative results and figure descriptions are given). |
+| `Pouzin_2021_PAGE.pdf` | Clemence Pouzin et al., Integrated multiple analytes and semi-m…, PAGE (2021) | popPK | 10 |  |  | The paper reports a population PK model for tusamitamab ravtansine with specific numeric values for clearance (CL), volumes (V), and deconjugation rates directly in the text. |
 
-<sub>queue written 2026-12-06 17:04 UTC</sub>
+<sub>queue written 2026-12-07 12:59 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Cerou_2024_PAGE | irrelevant | 0 | 0 | The paper focuses on a disease outcome model (PFS/AE) and does not report quantitative PK parameter values (CL, V, Q, ka) for tusamitamab ravtansine. |
 | popPK | Pouzin_2022_WCoP | relevant | 10 | 0 | The paper describes a population PK model for tusamitamab ravtansine, but the specific numeric parameter values are not provided in the text, tables, or evidence (only qualitative results and figure descriptions are given). |
 
 
@@ -59,4 +84,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btusamitamab_ravtansine%5D&amp;body=Drug%3A%20tusamitamab_ravtansine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tusamitamab_ravtansine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 12:59 UTC</sub>

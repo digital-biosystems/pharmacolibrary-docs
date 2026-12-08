@@ -14,9 +14,32 @@ Sonidegib is a Hedgehog pathway inhibitor used to treat basal-cell carcinoma of 
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q22075856](https://www.wikidata.org/wiki/Q22075856), [Wikipedia](https://en.wikipedia.org/wiki/Sonidegib?oldid=1372709097) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| sonidegib | parent | 485.507 | C26H26F3N3O3 | DrugBank | [24775005](https://pubchem.ncbi.nlm.nih.gov/compound/24775005) | Goel_2016 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Goel_2016_nlmixr2lib](drugs/drug_sonidegib/Sonidegib_Goel2016_nlmixr2lib.md) | — | 2-compartment (no model) | 6 | Goel V et al., Population pharmacokinetics of sonidegi…, Cancer chemotherapy and pha… (2016) | [10.1007/s00280-016-2982-1](https://doi.org/10.1007/s00280-016-2982-1) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=sonidegib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: SMO (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -30,13 +53,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 21:41 | 0:10 | 0/0/0 | 0/0/0 | 0/0/0 | 6,104/266 | einfracz / qwen3.8-27b | 1 | 1/0 | 0/1 | 0 |
+| 2026-10-06 21:41 | 0:10 | 1/0/0 | 0/0/0 | 0/0/0 | 6,104/266 | einfracz / qwen3.8-27b | 1 | 1/0 | 0/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 3 matched, 3 returned
 - **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -61,5 +84,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsonidegib%5D&body=Drug%3A%20sonidegib%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_sonidegib/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsonidegib%5D&amp;body=Drug%3A%20sonidegib%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sonidegib%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-10-06 21:41 UTC</sub>

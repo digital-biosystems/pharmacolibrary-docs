@@ -29,11 +29,15 @@ Brussee JM, Yeo TW, Lampah DA, Anstey NM, Duffull SB. Pharmacokinetic-Pharmacody
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_l_arginine v1_l_arginine v2_l_arginine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (liters/h) a | CL | 30.3 | liters/h |
 | V1 (liters) b | V1 | 26.6 | liters |
 | V2 (liters) c | V2 | 80.1 | liters |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_l_arginine/LArginine_Brussee2016_reference/LArginine_Brussee2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -111,5 +115,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bl_arginine%5D%20LArginine_Brussee2016_reference&body=Drug%3A%20l_arginine%0ARecord%3A%20LArginine_Brussee2016_reference%0APaper%3A%20Brussee_2016%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_l_arginine/LArginine_Brussee2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bl_arginine%5D%20LArginine_Brussee2016_reference&amp;body=Drug%3A%20l_arginine%0ARecord%3A%20LArginine_Brussee2016_reference%0APaper%3A%20Brussee_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_l_arginine%2FLArginine_Brussee2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-10 08:31 UTC</sub>

@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;R03B&quot;,&quot;href&quot;:&quot;atc/R03B.md&quot;},{&quot;label&quot;:&quot;revefenacin&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Revefenacin_Lo2021_reference&quot;,&quot;label&quot;:&quot;Lo_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_revefenacin/Revefenacin_Lo2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # revefenacin
 
@@ -23,11 +24,39 @@ Revefenacin is an inhaled anticholinergic medication used to treat chronic obstr
 | revefenacin | parent | 597.76 | C35H43N5O4 | DrugBank | [11753673](https://pubchem.ncbi.nlm.nih.gov/compound/11753673) | Lo_2021 |
 | THRX-195518 | metabolite | 598.744 | C35H42N4O5 | PubChem | [57459433](https://pubchem.ncbi.nlm.nih.gov/compound/57459433) | Lo_2021 |
 
+## Start here
+
+> **Lo_2021_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> patients with chronic obstructive pulmonary disease. [Run it in the simulator](drugs/drug_revefenacin/Revefenacin_Lo2021_reference.md?tab=Simulation) · [record](drugs/drug_revefenacin/Revefenacin_Lo2021_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Lo_2021_reference](drugs/drug_revefenacin/Revefenacin_Lo2021_reference.md) | — | parent + metabolite (no model) | 11 (+1 cov.) | Lo A et al., Population Pharmacokinetics of Revefena…, Clinical pharmacokinetics (2021) | [10.1007/s40262-020-00938-3](https://doi.org/10.1007/s40262-020-00938-3) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_thrx195518, peripheral1_thrx19…</sub> | [Lo_2021_nlmixr2lib](drugs/drug_revefenacin/Revefenacin_Lo2021_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Lo A et al., Population Pharmacokinetics of Revefena…, Clinical pharmacokinetics (2021) | [10.1007/s40262-020-00938-3](https://doi.org/10.1007/s40262-020-00938-3) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T3_param_coverage</sub><br><sub>blocking: T3_metabolite_built[THRX-195518]</sub> | [↳ reference](drugs/drug_revefenacin/Revefenacin_Lo2021_reference.md) | ▶ model + simulator | parent 2-cmt + 1 metabolite (1-cmt) | 7 (+1 cov.) |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=revefenacin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| metabolism | brain | `CYP2D6` substrate | DrugBank actor |
+| metabolism | liver | `CYP2D6` substrate, `SLCO1B1` substrate, `SLCO1B3` substrate | DrugBank actor |
+| metabolism | lung | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: CHRM1 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -41,13 +70,13 @@ Revefenacin is an inhaled anticholinergic medication used to treat chronic obstr
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 14:33 | 5:16 | 0/1/0 | 0/0/0 | 0/0/0 | 51,914/16,853 | ollama / qwen3.8:27b-mtp-q8_0 | 2 | 0/1 | 2/0 | 0 |
+| 2026-12-07 09:23 | 0:00 | 2/0/0 | 0/0/0 | 0/0/0 | 3,135/32 | einfracz / qwen3.8-27b | 2 | 0/1 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 7 matched, 7 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 

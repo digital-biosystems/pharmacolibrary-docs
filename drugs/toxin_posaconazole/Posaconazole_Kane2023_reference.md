@@ -33,12 +33,16 @@ Kane Z, Cheng I, McGarrity O, Chiesa R, Klein N, Cortina-Borja M et al. Model Ba
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_posaconazole km_posaconazole v_posaconazole kabs_posaconazole"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL sat (L/hr/70kg) | CL | 13.47 | L/hr/70kg | 11.8 | 57 (20.5% RSE) |
 | K m (mg/L) | Km | 2 | mg/L |  |  |
 | V (L/70kg) | V | 186.01 | L/70kg | 37.6 | 120 (33.1% RSE) |
 | Ka tab (/hr) | kabs | 0.59 | /hr |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_posaconazole/Posaconazole_Kane2023_reference/Posaconazole_Kane2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 
@@ -150,6 +154,7 @@ The record lists posaconazole pharmacokinetics but lacks explicit estimates for 
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_posaconazole/Posaconazole_Kane2023_reference/Posaconazole_Kane2023_reference_matlab_simbio.zip" download>Posaconazole_Kane2023_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_posaconazole/Posaconazole_Kane2023_reference/Posaconazole_Kane2023_reference_sbml.zip" download>Posaconazole_Kane2023_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_posaconazole/Posaconazole_Kane2023_reference/Posaconazole_Kane2023_reference_cellml.zip" download>Posaconazole_Kane2023_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -207,5 +212,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bposaconazole%5D%20Posaconazole_Kane2023_reference&body=Drug%3A%20posaconazole%0ARecord%3A%20Posaconazole_Kane2023_reference%0APaper%3A%20Kane_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_posaconazole/Posaconazole_Kane2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bposaconazole%5D%20Posaconazole_Kane2023_reference&amp;body=Drug%3A%20posaconazole%0ARecord%3A%20Posaconazole_Kane2023_reference%0APaper%3A%20Kane_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_posaconazole%2FPosaconazole_Kane2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-12 22:01 UTC</sub>

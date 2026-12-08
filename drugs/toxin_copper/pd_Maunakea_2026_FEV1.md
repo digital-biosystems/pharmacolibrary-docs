@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper reports that higher urinary copper concentrations are significantly associated with abnormal pulmonary function (FEV1 &lt; LLN) based on WQS and Q-gComp mixture models, with odds ratios ranging from 1.07 to 2.17 per quantile increase in the mixture index. However, the paper does not provide specific pharmacodynamic rate or potency parameters (e.g., IC50, EC50, kout), as it presents epidemiological associations rather than a kinetic or mechanistic PD model.
+> The paper does not describe a pharmacodynamic mechanism for copper's effect on FEV1, instead using generalized linear models and mixture models to show an epidemiological association where copper is a positive-weight contributor to abnormal spirometry outcomes. No pharmacodynamic potency or rate parameters (such as IC50 or Emax) are provided in the text.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Maunakea_2026`
 - **model family:** `linear`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcopper%5D%20pd_Maunakea_2026_FEV1&body=Drug%3A%20copper%0ARecord%3A%20pd_Maunakea_2026_FEV1%0APaper%3A%20Maunakea_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_copper/pd_Maunakea_2026_FEV1%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcopper%5D%20pd_Maunakea_2026_FEV1&amp;body=Drug%3A%20copper%0ARecord%3A%20pd_Maunakea_2026_FEV1%0APaper%3A%20Maunakea_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_copper%2Fpd_Maunakea_2026_FEV1%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Copper](drugs/toxin_copper/)</sub>

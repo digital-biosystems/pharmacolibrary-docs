@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The provided record identifies coumaphos-oxon as the driver inhibiting acetylcholinesterase activity, but the effect form, mechanism, and specific potency values are not resolved. Because no full text excerpts are available, the paper's description of the mechanism and any associated rate or potency parameters are not provided in the input.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Xiao_2025`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

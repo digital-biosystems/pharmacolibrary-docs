@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;N-Heptane&quot;,&quot;href&quot;:&quot;drugs/toxin_n_heptane/&quot;},{&quot;label&quot;:&quot;Yoshida_2010 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;NHeptane_Rossbach2018_reference&quot;,&quot;label&quot;:&quot;Rossbach_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_n_heptane/NHeptane_Rossbach2018_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;NHeptane_Rossbach2018_reference&quot;,&quot;label&quot;:&quot;Rossbach_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_n_heptane/NHeptane_Rossbach2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 0.90).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="N-Heptane" model-id="NHeptane_Yoshida2010_reference" status="rejected" stale="false" population="rats (toxicokinetic parameters estimated in rat chamber model and extrapolated to human drivers)" measured-compound="n-heptane" parameterization="mechanistic" topology="1C"></div>
 
@@ -55,9 +55,13 @@ Yoshida T. Approach to estimation of absorption of aliphatic hydrocarbons diffus
 
 ### Reviewer guidance
 
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — n heptane: Fab 6 microg/60 kg of human body weight, Ct 23 microg/m(3), body_burden 51 microg, A1 49 microg.
+
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on the value of 2-methylpentane: this record has none, the second reading 5; it also differs on 7 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

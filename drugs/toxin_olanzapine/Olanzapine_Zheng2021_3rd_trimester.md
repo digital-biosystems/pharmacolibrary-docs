@@ -31,6 +31,8 @@ Zheng L, Yang H, Dallmann A, Jiang X, Wang L, Hu W. Physiologically Based Pharma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="aucss_olanzapine t1_2z_olanzapine clm_f_olanzapine fu_olanzapine clint_olanzapine theta_clint_cyp1a2_olanzapine theta_clint_cyp3a4_olanzapine theta_clint_cyp2c8_olanzapine theta_clint_ugt1a4_olanzapine cl_f_olanzapine v_f_olanzapine kabs_olanzapine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUCτ-ss (ng·h/mL) | AUCSS | 476.5 | ng·h/mL |
@@ -45,6 +47,8 @@ Zheng L, Yang H, Dallmann A, Jiang X, Wang L, Hu W. Physiologically Based Pharma
 | CL/F (L/h) | CL/F | 18.5 | L/h |
 | V/F (L) | V/F | 106.0 | L |
 | Ka (h−1) | kabs | 0.861 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_olanzapine/Olanzapine_Zheng2021_3rd_trimester/Olanzapine_Zheng2021_3rd_trimester_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -160,5 +164,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bolanzapine%5D%20Olanzapine_Zheng2021_3rd_trimester&body=Drug%3A%20olanzapine%0ARecord%3A%20Olanzapine_Zheng2021_3rd_trimester%0APaper%3A%20Zheng_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_olanzapine/Olanzapine_Zheng2021_3rd_trimester%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bolanzapine%5D%20Olanzapine_Zheng2021_3rd_trimester&amp;body=Drug%3A%20olanzapine%0ARecord%3A%20Olanzapine_Zheng2021_3rd_trimester%0APaper%3A%20Zheng_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_olanzapine%2FOlanzapine_Zheng2021_3rd_trimester%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 02:46 UTC</sub>

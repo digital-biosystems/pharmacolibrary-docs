@@ -35,6 +35,8 @@ Buranatragool K, Poapolathep S, Isariyodom S, Imsilp K, Klangkaew N, Poapolathep
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_zearalenone k12_zearalenone k21_zearalenone t1_2_zearalenone t1_2_zearalenone_2 cl_zearalenone v_zearalenone mrt_zearalenone cmax_zearalenone tmax_zearalenone fab_zearalenone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Kel (h) | kel | 0.53 | h |
@@ -48,6 +50,8 @@ Buranatragool K, Poapolathep S, Isariyodom S, Imsilp K, Klangkaew N, Poapolathep
 | Cmax (ng/ml) | Cmax | 15.9 | ng/ml |
 | Tmax (min) | tmax | 15.0 | min |
 | Fpo (%) | Fab | 29.66 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_beta_zearalenol/BetaZearalenol_Buranatragool2015_reference/BetaZearalenol_Buranatragool2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -160,5 +164,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbeta_zearalenol%5D%20BetaZearalenol_Buranatragool2015_reference&body=Drug%3A%20beta_zearalenol%0ARecord%3A%20BetaZearalenol_Buranatragool2015_reference%0APaper%3A%20Buranatragool_2015%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_beta_zearalenol/BetaZearalenol_Buranatragool2015_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbeta_zearalenol%5D%20BetaZearalenol_Buranatragool2015_reference&amp;body=Drug%3A%20beta_zearalenol%0ARecord%3A%20BetaZearalenol_Buranatragool2015_reference%0APaper%3A%20Buranatragool_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_beta_zearalenol%2FBetaZearalenol_Buranatragool2015_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-18 17:41 UTC</sub>

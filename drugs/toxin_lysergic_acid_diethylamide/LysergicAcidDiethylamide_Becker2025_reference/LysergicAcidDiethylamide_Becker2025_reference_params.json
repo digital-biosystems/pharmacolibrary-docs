@@ -1,0 +1,36 @@
+{
+ "dose_source": "paper",
+ "model_id": "LysergicAcidDiethylamide_Becker2025_reference",
+ "molar_masses": {
+  "central.C": 0.32344
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  0.1
+ ],
+ "parameters": {
+  "Cl": 1.8888888888888888e-06,
+  "F": 1.0,
+  "MM": 0.32344,
+  "Tlag": 0.0,
+  "VdPerKg": 0.00048571428571428577,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1.0000000000000001e-07,
+  "ka": 0.0005277777777777777,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 5064.529058116233
+ },
+ "reference_peaks": {
+  "central.C": 2.256090578191342e-06
+ },
+ "stop_time": 93600.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

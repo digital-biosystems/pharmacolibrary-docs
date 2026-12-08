@@ -43,7 +43,7 @@ Cefadroxil is a first-generation cephalosporin antibiotic used to treat various 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:44 | 0:58 | 1/3/0 | 0/0/0 | 0/0/0 | 52,297/3,848 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 16:32 | 0:02 | 1/3/0 | 0/0/0 | 0/0/0 | 2,343/154 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
@@ -54,17 +54,13 @@ Cefadroxil is a first-generation cephalosporin antibiotic used to treat various 
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Haynes_2024.pdf` | Haynes AS et al., Cefadroxil and cephalexin pharmacokinet…, Antimicrobial agents and ch… (2024) | popPK | 10 | [10.1128/aac.00182-24](https://doi.org/10.1128/aac.00182-24) | [38597672](https://pubmed.ncbi.nlm.nih.gov/38597672) | The abstract reports a quantitative PK half-life (1.61 h) and model structure for cefadroxil, but other detailed numeric parameters (CL, V, ka) are not explicitly listed in the provided evidence, suggesting they reside in the full text or tables not included. |
-| `Wilson_1985.pdf` | Wilson WD et al., Cefadroxil in the horse: pharmacokineti…, Journal of veterinary pharm… (1985) | popPK | 10 | [10.1111/j.1365-2885.1985.tb00953.x](https://doi.org/10.1111/j.1365-2885.1985.tb00953.x) | [4057345](https://pubmed.ncbi.nlm.nih.gov/4057345) | The study reports specific quantitative pharmacokinetic parameters (clearance, volume, half-life) for cefadroxil in horses, with values directly readable in the text. |
-| `Xie_2016.pdf` | Xie Y et al., Population pharmacokinetic modeling of…, Xenobiotica; the fate of fo… (2016) | popPK | 10 | [10.3109/00498254.2015.1080881](https://doi.org/10.3109/00498254.2015.1080881) | [26372256](https://pubmed.ncbi.nlm.nih.gov/26372256) | The paper reports quantitative population pharmacokinetic parameters (V1, V2, Q, elimination rates) for cefadroxil in mice, with values explicitly provided in the text. |
-| `Mariño_1981.pdf` | Mariño EL et al., The pharmacokinetics of cefadroxil asso…, International journal of cl… (1981) | popPK | 9 |  | [6795136](https://pubmed.ncbi.nlm.nih.gov/6795136) | The study reports quantitative pharmacokinetic parameters (half-life, volume of distribution, lag time) for cefadroxil in humans, with values explicitly stated in the abstract. |
-| `Mariño_1982.pdf` | Mariño EL et al., Influence of dosage form and administra…, International journal of cl… (1982) | popPK | 9 |  | [7061182](https://pubmed.ncbi.nlm.nih.gov/7061182) | The study is a PK study for cefadroxil in humans, but no numeric parameter values are provided in the evidence. |
+| `Xie_2013_ACoP.pdf` | Yehua Xie et al., Semi-Mechanistic Population Pharmacokin… (2013) | popPK | 9 |  |  | Reports a population PK model for cefadroxil in mice with specific transport parameter values (Vmax, Km), but standard disposition parameters like clearance (CL) and volume (V) are referenced in tables or figures not included in the text. |
 
-<sub>queue written 2026-10-07 10:43 UTC</sub>
+<sub>queue written 2026-12-07 16:32 UTC</sub>
 
 ## Screened and excluded
 
@@ -78,6 +74,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Pachiappan_2005 | irrelevant | 0 | 0 | The paper is a study on the neurotoxic effects of candoxin (a snake venom toxin) on glial cells and involves no pharmacokinetic analysis of cefadroxil. |
 | popPK | Ryder_2026 | irrelevant | 4 | 2 | The paper is a narrative review and simulation study that cites previous PK data but does not report original quantitative PK parameters (CL, Vd, ka) for cefadroxil; specific values are referenced in external studies or figures not provided in the evidence. |
 | popPK | Voulgarelis_2022 | irrelevant | 0 | 0 | The study focuses on tumour growth models for xenografts and does not involve cefadroxil or its pharmacokinetics. |
+| popPK | Xie_2013_ACoP | relevant | 9 | 4 | Reports a population PK model for cefadroxil in mice with specific transport parameter values (Vmax, Km), but standard disposition parameters like clearance (CL) and volume (V) are referenced in tables or figures not included in the text. |
 
 
 </details>

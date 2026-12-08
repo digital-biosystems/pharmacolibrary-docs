@@ -58,7 +58,7 @@ Methaneethorn J, Chaiwong K, Pongpanich K, Sonsingh P, Lohitnavy M. A pharmacoki
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Corsini_1999) cannot stand in for this paper's evidence. A reported unit could not be converted (equation variable), so that value has no SI equivalent. Extracted — simvastatin: kabs 5 h -1, V 100 L, CL 0.25 L/hr/kg.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has none, the second reading simvastatin → simvastatin hydroxy acid (hydrolysis); clarithromycin → clarithromycin metabolite (metabolism); it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has none, the second reading simvastatin → simvastatin hydroxy acid (metabolism); clarithromycin → clarithromycin metabolite (metabolism); it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -109,9 +109,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [] | [['simvastatin', 'simvastatin hydroxy acid', 'hydrolysis'], ['clarithromycin', 'clarithromycin metabolite', 'metabolism']] | mismatch |
+| `gpt-oss-120b` | `model.links` | [] | [['simvastatin', 'simvastatin hydroxy acid', 'metabolism'], ['clarithromycin', 'clarithromycin metabolite', 'metabolism']] | mismatch |
 | `gpt-oss-120b` | `parameters[clarithromycin]` | 0.099 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[simvastatin]` |  | 0.90 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[clearance]` | 0.25 |  | only_one_extracted |
 
 </details>
 

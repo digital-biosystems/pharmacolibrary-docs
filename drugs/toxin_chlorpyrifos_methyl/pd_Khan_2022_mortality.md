@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper does not describe a pharmacodynamic model linking chlorpyrifos-methyl dose to mortality through a specific mechanism such as Emax or effect-compartment dynamics; instead, it reports that mortality was assessed via Probit analysis to determine LD50 and LD95 values. For the susceptible reference strain (Lab-SO), the tested dose range for chlorpyrifos-methyl was 0.125–4 mg a.i./kg of grains, with field strains exhibiting resistance ratios of 24.51 to 52.80 at LD50.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Khan_2022`
 - **model family:** `linear`
 - **driver:** `dose_only`
@@ -69,6 +73,7 @@ Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Nitrite&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nitrite_Feng2026_reference&quot;,&quot;label&quot;:&quot;Feng_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nitrite/Nitrite_Feng2026_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Evangelopoulos_2021_PEF&quot;,&quot;label&quot;:&quot;Evangelopoulos_2021 \u00b7 PEF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_nitrite/pd_Evangelopoulos_2021_PEF.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nitrite_Feng2026_reference&quot;,&quot;label&quot;:&quot;Feng_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_nitrite/Nitrite_Feng2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Evangelopoulos_2021_PEF&quot;,&quot;label&quot;:&quot;Evangelopoulos_2021 \u00b7 PEF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_nitrite/pd_Evangelopoulos_2021_PEF.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Nitrite
 
@@ -36,17 +36,11 @@ Nitrite is a nitrite compound is either a salt or an ester of nitrous acid. Sodi
 | Nitrate | metabolite | 62.004 | NO3- | PubChem | [943](https://pubchem.ncbi.nlm.nih.gov/compound/943) | Vega-Villa_2013 |
 | NO | metabolite | 30.006 | NO | PubChem | [145068](https://pubchem.ncbi.nlm.nih.gov/compound/145068) | Vega-Villa_2013 |
 
-## Start here
-
-> **Feng_2026_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> review reference. [Run it in the simulator](drugs/toxin_nitrite/Nitrite_Feng2026_reference.md?tab=Simulation) · [record](drugs/toxin_nitrite/Nitrite_Feng2026_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="other animal" data-age="unknown" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span> | [Feng_2026_reference](drugs/toxin_nitrite/Nitrite_Feng2026_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Feng Y et al., 1,4-dinitrosopiperazine specifically in…, Cancer cell international (2026) | [10.1186/s12935-026-04269-4](https://doi.org/10.1186/s12935-026-04269-4) |
+| <span class="pk-rf" hidden data-species="other animal" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Feng_2026_reference](drugs/toxin_nitrite/Nitrite_Feng2026_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Feng Y et al., 1,4-dinitrosopiperazine specifically in…, Cancer cell international (2026) | [10.1186/s12935-026-04269-4](https://doi.org/10.1186/s12935-026-04269-4) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Kohn_2002_reference](drugs/toxin_nitrite/Nitrite_Kohn2002_reference.md) | — | 1-compartment (no model) | 0 | Kohn MC et al., Pharmacokinetics of sodium nitrite-indu…, Drug metabolism and disposi… (2002) | [10.1124/dmd.30.6.676](https://doi.org/10.1124/dmd.30.6.676) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Vega-Villa_2013_reference](drugs/toxin_nitrite/Nitrite_VegaVilla2013_reference.md) | — | general linear (no model) | 11 | Vega-Villa K et al., Quantitative Systems Pharmacology Model…, CPT: pharmacometrics & syst… (2013) | [10.1038/psp.2013.35](https://doi.org/10.1038/psp.2013.35) |
 
@@ -100,13 +94,13 @@ Nitrite is a nitrite compound is either a salt or an ester of nitrous acid. Sodi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 19:19 | 1:40:32 | 1/2/0 | 10/23/0 | 0/0/0 | 1,920,926/76,807 | einfracz / qwen3.8-27b | 101 | 19/67 | 101/0 | 0 |
+| 2026-12-06 19:19 | 1:40:32 | 0/3/0 | 10/23/0 | 0/0/0 | 1,920,926/76,807 | einfracz / qwen3.8-27b | 101 | 19/67 | 101/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 875 matched, 328 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 1  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 0  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

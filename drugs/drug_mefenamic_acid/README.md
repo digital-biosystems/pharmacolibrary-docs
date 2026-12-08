@@ -37,7 +37,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 02:12 | 16:04 | 0/0/0 | 1/1/0 | 0/0/0 | 353,421/6,469 | einfracz / qwen3.8-27b | 18 | 10/6 | 18/0 | 0 |
+| 2026-12-07 06:38 | 0:01 | 0/0/0 | 1/1/0 | 0/0/0 | 1,739/75 | einfracz / qwen3.8-27b | 18 | 10/6 | 18/0 | 0 |
 
 ## Coverage
 
@@ -91,6 +91,7 @@ _not available_
 | PGx | Oselin_2007 | not_relevant | 0 | 0 | The paper describes in vitro inhibition of TPMT by mefenamic acid (a potential drug-drug interaction mechanism) but does not report a pharmacogenomic effect of a gene variant on mefenamic acid's PK or PD. |
 | PGx | Prasher_2026 | not_relevant | 0 | 0 | The paper discusses mefenamic acid's solid-state engineering and co-crystallization to improve pharmacokinetics, not gene variants or pharmacogenomic effects on PK/PD parameters. |
 | popPK | Revankar_2023 | irrelevant | 0 | 0 | The study focuses on the in-silico and in-vitro anti-inflammatory activity of Urolithin A against COX-2, and does not investigate mefenamic acid or its pharmacokinetic parameters. |
+| popPK | RodriguezFernandez_2024_PAGE | irrelevant | 2 | 1 | Mefenamic acid is used only as a case study example in a PBPK methodology validation, with no report of its specific quantitative PK parameters (CL, V, ka, etc.) in the text. |
 | PGx | Rong_2021 | not_relevant | 0 | 0 | The paper reports mefenamic acid as a potent inhibitor of SULT enzymes (specifically for p-cresol sulfonation) and characterizes SULT1A1 variants, but it does not report a pharmacogenomic effect on the pharmacokinetic or pharmacodynamic parameters of mefenamic acid itself. |
 | popPK | Rothan_2013 | irrelevant | 0 | 0 | The study focuses on the in vitro antiviral activity of mefenamic acid against dengue virus, containing no pharmacokinetic or disposition parameters. |
 | popPK | Rothan_2016 | irrelevant | 0 | 0 | The study focuses on the antiviral efficacy of mefenamic acid (EC50 and viral titers) in an infection model, not on its pharmacokinetic disposition parameters. |
@@ -117,5 +118,5 @@ _not available_
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmefenamic_acid%5D&body=Drug%3A%20mefenamic_acid%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_mefenamic_acid/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmefenamic_acid%5D&amp;body=Drug%3A%20mefenamic_acid%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mefenamic_acid%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

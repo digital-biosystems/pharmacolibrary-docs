@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete; aUC has no unit (+1 more).
+> This paper's disposition core is incomplete; the clearance plausibility check could not be computed.
 
 <div class="pk-model-meta" hidden drug="codeine" model-id="Codeine_Findlay1986_codeine" status="needs_review" stale="false" population="healthy male subjects" measured-compound="codeine" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -17,7 +17,7 @@ Findlay JW, Fowle AS, Butz RF, Jones EC, Weatherley BC, Welch RM et al. Comparat
 
 ## Population and dosing
 
-**Population:** healthy adults · condition healthy · age group adult.
+**Population:** healthy male subjects · condition healthy · age group adult · n = 10.
 
 **Dosing:** 15, 30, 60 mg, oral, single.
 
@@ -31,13 +31,13 @@ Findlay JW, Fowle AS, Butz RF, Jones EC, Weatherley BC, Welch RM et al. Comparat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cmax_codeine tmax_codeine auc_codeine cl_codeine v_codeine tlag_codeine"></div>
+<div class="pk-prov-rows" hidden data-keys="cmax_codeine tmax_codeine auct_codeine cl_codeine v_codeine tlag_codeine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (ng ml⁻¹) | Cmax | 36 | ng ml⁻¹ |
 | tmax (h) | tmax | 0.5 | h |
-| AUC* (ng ml⁻¹ h) | AUC | 108 | ng ml⁻¹ h |
+| AUC* (ng ml⁻¹ h) | AUCt | 108 | ng ml⁻¹ h |
 | clearance (CL/F) | CL | 1286 | ml min-1 |
 | mean volume of distribution | V | 6.0 | L/kg |
 | tlapo | tlag | 2.35 | (h) |
@@ -46,7 +46,7 @@ Findlay JW, Fowle AS, Butz RF, Jones EC, Weatherley BC, Welch RM et al. Comparat
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.538). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,11 +56,11 @@ Findlay JW, Fowle AS, Butz RF, Jones EC, Weatherley BC, Welch RM et al. Comparat
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete; aUC has no unit (+1 more).**
+**This paper's disposition core is incomplete; the clearance plausibility check could not be computed.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Guay_1987, Persson_1992) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — codeine: Cmax 36 ng ml⁻¹, tmax 0.5 h, AUC 108 ng ml⁻¹ h, CL 1.29e+03 ml min-1, V 6 L/kg, tlag 2.35 (h).
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Guay_1987, Persson_1992) cannot stand in for this paper's evidence. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — codeine: Cmax 36 ng ml⁻¹, tmax 0.5 h, AUCt 108 ng ml⁻¹ h, CL 1.29e+03 ml min-1, V 6 L/kg, tlag 2.35 (h).
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has mechanistic, the second reading apparent; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has mechanistic, the second reading apparent; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -68,9 +68,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| Cmax (ng ml⁻¹) | `Q32` · Cmax | 36 | ng ml⁻¹ |  |  | ng/ml | exact (1) | Findlay_1986_table_1:row0:col3, Findlay_1986_table_1:row1:col3, Findlay_1986_table_1:row2:col3, Findlay_1986_table_1:row3:col3, Findlay_1986_table_1:row4:col3, Findlay_1986_table_1:row5:col3, Findlay_1986_table_1:row12:col6, Findlay_1986_table_1:row13:col6, Findlay_1986_table_1:row14:col6, Findlay_1986_table_1:row15:col6, Findlay_1986_table_1:row16:col6, Findlay_1986_table_1:row17:col6, Findlay_1986_table_1:row24:col9, Findlay_1986_table_1:row25:col9, Findlay_1986_table_1:row26:col9, Findlay_1986_table_1:row27:col9, Findlay_1986_table_1:row28:col9, Findlay_1986_table_1:row29:col9 |
+| Cmax (ng ml⁻¹) | `Q32` · Cmax | 36 | ng ml⁻¹ | 3.6e-05 | kg/m3 | ng/ml | exact (1) | Findlay_1986_table_1:row0:col3, Findlay_1986_table_1:row1:col3, Findlay_1986_table_1:row2:col3, Findlay_1986_table_1:row3:col3, Findlay_1986_table_1:row4:col3, Findlay_1986_table_1:row5:col3, Findlay_1986_table_1:row12:col6, Findlay_1986_table_1:row13:col6, Findlay_1986_table_1:row14:col6, Findlay_1986_table_1:row15:col6, Findlay_1986_table_1:row16:col6, Findlay_1986_table_1:row17:col6, Findlay_1986_table_1:row24:col9, Findlay_1986_table_1:row25:col9, Findlay_1986_table_1:row26:col9, Findlay_1986_table_1:row27:col9, Findlay_1986_table_1:row28:col9, Findlay_1986_table_1:row29:col9 |
 | tmax (h) | `Q56` · tmax | 0.5 | h | 1800 | s | h | exact (1) | Findlay_1986_table_1:row0:col4, Findlay_1986_table_1:row1:col4, Findlay_1986_table_1:row2:col4, Findlay_1986_table_1:row3:col4, Findlay_1986_table_1:row4:col4, Findlay_1986_table_1:row5:col4, Findlay_1986_table_1:row12:col7, Findlay_1986_table_1:row13:col7, Findlay_1986_table_1:row14:col7, Findlay_1986_table_1:row15:col7, Findlay_1986_table_1:row16:col7, Findlay_1986_table_1:row17:col7, Findlay_1986_table_1:row24:col10, Findlay_1986_table_1:row25:col10, Findlay_1986_table_1:row26:col10, Findlay_1986_table_1:row27:col10, Findlay_1986_table_1:row28:col10, Findlay_1986_table_1:row29:col10 |
-| AUC* (ng ml⁻¹ h) | `Q88` · AUC | 108 | ng ml⁻¹ h |  |  | ng/(h·ml) | llm_confirmed (0.6) | Findlay_1986_table_1:row0:col5, Findlay_1986_table_1:row1:col5, Findlay_1986_table_1:row2:col5, Findlay_1986_table_1:row3:col5, Findlay_1986_table_1:row4:col5, Findlay_1986_table_1:row5:col5, Findlay_1986_table_1:row12:col8, Findlay_1986_table_1:row13:col8, Findlay_1986_table_1:row14:col8, Findlay_1986_table_1:row15:col8, Findlay_1986_table_1:row16:col8, Findlay_1986_table_1:row17:col8, Findlay_1986_table_1:row24:col11, Findlay_1986_table_1:row25:col11, Findlay_1986_table_1:row26:col11, Findlay_1986_table_1:row27:col11, Findlay_1986_table_1:row28:col11, Findlay_1986_table_1:row29:col11 |
+| AUC* (ng ml⁻¹ h) | `Q19` · AUCt | 108 | ng ml⁻¹ h | 0.3888 | kg*s/m3 | ng/(h·ml) | llm_corrected (0.6) | Findlay_1986_table_1:row0:col5, Findlay_1986_table_1:row1:col5, Findlay_1986_table_1:row2:col5, Findlay_1986_table_1:row3:col5, Findlay_1986_table_1:row4:col5, Findlay_1986_table_1:row5:col5, Findlay_1986_table_1:row12:col8, Findlay_1986_table_1:row13:col8, Findlay_1986_table_1:row14:col8, Findlay_1986_table_1:row15:col8, Findlay_1986_table_1:row16:col8, Findlay_1986_table_1:row17:col8, Findlay_1986_table_1:row24:col11, Findlay_1986_table_1:row25:col11, Findlay_1986_table_1:row26:col11, Findlay_1986_table_1:row27:col11, Findlay_1986_table_1:row28:col11, Findlay_1986_table_1:row29:col11 |
 | clearance (CL/F) | `Q22` · CL | 1286 | ml min-1 | 2.143e-05 | m3/s | L/h | exact (1) | Findlay_1986:results_prose |
 | mean volume of distribution | `Q61` · V | 6.0 | L/kg | 0.42 | m3 | L | review_gapfill (0.7) | Guay_1987:review |
 | tlapo | `Q83` · tlag | 2.35 | (h) | 8460 | s | h | review_gapfill (0.7) | Persson_1992:review |
@@ -84,9 +84,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 
 **Interpretation flags:**
 - dropped unlinked row (NIL): 'Subject' — extend the ontology if this is a real PK parameter (source ['Findlay_1986_table_1:row0:col2', 'Findlay_1986_table_1:row1:col2', 'Findlay_1986_table_1:row2:col2', 'Findlay_1986_table_1:row3:col2'])
-- unit_dimension_unknown: 'ng ml⁻¹ h' (AUC)
 - salvaged Q22 ('clearance (CL/F)'=1286) from results prose — parameter table was unreadable
-- implicit units: 'AUC* (ng ml⁻¹ h)' — the LLM proposed 'ng ml⁻¹ h', whose dimension does not fit Q88; left unset
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=codeine
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - topology: transfer parameter unlinked (Q100) — add Kfm/formation-rate/rate-constant to the ontology; routing to review
@@ -116,21 +114,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.25 (3/12 fields) | 9 |
+| `gpt-oss-120b` | not confirmed | 0.538 (7/13 fields) | 6 |
 
-<details><summary>9 field discrepancies</summary>
+<details><summary>6 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `model.parameterization` | mechanistic | apparent | mismatch |
-| `gpt-oss-120b` | `parameters[auc*].value` | 108 | 6152 | mismatch |
-| `gpt-oss-120b` | `parameters[cl/f]` |  | 1001 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[clearance]` | 1286 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cmax].value` | 36 | 1383 | mismatch |
-| `gpt-oss-120b` | `parameters[t1/2z]` |  | 37.0 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[tmax].value` | 0.5 | 1.3 | mismatch |
-| `gpt-oss-120b` | `parameters[v/f]` |  | 3207 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v1/f]` |  | 265 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl/f]` |  | 3423 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[mean volume of distribution]` | 6.0 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[tlapo]` | 2.35 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[v/f]` |  | 5.0 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[v1/f]` |  | 392 | only_one_extracted |
 
 </details>
 
@@ -147,11 +142,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
+| C5_dimension_Q19 | pass | [mass] * [time] / [length] ** 3 |  | ['Findlay_1986_table_1:row0:col5', 'Findlay_1986_table_1:row1:col5', 'Findlay_1986_table_1:row2:col5', 'Findlay_1986_table_1:row3:col5', 'Findlay_1986_table_1:row4:col5', 'Findlay_1986_table_1:row5:col5', 'Findlay_1986_table_1:row12:col8', 'Findlay_1986_table_1:row13:col8', 'Findlay_1986_table_1:row14:col8', 'Findlay_1986_table_1:row15:col8', 'Findlay_1986_table_1:row16:col8', 'Findlay_1986_table_1:row17:col8', 'Findlay_1986_table_1:row24:col11', 'Findlay_1986_table_1:row25:col11', 'Findlay_1986_table_1:row26:col11', 'Findlay_1986_table_1:row27:col11', 'Findlay_1986_table_1:row28:col11', 'Findlay_1986_table_1:row29:col11'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Findlay_1986_table_1:row0:col3', 'Findlay_1986_table_1:row1:col3', 'Findlay_1986_table_1:row2:col3', 'Findlay_1986_table_1:row3:col3', 'Findlay_1986_table_1:row4:col3', 'Findlay_1986_table_1:row5:col3', 'Findlay_1986_table_1:row12:col6', 'Findlay_1986_table_1:row13:col6', 'Findlay_1986_table_1:row14:col6', 'Findlay_1986_table_1:row15:col6', 'Findlay_1986_table_1:row16:col6', 'Findlay_1986_table_1:row17:col6', 'Findlay_1986_table_1:row24:col9', 'Findlay_1986_table_1:row25:col9', 'Findlay_1986_table_1:row26:col9', 'Findlay_1986_table_1:row27:col9', 'Findlay_1986_table_1:row28:col9', 'Findlay_1986_table_1:row29:col9'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Findlay_1986_table_1:row0:col4', 'Findlay_1986_table_1:row1:col4', 'Findlay_1986_table_1:row2:col4', 'Findlay_1986_table_1:row3:col4', 'Findlay_1986_table_1:row4:col4', 'Findlay_1986_table_1:row5:col4', 'Findlay_1986_table_1:row12:col7', 'Findlay_1986_table_1:row13:col7', 'Findlay_1986_table_1:row14:col7', 'Findlay_1986_table_1:row15:col7', 'Findlay_1986_table_1:row16:col7', 'Findlay_1986_table_1:row17:col7', 'Findlay_1986_table_1:row24:col10', 'Findlay_1986_table_1:row25:col10', 'Findlay_1986_table_1:row26:col10', 'Findlay_1986_table_1:row27:col10', 'Findlay_1986_table_1:row28:col10', 'Findlay_1986_table_1:row29:col10'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Guay_1987:review'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Persson_1992:review'] |
-| C5_unit_missing_Q88 | fail | [mass] * [time] / [length] ** 3 | ng ml⁻¹ h | ['Findlay_1986_table_1:row0:col5', 'Findlay_1986_table_1:row1:col5', 'Findlay_1986_table_1:row2:col5', 'Findlay_1986_table_1:row3:col5', 'Findlay_1986_table_1:row4:col5', 'Findlay_1986_table_1:row5:col5', 'Findlay_1986_table_1:row12:col8', 'Findlay_1986_table_1:row13:col8', 'Findlay_1986_table_1:row14:col8', 'Findlay_1986_table_1:row15:col8', 'Findlay_1986_table_1:row16:col8', 'Findlay_1986_table_1:row17:col8', 'Findlay_1986_table_1:row24:col11', 'Findlay_1986_table_1:row25:col11', 'Findlay_1986_table_1:row26:col11', 'Findlay_1986_table_1:row27:col11', 'Findlay_1986_table_1:row28:col11', 'Findlay_1986_table_1:row29:col11'] |
 | C6_cl_magnitude | fail | &lt;= 90.0 L/h | 1286 | ['Findlay_1986:results_prose'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 77.2 L/h | ['Findlay_1986:results_prose'] |
@@ -177,6 +172,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

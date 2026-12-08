@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper describes alpha-glucosidase enzyme inhibition by Psychotria malayana extracts, with a methanol extract IC50 of 2.71 μg/mL, ethyl acetate IC50 of 5.37 μg/mL, and water extract IC50 of 6.75 μg/mL. The record incorrectly identifies alpha-tocopherol as the drug driver and alpha-tocopherol content as the response, whereas the paper focuses on antidiabetic enzyme inhibition activity without stating a specific pharmacodynamic model mechanism for alpha-tocopherol.
+> The provided paper excerpt does not describe a pharmacodynamic model for alpha-tocopherol; instead, it reports that the methanol extract of *Psychotria malayana* (which contains alpha-tocopherol, measured at 0.24% of area) acts as a direct inhibitor of alpha-glucosidase with an IC50 of 2.71 μg/mL. The paper does not specify a mechanism for alpha-tocopherol itself, but notes the extract's potency is significantly lower than rosiglitazone even at 15 μg/mL.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Nipun_2021`
 - **model family:** `unknown`
@@ -59,6 +59,7 @@ Nipun TS et al., Preliminary Phytochemical Screening, In…, Plants (Basel, Swit
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -70,5 +71,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Balpha_tocopherol%5D%20pd_Nipun_2021_Alpha_tocopherol_content_identified_in_extract&body=Drug%3A%20alpha_tocopherol%0ARecord%3A%20pd_Nipun_2021_Alpha_tocopherol_content_identified_in_extract%0APaper%3A%20Nipun_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_alpha_tocopherol/pd_Nipun_2021_Alpha_tocopherol_content_identified_in_extract%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Balpha_tocopherol%5D%20pd_Nipun_2021_Alpha_tocopherol_content_identified_in_extract&amp;body=Drug%3A%20alpha_tocopherol%0ARecord%3A%20pd_Nipun_2021_Alpha_tocopherol_content_identified_in_extract%0APaper%3A%20Nipun_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_alpha_tocopherol%2Fpd_Nipun_2021_Alpha_tocopherol_content_identified_in_extract%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Alpha-Tocopherol](drugs/toxin_alpha_tocopherol/)</sub>

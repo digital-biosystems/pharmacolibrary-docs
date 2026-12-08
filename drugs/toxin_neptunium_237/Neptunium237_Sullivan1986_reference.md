@@ -33,9 +33,13 @@ Sullivan MF, Ruemmler PS, Buschbom RL. Neptunium-237 inhalation in rats. Health 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="body_burden_neptunium_237"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | burden had translocated to the skeleton | body_burden | 12 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_neptunium_237/Neptunium237_Sullivan1986_reference/Neptunium237_Sullivan1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -122,5 +126,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bneptunium_237%5D%20Neptunium237_Sullivan1986_reference&body=Drug%3A%20neptunium_237%0ARecord%3A%20Neptunium237_Sullivan1986_reference%0APaper%3A%20Sullivan_1986%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_neptunium_237/Neptunium237_Sullivan1986_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bneptunium_237%5D%20Neptunium237_Sullivan1986_reference&amp;body=Drug%3A%20neptunium_237%0ARecord%3A%20Neptunium237_Sullivan1986_reference%0APaper%3A%20Sullivan_1986%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_neptunium_237%2FNeptunium237_Sullivan1986_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-09 14:27 UTC</sub>

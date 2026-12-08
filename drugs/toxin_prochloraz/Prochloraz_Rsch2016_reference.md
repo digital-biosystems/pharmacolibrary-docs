@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Prochloraz's distribution clearance to the peripheral compartment has an invalid unit, and the record contains no kinetic values.
 
 <div class="pk-model-meta" hidden drug="Prochloraz" model-id="Prochloraz_Rsch2016_reference" status="rejected" stale="false" population="Gammarus pulex" measured-compound="Prochloraz" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -51,9 +51,13 @@ Rösch A, Anliker S, Hollender J. How Biotransformation Influences Toxicokinetic
 
 ### Reviewer guidance
 
+**Prochloraz's distribution clearance to the peripheral compartment has an invalid unit, and the record contains no kinetic values.**
+
+The parameter labeled as intercompartmental clearance between central and peripheral compartments is recorded with a time unit, conflicting with the required volume/time dimension. Additionally, the model structure lists seven metabolites formed from the parent drug but provides no path for their elimination. Consequently, the review found no valid half-life, rate constant, or volume parameters in the extracted record. Extracted — prochloraz: Q3 3.1 S.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has prochloraz → prz_m353 (biotransformation); prochloraz → prz_m325 (biotransformation); prochloraz → prz_m310 (biotransformation) …, the second reading none; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

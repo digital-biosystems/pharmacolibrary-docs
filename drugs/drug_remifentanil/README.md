@@ -35,6 +35,13 @@ Remifentanil is a potent opioid analgesic used primarily to manage pain during s
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Eleveld_2017_SEF](drugs/drug_remifentanil/pd_Eleveld_2017_SEF.md) | spectral-edge frequency ← remifentanil · delayed effect through an effect compartment | — | Eleveld DJ et al., An Allometric Model of Remifentanil Pha…, Anesthesiology (2017) | [10.1097/ALN.0000000000001634](https://doi.org/10.1097/ALN.0000000000001634) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [GarrazaObaldia_2023_PAGE_HR](drugs/drug_remifentanil/pd_GarrazaObaldia_2023_PAGE_HR.md) | heart rate ← remifentanil · indirect response — drug inhibits the production of heart rate | — | Maite Garraza-Obaldia et al., Semi-mechanistic model of the Haemodyna…, PAGE (2023) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [GarrazaObaldia_2023_PAGE_MAP](drugs/drug_remifentanil/pd_GarrazaObaldia_2023_PAGE_MAP.md) | mean arterial pressure ← remifentanil · indirect response — drug inhibits the production of mean arterial pressure | — | Maite Garraza-Obaldia et al., Semi-mechanistic model of the Haemodyna…, PAGE (2023) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [GarrazaObaldia_2024_PAGE_MV](drugs/drug_remifentanil/pd_GarrazaObaldia_2024_PAGE_MV.md) | minute-volume ← remifentanil · indirect response — drug inhibits the production of minute-volume | — | Maite Garraza-Obaldia et al., Semi-mechanistic model of pulmonary ven…, PAGE (2024) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [GarrazaObaldia_2024_PAGE_pCO2](drugs/drug_remifentanil/pd_GarrazaObaldia_2024_PAGE_pCO2.md) | transcutaneous pCO2 ← remifentanil · indirect response — drug inhibits the production of transcutaneous pCO2 | — | Maite Garraza-Obaldia et al., Semi-mechanistic model of pulmonary ven…, PAGE (2024) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [MarcoAriño_2019_PAGE_PD](drugs/drug_remifentanil/pd_MarcoAri_o_2019_PAGE_PD.md) | pupil diameter ← remifentanil · indirect response — drug inhibits the production of pupil diameter | — | Nicolás Marco-Ariño et al., Pharmacodynamic modelling of pupil diam…, PAGE (2019) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [MarcoAriño_2019_PAGE_nociceptive_compartment](drugs/drug_remifentanil/pd_MarcoAri_o_2019_PAGE_nociceptive_compartment.md) | nociceptive compartment ← remifentanil · indirect response — drug inhibits the production of nociceptive compartment | — | Nicolás Marco-Ariño et al., Pharmacodynamic modelling of pupil diam…, PAGE (2019) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Morse_2024_PAGE_BIS](drugs/drug_remifentanil/pd_Morse_2024_PAGE_BIS.md) | bispectral index ← remifentanil · direct Emax (saturable) effect | — | James D Morse et al., Sevoflurane Pharmacokinetics and Pharma…, PAGE (2024) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Vide_2020_PPI](drugs/drug_remifentanil/pd_Vide_2020_PPI.md) | Pupillary Pain Index ← remifentanil · direct sigmoid Emax (Hill) effect | — | Vide S et al., Pharmacodynamic modelling of the effect…, Journal of clinical monitor… (2020) | [10.1007/s10877-019-00323-x](https://doi.org/10.1007/s10877-019-00323-x) |
 
 <details class="legend">
@@ -49,7 +56,7 @@ Remifentanil is a potent opioid analgesic used primarily to manage pain during s
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:46 | 0:02 | 1/2/0 | 2/0/0 | 0/0/0 | 4,719/113 | einfracz / qwen3.8-27b | 17 | 2/7 | 9/0 | 0 |
+| 2026-12-07 16:55 | 0:00 | 1/2/0 | 9/0/0 | 0/0/0 | 1,572/69 | einfracz / qwen3.8-27b | 17 | 2/7 | 9/0 | 0 |
 
 ## Coverage
 
@@ -58,16 +65,6 @@ Remifentanil is a potent opioid analgesic used primarily to manage pain during s
 - **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Janssen_2026_PAGE.pdf` | Alexander Janssen et al., Gaussian Process Flows: Accurately char…, PAGE (2026) | popPK | 8 |  |  | The paper describes a PK model for remifentanil (65 subjects, 3 compartments) but does not report specific numeric parameter values for remifentanil; the focus is on methodological comparison using the dataset. |
-
-<sub>queue written 2026-12-07 00:46 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
@@ -75,12 +72,18 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Anderson_2010 | irrelevant | 3 | 2 | This is a review discussing TCI pump limitations, providing an allometric scaling example for remifentanil clearance rather than a study of quantitative PK parameters from original data. |
 | popPK | Braathen_2024 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of propofol, with remifentanil mentioned only as a concomitant analgesic. |
 | popPK | Cascone_2013 | relevant | 9 | 0 | The study develops a three-compartment pharmacokinetic model for remifentanil and refers to optimized parameter values in Table 1, but the actual numeric values are not present in the provided text. |
+| popPK | Chauvin_2018_PAGE | irrelevant | 0 | 0 | This is a methodological study describing a covariate search algorithm, using a remifentanil PK dataset only as a simulation example without reporting new quantitative pharmacokinetic parameter values. |
+| popPK | GarrazaObaldia_2023_PAGE | irrelevant | 2 | 0 | The study focuses on a semi-mechanistic PK/PD model of haemodynamic effects (MAP/HR) and reports pharmacodynamic parameters (IC50) rather than quantitative pharmacokinetic disposition parameters (CL, V, Q) for remifentanil. |
 | popPK | Janssen_2026_PAGE | relevant | 8 | 0 | The paper describes a PK model for remifentanil (65 subjects, 3 compartments) but does not report specific numeric parameter values for remifentanil; the focus is on methodological comparison using the dataset. |
 | popPK | Jonkman_2018 | irrelevant | 1 | 0 | This is a pharmacodynamic study of esketamine where remifentanil is used as a tool to induce respiratory depression, and no quantitative remifentanil disposition parameters are reported. |
 | popPK | Lemmens_1995 | irrelevant | 1 | 0 | The text is a general review discussing pharmacokinetic concepts and remifentanil's metabolism qualitatively, without reporting any quantitative pharmacokinetic parameter values for remifentanil. |
 | popPK | Li_2024 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of norepinephrine, not remifentanil (which was only a co-administered anesthetic). |
 | popPK | Lötsch_2005_2 | irrelevant | 3 | 2 | This is a review of PK/PD modeling principles and summarizes parameters (t1/2ke0) for remifentanil in Table 1, but it does not report the quantitative disposition parameters (CL, V, Q) required for population PK extraction. |
+| popPK | Magnard_2021_PAGE | irrelevant | 2 | 0 | This is a software demonstration paper using remifentanil as an example; it describes a model but does not report specific quantitative PK parameter values (CL, V, etc.) in the text. |
+| popPK | MarcoAriño_2019_PAGE | irrelevant | 2 | 0 | The paper is a pharmacodynamic study modeling pupil diameter, and although remifentanil is a subject drug, the text explicitly states that plasma concentrations were "predicted using previously validated PK models," meaning no new quantitative PK parameters (CL, V, etc.) are reported in this evidence. |
 | popPK | Minto_1997 | irrelevant | 2 | 0 | The paper reports simulation results and qualitative descriptions of parameter changes by age, but does not list the specific numeric population PK parameter values (e.g., mean CL, V1) in the provided evidence. |
+| popPK | Morse_2024_PAGE | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of sevoflurane, with remifentanil serving only as a co-administered drug for pharmacodynamic interaction analysis rather than the subject of PK parameter estimation. |
+| popPK | Ronchi_2022_PAGE | irrelevant | 0 | 0 | The paper describes a methodology for genetic algorithm covariate selection and uses remifentanil data only as a case study to demonstrate the algorithm's performance, without reporting specific numeric PK parameter values (CL, V, etc.). |
 | popPK | Tu_2026 | irrelevant | 2 | 0 | The study focuses on optimizing existing PK/PD models (Schnider, Minto, etc.) for BIS prediction rather than reporting new quantitative disposition parameter estimates for remifentanil, and no specific parameter values (CL, V, etc.) are provided in the evidence. |
 | popPK | Tulbah_2026 | irrelevant | 3 | 0 | The paper is a narrative review of anesthesia PKPD models; while it discusses remifentanil models, it does not present new quantitative population PK parameter estimates (values are described qualitatively or referenced to original studies/figures). |
 | popPK | Ueshima_2025 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of remimazolam (RMZ), not remifentanil, which is only mentioned as a concomitant medication administered later or in prior studies. |

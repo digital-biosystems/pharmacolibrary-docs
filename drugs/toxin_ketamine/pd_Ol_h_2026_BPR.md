@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> Ketamine acts as a GluN2D-negative allosteric modulator, increasing GABA release via disinhibition of PV-interneurons, although specific potency values for ketamine itself are not provided; the study reports an IC50 of 50 nM for the GluN2C/D-selective negative allosteric modulator (S)-DQP-997–74. The measured behavioral response is the Break point ratio, with the paper attributing the effect mechanism to presynaptic NMDAR-mediated control of vesicular release rather than a classical pharmacokinetic/pharmacodynamic model of ketamine concentration versus BPR.
+> The provided text does not describe a pharmacodynamic model for ketamine acting on the break point ratio, but instead details the molecular mechanism where ketamine inhibits presynaptic GluN2D-NMDARs on PV-interneurons to modulate GABA release. While specific concentrations of (S)-DQP-997–74 (IC50 50 nM) and (+)EU1180–453 (10 µM) are cited for NMDAR modulation effects on mIPSC frequency, no potency values, Emax, or rate constants are provided for ketamine itself.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Oláh_2026`
 - **model family:** `unknown`
@@ -50,6 +50,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -61,5 +62,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bketamine%5D%20pd_Ol_h_2026_BPR&body=Drug%3A%20ketamine%0ARecord%3A%20pd_Ol_h_2026_BPR%0APaper%3A%20Ol%C3%A1h_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ketamine/pd_Ol_h_2026_BPR%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bketamine%5D%20pd_Ol_h_2026_BPR&amp;body=Drug%3A%20ketamine%0ARecord%3A%20pd_Ol_h_2026_BPR%0APaper%3A%20Ol%C3%A1h_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ketamine%2Fpd_Ol_h_2026_BPR%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Ketamine](drugs/toxin_ketamine/)</sub>

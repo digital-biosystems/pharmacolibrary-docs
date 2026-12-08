@@ -75,12 +75,12 @@ Tegoprazan is an investigational proton pump inhibitor studied for acid-related 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 11:59 | 15:29 | 2/1/0 | 2/0/0 | 0/0/1 | 296,093/39,685 | ollama / qwen3.8:27b-mtp-q8_0 | 18 | 0/18 | 18/0 | 0 |
+| 2026-12-07 11:12 | 0:03 | 2/1/0 | 2/0/0 | 0/0/1 | 7,328/762 | einfracz / qwen3.8-27b | 18 | 0/18 | 18/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 35 matched, 35 returned
-- **screened:** 4  ·  **relevant:** 4
+- **screened:** 5  ·  **relevant:** 5
 - **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
@@ -90,12 +90,12 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `He_2021.pdf` | He J et al., Safety, Tolerability and Pharmacokineti…, Clinical drug investigation (2021) | popPK | 10 | [10.1007/s40261-020-00986-4](https://doi.org/10.1007/s40261-020-00986-4) | [33355910](https://pubmed.ncbi.nlm.nih.gov/33355910) | The study reports quantitative PK parameters (Cmax, AUC, t1/2) for tegoprazan in humans, though specific compartmental model parameters (CL, V, Q) are not explicitly listed in the provided text. |
+| `Ngo_2022_PAGE.pdf` | Lien Thi Ngo et al., Development of a physiological-based ph…, PAGE (2022) | popPK | 7 |  |  | The paper reports quantitative disposition parameters (renal clearance, permeability, CYP clearance) for tegoprazan within a PBPK model framework for human subjects. |
 | `Wang_2025.pdf` | Wang W et al., Tegoprazan: a novel, highly selective,…, European journal of clinica… (2025) | pgx | 8 | [10.1007/s00228-025-03850-6](https://doi.org/10.1007/s00228-025-03850-6) | [40442337](https://www.ncbi.nlm.nih.gov/pubmed/40442337) | metadata signals extractable PGX data (CYP2C19, PK/PD-context) |
 | `Carrasco-Portugal_2026.pdf` | Carrasco-Portugal MDC et al., Pharmacokinetics of the potassium-compe…, International journal of cl… (2026) | pgx | 7 | [10.5414/CP204709](https://doi.org/10.5414/CP204709) | [41553168](https://www.ncbi.nlm.nih.gov/pubmed/41553168) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Lee_2025.pdf` | Lee J et al., Potassium-competitive acid blocker vs p…, American heart journal (2025) | pgx | 5 | [10.1016/j.ahj.2025.04.001](https://doi.org/10.1016/j.ahj.2025.04.001) | [40188976](https://www.ncbi.nlm.nih.gov/pubmed/40188976) | metadata signals extractable PGX data (CYP2C19) |
 
-<sub>queue written 2026-10-04 11:44 UTC</sub>
+<sub>queue written 2026-12-07 11:11 UTC</sub>
 
 ## Screened and excluded
 

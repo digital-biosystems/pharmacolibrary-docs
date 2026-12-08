@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01E&quot;,&quot;href&quot;:&quot;atc/L01E.md&quot;},{&quot;label&quot;:&quot;everolimus&quot;,&quot;href&quot;:&quot;drugs/drug_everolimus/&quot;},{&quot;label&quot;:&quot;Itohara_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Everolimus_Hirabatake2022_reference&quot;,&quot;label&quot;:&quot;Hirabatake_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_everolimus/Everolimus_Hirabatake2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Everolimus_Sakaue2024_base&quot;,&quot;label&quot;:&quot;Sakaue_2024_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_everolimus/Everolimus_Sakaue2024_base.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Everolimus_Sakaue2024_final&quot;,&quot;label&quot;:&quot;Sakaue_2024_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_everolimus/Everolimus_Sakaue2024_final.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Everolimus_de2016_base&quot;,&quot;label&quot;:&quot;de_2016_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_everolimus/Everolimus_de2016_base.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Everolimus_de2016_final&quot;,&quot;label&quot;:&quot;de_2016_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_everolimus/Everolimus_de2016_final.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Everolimus_Moes2012_reference&quot;,&quot;label&quot;:&quot;Moes_2012_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_everolimus/Everolimus_Moes2012_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Everolimus_Hirabatake2022_reference&quot;,&quot;label&quot;:&quot;Hirabatake_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_everolimus/Everolimus_Hirabatake2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Everolimus_Sakaue2024_base&quot;,&quot;label&quot;:&quot;Sakaue_2024_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_everolimus/Everolimus_Sakaue2024_base.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Everolimus_Sakaue2024_final&quot;,&quot;label&quot;:&quot;Sakaue_2024_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_everolimus/Everolimus_Sakaue2024_final.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Everolimus_de2016_base&quot;,&quot;label&quot;:&quot;de_2016_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_everolimus/Everolimus_de2016_base.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Everolimus_de2016_final&quot;,&quot;label&quot;:&quot;de_2016_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_everolimus/Everolimus_de2016_final.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Everolimus_Moes2011_reference&quot;,&quot;label&quot;:&quot;Moes_2011_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_everolimus/Everolimus_Moes2011_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Everolimus_Moes2012_reference&quot;,&quot;label&quot;:&quot;Moes_2012_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_everolimus/Everolimus_Moes2012_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Everolimus_TerHeine2016_reference&quot;,&quot;label&quot;:&quot;TerHeine_2016_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_everolimus/Everolimus_TerHeine2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Everolimus_Itohara2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Itohara_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_everolimus/Everolimus_Itohara2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Everolimus_Itohara2022_nlmixr2lib_prior_tacrolimus&quot;,&quot;label&quot;:&quot;Itohara_2022_nlmixr2lib_prior_tacrolimus&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_everolimus/Everolimus_Itohara2022_nlmixr2lib_prior_tacrolimus.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Everolimus_Park2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Park_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_everolimus/Everolimus_Park2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Everolimus_de2016_nlmixr2lib&quot;,&quot;label&quot;:&quot;de_2016_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_everolimus/Everolimus_de2016_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Combes_2018_PAGE_RSF_2&quot;,&quot;label&quot;:&quot;Combes_2018_PAGE \u00b7 RSF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_everolimus/pd_Combes_2018_PAGE_RSF_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Only clearance was extracted — no volume; c2_reference failed (ratio None).
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="everolimus" model-id="Everolimus_Itohara2022_reference" status="needs_review" stale="false" population="Japanese adult liver transplant patients" measured-compound="everolimus" parameterization="apparent" topology="1C"></div>
 
@@ -25,19 +25,20 @@ Itohara K, Yano I, Nakagawa S, Sugimoto M, Hirai M, Yonezawa A et al. Population
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** CL/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 1 extracted, plus 1 covariate effect.  
+**Parameters:** 3 extracted, plus 1 covariate effect.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="equation_variable_everolimus kabs_everolimus 1_everolimus"></div>
+<div class="pk-prov-rows" hidden data-keys="q2_everolimus q3_everolimus equation_variable_everolimus kabs_everolimus"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| θ 2 (TDM effect) | equation variable | 0.310 | TDM effect |
-| θ 3 | kabs | 0.823 | 1/h |
-| θ 1 | θ 1 | 6.89 | L/h |
+| θ 1 (L/h) | Q2 | 6.89 | L/h |
+| θ 3 | Q3 | 0.823 | L/h |
+| θ 5 | equation variable | 1.23 |  |
+| ka (1/h) | kabs | 6.07 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_everolimus/Everolimus_Itohara2022_reference/Everolimus_Itohara2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -53,21 +54,22 @@ Itohara K, Yano I, Nakagawa S, Sugimoto M, Hirai M, Yonezawa A et al. Population
 
 ### Reviewer guidance
 
-**Only clearance was extracted — no volume; c2_reference failed (ratio None).**
+**Only clearance was extracted — no volume.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — everolimus: kabs 0.823 1/h.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — everolimus: Q2 6.89 L/h, Q3 0.823 L/h, kabs 6.07 1/h.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of cl/f: this record has none, the second reading none; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| θ 2 (TDM effect) | `Q900` · equation variable | 0.310 | TDM effect |  |  | tdmeffect | llm (0.6) | cts13389-tbl-0002:row4:col1, cts13389-tbl-0002:row4:col2, cts13389-tbl-0002:row4:col4, cts13389-tbl-0002:row4:col5 |
-| θ 3 | `Q49` · kabs | 0.823 | 1/h | 0.0002286 | 1/s | 1/h | llm (0.6) | cts13389-tbl-0002:row5:col1, cts13389-tbl-0002:row5:col2, cts13389-tbl-0002:row5:col4, cts13389-tbl-0002:row5:col5 |
-| θ 1 | `Q900` · θ 1 | 6.89 | L/h | 1.914e-06 | m3/s |  |  | cts13389-tbl-0002:row3:col1, cts13389-tbl-0002:row3:col2, cts13389-tbl-0002:row3:col4, cts13389-tbl-0002:row3:col5 |
+| θ 1 (L/h) | `Q99` · Q2 | 6.89 | L/h | 1.914e-06 | m3/s | l/h | llm (0.6) | cts13389-tbl-0002:row3:col1, cts13389-tbl-0002:row3:col2, cts13389-tbl-0002:row3:col4, cts13389-tbl-0002:row3:col5 |
+| θ 3 | `Q308` · Q3 | 0.823 | L/h | 2.286e-07 | m3/s | L/h | llm (0.6) | cts13389-tbl-0002:row5:col1, cts13389-tbl-0002:row5:col2, cts13389-tbl-0002:row5:col4, cts13389-tbl-0002:row5:col5 |
+| θ 5 | `Q900` · equation variable | 1.23 |  | 1.23 |  |  | llm (0.6) | cts13389-tbl-0002:row7:col1, cts13389-tbl-0002:row7:col2, cts13389-tbl-0002:row7:col4, cts13389-tbl-0002:row7:col5 |
+| ka (1/h) | `Q49` · kabs | 6.07 | 1/h | 0.001686 | 1/s | 1/h | exact (1) | cts13389-tbl-0002:row10:col1, cts13389-tbl-0002:row10:col2, cts13389-tbl-0002:row10:col4, cts13389-tbl-0002:row10:col5 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -78,25 +80,26 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 
 | label (paper) | Q-code | link |
 |---|---|---|
-| θ 1 (L/h) | Q27 | llm |
 | Vd/F = θ 6 × (BW/57) | Q76 | llm_confirmed |
-| theta_cl_f_egfr_power | Q900 |  |
+| theta_q27_egfr_power | Q900 |  |
+| CL/F | Q27 | exact |
 
 ## Departures & gaps
 
 **Interpretation flags:**
-- unit_dimension_unknown: 'TDM effect' (equation variable)
-- dropped duplicate Q900 ('θ 4', value '0.258') — already have one for this compound
-- dropped duplicate Q900 ('θ 5', value '1.23') — already have one for this compound
+- unit_dimension_unknown: 'TDM effect' (Q2)
+- dropped duplicate Q99 ('θ 2 (TDM effect)', value '0.310') — already have one for this compound
+- dropped unlinked row (NIL): 'θ 4' — extend the ontology if this is a real PK parameter (source ['cts13389-tbl-0002:row6:col1', 'cts13389-tbl-0002:row6:col2', 'cts13389-tbl-0002:row6:col4', 'cts13389-tbl-0002:row6:col5'])
 - unit_dimension_unknown: 'BW/57' (V/F)
-- dropped duplicate Q76 ('θ 6 (L)', value '312') — already have one for this compound
-- dropped duplicate Q49 ('ka (1/h)', value '6.07') — already have one for this compound
+- dropped unlinked row (NIL): 'θ 6 (L)' — extend the ontology if this is a real PK parameter (source ['cts13389-tbl-0002:row9:col1', 'cts13389-tbl-0002:row9:col2', 'cts13389-tbl-0002:row9:col4', 'cts13389-tbl-0002:row9:col5'])
 - NIL: refused to back-fill base 'NIL' from footnote/prose loose number 1 (source ['cts13389-tbl-0002:footnote', 'cts13389-tbl-0002:footnote']); the table cell was unparseable — needs review
-- implicit units: 'θ 3' → 1/h (from the popPK convention: 'The paper does not state a unit for kabs. As a first-order absorption rate constant, it is conventionally expressed in 1')
+- covariate effect for Q27 has no base parameter row (kept as unattached equation-variable)
+- implicit units: 'θ 3' → L/h (from the popPK convention: 'The parameter is identified as an intercompartmental (distribution) clearance. While Table 2 defines CL/F as L/h, it doe')
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=everolimus
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
+- structure disagreement: deterministic 1C vs LLM 3C — review compartment count
 - bound model equation to Q27 (CL/F): CL/F = θ 1 * (BW/57)^0.75 * (TDD/1.0)^θ2 * θ 3 FLCZ * (eGFR/55.2)^θ4 * θ 5 Female
-- Q27 (CL/F) is equation-defined: value moved to equation-variable 'θ 1 (L/h)'; equation kept verbatim
+- Q27 (CL/F) is equation-defined: value moved to equation-variable 'CL/F'; equation kept verbatim
 - status held at "Needs review" — not promoted
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
@@ -143,12 +146,12 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 2 |  |
+| C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C2_reference | fail |  |  |  |
-| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['cts13389-tbl-0002:row3:col1', 'cts13389-tbl-0002:row3:col2', 'cts13389-tbl-0002:row3:col4', 'cts13389-tbl-0002:row3:col5'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['cts13389-tbl-0002:row5:col1', 'cts13389-tbl-0002:row5:col2', 'cts13389-tbl-0002:row5:col4', 'cts13389-tbl-0002:row5:col5'] |
+| C5_dimension_Q308 | pass | [length] ** 3 / [time] |  | ['cts13389-tbl-0002:row5:col1', 'cts13389-tbl-0002:row5:col2', 'cts13389-tbl-0002:row5:col4', 'cts13389-tbl-0002:row5:col5'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['cts13389-tbl-0002:row10:col1', 'cts13389-tbl-0002:row10:col2', 'cts13389-tbl-0002:row10:col4', 'cts13389-tbl-0002:row10:col5'] |
+| C5_dimension_Q99 | pass | [length] ** 3 / [time] |  | ['cts13389-tbl-0002:row3:col1', 'cts13389-tbl-0002:row3:col2', 'cts13389-tbl-0002:row3:col4', 'cts13389-tbl-0002:row3:col5'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 
@@ -172,6 +175,7 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

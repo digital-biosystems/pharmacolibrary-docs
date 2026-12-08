@@ -35,6 +35,7 @@ Mirogabalin is a gabapentinoid analgesic developed for the treatment of peripher
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Li_2023_reference](drugs/drug_mirogabalin/Mirogabalin_Li2023_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Li Y et al., Safety, Tolerability and Pharmacokineti…, Advances in therapy (2023) | [10.1007/s12325-022-02424-7](https://doi.org/10.1007/s12325-022-02424-7) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Yin_2014_ACoP_reference](drugs/drug_mirogabalin/Mirogabalin_Yin2014_reference.md) | — | 1-compartment (no model) | 0 | Ophelia Yin et al., Population Pharmacokinetic Modeling for… (2014) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Yin_2016_reference](drugs/drug_mirogabalin/Mirogabalin_Yin2016_reference.md) | — | parent + metabolite (no model) | 3 | Yin OQ et al., Population pharmacokinetic modeling and…, Journal of clinical pharmac… (2016) | [10.1002/jcph.584](https://doi.org/10.1002/jcph.584) |
 
 ## Pharmacodynamics (PD)
@@ -43,6 +44,17 @@ Mirogabalin is a gabapentinoid analgesic developed for the treatment of peripher
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Wu_2022_INa_L](drugs/drug_mirogabalin/pd_Wu_2022_INa_L.md) | sustained (late) INa (INa(L)) ← mirogabalin · direct sigmoid Emax (Hill) effect | — | Wu CL et al., The Evidence for Effective Inhibition o…, International journal of mo… (2022) | [10.3390/ijms23073845](https://doi.org/10.3390/ijms23073845) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Wu_2022_INa_T](drugs/drug_mirogabalin/pd_Wu_2022_INa_T.md) | transient (peak) INa (INa(T)) ← mirogabalin · direct sigmoid Emax (Hill) effect | — | Wu CL et al., The Evidence for Effective Inhibition o…, International journal of mo… (2022) | [10.3390/ijms23073845](https://doi.org/10.3390/ijms23073845) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Yin_2015_ACoP_ADPS](drugs/drug_mirogabalin/pd_Yin_2015_ACoP_ADPS.md) | average daily pain score ← mirogabalin · direct Emax (saturable) effect | — | Ophelia Yin et al., Longitudinal Exposure–Response Relation… (2015) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Yin_2015_ACoP_incidence_of_somnolence_or_dizziness](drugs/drug_mirogabalin/pd_Yin_2015_ACoP_incidence_of_somnolence_or_dizziness.md) | incidence of somnolence or dizziness ← mirogabalin · categorical (graded) response model | — | Ophelia Yin et al., Longitudinal Exposure–Response Relation… (2015) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=mirogabalin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: CACNA2D1 (modulator).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,13 +68,13 @@ Mirogabalin is a gabapentinoid analgesic developed for the treatment of peripher
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 06:27 | 1:55 | 1/1/0 | 2/0/0 | 0/0/0 | 135,601/12,087 | einfracz / qwen3.8-27b | 6 | 2/5 | 6/0 | 0 |
+| 2026-12-07 22:20 | 0:17 | 1/2/0 | 4/0/0 | 0/0/0 | 8,319/2,185 | einfracz / qwen3.8-27b | 6 | 2/5 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 18 matched, 18 returned
-- **screened:** 5  ·  **relevant:** 4
-- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **screened:** 6  ·  **relevant:** 5
+- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -71,11 +83,11 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Yin_2016.pdf` | Yin OQ et al., Population pharmacokinetic modeling and…, Journal of clinical pharmac… (2016) | popPK | 10 | [10.1002/jcph.584](https://doi.org/10.1002/jcph.584) | [26138993](https://pubmed.ncbi.nlm.nih.gov/26138993) | The paper reports a population PK model for mirogabalin with clear quantitative effects (percent changes in clearance and AUC/Cmax) and covariate relationships, although specific absolute parameter estimates (e.g., CL value in L/h) are not explicitly listed in the provided text. |
+| `Yin_2014_ACoP.pdf` | Ophelia Yin et al., Population Pharmacokinetic Modeling for… (2014) | popPK | 10 |  |  | The text reports quantitative population PK parameters (two-compartment model, CL values for various renal impairment levels, and ISV) directly in the abstract, although specific V and Q values are not explicitly listed in the provided text. |
 | `Hutmacher_2016.pdf` | Hutmacher MM et al., Exposure-response modeling of average d…, Journal of clinical pharmac… (2016) | pd | 5 | [10.1002/jcph.567](https://doi.org/10.1002/jcph.567) | [26073181](https://www.ncbi.nlm.nih.gov/pubmed/26073181) | metadata signals extractable PD data (Exposure-response) |
 | `Ahmad_2021.pdf` | Ahmad KA et al., Microglial IL-10 and β-endorphin expres…, Brain, behavior, and immuni… (2021) | pd | 4 | [10.1016/j.bbi.2021.04.007](https://doi.org/10.1016/j.bbi.2021.04.007) | [33862171](https://www.ncbi.nlm.nih.gov/pubmed/33862171) | metadata signals extractable PD data (Emax) |
 
-<sub>queue written 2026-10-07 06:26 UTC</sub>
+<sub>queue written 2026-12-07 19:34 UTC</sub>
 
 ## Screened and excluded
 
@@ -104,4 +116,4 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmirogabalin%5D&amp;body=Drug%3A%20mirogabalin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mirogabalin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 06:26 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 19:34 UTC</sub>

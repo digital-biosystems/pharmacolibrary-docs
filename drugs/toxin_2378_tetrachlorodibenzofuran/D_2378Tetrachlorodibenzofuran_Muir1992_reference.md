@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;2,3,7,8-Tetrachlorodibenzofuran&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/&quot;},{&quot;label&quot;:&quot;Muir_1992 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_DeVito1995_reference&quot;,&quot;label&quot;:&quot;DeVito_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_DeVito1995_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_Ioannou1983_reference&quot;,&quot;label&quot;:&quot;Ioannou_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Ioannou1983_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_Steward1996_reference&quot;,&quot;label&quot;:&quot;Steward_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Steward1996_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_Muir1992_reference&quot;,&quot;label&quot;:&quot;Muir_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Muir1992_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_Ioannou1983_reference&quot;,&quot;label&quot;:&quot;Ioannou_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Ioannou1983_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_DeVito1995_reference&quot;,&quot;label&quot;:&quot;DeVito_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_DeVito1995_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_Muir1992_reference&quot;,&quot;label&quot;:&quot;Muir_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Muir1992_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;D_2378Tetrachlorodibenzofuran_Steward1996_reference&quot;,&quot;label&quot;:&quot;Steward_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Steward1996_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The terminal elimination half-life of 58.5 days is the midpoint of a printed range, not a fitted value.
 
 <div class="pk-model-meta" hidden drug="2,3,7,8-Tetrachlorodibenzofuran" model-id="D_2378Tetrachlorodibenzofuran_Muir1992_reference" status="needs_review" stale="false" population="juvenile rainbow trout" measured-compound="2" parameterization="mechanistic" topology="retention"></div>
 
@@ -53,9 +53,13 @@ Muir DC, Yarechewski AL, Metner DA, Lockhart WL. Dietary 2,3,7,8-tetrachlorodibe
 
 ### Reviewer guidance
 
+**The terminal elimination half-life of 58.5 days is the midpoint of a printed range, not a fitted value.**
+
+The record relies on a summary statistic from the abstract, substituting a midpoint for the actual reported range. The model builder assumed the single value 58.5 days represents the entire distribution of depuration half-lives. A second reader disagreed, noting the source text explicitly describes a range rather than a specific point estimate. Extracted — 2: t1/2z 58.5 days.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 30-day exposure: this record has none, the second reading 30; it also differs on 3 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 
@@ -145,6 +149,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Muir1992_reference/D_2378Tetrachlorodibenzofuran_Muir1992_reference_sbml.zip" download>D_2378Tetrachlorodibenzofuran_Muir1992_reference_sbml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_2378_tetrachlorodibenzofuran/D_2378Tetrachlorodibenzofuran_Muir1992_reference/D_2378Tetrachlorodibenzofuran_Muir1992_reference_cellml.zip" download>D_2378Tetrachlorodibenzofuran_Muir1992_reference_cellml.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

@@ -35,6 +35,8 @@ Gonzaga LWF, Egito BM, Coelho JBC, Souza GP, Martins FS, Ferrante M. Advances in
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_propofol fu_propofol cl_propofol v_propofol tlag_propofol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | MW | MW | 178.27 | g/mol |
@@ -42,6 +44,8 @@ Gonzaga LWF, Egito BM, Coelho JBC, Souza GP, Martins FS, Ferrante M. Advances in
 | CL | CL | 68.0 | L/h |
 | earlier reported volume | V | 31.7 | L |
 | θ6Lag time (s)* | tlag | 13.7 | s |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_propofol/Propofol_Gonzaga2024_literature_values/Propofol_Gonzaga2024_literature_values_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -128,16 +132,18 @@ A volume and a clearance/elimination estimate from this paper are needed to buil
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_propofol/Propofol_Gonzaga2024_literature_values/Propofol_Gonzaga2024_literature_values_modelica.zip" download>Propofol_Gonzaga2024_literature_values_modelica.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_propofol/Propofol_Gonzaga2024_literature_values/Propofol_Gonzaga2024_literature_values_fmi.zip" download>Propofol_Gonzaga2024_literature_values_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_propofol/Propofol_Gonzaga2024_literature_values/Propofol_Gonzaga2024_literature_values_matlab.zip" download>Propofol_Gonzaga2024_literature_values_matlab.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_propofol/Propofol_Gonzaga2024_literature_values/Propofol_Gonzaga2024_literature_values_matlab_simbio.zip" download>Propofol_Gonzaga2024_literature_values_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_propofol/Propofol_Gonzaga2024_literature_values/Propofol_Gonzaga2024_literature_values_sbml.zip" download>Propofol_Gonzaga2024_literature_values_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_propofol/Propofol_Gonzaga2024_literature_values/Propofol_Gonzaga2024_literature_values_cellml.zip" download>Propofol_Gonzaga2024_literature_values_cellml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_propofol/Propofol_Gonzaga2024_literature_values/Propofol_Gonzaga2024_literature_values_modelica.zip" download>Propofol_Gonzaga2024_literature_values_modelica.zip</a> <span class="pk-size">(4.3 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_propofol/Propofol_Gonzaga2024_literature_values/Propofol_Gonzaga2024_literature_values_fmi.zip" download>Propofol_Gonzaga2024_literature_values_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_propofol/Propofol_Gonzaga2024_literature_values/Propofol_Gonzaga2024_literature_values_matlab.zip" download>Propofol_Gonzaga2024_literature_values_matlab.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_propofol/Propofol_Gonzaga2024_literature_values/Propofol_Gonzaga2024_literature_values_matlab_simbio.zip" download>Propofol_Gonzaga2024_literature_values_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_propofol/Propofol_Gonzaga2024_literature_values/Propofol_Gonzaga2024_literature_values_sbml.zip" download>Propofol_Gonzaga2024_literature_values_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_propofol/Propofol_Gonzaga2024_literature_values/Propofol_Gonzaga2024_literature_values_cellml.zip" download>Propofol_Gonzaga2024_literature_values_cellml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-fail" title="Cmax and AUC against the .mo run in OpenModelica, tolerance 2 %; CellML: AttributeError: &#x27;Generator&#x27; object has no attribute &#x27;setProfile&#x27;">FAIL</span> <span class="pk-check-why">run failed</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
 </div></div>
 
 ## Model interface
@@ -192,5 +198,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpropofol%5D%20Propofol_Gonzaga2024_literature_values&body=Drug%3A%20propofol%0ARecord%3A%20Propofol_Gonzaga2024_literature_values%0APaper%3A%20Gonzaga_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_propofol/Propofol_Gonzaga2024_literature_values%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpropofol%5D%20Propofol_Gonzaga2024_literature_values&amp;body=Drug%3A%20propofol%0ARecord%3A%20Propofol_Gonzaga2024_literature_values%0APaper%3A%20Gonzaga_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_propofol%2FPropofol_Gonzaga2024_literature_values%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 02:17 UTC</sub>

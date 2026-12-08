@@ -19,9 +19,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> PEG-Iso concentration acts on intracellular cAMP via a direct stimulatory Emax mechanism, consistent with β-adrenoceptor activation of adenylyl cyclase. The fitted potency and maximal response parameters are an EC50 of 297.5 nM and an Emax of 107.3%.
+> Concentrations of the β-AR agonist PEG-Iso stimulate the measured response of intracellular cAMP (expressed in %) via a direct Emax model. The paper does not specify a mechanism of action (such as production or elimination rates) beyond this direct concentration-dependent stimulation, while the extraction record reports a fitted EC50 of 297.5 nM and an Emax of 107.3 %.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Madders_2025`
 - **model family:** `emax`
@@ -100,5 +100,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bisoprenaline%5D%20pd_Madders_2025_cAMP_2&body=Drug%3A%20isoprenaline%0ARecord%3A%20pd_Madders_2025_cAMP_2%0APaper%3A%20Madders_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_isoprenaline/pd_Madders_2025_cAMP_2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bisoprenaline%5D%20pd_Madders_2025_cAMP_2&amp;body=Drug%3A%20isoprenaline%0ARecord%3A%20pd_Madders_2025_cAMP_2%0APaper%3A%20Madders_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_isoprenaline%2Fpd_Madders_2025_cAMP_2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Isoprenaline](drugs/toxin_isoprenaline/)</sub>

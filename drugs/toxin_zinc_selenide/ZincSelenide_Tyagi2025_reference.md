@@ -32,6 +32,8 @@ Tyagi A, Mittal D, Bhanoth S, Leekha A, Verma AK. Assessment of the biocompatibi
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_zinc_selenide t1_2z_zinc_selenide tmax_zinc_selenide cmax_zinc_selenide cmin_zinc_selenide auc_zinc_selenide mrt_zinc_selenide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Elimination Rate Constant (Kd) | kel | 0.0651 | 1/h |
@@ -41,6 +43,8 @@ Tyagi A, Mittal D, Bhanoth S, Leekha A, Verma AK. Assessment of the biocompatibi
 | Minimum Concentration (Cmin) | Cmin | 0.87 | Counts |
 | Area Under Curve (AUC0-1) | AUC | 53.20 | Counts*h |
 | Mean Residence Time (MRT‎0-inf obs) | MRT | 15.34 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_zinc_selenide/ZincSelenide_Tyagi2025_reference/ZincSelenide_Tyagi2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -135,5 +139,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bzinc_selenide%5D%20ZincSelenide_Tyagi2025_reference&body=Drug%3A%20zinc_selenide%0ARecord%3A%20ZincSelenide_Tyagi2025_reference%0APaper%3A%20Tyagi_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_zinc_selenide/ZincSelenide_Tyagi2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bzinc_selenide%5D%20ZincSelenide_Tyagi2025_reference&amp;body=Drug%3A%20zinc_selenide%0ARecord%3A%20ZincSelenide_Tyagi2025_reference%0APaper%3A%20Tyagi_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_zinc_selenide%2FZincSelenide_Tyagi2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-09 09:48 UTC</sub>

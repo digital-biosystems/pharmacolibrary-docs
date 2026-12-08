@@ -19,9 +19,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper does not provide sufficient detail to determine the pharmacodynamic mechanism or potency parameters for the effect of di(2-ethylhexyl)phthalate (DEHP) on IL-5 release from ILC2s. Although the effect is noted as stimulation, no specific mathematical model, dose-response relationship, or associated rate and potency constants are described.
+> The record identifies DEHP as the driver stimulating IL-5 release from ILC2, but the effect form, mechanism, and specific potency or rate values are not provided in the paper excerpts.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Honda_2021`
 - **model family:** `unknown`
@@ -50,5 +50,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdi2_ethylhexylphthalate%5D%20pd_Honda_2021_IL_5&body=Drug%3A%20di2_ethylhexylphthalate%0ARecord%3A%20pd_Honda_2021_IL_5%0APaper%3A%20Honda_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_di2_ethylhexylphthalate/pd_Honda_2021_IL_5%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdi2_ethylhexylphthalate%5D%20pd_Honda_2021_IL_5&amp;body=Drug%3A%20di2_ethylhexylphthalate%0ARecord%3A%20pd_Honda_2021_IL_5%0APaper%3A%20Honda_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_di2_ethylhexylphthalate%2Fpd_Honda_2021_IL_5%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Di(2-ethylhexyl)phthalate](drugs/toxin_di2_ethylhexylphthalate/)</sub>

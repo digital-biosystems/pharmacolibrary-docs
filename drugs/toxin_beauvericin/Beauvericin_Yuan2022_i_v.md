@@ -35,6 +35,8 @@ Yuan Y, Meng G, Li Y, Wu C. Study on In Vitro Metabolism and In Vivo Pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_beauvericin auct_beauvericin auc_beauvericin cl_beauvericin v_beauvericin t1_2z_beauvericin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (ng/mL) | Cmax | 454.0 | ng/mL |
@@ -43,6 +45,8 @@ Yuan Y, Meng G, Li Y, Wu C. Study on In Vitro Metabolism and In Vivo Pharmacokin
 | CL (mL/min/kg) | CL | 23.9 | mL/min/kg |
 | Vd (L/kg) | V | 5.9 | L/kg |
 | T1/2(h) | t1/2z | 5.1 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_beauvericin/Beauvericin_Yuan2022_i_v/Beauvericin_Yuan2022_i_v_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -158,6 +162,7 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_beauvericin/Beauvericin_Yuan2022_i_v/Beauvericin_Yuan2022_i_v_matlab_simbio.zip" download>Beauvericin_Yuan2022_i_v_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_beauvericin/Beauvericin_Yuan2022_i_v/Beauvericin_Yuan2022_i_v_sbml.zip" download>Beauvericin_Yuan2022_i_v_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_beauvericin/Beauvericin_Yuan2022_i_v/Beauvericin_Yuan2022_i_v_cellml.zip" download>Beauvericin_Yuan2022_i_v_cellml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -213,5 +218,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbeauvericin%5D%20Beauvericin_Yuan2022_i_v&body=Drug%3A%20beauvericin%0ARecord%3A%20Beauvericin_Yuan2022_i_v%0APaper%3A%20Yuan_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_beauvericin/Beauvericin_Yuan2022_i_v%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbeauvericin%5D%20Beauvericin_Yuan2022_i_v&amp;body=Drug%3A%20beauvericin%0ARecord%3A%20Beauvericin_Yuan2022_i_v%0APaper%3A%20Yuan_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_beauvericin%2FBeauvericin_Yuan2022_i_v%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-18 15:58 UTC</sub>

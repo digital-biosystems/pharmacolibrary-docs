@@ -1,0 +1,51 @@
+{
+ "dose_source": "library default",
+ "model_id": "Atezolizumab_Chan2025_nlmixr2lib",
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Chan_2025:results_prose",
+    "value_si": 0.189
+   },
+   {
+    "source": "Chan_2025:results_prose",
+    "value_si": 0.438
+   },
+   {
+    "source": "Chan_2025:results_prose",
+    "value_si": 0.376
+   },
+   {
+    "source": "Chan_2025:results_prose",
+    "value_si": 0.626
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 2.314813888888889e-09,
+  "F": 0.718,
+  "Tlag": 0.0,
+  "VdPerKg": 4.685714285714286e-05,
+  "VdpPerKg": 5.185714285714286e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 6.3194444444444445e-09,
+  "k21": 6.3194444444444445e-09,
+  "ka": 3.5185277777777776e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 399967.9358717435
+ },
+ "reference_peaks": {
+  "C_central": 0.01004664906558259
+ },
+ "stop_time": 6048000.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

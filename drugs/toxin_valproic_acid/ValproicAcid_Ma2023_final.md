@@ -31,6 +31,8 @@ Ma J, Ma J, Fan X, Cai X, Ji H, Li Y et al. Effect of ANKK1 Polymorphisms on Ser
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_valproic_acid v_valproic_acid allometric_exponent_valproic_acid kabs_valproic_acid_serum_valproate tlag_valproic_acid_serum_valproate"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL (L/min) | CL | 0.614 | L/min | 2.5 | 0.240 (7.3% RSE) |
@@ -38,6 +40,8 @@ Ma J, Ma J, Fan X, Cai X, Ji H, Li Y et al. Effect of ANKK1 Polymorphisms on Ser
 | CL–BW | allometric_exponent | 0.267 | – 0.5910, – 0.2560 | 36.1 |  |
 | absorption rate (Ka) fixed (LEV) | kabs | 2.6 | h−1 |  |  |
 | lag time | tlag | 30.0 | minutes |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_valproic_acid/ValproicAcid_Ma2023_final/ValproicAcid_Ma2023_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -163,6 +167,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -174,5 +179,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvalproic_acid%5D%20ValproicAcid_Ma2023_final&body=Drug%3A%20valproic_acid%0ARecord%3A%20ValproicAcid_Ma2023_final%0APaper%3A%20Ma_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_valproic_acid/ValproicAcid_Ma2023_final%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvalproic_acid%5D%20ValproicAcid_Ma2023_final&amp;body=Drug%3A%20valproic_acid%0ARecord%3A%20ValproicAcid_Ma2023_final%0APaper%3A%20Ma_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_valproic_acid%2FValproicAcid_Ma2023_final%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 16:52 UTC</sub>

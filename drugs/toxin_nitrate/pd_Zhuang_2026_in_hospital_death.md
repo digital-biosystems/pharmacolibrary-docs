@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> The record associates nitrate exposure (in μg/m3) with an increased risk of in-hospital death using a proportional linear model with an odds ratio of 1.049. The paper does not provide a mechanistic description or pharmacokinetic rate parameters, as no full text was available.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Zhuang_2026`
 - **model family:** `linear`
 - **driver:** `cited_pk`
@@ -72,6 +76,7 @@ Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

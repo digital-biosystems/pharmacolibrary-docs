@@ -2,17 +2,15 @@
  "dose_source": "paper",
  "model_id": "Tofacitinib_Vong2021_reference",
  "molar_masses": {
-  "central.C": 0.31236959999999997
+  "C_central": 0.31236959999999997
  },
  "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
- "paper_doses_kind": "discrete",
+ "paper_doses_kind": "range",
  "paper_doses_mg": [
   0.5,
-  5.0,
-  10.0,
   15.0
  ],
  "paper_reference": {
@@ -36,14 +34,14 @@
   "adminCount": 1.0,
   "adminDuration": 600.0,
   "adminMass": 5e-07,
-  "ka": 0.05327777777777778,
+  "ka": 0.0027500000000000003,
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 1553.044578125107
+  "C_central": 2597.194388777555
  },
  "reference_peaks": {
-  "central.C": 4.227427995225086e-06
+  "C_central": 3.938506328520595e-06
  },
  "stop_time": 86400.0,
  "template": "PK_1C_enteral",

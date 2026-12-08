@@ -31,6 +31,8 @@ Krieter P, Gyaw S, Chiang CN, Crystal R, Skolnick P. Enhanced Intranasal Absorpt
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_6_naltrexol cmax_dose_6_naltrexol tmax_6_naltrexol auc_6_naltrexol auc_dose_6_naltrexol cl_f_6_naltrexol t1_2z_6_naltrexol kabs_naltrexone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (ng/mL) | Cmax | 9.3 | ng/mL |
@@ -41,6 +43,8 @@ Krieter P, Gyaw S, Chiang CN, Crystal R, Skolnick P. Enhanced Intranasal Absorpt
 | CL/F (L/h)c | CL/F | 1890 | L/h |
 | t1/2 (h) | t1/2z | 6.4 | h |
 | First‐order absorption rate constant k a | kabs | 0.484 | 1/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_naltrexone/Naltrexone_Krieter2019_reference/Naltrexone_Krieter2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -143,5 +147,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnaltrexone%5D%20Naltrexone_Krieter2019_reference&body=Drug%3A%20naltrexone%0ARecord%3A%20Naltrexone_Krieter2019_reference%0APaper%3A%20Krieter_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_naltrexone/Naltrexone_Krieter2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnaltrexone%5D%20Naltrexone_Krieter2019_reference&amp;body=Drug%3A%20naltrexone%0ARecord%3A%20Naltrexone_Krieter2019_reference%0APaper%3A%20Krieter_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_naltrexone%2FNaltrexone_Krieter2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 06:50 UTC</sub>

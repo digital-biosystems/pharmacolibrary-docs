@@ -19,7 +19,7 @@ Rathi C, Collins J, Struemper H, Opalinska J, Jewell RC, Ferron-Brady G. Populat
 
 **Population:** patients with relapsed/refractory multiple myeloma · condition relapsed/refractory multiple myeloma · age group adult · n = 291.
 
-**Dosing:** 2.1, 175, 238, 322 mg.
+**Dosing:** 175, 238 mg, iv, multiple.
 
 **Dosed compound ≠ measured compound:** dosed belantamab mafodotin (belamaf; ADC), measured belantamab mafodotin (ADC).
 
@@ -27,13 +27,13 @@ Rathi C, Collins J, Struemper H, Opalinska J, Jewell RC, Ferron-Brady G. Populat
 
 **Structure:** parent + metabolite; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted, plus 1 covariate effect.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_belantamab_mafodotin_adc v1_belantamab_mafodotin_adc q_belantamab_mafodotin_adc v2_belantamab_mafodotin_adc t1_2z_belantamab_mafodotin_adc allometric_exponent_belantamab_mafodotin_adc equation_variable_belantamab_mafodotin_adc theta_v1_sex_belantamab_mafodotin_adc"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_belantamab_mafodotin_adc v1_belantamab_mafodotin_adc q_belantamab_mafodotin_adc v2_belantamab_mafodotin_adc"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -41,10 +41,6 @@ Rathi C, Collins J, Struemper H, Opalinska J, Jewell RC, Ferron-Brady G. Populat
 | TVV1 (L) | V1 | 4.47 | L |
 | TVQ (L/day) | Q | 0.78 | L/day |
 | TVV2 (L) | V2 | 5.96 | L |
-| TI50 (day) | t1/2z | 53.90 | day |
-| Effect of BWT on V1 (θV1_BWT) | allometric_exponent | 0.50 | θV1_BWT |
-| Effect of BIGG on CL (θCL_BIGG) | equation variable | 0.13 | θCL_BIGG |
-| theta_v1_sex | theta_v1_sex | 1.14 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_belantamab_mafodotin/BelantamabMafodotin_Rathi2021_reference/BelantamabMafodotin_Rathi2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -62,7 +58,7 @@ Rathi C, Collins J, Struemper H, Opalinska J, Jewell RC, Ferron-Brady G. Populat
 
 **The model does not reproduce the paper's terminal half-life (model/paper ratio 0.235).**
 
-Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (allometric_exponent and equation variable), so that value has no SI equivalent. Extracted — belantamab mafodotin: CL 0.94 L/day, V1 4.47 L, Q 0.78 L/day, V2 5.96 L, t1/2z 53.9 day, allometric_exponent 0.5 θV1_BWT.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — belantamab mafodotin: CL 0.94 L/day, V1 4.47 L, Q 0.78 L/day, V2 5.96 L.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which compound was dosed: this record has belantamab mafodotin (belamaf; ADC), the second reading belantamab_mafodotin; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -76,10 +72,6 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which co
 | TVV1 (L) | `Q63` · V1 | 4.47 | L | 0.00447 | m3 | l | exact (1) | psp412660-tbl-0001:row3:col1 |
 | TVQ (L/day) | `Q30` · Q | 0.78 | L/day | 9.028e-09 | m3/s | l/d | tv_prefix (0.95) | psp412660-tbl-0001:row4:col1 |
 | TVV2 (L) | `Q64` · V2 | 5.96 | L | 0.00596 | m3 | l | exact (1) | psp412660-tbl-0001:row5:col1 |
-| TI50 (day) | `Q57` · t1/2z | 53.90 | day | 4.657e+06 | s | d | llm (0.6) | psp412660-tbl-0001:row7:col1 |
-| Effect of BWT on V1 (θV1_BWT) | `Q319` · allometric_exponent | 0.50 | θV1_BWT |  |  | bwt·θv1_ | llm_corrected (0.6) | psp412660-tbl-0001:row9:col1 |
-| Effect of BIGG on CL (θCL_BIGG) | `Q900` · equation variable | 0.13 | θCL_BIGG |  |  | bigg·θcl_ | llm_corrected (0.6) | psp412660-tbl-0001:row15:col1 |
-| theta_v1_sex | `Q900` · theta_v1_sex | 1.14 |  |  |  |  |  | psp412660-tbl-0001:row13:col1 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -90,43 +82,34 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which co
 
 **Interpretation flags:**
 - dropped PD-category row 'IMAX' → Q323 (Imax, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['psp412660-tbl-0001:row6:col1'])
+- dropped PD-category row 'TI50 (day)' → Q341 (placebo_Emax, category G13) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['psp412660-tbl-0001:row7:col1'])
 - dropped PD-category row 'GAMMA' → Q325 (Hill, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['psp412660-tbl-0001:row8:col1'])
-- unit_dimension_unknown: 'θV1_BWT' (allometric_exponent)
-- unit_dimension_unknown: 'θCL_BWT' (allometric_exponent)
-- dropped duplicate Q319 ('Effect of BWT on CL (θCL_BWT)', value '0.51') — already have one for this compound
-- unit_dimension_unknown: 'θCL_BALB' (CL)
-- dropped duplicate Q22 ('Effect of BALB on CL (θCL_BALB)', value '-0.97') — already have one for this compound
-- unit_dimension_unknown: 'θV1_BALB' (V1)
-- dropped duplicate Q63 ('Effect of BALB on V1 (θV1_BALB)', value '-0.47') — already have one for this compound
-- unit_dimension_unknown: 'θCL_BSBCMA' (CL)
-- dropped duplicate Q22 ('Effect of BSBCMA on CL (θCL_BSBCMA)', value '0.13') — already have one for this compound
-- unit_dimension_unknown: 'θCL_BIGG' (equation variable)
+- dropped unlinked row (NIL): 'Effect of BWT on V1 (θV1_BWT)' — extend the ontology if this is a real PK parameter (source ['psp412660-tbl-0001:row9:col1'])
+- dropped unlinked row (NIL): 'Effect of BWT on CL (θCL_BWT)' — extend the ontology if this is a real PK parameter (source ['psp412660-tbl-0001:row10:col1'])
+- dropped unlinked row (NIL): 'Effect of BALB on CL (θCL_BALB)' — extend the ontology if this is a real PK parameter (source ['psp412660-tbl-0001:row11:col1'])
+- dropped unlinked row (NIL): 'Effect of BALB on V1 (θV1_BALB)' — extend the ontology if this is a real PK parameter (source ['psp412660-tbl-0001:row12:col1'])
+- dropped unlinked row (NIL): 'Effect of male sex on V1 (θV1_SEX)' — extend the ontology if this is a real PK parameter (source ['psp412660-tbl-0001:row13:col1'])
+- dropped unlinked row (NIL): 'Effect of BSBCMA on CL (θCL_BSBCMA)' — extend the ontology if this is a real PK parameter (source ['psp412660-tbl-0001:row14:col1'])
+- dropped unlinked row (NIL): 'Effect of BIGG on CL (θCL_BIGG)' — extend the ontology if this is a real PK parameter (source ['psp412660-tbl-0001:row15:col1'])
 - unit_dimension_unknown: 'θV2_ADOSE&lt;1' (V2)
 - dropped duplicate Q64 ('Effect of dose &lt;1 mg/kg on V2 (θV2_ADOSE&lt;1)', value '0.13') — already have one for this compound
 - unit_dimension_unknown: 'θCL_ADOSE&lt;1' (CL)
 - dropped duplicate Q22 ('Effect of dose &lt;1 mg/kg on CL (θCL_ADOSE&lt;1)', value '0.62') — already have one for this compound
-- unit_dimension_unknown: 'θV1_DREAMM1' (V1)
-- dropped duplicate Q63 ('Effect of DREAMM1/BMA117159 on V1 (θV1_DREAMM1)', value '0.66') — already have one for this compound
-- unit_dimension_unknown: 'θCL_DREAMM1' (CL)
-- dropped duplicate Q22 ('Effect of DREAMM1/BMA117159 on CL (θCL_DREAMM1)', value '0.61') — already have one for this compound
-- routed 'ETACL (%)' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
-- routed 'ETAV1 (%)' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
-- routed 'ETAQ (%)' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
-- routed 'ETAV2 (%)' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
+- dropped unlinked row (NIL): 'Effect of DREAMM1/BMA117159 on V1 (θV1_DREAMM1)' — extend the ontology if this is a real PK parameter (source ['psp412660-tbl-0001:row18:col1'])
+- dropped unlinked row (NIL): 'Effect of DREAMM1/BMA117159 on CL (θCL_DREAMM1)' — extend the ontology if this is a real PK parameter (source ['psp412660-tbl-0001:row19:col1'])
 - routed 'ETAIMAX (%)' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
-- routed 'ETATI50 (%)' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
+- dropped diagnostic row 'ETATI50 (%)' → Q318 (shrinkage) — reported statistic, not a parameter
 - routed 'RES ERR, additive SIGMA on log scale' → Q315 (sigma) to residual_error — variability estimate, not a structural parameter
 - dropped value-less row: 'BALB'
 - dropped value-less row: 'BIGG'
 - dropped value-less row: 'BSBCMA'
 - dropped value-less row: 'BWT'
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=belantamab mafodotin (ADC)
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - topology: transfer parameter unlinked (Q100) — add Kfm/formation-rate/rate-constant to the ontology; routing to review
 - template fit: PK_3M_9C — formed from central; parent 2, metabolites [0]
 - status held at "Needs review" — not promoted
 - row roles (LLM): model_class=compartmental; 29/29 row label(s) assigned, 4 linked by role
-- molar mass: no plausible PubChem entry for 'belantamab mafodotin (ADC)' ('belantamab mafodotin') — left in mass units
+- molar mass: no plausible PubChem entry for 'belantamab mafodotin (ADC)' ('no full name in the paper') — left in mass units
 - molar mass: none found for 'belantamab mafodotin (ADC)' — its concentrations stay mass-only
 
 **Extraction notes:**
@@ -191,14 +174,12 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | ratio | tol | source |
 |---|---|---|---|---|---|---|
-| C0_has_structural_params | pass |  | 6 |  |  |  |
+| C0_has_structural_params | pass |  | 4 |  |  |  |
 | C0b_disposition_core | pass |  |  |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |  |  |
 | C1_half_life_beta | fail | 14 | 3.296 | 0.2354 | 0.25 | reported t½β |
-| C2_reference | pass |  |  |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  |  |  | ['psp412660-tbl-0001:row2:col1'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  |  |  | ['psp412660-tbl-0001:row4:col1'] |
-| C5_dimension_Q57 | pass | [time] |  |  |  | ['psp412660-tbl-0001:row7:col1'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  |  |  | ['psp412660-tbl-0001:row3:col1'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  |  |  | ['psp412660-tbl-0001:row5:col1'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.94 |  |  | ['psp412660-tbl-0001:row2:col1'] |
@@ -227,6 +208,7 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

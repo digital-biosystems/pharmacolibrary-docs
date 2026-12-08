@@ -9,6 +9,14 @@
  "paper_doses_mg": [
   28.0
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Taylor_2011:other_prose",
+    "value_si": 3.2799999999999995e-06
+   }
+  ]
+ },
  "parameters": {
   "A[1]": 1.0,
   "Tb[1]": 9504.0,

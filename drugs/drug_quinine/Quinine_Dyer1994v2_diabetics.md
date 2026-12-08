@@ -49,7 +49,7 @@ Dyer JR, Davis TM, Giele C, Annus T, Garcia-Webb P, Robson J. The pharmacokineti
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.833). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.9). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,7 +63,7 @@ Dyer JR, Davis TM, Giele C, Annus T, Garcia-Webb P, Robson J. The pharmacokineti
 
 A reported unit could not be converted (Cmax), so that value has no SI equivalent. Extracted — quinine: V/F 1.7 L/kg, tlag 1.2 h, t1/2ka 0.7 h, Cmax 3.7 mg/L, t1/2z 20 h, CL/F 1.14 ml/kg/min, fu 16 %.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has quinine, the second reading quinine sulphate; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[volume of distribution (v/f) 1 kg-1].parameter_id`: this record has Q353, the second reading Q76. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -109,18 +109,17 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
+Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.833 (10/12 fields) | 2 |
+| `gpt-oss-120b` | not confirmed | 0.9 (9/10 fields) | 1 |
 
-<details><summary>2 field discrepancies</summary>
+<details><summary>1 field discrepancy</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[elimination half-time (t_1/2,l) h].parameter_id` | Q57 | Q60 | mismatch |
-| `gpt-oss-120b` | `screen.dose_compound` | quinine | quinine sulphate | mismatch |
+| `gpt-oss-120b` | `parameters[volume of distribution (v/f) 1 kg-1].parameter_id` | Q353 | Q76 | mismatch |
 
 </details>
 

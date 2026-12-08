@@ -1,5 +1,5 @@
-<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Midomafetamine&quot;,&quot;href&quot;:&quot;drugs/drug_midomafetamine/&quot;},{&quot;label&quot;:&quot;Huestis_2025 \u00b7 mdma_pharmacokinetic_parameters_and_random_effects_estimates_cv&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a&quot;,&quot;label&quot;:&quot;Huestis_2025_mdma_pharmacokinetic_parameters_and_random_effects_estimates&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_midomafetamine/Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a&quot;,&quot;label&quot;:&quot;Huestis_2025_mdma_pharmacokinetic_parameters_and_random_effects_estimates_cv&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_midomafetamine/Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Midomafetamine&quot;,&quot;href&quot;:&quot;drugs/drug_midomafetamine/&quot;},{&quot;label&quot;:&quot;Huestis_2025 \u00b7 mdma_pharmacokinetic_parameters_and_random_effects&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a&quot;,&quot;label&quot;:&quot;Huestis_2025_mdma_pharmacokinetic_parameters_and_random_effects_estimates&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_midomafetamine/Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a&quot;,&quot;label&quot;:&quot;Huestis_2025_mdma_pharmacokinetic_parameters_and_random_effects&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_midomafetamine/Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The model does not reproduce the paper's time of the peak (tmax) (paper 4, model 0.209); t3_output_variable (+2 more).
+> The model does not reproduce the paper's time of the peak (tmax) (paper 4, model 0.209); t3_output_variable (+1 more).
 
 <div class="pk-model-meta" hidden drug="Midomafetamine" model-id="Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a" status="rejected" stale="false" population="healthy adults" measured-compound="midomafetamine" parameterization="apparent" topology="parent_metabolite"></div>
 
@@ -19,13 +19,11 @@ Huestis MA, Smith WB, Leonowens C, Blanchard R, Viaccoz A, Spargo E et al. MDMA 
 
 **Population:** healthy adults · condition healthy · age group adult.
 
-**Dosing:** 120, 180 mg, oral, multiple.
-
 ## Model
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_midomafetamine/Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a/Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a.svg" alt="Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -33,19 +31,20 @@ Huestis MA, Smith WB, Leonowens C, Blanchard R, Viaccoz A, Spargo E et al. MDMA 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_midomafetamine v1_f_midomafetamine kabs_midomafetamine"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_midomafetamine v1_f_midomafetamine kabs_midomafetamine d1_midomafetamine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 30.5 | L/h |
 | V2/F (L) | V1/F | 19.9 | L |
 | ka (1/h) | kabs | 60.2 | 1/h |
+| D1 (h) | D1 | 153 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midomafetamine/Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a/Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.438). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,11 +54,9 @@ Huestis MA, Smith WB, Leonowens C, Blanchard R, Viaccoz A, Spargo E et al. MDMA 
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax) (paper 4, model 0.209); t3_output_variable (+2 more).**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 4, model 0.209); t3_output_variable (+1 more).**
 
-Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — midomafetamine: CL/F 30.5 L/h, V1/F 19.9 L, kabs 60.2 1/h.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of alag1: this record has none, the second reading 0.322; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
+Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — midomafetamine: CL/F 30.5 L/h, V1/F 19.9 L, kabs 60.2 1/h, D1 153 h.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -70,6 +67,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | CL/F (L/h) | `Q27` · CL/F | 30.5 | L/h | 8.472e-06 | m3/s | l/h | exact (1) | psp413282-tbl-0002:row2:col5 |
 | V2/F (L) | `Q290` · V1/F | 19.9 | L | 0.0199 | m3 | l | exact (1) | psp413282-tbl-0002:row3:col5 |
 | ka (1/h) | `Q49` · kabs | 60.2 | 1/h | 0.01672 | 1/s | 1/h | exact (1) | psp413282-tbl-0002:row4:col5 |
+| D1 (h) | `Q310` · D1 | 153 | h | 5.508e+05 | s | h | exact (1) | psp413282-tbl-0002:row6:col5 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -83,14 +81,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
 
 **Interpretation flags:**
-- unit_dimension_mismatch: 'D1 (h)' → Q49 (unit '[time]' vs ontology '1 / [time]') — route to review
-- dropped duplicate Q49 ('D1 (h)', value '153') — already have one for this compound
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=midomafetamine
 - template fit: PK_3M_9C — formed from central; parent 1, metabolites [0]
 - population split: 'mdma pharmacokinetic parameters and random effects / estimates (%cv)' subgroup of Huestis_2025 (paper reports 2 populations: mdma pharmacokinetic parameters and random effects / estimates, mdma pharmacokinetic parameters and random effects / estimates (%cv))
-- row roles (LLM): model_class=compartmental; 15/15 row label(s) assigned, 11 linked by role; re-tagged parent→MDA ×1
-- molar mass: none of 3 PubChem candidate(s) is 'MDA' (LLM) — left in mass units
-- molar mass: none found for 'MDA' — its concentrations stay mass-only
+- row roles (LLM): model_class=compartmental; 15/15 row label(s) assigned, 9 linked by role; re-tagged parent→MDA ×1
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
@@ -102,44 +96,16 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.438 (7/16 fields) | 9 |
-
-<details><summary>9 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[alag1]` |  | 0.322 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl/f].covariate_forms` | [] | ['linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[d1]` |  | 153 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[fmet]` |  | 0.1 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka].covariate_forms` | [] | ['linear_fractional', 'linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[theta_cl_f_body_weight]` |  | 1.03 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_kabs_fasted]` |  | 1.93 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_kabs_fed]` |  | -0.484 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q82_body_weight]` |  | 0.885 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
 **Scholar closed-form checks:**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 3 |  |
+| C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['psp413282-tbl-0002:row2:col5'] |
 | C5_dimension_Q290 | pass | [length] ** 3 |  | ['psp413282-tbl-0002:row3:col5'] |
+| C5_dimension_Q310 | pass | [time] |  | ['psp413282-tbl-0002:row6:col5'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['psp413282-tbl-0002:row4:col5'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
@@ -158,7 +124,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_rate_constant_conversion |  | pass | Kfm (rate_constant) → CL = k·V | no explicit k·V edge found in model |  | rate constant must not be used raw as a clearance |
 | T3_topology_template |  | fail | parent_metabolite → PK_3M_9C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.438 (7 of 16 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.438 | cross-check contradicted by a second reader: verdict disputed; agreement 0.438 (7 of 16 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
 | T1_tmax | reference | fail | 4 | 0.2087 | 0.0522 | reported 4.0 h→SI vs simulated h |
 | T1_tmax | reference | fail | 2 | 0.2087 | 0.1044 | reported 2.0 h→SI vs simulated h |
 | T1_tmax | reference | fail | 2 | 0.2087 | 0.1044 | reported 2.0 h→SI vs simulated h |
@@ -180,7 +146,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 120 mg, single dose, first-order absorption (ka 60.2 /h, F 1). Doses in the paper: 120, 180 mg.
+**Administration: oral** — 100 mg, single dose, first-order absorption (ka 60.2 /h, F 1). _The paper's dose was not captured; the simulator's default is used._
 
 <dbs-fmusim paramsurl="drugs/drug_midomafetamine/Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a/Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_midomafetamine/Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a/Midomafetamine_Huestis2025_mdma_pharmacokinetic_parameters_a_sim_controls.json"></dbs-fmusim>
 

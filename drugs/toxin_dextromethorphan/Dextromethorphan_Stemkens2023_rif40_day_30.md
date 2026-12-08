@@ -27,6 +27,8 @@ Stemkens R, Jager Vd, Dawson R, Diacon AH, Narunsky K, Padayachee SD et al. Drug
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="auc_dextromethorphan cmax_dextromethorphan theta_q74_cyp2c19_dextromethorphan t1_2z_dextromethorphan cl_dextromethorphan v_dextromethorphan kabs_dextromethorphan"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Rifampicin AUC₀–₂₄ h (mg/L*h) | AUC | 318.9 | mg/L*h |
@@ -36,6 +38,8 @@ Stemkens R, Jager Vd, Dawson R, Diacon AH, Narunsky K, Padayachee SD et al. Drug
 | CLZ DM β-CD-DM | CL | 44.1 | L/h/Kg |
 | estimated for the structural base model at | V | 53.8 | L/kg |
 | resulted in estimated population values for CL/F, V/F, and ka of | kabs | 0.42 | hr−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_dextromethorphan/Dextromethorphan_Stemkens2023_rif40_day_30/Dextromethorphan_Stemkens2023_rif40_day_30_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 
@@ -168,6 +172,7 @@ The base model was simulated, not the covariate effects the record defines.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_dextromethorphan/Dextromethorphan_Stemkens2023_rif40_day_30/Dextromethorphan_Stemkens2023_rif40_day_30_sbml.zip" download>Dextromethorphan_Stemkens2023_rif40_day_30_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_dextromethorphan/Dextromethorphan_Stemkens2023_rif40_day_30/Dextromethorphan_Stemkens2023_rif40_day_30_cellml.zip" download>Dextromethorphan_Stemkens2023_rif40_day_30_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -219,5 +224,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdextromethorphan%5D%20Dextromethorphan_Stemkens2023_rif40_day_30&body=Drug%3A%20dextromethorphan%0ARecord%3A%20Dextromethorphan_Stemkens2023_rif40_day_30%0APaper%3A%20Stemkens_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_dextromethorphan/Dextromethorphan_Stemkens2023_rif40_day_30%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdextromethorphan%5D%20Dextromethorphan_Stemkens2023_rif40_day_30&amp;body=Drug%3A%20dextromethorphan%0ARecord%3A%20Dextromethorphan_Stemkens2023_rif40_day_30%0APaper%3A%20Stemkens_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_dextromethorphan%2FDextromethorphan_Stemkens2023_rif40_day_30%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-17 21:46 UTC</sub>

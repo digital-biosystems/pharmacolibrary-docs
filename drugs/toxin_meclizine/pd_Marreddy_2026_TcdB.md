@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> Meclizine inhibits the production of TcdB by reducing tcdB transcription in a dose-dependent manner, with a reported EC50 of 5.42 µM. The mechanism involves biosynthesis inhibition rather than direct neutralization or elimination of the toxin.
+> Meclizine concentration (driver PK) acts directly on the continuous response of TcdB production via an inhibitory mechanism, with a stated EC50 of 5.42 µM. The paper does not specify the underlying kinetic or effect-compartment mechanism (e.g., production or elimination inhibition) beyond confirming the reduction of toxin protein levels and transcription.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Marreddy_2026`
 - **model family:** `unknown`
@@ -57,6 +57,7 @@ Marreddy RKR et al., Development of a high-throughput screen…, Antimicrobial a
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -68,5 +69,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmeclizine%5D%20pd_Marreddy_2026_TcdB&body=Drug%3A%20meclizine%0ARecord%3A%20pd_Marreddy_2026_TcdB%0APaper%3A%20Marreddy_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_meclizine/pd_Marreddy_2026_TcdB%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmeclizine%5D%20pd_Marreddy_2026_TcdB&amp;body=Drug%3A%20meclizine%0ARecord%3A%20pd_Marreddy_2026_TcdB%0APaper%3A%20Marreddy_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_meclizine%2Fpd_Marreddy_2026_TcdB%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Meclizine](drugs/toxin_meclizine/)</sub>

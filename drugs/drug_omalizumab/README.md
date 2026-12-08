@@ -32,8 +32,9 @@ Omalizumab is a monoclonal antibody used to treat severe allergic asthma, urtica
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Oh_2023_itch_severity_score](drugs/drug_omalizumab/pd_Oh_2023_itch_severity_score.md) | weekly itch severity score ← total omalizumab · delayed effect through an effect compartment | — | Oh E et al., PK/PD modeling to characterize placebo…, CPT: pharmacometrics & syst… (2023) | [10.1002/psp4.12953](https://doi.org/10.1002/psp4.12953) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zhao_2024_CFB_UAS7](drugs/drug_omalizumab/pd_Zhao_2024_CFB_UAS7.md) | change from baseline in Urticaria Activity Score ← omalizumab · inhibition effect | — | Zhao A et al., Time-course and dose-effect of omalizum…, European journal of clinica… (2024) | [10.1007/s00228-024-03725-2](https://doi.org/10.1007/s00228-024-03725-2) |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Oh_2023_itch_severity_score](drugs/drug_omalizumab/pd_Oh_2023_itch_severity_score.md) | weekly itch severity score ← total omalizumab · delayed effect through an effect compartment | — | Oh E et al., PK/PD modeling to characterize placebo…, CPT: pharmacometrics & syst… (2023) | [10.1002/psp4.12953](https://doi.org/10.1002/psp4.12953) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zheng_2014_ACoP_3_ef_cacy](drugs/drug_omalizumab/pd_Zheng_2014_ACoP_3_ef_cacy.md) | efﬁcacy ← omalizumab · direct Emax (saturable) effect | — | Yanan Zheng et al., Population PK-PD and Exposure–Response… (2014) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,7 +48,7 @@ Omalizumab is a monoclonal antibody used to treat severe allergic asthma, urtica
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 22:08 | 2:17 | 1/3/0 | 1/1/0 | 0/0/0 | 198,498/9,406 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
+| 2026-12-07 19:53 | 0:16 | 1/3/0 | 3/0/0 | 0/0/0 | 6,465/1,753 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
 
 ## Coverage
 
@@ -58,17 +59,13 @@ Omalizumab is a monoclonal antibody used to treat severe allergic asthma, urtica
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Hayashi_2007.pdf` | Hayashi N et al., A mechanism-based binding model for the…, British journal of clinical… (2007) | popPK | 10 | [10.1111/j.1365-2125.2006.02803.x](https://doi.org/10.1111/j.1365-2125.2006.02803.x) | [17096680](https://pubmed.ncbi.nlm.nih.gov/17096680) | The evidence provides quantitative population pharmacokinetic parameters (clearance, volume of distribution) and half-life for omalizumab in the abstract. |
-| `Lowe_2009.pdf` | Lowe PJ et al., Relationship between omalizumab pharmac…, British journal of clinical… (2009) | popPK | 10 | [10.1111/j.1365-2125.2009.03401.x](https://doi.org/10.1111/j.1365-2125.2009.03401.x) | [19660004](https://pubmed.ncbi.nlm.nih.gov/19660004) | The paper is a population PK/PD study of omalizumab in humans, but specific quantitative parameter values (CL, V, etc.) are likely in tables or supplementary material not fully reproduced in the provided abstract text. |
-| `Zhu_2021.pdf` | Zhu R et al., Pharmacokinetics and exposure-efficacy…, Pulmonary pharmacology & th… (2021) | popPK | 8 | [10.1016/j.pupt.2021.102080](https://doi.org/10.1016/j.pupt.2021.102080) | [34592476](https://pubmed.ncbi.nlm.nih.gov/34592476) | The paper describes a population PK/PD modeling study of omalizumab in humans, but the specific quantitative parameter values (CL, V, etc.) are not present in the provided abstract evidence. |
-| `Lowe_2010.pdf` | Lowe PJ et al., On setting the first dose in man: quant…, Basic & clinical pharmacolo… (2010) | popPK | 7 | [10.1111/j.1742-7843.2009.00513.x](https://doi.org/10.1111/j.1742-7843.2009.00513.x) | [20050847](https://pubmed.ncbi.nlm.nih.gov/20050847) | The paper describes population PK/PD modeling methodology using omalizumab data, but the specific quantitative parameter values are not provided in the evidence text. |
-| `Lowe_2011.pdf` | Lowe PJ et al., Omalizumab decreases IgE production in…, British journal of clinical… (2011) | popPK | 5 | [10.1111/j.1365-2125.2011.03962.x](https://doi.org/10.1111/j.1365-2125.2011.03962.x) | [21392073](https://pubmed.ncbi.nlm.nih.gov/21392073) | The paper models omalizumab-IgE binding and IgE production/elimination (PKPD), but the specific quantitative PK parameter values (CL, V, etc.) for omalizumab are not provided in the text evidence. |
+| `Zheng_2014_ACoP_3.pdf` | Yanan Zheng et al., Population PK-PD and Exposure–Response… (2014) | popPK | 5 |  |  | The paper describes a population PK-PD study for omalizumab but the provided evidence is an abstract that lacks specific quantitative parameter values (CL, V, Q, etc.). |
 
-<sub>queue written 2026-10-07 22:06 UTC</sub>
+<sub>queue written 2026-12-07 19:52 UTC</sub>
 
 ## Screened and excluded
 
@@ -84,6 +81,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Prosty_2024 | irrelevant | 0 | 0 | The paper is a pharmacodynamic study analyzing cytokine biomarkers in human patients, not a pharmacokinetic study reporting disposition parameters for omalizumab. |
 | popPK | Tadrous_2018 | irrelevant | 0 | 0 | The study is a health economic analysis examining costs and clinical effectiveness (hospitalizations/ED visits) rather than pharmacokinetic parameters. |
 | popPK | Zhao_2024 | irrelevant | 0 | 0 | The study is a model-based meta-analysis of clinical efficacy (Urticaria Activity Score), not a pharmacokinetic study, and reports no disposition parameters (CL, V, t1/2). |
+| popPK | Zheng_2014_ACoP_3 | relevant | 5 | 1 | The paper describes a population PK-PD study for omalizumab but the provided evidence is an abstract that lacks specific quantitative parameter values (CL, V, Q, etc.). |
 | popPK | Zhu_2021 | relevant | 8 | 0 | The paper describes a population PK/PD modeling study of omalizumab in humans, but the specific quantitative parameter values (CL, V, etc.) are not present in the provided abstract evidence. |
 | popPK | Zhu_2023 | irrelevant | 0 | 0 | The paper describes a population pharmacodynamic (PD) model relating IgE to FEV1, not a pharmacokinetic (PK) model with disposition parameters for omalizumab. |
 | popPK | Zhu_2024 | irrelevant | 3 | 0 | The paper is a simulation study comparing dosing tables using previously established PK/PD models, and it does not report the specific quantitative disposition parameters (CL, V, ka) for omalizumab in the provided evidence. |
@@ -92,5 +90,5 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bomalizumab%5D&body=Drug%3A%20omalizumab%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_omalizumab/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bomalizumab%5D&amp;body=Drug%3A%20omalizumab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_omalizumab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 22:06 UTC</sub>

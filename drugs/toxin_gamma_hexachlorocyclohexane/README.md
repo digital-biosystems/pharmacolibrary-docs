@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;gamma-Hexachlorocyclohexane&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;GammaHexachlorocyclohexane_Chata2019_reference&quot;,&quot;label&quot;:&quot;Chata_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_gamma_hexachlorocyclohexane/GammaHexachlorocyclohexane_Chata2019_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;GammaHexachlorocyclohexane_Chata2019_reference&quot;,&quot;label&quot;:&quot;Chata_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_gamma_hexachlorocyclohexane/GammaHexachlorocyclohexane_Chata2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # gamma-Hexachlorocyclohexane
 
@@ -45,7 +45,7 @@ LD50: 125 mg/kg (Intraperitoneal, Mouse)
 
 ## Start here
 
-> **Chata_2019_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> Long-Evans rats. [Run it in the simulator](drugs/toxin_gamma_hexachlorocyclohexane/GammaHexachlorocyclohexane_Chata2019_reference.md?tab=Simulation) · [record](drugs/toxin_gamma_hexachlorocyclohexane/GammaHexachlorocyclohexane_Chata2019_reference.md)
+> **Chata_2019_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> Long-Evans rats. [Run it in the simulator](drugs/toxin_gamma_hexachlorocyclohexane/GammaHexachlorocyclohexane_Chata2019_reference.md?tab=Simulation) · [record](drugs/toxin_gamma_hexachlorocyclohexane/GammaHexachlorocyclohexane_Chata2019_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -53,7 +53,7 @@ LD50: 125 mg/kg (Intraperitoneal, Mouse)
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Chata_2019_reference](drugs/toxin_gamma_hexachlorocyclohexane/GammaHexachlorocyclohexane_Chata2019_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | Chata C et al., Blood pharmacokinetic of 17 common pest…, Archives of toxicology (2019) | [10.1007/s00204-019-02546-y](https://doi.org/10.1007/s00204-019-02546-y) |
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Chata_2019_reference](drugs/toxin_gamma_hexachlorocyclohexane/GammaHexachlorocyclohexane_Chata2019_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | Chata C et al., Blood pharmacokinetic of 17 common pest…, Archives of toxicology (2019) | [10.1007/s00204-019-02546-y](https://doi.org/10.1007/s00204-019-02546-y) |
 | <span class="pk-rf" hidden data-species="fish" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Butte_1991_reference](drugs/toxin_gamma_hexachlorocyclohexane/GammaHexachlorocyclohexane_Butte1991_reference.md) | — | 1-compartment (no model) | 0 | Butte W et al., Kinetics of bioaccumulation and clearan…, The Science of the total en… (1991) | [10.1016/0048-9697(91)90191-g](https://doi.org/10.1016/0048-9697(91)90191-g) |
 | <span class="pk-rf" hidden data-species="in vitro" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Lakowicz_1977_reference](drugs/toxin_gamma_hexachlorocyclohexane/GammaHexachlorocyclohexane_Lakowicz1977_reference.md) | — | 1-compartment (no model) | 0 | Lakowicz JR et al., Diffusion and partitioning of a pestici…, Biochimica et biophysica ac… (1977) | [10.1016/0005-2736(77)90045-1](https://doi.org/10.1016/0005-2736(77)90045-1) |
 
@@ -62,8 +62,19 @@ LD50: 125 mg/kg (Intraperitoneal, Mouse)
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span> | [Christensen_1985_quantal_response](drugs/toxin_gamma_hexachlorocyclohexane/pd_Christensen_1985_quantal_response.md) | quantal response ← gamma-benzene hexachloride · categorical (graded) response model | — | Christensen ER et al., A general noninteractive multiple toxic…, Biometrics (1985) | — |
-| <span class="pk-badge pk-badge--orange">Needs review</span> | [Nistiar_1984_LD50](drugs/toxin_gamma_hexachlorocyclohexane/pd_Nistiar_1984_LD50.md) | LD50 ← gamma-hexachlorocyclohexane · categorical (graded) response model | — | Nistiar F et al., [The effect of pesticides on the protoz…, Veterinarni medicina (1984) | — |
-| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from keyword rules on the title and abstract — no LLM answer yet).">human + animal</span> | [Vesselinovitch_1983_benign_liver_tumors](drugs/toxin_gamma_hexachlorocyclohexane/pd_Vesselinovitch_1983_benign_liver_tumors.md) | benign liver tumors ← lindane · time-to-event model | — | Vesselinovitch SD et al., Lindane bioassay studies and human canc…, Toxicologic pathology (1983) | [10.1177/019262338301100103](https://doi.org/10.1177/019262338301100103) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Data from bacteria, fungi or plants, not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">other organism</span> | [Nistiar_1984_LD50](drugs/toxin_gamma_hexachlorocyclohexane/pd_Nistiar_1984_LD50.md) | LD50 ← gamma-hexachlorocyclohexane · categorical (graded) response model | — | Nistiar F et al., [The effect of pesticides on the protoz…, Veterinarni medicina (1984) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 0.95).">rat</span> | [Vesselinovitch_1983_benign_liver_tumors](drugs/toxin_gamma_hexachlorocyclohexane/pd_Vesselinovitch_1983_benign_liver_tumors.md) | benign liver tumors ← lindane · time-to-event model | — | Vesselinovitch SD et al., Lindane bioassay studies and human canc…, Toxicologic pathology (1983) | [10.1177/019262338301100103](https://doi.org/10.1177/019262338301100103) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=gamma_hexachlorocyclohexane).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | skin | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ESR1 (target), GABRB1 (target), GABRB3 (target), GABRR1 (target), GLRA1 (target), GLRA2 (target), GLRA3 (target), GLRB (target), NR1I2 (activator), PGR (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

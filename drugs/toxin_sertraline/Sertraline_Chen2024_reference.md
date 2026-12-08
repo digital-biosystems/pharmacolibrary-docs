@@ -29,6 +29,8 @@ Chen X, Hu K, Shi HZ, He SM, Yang Y, Yang CW et al. The effect of zopiclone co-a
 <figure class="pk-models-diagram"><img src="drugs/toxin_sertraline/Sertraline_Chen2024_reference/Sertraline_Chen2024_reference.svg" alt="Sertraline_Chen2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_sertraline v_f_sertraline kabs_sertraline theta_q319_weight_power_sertraline theta_q319_weight_power_sertraline_2 zop_sertraline"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/h) | CL/F | 74 | L/h | 12.1 | 0.391 (11.4% RSE) |
@@ -37,6 +39,8 @@ Chen X, Hu K, Shi HZ, He SM, Yang Y, Yang CW et al. The effect of zopiclone co-a
 | theta_q319_weight_power | theta_q319_weight_power | 0.75 |  |  |  |
 | theta_q319_weight_power | theta_q319_weight_power | 1 |  |  |  |
 | θZOP | θZOP | -0.547 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_sertraline/Sertraline_Chen2024_reference/Sertraline_Chen2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 
@@ -143,6 +147,7 @@ The base model was simulated, not the covariate effects the record defines.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_sertraline/Sertraline_Chen2024_reference/Sertraline_Chen2024_reference_matlab_simbio.zip" download>Sertraline_Chen2024_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_sertraline/Sertraline_Chen2024_reference/Sertraline_Chen2024_reference_sbml.zip" download>Sertraline_Chen2024_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_sertraline/Sertraline_Chen2024_reference/Sertraline_Chen2024_reference_cellml.zip" download>Sertraline_Chen2024_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -200,5 +205,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsertraline%5D%20Sertraline_Chen2024_reference&body=Drug%3A%20sertraline%0ARecord%3A%20Sertraline_Chen2024_reference%0APaper%3A%20Chen_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_sertraline/Sertraline_Chen2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsertraline%5D%20Sertraline_Chen2024_reference&amp;body=Drug%3A%20sertraline%0ARecord%3A%20Sertraline_Chen2024_reference%0APaper%3A%20Chen_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_sertraline%2FSertraline_Chen2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 03:22 UTC</sub>

@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> The excerpts do not report a thiacloprid–hyperactivity model; hyperactivity was measured as an SDQ subscale score (0–10). They report a positive association for NTHM with hyperactivity (β = 0.392, 95% CI: 0.166–0.618), but give no thiacloprid mechanism or potency/rate values.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Zhou_2025`
 - **model family:** `linear`
 - **driver:** `not_resolved`

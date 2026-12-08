@@ -20,27 +20,53 @@ Sofosbuvir is a direct-acting antiviral nucleoside analogue used to treat hepati
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
+| sofosbuvir | parent | 529.458 | C22H29FN3O9P | DrugBank | [45375808](https://pubchem.ncbi.nlm.nih.gov/compound/45375808) | Meng_2018_PAGE |
+| GS-331007 | metabolite | — (mass units only) | — | — | — | — |
+| GS-566500 | metabolite | — (mass units only) | — | — | — | — |
 | sofosbuvir triphosphate | metabolite | 500.158 | C10H16FN2O14P3 | PubChem | [23725128](https://pubchem.ncbi.nlm.nih.gov/compound/23725128) | Rower_2015_2 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints pa…</sub><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Meng_2018_PAGE_reference](drugs/drug_sofosbuvir/Sofosbuvir_Meng2018_reference.md) | — | general linear (no model) | 4 | Amy Meng et al., Joint population pharmacokinetic modell…, PAGE (2018) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Rower_2015_2_reference](drugs/drug_sofosbuvir/Sofosbuvir_Rower2015v2_reference.md) | — | 1-compartment (no model) | 1 | Rower JE et al., Validation and Application of a Liquid…, Antimicrobial agents and ch… (2015) | [10.1128/aac.01693-15](https://doi.org/10.1128/aac.01693-15) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Jin_2015_PAGE_reference](drugs/drug_sofosbuvir/Sofosbuvir_Jin2015_reference.md) | — | general linear (no model) | 0 | Feng Jin et al., Population Pharmacokinetic Modeling of…, PAGE (2015) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Bon_2016_PAGE_2_V](drugs/drug_sofosbuvir/pd_Bon_2016_PAGE_2_V.md) | virus ← sofosbuvir · indirect response — drug inhibits the production of virus | — | Dimitra Bon et al., PK-PD-VK modeling for hepatitis C treat…, PAGE (2016) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by glm-5.3-flash, p(non-human) 1.00).">in vitro</span> | [Dragoni_2020_IA](drugs/drug_sofosbuvir/pd_Dragoni_2020_IA.md) | Immunodetection Assay ← sofosbuvir · inhibition effect | — | Dragoni F et al., Evaluation of sofosbuvir activity and r…, Antiviral research (2020) | [10.1016/j.antiviral.2020.104708](https://doi.org/10.1016/j.antiviral.2020.104708) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by glm-5.3-flash, p(non-human) 1.00).">in vitro</span> | [Dragoni_2020_PA](drugs/drug_sofosbuvir/pd_Dragoni_2020_PA.md) | plaque assay ← sofosbuvir · inhibition effect | — | Dragoni F et al., Evaluation of sofosbuvir activity and r…, Antiviral research (2020) | [10.1016/j.antiviral.2020.104708](https://doi.org/10.1016/j.antiviral.2020.104708) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by glm-5.3-flash, p(non-human) 1.00).">in vitro</span> | [Dragoni_2020_RdRp](drugs/drug_sofosbuvir/pd_Dragoni_2020_RdRp.md) | purified WNV RdRp ← sofosbuvir · inhibition effect | — | Dragoni F et al., Evaluation of sofosbuvir activity and r…, Antiviral research (2020) | [10.1016/j.antiviral.2020.104708](https://doi.org/10.1016/j.antiviral.2020.104708) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Franco_2021_AUCviral_burden](drugs/drug_sofosbuvir/pd_Franco_2021_AUCviral_burden.md) | Viral burden AUC (DENV2, HUH-7 cells) ← sofosbuvir · direct sigmoid Emax (Hill) effect | — | Franco EJ et al., Antiviral Evaluation of UV-4B and Inter…, Viruses (2021) | [10.3390/v13050771](https://doi.org/10.3390/v13050771) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hoeben_2016_PAGE_HCV_RNA](drugs/drug_sofosbuvir/pd_Hoeben_2016_PAGE_HCV_RNA.md) | HCV RNA ← sofosbuvir · disease-progression model | — | E. Hoeben et al., Viral Kinetic Modeling of HCV RNA Decli…, PAGE (2016) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Nguyen_2016_PAGE_HCV_RNA](drugs/drug_sofosbuvir/pd_Nguyen_2016_PAGE_HCV_RNA.md) | viral load ← sofosbuvir · disease-progression model | — | Thi Huyen Tram Nguyen et al., The paradox of highly effective sofosbu…, PAGE (2016) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Xu_2017_CPE_protection](drugs/drug_sofosbuvir/pd_Xu_2017_CPE_protection.md) | Cytopathic effect protection (DENV infectivity in Huh7 cells) ← Sofosbuvir (SOF) · direct Emax (saturable) effect | — | Xu HT et al., Evaluation of Sofosbuvir (β-D-2'-deoxy-…, Scientific reports (2017) | [10.1038/s41598-017-06612-2](https://doi.org/10.1038/s41598-017-06612-2) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Xu_2017_DENV_RNA](drugs/drug_sofosbuvir/pd_Xu_2017_DENV_RNA.md) | DENV viral RNA production (qRT-PCR) ← Sofosbuvir (SOF) · direct Emax (saturable) effect | — | Xu HT et al., Evaluation of Sofosbuvir (β-D-2'-deoxy-…, Scientific reports (2017) | [10.1038/s41598-017-06612-2](https://doi.org/10.1038/s41598-017-06612-2) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Xu_2017_VYR](drugs/drug_sofosbuvir/pd_Xu_2017_VYR.md) | Virus yield reduction (TCID50 in Huh7 cells) ← Sofosbuvir (SOF) · direct Emax (saturable) effect | — | Xu HT et al., Evaluation of Sofosbuvir (β-D-2'-deoxy-…, Scientific reports (2017) | [10.1038/s41598-017-06612-2](https://doi.org/10.1038/s41598-017-06612-2) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [de_2019_YFV_titer](drugs/drug_sofosbuvir/pd_de_2019_YFV_titer.md) | YFV replication (viral titer yield-reduction, vaccine strain) ← sofosbuvir · direct sigmoid Emax (Hill) effect | — | de Freitas CS et al., Yellow fever virus is susceptible to so…, PLoS neglected tropical dis… (2019) | [10.1371/journal.pntd.0007072](https://doi.org/10.1371/journal.pntd.0007072) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [de_2019_YFV_titer_2](drugs/drug_sofosbuvir/pd_de_2019_YFV_titer_2.md) | YFV replication (viral titer yield-reduction, wild-type strain) ← sofosbuvir · direct sigmoid Emax (Hill) effect | — | de Freitas CS et al., Yellow fever virus is susceptible to so…, PLoS neglected tropical dis… (2019) | [10.1371/journal.pntd.0007072](https://doi.org/10.1371/journal.pntd.0007072) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=sofosbuvir).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: CES1A1a (substrate), CMPK1 (substrate), CTSA (substrate), Genome polyprotein (modulator), HINT1 (substrate), NME1 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,14 +80,24 @@ Sofosbuvir is a direct-acting antiviral nucleoside analogue used to treat hepati
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 03:56 | 0:06 | 1/0/0 | 9/0/0 | 0/0/0 | 3,344/158 | einfracz / qwen3.8-27b | 45 | 8/37 | 44/1 | 0 |
+| 2026-12-08 01:15 | 0:03 | 2/1/0 | 12/0/0 | 0/0/0 | 2,768/30 | einfracz / qwen3.8-27b | 45 | 8/37 | 44/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1167 matched, 164 returned
-- **screened:** 3  ·  **relevant:** 0
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **screened:** 5  ·  **relevant:** 2
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Jin_2015_PAGE.pdf` | Feng Jin et al., Population Pharmacokinetic Modeling of…, PAGE (2015) | popPK | 10 |  |  | This is a human population PK study for sofosbuvir reporting quantitative central parameters (CL, V, ka) and covariate effects. |
+
+<sub>queue written 2026-12-07 21:43 UTC</sub>
 
 ## Screened and excluded
 
@@ -90,6 +126,7 @@ Sofosbuvir is a direct-acting antiviral nucleoside analogue used to treat hepati
 | PGx | Balatow_2021 | not_relevant | 0 | 0 | This is a general review of the pharmacokinetic and pharmacodynamic properties of sofosbuvir; it does not report a specific pharmacogenomic effect (gene variant) on these parameters. |
 | popPK | Bassetto_2018 | irrelevant | 0 | 0 | The paper is a review of patent literature regarding fluorinated nucleosides and does not report original quantitative pharmacokinetic parameter values for sofosbuvir. |
 | PGx | Bassetto_2018 | not_relevant | 0 | 0 | The paper is a patent review of fluorinated nucleosides and does not report pharmacogenomic effects on the PK or PD of sofosbuvir. |
+| popPK | Bon_2016_PAGE_2 | relevant | 6 | 0 | The study models sofosbuvir PK using a Bateman function, but no specific numeric parameter values are provided in the evidence. |
 | popPK | Brieva_2017 | irrelevant | 2 | 0 | The paper is a review article that summarizes pharmacokinetics of the fixed-dose combination, but the provided evidence contains no specific quantitative PK parameter values (e.g., clearance, volume of distribution) for sofosbuvir. |
 | PGx | Brieva_2017 | not_relevant | 0 | 0 | The paper is a review of general pharmacokinetic and pharmacodynamic data for sofosbuvir and does not report any gene variant effects (pharmacogenomics). |
 | popPK | Brooks_2022 | relevant | 4 | 9 | The study models the pharmacokinetics of sofosbuvir's active metabolite (007-TP) in humans and reports quantitative parameters including a half-life (142 h) and concentration values in the abstract. |
@@ -307,4 +344,4 @@ Sofosbuvir is a direct-acting antiviral nucleoside analogue used to treat hepati
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsofosbuvir%5D&amp;body=Drug%3A%20sofosbuvir%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sofosbuvir%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-24 03:54 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 21:43 UTC</sub>

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> No value for ciclesonide's clearance, volume of distribution, absorption rate constant and absorption lag time; t3_topology_template (+1 more).
+> No value for ciclesonide's clearance, volume of distribution, absorption rate constant and absorption lag time; t3_topology_template (+2 more).
 
 <div class="pk-model-meta" hidden drug="ciclesonide" model-id="Ciclesonide_Rohatagi2005_reference" status="model_quarantined" stale="false" population="adults and children with asthma" measured-compound="C21-desisobutyryl-ciclesonide" parameterization="apparent" topology="parent_metabolite"></div>
 
@@ -42,7 +42,7 @@ Rohatagi S, Krishnaswami S, Pfister M, Sahasranaman S. Model-based covariate pha
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.571). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,11 +52,11 @@ Rohatagi S, Krishnaswami S, Pfister M, Sahasranaman S. Model-based covariate pha
 
 ### Reviewer guidance
 
-**No value for ciclesonide's clearance, volume of distribution, absorption rate constant and absorption lag time; t3_topology_template (+1 more).**
+**No value for ciclesonide's clearance, volume of distribution, absorption rate constant and absorption lag time; t3_topology_template (+2 more).**
 
 The model was built, but ciclesonide's clearance, volume of distribution, absorption rate constant and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ciclesonide: CLm/F 302 L/h, Vm/F 1.31e+03 L.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has C21-desisobutyryl-ciclesonide, the second reading des-CIC; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has C21-desisobutyryl-ciclesonide, the second reading des-CIC; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -98,14 +98,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.571 (4/7 fields) | 3 |
+| `gpt-oss-120b` | not confirmed | 0.25 (2/8 fields) | 6 |
 
-<details><summary>3 field discrepancies</summary>
+<details><summary>6 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['ciclesonide', 'c21-desisobutyryl-ciclesonide', 'metabolism']] | [['ciclesonide', 'des-cic', 'metabolism']] | mismatch |
-| `gpt-oss-120b` | `parameters[ex-actuator dose of ciclesonide]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `model.links` | [['ciclesonide', 'c21-desisobutyryl-ciclesonide', 'metabolism']] | [] | mismatch |
+| `gpt-oss-120b` | `parameters[apparent clearance]` | 302 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[apparent clearance]` |  | 302 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[apparent volume of distribution]` | 1310 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[apparent volume of distribution]` |  | 1310 | only_one_extracted |
 | `gpt-oss-120b` | `screen.primary_analyte` | C21-desisobutyryl-ciclesonide | des-CIC | mismatch |
 
 </details>
@@ -130,15 +133,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
-| T3_param_coverage | skipped |  |  | no structural disposition parameters in record |
-| T3_topology_template | fail | parent_metabolite → PK_3M_9C* | PK_1C_enteral | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_param_coverage | skipped |  |  |  | no structural disposition parameters in record |
+| T3_topology_template | fail | parent_metabolite → PK_3M_9C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.25 (2 of 8 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.25 | cross-check contradicted by a second reader: verdict disputed; agreement 0.25 (2 of 8 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

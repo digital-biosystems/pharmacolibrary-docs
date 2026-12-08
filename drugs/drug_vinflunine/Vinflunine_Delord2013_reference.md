@@ -38,7 +38,7 @@ Delord JP, Ravaud A, Bennouna J, Fumoleau P, Favrel S, Pinel MC et al. Phase I a
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.667). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.571). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,7 +52,7 @@ Delord JP, Ravaud A, Bennouna J, Fumoleau P, Favrel S, Pinel MC et al. Phase I a
 
 A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — vinflunine: CL 47.8 L/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of as compared to: this record has none, the second reading 42.5; it also differs on 1 more field. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of as compared to: this record has none, the second reading 42.5; it also differs on 2 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -88,13 +88,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.667 (4/6 fields) | 2 |
+| `gpt-oss-120b` | partly confirmed | 0.571 (4/7 fields) | 3 |
 
-<details><summary>2 field discrepancies</summary>
+<details><summary>3 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[as compared to]` |  | 42.5 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[recommended doses of i.v. vinflunine are]` |  | 320 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[total clearance]` | 47.8 |  | only_one_extracted |
 
 </details>
@@ -148,5 +149,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvinflunine%5D%20Vinflunine_Delord2013_reference&body=Drug%3A%20vinflunine%0ARecord%3A%20Vinflunine_Delord2013_reference%0APaper%3A%20Delord_2013%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_vinflunine/Vinflunine_Delord2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvinflunine%5D%20Vinflunine_Delord2013_reference&amp;body=Drug%3A%20vinflunine%0ARecord%3A%20Vinflunine_Delord2013_reference%0APaper%3A%20Delord_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vinflunine%2FVinflunine_Delord2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 05:32 UTC</sub>

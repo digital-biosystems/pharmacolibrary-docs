@@ -5,11 +5,11 @@
 
 # oprelvekin — `Oprelvekin_Kheifetz2014_2_comp_pe_model`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
+> Cmin has no unit.
 
-<div class="pk-model-meta" hidden drug="oprelvekin" model-id="Oprelvekin_Kheifetz2014_2_comp_pe_model" status="rejected" stale="false" population="healthy males" measured-compound="oprelvekin" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="oprelvekin" model-id="Oprelvekin_Kheifetz2014_2_comp_pe_model" status="needs_review" stale="false" population="healthy males" measured-compound="oprelvekin" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Kheifetz Y, Elishmereni M, Agur Z. Complex pattern of interleukin-11-induced inflammation revealed by mathematically modeling the dynamics of C-reactive protein. Journal of pharmacokinetics and pharmacodynamics 41(5):479–491 (2014).
@@ -25,27 +25,27 @@ Kheifetz Y, Elishmereni M, Agur Z. Complex pattern of interleukin-11-induced inf
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_oprelvekin v1_oprelvekin q_oprelvekin v2_oprelvekin equation_variable_oprelvekin"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_oprelvekin v1_oprelvekin q_oprelvekin v2_oprelvekin cmin_oprelvekin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| CL, l·h⁻¹ | CL | 0.21 | l·h⁻¹ |
-| V₁, l | V1 | 0.11 | l |
-| Q, l·h⁻¹ | Q | 0.003 | l·h⁻¹ |
-| V₂, l | V2 | 0.34 | l |
-| b | equation variable | 0.012 |  |
+| CL, l·h⁻¹ | CL | 14.8 | l·h⁻¹ |
+| V₁, l | V1 | 4.8 | l |
+| Q, l·h⁻¹ | Q | 0.472 | l·h⁻¹ |
+| V₂, l | V2 | 12.9 | l |
+| b | Cmin | 0.086 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_2_comp_pe_model/Oprelvekin_Kheifetz2014_2_comp_pe_model_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.4). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.4). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,23 +55,23 @@ Kheifetz Y, Elishmereni M, Agur Z. Complex pattern of interleukin-11-induced inf
 
 ### Reviewer guidance
 
-**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
+**Cmin has no unit.**
 
-Extracted — oprelvekin: CL 0.21 l·h⁻¹, V1 0.11 l, Q 0.003 l·h⁻¹, V2 0.34 l.
+Without a unit the value cannot be converted, so the model cannot use it. Extracted — oprelvekin: CL 14.8 l·h⁻¹, V1 4.8 l, Q 0.472 l·h⁻¹, V2 12.9 l, Cmin 0.086.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of b: this record has 0.012, the second reading none; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| CL, l·h⁻¹ | `Q22` · CL | 0.21 | l·h⁻¹ | 5.833e-08 | m3/s | l/h | exact (1) | Kheifetz_2014_table_p3_1:row2:col1, Kheifetz_2014_table_p3_1:row2:col2, Kheifetz_2014_table_p3_1:row2:col3, Kheifetz_2014_table_p3_1:row2:col4, Kheifetz_2014_table_p3_1:row2:col5, Kheifetz_2014_table_p3_1:row2:col6, Kheifetz_2014_table_p3_1:row2:col7, Kheifetz_2014_table_p3_1:row2:col8 |
-| V₁, l | `Q63` · V1 | 0.11 | l | 0.00011 | m3 | l | exact (1) | Kheifetz_2014_table_p3_1:row3:col1, Kheifetz_2014_table_p3_1:row3:col2, Kheifetz_2014_table_p3_1:row3:col3, Kheifetz_2014_table_p3_1:row3:col4, Kheifetz_2014_table_p3_1:row3:col5, Kheifetz_2014_table_p3_1:row3:col6, Kheifetz_2014_table_p3_1:row3:col7, Kheifetz_2014_table_p3_1:row3:col8 |
-| Q, l·h⁻¹ | `Q30` · Q | 0.003 | l·h⁻¹ | 8.333e-10 | m3/s | l/h | exact (1) | Kheifetz_2014_table_p3_1:row4:col1, Kheifetz_2014_table_p3_1:row4:col2, Kheifetz_2014_table_p3_1:row4:col3, Kheifetz_2014_table_p3_1:row4:col4, Kheifetz_2014_table_p3_1:row4:col5, Kheifetz_2014_table_p3_1:row4:col6, Kheifetz_2014_table_p3_1:row4:col7, Kheifetz_2014_table_p3_1:row4:col8 |
-| V₂, l | `Q64` · V2 | 0.34 | l | 0.00034 | m3 | l | exact (1) | Kheifetz_2014_table_p3_1:row5:col1, Kheifetz_2014_table_p3_1:row5:col2, Kheifetz_2014_table_p3_1:row5:col3, Kheifetz_2014_table_p3_1:row5:col4, Kheifetz_2014_table_p3_1:row5:col5, Kheifetz_2014_table_p3_1:row5:col6, Kheifetz_2014_table_p3_1:row5:col7, Kheifetz_2014_table_p3_1:row5:col8 |
-| b | `Q900` · equation variable | 0.012 |  |  |  |  | llm (0.6) | Kheifetz_2014_table_p3_1:row9:col1, Kheifetz_2014_table_p3_1:row9:col2, Kheifetz_2014_table_p3_1:row9:col3, Kheifetz_2014_table_p3_1:row9:col4, Kheifetz_2014_table_p3_1:row9:col5, Kheifetz_2014_table_p3_1:row9:col6, Kheifetz_2014_table_p3_1:row9:col7, Kheifetz_2014_table_p3_1:row9:col8 |
+| CL, l·h⁻¹ | `Q22` · CL | 14.8 | l·h⁻¹ | 4.111e-06 | m3/s | l/h | exact (1) | Kheifetz_2014_table_p3_1:row2:col1, Kheifetz_2014_table_p3_1:row2:col2, Kheifetz_2014_table_p3_1:row2:col3, Kheifetz_2014_table_p3_1:row2:col4, Kheifetz_2014_table_p3_1:row2:col5, Kheifetz_2014_table_p3_1:row2:col6, Kheifetz_2014_table_p3_1:row2:col7, Kheifetz_2014_table_p3_1:row2:col8 |
+| V₁, l | `Q63` · V1 | 4.8 | l | 0.0048 | m3 | l | exact (1) | Kheifetz_2014_table_p3_1:row3:col1, Kheifetz_2014_table_p3_1:row3:col2, Kheifetz_2014_table_p3_1:row3:col3, Kheifetz_2014_table_p3_1:row3:col4, Kheifetz_2014_table_p3_1:row3:col5, Kheifetz_2014_table_p3_1:row3:col6, Kheifetz_2014_table_p3_1:row3:col7, Kheifetz_2014_table_p3_1:row3:col8 |
+| Q, l·h⁻¹ | `Q30` · Q | 0.472 | l·h⁻¹ | 1.311e-07 | m3/s | l/h | exact (1) | Kheifetz_2014_table_p3_1:row4:col1, Kheifetz_2014_table_p3_1:row4:col2, Kheifetz_2014_table_p3_1:row4:col3, Kheifetz_2014_table_p3_1:row4:col4, Kheifetz_2014_table_p3_1:row4:col5, Kheifetz_2014_table_p3_1:row4:col6, Kheifetz_2014_table_p3_1:row4:col7, Kheifetz_2014_table_p3_1:row4:col8 |
+| V₂, l | `Q64` · V2 | 12.9 | l | 0.0129 | m3 | l | exact (1) | Kheifetz_2014_table_p3_1:row5:col1, Kheifetz_2014_table_p3_1:row5:col2, Kheifetz_2014_table_p3_1:row5:col3, Kheifetz_2014_table_p3_1:row5:col4, Kheifetz_2014_table_p3_1:row5:col5, Kheifetz_2014_table_p3_1:row5:col6, Kheifetz_2014_table_p3_1:row5:col7, Kheifetz_2014_table_p3_1:row5:col8 |
+| b | `Q36` · Cmin | 0.086 |  |  |  |  | llm (0.6) | Kheifetz_2014_table_p3_1:row9:col1, Kheifetz_2014_table_p3_1:row9:col2, Kheifetz_2014_table_p3_1:row9:col3, Kheifetz_2014_table_p3_1:row9:col4, Kheifetz_2014_table_p3_1:row9:col5, Kheifetz_2014_table_p3_1:row9:col6, Kheifetz_2014_table_p3_1:row9:col7, Kheifetz_2014_table_p3_1:row9:col8 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -81,7 +81,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 ## Departures & gaps
 
 **Interpretation flags:**
-- dropped diagnostic row 'CNᵇ' → Q318 (shrinkage) — reported statistic, not a parameter
+- routed 'CNᵇ' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
 - dropped unlinked row (NIL): 'CNᶜ' — extend the ontology if this is a real PK parameter (source ['Kheifetz_2014_table_p3_1:row11:col1', 'Kheifetz_2014_table_p3_1:row11:col3', 'Kheifetz_2014_table_p3_1:row11:col5', 'Kheifetz_2014_table_p3_1:row11:col7'])
 - dropped unlinked row (NIL): 'nLL' — extend the ontology if this is a real PK parameter (source ['Kheifetz_2014_table_p3_1:row12:col1', 'Kheifetz_2014_table_p3_1:row12:col2', 'Kheifetz_2014_table_p3_1:row12:col3', 'Kheifetz_2014_table_p3_1:row12:col4', 'Kheifetz_2014_table_p3_1:row12:col5', 'Kheifetz_2014_table_p3_1:row12:col6', 'Kheifetz_2014_table_p3_1:row12:col7', 'Kheifetz_2014_table_p3_1:row12:col8'])
 - dropped unlinked row (NIL): 'AIC' — extend the ontology if this is a real PK parameter (source ['Kheifetz_2014_table_p3_1:row13:col1', 'Kheifetz_2014_table_p3_1:row13:col2', 'Kheifetz_2014_table_p3_1:row13:col3', 'Kheifetz_2014_table_p3_1:row13:col4', 'Kheifetz_2014_table_p3_1:row13:col5', 'Kheifetz_2014_table_p3_1:row13:col6', 'Kheifetz_2014_table_p3_1:row13:col7', 'Kheifetz_2014_table_p3_1:row13:col8'])
@@ -125,18 +125,19 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 4 |  |
+| C0_has_structural_params | pass |  | 5 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Kheifetz_2014_table_p3_1:row2:col1', 'Kheifetz_2014_table_p3_1:row2:col2', 'Kheifetz_2014_table_p3_1:row2:col3', 'Kheifetz_2014_table_p3_1:row2:col4', 'Kheifetz_2014_table_p3_1:row2:col5', 'Kheifetz_2014_table_p3_1:row2:col6', 'Kheifetz_2014_table_p3_1:row2:col7', 'Kheifetz_2014_table_p3_1:row2:col8'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Kheifetz_2014_table_p3_1:row4:col1', 'Kheifetz_2014_table_p3_1:row4:col2', 'Kheifetz_2014_table_p3_1:row4:col3', 'Kheifetz_2014_table_p3_1:row4:col4', 'Kheifetz_2014_table_p3_1:row4:col5', 'Kheifetz_2014_table_p3_1:row4:col6', 'Kheifetz_2014_table_p3_1:row4:col7', 'Kheifetz_2014_table_p3_1:row4:col8'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Kheifetz_2014_table_p3_1:row3:col1', 'Kheifetz_2014_table_p3_1:row3:col2', 'Kheifetz_2014_table_p3_1:row3:col3', 'Kheifetz_2014_table_p3_1:row3:col4', 'Kheifetz_2014_table_p3_1:row3:col5', 'Kheifetz_2014_table_p3_1:row3:col6', 'Kheifetz_2014_table_p3_1:row3:col7', 'Kheifetz_2014_table_p3_1:row3:col8'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Kheifetz_2014_table_p3_1:row5:col1', 'Kheifetz_2014_table_p3_1:row5:col2', 'Kheifetz_2014_table_p3_1:row5:col3', 'Kheifetz_2014_table_p3_1:row5:col4', 'Kheifetz_2014_table_p3_1:row5:col5', 'Kheifetz_2014_table_p3_1:row5:col6', 'Kheifetz_2014_table_p3_1:row5:col7', 'Kheifetz_2014_table_p3_1:row5:col8'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.21 | ['Kheifetz_2014_table_p3_1:row2:col1', 'Kheifetz_2014_table_p3_1:row2:col2', 'Kheifetz_2014_table_p3_1:row2:col3', 'Kheifetz_2014_table_p3_1:row2:col4', 'Kheifetz_2014_table_p3_1:row2:col5', 'Kheifetz_2014_table_p3_1:row2:col6', 'Kheifetz_2014_table_p3_1:row2:col7', 'Kheifetz_2014_table_p3_1:row2:col8'] |
+| C5_unit_missing_Q36 | fail | [mass] / [length] ** 3 |  | ['Kheifetz_2014_table_p3_1:row9:col1', 'Kheifetz_2014_table_p3_1:row9:col2', 'Kheifetz_2014_table_p3_1:row9:col3', 'Kheifetz_2014_table_p3_1:row9:col4', 'Kheifetz_2014_table_p3_1:row9:col5', 'Kheifetz_2014_table_p3_1:row9:col6', 'Kheifetz_2014_table_p3_1:row9:col7', 'Kheifetz_2014_table_p3_1:row9:col8'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 14.8 | ['Kheifetz_2014_table_p3_1:row2:col1', 'Kheifetz_2014_table_p3_1:row2:col2', 'Kheifetz_2014_table_p3_1:row2:col3', 'Kheifetz_2014_table_p3_1:row2:col4', 'Kheifetz_2014_table_p3_1:row2:col5', 'Kheifetz_2014_table_p3_1:row2:col6', 'Kheifetz_2014_table_p3_1:row2:col7', 'Kheifetz_2014_table_p3_1:row2:col8'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.21 L/h | ['Kheifetz_2014_table_p3_1:row2:col1', 'Kheifetz_2014_table_p3_1:row2:col2', 'Kheifetz_2014_table_p3_1:row2:col3', 'Kheifetz_2014_table_p3_1:row2:col4', 'Kheifetz_2014_table_p3_1:row2:col5', 'Kheifetz_2014_table_p3_1:row2:col6', 'Kheifetz_2014_table_p3_1:row2:col7', 'Kheifetz_2014_table_p3_1:row2:col8'] |
-| C9_phys_window_Q63 | fail | volume within physiological range | 0.11 L | ['Kheifetz_2014_table_p3_1:row3:col1', 'Kheifetz_2014_table_p3_1:row3:col2', 'Kheifetz_2014_table_p3_1:row3:col3', 'Kheifetz_2014_table_p3_1:row3:col4', 'Kheifetz_2014_table_p3_1:row3:col5', 'Kheifetz_2014_table_p3_1:row3:col6', 'Kheifetz_2014_table_p3_1:row3:col7', 'Kheifetz_2014_table_p3_1:row3:col8'] |
-| C9_phys_window_Q64 | fail | volume within physiological range | 0.34 L | ['Kheifetz_2014_table_p3_1:row5:col1', 'Kheifetz_2014_table_p3_1:row5:col2', 'Kheifetz_2014_table_p3_1:row5:col3', 'Kheifetz_2014_table_p3_1:row5:col4', 'Kheifetz_2014_table_p3_1:row5:col5', 'Kheifetz_2014_table_p3_1:row5:col6', 'Kheifetz_2014_table_p3_1:row5:col7', 'Kheifetz_2014_table_p3_1:row5:col8'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 14.8 L/h | ['Kheifetz_2014_table_p3_1:row2:col1', 'Kheifetz_2014_table_p3_1:row2:col2', 'Kheifetz_2014_table_p3_1:row2:col3', 'Kheifetz_2014_table_p3_1:row2:col4', 'Kheifetz_2014_table_p3_1:row2:col5', 'Kheifetz_2014_table_p3_1:row2:col6', 'Kheifetz_2014_table_p3_1:row2:col7', 'Kheifetz_2014_table_p3_1:row2:col8'] |
+| C9_phys_window_Q63 | pass | volume within physiological range | 4.8 L | ['Kheifetz_2014_table_p3_1:row3:col1', 'Kheifetz_2014_table_p3_1:row3:col2', 'Kheifetz_2014_table_p3_1:row3:col3', 'Kheifetz_2014_table_p3_1:row3:col4', 'Kheifetz_2014_table_p3_1:row3:col5', 'Kheifetz_2014_table_p3_1:row3:col6', 'Kheifetz_2014_table_p3_1:row3:col7', 'Kheifetz_2014_table_p3_1:row3:col8'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 12.9 L | ['Kheifetz_2014_table_p3_1:row5:col1', 'Kheifetz_2014_table_p3_1:row5:col2', 'Kheifetz_2014_table_p3_1:row5:col3', 'Kheifetz_2014_table_p3_1:row5:col4', 'Kheifetz_2014_table_p3_1:row5:col5', 'Kheifetz_2014_table_p3_1:row5:col6', 'Kheifetz_2014_table_p3_1:row5:col7', 'Kheifetz_2014_table_p3_1:row5:col8'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -148,9 +149,20 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

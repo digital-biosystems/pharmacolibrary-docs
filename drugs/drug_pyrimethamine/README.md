@@ -51,7 +51,7 @@ Pyrimethamine is a folic acid antagonist used primarily to treat toxoplasmosis a
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 03:15 | 0:04 | 0/4/0 | 1/0/0 | 0/0/0 | 3,783/180 | einfracz / qwen3.8-27b | 11 | 2/9 | 11/0 | 0 |
+| 2026-12-07 19:40 | 0:01 | 0/4/0 | 1/0/0 | 0/0/0 | 1,303/89 | einfracz / qwen3.8-27b | 11 | 2/9 | 11/0 | 0 |
 
 ## Coverage
 
@@ -60,14 +60,27 @@ Pyrimethamine is a folic acid antagonist used primarily to treat toxoplasmosis a
 - **records:** 4  ·  extracted 0  ·  needs review 0  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `DeKock_2016_PAGE.pdf` | M de Kock et al., Pharmacokinetics of Sulfadoxine and Pyr…, PAGE (2016) | popPK | 9 |  |  | The paper describes a population PK model for pyrimethamine, but the extracted evidence only contains percentage changes in clearance relative to post-delivery, not the actual numeric values for CL, V, or t1/2 which are likely in the full text or tables not provided. |
+
+<sub>queue written 2026-12-07 19:40 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Abbaali_2021 | irrelevant | 0 | 0 | In vitro Toxoplasma drug-efficacy study; pyrimethamine is only a comparator, with no PK parameters reported. |
+| popPK | Abla_2018_PAGE | relevant | 8 | 0 | The paper describes the development of a PBPK model for pyrimethamine, but the specific quantitative parameter values are not present in the provided text, only the methodology and existence of the model are described. |
 | popPK | Adeyemi_2023 | irrelevant | 0 | 0 | In vitro anti-Toxoplasma study of emodin; pyrimethamine is only a positive-control comparator with no PK parameters. |
 | popPK | Bell_2011 | relevant | 10 | 0 | The paper describes a population PK study for pyrimethamine, but the specific quantitative parameter values (CL, V, etc.) are not present in the provided abstract evidence. |
 | PGx | Bell_2011 | not_relevant | 0 | 0 | The study focuses on population pharmacokinetics of pyrimethamine in children but does not investigate the effects of any gene variants or pharmacogenomic factors on drug exposure. |
+| popPK | DeKock_2016_PAGE | relevant | 9 | 2 | The paper describes a population PK model for pyrimethamine, but the extracted evidence only contains percentage changes in clearance relative to post-delivery, not the actual numeric values for CL, V, or t1/2 which are likely in the full text or tables not provided. |
+| popPK | DeKock_2017_PAGE | relevant | 10 | 0 | The paper describes a population PK model for pyrimethamine but does not provide the specific numeric parameter estimates (CL, V, etc.) in the text; only relative changes in bioavailability and simulation results are detailed. |
 | popPK | Elati_2026 | irrelevant | 0 | 0 | The study reports in vitro pharmacodynamic activity (EC50) of new compounds and pyrimethamine against T. gondii, but contains no pharmacokinetic parameters (CL, V, ka, etc.). |
 | PGx | Elati_2026 | not_relevant | 0 | 0 | The paper studies the activity of new purine analogues against Toxoplasma gondii, not the pharmacogenomics of pyrimethamine. |
 | PGx | Falloon_1994 | not_relevant | 0 | 0 | The paper is a clinical pharmacokinetic study of dapsone and pyrimethamine that does not mention or analyze any genetic variants, genotypes, or phenotypes. |

@@ -27,9 +27,13 @@ Dills RL, Ackerlund WS, Kalman DA, Morgan MS. Blood/air partition coefficient de
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="blood_air_partition_1_1_1_trichloroethane"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Blood/air partition coefficients... acetone | blood_air_partition | 309 | +/- 2 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_111_trichloroethane/D_111Trichloroethane_Dills1993_reference/D_111Trichloroethane_Dills1993_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -125,5 +129,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5B111_trichloroethane%5D%20D_111Trichloroethane_Dills1993_reference&body=Drug%3A%20111_trichloroethane%0ARecord%3A%20D_111Trichloroethane_Dills1993_reference%0APaper%3A%20Dills_1993%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_111_trichloroethane/D_111Trichloroethane_Dills1993_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5B111_trichloroethane%5D%20D_111Trichloroethane_Dills1993_reference&amp;body=Drug%3A%20111_trichloroethane%0ARecord%3A%20D_111Trichloroethane_Dills1993_reference%0APaper%3A%20Dills_1993%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_111_trichloroethane%2FD_111Trichloroethane_Dills1993_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 13:56 UTC</sub>

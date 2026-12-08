@@ -54,7 +54,7 @@ Vaborbactam is a beta-lactamase inhibitor used in combination with an antibiotic
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 11:55 | 6:43 | 2/0/0 | 0/0/0 | 0/0/0 | 466,833/23,293 | einfracz / qwen3.8-27b | 12 | 1/11 | 12/0 | 0 |
+| 2026-12-07 13:00 | 0:00 | 2/0/0 | 0/0/0 | 0/0/0 | 1,729/71 | einfracz / qwen3.8-27b | 12 | 1/11 | 12/0 | 0 |
 
 ## Coverage
 
@@ -69,9 +69,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Zhuang_2020.pdf` | Zhuang L et al., Evaluation of Hemodialysis Effect on Ph…, Journal of clinical pharmac… (2020) | popPK | 5 | [10.1002/jcph.1595](https://doi.org/10.1002/jcph.1595) | [32149406](https://pubmed.ncbi.nlm.nih.gov/32149406) | The paper describes a population PK study for vaborbactam in ESRD patients, but no quantitative parameter values (CL, V, etc.) are present in the provided evidence. |
+| `Fornari_2021_PAGE.pdf` | C Fornari et al., Vaborem pharmacokinetics and dose ratio…, PAGE (2021) | popPK | 9 |  |  | The study reports a population PK model for vaborbactam in children, but specific numeric parameter values (CL, V, Q, etc.) are not provided in the abstract text. |
 
-<sub>queue written 2026-10-07 11:49 UTC</sub>
+<sub>queue written 2026-12-07 13:00 UTC</sub>
 
 ## Screened and excluded
 
@@ -80,6 +80,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Assefa_2024 | irrelevant | 1 | 1 | The paper is a systematic review of PK/PD targets (fAUC/MIC) for beta-lactamase inhibitors, reporting exposure indices rather than quantitative disposition parameters (CL, V, Q, ka) for vaborbactam. |
 | popPK | Bhavnani_2022 | irrelevant | 4 | 1 | The paper is a PK-PD target attainment analysis that uses existing population PK models (referenced in citations) and provides simulated exposure metrics (AUC distributions) rather than reporting the quantitative disposition parameters (CL, V, etc.) for vaborbactam itself. |
 | popPK | Crass_2019 | irrelevant | 0 | 0 | The paper is a review of renal function estimation methodologies and does not report original quantitative pharmacokinetic parameters for vaborbactam. |
+| popPK | Fornari_2021_PAGE | relevant | 9 | 0 | The study reports a population PK model for vaborbactam in children, but specific numeric parameter values (CL, V, Q, etc.) are not provided in the abstract text. |
 | popPK | Gatti_2021 | irrelevant | 0 | 0 | This is a narrative review of novel beta-lactams and does not report specific quantitative PK parameters for vaborbactam. |
 | popPK | Gatti_2023 | irrelevant | 1 | 0 | This is a review article discussing PK/PD optimization concepts for beta-lactams without providing original quantitative PK parameter values for vaborbactam. |
 | popPK | Gatti_2023_2 | irrelevant | 1 | 0 | The study reports PK/PD target attainment (ratios) and uses a dose/clearance formula but does not report quantitative PK parameters (CL, V, half-life) for vaborbactam. |
@@ -87,6 +88,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Han_2021 | irrelevant | 2 | 0 | The paper is a Monte Carlo simulation study that does not report original population pharmacokinetic parameter values (clearance, volume, etc.) for vaborbactam, instead utilizing data from other sources. |
 | popPK | Lombardi_2024 | irrelevant | 0 | 0 | The paper is a narrative review of antibiotics in liver transplantation and does not report specific quantitative population pharmacokinetic parameters (CL, V, etc.) for vaborbactam. |
 | popPK | Lombardi_2026 | irrelevant | 1 | 0 | This is a narrative review discussing multiple new antibiotics including meropenem/vaborbactam, but it does not report original quantitative pharmacokinetic parameters (CL, V, ka, etc.) for vaborbactam. |
+| popPK | OJeanson_2023_PAGE | relevant | 5 | 0 | The paper utilizes existing population PK models for vaborbactam in a simulation study, but the specific numeric PK parameters (CL, V, etc.) are cited from the literature and not reported in the provided text. |
 | popPK | OJeanson_2025 | irrelevant | 2 | 0 | The paper is a simulation study using previously published PopPK models to calculate probability of target attainment (PTA), and it does not report original numeric disposition parameters (CL, V, etc.) for vaborbactam in the provided evidence. |
 | popPK | Principe_2022 | irrelevant | 1 | 0 | This is a review paper covering many beta-lactam/beta-lactamase inhibitor combinations, and while it mentions meropenem/vaborbactam, it does not provide specific quantitative PK parameters (CL, Vd, etc.) for vaborbactam itself in the provided text. |
 | popPK | Rando_2024 | irrelevant | 2 | 0 | This is a systematic review of other studies and does not provide original quantitative PK parameter values for vaborbactam in the text. |

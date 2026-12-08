@@ -44,7 +44,7 @@ GSK-3 importance in the tissue repair pathway has also pointed out a novel appli
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:59 | 0:25 | 1/0/0 | 0/0/0 | 0/0/0 | 15,430/4,213 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 11:16 | 0:00 | 1/0/0 | 0/0/0 | 0/0/0 | 1,637/75 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -59,9 +59,15 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Boles_2026_PAGE.pdf` | Laura Boles et al., Population pharmacokinetics and exposur…, PAGE (2026) | popPK | 10 |  |  | The paper reports a population pharmacokinetic model for tideglusib with explicit numeric parameter estimates (CL, Q, V2, V3) and exposure metrics present in the text. |
+| `DiDeo_2022_PAGE.pdf` | Alessandro Di Deo et al., Evaluation of the pharmacokinetics of t…, PAGE (2022) | popPK | 10 |  |  | The paper reports a population PK model for tideglusib and provides some derived metrics (half-life, AUC), but specific parameter values (CL, V) are not explicitly listed in the text. |
 
-<sub>queue written 2026-12-07 00:59 UTC</sub>
+<sub>queue written 2026-12-07 11:16 UTC</sub>
+
+## Screened and excluded
+
+| domain | paper | verdict | relevance | extractability | reason |
+|---|---|---|---|---|---|
+| popPK | DiDeo_2022_PAGE | relevant | 10 | 4 | The paper reports a population PK model for tideglusib and provides some derived metrics (half-life, AUC), but specific parameter values (CL, V) are not explicitly listed in the text. |
 
 
 </details>

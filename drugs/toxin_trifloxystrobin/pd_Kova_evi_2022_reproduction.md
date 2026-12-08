@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Trifloxystrobin exposure (reported as mga.i.kgsoil-1) acts on reproduction count, but the available paper excerpt does not specify the mechanism. The record reports an EC50 of 16.93 mga.i.kgsoil-1.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Kovačević_2022`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

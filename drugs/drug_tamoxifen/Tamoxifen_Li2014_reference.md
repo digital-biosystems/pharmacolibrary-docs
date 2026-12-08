@@ -60,7 +60,7 @@ Li MH, Yu H, Wang TF, Chang ND, Zhang JQ, Du D et al. Tamoxifen embedded in lipi
 
 A reported unit could not be converted (CL), so that value has no SI equivalent. Extracted — tamoxifen: CL 0.013 times those in free drug group, V 19.3 mL.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has liposomal daunorubicin plus tamoxifen, the second reading liposomal daunorubicin; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has liposomal daunorubicin plus tamoxifen, the second reading liposomal daunorubicin + tamoxifen; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -110,7 +110,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | `gpt-oss-120b` | `parameters[clearance]` |  | 0.013 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[volume of distribution for daunorubicin liposome]` | 19.3 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[volume of distribution]` |  | 19.3 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | liposomal daunorubicin plus tamoxifen | liposomal daunorubicin | mismatch |
+| `gpt-oss-120b` | `screen.dose_compound` | liposomal daunorubicin plus tamoxifen | liposomal daunorubicin + tamoxifen | mismatch |
 | `gpt-oss-120b` | `screen.primary_analyte` | tamoxifen | daunorubicin | mismatch |
 
 </details>

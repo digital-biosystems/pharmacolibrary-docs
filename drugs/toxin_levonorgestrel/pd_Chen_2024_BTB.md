@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> Levonorgestrel dose drives an increasing time-variant effect on breakthrough bleeding (BTB) incidence, while ethinyl estradiol dose exerts a protective effect that reduces BTB in a dose-dependent manner. The model quantifies these effects with a progestin dose factor of 0.576 (per molecular weight) on the rate constant α (baseline 0.922) and an ethinyl estradiol dose factor of -2.45 on the rate constant β (baseline 0.0134), without specified EC50 or Imax values.
+> The paper describes a model-based meta-analysis where the dose of ethinyl estradiol (EE) provides a protective effect that reduces the percentage of breakthrough bleeding (BTB) and accelerates its return to baseline, while the progestin (levonorgestrel) dose is a driver, with the mechanism being that progestins impair endometrial vascular integrity to induce BTB which is controlled by EE maintaining endometrial integrity. The specific model parameters provided (A, alpha, B, beta, and dose interactions) lack units in the record and the excerpts do not state standard potency values (e.g., EC50) or rate constants (e.g., ke0) for the levonorgestrel dose-response relationship.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Chen_2024`
 - **model family:** `unknown`
@@ -60,6 +60,7 @@ Chen H et al., Development of breakthrough bleeding mo…, CPT: pharmacometrics 
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -71,5 +72,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevonorgestrel%5D%20pd_Chen_2024_BTB&body=Drug%3A%20levonorgestrel%0ARecord%3A%20pd_Chen_2024_BTB%0APaper%3A%20Chen_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_levonorgestrel/pd_Chen_2024_BTB%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevonorgestrel%5D%20pd_Chen_2024_BTB&amp;body=Drug%3A%20levonorgestrel%0ARecord%3A%20pd_Chen_2024_BTB%0APaper%3A%20Chen_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_levonorgestrel%2Fpd_Chen_2024_BTB%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Levonorgestrel](drugs/toxin_levonorgestrel/)</sub>

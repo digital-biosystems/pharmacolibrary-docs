@@ -64,7 +64,7 @@ Dostarlimab is a monoclonal antibody that acts as a PD-1 inhibitor to treat endo
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 23:58 | 0:01 | 2/1/0 | 13/0/0 | 0/0/0 | 3,157/28 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
+| 2026-12-07 08:31 | 0:02 | 2/1/0 | 13/0/0 | 0/0/0 | 3,200/32 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
 
 ## Coverage
 

@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> Ep stimulates mean arterial pressure (MAP) via an Emax model, with the C50 estimated at 18 μg.L-1 for the SV⋅SVR product. The model describes a direct concentration-response relationship without an explicit effect compartment or turnover mechanism, using SV⋅SVR0 as 0.31 and SV⋅SVRmax as 0.44 (RACHS-1 category 2) or 0.26 (RACHS-1 categories 3,4).
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Oualha_2014`
 - **model family:** `emax`
 - **driver:** `not_resolved`

@@ -28,7 +28,7 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hidayati_2011_propoxur_resistance](drugs/toxin_propoxur/pd_Hidayati_2011_propoxur_resistance.md) | propoxur resistance ← propoxur · model not identified | — | Hidayati H et al., Insecticide resistance development in A…, Tropical biomedicine (2011) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Data from bacteria, fungi or plants, not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">other organism</span> | [Hidayati_2011_propoxur_resistance](drugs/toxin_propoxur/pd_Hidayati_2011_propoxur_resistance.md) | propoxur resistance ← propoxur · model not identified | — | Hidayati H et al., Insecticide resistance development in A…, Tropical biomedicine (2011) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span> | [Campos_2001_LC50_LC95](drugs/toxin_propoxur/pd_Campos_2001_LC50_LC95.md) | Larval mortality (Aedes aegypti) biomarker turnover ← propoxur | — | Campos J et al., [Larval susceptibility to chemical inse…, Revista de saude publica (2001) | [10.1590/s0034-89102001000300003](https://doi.org/10.1590/s0034-89102001000300003) |
 
 <details class="legend">

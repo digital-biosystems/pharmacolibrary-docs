@@ -39,6 +39,7 @@ Moxonidine is an imidazoline receptor agonist antihypertensive used to treat mil
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Brundavanam_2024_PAGE_noradrenalin](drugs/drug_moxonidine/pd_Brundavanam_2024_PAGE_noradrenalin.md) | noradrenalin ← moxonidine · direct Emax (saturable) effect | — | Brundavanam et al., Addressing Confounding Bias in Exposure…, PAGE (2024) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Trocóniz_2000_DBP_2](drugs/drug_moxonidine/pd_Troc_niz_2000_DBP_2.md) | manual diastolic blood pressure ← moxonidine · delayed effect through an effect compartment | — | Trocóniz IF et al., Comparison of manual versus ambulatory…, Clinical pharmacology and t… (2000) | [10.1067/mcp.2000.106907](https://doi.org/10.1067/mcp.2000.106907) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Bohmann_1994_S_I_outflow](drugs/drug_moxonidine/pd_Bohmann_1994_S_I_outflow.md) | stimulation induced (S-I) outflow of radioactivity ← moxonidine · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Bohmann C et al., Effects of imidazolines on noradrenalin…, Naunyn-Schmiedeberg's archi… (1994) | [10.1007/BF00169827](https://doi.org/10.1007/BF00169827) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Hempel_1998_DBP](drugs/drug_moxonidine/pd_Hempel_1998_DBP.md) | diastolic blood pressure ← moxonidine · delayed effect through an effect compartment | ▶ model + simulator | Hempel G et al., Population pharmacokinetic-pharmacodyna…, Clinical pharmacology and t… (1998) | [10.1016/S0009-9236(98)90053-4](https://doi.org/10.1016/S0009-9236(98)90053-4) |
@@ -56,7 +57,7 @@ Moxonidine is an imidazoline receptor agonist antihypertensive used to treat mil
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:57 | 0:00 | 1/0/0 | 4/0/0 | 0/0/0 | 2,176/76 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 10:46 | 0:00 | 1/0/0 | 5/0/0 | 0/0/0 | 1,344/69 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -77,13 +78,14 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Kurko_2014.pdf` | Kurko D et al., Analysis of functional selectivity thro…, Brain research bulletin (2014) | pd | 4 | [10.1016/j.brainresbull.2014.07.005](https://doi.org/10.1016/j.brainresbull.2014.07.005) | [25080296](https://www.ncbi.nlm.nih.gov/pubmed/25080296) | metadata signals extractable PD data (Emax) |
 | `Girardin_2005.pdf` | Girardin F et al., [Antihypertensive therapy and drug-drug…, Revue medicale suisse (2005) | pgx | 7 |  | [16238231](https://www.ncbi.nlm.nih.gov/pubmed/16238231) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-12-07 02:57 UTC</sub>
+<sub>queue written 2026-12-07 10:46 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Bohmann_1994 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological investigation of receptor binding and noradrenaline release, not a pharmacokinetic study reporting disposition parameters. |
+| popPK | Brundavanam_2024_PAGE | irrelevant | 0 | 0 | The paper is a methodological simulation study evaluating bias reduction strategies for exposure-response modeling, not a primary PK study reporting empirical disposition parameters for moxonidine. |
 | popPK | Brynne_2001 | irrelevant | 0 | 0 | no_text gate: only 109 chars of text extracted (&lt; 400) |
 | popPK | Doggrell_2001 | irrelevant | 1 | 0 | The paper is a review discussing the mechanism of action and clinical safety of moxonidine, mentioning a one-compartment model qualitatively but providing no quantitative pharmacokinetic parameter values. |
 | popPK | George_2004 | irrelevant | 0 | 0 | no_text gate: only 113 chars of text extracted (&lt; 400) |
@@ -91,6 +93,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Girardin_2005 | not_relevant | 0 | 0 | The paper discusses general drug-drug interactions and mentions moxonidine has few PK interactions, but it does not report any pharmacogenomic effects (gene variants) on PK or PD parameters. |
 | popPK | Hayar_2000 | irrelevant | 0 | 0 | The study is an in-vitro electrophysiological investigation of receptor mechanisms in brain slices, reporting no pharmacokinetic parameters. |
 | popPK | Hsu_2025_PAGE | irrelevant | 3 | 0 | The study focuses on methodological evaluation of automated model building tools using moxonidine data as an example, but does not report the specific quantitative PK parameter values (CL, V, etc.) in the provided text. |
+| popPK | Huang_2022_PAGE_2 | irrelevant | 1 | 0 | This is a methodological study comparing data transformation scales using moxonidine as one of several example drugs, and it does not report specific quantitative PK parameter values for moxonidine. |
 | popPK | Karlsson_1998 | relevant | 10 | 0 | The paper describes a population pharmacokinetic analysis of moxonidine in humans, but the provided evidence contains only the abstract and no numeric parameter values. |
 | popPK | Kurko_2014 | irrelevant | 0 | 0 | no_text gate: only 131 chars of text extracted (&lt; 400) |
 | PD | Kurko_2014 | not_relevant | 0 | 0 | The paper focuses on the functional selectivity and signaling pathways of the alpha-2C adrenergic receptor, not on the pharmacokinetic or pharmacodynamic modeling of moxonidine. |

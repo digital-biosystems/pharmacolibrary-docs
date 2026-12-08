@@ -19,9 +19,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper does not provide sufficient detail to determine the specific pharmacodynamic mechanism or numerical parameters, as the text excerpts are unavailable. While isoprenaline acts on contractile function via stimulation, the record notes an unresolved driver and contradictory parameter labeling (Emax marked 'decreased') without further clarification.
+> The record indicates that isoprenaline affects contractile function via an Emax model with a stimulatory effect, but the paper does not provide a full text or specific mechanism details. No numerical values for potency or rates were found in the provided excerpts.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Anthonio_1997`
 - **model family:** `emax`
@@ -57,5 +57,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bisoprenaline%5D%20pd_Anthonio_1997_contractile_function&body=Drug%3A%20isoprenaline%0ARecord%3A%20pd_Anthonio_1997_contractile_function%0APaper%3A%20Anthonio_1997%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_isoprenaline/pd_Anthonio_1997_contractile_function%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bisoprenaline%5D%20pd_Anthonio_1997_contractile_function&amp;body=Drug%3A%20isoprenaline%0ARecord%3A%20pd_Anthonio_1997_contractile_function%0APaper%3A%20Anthonio_1997%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_isoprenaline%2Fpd_Anthonio_1997_contractile_function%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Isoprenaline](drugs/toxin_isoprenaline/)</sub>

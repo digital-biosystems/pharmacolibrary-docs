@@ -33,6 +33,8 @@ Mahdy WYB, Yamamoto K, Ito T, Fujiwara N, Fujioka K, Horai T et al. Physiologica
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fg_paliperidone fh_paliperidone fab_paliperidone v_paliperidone fu_paliperidone kel_paliperidone fe_paliperidone qh_paliperidone clint_paliperidone clh_paliperidone clr_paliperidone cl_paliperidone cl_paliperidone_2 fm_paliperidone theta_clint_cyp2d6_paliperidone theta_clint_cyp3a4_paliperidone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | F g | FG | 0.99 |  |
@@ -51,6 +53,8 @@ Mahdy WYB, Yamamoto K, Ito T, Fujiwara N, Fujioka K, Horai T et al. Physiologica
 | Fraction excreted in urine (%) | fm | 46 | % |
 | theta_clint_cyp2d6 | theta_clint_cyp2d6 | 894 |  |
 | theta_clint_cyp3a4 | theta_clint_cyp3a4 | 18 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_risperidone/Risperidone_Mahdy2023_gestation_of_pregnancy_10_weeks/Risperidone_Mahdy2023_gestation_of_pregnancy_10_weeks_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -195,5 +199,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brisperidone%5D%20Risperidone_Mahdy2023_gestation_of_pregnancy_10_weeks&body=Drug%3A%20risperidone%0ARecord%3A%20Risperidone_Mahdy2023_gestation_of_pregnancy_10_weeks%0APaper%3A%20Mahdy_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_risperidone/Risperidone_Mahdy2023_gestation_of_pregnancy_10_weeks%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brisperidone%5D%20Risperidone_Mahdy2023_gestation_of_pregnancy_10_weeks&amp;body=Drug%3A%20risperidone%0ARecord%3A%20Risperidone_Mahdy2023_gestation_of_pregnancy_10_weeks%0APaper%3A%20Mahdy_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_risperidone%2FRisperidone_Mahdy2023_gestation_of_pregnancy_10_weeks%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 01:51 UTC</sub>

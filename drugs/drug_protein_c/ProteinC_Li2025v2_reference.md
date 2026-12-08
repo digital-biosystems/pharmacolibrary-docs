@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> No value for protein c's clearance, volume of distribution and absorption lag time; the covariate scenarios were not simulated (+1 more).
+> No value for protein c's clearance, volume of distribution and absorption lag time; the covariate scenarios were not simulated (+2 more).
 
 <div class="pk-model-meta" hidden drug="protein C" model-id="ProteinC_Li2025v2_reference" status="model_quarantined" stale="false" population="patients with severe congenital protein C deficiency" measured-compound="protein C" parameterization="mechanistic" topology="1C"></div>
 
@@ -49,7 +49,7 @@ Li Z, Sorribes IC, Schneider J, Taylor A. Pharmacokinetic Evidence Supporting Su
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.812). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.625). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,11 +59,11 @@ Li Z, Sorribes IC, Schneider J, Taylor A. Pharmacokinetic Evidence Supporting Su
 
 ### Reviewer guidance
 
-**No value for protein c's clearance, volume of distribution and absorption lag time; the covariate scenarios were not simulated (+1 more).**
+**No value for protein c's clearance, volume of distribution and absorption lag time; the covariate scenarios were not simulated (+2 more).**
 
 The model was built, but protein c's clearance, volume of distribution and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. The base model was simulated, not the covariate effects the record defines. Extracted — protein c: CL 7.14 dL/h, V 60.7 dL, kabs 0.0379 1/h, Fab 0.79.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has protein C concentrate, the second reading unknown; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has protein C, the second reading protein C concentrate; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -112,15 +112,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.812 (13/16 fields) | 3 |
+| `gpt-oss-120b` | not confirmed | 0.625 (10/16 fields) | 6 |
 
-<details><summary>3 field discrepancies</summary>
+<details><summary>6 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[effect of scpcd indication on clearance]` |  | -0.575 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | protein C concentrate | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | protein C | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[bioavailability].rse_percent` | 5.37 |  | mismatch |
+| `gpt-oss-120b` | `parameters[clearance].covariate_forms` | ['linear_fractional'] | [] | mismatch |
+| `gpt-oss-120b` | `parameters[effect_of_age_on_the_rate_of_endogenous_protein_c_production]` | 0.589 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[first-order absorption rate constant].rse_percent` | 4.26 |  | mismatch |
+| `gpt-oss-120b` | `parameters[theta_q336_age]` |  | 0.589 | only_one_extracted |
+| `gpt-oss-120b` | `screen.primary_analyte` | protein C | protein C concentrate | mismatch |
 
 </details>
 
@@ -148,14 +151,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | note |
-|---|---|---|---|---|---|
-| T2_covariates_not_exercised | (all) | fail |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
-| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
-| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
-| X1_cross_check |  | skipped |  |  | no second reading of this record |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.625 (10 of 16 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.625 | cross-check contradicted by a second reader: verdict disputed; agreement 0.625 (10 of 16 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> The provided records indicate that levobupivacaine concentrations (in mM) inhibit cell viability (%) in an unknown mechanistic model, but the paper excerpts contain no full text to describe the specific mechanism. A potency value of LD50 = 0.95 ± 0.08 mM is reported.
+> The paper states that bupivacaine acts as an inhibitor of cell viability, characterized by an LD50 of 0.95 ± 0.08 mM. The specific mechanistic pathway (e.g., effect compartment or inhibition of production/elimination) is not described in the available excerpts.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Malet_2015`
 - **model family:** `unknown`
@@ -57,6 +57,7 @@ Malet A et al., The comparative cytotoxic effects of di…, Anesthesia and analg
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -68,5 +69,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevobupivacaine%5D%20pd_Malet_2015_Cell_viability&body=Drug%3A%20levobupivacaine%0ARecord%3A%20pd_Malet_2015_Cell_viability%0APaper%3A%20Malet_2015%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_levobupivacaine/pd_Malet_2015_Cell_viability%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevobupivacaine%5D%20pd_Malet_2015_Cell_viability&amp;body=Drug%3A%20levobupivacaine%0ARecord%3A%20pd_Malet_2015_Cell_viability%0APaper%3A%20Malet_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_levobupivacaine%2Fpd_Malet_2015_Cell_viability%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Levobupivacaine](drugs/toxin_levobupivacaine/)</sub>

@@ -29,6 +29,8 @@ Phyo AP, Hoglund RM, Saito M, Thi SS, Swe LL, Chotsiri P et al. Altered Pharmaco
 <figure class="pk-models-diagram"><img src="drugs/toxin_rifampin/Rifampin_Phyo2026_steady_state_week_6/Rifampin_Phyo2026_steady_state_week_6.svg" alt="Rifampin_Phyo2026_steady_state_week_6 diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cmax_rifampin tmax_rifampin auc_rifampin t1_2z_rifampin cl_f_rifampin v_f_rifampin kabs_rifampin tlag_rifampin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CMAX (ng/mL) | Cmax | 7430 | ng/mL |
@@ -39,6 +41,8 @@ Phyo AP, Hoglund RM, Saito M, Thi SS, Swe LL, Chotsiri P et al. Altered Pharmaco
 | V/F (L) | V/F | 41.8 | L |
 | kSFa,b | kabs | 0.0145 | days−1 |
 | tlag time | tlag | 0.5 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_rifampin/Rifampin_Phyo2026_steady_state_week_6/Rifampin_Phyo2026_steady_state_week_6_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -155,6 +159,7 @@ Phyo AP, Hoglund RM, Saito M, Thi SS, Swe LL, Chotsiri P et al. Altered Pharmaco
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_rifampin/Rifampin_Phyo2026_steady_state_week_6/Rifampin_Phyo2026_steady_state_week_6_matlab_simbio.zip" download>Rifampin_Phyo2026_steady_state_week_6_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_rifampin/Rifampin_Phyo2026_steady_state_week_6/Rifampin_Phyo2026_steady_state_week_6_sbml.zip" download>Rifampin_Phyo2026_steady_state_week_6_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_rifampin/Rifampin_Phyo2026_steady_state_week_6/Rifampin_Phyo2026_steady_state_week_6_cellml.zip" download>Rifampin_Phyo2026_steady_state_week_6_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -212,5 +217,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brifampin%5D%20Rifampin_Phyo2026_steady_state_week_6&body=Drug%3A%20rifampin%0ARecord%3A%20Rifampin_Phyo2026_steady_state_week_6%0APaper%3A%20Phyo_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_rifampin/Rifampin_Phyo2026_steady_state_week_6%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brifampin%5D%20Rifampin_Phyo2026_steady_state_week_6&amp;body=Drug%3A%20rifampin%0ARecord%3A%20Rifampin_Phyo2026_steady_state_week_6%0APaper%3A%20Phyo_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_rifampin%2FRifampin_Phyo2026_steady_state_week_6%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 09:31 UTC</sub>

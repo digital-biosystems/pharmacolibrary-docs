@@ -22,8 +22,9 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zhou_2024_DPP_4](drugs/drug_sitagliptin/pd_Zhou_2024_DPP_4.md) | DPP-4 inhibition ← sitagliptin · direct sigmoid Emax (Hill) effect | — | Zhou C et al., Safety, tolerability, pharmacokinetics…, Frontiers in endocrinology (2024) | [10.3389/fendo.2024.1359407](https://doi.org/10.3389/fendo.2024.1359407) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [VélezdeMendizábal_2013_ACoP_DPP4](drugs/drug_sitagliptin/pd_V_lezdeMendiz_bal_2013_ACoP_DPP4.md) | DPP-4 activity ← sitagliptin · indirect response — drug inhibits the production of DPP-4 activity | — | Nieves Vélez de Mendizábal et al., Modeling Sitagliptin Effect on Dipeptid… (2013) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Zhang_2021_DPP_IV_mediated_GP_BAN_hydrolysis](drugs/drug_sitagliptin/pd_Zhang_2021_DPP_IV_mediated_GP_BAN_hydrolysis.md) | DPP-IV-mediated GP-BAN hydrolysis biomarker turnover ← sitagliptin | — | Zhang J et al., A high-throughput screening assay for d…, Analytical methods : advanc… (2021) | [10.1039/d1ay00415h](https://doi.org/10.1039/d1ay00415h) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Zhou_2024_DPP_4](drugs/drug_sitagliptin/pd_Zhou_2024_DPP_4.md) | DPP-4 inhibition ← sitagliptin · direct sigmoid Emax (Hill) effect | — | Zhou C et al., Safety, tolerability, pharmacokinetics…, Frontiers in endocrinology (2024) | [10.3389/fendo.2024.1359407](https://doi.org/10.3389/fendo.2024.1359407) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Kim_2013_DPP_4](drugs/drug_sitagliptin/pd_Kim_2013_DPP_4.md) | DPP-4 activity ← sitagliptin · direct sigmoid Emax (Hill) effect | — | Kim BH et al., Pharmacokinetic-pharmacodynamic modelli…, Basic & clinical pharmacolo… (2013) | [10.1111/bcpt.12068](https://doi.org/10.1111/bcpt.12068) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Kim_2013_active_GLP_1](drugs/drug_sitagliptin/pd_Kim_2013_active_GLP_1.md) | active glucagon-like peptide-1 concentrations ← sitagliptin · indirect response — drug inhibits the production of active glucagon-like peptide-1 concentrations | — | Kim BH et al., Pharmacokinetic-pharmacodynamic modelli…, Basic & clinical pharmacolo… (2013) | [10.1111/bcpt.12068](https://doi.org/10.1111/bcpt.12068) |
 
@@ -52,7 +53,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 16:19 | 3:44 | 0/0/0 | 2/2/0 | 0/0/1 | 252,080/6,369 | einfracz / qwen3.8-27b | 16 | 5/33 | 15/1 | 0 |
+| 2026-12-07 17:24 | 0:14 | 0/0/0 | 3/2/0 | 0/0/1 | 10,285/1,977 | einfracz / qwen3.8-27b | 16 | 5/33 | 15/1 | 0 |
 
 ## Coverage
 
@@ -63,13 +64,11 @@ _not available_
 
 ## Full-text requests
 
-_16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_14 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Vélez_2014.pdf` | Vélez de Mendizábal N et al., Modelling the sitagliptin effect on dip…, Clinical pharmacokinetics (2014) | popPK | 10 | [10.1007/s40262-013-0109-y](https://doi.org/10.1007/s40262-013-0109-y) | [24142388](https://pubmed.ncbi.nlm.nih.gov/24142388) | The paper describes a population PK/PD model of sitagliptin, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract evidence. |
-| `Kim_2013.pdf` | Kim BH et al., Pharmacokinetic-pharmacodynamic modelli…, Basic & clinical pharmacolo… (2013) | popPK | 5 | [10.1111/bcpt.12068](https://doi.org/10.1111/bcpt.12068) | [23510190](https://pubmed.ncbi.nlm.nih.gov/23510190) | The paper describes a population PK/PD study of sitagliptin in humans, but the evidence provided contains no numeric parameter values (CL, V, etc.). |
-| `Saro_2026.pdf` | Saro A et al., Comparison of pharmacokinetics of sitag…, Indian journal of pharmacol… (2026) | popPK | 5 | [10.4103/ijp.ijp_44_26](https://doi.org/10.4103/ijp.ijp_44_26) | [42583980](https://pubmed.ncbi.nlm.nih.gov/42583980) | The study reports bioequivalence metrics (Cmax, AUC) but lacks specific compartmental PK parameters (CL, V, ka) or numeric values. |
+| `VélezdeMendizábal_2013_ACoP.pdf` | Nieves Vélez de Mendizábal et al., Modeling Sitagliptin Effect on Dipeptid… (2013) | popPK | 10 |  |  | The paper describes a population PK/PD model of sitagliptin in humans with specific parameters (CL/F, V2/F, V3/F, F), but the numeric values for these parameters are not provided in the extracted evidence (abstract/summary only). |
 | `Liu_2016.pdf` | Liu D et al., Quantitative prediction of human pharma…, European journal of pharmac… (2016) | pd | 5 | [10.1016/j.ejps.2016.04.020](https://doi.org/10.1016/j.ejps.2016.04.020) | [27108678](https://www.ncbi.nlm.nih.gov/pubmed/27108678) | metadata signals extractable PD data (PK/PD) |
 | `Lu_2024.pdf` | Lu J et al., Use of a PK/PD Model to Select Cetaglip…, Clinical pharmacokinetics (2024) | pd | 5 | [10.1007/s40262-024-01427-7](https://doi.org/10.1007/s40262-024-01427-7) | [39367290](https://www.ncbi.nlm.nih.gov/pubmed/39367290) | metadata signals extractable PD data (PK/PD) |
 | `Gupta_2018.pdf` | Gupta A et al., Citrus bioflavonoids dipeptidyl peptida…, Biochemical and biophysical… (2018) | pd | 4 | [10.1016/j.bbrc.2018.04.156](https://doi.org/10.1016/j.bbrc.2018.04.156) | [29698678](https://www.ncbi.nlm.nih.gov/pubmed/29698678) | metadata signals extractable PD data (IC50) |
@@ -84,7 +83,7 @@ _16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Krishna_2007.pdf` | Krishna R et al., Effect of a single cyclosporine dose on…, Journal of clinical pharmac… (2007) | pgx | 7 | [10.1177/0091270006296523](https://doi.org/10.1177/0091270006296523) | [17244767](https://www.ncbi.nlm.nih.gov/pubmed/17244767) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Mistry_2008.pdf` | Mistry GC et al., Sitagliptin, an dipeptidyl peptidase-4…, British journal of clinical… (2008) | pgx | 7 | [10.1111/j.1365-2125.2008.03148.x](https://doi.org/10.1111/j.1365-2125.2008.03148.x) | [18503607](https://www.ncbi.nlm.nih.gov/pubmed/18503607) | metadata signals extractable PGX data (CYP450, PK/PD-context) |
 
-<sub>queue written 2026-10-07 16:18 UTC</sub>
+<sub>queue written 2026-12-07 17:24 UTC</sub>
 
 ## Screened and excluded
 
@@ -102,6 +101,8 @@ _16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Ashraf_2026 | irrelevant | 0 | 0 | The paper is a systematic review and meta-analysis of clinical efficacy and safety outcomes (HbA1c, weight, safety) comparing empagliflozin and sitagliptin, containing no pharmacokinetic parameters (CL, V, ka, etc.) for sitagliptin. |
 | popPK | Aulifa_2022 | irrelevant | 0 | 0 | The study is an in vitro and in silico investigation of a plant compound's enzyme inhibition, using sitagliptin only as a reference standard, and reports no pharmacokinetic parameters. |
 | PD | Aulifa_2022 | not_relevant | 0 | 0 | The paper focuses on the inhibitory activity of xanthoangelol, not sitagliptin, and does not report any pharmacodynamic or exposure-response data for sitagliptin. |
+| popPK | Balazki_2022_PAGE | irrelevant | 1 | 0 | This is a disease modeling study that incorporates a previously published PBPK model of sitagliptin for efficacy prediction, but it does not report new quantitative disposition parameters or population-PK estimates for sitagliptin in the evidence provided. |
+| PGx | Balazki_2022_PAGE | not_relevant | 0 | 0 | The paper describes a PBPK-QSP model for T2DM treatment outcomes (metformin, DPP4i, SGLT2i) but does not report any pharmacogenomic effects (gene variants) on sitagliptin pharmacokinetics or pharmacodynamics. |
 | popPK | Banu_2026 | irrelevant | 0 | 0 | The study focuses on the pharmacological and computational analysis of Abelmoschus esculentus phytochemicals, using sitagliptin only as a reference inhibitor for enzyme assays and docking, without reporting any pharmacokinetic parameters for sitagliptin. |
 | popPK | Baziar_2024 | irrelevant | 0 | 0 | The study is an in-vitro medicinal chemistry and computational study of new DPP4 inhibitors, using sitagliptin only as a positive control for enzyme inhibition and cytotoxicity, with no pharmacokinetic parameters reported. |
 | PD | Baziar_2024 | not_relevant | 0 | 0 | The paper reports in vitro enzyme inhibition data (IC50, Ki) for novel compounds using sitagliptin only as a positive control, but does not report any pharmacodynamic or exposure-response relationship for sitagliptin itself. |
@@ -294,6 +295,7 @@ _16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Vogel_2024 | not_relevant | 0 | 0 | The paper focuses on wastewater-based epidemiology and analytical methods for substance detection, containing no pharmacokinetic or pharmacodynamic data for sitagliptin. |
 | popPK | Vélez_2014 | relevant | 10 | 0 | The paper describes a population PK/PD model of sitagliptin, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract evidence. |
 | PD | Vélez_2014 | not_relevant | 0 | 0 | The provided text is only the title of the paper and does not contain the full text, abstract, or results necessary to verify the presence of numeric PD parameters or an exposure-response relationship. |
+| popPK | VélezdeMendizábal_2013_ACoP | relevant | 10 | 2 | The paper describes a population PK/PD model of sitagliptin in humans with specific parameters (CL/F, V2/F, V3/F, F), but the numeric values for these parameters are not provided in the extracted evidence (abstract/summary only). |
 | popPK | Wang_2021 | irrelevant | 0 | 0 | The study investigates cetagliptin as the subject drug, with sitagliptin serving only as a positive control/comparator. |
 | popPK | Wright_2009 | irrelevant | 0 | 0 | The study assesses the pharmacokinetics of warfarin (the subject drug) in the presence of sitagliptin (a co-administered agent), and does not report quantitative PK parameters for sitagliptin itself. |
 | popPK | Wu_2024 | irrelevant | 0 | 0 | no_text gate: only 150 chars of text extracted (&lt; 400) |
@@ -313,5 +315,5 @@ _16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsitagliptin%5D&body=Drug%3A%20sitagliptin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_sitagliptin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsitagliptin%5D&amp;body=Drug%3A%20sitagliptin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sitagliptin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

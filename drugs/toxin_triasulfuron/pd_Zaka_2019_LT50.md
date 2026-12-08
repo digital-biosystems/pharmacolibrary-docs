@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Logran (butafenacil + triasulfuron) concentrations (mg/L) act on LT50, the time to kill 50% of the population; the paper says LT50 decreases as pesticide concentration increases but does not specify a biological mechanism. The record reports LT50 values of 3.63, 8.73, and 9.95 days, with corresponding slopes of 0.95, 0.82, and 1.23; it does not give the concentration-to-value mapping.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Zaka_2019`
 - **model family:** `categorical`
 - **driver:** `conc_no_pk`
@@ -57,6 +61,7 @@ Zaka SM et al., Toxic effects of some insecticides, her…, Saudi journal of bio
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

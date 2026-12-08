@@ -11,7 +11,7 @@
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Li_2026_PAGE_reference](drugs/drug_ever001/Ever001_Li2026_reference.md) | — | 2-compartment (no model) | 3 | Min Li et al., Integrated Pharmacokinetics–Receptor Oc…, PAGE (2026) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints pa…</sub> | [Li_2026_PAGE_reference](drugs/drug_ever001/Ever001_Li2026_reference.md) | — | 2-compartment (no model) | 3 | Min Li et al., Integrated Pharmacokinetics–Receptor Oc…, PAGE (2026) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -31,13 +31,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:04 | 0:31 | 0/1/0 | 1/0/0 | 0/0/0 | 22,951/5,699 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 00:04 | 0:31 | 1/0/0 | 1/0/0 | 0/0/0 | 22,951/5,699 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

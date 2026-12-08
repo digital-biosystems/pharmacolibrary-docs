@@ -75,7 +75,7 @@ Regorafenib is a protein kinase inhibitor used to treat gastrointestinal stromal
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 03:22 | 0:04 | 1/10/0 | 0/0/0 | 0/0/1 | 4,662/156 | einfracz / qwen3.8-27b | 8 | 1/7 | 8/0 | 0 |
+| 2026-12-07 12:42 | 0:00 | 1/10/0 | 0/0/0 | 0/0/1 | 1,770/70 | einfracz / qwen3.8-27b | 8 | 1/7 | 8/0 | 0 |
 
 ## Coverage
 
@@ -83,6 +83,16 @@ Regorafenib is a protein kinase inhibitor used to treat gastrointestinal stromal
 - **screened:** 7  ·  **relevant:** 7
 - **records:** 11  ·  extracted 0  ·  needs review 1  ·  rejected 10  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Schmulenson_2021_PAGE.pdf` | Eduard Schmulenson et al., Population pharmacokinetic analyses of…, PAGE (2021) | popPK | 9 |  |  | The paper is a PopPK study of regorafenib, but the specific numeric parameter values are not present in the provided text, which appears to be an abstract or poster summary. |
+
+<sub>queue written 2026-12-07 12:42 UTC</sub>
 
 ## Screened and excluded
 
@@ -99,6 +109,7 @@ Regorafenib is a protein kinase inhibitor used to treat gastrointestinal stromal
 | PGx | Kojima_2021 | not_relevant | 1 | 5 | The paper analyzes species differences in regorafenib metabolism kinetics but does not report a pharmacogenomic effect of human gene variants on PK/PD parameters. |
 | popPK | Modest_2025 | irrelevant | 0 | 0 | The paper reports health-related quality of life outcomes in a clinical trial where regorafenib is used only as a standard-of-care comparator, containing no pharmacokinetic data for regorafenib. |
 | PGx | Modest_2025 | not_relevant | 0 | 0 | The paper reports patient-reported outcomes (QoL, fatigue, pain) in a clinical trial, not pharmacokinetic or pharmacodynamic parameters influenced by gene variants. |
+| popPK | Schmulenson_2021_PAGE | relevant | 9 | 1 | The paper is a PopPK study of regorafenib, but the specific numeric parameter values are not present in the provided text, which appears to be an abstract or poster summary. |
 | popPK | Solms_2017 | irrelevant | 1 | 0 | This is an exposure-response study focusing on efficacy outcomes (OS, TTP) rather than reporting quantitative disposition parameters like CL, V, or ka. |
 | PGx | Solms_2017 | not_relevant | 0 | 0 | The paper analyzes the exposure-response relationship for regorafenib efficacy but does not investigate or report any pharmacogenomic effects (gene variants/genotypes) on PK or PD parameters. |
 | popPK | Szkutnik-Fiedler_2024_2 | relevant | 9 | 4 | Rat pharmacokinetics of regorafenib are reported, but absolute parameter values appear to be in Table 1, which is not provided; only fold changes are readable. |

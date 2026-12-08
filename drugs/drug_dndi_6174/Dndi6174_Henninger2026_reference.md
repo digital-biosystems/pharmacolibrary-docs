@@ -8,7 +8,7 @@
 
 > The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="dndi-6174" model-id="Dndi6174_Henninger2026_reference" status="rejected" stale="false" population="murine L. major infection model" measured-compound="DNDI-6174" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="dndi-6174" model-id="Dndi6174_Henninger2026_reference" status="rejected" stale="false" population="murine L. major infection model" measured-compound="DNDI-6174" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Rasmus Henninger, Wietse M. Schouten, Jean-Yves Gillon, Charles E. Mowbray, Jadel Müller Kratz, Katrien Van Bocxlaer et al. Semi-mechanistic translational PK/PD modelling to support human dose selection of DNDI-6174 in cutaneous leishmaniasis. PAGE 34 (2026) (2026).
@@ -24,18 +24,17 @@ Rasmus Henninger, Wietse M. Schouten, Jean-Yves Gillon, Charles E. Mowbray, Jade
 ## Model
 
 **Structure:** 1-compartment; no model was built for this record.  
-**Parameterization:** Vm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameterization:** mechanistic.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="vm_f_dndi_6174 km_dndi_6174 frel_dndi_6174"></div>
+<div class="pk-prov-rows" hidden data-keys="km_dndi_6174 frel_dndi_6174"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| Vmax/F | Vm/F | 36.4 | µg/hr |
 | Km | Km | 2500 | µg/L |
 | Frel,50 mg/kg | Frel | 0.674 | 0.674 |
 
@@ -61,7 +60,6 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| Vmax/F | `Q367` · Vm/F | 36.4 | µg/hr |  |  | µg/h | llm (0.6) | Henninger_2026_PAGE:abstract |
 | Km | `Q1` · Km | 2500 | µg/L | 0.0025 | kg/m3 | µg/l | exact (1) | Henninger_2026_PAGE:abstract |
 | Frel,50 mg/kg | `Q87` · Frel | 0.674 | 0.674 |  |  |  | llm_confirmed (0.6) | Henninger_2026_PAGE:abstract |
 
@@ -73,10 +71,10 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 ## Departures & gaps
 
 **Interpretation flags:**
-- unit_dimension_mismatch: 'Vmax/F' → Q367 (unit '[mass] / [time]' vs ontology '[length] ** 3') — route to review
+- dropped unlinked row (NIL): 'Vmax/F' — extend the ontology if this is a real PK parameter (source ['Henninger_2026_PAGE:abstract'])
 - dropped unlinked row (NIL): 'skin-to-plasma ratio' — extend the ontology if this is a real PK parameter (source ['Henninger_2026_PAGE:abstract'])
 - dropped unlinked row (NIL): 'dosing regimen' — extend the ontology if this is a real PK parameter (source ['Henninger_2026_PAGE:abstract'])
-- apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=DNDI-6174
+- apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=DNDI-6174
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - molar mass: none found for 'dndi_6174' — its concentrations stay mass-only
@@ -118,12 +116,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 3 |  |
-| C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | fail |  |  |  |
+| C0_has_structural_params | pass |  | 2 |  |
+| C0b_disposition_core | fail |  |  |  |
 | C5_dimension_Q1 | pass | [mass] / [length] ** 3 |  | ['Henninger_2026_PAGE:abstract'] |
-| C5_dimension_Q367 | fail | [length] ** 3 | µg/hr ([mass] / [time]) | ['Henninger_2026_PAGE:abstract'] |
-| C7_apparent_coherence | fail | F==1, Fm==1, no molar corr. | absolute F=0.674 with apparent parameterization |  |
 | C8_topology | pass |  |  |  |
 
 <details class="legend">

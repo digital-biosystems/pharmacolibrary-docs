@@ -51,7 +51,7 @@ Datopotamab deruxtecan is an antibody drug conjugate used to treat breast cancer
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 13:29 | 9:18 | 1/0/0 | 7/0/0 | 0/0/0 | 257,394/54,504 | einfracz / qwen3.8-27b | 4 | 0/4 | 4/0 | 0 |
+| 2026-12-07 05:58 | 0:01 | 1/0/0 | 7/0/0 | 0/0/0 | 2,000/67 | einfracz / qwen3.8-27b | 4 | 0/4 | 4/0 | 0 |
 
 ## Coverage
 
@@ -60,16 +60,27 @@ Datopotamab deruxtecan is an antibody drug conjugate used to treat breast cancer
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Peigné_2024_PAGE.pdf` | Sophie Peigné et al., Population pharmacokinetic analysis of…, PAGE (2024) | popPK | 10 |  |  | The text describes a population PK model with specific structures and covariates but does not list the actual numeric parameter estimates (e.g., typical CL, V values). |
+
+<sub>queue written 2026-12-07 05:58 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Lu_2024 | relevant | 9 | 2 | The paper describes a population pharmacokinetic (PopPK) model for datopotamab deruxtecan and its payload, which is highly relevant, but the actual numeric parameter estimates (CL, V, etc.) are explicitly stated to be in Tables S6 and S7, which are not provided in the evidence. |
+| popPK | Peigné_2024_PAGE | relevant | 10 | 1 | The text describes a population PK model with specific structures and covariates but does not list the actual numeric parameter estimates (e.g., typical CL, V values). |
 | popPK | Shia_2025 | relevant | 8 | 3 | The paper provides a comparative preclinical PK study for datopotamab deruxtecan (Dato-DXd) in rats and mice, reporting specific clearance and exposure values, but detailed parameter tables are largely in supplementary material or figures. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdatopotamab_deruxtecan%5D&body=Drug%3A%20datopotamab_deruxtecan%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_datopotamab_deruxtecan/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdatopotamab_deruxtecan%5D&amp;body=Drug%3A%20datopotamab_deruxtecan%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_datopotamab_deruxtecan%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-13 13:25 UTC</sub>

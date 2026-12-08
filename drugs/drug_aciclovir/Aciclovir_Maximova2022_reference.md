@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;D06B&quot;,&quot;href&quot;:&quot;atc/D06B.md&quot;},{&quot;label&quot;:&quot;aciclovir&quot;,&quot;href&quot;:&quot;drugs/drug_aciclovir/&quot;},{&quot;label&quot;:&quot;Maximova_2022 \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Aciclovir_DAgate2019_reference&quot;,&quot;label&quot;:&quot;DAgate_2019_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_aciclovir/Aciclovir_DAgate2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aciclovir_Maximova2022_all_patients&quot;,&quot;label&quot;:&quot;Maximova_2022_all_patients&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_aciclovir/Aciclovir_Maximova2022_all_patients.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aciclovir_Maximova2022_final_model&quot;,&quot;label&quot;:&quot;Maximova_2022_final_model&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_aciclovir/Aciclovir_Maximova2022_final_model.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -18,27 +19,25 @@ Maximova N, Nisticò D, Luci G, Simeone R, Piscianz E, Segat L et al. Population
 
 **Population:** pediatric oncology patients · condition hematological malignancies / HSCT · age group child.
 
-**Dosing:** 381.3, 432.5, 500 mg, iv, multiple.
+**Dosing:** 700, 1400 mg, iv, multiple, every 8 h.
 
 ## Model
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted, plus 1 covariate effect.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_acyclovir v_acyclovir egfr_on_cl_acyclovir auc_acyclovir kel_acyclovir t1_2z_acyclovir"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_acyclovir auc_acyclovir v_acyclovir t1_2z_acyclovir"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| CL (L/h) | CL | 2.965 | L/h |
-| V (L) | V | 14.945 | L |
-| egfr_on_cl | egfr_on_cl | 0.769 |  |
-| AUC (hxmg/L) | AUC | 26.0 | hxmg/L |
-| kel (h−1) | kel | 0.574 | h−1 |
+| CL (L/h) | CL | 14.0 | L/h |
+| AUC (hxmg/L) | AUC | 26.1 | hxmg/L |
+| V (L) | V | 25.4 | L |
 | t1/2 (h) | t1/2z | 1.364 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aciclovir/Aciclovir_Maximova2022_reference/Aciclovir_Maximova2022_reference_provenance.json" list="off"></dbs-provenance></details>
@@ -57,7 +56,7 @@ Maximova N, Nisticò D, Luci G, Simeone R, Piscianz E, Segat L et al. Population
 
 **AUC has no unit.**
 
-Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (AUC), so that value has no SI equivalent. Extracted — aciclovir: CL 2.96 L/h, V 14.9 L, AUC 26 hxmg/L, kel 0.574 h−1, t1/2z 1.36 h.
+Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (AUC), so that value has no SI equivalent. Extracted — aciclovir: CL 14 L/h, AUC 26.1 hxmg/L, V 25.4 L, t1/2z 1.36 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has acyclovir, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -67,12 +66,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| CL (L/h) | `Q22` · CL | 2.965 | L/h | 8.236e-07 | m3/s | l/h | exact (1) | T2:row3:col1, T2:row3:col2, T2:row3:col3, T2:row3:col4, Maximova_2022_table_3:row2:col1, Maximova_2022_table_3:row2:col2, Maximova_2022_table_4:row1:col1, Maximova_2022_table_4:row1:col4, Maximova_2022_table_5:row1:col4 |
-| V (L) | `Q61` · V | 14.945 | L | 0.01494 | m3 | l | exact (1) | T2:row4:col1, T2:row4:col2, T2:row4:col3, T2:row4:col4, Maximova_2022_table_3:row4:col1, Maximova_2022_table_3:row4:col2, Maximova_2022_table_4:row3:col1, Maximova_2022_table_4:row3:col4, Maximova_2022_table_5:row3:col4 |
-| egfr_on_cl | `Q900` · egfr_on_cl | 0.769 |  |  |  |  |  | T2:row5:col1, T2:row5:col2, T2:row5:col3, T2:row5:col4 |
-| AUC (hxmg/L) | `Q88` · AUC | 26.0 | hxmg/L |  |  | (h·mg)/l | exact (1) | Maximova_2022_table_3:row3:col1, Maximova_2022_table_3:row3:col2, Maximova_2022_table_4:row2:col1, Maximova_2022_table_4:row2:col4, Maximova_2022_table_5:row2:col4 |
-| kel (h−1) | `Q47` · kel | 0.574 | h−1 | 0.0001594 | 1/s | 1/h | exact (1) | Maximova_2022_table_3:row5:col1, Maximova_2022_table_3:row5:col2 |
-| t1/2 (h) | `Q57` · t1/2z | 1.364 | h | 4910 | s | h | exact (1) | Maximova_2022_table_3:row6:col1, Maximova_2022_table_3:row6:col2, Maximova_2022_table_4:row4:col1, Maximova_2022_table_4:row4:col4, Maximova_2022_table_5:row4:col4 |
+| CL (L/h) | `Q22` · CL | 14.0 | L/h | 3.889e-06 | m3/s | l/h | exact (1) | Maximova_2022_table_4:row1:col1, Maximova_2022_table_4:row1:col4, Maximova_2022_table_5:row1:col4 |
+| AUC (hxmg/L) | `Q88` · AUC | 26.1 | hxmg/L |  |  | (h·mg)/l | exact (1) | Maximova_2022_table_4:row2:col1, Maximova_2022_table_4:row2:col4, Maximova_2022_table_5:row2:col4 |
+| V (L) | `Q61` · V | 25.4 | L | 0.0254 | m3 | l | exact (1) | Maximova_2022_table_4:row3:col1, Maximova_2022_table_4:row3:col4, Maximova_2022_table_5:row3:col4 |
+| t1/2 (h) | `Q57` · t1/2z | 1.364 | h | 4910 | s | h | half_life_rule (0.95) | Maximova_2022_table_4:row4:col1, Maximova_2022_table_4:row4:col4, Maximova_2022_table_5:row4:col4 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -84,16 +81,15 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 **Interpretation flags:**
 - column '1' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - column '2' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
-- dropped unlinked row (NIL): 'OFV' — extend the ontology if this is a real PK parameter (source ['T2:row2:col1', 'T2:row2:col3', 'T2:row2:col4'])
-- covariate level 'EGFR on CL' → Q900:egfr_on_cl = 0.769 (linear_fractional on Q22)
-- dropped diagnostic row 'Shrinkage' → Q318 (shrinkage) — reported statistic, not a parameter
-- dropped unlinked row (NIL): 'Dose (mg)' — extend the ontology if this is a real PK parameter (source ['Maximova_2022_table_3:row1:col1', 'Maximova_2022_table_3:row1:col2', 'Maximova_2022_table_4:row0:col1', 'Maximova_2022_table_4:row0:col4', 'Maximova_2022_table_5:row0:col4'])
+- column 'anova' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- dropped unlinked row (NIL): 'Dose (mg)' — extend the ontology if this is a real PK parameter (source ['Maximova_2022_table_4:row0:col1', 'Maximova_2022_table_4:row0:col4', 'Maximova_2022_table_5:row0:col4'])
 - unit_dimension_unknown: 'hxmg/L' (AUC)
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=acyclovir
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
+- base model from table(s) without population columns (Maximova_2022:other_prose, Maximova_2022_table_4, Maximova_2022_table_5); populations all patients (n = 120), final model kept as separate records
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
-- skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
 **Extraction notes:**
 - unparsed cell T2:row10:col1 = 'η1 shrinkage'
@@ -170,19 +166,17 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |
+| C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C2_reference | pass |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['T2:row3:col1', 'T2:row3:col2', 'T2:row3:col3', 'T2:row3:col4', 'Maximova_2022_table_3:row2:col1', 'Maximova_2022_table_3:row2:col2', 'Maximova_2022_table_4:row1:col1', 'Maximova_2022_table_4:row1:col4', 'Maximova_2022_table_5:row1:col4'] |
-| C5_dimension_Q47 | pass | 1 / [time] |  | ['Maximova_2022_table_3:row5:col1', 'Maximova_2022_table_3:row5:col2'] |
-| C5_dimension_Q57 | pass | [time] |  | ['Maximova_2022_table_3:row6:col1', 'Maximova_2022_table_3:row6:col2', 'Maximova_2022_table_4:row4:col1', 'Maximova_2022_table_4:row4:col4', 'Maximova_2022_table_5:row4:col4'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['T2:row4:col1', 'T2:row4:col2', 'T2:row4:col3', 'T2:row4:col4', 'Maximova_2022_table_3:row4:col1', 'Maximova_2022_table_3:row4:col2', 'Maximova_2022_table_4:row3:col1', 'Maximova_2022_table_4:row3:col4', 'Maximova_2022_table_5:row3:col4'] |
-| C5_unit_missing_Q88 | fail | [mass] * [time] / [length] ** 3 | hxmg/L | ['Maximova_2022_table_3:row3:col1', 'Maximova_2022_table_3:row3:col2', 'Maximova_2022_table_4:row2:col1', 'Maximova_2022_table_4:row2:col4', 'Maximova_2022_table_5:row2:col4'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 2.965 | ['T2:row3:col1', 'T2:row3:col2', 'T2:row3:col3', 'T2:row3:col4', 'Maximova_2022_table_3:row2:col1', 'Maximova_2022_table_3:row2:col2', 'Maximova_2022_table_4:row1:col1', 'Maximova_2022_table_4:row1:col4', 'Maximova_2022_table_5:row1:col4'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Maximova_2022_table_4:row1:col1', 'Maximova_2022_table_4:row1:col4', 'Maximova_2022_table_5:row1:col4'] |
+| C5_dimension_Q57 | pass | [time] |  | ['Maximova_2022_table_4:row4:col1', 'Maximova_2022_table_4:row4:col4', 'Maximova_2022_table_5:row4:col4'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Maximova_2022_table_4:row3:col1', 'Maximova_2022_table_4:row3:col4', 'Maximova_2022_table_5:row3:col4'] |
+| C5_unit_missing_Q88 | fail | [mass] * [time] / [length] ** 3 | hxmg/L | ['Maximova_2022_table_4:row2:col1', 'Maximova_2022_table_4:row2:col4', 'Maximova_2022_table_5:row2:col4'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 14 | ['Maximova_2022_table_4:row1:col1', 'Maximova_2022_table_4:row1:col4', 'Maximova_2022_table_5:row1:col4'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 2.96 L/h | ['T2:row3:col1', 'T2:row3:col2', 'T2:row3:col3', 'T2:row3:col4', 'Maximova_2022_table_3:row2:col1', 'Maximova_2022_table_3:row2:col2', 'Maximova_2022_table_4:row1:col1', 'Maximova_2022_table_4:row1:col4', 'Maximova_2022_table_5:row1:col4'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 14.9 L | ['T2:row4:col1', 'T2:row4:col2', 'T2:row4:col3', 'T2:row4:col4', 'Maximova_2022_table_3:row4:col1', 'Maximova_2022_table_3:row4:col2', 'Maximova_2022_table_4:row3:col1', 'Maximova_2022_table_4:row3:col4', 'Maximova_2022_table_5:row3:col4'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 14 L/h | ['Maximova_2022_table_4:row1:col1', 'Maximova_2022_table_4:row1:col4', 'Maximova_2022_table_5:row1:col4'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 25.4 L | ['Maximova_2022_table_4:row3:col1', 'Maximova_2022_table_4:row3:col4', 'Maximova_2022_table_5:row3:col4'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -204,6 +198,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -215,5 +210,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Baciclovir%5D%20Aciclovir_Maximova2022_reference&body=Drug%3A%20aciclovir%0ARecord%3A%20Aciclovir_Maximova2022_reference%0APaper%3A%20Maximova_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_aciclovir/Aciclovir_Maximova2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baciclovir%5D%20Aciclovir_Maximova2022_reference&amp;body=Drug%3A%20aciclovir%0ARecord%3A%20Aciclovir_Maximova2022_reference%0APaper%3A%20Maximova_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_aciclovir%2FAciclovir_Maximova2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 22:02 UTC</sub>

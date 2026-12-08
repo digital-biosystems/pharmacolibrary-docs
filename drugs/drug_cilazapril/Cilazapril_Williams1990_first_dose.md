@@ -48,7 +48,7 @@ Williams PE, Brown AN, Rajaguru S, Francis RJ, Bell AJ, Dewland PM. Pharmacokine
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.067). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.75). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,7 +62,7 @@ Williams PE, Brown AN, Rajaguru S, Francis RJ, Bell AJ, Dewland PM. Pharmacokine
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Ding_2000, Massarella_1989, Song_2002) cannot stand in for this paper's evidence. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — cilazaprilat: Cmax 39.3 ng/ml, tmax 1.81 h, Ct 1.55 ng/ml, AUCt 178 ng.h/ml, t1/2α 2.12 h; cilazapril: CL 270 mL/kg/h, V 8.7 L, tlag -1.6 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has cilazapril, the second reading unknown; it also differs on 13 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cilazaprilat 1 chinese single dose 28 2.5 mg: this record has 270.0, the second reading none; it also differs on 2 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -105,31 +105,20 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.067 (1/15 fields) | 14 |
+| `gpt-oss-120b` | partly confirmed | 0.75 (9/12 fields) | 3 |
 
-<details><summary>14 field discrepancies</summary>
+<details><summary>3 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['cilazapril', 'cilazaprilat', 'hydrolysis']] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[auc24 [ng.h/ml]]` |  | 178 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[auc24 [ng.h/ml]]` | 178 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[conc. at 24 h [ng/ml]]` |  | 1.55 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[conc. at 24 h [ng/ml]]` | 1.55 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[inhibition at 24 h [%]]` |  | 69.0 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[initial elimin. half-life [h]]` |  | 2.12 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[initial elimin. half-life [h]]` | 2.12 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[maximum conc. [ng/ml]]` |  | 39.3 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[maximum conc. [ng/ml]]` | 39.3 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[time to maximum [h]]` |  | 1.81 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[time to maximum [h]]` | 1.81 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | cilazapril | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | cilazapril | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[cilazaprilat 1 chinese single dose 28 2.5 mg]` | 270.0 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ego-onset]` | -1.6 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vd]` | 8.7 |  | only_one_extracted |
 
 </details>
 

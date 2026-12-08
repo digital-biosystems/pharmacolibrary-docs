@@ -31,6 +31,8 @@ Duflot T, Pereira T, Tavolacci MP, Joannidès R, Aubrun F, Lamoureux F et al. Ph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_morphine kabs_morphine ktr_morphine mtt_morphine v1_morphine k12_morphine k21_morphine k13_morphine k31_morphine mtt_morphine_3_glucuronide_m3g mtt_morphine_6_glucuronide_m6g kel_morphine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | F | Fab | 0.035 |  |  |  |
@@ -45,6 +47,8 @@ Duflot T, Pereira T, Tavolacci MP, Joannidès R, Aubrun F, Lamoureux F et al. Ph
 | MTT 1 (M3G production) | MTT | 8.16 | M3G production |  |  |
 | MTT 2 (M6G production) | MTT | 57.5 | M6G production | 2.72 |  |
 | kam3 [min−1] | kel | 0.172 | min−1 | 19.7 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_morphine/Morphine_Duflot2022_reference/Morphine_Duflot2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -205,5 +209,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmorphine%5D%20Morphine_Duflot2022_reference&body=Drug%3A%20morphine%0ARecord%3A%20Morphine_Duflot2022_reference%0APaper%3A%20Duflot_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_morphine/Morphine_Duflot2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmorphine%5D%20Morphine_Duflot2022_reference&amp;body=Drug%3A%20morphine%0ARecord%3A%20Morphine_Duflot2022_reference%0APaper%3A%20Duflot_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_morphine%2FMorphine_Duflot2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 17:59 UTC</sub>

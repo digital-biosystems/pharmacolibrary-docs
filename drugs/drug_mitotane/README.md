@@ -21,7 +21,7 @@ Mitotane is a hormonal antineoplastic agent used to treat adrenal gland cancer a
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| mitotane | parent | 320.041 | C14H10Cl4 | DrugBank | [4211](https://pubchem.ncbi.nlm.nih.gov/compound/4211) | Arshad_2018, Cazaubon_2019, Kerkhofs_2015, Yin_2021 |
+| mitotane | parent | 320.041 | C14H10Cl4 | DrugBank | [4211](https://pubchem.ncbi.nlm.nih.gov/compound/4211) | Arshad_2017_PAGE, Arshad_2018, Cazaubon_2019, Kerkhofs_2015, Yin_2021 |
 
 ## Start here
 
@@ -31,7 +31,7 @@ Mitotane is a hormonal antineoplastic agent used to treat adrenal gland cancer a
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Kerkhofs_2015 · CL</text><circle cx="360.3" cy="30.0" r="4" fill="#78909c"><title>Kerkhofs_2015 · CL: 0.94 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Cazaubon_2019 · CL</text><circle cx="446.4" cy="46.0" r="4" fill="#ef6c00"><title>Cazaubon_2019 · CL: 2.917 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1000</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Arshad_2018 · V</text><circle cx="464.5" cy="30.0" r="4" fill="#ef6c00"><title>Arshad_2018 · V: 6086 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Cazaubon_2019 · V</text><circle cx="522.3" cy="46.0" r="4" fill="#ef6c00"><title>Cazaubon_2019 · V: 8900 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Kerkhofs_2015 · CL</text><circle cx="360.3" cy="30.0" r="4" fill="#78909c"><title>Kerkhofs_2015 · CL: 0.94 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Cazaubon_2019 · CL</text><circle cx="446.4" cy="46.0" r="4" fill="#ef6c00"><title>Cazaubon_2019 · CL: 2.917 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1000</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Arshad_2017_PAGE · V</text><circle cx="390.5" cy="30.0" r="4" fill="#78909c"><title>Arshad_2017_PAGE · V: 3740 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Arshad_2018 · V</text><circle cx="464.5" cy="46.0" r="4" fill="#ef6c00"><title>Arshad_2018 · V: 6086 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Cazaubon_2019 · V</text><circle cx="522.3" cy="62.0" r="4" fill="#ef6c00"><title>Cazaubon_2019 · V: 8900 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -39,11 +39,27 @@ Mitotane is a hormonal antineoplastic agent used to treat adrenal gland cancer a
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Arshad_2017_PAGE_reference](drugs/drug_mitotane/Mitotane_Arshad2017_reference.md) | — | 1-compartment (no model) | 3 | Usman Arshad et al., Population pharmacokinetic model of mit…, PAGE (2017) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Kerkhofs_2015_reference](drugs/drug_mitotane/Mitotane_Kerkhofs2015_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Kerkhofs TM et al., Development of a pharmacokinetic model…, Therapeutic drug monitoring (2015) | [10.1097/FTD.0000000000000102](https://doi.org/10.1097/FTD.0000000000000102) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Arshad_2018_reference](drugs/drug_mitotane/Mitotane_Arshad2018_reference.md) | — | 1-compartment (no model) | 1 | Arshad U et al., Enzyme autoinduction by mitotane suppor…, European journal of endocri… (2018) | [10.1530/EJE-18-0342](https://doi.org/10.1530/EJE-18-0342) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Cazaubon_2019_reference](drugs/drug_mitotane/Mitotane_Cazaubon2019_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Cazaubon Y et al., Population Pharmacokinetics Modelling a…, Pharmaceutics (2019) | [10.3390/pharmaceutics11110566](https://doi.org/10.3390/pharmaceutics11110566) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Yin_2021_basic_model](drugs/drug_mitotane/Mitotane_Yin2021_basic_model.md) | — | 2-compartment (no model) | 5 | Yin A et al., Population Pharmacokinetic and Pharmaco…, Clinical pharmacokinetics (2021) | [10.1007/s40262-020-00913-y](https://doi.org/10.1007/s40262-020-00913-y) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ final](drugs/drug_mitotane/Mitotane_Yin2021_final.md) | — | 3-compartment (no model) | 7 (+2 cov.) |  |  |
+
+## Pharmacogenomics (PGx)
+
+| status | gene | affects | mechanism | detail | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2C19** | `Q22` · apparent systematic clearance (CL/F) | metabolism | [Yin_2019_PAGE_2](drugs/drug_mitotane/pgx_Yin_2019_PAGE_2_CYP2C19_Q22.md) | Anyue Yin et al., Population pharmacokinetics and pharmac…, PAGE (2019) | — |
+| <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **SLCO1B1** | `Q22` · apparent systematic clearance (CL/F) | transport | [Yin_2019_PAGE_2](drugs/drug_mitotane/pgx_Yin_2019_PAGE_2_SLCO1B1_Q22.md) | Anyue Yin et al., Population pharmacokinetics and pharmac…, PAGE (2019) | — |
+| <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **SLCO1B3** | `Q22` · apparent systematic clearance (CL/F) | transport | [Yin_2019_PAGE_2](drugs/drug_mitotane/pgx_Yin_2019_PAGE_2_SLCO1B3_Q22.md) | Anyue Yin et al., Population pharmacokinetics and pharmac…, PAGE (2019) | — |
+
+<details class="pk-legend"><summary>PGx evidence and model availability</summary><table><tbody><tr><td><span class="pk-badge pk-badge--green">quantitative</span></td><td>Phenotype/genotype-specific effect on a named model parameter (θ).</td></tr><tr><td><span class="pk-badge pk-badge--neutral">qualitative</span></td><td>Gene–drug association without a quantitative parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">guideline estimate</span></td><td>CPIC/DPWG-derived estimate, not a primary-paper estimate.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">safety allele</span></td><td>Adverse-reaction risk allele; no quantitative PK/PD parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--orange">needs review</span></td><td>the extraction is incomplete or inconsistent.</td></tr><tr><td><span class="pk-badge pk-badge--red">rejected</span></td><td>not accepted.</td></tr><tr><td><span class="pk-badge pk-badge--green">▶ simulatable</span></td><td>Phenotype-specific browser simulation and downloadable PGx model available.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">model only</span></td><td>PGx model available; browser simulation unavailable.</td></tr></tbody></table></details>
+
+<details class="legend">
+<summary>PGx field definitions</summary>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+</details>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,25 +73,24 @@ Mitotane is a hormonal antineoplastic agent used to treat adrenal gland cancer a
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 21:07 | 1:28 | 3/2/0 | 0/0/0 | 0/0/0 | 114,886/6,688 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
+| 2026-12-07 18:11 | 2:42 | 4/2/0 | 0/0/0 | 0/0/3 | 9,797/3,184 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 9 matched, 9 returned
-- **screened:** 4  ·  **relevant:** 4
-- **records:** 5  ·  extracted 1  ·  needs review 2  ·  rejected 2  ·  stale 0
+- **screened:** 5  ·  **relevant:** 5
+- **records:** 6  ·  extracted 2  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Arshad_2018.pdf` | Arshad U et al., Enzyme autoinduction by mitotane suppor…, European journal of endocri… (2018) | popPK | 10 | [10.1530/EJE-18-0342](https://doi.org/10.1530/EJE-18-0342) | [30087117](https://pubmed.ncbi.nlm.nih.gov/30087117) | The study reports a population PK model for mitotane with specific numeric values for volume of distribution and variability in the abstract, though full clearance and half-life values may require the full text or tables not fully detailed in the snippet. |
-| `Kerkhofs_2015.pdf` | Kerkhofs TM et al., Development of a pharmacokinetic model…, Therapeutic drug monitoring (2015) | popPK | 10 | [10.1097/FTD.0000000000000102](https://doi.org/10.1097/FTD.0000000000000102) | [24887633](https://pubmed.ncbi.nlm.nih.gov/24887633) | The abstract explicitly provides quantitative population PK parameters (clearance 0.94 ± 0.37 L/h, Vss 161 ± 68 L/kg) for mitotane in a 3-compartment model. |
+| `Arshad_2017_PAGE.pdf` | Usman Arshad et al., Population pharmacokinetic model of mit…, PAGE (2017) | popPK | 10 |  |  | The evidence explicitly reports quantitative population PK parameters for mitotane (ka, V, CLbaseline) in the results section. |
 
-<sub>queue written 2026-10-06 21:06 UTC</sub>
+<sub>queue written 2026-12-07 18:08 UTC</sub>
 
 ## Screened and excluded
 
@@ -85,11 +100,12 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Paci_2014 | irrelevant | 2 | 0 | The paper is a general review of therapeutic drug monitoring for anticancer drugs and only mentions mitotane in passing as an agent for which TDM might be useful; it provides no original quantitative PK parameters for mitotane. |
 | popPK | Sbiera_2019 | irrelevant | 0 | 0 | This is an in-vitro mechanistic study of Hsp90 inhibitors and mitotane on cell lines, not a pharmacokinetic study. |
 | popPK | Weigand_2020 | irrelevant | 0 | 0 | The study investigates the mechanism of cell death (ferroptosis) in adrenal cancer cells and does not report pharmacokinetic parameters for mitotane. |
+| popPK | Yin_2019_PAGE_2 | relevant | 10 | 2 | The paper describes a population PK model for mitotane, but specific numeric parameter values (CL, V, Q, ka) are not present in the provided text, likely residing in the full presentation or supplementary data. |
 | popPK | van_2020 | irrelevant | 1 | 0 | This is an in vitro efficacy study reporting EC50 values for cytotoxicity and cortisol inhibition, not pharmacokinetic disposition parameters (CL, V, half-life). |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmitotane%5D&body=Drug%3A%20mitotane%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_mitotane/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-06 21:06 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmitotane%5D&amp;body=Drug%3A%20mitotane%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mitotane%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 18:11 UTC</sub>

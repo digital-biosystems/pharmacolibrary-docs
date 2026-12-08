@@ -31,6 +31,8 @@ Costales C, Lin J, Kimoto E, Yamazaki S, Gosset JR, Rodrigues AD et al. Quantita
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_rosuvastatin fu_rosuvastatin fg_rosuvastatin clint_rosuvastatin km_rosuvastatin vss_rosuvastatin cl_pd_rosuvastatin fab_rosuvastatin kabs_rosuvastatin cmax_rosuvastatin mw_capmatinib fu_capmatinib kabs_capmatinib cmax_capmatinib mw_cyclosporine fu_cyclosporine fab_cyclosporine kabs_cyclosporine cmax_cyclosporine mw_darolutamide fu_darolutamide kabs_darolutamide cmax_darolutamide mw_elbasvir fu_elbasvir fab_elbasvir kabs_elbasvir cmax_elbasvir mw_grazoprevir fu_grazoprevir fg_grazoprevir kabs_grazoprevir cmax_grazoprevir mw_fenebrutinib fu_fenebrutinib kabs_fenebrutinib cmax_fenebrutinib mw_fostamatinib mw_gemfibrozil fu_gemfibrozil kabs_gemfibrozil cmax_gemfibrozil mw_itraconazole fu_itraconazole fab_itraconazole kabs_itraconazole cmax_itraconazole mw_rifampicin fu_rifampicin fg_rifampicin kabs_rifampicin cmax_rifampicin mw_velpatasvir fu_velpatasvir fab_velpatasvir kabs_velpatasvir cmax_velpatasvir vss_capmatinib clint_capmatinib kd_rosuvastatin fu_tissue_rosuvastatin cl_rosuvastatin kp_derm_darolutamide vss_darolutamide kp_darolutamide cl_darolutamide clint_darolutamide clr_darolutamide theta_clint_cyp3a4_capmatinib v_rosuvastatin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mol Weight (g/mol) | MW | 481.5 | g/mol |
@@ -103,6 +105,8 @@ Costales C, Lin J, Kimoto E, Yamazaki S, Gosset JR, Rodrigues AD et al. Quantita
 | CLrenal (L/h) | CLR | 0.49 | L/h |
 | theta_clint_cyp3a4 | theta_clint_cyp3a4 | 0.272 |  |
 | RIF V (L) Population | V | 24.7 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_rosuvastatin/Rosuvastatin_Costales2021_reference/Rosuvastatin_Costales2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -396,5 +400,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brosuvastatin%5D%20Rosuvastatin_Costales2021_reference&body=Drug%3A%20rosuvastatin%0ARecord%3A%20Rosuvastatin_Costales2021_reference%0APaper%3A%20Costales_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_rosuvastatin/Rosuvastatin_Costales2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brosuvastatin%5D%20Rosuvastatin_Costales2021_reference&amp;body=Drug%3A%20rosuvastatin%0ARecord%3A%20Rosuvastatin_Costales2021_reference%0APaper%3A%20Costales_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_rosuvastatin%2FRosuvastatin_Costales2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 17:40 UTC</sub>

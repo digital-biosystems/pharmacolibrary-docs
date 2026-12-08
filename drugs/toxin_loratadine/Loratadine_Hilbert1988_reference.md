@@ -29,6 +29,8 @@ Hilbert J, Moritzen V, Parks A, Radwanski E, Perentesis G, Symchowicz S et al. T
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_loratadine t1_2_loratadine_2 t1_2_descarboethoxyloratadine t1_2_descarboethoxyloratadine_2 t1_2z_loratadine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | The disposition half-lives of loratadine in the distribution ... phase | t1/2α | 1.5 | h |
@@ -36,6 +38,8 @@ Hilbert J, Moritzen V, Parks A, Radwanski E, Perentesis G, Symchowicz S et al. T
 | Its disposition half-lives in the distribution ... phase | t1/2α | 2.8 | h |
 | Its disposition half-lives in the ... elimination phase | t1/2β | 17.4 | h |
 | half-lives | t1/2z | 10.1 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_loratadine/Loratadine_Hilbert1988_reference/Loratadine_Hilbert1988_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -128,6 +132,7 @@ The retention function is incomplete because coefficients A1 and A2 were not ext
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -139,5 +144,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bloratadine%5D%20Loratadine_Hilbert1988_reference&body=Drug%3A%20loratadine%0ARecord%3A%20Loratadine_Hilbert1988_reference%0APaper%3A%20Hilbert_1988%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_loratadine/Loratadine_Hilbert1988_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bloratadine%5D%20Loratadine_Hilbert1988_reference&amp;body=Drug%3A%20loratadine%0ARecord%3A%20Loratadine_Hilbert1988_reference%0APaper%3A%20Hilbert_1988%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_loratadine%2FLoratadine_Hilbert1988_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-19 10:01 UTC</sub>

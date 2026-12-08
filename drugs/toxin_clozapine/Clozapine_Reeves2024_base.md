@@ -33,11 +33,15 @@ Reeves S, Bertrand J, Obee SJ, Hunter S, Howard R, Flanagan RJ. A population pha
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_clozapine kabs_clozapine cl_f_clozapine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | V/F clozapine | V/F | 750 | L |
 | k a | kabs | 0.69 | h À1 |
 | CL/F clozapine | CL/F | 30.3 | L h À1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_clozapine/Clozapine_Reeves2024_base/Clozapine_Reeves2024_base_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -160,5 +164,5 @@ The model structure was reduced to a single-compartment enteral model, lacking t
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bclozapine%5D%20Clozapine_Reeves2024_base&body=Drug%3A%20clozapine%0ARecord%3A%20Clozapine_Reeves2024_base%0APaper%3A%20Reeves_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_clozapine/Clozapine_Reeves2024_base%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bclozapine%5D%20Clozapine_Reeves2024_base&amp;body=Drug%3A%20clozapine%0ARecord%3A%20Clozapine_Reeves2024_base%0APaper%3A%20Reeves_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_clozapine%2FClozapine_Reeves2024_base%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 20:46 UTC</sub>

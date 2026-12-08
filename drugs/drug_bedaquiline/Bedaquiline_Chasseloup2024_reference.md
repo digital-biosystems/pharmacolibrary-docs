@@ -5,41 +5,43 @@
 
 # bedaquiline — `Bedaquiline_Chasseloup2024_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span>
 
-> Only clearance was extracted — no volume.
+> This record was reviewed on 2026-12-06 20:59 UTC (Needs review), but the paper was screened again on 2026-12-07 05:40 UTC, so that review may no longer match the record. Until it is reviewed again, the status shown comes from the automatic checks. Only clearance was extracted — no volume.
 
-<div class="pk-model-meta" hidden drug="bedaquiline" model-id="Bedaquiline_Chasseloup2024_reference" status="needs_review" stale="false" population="adult healthy volunteers and patients with MDR-TB" measured-compound="bedaquiline" parameterization="mechanistic" topology="parent_metabolite"></div>
+<div class="pk-model-meta" hidden drug="bedaquiline" model-id="Bedaquiline_Chasseloup2024_reference" status="needs_review" stale="true" population="adults and adolescents with MDR-TB and healthy volunteers" measured-compound="bedaquiline" parameterization="mechanistic" topology="parent_metabolite"></div>
 
 ## Citation
-not matched (stem Chasseloup_2024_PAGE)
+Estelle Chasseloup, Winn Ungphakorn, David McDougall, Bart Remmerie, Juan Jose Perez Ruixo, Anne-Gaëlle Dosne. Population PK Parent-Metabolite Model development for bedaquiline and M2. PAGE 32 (2024) (2024).
 
 ## Population and dosing
 
-**Population:** adult healthy volunteers and patients with MDR-TB · condition healthy and multi-drug resistant tuberculosis · age group adult · n = 479.
+**Population:** adults and adolescents with MDR-TB and healthy volunteers · condition tuberculosis · age group adult · n = 479.
 
 ## Model
 
 **Structure:** parent + metabolite; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_bedaquiline cl_m2"></div>
+<div class="pk-prov-rows" hidden data-keys="clfm_m2 cl_m2 v2_m2 auct_bedaquiline"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| BDQ | CL | 2.62 | L/h |
-| M2 | CL | 4.95 | L/h |
+| CLMET/Fm | CLfm | 4.95 | L/h |
+| clearance | CL | 2.62 | L/h |
+| peripheral volume of distribution | V2 | 7670 | L |
+| BDQ and M2 AUC0-168 at Week 24 | AUCt | 31 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bedaquiline/Bedaquiline_Chasseloup2024_reference/Bedaquiline_Chasseloup2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.214). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,7 +55,7 @@ not matched (stem Chasseloup_2024_PAGE)
 
 A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — bedaquiline: CL 2.62 L/h; M2: CL 4.95 L/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has mechanistic, the second reading apparent; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has bedaquiline → m2 (metabolism), the second reading none; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -61,8 +63,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| BDQ | `Q22` · CL | 2.62 | L/h | 7.278e-07 | m3/s | l/h | exact (1) | Chasseloup_2024_PAGE:abstract, Chasseloup_2024_PAGE:abstract |
-| M2 | `Q22` · CL | 4.95 | L/h | 1.375e-06 | m3/s | l/h | exact (1) | Chasseloup_2024_PAGE:abstract, Chasseloup_2024_PAGE:abstract |
+| CLMET/Fm | `Q370` · CLfm | 4.95 | L/h | 1.375e-06 | m3/s | l/h | llm (0.6) | Chasseloup_2024_PAGE:abstract |
+| clearance | `Q22` · CL | 2.62 | L/h | 7.278e-07 | m3/s | l/h | exact (1) | Chasseloup_2024_PAGE:abstract, Chasseloup_2024_PAGE:abstract |
+| peripheral volume of distribution | `Q64` · V2 | 7670 | L | 7.67 | m3 | l | exact (1) | Chasseloup_2024_PAGE:abstract, Chasseloup_2024_PAGE:abstract |
+| BDQ and M2 AUC0-168 at Week 24 | `Q19` · AUCt | 31 |  |  |  |  | llm (0.6) | Chasseloup_2024_PAGE:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -72,18 +76,18 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 ## Departures & gaps
 
 **Interpretation flags:**
-- dropped value-less row: 'M2 peak following SD'
-- dropped value-less row: 'Typical apparent parameters for CLMET/Fm, clearance between the central and peripheral CMT for the metabolite (CLp1,MET/Fm), central and peripheral volumes of distribution for M2 (Vc,MET/Fm and Vp1,MET/Fm)'
-- linked 'BDQ' as 'CL' → Q22 (CL) for  — compound marker removed
-- dropped unlinked row (NIL): 'Black participants' — extend the ontology if this is a real PK parameter (source ['Chasseloup_2024_PAGE:abstract'])
+- dropped unlinked row (NIL): 'M2 peak following SD' — extend the ontology if this is a real PK parameter (source ['Chasseloup_2024_PAGE:abstract'])
+- dropped value-less row: 'CLp1,MET/Fm'
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=bedaquiline
-- template fit: none — only the metabolite is modelled — no parent compartment
-- row roles (LLM): model_class=compartmental; 5/5 row label(s) assigned, 4 linked by role; re-tagged bedaquiline→M2 ×4, bedaquiline→parent ×2
+- edge bedaquiline → M2: 'Fm' (Q45) relinked to Q370, the formation parameter the metabolite carries
+- template fit: none — other model — not a compartmental parent–metabolite model
+- row roles (LLM): model_class=other; 6/6 row label(s) assigned, 5 linked by role; re-tagged bedaquiline→M2 ×7
+- molar mass: none of 1 PubChem candidate(s) is 'M2' (LLM) — left in mass units
 - molar mass: none found for 'M2' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
 **Extraction notes:**
-- no GROBID TEI available — transcribed from abstract in Chasseloup_2024_PAGE_metadata.yaml (7 record(s)); values are summary statistics, not a fitted model
+- no GROBID TEI available — transcribed from abstract in Chasseloup_2024_PAGE_metadata.yaml (8 record(s)); values are summary statistics, not a fitted model
 
 ## Validation
 
@@ -92,23 +96,21 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.214 (3/14 fields) | 11 |
+| `gpt-oss-120b` | not confirmed | 0.25 (3/12 fields) | 9 |
 
-<details><summary>11 field discrepancies</summary>
+<details><summary>9 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.parameterization` | mechanistic | apparent | mismatch |
-| `gpt-oss-120b` | `parameters[bdq]` | 2.62 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[black participants were predicted to have 31% lower bdq and m2 auc0-168 at week 24 compared with non-black participants]` |  | 31 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[clearance]` |  | 2.62 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[clearance]` |  | 4.95 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[clmet/fm]` |  | 4.95 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[m2 peak following sd was about 100-fold lower]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[m2]` | 4.95 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[peripheral volume of distribution]` |  | 7670 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[peripheral volume of distribution]` |  | 862 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc,met/fm and vp1,met/fm]` |  | 164 | only_one_extracted |
+| `gpt-oss-120b` | `model.links` | [['bedaquiline', 'm2', 'metabolism']] | [] | mismatch |
+| `gpt-oss-120b` | `parameters[bdq and m2 auc0-168 at week 24]` | 31 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[black participants were predicted to have lower bdq and m2 auc0-168 at week 24]` |  | 31 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[clearance]` | 2.62 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[clmet/fm]` | 4.95 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[large peripheral volume of distribution]` |  | 7670 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[low clearance]` |  | 2.62 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[m2 peak following sd was about]` |  | 100 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[peripheral volume of distribution]` | 7670 |  | only_one_extracted |
 
 </details>
 
@@ -122,15 +124,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 2 |  |
+| C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | fail |  |  |  |
+| C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Chasseloup_2024_PAGE:abstract', 'Chasseloup_2024_PAGE:abstract'] |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Chasseloup_2024_PAGE:abstract', 'Chasseloup_2024_PAGE:abstract'] |
+| C5_dimension_Q370 | pass | [length] ** 3 / [time] |  | ['Chasseloup_2024_PAGE:abstract'] |
+| C5_dimension_Q64 | pass | [length] ** 3 |  | ['Chasseloup_2024_PAGE:abstract', 'Chasseloup_2024_PAGE:abstract'] |
+| C5_unit_missing_Q19 | fail | [mass] * [time] / [length] ** 3 |  | ['Chasseloup_2024_PAGE:abstract'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 2.62 | ['Chasseloup_2024_PAGE:abstract', 'Chasseloup_2024_PAGE:abstract'] |
-| C8_topology | pass |  |  |  |
+| C8_topology | fail |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 2.62 L/h | ['Chasseloup_2024_PAGE:abstract', 'Chasseloup_2024_PAGE:abstract'] |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 4.95 L/h | ['Chasseloup_2024_PAGE:abstract', 'Chasseloup_2024_PAGE:abstract'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 7.67e+03 L | ['Chasseloup_2024_PAGE:abstract', 'Chasseloup_2024_PAGE:abstract'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -164,4 +168,4 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbedaquiline%5D%20Bedaquiline_Chasseloup2024_reference&amp;body=Drug%3A%20bedaquiline%0ARecord%3A%20Bedaquiline_Chasseloup2024_reference%0APaper%3A%20Chasseloup_2024_PAGE%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bedaquiline%2FBedaquiline_Chasseloup2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-12-06 20:58 UTC</sub>
+<sub>Pharmacolibrary · extracted 2026-12-07 05:40 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;1,2,4,8-Tetrachlorodibenzofuran&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_1248Tetrachlorodibenzofuran_DeVito1995_reference&quot;,&quot;label&quot;:&quot;DeVito_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_1248_tetrachlorodibenzofuran/D_1248Tetrachlorodibenzofuran_DeVito1995_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_1248Tetrachlorodibenzofuran_DeVito1995_reference&quot;,&quot;label&quot;:&quot;DeVito_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_1248_tetrachlorodibenzofuran/D_1248Tetrachlorodibenzofuran_DeVito1995_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # 1,2,4,8-Tetrachlorodibenzofuran
 
@@ -29,17 +29,11 @@ Chlorinated dibenzofurans (CDFs) are a family of chemical that contain one to ei
 |---|---|---|---|---|---|---|
 | 1248_tetrachlorodibenzofuran | metabolite | 306 | C12H4Cl4O | PubChem | [47300](https://pubchem.ncbi.nlm.nih.gov/compound/47300) | DeVito_1995 |
 
-## Start here
-
-> **DeVito_1995_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> female B6C3F1 mice. [Run it in the simulator](drugs/toxin_1248_tetrachlorodibenzofuran/D_1248Tetrachlorodibenzofuran_DeVito1995_reference.md?tab=Simulation) · [record](drugs/toxin_1248_tetrachlorodibenzofuran/D_1248Tetrachlorodibenzofuran_DeVito1995_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="mouse" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [DeVito_1995_reference](drugs/toxin_1248_tetrachlorodibenzofuran/D_1248Tetrachlorodibenzofuran_DeVito1995_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | DeVito MJ et al., The importance of pharmacokinetics in d…, Fundamental and applied tox… (1995) | [10.1006/faat.1995.1016](https://doi.org/10.1006/faat.1995.1016) |
+| <span class="pk-rf" hidden data-species="mouse" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [DeVito_1995_reference](drugs/toxin_1248_tetrachlorodibenzofuran/D_1248Tetrachlorodibenzofuran_DeVito1995_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | DeVito MJ et al., The importance of pharmacokinetics in d…, Fundamental and applied tox… (1995) | [10.1006/faat.1995.1016](https://doi.org/10.1006/faat.1995.1016) |
 | <span class="pk-rf" hidden data-species="in vitro" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 0.50).">in vitro</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Olson_1994_reference](drugs/toxin_1248_tetrachlorodibenzofuran/D_1248Tetrachlorodibenzofuran_Olson1994_reference.md) | — | 1-compartment (no model) | 0 | Olson JR et al., Hepatic uptake and metabolism of 2,3,7,…, Fundamental and applied tox… (1994) | [10.1006/faat.1994.1069](https://doi.org/10.1006/faat.1994.1069) |
 
 <details class="legend">
@@ -54,13 +48,13 @@ Chlorinated dibenzofurans (CDFs) are a family of chemical that contain one to ei
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 00:24 | 2:09 | 1/1/0 | 0/0/0 | 0/0/0 | 40,264/9,500 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-06 00:24 | 2:09 | 0/2/0 | 0/0/0 | 0/0/0 | 40,264/9,500 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 6 matched, 6 returned
 - **screened:** 5  ·  **relevant:** 5
-- **records:** 2  ·  extracted 1  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

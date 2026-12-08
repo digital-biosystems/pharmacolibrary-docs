@@ -24,10 +24,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 4856.731314943166
+  "central.C": 19839.67935871744
  },
  "reference_peaks": {
-  "central.C": 0.0001761033845972891
+  "central.C": 0.0001036256116376589
  },
  "stop_time": 90000.0,
  "template": "PK_2C_enteral",

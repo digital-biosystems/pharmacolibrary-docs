@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Tlag, t1/2ka , V, CL and CLb have no unit.
+> T1/2ka  has no unit.
 
 <div class="pk-model-meta" hidden drug="bisoprolol" model-id="Bisoprolol_Fontana2022_reference" status="needs_review" stale="false" population="patients with non-ST elevation acute coronary syndrome on bisoprolol" measured-compound="bisoprolol" parameterization="mechanistic" topology="1C"></div>
 
@@ -19,27 +19,32 @@ Fontana V, Turner RM, Francis B, Yin P, Pütz B, Hiltunen TP et al. Chromosomal 
 
 **Population:** patients with non-ST elevation acute coronary syndrome on bisoprolol · condition non-ST elevation acute coronary syndrome · age group adult · n = 653.
 
-**Dosing:** 1.25, 20 mg, oral, multiple.
+**Dosing:** 1.25, 20 mg/day, oral, multiple.
 
 ## Model
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 4 extracted, plus 5 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="tlag_bisoprolol t1_2ka_bisoprolol v_bisoprolol cl_bisoprolol clb_bisoprolol"></div>
+<div class="pk-prov-rows" hidden data-keys="tlag_bisoprolol t1_2ka_bisoprolol v_bisoprolol cl_bisoprolol theta_cl_age_bisoprolol theta_cl_wt_bisoprolol beta_cl_diuretic_bisoprolol theta_cl_smoking_bisoprolol theta_cl_sex_bisoprolol equation_variable_bisoprolol"></div>
 
-| label | parameter | value | unit | IIV |
-|---|---|---|---|---|
-| Tlag_pop | tlag | 0.149 |  | 0.038 (None% RSE) |
-| ka_pop | t1/2ka | 2.31 |  |  |
-| V_pop | V | 218.00 |  | 0.03 (None% RSE) |
-| Cl_pop | CL | 0.382 |  | 0.015 (None% RSE) |
-| beta_Cl_DIURETIC | CLb | 0.000882 |  |  |
+| label | parameter | value | unit | RSE% | IIV |
+|---|---|---|---|---|---|
+| Tlag_pop | tlag | 3.17 | h | 0.149 | 0.309 (0.038% RSE) |
+| ka_pop | t1/2ka | 2.31 |  |  |  |
+| V_pop | V | 218.00 | L |  | 0.193 (0.03% RSE) |
+| Cl_pop | CL | 13.1 | L/h | 0.382 | 0.402 (0.015% RSE) |
+| theta_cl_age | theta_cl_age | -0.68 |  | 0.12 |  |
+| theta_cl_wt | theta_cl_wt | 0.68 |  | 0.11 |  |
+| beta_cl_diuretic | beta_cl_diuretic | -0.157 |  | 0.047 |  |
+| theta_cl_smoking | theta_cl_smoking | 0.173 |  | 0.048 |  |
+| theta_cl_sex | theta_cl_sex | -0.122 |  | 0.047 |  |
+| a | equation variable | 0.24 |  |  |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bisoprolol/Bisoprolol_Fontana2022_reference/Bisoprolol_Fontana2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -55,9 +60,9 @@ Fontana V, Turner RM, Francis B, Yin P, Pütz B, Hiltunen TP et al. Chromosomal 
 
 ### Reviewer guidance
 
-**Tlag, t1/2ka , V, CL and CLb have no unit.**
+**T1/2ka  has no unit.**
 
-Without a unit the value cannot be converted, so the model cannot use it. Extracted — bisoprolol: tlag 0.149, t1/2ka 2.31, V 218, CL 0.382, CLb 0.000882.
+Without a unit the value cannot be converted, so the model cannot use it. Extracted — bisoprolol: tlag 3.17 h, t1/2ka 2.31, V 218 L, CL 13.1 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has bisoprolol, the second reading unknown; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -65,28 +70,42 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | link | source | IIV |
-|---|---|---|---|---|---|---|
-| Tlag_pop | `Q83` · tlag | 0.149 |  | llm (0.5) | tab_1:row1:col1, tab_1:row1:col2 | 0.038 (None% RSE) |
-| ka_pop | `Q95` · t1/2ka | 2.31 |  | llm (0.5) | tab_1:row2:col1 |  |
-| V_pop | `Q61` · V | 218.00 |  | llm (0.5) | tab_1:row3:col1 | 0.03 (None% RSE) |
-| Cl_pop | `Q22` · CL | 0.382 |  | llm (0.5) | tab_1:row4:col1, tab_1:row4:col2 | 0.015 (None% RSE) |
-| beta_Cl_DIURETIC | `Q23` · CLb | 0.000882 |  | llm (0.5) | tab_1:row7:col1, tab_1:row7:col2, tab_1:row7:col3 |  |
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source | IIV |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Tlag_pop | `Q83` · tlag | 3.17 | h | 1.141e+04 | s | h | 0.149 | llm (0.6) | tab_1:row1:col1, tab_1:row1:col2 | 0.309 (0.038% RSE) |
+| ka_pop | `Q95` · t1/2ka | 2.31 |  |  |  |  |  | llm (0.6) | tab_1:row2:col1 |  |
+| V_pop | `Q61` · V | 218.00 | L | 0.218 | m3 | L |  | llm (0.6) | tab_1:row3:col1 | 0.193 (0.03% RSE) |
+| Cl_pop | `Q22` · CL | 13.1 | L/h | 3.639e-06 | m3/s | L/h | 0.382 | llm (0.6) | tab_1:row4:col1, tab_1:row4:col2 | 0.402 (0.015% RSE) |
+| theta_cl_age | `Q900` · theta_cl_age | -0.68 |  |  |  |  | 0.12 |  | tab_1:row5:col1, tab_1:row5:col2 |  |
+| theta_cl_wt | `Q900` · theta_cl_wt | 0.68 |  |  |  |  | 0.11 |  | tab_1:row6:col1, tab_1:row6:col2 |  |
+| beta_cl_diuretic | `Q900` · beta_cl_diuretic | -0.157 |  |  |  |  | 0.047 |  | tab_1:row7:col1, tab_1:row7:col2 |  |
+| theta_cl_smoking | `Q900` · theta_cl_smoking | 0.173 |  |  |  |  | 0.048 |  | tab_1:row8:col1, tab_1:row8:col2 |  |
+| theta_cl_sex | `Q900` · theta_cl_sex | -0.122 |  |  |  |  | 0.047 |  | tab_1:row9:col1, tab_1:row9:col2 |  |
+| a | `Q900` · equation variable | 0.24 |  | 0.24 |  |  |  | llm (0.6) | tab_1:row14:col1 |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><td><code>IIV</code></td><td>Reported interindividual variability.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>RSE%</code></td><td>Reported relative standard error (%).</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><td><code>IIV</code></td><td>Reported interindividual variability.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ## Departures & gaps
 
 **Interpretation flags:**
-- dropped duplicate Q22 ('beta_Cl_tAGE', value '0.12') — already have one for this compound
-- dropped duplicate Q22 ('beta_Cl_tWT', value '0.11') — already have one for this compound
-- dropped duplicate Q23 ('beta_Cl_SMOKING', value '0.000335') — already have one for this compound
-- dropped duplicate Q22 ('beta_Cl_SEX', value '0.00971') — already have one for this compound
-- dropped unlinked row (NIL): 'a' — extend the ontology if this is a real PK parameter (source ['tab_1:row14:col1'])
+- 'beta_Cl_tAGE' is a β covariate effect on _Cl_t, not Q22 (llm link set aside)
+- covariate level 'beta_Cl_tAGE' → Q900:theta_cl_age = -0.68 (linear_fractional on Q22)
+- 'beta_Cl_tWT' is a β covariate effect on _Cl_t, not Q312 (llm link set aside)
+- covariate level 'beta_Cl_tWT' → Q900:theta_cl_wt = 0.68 (linear_fractional on Q22)
+- covariate level 'beta_Cl_DIURETIC' → Q900:beta_cl_diuretic = -0.157 (linear_fractional on Q22)
+- 'beta_Cl_SMOKING' is a β covariate effect on _Cl_, not Q22 (llm link set aside)
+- covariate level 'beta_Cl_SMOKING' → Q900:theta_cl_smoking = 0.173 (linear_fractional on Q22)
+- 'beta_Cl_SEX' is a β covariate effect on _Cl_, not Q22 (llm link set aside)
+- covariate level 'beta_Cl_SEX' → Q900:theta_cl_sex = -0.122 (linear_fractional on Q22)
 - dropped unlinked row (NIL): 'b' — extend the ontology if this is a real PK parameter (source ['tab_1:row15:col1'])
+- implicit units: 'Tlag_pop' → h (from the popPK convention: "The paper specifies Ka in 'h -1' and Clearance in 'L/h'. Lag time (Tlag) is a duration, and the standard unit for PK tim")
+- implicit units: 'ka_pop' — the LLM proposed '1/h', whose dimension does not fit Q95; left unset
+- implicit units: 'V_pop' → L (from the paper text: "The text explicitly states: 'fixed volume of distribution (V = 218 L)'.")
+- implicit units: 'Cl_pop' → L/h (from the paper text: "The text explicitly states: 'initial estimate for clearance (Cl) was 10.2 L/h' and later 'clearance in the studied popul")
+- apparent-by-design (ADVISORY, codes unchanged): extravascular dosing with no identifiable F, so these reported disposition parameters are likely apparent unless the model puts first-pass in its structure — Q61 (V_pop); Q22 (Cl_pop)
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=bisoprolol
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
@@ -133,16 +152,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |
+| C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_unit_missing_Q22 | fail | [length] ** 3 / [time] |  | ['tab_1:row4:col1', 'tab_1:row4:col2'] |
-| C5_unit_missing_Q23 | fail | [length] ** 3 / [time] |  | ['tab_1:row7:col1', 'tab_1:row7:col2', 'tab_1:row7:col3'] |
-| C5_unit_missing_Q61 | fail | [length] ** 3 |  | ['tab_1:row3:col1'] |
-| C5_unit_missing_Q83 | fail | [time] |  | ['tab_1:row1:col1', 'tab_1:row1:col2'] |
+| C2_reference | pass |  |  |  |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['tab_1:row4:col1', 'tab_1:row4:col2'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['tab_1:row3:col1'] |
+| C5_dimension_Q83 | pass | [time] |  | ['tab_1:row1:col1', 'tab_1:row1:col2'] |
 | C5_unit_missing_Q95 | fail | [time] |  | ['tab_1:row2:col1'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.000882 | ['tab_1:row7:col1', 'tab_1:row7:col2', 'tab_1:row7:col3'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 13.1 | ['tab_1:row4:col1', 'tab_1:row4:col2'] |
 | C8_topology | pass |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 13.1 L/h | ['tab_1:row4:col1', 'tab_1:row4:col2'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 218 L | ['tab_1:row3:col1'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -164,6 +185,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

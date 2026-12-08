@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 3000 mg oral (N02BE01)",
+ "model_id": "Paracetamol_Langeskov2022_nlmixr2lib",
+ "molar_masses": {
+  "central.C": 0.151165
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 7.194444444444444e-06,
+  "F": 1.0,
+  "MM": 0.151165,
+  "Tlag": 576.0,
+  "VdPerKg": 0.0006928571428571428,
+  "VdpPerKg": 0.0007914285714285714,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.003,
+  "k12": 5.5277777777777783e-05,
+  "k21": 5.5277777777777783e-05,
+  "ka": 0.0026111111111111114,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 1664.420116332345
+ },
+ "reference_peaks": {
+  "central.C": 0.03298648442497481
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

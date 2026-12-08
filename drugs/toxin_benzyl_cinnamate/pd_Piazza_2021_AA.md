@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Benzyl cinnamate concentration (mg/mL) produced a linear increase in DPPH radical uptake, measured as antioxidant activity (AA%); the paper describes radical scavenging, not a production/elimination or other PD rate mechanism. The reported relation was AA% = 0.3048 × concentration + 4.3501 (R² = 0.9938), with an IC50 of 149.77 mg/mL.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Piazza_2021`
 - **model family:** `linear`
 - **driver:** `not_resolved`
@@ -54,6 +58,7 @@ Piazza SP et al., Production of benzyl cinnamate by a low…, Biotechnology repo
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

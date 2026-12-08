@@ -44,7 +44,7 @@ Le Jouan M, Jullien V, Tetanye E, Tran A, Rey E, Tréluyer JM et al. Quinine pha
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.7). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.6). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,7 +58,7 @@ Le Jouan M, Jullien V, Tetanye E, Tran A, Rey E, Tréluyer JM et al. Quinine pha
 
 A reported unit could not be converted (equation variable and Ctrough), so that value has no SI equivalent. Extracted — quinine: kabs 0.934 1/h, Ctrough 32 h, CL 0.156 mL/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[b].parameter_id`: this record has Q900, the second reading Q47; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of b: this record has 0.001, the second reading none; it also differs on 3 more fields. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -101,20 +101,21 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
+Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.7 (7/10 fields) | 3 |
+| `gpt-oss-120b` | partly confirmed | 0.6 (6/10 fields) | 4 |
 
-<details><summary>3 field discrepancies</summary>
+<details><summary>4 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[b].parameter_id` | Q900 | Q47 | mismatch |
-| `gpt-oss-120b` | `parameters[mean c 50]` |  | 4.3 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[mean t min].parameter_id` | Q37 | Q81 | mismatch |
+| `gpt-oss-120b` | `parameters[b]` | 0.001 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl]` | 0.156 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[mean c 50]` |  | 6.6 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[mean t min]` |  | 35 | only_one_extracted |
 
 </details>
 

@@ -31,12 +31,16 @@ Sinha J, Karatza E, Gonzalez D. Physiologically-based pharmacokinetic modeling o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_mhd_10_monohydroxy_derivative_of_oxcarbazepine cl_mhd_10_monohydroxy_derivative_of_oxcarbazepine v_mhd_10_monohydroxy_derivative_of_oxcarbazepine kabs_mhd_10_monohydroxy_derivative_of_oxcarbazepine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | T 50% | t1/2z | 108 |  |
 | OXZ's ultra-fast clearance (CL) | CL | 175.0 | L/h |
 | V | V | 227.0 | L |
 | Ka (h−1) | kabs | 0.485 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_oxcarbazepine/Oxcarbazepine_Sinha2022_compound/Oxcarbazepine_Sinha2022_compound_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -142,6 +146,7 @@ Without a unit the value cannot be converted, so the model cannot use it. The ch
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -153,5 +158,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Boxcarbazepine%5D%20Oxcarbazepine_Sinha2022_compound&body=Drug%3A%20oxcarbazepine%0ARecord%3A%20Oxcarbazepine_Sinha2022_compound%0APaper%3A%20Sinha_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_oxcarbazepine/Oxcarbazepine_Sinha2022_compound%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Boxcarbazepine%5D%20Oxcarbazepine_Sinha2022_compound&amp;body=Drug%3A%20oxcarbazepine%0ARecord%3A%20Oxcarbazepine_Sinha2022_compound%0APaper%3A%20Sinha_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_oxcarbazepine%2FOxcarbazepine_Sinha2022_compound%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 12:12 UTC</sub>

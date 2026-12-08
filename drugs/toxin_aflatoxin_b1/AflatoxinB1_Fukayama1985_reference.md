@@ -29,9 +29,13 @@ Fukayama MY, Hsieh DP. Effect of butylated hydroxytoluene pretreatment on the ex
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_14c_aflatoxin_b1_derived_radioactivity"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | half-lives of [14C]DNA in the rat liver (control) | t1/2z | 30 | hr |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_aflatoxin_b1/AflatoxinB1_Fukayama1985_reference/AflatoxinB1_Fukayama1985_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -150,6 +154,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_aflatoxin_b1/AflatoxinB1_Fukayama1985_reference/AflatoxinB1_Fukayama1985_reference_sbml.zip" download>AflatoxinB1_Fukayama1985_reference_sbml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_aflatoxin_b1/AflatoxinB1_Fukayama1985_reference/AflatoxinB1_Fukayama1985_reference_cellml.zip" download>AflatoxinB1_Fukayama1985_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -200,5 +205,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Baflatoxin_b1%5D%20AflatoxinB1_Fukayama1985_reference&body=Drug%3A%20aflatoxin_b1%0ARecord%3A%20AflatoxinB1_Fukayama1985_reference%0APaper%3A%20Fukayama_1985%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_aflatoxin_b1/AflatoxinB1_Fukayama1985_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baflatoxin_b1%5D%20AflatoxinB1_Fukayama1985_reference&amp;body=Drug%3A%20aflatoxin_b1%0ARecord%3A%20AflatoxinB1_Fukayama1985_reference%0APaper%3A%20Fukayama_1985%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_aflatoxin_b1%2FAflatoxinB1_Fukayama1985_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 07:32 UTC</sub>

@@ -47,6 +47,7 @@ Caspofungin is a lipopeptide antifungal from the echinocandin class used to trea
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from keyword rules on the title and abstract — no LLM answer yet).">in vitro</span> | [Caballero_2021_PAGE_log_CFU_mL](drugs/drug_caspofungin/pd_Caballero_2021_PAGE_log_CFU_mL.md) | Logarithm of colony forming units ← caspofungin · disease-progression model | — | Unai Caballero et al., Pharmacokinetic/pharmacodynamic modelli…, PAGE (2021) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">in vitro</span> | [Caballero_2023_N](drugs/drug_caspofungin/pd_Caballero_2023_N.md) | Number of viable Candida cells ← caspofungin · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Caballero U et al., PK/PD modeling and simulation of the in…, CPT: pharmacometrics & syst… (2023) | [10.1002/psp4.12949](https://doi.org/10.1002/psp4.12949) |
 
 <details class="legend">
@@ -61,7 +62,7 @@ Caspofungin is a lipopeptide antifungal from the echinocandin class used to trea
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:06 | 0:00 | 2/1/0 | 1/0/0 | 0/0/0 | 2,254/85 | einfracz / qwen3.8-27b | 8 | 0/8 | 8/0 | 1 |
+| 2026-12-07 11:42 | 0:11 | 2/1/0 | 2/0/0 | 0/0/0 | 6,371/1,339 | einfracz / qwen3.8-27b | 8 | 0/8 | 8/0 | 1 |
 
 ## Coverage
 

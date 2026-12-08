@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 1.5 mg oral (L04AH02)",
+ "model_id": "Everolimus_de2016_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.95824
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 4.833333333333333e-06,
+  "F": 1.0,
+  "MM": 0.95824,
+  "Tlag": 0.0,
+  "VdPerKg": 0.00036,
+  "VdpPerKg": 0.005714285714285714,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1.5e-06,
+  "k12": 1.4194444444444445e-05,
+  "k21": 1.4194444444444445e-05,
+  "ka": 0.00017972222222222223,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 2943.486973947896
+ },
+ "reference_peaks": {
+  "C_central": 9.244963239791081e-06
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

@@ -69,7 +69,7 @@ Gretler SR, Finno CJ, McKemie DS, Kass PH, Knych HK. Metabolism, pharmacokinetic
 
 A reported unit could not be converted (A1), so that value has no SI equivalent. Extracted — codeine: kabs 19.3 hour−1, CL/F 45.9 mL minute−1 kg−1, Q/F 6.98 mL minute−1 kg−1, V1/F 2.07 L kg−1, V2/F 0.916 L kg−1, Cmax 271 ng mL−1, tmax 0.438 hour, AUC 286 ng hour mL−1, … (+5).
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has codeine → norcodeine (metabolism); codeine → codeine-6-glucuronide (metabolism); codeine → morphine (metabolism) …, the second reading codeine → norcodeine (metabolism); codeine → codeine-6-glucuronide (metabolism); codeine → morphine (metabolism) …; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has codeine → norcodeine (metabolism); codeine → codeine-6-glucuronide (metabolism); codeine → morphine (metabolism) …, the second reading none; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -126,9 +126,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['codeine', 'norcodeine', 'metabolism'], ['codeine', 'codeine-6-glucuronide', 'metabolism'], ['codeine', 'morphine', 'metabolism'], ['morphine', 'morphine-3-glucuronide', 'metabolism'], ['morphine', 'morphine-6-glucuronide', 'metabolism']] | [['codeine', 'norcodeine', 'metabolism'], ['codeine', 'codeine-6-glucuronide', 'metabolism'], ['codeine', 'morphine', 'metabolism'], ['codeine', 'morphine-3-glucuronide', 'metabolism'], ['codeine', 'morphine-6-glucuronide', 'metabolism']] | mismatch |
+| `gpt-oss-120b` | `model.links` | [['codeine', 'norcodeine', 'metabolism'], ['codeine', 'codeine-6-glucuronide', 'metabolism'], ['codeine', 'morphine', 'metabolism'], ['morphine', 'morphine-3-glucuronide', 'metabolism'], ['morphine', 'morphine-6-glucuronide', 'metabolism']] | [] | mismatch |
 | `gpt-oss-120b` | `parameters[a]` | 534.9 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[b]` |  | 20.7 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[v/f].parameter_id` | Q290 | Q76 | mismatch |
 
 </details>
 

@@ -31,12 +31,16 @@ Faulkner RD, Pitts WM, Lee CS, Lewis WA, Fann WE. Multiple-dose doxepin kinetics
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_doxepin t1_2z_desmethyldoxepin v_doxepin fg_doxepin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Mean DOX t1/2 after the first dose | t1/2z | 17.7 | hr |
 | DMD t1/2 after first dose | t1/2z | 34.2 | hr |
 | volume of distribution | V | 23.8 | l/kg |
 | first-pass metabolism | FG | 69.5 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_doxepin/Doxepin_Faulkner1983_reference/Doxepin_Faulkner1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 
@@ -155,5 +159,5 @@ The model topology for the parent-metabolite pair is reduced to a single compart
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdoxepin%5D%20Doxepin_Faulkner1983_reference&body=Drug%3A%20doxepin%0ARecord%3A%20Doxepin_Faulkner1983_reference%0APaper%3A%20Faulkner_1983%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_doxepin/Doxepin_Faulkner1983_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdoxepin%5D%20Doxepin_Faulkner1983_reference&amp;body=Drug%3A%20doxepin%0ARecord%3A%20Doxepin_Faulkner1983_reference%0APaper%3A%20Faulkner_1983%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_doxepin%2FDoxepin_Faulkner1983_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 07:00 UTC</sub>

@@ -35,6 +35,8 @@ Cui C, Zhang M, Yao X, Tu S, Hou Z, Jie En VS et al. Dose selection of chloroqui
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="vh_chloroquine mw_chloroquine kp_chloroquine fu_chloroquine fab_chloroquine kabs_chloroquine fu_tissue_chloroquine vss_chloroquine clint_chloroquine clr_chloroquine q_chloroquine cmax_chloroquine auct_chloroquine ctrough_chloroquine auc_chloroquine tmax_chloroquine v_chloroquine cl_chloroquine theta_clint_cyp2c8_chloroquine theta_clint_cyp3a4_chloroquine theta_q322_cyp2d6_chloroquine theta_cl_category_chloroquine theta_q25_category_chloroquine theta_clr_category_chloroquine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Liver | VH | 2.90 |  |
@@ -61,6 +63,8 @@ Cui C, Zhang M, Yao X, Tu S, Hou Z, Jie En VS et al. Dose selection of chloroqui
 | theta_cl_category | theta_cl_category | 0.015 | L/h |
 | theta_q25_category | theta_q25_category | 9 |  |
 | theta_clr_category | theta_clr_category | 10 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_chloroquine/Chloroquine_Cui2020_obvious_ratio_in_rat/Chloroquine_Cui2020_obvious_ratio_in_rat_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -336,5 +340,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bchloroquine%5D%20Chloroquine_Cui2020_obvious_ratio_in_rat&body=Drug%3A%20chloroquine%0ARecord%3A%20Chloroquine_Cui2020_obvious_ratio_in_rat%0APaper%3A%20Cui_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_chloroquine/Chloroquine_Cui2020_obvious_ratio_in_rat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bchloroquine%5D%20Chloroquine_Cui2020_obvious_ratio_in_rat&amp;body=Drug%3A%20chloroquine%0ARecord%3A%20Chloroquine_Cui2020_obvious_ratio_in_rat%0APaper%3A%20Cui_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_chloroquine%2FChloroquine_Cui2020_obvious_ratio_in_rat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 05:11 UTC</sub>

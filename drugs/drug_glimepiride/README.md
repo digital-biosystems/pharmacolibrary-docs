@@ -15,16 +15,31 @@ Glimepiride is a sulfonylurea medication used to treat type 2 diabetes. It is gi
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q106029845](https://www.wikidata.org/wiki/Q106029845), [Wikipedia](https://en.wikipedia.org/wiki/Glimepiride?oldid=1356289752) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| glimepiride | parent | 490.62 | C24H34N4O5S | DrugBank | [3476](https://pubchem.ncbi.nlm.nih.gov/compound/3476) | Park_2019_PAGE |
+
 ## Start here
 
 > **Yoo_2020_2_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> review reference. [Run it in the simulator](drugs/drug_glimepiride/Glimepiride_Yoo2020v2_reference.md?tab=Simulation) · [record](drugs/drug_glimepiride/Glimepiride_Yoo2020v2_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Park_2019_PAGE · CL</text><circle cx="303.1" cy="30.0" r="4" fill="#78909c"><title>Park_2019_PAGE · CL: 4.429 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Yoo_2020_2 · CL/F</text><circle cx="480.3" cy="46.0" r="4" fill="#ef6c00"><title>Yoo_2020_2 · CL/F: 45.6 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="277.5" y1="18" x2="277.5" y2="58" stroke="#ddd"/><text x="277.5" y="72" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="452.5" y1="18" x2="452.5" y2="58" stroke="#ddd"/><text x="452.5" y="72" font-size="10" text-anchor="middle">1000</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Yoo_2020_2 · V/F</text><circle cx="476.3" cy="30.0" r="4" fill="#ef6c00"><title>Yoo_2020_2 · V/F: 1868 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Park_2019_PAGE · V1</text><circle cx="275.4" cy="46.0" r="4" fill="#78909c"><title>Park_2019_PAGE · V1: 9.45 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Park_2019_PAGE_reference](drugs/drug_glimepiride/Glimepiride_Park2019_reference.md) | — | 2-compartment (no model) | 4 | Hyeon Soo Park et al., A population pharmacokinetic model of G…, PAGE (2019) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Yoo_2020_2_reference](drugs/drug_glimepiride/Glimepiride_Yoo2020v2_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Yoo H et al., Pharmacokinetic/Pharmacodynamic Interac…, Drug design, development an… (2020) | [10.2147/DDDT.S275343](https://doi.org/10.2147/DDDT.S275343) |
 
 ## Pharmacodynamics (PD)
@@ -69,27 +84,22 @@ Glimepiride is a sulfonylurea medication used to treat type 2 diabetes. It is gi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 14:23 | 41:04 | 1/0/0 | 5/0/0 | 4/0/4 | 689,683/17,668 | einfracz / qwen3.8-27b | 51 | 4/28 | 41/1 | 0 |
+| 2026-12-07 14:22 | 0:29 | 2/0/0 | 5/0/0 | 4/0/4 | 8,712/4,294 | einfracz / qwen3.8-27b | 51 | 4/28 | 41/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 231 matched, 170 returned
-- **screened:** 4  ·  **relevant:** 2
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **screened:** 5  ·  **relevant:** 3
+- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_26 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_21 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Antonesi_2011.pdf` | Antonesi IM et al., Pharmacokinetic modeling of glimepiride…, Revista medico-chirurgicala… (2011) | popPK | 9 |  | [22046814](https://pubmed.ncbi.nlm.nih.gov/22046814) | The paper reports a compartmental PK model for glimepiride in humans, but specific numeric parameter values (CL, V, etc.) are not present in the provided evidence, likely residing in tables or results sections not fully extracted. |
-| `Yoo_2011.pdf` | Yoo HD et al., Population pharmacokinetic analysis of…, European journal of clinica… (2011) | popPK | 9 | [10.1007/s00228-011-1035-2](https://doi.org/10.1007/s00228-011-1035-2) | [21476064](https://pubmed.ncbi.nlm.nih.gov/21476064) | The paper reports a population PK model for glimepiride, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence, only relative effects (1.60-fold). |
-| `Niemi_2001_2.pdf` | Niemi M et al., Effect of gemfibrozil on the pharmacoki…, Clinical pharmacology and t… (2001) | popPK | 8 | [10.1067/mcp.2001.119723](https://doi.org/10.1067/mcp.2001.119723) | [11719730](https://pubmed.ncbi.nlm.nih.gov/11719730) | The study reports glimepiride pharmacokinetic data in humans with some quantitative values (half-life, AUC change) but lacks specific clearance or volume parameters required for robust population modeling. |
-| `Viana_2018_2.pdf` | Viana ALM et al., Pharmacokinetics and pharmacodynamics o…, International journal of ph… (2018) | popPK | 8 | [10.1016/j.ijpharm.2018.10.050](https://doi.org/10.1016/j.ijpharm.2018.10.050) | [30359686](https://pubmed.ncbi.nlm.nih.gov/30359686) | Study reports PK of glimepiride in rats, but no numeric parameter values (CL, V, t1/2, etc.) are present in the provided text. |
-| `Yun_2006.pdf` | Yun HY et al., Pharmacokinetic and pharmacodynamic mod…, Journal of clinical pharmac… (2006) | popPK | 6 | [10.1111/j.1365-2710.2006.00766.x](https://doi.org/10.1111/j.1365-2710.2006.00766.x) | [16958825](https://pubmed.ncbi.nlm.nih.gov/16958825) | The study reports a two-compartmental PK model for glimepiride in humans but only provides peak concentration and time to peak in the abstract, without explicit values for clearance, volume, or rate constants in the provided evidence. |
-| `Mohsen_2017.pdf` | Mohsen AM et al., Enhanced oral bioavailability and susta…, Drug development and indust… (2017) | popPK | 5 | [10.1080/03639045.2017.1310224](https://doi.org/10.1080/03639045.2017.1310224) | [28330377](https://pubmed.ncbi.nlm.nih.gov/28330377) | The study evaluates the pharmacokinetics of glimepiride in rats and reports a 7-fold enhancement in bioavailability, but specific quantitative disposition parameters (CL, V, ka) are not present in the provided text. |
+| `Park_2019_PAGE.pdf` | Hyeon Soo Park et al., A population pharmacokinetic model of G…, PAGE (2019) | popPK | 10 |  |  | The study reports a full compartmental PK model for glimepiride with explicit numeric estimates for Vc, Vp, CL, and Q directly in the results section. |
 | `Zhou_2020.pdf` | Zhou D et al., Interaction of Organic Anion Transporte…, Journal of agricultural and… (2020) | pd | 5 | [10.1021/acs.jafc.9b05808](https://doi.org/10.1021/acs.jafc.9b05808) | [31760750](https://www.ncbi.nlm.nih.gov/pubmed/31760750) | metadata signals extractable PD data (IC50) |
 | `Inoue_1995.pdf` | Inoue Y et al., Characterization of the binding sites f…, European journal of pharmac… (1995) | pd | 4 | [10.1016/0014-2999(95)00368-u](https://doi.org/10.1016/0014-2999(95)00368-u) | [8549639](https://www.ncbi.nlm.nih.gov/pubmed/8549639) | metadata signals extractable PD data (IC50) |
 | `Müller_1998.pdf` | Müller G et al., Convergence and divergence of the signa…, Molecular medicine (Cambrid… (1998) | pd | 4 |  | [9642681](https://www.ncbi.nlm.nih.gov/pubmed/9642681) | metadata signals extractable PD data (EC50) |
@@ -111,7 +121,7 @@ _26 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Kim_2007.pdf` | Kim YM et al., Identifying drugs needing pharmacogenet…, American journal of health-… (2007) | pgx | 5 | [10.2146/ajhp050490](https://doi.org/10.2146/ajhp050490) | [17215467](https://www.ncbi.nlm.nih.gov/pubmed/17215467) | metadata signals extractable PGX data (CYP2C9) |
 | `Ragia_2022.pdf` | Ragia G et al., SLCO1B1 c.521T&gt;C gene polymorphism decr…, Drug metabolism and persona… (2022) | pgx | 5 | [10.1515/dmpt-2022-0131](https://doi.org/10.1515/dmpt-2022-0131) | [36169244](https://www.ncbi.nlm.nih.gov/pubmed/36169244) | metadata signals extractable PGX data (SLCO1B1) |
 
-<sub>queue written 2026-10-22 14:20 UTC</sub>
+<sub>queue written 2026-12-07 14:21 UTC</sub>
 
 ## Screened and excluded
 
@@ -246,4 +256,4 @@ _26 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bglimepiride%5D&amp;body=Drug%3A%20glimepiride%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_glimepiride%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-22 14:17 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 14:21 UTC</sub>

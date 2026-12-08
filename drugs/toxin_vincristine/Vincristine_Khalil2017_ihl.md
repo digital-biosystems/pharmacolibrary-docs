@@ -33,6 +33,8 @@ Khalil HA, ElKhatib MAW, Belal TS, El-Yazbi AF, Hamdy DA. Hyperlipidemia Alters 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_vincristine tmax_vincristine auc_vincristine kel_vincristine t1_2z_vincristine cl_f_vincristine v_f_vincristine v1_vincristine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C max2 (mg/L) | Cmax | 5.00 | mg/L |
@@ -43,6 +45,8 @@ Khalil HA, ElKhatib MAW, Belal TS, El-Yazbi AF, Hamdy DA. Hyperlipidemia Alters 
 | CL/f [L/(h kg)] | CL/F | 0.008 | h kg |
 | VD/f (L/kg) | V/F | 0.219 | L/kg |
 | V c/kg (L/h/kg) | V1 | 0.343 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_vincristine/Vincristine_Khalil2017_ihl/Vincristine_Khalil2017_ihl_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -145,5 +149,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvincristine%5D%20Vincristine_Khalil2017_ihl&body=Drug%3A%20vincristine%0ARecord%3A%20Vincristine_Khalil2017_ihl%0APaper%3A%20Khalil_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_vincristine/Vincristine_Khalil2017_ihl%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvincristine%5D%20Vincristine_Khalil2017_ihl&amp;body=Drug%3A%20vincristine%0ARecord%3A%20Vincristine_Khalil2017_ihl%0APaper%3A%20Khalil_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_vincristine%2FVincristine_Khalil2017_ihl%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 14:42 UTC</sub>

@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 600 mg oral (J05AF06)",
+ "model_id": "Abacavir_Zhao2013_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.2863323
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 5.583333333333335e-06,
+  "F": 1.0,
+  "MM": 0.2863323,
+  "Tlag": 0.0,
+  "VdPerKg": 0.00018571428571428572,
+  "VdpPerKg": 0.00019285714285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0006,
+  "k12": 5.555555555555555e-07,
+  "k21": 5.555555555555555e-07,
+  "ka": 0.00025361111111111114,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 3232.627061426592
+ },
+ "reference_peaks": {
+  "C_central": 0.01206372886785398
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

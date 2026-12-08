@@ -18,9 +18,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> Midazolam plasma concentrations act on the COMFORT-B score through a sigmoid Emax inhibition mechanism (EC50 = 186 ng/mL; Emax = 6 score) that is additive to a postanesthesia effect (PAEMAX = 9.3 score; TPS50 = 0.11 h) modeled as a separate Emax process.
+> Midazolam concentrations (ng/mL) inhibit the COMFORT-B score via an additive Emax model with a baseline of 6 and a maximum effect (Emax) fixed to 6 (indicating a reduction to the minimal score). The model includes a separate postanesthesia effect component where a PAEMAX of 9.3 score units washes out over time with a TPS50 of 0.11 h, while the midazolam-specific EC50 is 186 ng/mL.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Bardol_2025`
 - **model family:** `sigmoid_emax`
@@ -96,6 +96,7 @@ Advisory:
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_midazolam/Midazolam_Bardol2025_PD_comfort_b_score/Midazolam_Bardol2025_PD_comfort_b_score_sbml.zip" download>Midazolam_Bardol2025_PD_comfort_b_score_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_midazolam/Midazolam_Bardol2025_PD_comfort_b_score/Midazolam_Bardol2025_PD_comfort_b_score_cellml.zip" download>Midazolam_Bardol2025_PD_comfort_b_score_cellml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -121,5 +122,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmidazolam%5D%20pd_Bardol_2025_COMFORT_B_score&body=Drug%3A%20midazolam%0ARecord%3A%20pd_Bardol_2025_COMFORT_B_score%0APaper%3A%20Bardol_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_midazolam/pd_Bardol_2025_COMFORT_B_score%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmidazolam%5D%20pd_Bardol_2025_COMFORT_B_score&amp;body=Drug%3A%20midazolam%0ARecord%3A%20pd_Bardol_2025_COMFORT_B_score%0APaper%3A%20Bardol_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_midazolam%2Fpd_Bardol_2025_COMFORT_B_score%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Midazolam](drugs/toxin_midazolam/)</sub>

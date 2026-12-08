@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Triadimenol concentration inhibits aromatase activity (CYP19), with an IC50 of 21 microM. The mechanism of inhibition is not specified in the available paper text.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Vinggaard_2000`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

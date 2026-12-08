@@ -57,7 +57,7 @@ Procaine is a local anesthetic from the amino ester group used to treat pain, pa
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 23:09 | 17:57 | 2/0/0 | 4/0/0 | 0/0/0 | 492,581/36,669 | ollama / qwen3.8:27b-mtp-q8_0 | 14 | 4/8 | 14/0 | 0 |
+| 2026-12-07 15:06 | 0:00 | 2/0/0 | 4/0/0 | 0/0/0 | 3,102/36 | einfracz / qwen3.8-27b | 14 | 4/8 | 14/0 | 0 |
 
 ## Coverage
 

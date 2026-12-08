@@ -49,7 +49,7 @@ Rivastigmine is an acetylcholinesterase inhibitor used to treat dementia associa
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 04:05 | 0:04 | 0/1/0 | 2/0/0 | 0/0/0 | 3,503/164 | einfracz / qwen3.8-27b | 7 | 0/7 | 7/0 | 0 |
+| 2026-12-07 18:17 | 0:00 | 0/1/0 | 2/0/0 | 0/0/0 | 1,122/73 | einfracz / qwen3.8-27b | 7 | 0/7 | 7/0 | 0 |
 
 ## Coverage
 
@@ -57,6 +57,16 @@ Rivastigmine is an acetylcholinesterase inhibitor used to treat dementia associa
 - **screened:** 1  ·  **relevant:** 1
 - **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Macheras_2017_PAGE.pdf` | Panos Macheras et al., Order in patch absorption rates?, PAGE (2017) | popPK | 8 |  |  | The study analyzes the absorption kinetics of rivastigmine patches in humans using Wagner-Nelson, but specific numeric PK parameters (CL, V, ka) are not explicitly listed in the provided text. |
+
+<sub>queue written 2026-12-07 18:17 UTC</sub>
 
 ## Screened and excluded
 
@@ -76,6 +86,7 @@ Rivastigmine is an acetylcholinesterase inhibitor used to treat dementia associa
 | popPK | Lefèvre_2016 | relevant | 4 | 3 | Population PK analysis of rivastigmine in Alzheimer's patients, but reports only steady-state concentrations (not CL/V/ka or model parameters); concentration values are present in tables, though the PK model parameters appear only in referenced prior analyses. |
 | popPK | Liu_2021 | irrelevant | 2 | 0 | The study focuses on relating in vivo PK to in vitro permeation data using mechanistic models, and no specific quantitative rivastigmine PK parameter values (CL, V, etc.) are present in the provided evidence. |
 | PGx | Liu_2021 | not_relevant | 0 | 0 | The paper focuses on modeling in vivo pharmacokinetics from in vitro permeation data and contains no information regarding gene variants or pharmacogenomics. |
+| popPK | Macheras_2017_PAGE | relevant | 8 | 2 | The study analyzes the absorption kinetics of rivastigmine patches in humans using Wagner-Nelson, but specific numeric PK parameters (CL, V, ka) are not explicitly listed in the provided text. |
 | popPK | Mamikonyan_2015 | irrelevant | 0 | 0 | The paper is a clinical efficacy study assessing cognitive outcomes in Parkinson's disease patients and does not report pharmacokinetic parameters such as clearance, volume of distribution, or half-life for rivastigmine. |
 | PGx | Mamikonyan_2015 | not_relevant | 0 | 0 | The paper reports clinical efficacy and tolerability of rivastigmine in Parkinson's disease patients but contains no analysis of genetic variants or pharmacogenomic effects on PK/PD parameters. |
 | popPK | Manalo_2017 | irrelevant | 0 | 0 | Rivastigmine is only an in-vitro AChE-inhibition comparator (IC50 24.52 µg/mL); no PK disposition parameters for rivastigmine are reported. |

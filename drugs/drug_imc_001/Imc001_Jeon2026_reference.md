@@ -4,11 +4,11 @@
 
 # imc-001 — `Imc001_Jeon2026_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
 > The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="imc-001" model-id="Imc001_Jeon2026_reference" status="rejected" stale="false" population="cancer patients" measured-compound="IMC-001" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="imc-001" model-id="Imc001_Jeon2026_reference" status="needs_review" stale="false" population="cancer patients" measured-compound="IMC-001" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Jiyeon Jeon, Sung Young Lee, Soyoung Lee, Jung-woo CHAE, Hwi-yeol Yun. Exposure–response evaluation and simulation studies of IMC-001 using a model incorporating FcRn recycling. PAGE 34 (2026) (2026).
@@ -25,7 +25,7 @@ Jiyeon Jeon, Sung Young Lee, Soyoung Lee, Jung-woo CHAE, Hwi-yeol Yun. Exposure�
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="v1_imc_001 v_imc_001"></div>
 
@@ -38,7 +38,7 @@ Jiyeon Jeon, Sung Young Lee, Soyoung Lee, Jung-woo CHAE, Hwi-yeol Yun. Exposure�
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.444). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.444). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -68,7 +68,6 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 
 **Interpretation flags:**
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=IMC-001
-- structure disagreement: deterministic 2C vs LLM 1C — review compartment count
 - molar mass: none found for 'imc_001' — its concentrations stay mass-only
 - molar mass: none found for 'IMC-001' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
@@ -126,9 +125,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

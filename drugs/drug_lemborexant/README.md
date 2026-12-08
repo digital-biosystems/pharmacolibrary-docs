@@ -20,12 +20,19 @@ Lemborexant is an orexin receptor antagonist used to treat insomnia. It is given
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| lemborexant | parent | 410.425 | C22H20F2N4O2 | DrugBank | [56944144](https://pubchem.ncbi.nlm.nih.gov/compound/56944144) | Lalovic_2020 |
+| lemborexant | parent | 410.425 | C22H20F2N4O2 | DrugBank | [56944144](https://pubchem.ncbi.nlm.nih.gov/compound/56944144) | Lalovic_2019_PAGE, Lalovic_2020 |
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Lalovic_2019_PAGE · CL/F</text><circle cx="314.6" cy="30.0" r="4" fill="#78909c"><title>Lalovic_2019_PAGE · CL/F: 22.7 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Lalovic_2020 · CL/F</text><circle cx="314.6" cy="46.0" r="4" fill="#ef6c00"><title>Lalovic_2020 · CL/F: 22.7 L/h</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lalovic_2019_PAGE_reference](drugs/drug_lemborexant/Lemborexant_Lalovic2019_reference.md) | — | 1-compartment (no model) | 8 | Bojan Lalovic et al., Population Pharmacokinetics of Lemborex…, PAGE (2019) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Vd</sub> | [Lalovic_2020_reference](drugs/drug_lemborexant/Lemborexant_Lalovic2020_reference.md) | held back | 3-compartment, oral | 8 (+3 cov.) | Lalovic B et al., Population Pharmacokinetics and Exposur…, Journal of clinical pharmac… (2020) | [10.1002/jcph.1683](https://doi.org/10.1002/jcph.1683) |
 
 <details class="legend">
@@ -40,14 +47,24 @@ Lemborexant is an orexin receptor antagonist used to treat insomnia. It is given
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 23:23 | 0:03 | 1/0/0 | 0/0/0 | 0/0/0 | 4,549/167 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 14:45 | 0:46 | 2/0/0 | 0/0/0 | 0/0/0 | 18,715/6,055 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 6 matched, 6 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Lalovic_2019_PAGE.pdf` | Bojan Lalovic et al., Population Pharmacokinetics of Lemborex…, PAGE (2019) | popPK | 10 |  |  | The paper explicitly reports numeric values for lemborexant population PK parameters including CL/F, Vss/F, Q, and Ka in the results text. |
+
+<sub>queue written 2026-12-07 14:44 UTC</sub>
 
 ## Screened and excluded
 
@@ -66,5 +83,5 @@ Lemborexant is an orexin receptor antagonist used to treat insomnia. It is given
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blemborexant%5D&body=Drug%3A%20lemborexant%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_lemborexant/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-23 12:51 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blemborexant%5D&amp;body=Drug%3A%20lemborexant%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lemborexant%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 14:44 UTC</sub>

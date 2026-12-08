@@ -60,7 +60,7 @@ Verapamil is a calcium channel blocker used to treat high blood pressure, angina
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 15:27 | 6:42 | 0/1/0 | 1/0/0 | 0/0/2 | 452,113/34,358 | einfracz / qwen3.8-27b | 22 | 7/16 | 22/0 | 0 |
+| 2026-12-07 18:27 | 0:01 | 0/1/0 | 1/0/0 | 0/0/2 | 1,155/90 | einfracz / qwen3.8-27b | 22 | 7/16 | 22/0 | 0 |
 
 ## Coverage
 
@@ -71,12 +71,10 @@ Verapamil is a calcium channel blocker used to treat high blood pressure, angina
 
 ## Full-text requests
 
-_17 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Gupta_2002.pdf` | Gupta S et al., Pharmacokinetics of controlled-release…, Biopharmaceutics & drug dis… (2002) | popPK | 10 | [10.1002/bdd.289](https://doi.org/10.1002/bdd.289) | [11891670](https://pubmed.ncbi.nlm.nih.gov/11891670) | The paper reports a population PK model for verapamil but only describes trends and relative comparisons (e.g., 4-fold greater clearance) without providing the specific numeric parameter values (CL, V, Ka) in the provided evidence. |
-| `Koike_1979.pdf` | Koike Y et al., Pharmacokinetics of verapamil in man, Research communications in… (1979) | popPK | 10 |  | [432439](https://pubmed.ncbi.nlm.nih.gov/432439) | The study reports quantitative compartmental PK parameters (CL, Vd, t1/2) for verapamil in humans, with all values explicitly stated in the text. |
 | `Lemmer_1997.pdf` | Lemmer B, Chronopharmacological aspects of PK/PD…, International journal of cl… (1997) | pd | 5 |  | [9352396](https://www.ncbi.nlm.nih.gov/pubmed/9352396) | metadata signals extractable PD data (PK/PD) |
 | `Zimmerman_2004.pdf` | Zimmerman JJ, Exposure-response relationships and dru…, The AAPS journal (2004) | pd | 5 | [10.1208/aapsj060428](https://doi.org/10.1208/aapsj060428) | [15760093](https://www.ncbi.nlm.nih.gov/pubmed/15760093) | metadata signals extractable PD data (Exposure-response) |
 | `Harder_1992.pdf` | Harder S et al., Concentration/effect relationship and e…, Journal of cardiovascular p… (1992) | pd | 4 |  | [1381762](https://www.ncbi.nlm.nih.gov/pubmed/1381762) | metadata signals extractable PD data (sigmoid) |
@@ -93,7 +91,7 @@ _17 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Suroowan_2019.pdf` | Suroowan S et al., Herbal Medicine of the 21st Century: A…, Current topics in medicinal… (2019) | pgx | 7 | [10.2174/1568026619666191112121330](https://doi.org/10.2174/1568026619666191112121330) | [31721714](https://www.ncbi.nlm.nih.gov/pubmed/31721714) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Tomita_2020.pdf` | Tomita Y et al., Prediction methods of drug-drug interac…, Drug metabolism and pharmac… (2020) | pgx | 7 | [10.1016/j.dmpk.2020.03.006](https://doi.org/10.1016/j.dmpk.2020.03.006) | [32660818](https://www.ncbi.nlm.nih.gov/pubmed/32660818) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-07 15:21 UTC</sub>
+<sub>queue written 2026-12-07 18:27 UTC</sub>
 
 ## Screened and excluded
 
@@ -107,6 +105,7 @@ _17 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Bergenholm_2016 | irrelevant | 1 | 0 | The paper focuses on PKPD modeling of cardiac effects (PR/QRS) where verapamil is one of several comparator drugs, and it does not report verapamil's own quantitative pharmacokinetic disposition parameters (like CL or V). |
 | PGx | Biwott_2025 | not_relevant | 0 | 0 | The paper investigates the effect of ruxolitinib on P-glycoprotein function and T-cell biology, using verapamil only as a positive control for ATPase activity, not as the subject of a pharmacogenomic study. |
 | PGx | Botsch_1993 | not_relevant | 0 | 0 | The paper focuses on the metabolism of propafenone; verapamil is only used as a tool compound (inhibitor) and its PK/PD parameters are not reported or linked to genetics. |
+| popPK | Brochot_2024_PAGE | irrelevant | 0 | 0 | This is a methodological simulation study comparing population PK modeling strategies using simulated data, and it does not report observed quantitative pharmacokinetic parameters for verapamil. |
 | PGx | Bucana_1990 | not_relevant | 1 | 5 | The paper uses verapamil as an inhibitor of multidrug resistance (MDR) efflux pumps to study dye transport and adriamycin resistance in cancer cells, not to report a pharmacogenomic effect of a gene variant on verapamil's PK or PD. |
 | PGx | Busse_1995 | not_relevant | 3 | 0 | The paper identifies CYP2C subfamily enzymes involved in verapamil O-demethylation using in vitro methods, but it does not report a pharmacogenomic effect (linking a specific genetic variant to a PK/PD change) in vivo. |
 | popPK | Cao_2012 | irrelevant | 1 | 0 | Verapamil is used only as one of four example drugs to illustrate a modeling methodology, with no specific quantitative PK parameter values reported in the evidence. |
@@ -122,8 +121,11 @@ _17 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Gosselin_2023 | not_relevant | 0 | 0 | The study examines bleeding risk associated with drug-drug interactions (DOACs and antiarrhythmics) in a clinical cohort, and does not report pharmacogenomic effects on verapamil PK/PD parameters. |
 | PGx | Gronich_2021 | not_relevant | 0 | 0 | The paper reports clinical outcomes (bleeding/stroke) associated with drug-drug interactions, not gene variants affecting PK/PD parameters. |
 | popPK | Gupta_2002 | relevant | 10 | 2 | The paper reports a population PK model for verapamil but only describes trends and relative comparisons (e.g., 4-fold greater clearance) without providing the specific numeric parameter values (CL, V, Ka) in the provided evidence. |
+| popPK | Hanke_2024_PAGE | irrelevant | 2 | 0 | The paper focuses on PBPK model qualification for drug-drug interactions where verapamil acts as a perpetrator to other drugs, rather than reporting specific quantitative population-pharmacokinetic parameter estimates (CL, V, etc.) for verapamil itself as the primary subject of disposition analysis. |
+| PGx | Hanke_2024_PAGE | not_relevant | 0 | 0 | The paper focuses on the qualification of PBPK models for transporter-mediated drug-drug interactions (DDI) and does not report any pharmacogenomic effects (gene variants/genotypes) on verapamil PK/PD. |
 | popPK | Harder_1992 | irrelevant | 0 | 0 | no_text gate: only 101 chars of text extracted (&lt; 400) |
 | PGx | Hassan_2007 | not_relevant | 0 | 0 | The paper investigates the pharmacokinetic effects of oxycodone and paclitaxel, utilizing verapamil only as an inhibitory control, and does not report pharmacogenomic effects on verapamil. |
+| popPK | Howgate_2017_PAGE | irrelevant | 0 | 0 | The paper focuses on P-glycoprotein inhibition parameters (Ki/IC50) for verapamil in the context of drug-drug interaction modeling with digoxin, not on verapamil's population pharmacokinetic parameters (CL, V, ka, etc.). |
 | popPK | Hu_2025 | irrelevant | 0 | 0 | The study is an ex vivo pharmacological investigation of verapamil's effect on prostate contractions, not a pharmacokinetic study reporting disposition parameters. |
 | PGx | Jamali_2026 | not_relevant | 0 | 0 | The paper is a computational study on farnesiferols as P-gp inhibitors and does not report any pharmacogenomic effect of a genetic variant on verapamil's pharmacokinetics or pharmacodynamics. |
 | PGx | Kawanabe_2006 | not_relevant | 0 | 0 | The paper uses verapamil as an inhibitor to identify ABCG2-dependent side population cells in periodontal ligaments, rather than studying the effect of a gene variant on verapamil's pharmacokinetics or pharmacodynamics. |
@@ -135,6 +137,7 @@ _17 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Lacher_2014 | not_relevant | 0 | 0 | The study investigates the pharmacokinetics of paraquat, not verapamil, which is only used as a P-gp inhibitor. |
 | popPK | Lacher_2015 | irrelevant | 0 | 0 | Verapamil is used only as an in-vitro positive control for P-glycoprotein function, not as the subject of a pharmacokinetic study. |
 | PD | Lacher_2015 | not_relevant | 3 | 5 | The paper reports in vitro kinetic parameters (Vmax, Km) for verapamil as a positive control for P-gp ATPase activity, but does not report a pharmacodynamic exposure-response or dose-response relationship for verapamil itself. |
+| popPK | Lang_2021_PAGE | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of dabigatran etexilate, using verapamil only as a comparator agent for drug-drug interaction prediction, not as the subject drug. |
 | PGx | Larrazabal_2021 | not_relevant | 0 | 0 | The paper investigates the effect of verapamil on parasite proliferation in bovine cells, not the effect of a human gene variant on verapamil pharmacokinetics or pharmacodynamics. |
 | popPK | Lemmer_1997 | irrelevant | 0 | 0 | no_text gate: only 48 chars of text extracted (&lt; 400) |
 | PD | Lemmer_1997 | not_relevant | 1 | 0 | The provided text is only a title and does not contain the full text, data, or numeric PD parameters required to assess the relationship. |

@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper does not explicitly describe the pharmacodynamic mechanism of pyriproxyfen's effect on oviposition inhibition, although it notes the compound has sterilizing properties. The concentration–response relationship for oviposition inhibition was modeled using a 5-parameter logistic function, but no specific potency or rate parameters (e.g., IC50, Emax, kin, kout) for pyriproxyfen's effect on oviposition were provided in the excerpts.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Corbel_2023`
 - **model family:** `sigmoid_emax`
 - **driver:** `not_resolved`

@@ -1,0 +1,86 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Candesartan_and_amlodipine_independent",
+ "combination": "drug_candesartan_and_amlodipine",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 2,
+   "dose_mg": 4.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_candesartan",
+   "drugbank_id": "DB13919",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Candesartan_Kassem2021_estimates",
+   "molar_mass_kg_per_mol": 0.440454,
+   "name": "candesartan",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_candesartan/Candesartan_Kassem2021_estimates",
+   "paramsurl": "drugs/drug_candesartan_and_amlodipine/combination/Candesartan_Kassem2021_estimates_params.json",
+   "population": "patients with chronic heart failure",
+   "record_key": "Kassem_2021::estimates",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": "Candesartan_Kassem2021_final_model",
+   "selection_reason": "ranked first: needs_review, patients with chronic heart failure, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 100800.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  }
+ ],
+ "generic_name": "candesartan and amlodipine",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "CYP2C9",
+    "drug_a": "amlodipine",
+    "drug_b": "candesartan",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor"
+    ],
+    "roles_b": [
+     "inhibitor",
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "ABCB1",
+    "drug_a": "amlodipine",
+    "drug_b": "candesartan",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor",
+     "substrate"
+    ],
+    "roles_b": [
+     "inhibitor"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 100800.0,
+ "warnings": [
+  "population differs: patients with chronic heart failure vs virtual healthy adults",
+  "doses not from the product label: candesartan paper, amlodipine paper",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): ABCB1, CYP2C9",
+  "needs review: candesartan"
+ ],
+ "weight_kg": 70.0
+}

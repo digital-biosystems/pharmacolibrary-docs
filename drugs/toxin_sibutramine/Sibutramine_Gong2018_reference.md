@@ -30,6 +30,8 @@ Gong EC, Chea S, Balupuri A, Kang NS, Chin YW, Choi YH. Enzyme Kinetics and Mole
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_sibutramine cmax_sibutramine tmax_sibutramine t1_2z_sibutramine cl_f_sibutramine kabs_sibutramine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC (μg min/mL) | AUC | 4920 | μg min/mL |
@@ -38,6 +40,8 @@ Gong EC, Chea S, Balupuri A, Kang NS, Chin YW, Choi YH. Enzyme Kinetics and Mole
 | t1/2 (min) | t1/2z | 165 | min |
 | CL/F (mL/min/kg) | CL/F | 0.205 | mL/min/kg |
 | ka | kabs | 0.348 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_sibutramine/Sibutramine_Gong2018_reference/Sibutramine_Gong2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -153,6 +157,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -164,5 +169,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsibutramine%5D%20Sibutramine_Gong2018_reference&body=Drug%3A%20sibutramine%0ARecord%3A%20Sibutramine_Gong2018_reference%0APaper%3A%20Gong_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_sibutramine/Sibutramine_Gong2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsibutramine%5D%20Sibutramine_Gong2018_reference&amp;body=Drug%3A%20sibutramine%0ARecord%3A%20Sibutramine_Gong2018_reference%0APaper%3A%20Gong_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_sibutramine%2FSibutramine_Gong2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-12 09:59 UTC</sub>

@@ -33,6 +33,8 @@ Kir F, Sahin S, Jusko WJ. Minimal Physiologically-Based Pharmacokinetic Modeling
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kp_atenolol clint_atenolol kabs_atenolol k13_atenolol fr_atenolol vss_atenolol fab_atenolol v_atenolol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Kp1 | Kp | 4.033 |  |
@@ -43,6 +45,8 @@ Kir F, Sahin S, Jusko WJ. Minimal Physiologically-Based Pharmacokinetic Modeling
 | Vss (L/kg) | Vss | 5.82 | L/kg |
 | F C | Fab | 0.422 |  |
 | V0_1 | V | 10.1 | ml |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_atenolol/Atenolol_Kir2025_value/Atenolol_Kir2025_value_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -157,5 +161,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Batenolol%5D%20Atenolol_Kir2025_value&body=Drug%3A%20atenolol%0ARecord%3A%20Atenolol_Kir2025_value%0APaper%3A%20Kir_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_atenolol/Atenolol_Kir2025_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Batenolol%5D%20Atenolol_Kir2025_value&amp;body=Drug%3A%20atenolol%0ARecord%3A%20Atenolol_Kir2025_value%0APaper%3A%20Kir_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_atenolol%2FAtenolol_Kir2025_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-17 19:26 UTC</sub>

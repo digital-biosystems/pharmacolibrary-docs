@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Triadimenol is associated with the continuous in vitro effect in rat embryo, but the available excerpt does not specify the mechanism or any potency or rate values.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Menegola_2013`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

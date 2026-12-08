@@ -31,6 +31,8 @@ Sunwoo J, Rhee SJ, Lee S, Lee SW, Jung J, Son H et al. Pharmacokinetic character
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_salmeterol cmax_dose_salmeterol auclast_salmeterol auc_dose_salmeterol auc_salmeterol t1_2z_salmeterol cl_f_salmeterol auct_salmeterol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax (pg/mL) | Cmax | 246.77 | pg/mL |
@@ -41,6 +43,8 @@ Sunwoo J, Rhee SJ, Lee S, Lee SW, Jung J, Son H et al. Pharmacokinetic character
 | t1/2 (h) CL/F (L/h) | t1/2z | 9.29 | L/h |
 | CL/F (L/h) | CL/F | 381.80 | L/h |
 | AUC0–30min (h*pg/mL) | AUCt | 6.19 | h*pg/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_salmeterol/Salmeterol_Sunwoo2017_fts_500_g_sm_100_g_ttp_36_g/Salmeterol_Sunwoo2017_fts_500_g_sm_100_g_ttp_36_g_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -158,5 +162,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsalmeterol%5D%20Salmeterol_Sunwoo2017_fts_500_g_sm_100_g_ttp_36_g&body=Drug%3A%20salmeterol%0ARecord%3A%20Salmeterol_Sunwoo2017_fts_500_g_sm_100_g_ttp_36_g%0APaper%3A%20Sunwoo_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_salmeterol/Salmeterol_Sunwoo2017_fts_500_g_sm_100_g_ttp_36_g%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsalmeterol%5D%20Salmeterol_Sunwoo2017_fts_500_g_sm_100_g_ttp_36_g&amp;body=Drug%3A%20salmeterol%0ARecord%3A%20Salmeterol_Sunwoo2017_fts_500_g_sm_100_g_ttp_36_g%0APaper%3A%20Sunwoo_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_salmeterol%2FSalmeterol_Sunwoo2017_fts_500_g_sm_100_g_ttp_36_g%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 18:52 UTC</sub>

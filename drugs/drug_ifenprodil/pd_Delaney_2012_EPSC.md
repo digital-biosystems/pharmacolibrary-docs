@@ -80,5 +80,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bifenprodil%5D%20pd_Delaney_2012_EPSC&body=Drug%3A%20ifenprodil%0ARecord%3A%20pd_Delaney_2012_EPSC%0APaper%3A%20Delaney_2012%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ifenprodil/pd_Delaney_2012_EPSC%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bifenprodil%5D%20pd_Delaney_2012_EPSC&amp;body=Drug%3A%20ifenprodil%0ARecord%3A%20pd_Delaney_2012_EPSC%0APaper%3A%20Delaney_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ifenprodil%2Fpd_Delaney_2012_EPSC%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [ifenprodil](drugs/drug_ifenprodil/)</sub>

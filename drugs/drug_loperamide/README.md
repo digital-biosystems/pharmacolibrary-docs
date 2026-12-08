@@ -26,6 +26,7 @@ Loperamide is an opioid receptor agonist used to treat diarrhea, irritable bowel
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Valenzuela_2023_PAGE_QTcF](drugs/drug_loperamide/pd_Valenzuela_2023_PAGE_QTcF.md) | QTcF (placebo-corrected change from baseline QTcF) ← M1 · delayed effect through an effect compartment | — | Belén Valenzuela et al., Exposure Response Analysis of the Effec…, PAGE (2023) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Valenzuela_2025_QTcF](drugs/drug_loperamide/pd_Valenzuela_2025_QTcF.md) | placebo-adjusted change from baseline in Fridericia-corrected QT interval ← M1 · delayed effect through an effect compartment | ▶ model + simulator | Valenzuela B et al., Evaluation of the Effect of Loperamide…, Clinical and translational… (2025) | [10.1111/cts.70114](https://doi.org/10.1111/cts.70114) |
 
 ## Pharmacogenomics (PGx)
@@ -53,7 +54,7 @@ Loperamide is an opioid receptor agonist used to treat diarrhea, irritable bowel
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 19:04 | 4:30 | 0/2/0 | 0/1/0 | 0/0/1 | 147,041/5,139 | ollama / qwen3.8:27b-mtp-q8_0 | 18 | 4/14 | 17/1 | 0 |
+| 2026-12-07 14:45 | 0:00 | 0/2/0 | 1/1/0 | 0/0/1 | 3,070/29 | einfracz / qwen3.8-27b | 18 | 4/14 | 17/1 | 0 |
 
 ## Coverage
 
@@ -64,11 +65,10 @@ Loperamide is an opioid receptor agonist used to treat diarrhea, irritable bowel
 
 ## Full-text requests
 
-_7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Noh_2021.pdf` | Noh K et al., Use of Intravenous Infusion Study Desig…, Drug metabolism and disposi… (2021) | popPK | 8 | [10.1124/dmd.120.000242](https://doi.org/10.1124/dmd.120.000242) | [33262223](https://pubmed.ncbi.nlm.nih.gov/33262223) | The study reports PK parameters for loperamide in rats, but the specific numeric values are not present in the provided evidence text. |
 | `Kalvass_2007.pdf` | Kalvass JC et al., Pharmacokinetics and pharmacodynamics o…, The Journal of pharmacology… (2007) | pd | 5 | [10.1124/jpet.107.119560](https://doi.org/10.1124/jpet.107.119560) | [17646430](https://www.ncbi.nlm.nih.gov/pubmed/17646430) | metadata signals extractable PD data (EC50) |
 | `Xu_2018.pdf` | Xu C et al., A continuous-time multistate Markov mod…, Cancer chemotherapy and pha… (2018) | pd | 5 | [10.1007/s00280-018-3621-9](https://doi.org/10.1007/s00280-018-3621-9) | [29915982](https://www.ncbi.nlm.nih.gov/pubmed/29915982) | metadata signals extractable PD data (Emax) |
 | `Montgomery_2016.pdf` | Montgomery LE et al., Autonomic modification of intestinal sm…, Advances in physiology educ… (2016) | pd | 4 | [10.1152/advan.00038.2015](https://doi.org/10.1152/advan.00038.2015) | [26873897](https://www.ncbi.nlm.nih.gov/pubmed/26873897) | metadata signals extractable PD data (concentration-effect) |
@@ -76,7 +76,7 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Niemi_2006.pdf` | Niemi M et al., Itraconazole, gemfibrozil and their com…, European journal of clinica… (2006) | pgx | 7 | [10.1007/s00228-006-0133-z](https://doi.org/10.1007/s00228-006-0133-z) | [16758263](https://www.ncbi.nlm.nih.gov/pubmed/16758263) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Flores-Angulo_2015.pdf` | Flores-Angulo C et al., [Allelic variants of the CYP2D6: *4, *6…, Revista peruana de medicina… (2015) | pgx | 5 |  | [26732924](https://www.ncbi.nlm.nih.gov/pubmed/26732924) | metadata signals extractable PGX data (CYP2D6) |
 
-<sub>queue written 2026-10-04 19:01 UTC</sub>
+<sub>queue written 2026-12-07 09:02 UTC</sub>
 
 ## Screened and excluded
 
@@ -127,6 +127,7 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Simon_2021 | not_relevant | 0 | 0 | The paper is a case report on loperamide misuse and cardiotoxicity, containing no information on gene variants or pharmacogenomic effects on PK/PD parameters. |
 | popPK | Storelli_2021 | irrelevant | 1 | 0 | The study focuses on in vitro blood-brain barrier permeability and P-gp efflux modeling for N-desmethyl loperamide, not systemic pharmacokinetic parameters (CL, V, t1/2) for loperamide itself. |
 | popPK | Tran_2005 | irrelevant | 1 | 0 | The study is an in-vitro mechanistic analysis of P-gp transport kinetics in cell monolayers, not a pharmacokinetic study reporting disposition parameters (CL, V, t1/2) for loperamide. |
+| popPK | Valenzuela_2023_PAGE | irrelevant | 2 | 1 | This is an exposure-response safety study focusing on cardiac QTc intervals rather than a dedicated pharmacokinetic study reporting standard disposition parameters like clearance or volume of distribution. |
 | popPK | Xu_2018 | irrelevant | 0 | 0 | no_text gate: only 209 chars of text extracted (&lt; 400) |
 | PD | Xu_2018 | not_relevant | 0 | 0 | The paper focuses on a Markov model for diarrhea in breast cancer patients treated with lumretuzumab, pertuzumab, and paclitaxel, and does not report any pharmacodynamic or exposure-response data for loperamide. |
 | PGx | Zhou_2026 | not_relevant | 0 | 0 | The paper focuses on drug-drug interactions (DDIs) involving CYP/transporter inhibitors, not pharmacogenomic effects of gene variants on loperamide PK/PD. |

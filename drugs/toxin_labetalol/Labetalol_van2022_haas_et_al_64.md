@@ -31,12 +31,16 @@ van de Vusse D, Mian P, Schoenmakers S, Flint RB, Visser W, Allegaert K et al. P
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_labetalol cl_labetalol v_labetalol kabs_labetalol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Elimination half-life (t1/2) | t1/2z | 1.68 | h |
 | Endogenous CL (mL/min) | CL | 8.0 | mL/min |
 | VD (L/kg) | V | 4.0 | L/kg |
 | Absorption constant | kabs | 19.8 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_labetalol/Labetalol_van2022_haas_et_al_64/Labetalol_van2022_haas_et_al_64_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -167,5 +171,5 @@ The clearance parameter carries the verbatim label 'Endogenous CL (mL/min)' with
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blabetalol%5D%20Labetalol_van2022_haas_et_al_64&body=Drug%3A%20labetalol%0ARecord%3A%20Labetalol_van2022_haas_et_al_64%0APaper%3A%20van_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_labetalol/Labetalol_van2022_haas_et_al_64%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blabetalol%5D%20Labetalol_van2022_haas_et_al_64&amp;body=Drug%3A%20labetalol%0ARecord%3A%20Labetalol_van2022_haas_et_al_64%0APaper%3A%20van_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_labetalol%2FLabetalol_van2022_haas_et_al_64%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 04:52 UTC</sub>

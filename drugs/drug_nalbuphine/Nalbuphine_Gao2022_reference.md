@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> param_derived: model built from a non-compartmental / descriptive PK analysis, not a model the paper fitted.
+> cross_check_disputed; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="nalbuphine" model-id="Nalbuphine_Gao2022_reference" status="needs_review" stale="false" population="surgical patients with varying degrees of liver dysfunction" measured-compound="nalbuphine" parameterization="mechanistic" topology="1C"></div>
 
@@ -42,7 +42,7 @@ Gao XN, Nie XY, Gao JL, Heng TF, Zhang YQ, Hua L et al. Pharmacokinetic Study of
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by glm-5.3-flash (partly confirmed, agreement 0.9), gpt-oss-120b (?, agreement 0.0). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.125), glm-5.3-flash (partly confirmed, agreement 0.9). Primary extraction retained.">cross-check: partial 0/2</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,11 +52,11 @@ Gao XN, Nie XY, Gao JL, Heng TF, Zhang YQ, Hua L et al. Pharmacokinetic Study of
 
 ### Reviewer guidance
 
-**param_derived: model built from a non-compartmental / descriptive PK analysis, not a model the paper fitted.**
+**cross_check_disputed; x1_cross_check.**
 
 Extracted — nalbuphine: CL 33.4 L/h, V 138 L.
 
-A second, independent reading of the paper (`glm-5.3-flash`) disagrees on parameter Q44: this record has 7, the second reading none. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of CL: this record has 33.42, the second reading none; it also differs on 6 more fields. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -80,19 +80,26 @@ A second, independent reading of the paper (`glm-5.3-flash`) disagrees on parame
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  ·  0 of 2 readers agree  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
+| `gpt-oss-120b` | partly confirmed | 0.125 (1/8 fields) | 7 |
 | `glm-5.3-flash` | partly confirmed | 0.9 (9/10 fields) | 1 |
-| `gpt-oss-120b` | no answer | – | – (extracted nothing for this record) |
 
-<details><summary>1 field discrepancy</summary>
+<details><summary>8 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `glm-5.3-flash` | `values[Q44]` | 7 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q22]` | 33.42 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q32]` | 332.8 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q44]` | 7 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q53]` | 3.01 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q57]` | 2.85 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q61]` | 137.69 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q88]` | 452.53 |  | only_one_extracted |
 
 </details>
 
@@ -118,15 +125,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=nalbuphine) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
-| T6_deviations | pass |  |  | no engineer deviations to adjudicate |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=nalbuphine) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check | fail | no second reader contradicts | verdict partial; agreement 0.125 (10 of 18 compared fields agree, 8 extracted by one reader only); 2 of 2 reader(s) without a contradiction (glm-5.3-flash, gpt-oss-120b) | 0.125 | cross-check agreement 0.125 is below 0.5: verdict partial; agreement 0.125 (10 of 18 compared fields agree, 8 extracted by one reader only); 2 of 2 reader(s) without a contradiction (glm-5.3-flash, gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

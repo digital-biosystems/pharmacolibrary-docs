@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Fluazifop-butyl&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;FluazifopButyl_Ramsey1992_reference&quot;,&quot;label&quot;:&quot;Ramsey_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fluazifop_butyl/FluazifopButyl_Ramsey1992_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;FluazifopButyl_Ramsey1992_reference&quot;,&quot;label&quot;:&quot;Ramsey_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_fluazifop_butyl/FluazifopButyl_Ramsey1992_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Fluazifop-butyl
 
@@ -28,7 +28,7 @@ Fluazifop-butyl is an aryloxyphenoxypropionic herbicide used for postemergence c
 
 ## Start here
 
-> **Ramsey_1992_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> male volunteers, n = 6. [Run it in the simulator](drugs/toxin_fluazifop_butyl/FluazifopButyl_Ramsey1992_reference.md?tab=Simulation) · [record](drugs/toxin_fluazifop_butyl/FluazifopButyl_Ramsey1992_reference.md)
+> **Ramsey_1992_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> male volunteers, n = 6. [Run it in the simulator](drugs/toxin_fluazifop_butyl/FluazifopButyl_Ramsey1992_reference.md?tab=Simulation) · [record](drugs/toxin_fluazifop_butyl/FluazifopButyl_Ramsey1992_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -36,7 +36,7 @@ Fluazifop-butyl is an aryloxyphenoxypropionic herbicide used for postemergence c
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ramsey_1992_reference](drugs/toxin_fluazifop_butyl/FluazifopButyl_Ramsey1992_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Ramsey JD et al., Pharmacokinetics of fluazifop-butyl in…, Human & experimental toxico… (1992) | [10.1177/096032719201100402](https://doi.org/10.1177/096032719201100402) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Ramsey_1992_reference](drugs/toxin_fluazifop_butyl/FluazifopButyl_Ramsey1992_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Ramsey JD et al., Pharmacokinetics of fluazifop-butyl in…, Human & experimental toxico… (1992) | [10.1177/096032719201100402](https://doi.org/10.1177/096032719201100402) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Rawlings_1994_reference](drugs/toxin_fluazifop_butyl/FluazifopButyl_Rawlings1994_reference.md) | — | 1-compartment (no model) | 0 | Rawlings JM et al., Comparison of two methods for determini…, Human & experimental toxico… (1994) | [10.1177/096032719401300211](https://doi.org/10.1177/096032719401300211) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Woollen_1991_reference](drugs/toxin_fluazifop_butyl/FluazifopButyl_Woollen1991_reference.md) | — | 1-compartment (no model) | 0 | Woollen BH et al., Oral pharmacokinetics of fluazifop-buty…, Human & experimental toxico… (1991) | [10.1177/096032719101000107](https://doi.org/10.1177/096032719101000107) |
 
@@ -58,7 +58,7 @@ Fluazifop-butyl is an aryloxyphenoxypropionic herbicide used for postemergence c
 
 - **PubMed hits:** 20 matched, 20 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 1  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

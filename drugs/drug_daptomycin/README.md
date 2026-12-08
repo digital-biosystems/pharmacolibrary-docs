@@ -21,7 +21,8 @@ Daptomycin is a lipopeptide antibiotic that treats severe systemic and life-thre
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| daptomycin | parent | 1620.69 | C72H101N17O26 | DrugBank | [16134395](https://pubchem.ncbi.nlm.nih.gov/compound/16134395) | García-Martínez_2022, Lou_2021, Olney_2024_2 |
+| daptomycin | parent | 1620.69 | C72H101N17O26 | DrugBank | [16134395](https://pubchem.ncbi.nlm.nih.gov/compound/16134395) | García-Martínez_2022, Kern_2022_PAGE, Lou_2021, Ogami_2018_PAGE, Olney_2024_2, Suenderhauf_2019_PAGE |
+| unbound daptomycin | metabolite | 1620.69 | C72H101N17O26 | PubChem | [21585658](https://pubchem.ncbi.nlm.nih.gov/compound/21585658) | Ogami_2018_PAGE |
 
 ## Start here
 
@@ -29,13 +30,23 @@ Daptomycin is a lipopeptide antibiotic that treats severe systemic and life-thre
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">0.1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1</text><text x="184" y="34.0" font-size="11" text-anchor="end">Lou_2021 · CL</text><circle cx="364.9" cy="30.0" r="4" fill="#78909c"><title>Lou_2021 · CL: 0.316 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Suenderhauf_2019_PAGE · CL</text><circle cx="428.4" cy="46.0" r="4" fill="#78909c"><title>Suenderhauf_2019_PAGE · CL: 0.48 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Kern_2022_PAGE · CL</text><circle cx="504.2" cy="62.0" r="4" fill="#78909c"><title>Kern_2022_PAGE · CL: 0.79 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Suenderhauf_2019_PAGE · V</text><circle cx="390.0" cy="30.0" r="4" fill="#78909c"><title>Suenderhauf_2019_PAGE · V: 13.9 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Kern_2022_PAGE · V</text><circle cx="400.2" cy="46.0" r="4" fill="#78909c"><title>Kern_2022_PAGE · V: 15.9 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Lou_2021 · V1</text><circle cx="326.7" cy="62.0" r="4" fill="#78909c"><title>Lou_2021 · V1: 6.04 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kern_2022_PAGE_reference](drugs/drug_daptomycin/Daptomycin_Kern2022_reference.md) | — | 1-compartment (no model) | 2 | Charlotte Kern et al., Development of a priori dosing nomogram…, PAGE (2022) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Lou_2021_reference](drugs/drug_daptomycin/Daptomycin_Lou2021_reference.md) | ▶ model + simulator | 2-compartment, IV | 4 | Lou Y et al., Population pharmacokinetics and individ…, European journal of pharmac… (2021) | [10.1016/j.ejps.2021.105818](https://doi.org/10.1016/j.ejps.2021.105818) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Suenderhauf_2019_PAGE_reference](drugs/drug_daptomycin/Daptomycin_Suenderhauf2019_reference.md) | — | 1-compartment (no model) | 4 | Claudia Suenderhauf et al., Population pharmacokinetics and generat…, PAGE (2019) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Dvorchik_2004_reference](drugs/drug_daptomycin/Daptomycin_Dvorchik2004_reference.md) | — | 1-compartment (no model) | 0 | Dvorchik B et al., Population pharmacokinetics of daptomyc…, Antimicrobial agents and ch… (2004) | [10.1128/AAC.48.8.2799-2807.2004](https://doi.org/10.1128/AAC.48.8.2799-2807.2004) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [GarciaMartinez_2021_PAGE_reference](drugs/drug_daptomycin/Daptomycin_GarciaMartinez2021_reference.md) | — | 1-compartment (no model) | 0 | Teresa Garcia-Martinez et al., Non-linear binding model of total dapto…, PAGE (2021) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [García-Martínez_2022_reference](drugs/drug_daptomycin/Daptomycin_GarcaMartnez2022_reference.md) | — | 2-compartment (no model) | 6 (+1 cov.) | García-Martínez T et al., Population Pharmacokinetic/Pharmacodyna…, Pharmaceutics (2022) | [10.3390/pharmaceutics14102226](https://doi.org/10.3390/pharmaceutics14102226) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Ogami_2018_PAGE_reference](drugs/drug_daptomycin/Daptomycin_Ogami2018_reference.md) | — | 1-compartment (no model) | 0 | Chika Ogami et al., Population pharmacokinetics of unbound…, PAGE (2018) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Olney_2024_2_reference](drugs/drug_daptomycin/Daptomycin_Olney2024v2_reference.md) | — | 1-compartment (no model) | 0 | Olney KB et al., Daptomycin Dose Optimization in Pediatr…, Journal of clinical pharmac… (2024) | [10.1002/jcph.2425](https://doi.org/10.1002/jcph.2425) |
 
 <details class="legend">
@@ -50,28 +61,24 @@ Daptomycin is a lipopeptide antibiotic that treats severe systemic and life-thre
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 12:06 | 8:15 | 1/3/0 | 0/0/0 | 0/0/0 | 138,470/8,950 | einfracz / qwen3.8-27b | 6 | 2/4 | 6/0 | 0 |
+| 2026-12-07 16:04 | 1:56 | 3/5/0 | 0/0/0 | 0/0/0 | 13,747/35,461 | einfracz / qwen3.8-27b | 6 | 2/4 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 131 matched, 20 returned
-- **screened:** 4  ·  **relevant:** 4
-- **records:** 4  ·  extracted 1  ·  needs review 0  ·  rejected 3  ·  stale 0
+- **screened:** 8  ·  **relevant:** 8
+- **records:** 8  ·  extracted 3  ·  needs review 0  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Lou_2021.pdf` | Lou Y et al., Population pharmacokinetics and individ…, European journal of pharmac… (2021) | popPK | 10 | [10.1016/j.ejps.2021.105818](https://doi.org/10.1016/j.ejps.2021.105818) | [33771717](https://pubmed.ncbi.nlm.nih.gov/33771717) | The study reports explicit population pharmacokinetic parameter values (CL, Vc, Q, Vp) for daptomycin in the abstract. |
-| `Olney_2024_2.pdf` | Olney KB et al., Daptomycin Dose Optimization in Pediatr…, Journal of clinical pharmac… (2024) | popPK | 10 | [10.1002/jcph.2425](https://doi.org/10.1002/jcph.2425) | [38497326](https://pubmed.ncbi.nlm.nih.gov/38497326) | The paper describes a Monte Carlo simulation for pediatric daptomycin dosing, which is based on a population PK model, but the specific numeric parameter values (CL, V, Q, etc.) for the model are not explicitly listed in the provided abstract text, though the resulting exposure metrics (AUC, Cmin, PTA) are. |
-| `Zhang_2024.pdf` | Zhang LC et al., Population pharmacokinetics of daptomyc…, The Journal of antimicrobia… (2024) | popPK | 10 | [10.1093/jac/dkae171](https://doi.org/10.1093/jac/dkae171) | [38814793](https://pubmed.ncbi.nlm.nih.gov/38814793) | The paper describes a population pharmacokinetic study of daptomycin, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence. |
-| `Olney_2024.pdf` | Olney KB et al., Fixed dose daptomycin: An opportunity f…, Pharmacotherapy (2024) | popPK | 9 | [10.1002/phar.4602](https://doi.org/10.1002/phar.4602) | [39078247](https://pubmed.ncbi.nlm.nih.gov/39078247) | The paper describes a prospective population PK study for daptomycin in humans, reporting exposure metrics (AUC) and efficacy/toxicity targets, but the specific quantitative model parameters (CL, V, etc.) are likely in supplementary material or tables not included in the provided text. |
-| `Wei_2020.pdf` | Wei XC et al., Pharmacokinetic/Pharmacodynamic Analysi…, Journal of clinical pharmac… (2020) | popPK | 8 | [10.1002/jcph.1576](https://doi.org/10.1002/jcph.1576) | [32080861](https://pubmed.ncbi.nlm.nih.gov/32080861) | The study is a pharmacokinetic/pharmacodynamic analysis of daptomycin in pediatric humans, but the specific numeric PK parameter values (CL, V, etc.) used for the Monte Carlo simulations are not explicitly listed in the provided text evidence, typically residing in a referenced PK model or supplementary data. |
+| `Ogami_2018_PAGE.pdf` | Chika Ogami et al., Population pharmacokinetics of unbound…, PAGE (2018) | popPK | 10 |  |  | The evidence contains explicit quantitative population PK parameters (CL, VC, VP, Q, Fu) and half-life for daptomycin in humans. |
 
-<sub>queue written 2026-10-07 11:59 UTC</sub>
+<sub>queue written 2026-12-07 16:02 UTC</sub>
 
 ## Screened and excluded
 
@@ -97,5 +104,5 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdaptomycin%5D&body=Drug%3A%20daptomycin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_daptomycin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 11:59 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdaptomycin%5D&amp;body=Drug%3A%20daptomycin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_daptomycin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 16:03 UTC</sub>

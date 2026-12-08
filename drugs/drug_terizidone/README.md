@@ -21,7 +21,7 @@ Terizidone is an antimycobacterial drug used to treat tuberculosis. The provided
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| terizidone | parent | 302.29 | C14H14N4O4 | DrugBank | [65720](https://pubchem.ncbi.nlm.nih.gov/compound/65720) | Chirehwa_2020, Mulubwa_2019, Upton_2025, van_2023 |
+| terizidone | parent | 302.29 | C14H14N4O4 | DrugBank | [65720](https://pubchem.ncbi.nlm.nih.gov/compound/65720) | Chirehwa_2019_PAGE, Chirehwa_2020, Mulubwa_2019, Upton_2025, van_2023 |
 | cycloserine | metabolite | 102.093 | C3H6N2O2 | PubChem | [6234](https://pubchem.ncbi.nlm.nih.gov/compound/6234) | Upton_2025 |
 
 ## Start here
@@ -40,6 +40,7 @@ Terizidone is an antimycobacterial drug used to treat tuberculosis. The provided
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Chirehwa_2019_PAGE_reference](drugs/drug_terizidone/Terizidone_Chirehwa2019_reference.md) | — | 1-compartment (no model) | 4 | Maxwell T. Chirehwa et al., Population pharmacokinetics of cycloser…, PAGE (2019) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q81 — no SI value to build from</sub> | [Mulubwa_2019_reference](drugs/drug_terizidone/Terizidone_Mulubwa2019_reference.md) | — | parent + metabolite (no model) | 5 | Mulubwa M et al., Steady-state population pharmacokinetic…, British journal of clinical… (2019) | [10.1111/bcp.13975](https://doi.org/10.1111/bcp.13975) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a non-compartmental / descriptive PK analysis,…</sub> | [Mulubwa_2019_2_reference](drugs/drug_terizidone/Terizidone_Mulubwa2019v2_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Mulubwa M et al., Amount of Cycloserine Emanating from Te…, Drugs in R&D (2019) | [10.1007/s40268-019-00281-4](https://doi.org/10.1007/s40268-019-00281-4) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [van_2023_reference](drugs/drug_terizidone/Terizidone_van2023_reference.md) | — | 1-compartment (no model) | 2 | van der Laan LE et al., Optimizing dosing of the cycloserine pr…, Antimicrobial agents and ch… (2023) | [10.1128/aac.00611-23](https://doi.org/10.1128/aac.00611-23) |
@@ -58,26 +59,24 @@ Terizidone is an antimycobacterial drug used to treat tuberculosis. The provided
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 12:34 | 3:14 | 3/2/0 | 0/0/0 | 0/0/0 | 94,901/13,725 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
+| 2026-12-07 15:28 | 1:35 | 4/2/0 | 0/0/0 | 0/0/0 | 17,192/9,345 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 14 matched, 11 returned
-- **screened:** 4  ·  **relevant:** 4
-- **records:** 5  ·  extracted 0  ·  needs review 3  ·  rejected 2  ·  stale 0
+- **screened:** 5  ·  **relevant:** 5
+- **records:** 6  ·  extracted 1  ·  needs review 3  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Mulubwa_2019.pdf` | Mulubwa M et al., Steady-state population pharmacokinetic…, British journal of clinical… (2019) | popPK | 10 | [10.1111/bcp.13975](https://doi.org/10.1111/bcp.13975) | [31046167](https://pubmed.ncbi.nlm.nih.gov/31046167) | The abstract explicitly reports quantitative population pharmacokinetic parameters including clearance, volume, and absorption rate for terizidone in humans. |
-| `van_2023.pdf` | van der Laan LE et al., Optimizing dosing of the cycloserine pr…, Antimicrobial agents and ch… (2023) | popPK | 10 | [10.1128/aac.00611-23](https://doi.org/10.1128/aac.00611-23) | [37971239](https://pubmed.ncbi.nlm.nih.gov/37971239) | The study develops a population PK model for terizidone's active metabolite (cycloserine) in children, reporting quantitative parameters such as clearance (0.474 L/h) and absorption transit times in the abstract. |
-| `Chirehwa_2020.pdf` | Chirehwa MT et al., Population Pharmacokinetics of Cycloser…, Antimicrobial agents and ch… (2020) | popPK | 7 | [10.1128/AAC.01381-20](https://doi.org/10.1128/AAC.01381-20) | [32816738](https://pubmed.ncbi.nlm.nih.gov/32816738) | The study provides population PK parameters (clearance, volume scaling) for cycloserine, which is the active metabolite of terizidone, effectively modeling terizidone's pharmacokinetics in humans. |
+| `Chirehwa_2019_PAGE.pdf` | Maxwell T. Chirehwa et al., Population pharmacokinetics of cycloser…, PAGE (2019) | popPK | 10 |  |  | The study reports quantitative population PK parameters (CL/F, V/F, Ka) for cycloserine dosed as terizidone, with values explicitly stated in the results. |
 
-<sub>queue written 2026-10-07 12:31 UTC</sub>
+<sub>queue written 2026-12-07 15:26 UTC</sub>
 
 ## Screened and excluded
 
@@ -94,4 +93,4 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bterizidone%5D&amp;body=Drug%3A%20terizidone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_terizidone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 12:31 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 15:26 UTC</sub>

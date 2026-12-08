@@ -1,14 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Cannabigerol&quot;,&quot;href&quot;:&quot;drugs/drug_cannabigerol/&quot;},{&quot;label&quot;:&quot;Serrano-Rodr\u00edguez_2025 \u00b7 iv_formulation_of_cbg_at_1_0_mg_kg_cbg_g&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cannabigerol_SerranoRodrguez2025_estimate&quot;,&quot;label&quot;:&quot;Serrano-Rodr\u00edguez_2025_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Cannabigerol — `Cannabigerol_SerranoRodrguez2025_iv_formulation_of_cbg_at_1`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit μmol/L·h ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q88 unit μmol/L·h ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q32 unit μmol/L ([substance] / [length] ** 3) vs [mass] / [length] ** 3.
+> Only clearance was extracted — no volume; parameter(s) whose unit cannot belong to their code left out: 'AUC24 (μmol/L·h)' 62419.46 μmol/L·h ≠ Q19; 'AUC (μmol/L·h)' 105071.97 μmol/L·h ≠ Q88; 'Cmax (μmol/L)' 5508.28 μmol/L ≠ Q32.
 
-<div class="pk-model-meta" hidden drug="Cannabigerol" model-id="Cannabigerol_SerranoRodrguez2025_iv_formulation_of_cbg_at_1" status="rejected" stale="false" population="healthy adult horses" measured-compound="cannabigerol" parameterization="mechanistic" topology="parent_metabolite"></div>
+<div class="pk-model-meta" hidden drug="Cannabigerol" model-id="Cannabigerol_SerranoRodrguez2025_iv_formulation_of_cbg_at_1" status="needs_review" stale="false" population="healthy adult horses" measured-compound="cannabigerol" parameterization="mechanistic" topology="parent_metabolite"></div>
 
 ## Citation
 Serrano-Rodríguez JM, Miraz R, Saitua A, Díez de Castro E, Ledesma-Escobar C, Ferreiro-Vera C et al. Metabolism, pharmacokinetics, and bioavailability of cannabigerol in horses following intravenous and oral administration with micellar and oil formulations. Frontiers in veterinary science 12:1688214 (2025).
@@ -26,19 +27,16 @@ Serrano-Rodríguez JM, Miraz R, Saitua A, Díez de Castro E, Ledesma-Escobar C, 
 
 **Structure:** parent + metabolite; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="auct_cannabigerol auc_cannabigerol cmax_cannabigerol tmax_cannabigerol t1_2z_cannabigerol auc_ratio_cannabigerol"></div>
+<div class="pk-prov-rows" hidden data-keys="tmax_cannabigerol t1_2z_cannabigerol auc_ratio_cannabigerol"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| AUC24 (μmol/L·h) | AUCt | 62419.46 | μmol/L·h |
-| AUC (μmol/L·h) | AUC | 105071.97 | μmol/L·h |
-| Cmax (μmol/L) | Cmax | 5508.28 | μmol/L |
 | Tmax (h) | tmax | 2.28 | h |
 | t1/2 (h) | t1/2z | 21.01 | h |
 | AUCm/AUCp | AUC ratio | 54.25 |  |
@@ -47,7 +45,7 @@ Serrano-Rodríguez JM, Miraz R, Saitua A, Díez de Castro E, Ledesma-Escobar C, 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.692). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.692). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,9 +55,9 @@ Serrano-Rodríguez JM, Miraz R, Saitua A, Díez de Castro E, Ledesma-Escobar C, 
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit μmol/L·h ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q88 unit μmol/L·h ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q32 unit μmol/L ([substance] / [length] ** 3) vs [mass] / [length] ** 3.**
+**Only clearance was extracted — no volume; parameter(s) whose unit cannot belong to their code left out: 'AUC24 (μmol/L·h)' 62419.46 μmol/L·h ≠ Q19; 'AUC (μmol/L·h)' 105071.97 μmol/L·h ≠ Q88; 'Cmax (μmol/L)' 5508.28 μmol/L ≠ Q32.**
 
-A reported unit could not be converted (AUCt, AUC and Cmax), so that value has no SI equivalent. Extracted — cannabigerol: AUCt 6.24e+04 μmol/L·h, AUC 1.05e+05 μmol/L·h, Cmax 5.51e+03 μmol/L, tmax 2.28 h, t1/2z 21 h, AUC ratio 54.2.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — cannabigerol: tmax 2.28 h, t1/2z 21 h, AUC ratio 54.2.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has cannabigerol → cannabigerol-glucuronide (metabolism), the second reading cannabigerol → cannabigerol glucuronide (metabolism); it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -69,9 +67,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| AUC24 (μmol/L·h) | `Q19` · AUCt | 62419.46 | μmol/L·h |  |  | (µM·ol)/(h·l) | llm (0.6) | Serrano-Rodríguez_2025_table_2:row2:col3, Serrano-Rodríguez_2025_table_2:row2:col4 |
-| AUC (μmol/L·h) | `Q88` · AUC | 105071.97 | μmol/L·h |  |  | (µM·ol)/(h·l) | exact (1) | Serrano-Rodríguez_2025_table_2:row3:col3, Serrano-Rodríguez_2025_table_2:row3:col4 |
-| Cmax (μmol/L) | `Q32` · Cmax | 5508.28 | μmol/L |  |  | (µM·ol)/l | exact (1) | Serrano-Rodríguez_2025_table_2:row4:col3, Serrano-Rodríguez_2025_table_2:row4:col4 |
 | Tmax (h) | `Q56` · tmax | 2.28 | h | 8208 | s | h | exact (1) | Serrano-Rodríguez_2025_table_2:row5:col3, Serrano-Rodríguez_2025_table_2:row5:col4 |
 | t1/2 (h) | `Q57` · t1/2z | 21.01 | h | 7.564e+04 | s | h | half_life_rule (0.95) | Serrano-Rodríguez_2025_table_2:row6:col3, Serrano-Rodríguez_2025_table_2:row6:col4 |
 | AUCm/AUCp | `Q21` · AUC ratio | 54.25 |  | 54.25 |  |  | llm (0.6) | Serrano-Rodríguez_2025_table_2:row8:col3, Serrano-Rodríguez_2025_table_2:row8:col4 |
@@ -86,13 +81,18 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 | label (paper) | Q-code | link |
 |---|---|---|
 | F | Q40 | exact |
+| F, oral bioavailability | Q40 | llm_confirmed |
 
 ## Departures & gaps
 
 **Interpretation flags:**
+- column 'iv formulation of cbg at 1.0 mg/kg / cbg-g' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - unit_dimension_mismatch: 'AUC24 (μmol/L·h)' → Q19 (unit '[substance] * [time] / [length] ** 3' vs ontology '[mass] * [time] / [length] ** 3') — route to review
+- 'AUC24 (μmol/L·h)' left out of the parameters: its unit 'μmol/L·h' cannot be Q19 (AUCt) — see dimension_conflicts
 - unit_dimension_mismatch: 'AUC (μmol/L·h)' → Q88 (unit '[substance] * [time] / [length] ** 3' vs ontology '[mass] * [time] / [length] ** 3') — route to review
+- 'AUC (μmol/L·h)' left out of the parameters: its unit 'μmol/L·h' cannot be Q88 (AUC) — see dimension_conflicts
 - unit_dimension_mismatch: 'Cmax (μmol/L)' → Q32 (unit '[substance] / [length] ** 3' vs ontology '[mass] / [length] ** 3') — route to review
+- 'Cmax (μmol/L)' left out of the parameters: its unit 'μmol/L' cannot be Q32 (Cmax) — see dimension_conflicts
 - dropped value-less row: 'ka'
 - dropped value-less row: 'β'
 - dropped value-less row: 'Vc'
@@ -111,7 +111,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - template fit: none — only the metabolite is modelled — no parent compartment (site presystemic: 'The oral bioavailability was estimated at 28% between formulations, and an extensive presystemic metabolism was obtained')
 - status held at "Needs review" — not promoted
 - population split: 'iv formulation of cbg at 1.0 mg/kg / cbg-g' subgroup of Serrano-Rodríguez_2025 (paper reports 5 populations: cbg / estimate, cbg-g / estimate, estimate, iv formulation of cbg at 1.0 mg/kg / cbg, iv formulation of cbg at 1.0 mg/kg / cbg-g)
-- row roles (LLM): model_class=compartmental; 31/31 row label(s) assigned, 30 linked by role; re-tagged parent→cannabigerol-glucuronide ×7, cannabigerol→parent ×9, cannabigerol→cannabigerol-glucuronide ×3
+- row roles (LLM): model_class=compartmental; 31/31 row label(s) assigned, 23 linked by role; re-tagged parent→cannabigerol-glucuronide ×7, cannabigerol→parent ×4, cannabigerol→cannabigerol-glucuronide ×1
 - molar mass: no plausible PubChem entry for 'cannabigerol-glucuronide' ('cannabigerol-glucuronide') — left in mass units
 - molar mass: none found for 'cannabigerol-glucuronide' — its concentrations stay mass-only
 
@@ -152,14 +152,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 6 |  |
+| C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q19 | fail | [mass] * [time] / [length] ** 3 | μmol/L·h ([substance] * [time] / [length] ** 3) | ['Serrano-Rodríguez_2025_table_2:row2:col3', 'Serrano-Rodríguez_2025_table_2:row2:col4'] |
-| C5_dimension_Q32 | fail | [mass] / [length] ** 3 | μmol/L ([substance] / [length] ** 3) | ['Serrano-Rodríguez_2025_table_2:row4:col3', 'Serrano-Rodríguez_2025_table_2:row4:col4'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Serrano-Rodríguez_2025_table_2:row5:col3', 'Serrano-Rodríguez_2025_table_2:row5:col4'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Serrano-Rodríguez_2025_table_2:row6:col3', 'Serrano-Rodríguez_2025_table_2:row6:col4'] |
-| C5_dimension_Q88 | fail | [mass] * [time] / [length] ** 3 | μmol/L·h ([substance] * [time] / [length] ** 3) | ['Serrano-Rodríguez_2025_table_2:row3:col3', 'Serrano-Rodríguez_2025_table_2:row3:col4'] |
 | C8_topology | pass |  |  |  |
 
 <details class="legend">
@@ -172,9 +169,20 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -183,5 +191,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcannabigerol%5D%20Cannabigerol_SerranoRodrguez2025_iv_formulation_of_cbg_at_1&body=Drug%3A%20cannabigerol%0ARecord%3A%20Cannabigerol_SerranoRodrguez2025_iv_formulation_of_cbg_at_1%0APaper%3A%20Serrano-Rodr%C3%ADguez_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_iv_formulation_of_cbg_at_1%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcannabigerol%5D%20Cannabigerol_SerranoRodrguez2025_iv_formulation_of_cbg_at_1&amp;body=Drug%3A%20cannabigerol%0ARecord%3A%20Cannabigerol_SerranoRodrguez2025_iv_formulation_of_cbg_at_1%0APaper%3A%20Serrano-Rodr%C3%ADguez_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cannabigerol%2FCannabigerol_SerranoRodrguez2025_iv_formulation_of_cbg_at_1%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-25 05:34 UTC</sub>

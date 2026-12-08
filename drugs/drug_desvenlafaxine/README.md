@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N06A&quot;,&quot;href&quot;:&quot;atc/N06A.md&quot;},{&quot;label&quot;:&quot;desvenlafaxine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Desvenlafaxine_MangasSanjun2023_reference&quot;,&quot;label&quot;:&quot;Mangas-Sanju\u00e1n_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_desvenlafaxine/Desvenlafaxine_MangasSanjun2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Desvenlafaxine_MangasSanjun2023_reference&quot;,&quot;label&quot;:&quot;Mangas-Sanju\u00e1n_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_desvenlafaxine/Desvenlafaxine_MangasSanjun2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Desvenlafaxine_Wang2022_reference&quot;,&quot;label&quot;:&quot;Wang_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_desvenlafaxine/Desvenlafaxine_Wang2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # desvenlafaxine
 
@@ -21,7 +21,8 @@ Desvenlafaxine is a serotonin-norepinephrine reuptake inhibitor used to treat ma
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| desvenlafaxine (O-desmethyl venlafaxine, O-desmethyl venlafaxine (desvenlafaxine)) | parent | 263.375 | C16H25NO2 | DrugBank | [125017](https://pubchem.ncbi.nlm.nih.gov/compound/125017) | Mangas-Sanjuán_2023, Nichols_2018, Wang_2022 |
+| desvenlafaxine (O-desmethyl venlafaxine) | parent | 263.375 | C16H25NO2 | DrugBank | [125017](https://pubchem.ncbi.nlm.nih.gov/compound/125017) | Mangas-Sanjuán_2023, Nichols_2018, Wang_2022 |
+| O-desmethyl venlafaxine (desvenlafaxine) | metabolite | — (mass units only) | — | — | — | — |
 | venlafaxine | metabolite | 277.408 | C17H27NO2 | PubChem | [5656](https://pubchem.ncbi.nlm.nih.gov/compound/5656) | Wang_2022 |
 
 ## Start here
@@ -32,7 +33,7 @@ Desvenlafaxine is a serotonin-norepinephrine reuptake inhibitor used to treat ma
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Mangas-Sanjuán_2023 · CL</text><circle cx="217.7" cy="30.0" r="4" fill="#ef6c00"><title>Mangas-Sanjuán_2023 · CL: 12 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Wang_2022 · CL/F</text><circle cx="507.8" cy="46.0" r="4" fill="#ef6c00"><title>Wang_2022 · CL/F: 80.9 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Mangas-Sanjuán_2023 · V</text><circle cx="238.8" cy="30.0" r="4" fill="#ef6c00"><title>Mangas-Sanjuán_2023 · V: 19 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Wang_2022 · V/F</text><circle cx="504.6" cy="46.0" r="4" fill="#ef6c00"><title>Wang_2022 · V/F: 628 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Mangas-Sanjuán_2023 · CL</text><circle cx="284.7" cy="30.0" r="4" fill="#ef6c00"><title>Mangas-Sanjuán_2023 · CL: 18.65 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Wang_2022 · CL/F</text><circle cx="507.8" cy="46.0" r="4" fill="#ef6c00"><title>Wang_2022 · CL/F: 80.9 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Mangas-Sanjuán_2023 · V</text><circle cx="351.1" cy="30.0" r="4" fill="#ef6c00"><title>Mangas-Sanjuán_2023 · V: 83.31 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Wang_2022 · V/F</text><circle cx="504.6" cy="46.0" r="4" fill="#ef6c00"><title>Wang_2022 · V/F: 628 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -41,7 +42,7 @@ Desvenlafaxine is a serotonin-norepinephrine reuptake inhibitor used to treat ma
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Mangas-Sanjuán_2023_reference](drugs/drug_desvenlafaxine/Desvenlafaxine_MangasSanjun2023_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 | Mangas-Sanjuán V et al., Alternative Pharmacokinetic Metrics in…, Pharmaceutics (2023) | [10.3390/pharmaceutics15020409](https://doi.org/10.3390/pharmaceutics15020409) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22 — no SI value to build from</sub> | [Wang_2022_reference](drugs/drug_desvenlafaxine/Desvenlafaxine_Wang2022_reference.md) | — | parent + metabolite (no model) | 7 | Wang Z et al., Joint population pharmacokinetic modeli…, Frontiers in pharmacology (2022) | [10.3389/fphar.2022.978202](https://doi.org/10.3389/fphar.2022.978202) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: a molar mass is missing: the model forms 1 mg of metabolite per mg of parent converted, not one molecule per…</sub><br><sub>blocking: unreported model parameter default(s): q12/q21 (hepatic flow, 90 L/h)</sub> | [Wang_2022_reference](drugs/drug_desvenlafaxine/Desvenlafaxine_Wang2022_reference.md) | ▶ model + simulator | parent 1-cmt + liver + 1 metabolite (1-cmt) | 6 | Wang Z et al., Joint population pharmacokinetic modeli…, Frontiers in pharmacology (2022) | [10.3389/fphar.2022.978202](https://doi.org/10.3389/fphar.2022.978202) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Nichols_2018_reference](drugs/drug_desvenlafaxine/Desvenlafaxine_Nichols2018_reference.md) | — | 1-compartment (no model) | 0 | Nichols AI et al., Population Pharmacokinetics of Desvenla…, Clinical pharmacology in dr… (2018) | [10.1002/cpdd.419](https://doi.org/10.1002/cpdd.419) |
 
 ## Pharmacodynamics (PD)
@@ -49,6 +50,21 @@ Desvenlafaxine is a serotonin-norepinephrine reuptake inhibitor used to treat ma
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span> | [Wang_2020_growth_inhibition_of_Spiny_scenedesmus](drugs/drug_desvenlafaxine/pd_Wang_2020_growth_inhibition_of_Spiny_scenedesmus.md) | growth inhibition of Spiny scenedesmus ← R-O-desmethylvenlafaxine · direct Emax (saturable) effect | — | Wang W et al., β-cyclodextrin improve the tolerant of…, Journal of hazardous materi… (2020) | [10.1016/j.jhazmat.2020.123076](https://doi.org/10.1016/j.jhazmat.2020.123076) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=desvenlafaxine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | brain | `CYP2D6` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP2C19` substrate, `CYP2D6` inhibitor, `CYP3A4` inhibitor/substrate, `UGT1A1` substrate, `UGT1A3` substrate, `UGT2B15` substrate, `UGT2B17` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `UGT1A1` substrate, `UGT2B17` substrate | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| — | brain | `SLC6A4` inhibitor | DrugBank actor |
+| — | platelet | `SLC6A4` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: SLC6A2 (inhibitor), SLC6A3 (inhibitor), UGT2B4 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

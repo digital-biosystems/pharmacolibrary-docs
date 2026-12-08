@@ -21,7 +21,7 @@ Ethionamide is an antituberculosis antibiotic in the thioamide family used to tr
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| ethionamide | parent | 166.243 | C8H10N2S | DrugBank | [2761171](https://pubchem.ncbi.nlm.nih.gov/compound/2761171) | Al-Shaer_2020, Auclair_2001, Boulou_2022_WCoP, Zhu_2002 |
+| ethionamide | parent | 166.243 | C8H10N2S | DrugBank | [2761171](https://pubchem.ncbi.nlm.nih.gov/compound/2761171) | Al-Shaer_2020, Auclair_2001, Boulou_2022_WCoP, Nyberg_2018_PAGE, Zhu_2002 |
 | ethionamide sulfoxide | metabolite | 182.241 | C8H10N2OS | PubChem | [71316501](https://pubchem.ncbi.nlm.nih.gov/compound/71316501) | Boulou_2022_WCoP |
 
 ## Start here
@@ -32,7 +32,7 @@ Ethionamide is an antituberculosis antibiotic in the thioamide family used to tr
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Zhu_2002 · V ·/kg</text><circle cx="426.8" cy="30.0" r="4" fill="#ef6c00"><title>Zhu_2002 · V ·/kg: 225.4 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Al-Shaer_2020 · V/F</text><circle cx="356.7" cy="46.0" r="4" fill="#ef6c00"><title>Al-Shaer_2020 · V/F: 89.68 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="306.7" y1="18" x2="306.7" y2="58" stroke="#ddd"/><text x="306.7" y="72" font-size="10" text-anchor="middle">10</text><line x1="423.3" y1="18" x2="423.3" y2="58" stroke="#ddd"/><text x="423.3" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Nyberg_2018_PAGE · CL</text><circle cx="303.0" cy="30.0" r="4" fill="#78909c"><title>Nyberg_2018_PAGE · CL: 9.3 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Zhu_2002 · CL ·/kg</text><circle cx="437.2" cy="46.0" r="4" fill="#ef6c00"><title>Zhu_2002 · CL ·/kg: 131.6 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Nyberg_2018_PAGE · V</text><circle cx="247.1" cy="30.0" r="4" fill="#78909c"><title>Nyberg_2018_PAGE · V: 21.2 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Zhu_2002 · V ·/kg</text><circle cx="426.8" cy="46.0" r="4" fill="#ef6c00"><title>Zhu_2002 · V ·/kg: 225.4 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Al-Shaer_2020 · V/F</text><circle cx="356.7" cy="62.0" r="4" fill="#ef6c00"><title>Al-Shaer_2020 · V/F: 89.68 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -40,6 +40,7 @@ Ethionamide is an antituberculosis antibiotic in the thioamide family used to tr
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Nyberg_2018_PAGE_reference](drugs/drug_ethionamide/Ethionamide_Nyberg2018_reference.md) | — | 1-compartment (no model) | 4 | Henrik Bjugård Nyberg et al., A pediatric population pharmacokinetic…, PAGE (2018) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Al-Shaer_2020_reference](drugs/drug_ethionamide/Ethionamide_AlShaer2020_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Al-Shaer MH et al., Ethionamide Population Pharmacokinetic…, Antimicrobial agents and ch… (2020) | [10.1128/AAC.00713-20](https://doi.org/10.1128/AAC.00713-20) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Zhu_2002_reference](drugs/drug_ethionamide/Ethionamide_Zhu2002_reference.md) | ▶ model + simulator | 1-compartment, oral | 6 | Zhu M et al., Population pharmacokinetics of ethionam…, Tuberculosis (Edinburgh, Sc… (2002) | [10.1054/tube.2002.0330](https://doi.org/10.1054/tube.2002.0330) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Auclair_2001_reference](drugs/drug_ethionamide/Ethionamide_Auclair2001_reference.md) | — | 1-compartment (no model) | 3 | Auclair B et al., Pharmacokinetics of ethionamide adminis…, Antimicrobial agents and ch… (2001) | [10.1128/AAC.45.3.810-814.2001](https://doi.org/10.1128/AAC.45.3.810-814.2001) |
@@ -79,13 +80,13 @@ Ethionamide is an antituberculosis antibiotic in the thioamide family used to tr
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:01 | 0:00 | 2/4/0 | 2/0/0 | 0/0/1 | 1,828/69 | einfracz / qwen3.8-27b | 37 | 4/30 | 37/0 | 0 |
+| 2026-12-07 16:14 | 0:35 | 3/4/0 | 2/0/0 | 0/0/1 | 13,848/4,516 | einfracz / qwen3.8-27b | 37 | 4/30 | 37/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 287 matched, 90 returned
-- **screened:** 6  ·  **relevant:** 6
-- **records:** 6  ·  extracted 0  ·  needs review 2  ·  rejected 4  ·  stale 0
+- **screened:** 7  ·  **relevant:** 7
+- **records:** 7  ·  extracted 1  ·  needs review 2  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -94,9 +95,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Liu_2026_PAGE.pdf` | Chenyao Liu et al., Population pharmacokinetics–driven opti…, PAGE (2026) | popPK | 7 |  |  | The paper describes a population PK model for ethionamide in mice, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract text. |
+| `Nyberg_2018_PAGE.pdf` | Henrik Bjugård Nyberg et al., A pediatric population pharmacokinetic…, PAGE (2018) | popPK | 10 |  |  | The text explicitly reports quantitative population PK parameters (CL 9.3 L/h, V 21.2 L, IIV 28%) for ethionamide in children. |
 
-<sub>queue written 2026-12-07 00:01 UTC</sub>
+<sub>queue written 2026-12-07 16:13 UTC</sub>
 
 ## Screened and excluded
 
@@ -118,6 +119,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Henderson_2008 | not_relevant | 2 | 0 | The paper studies in vitro metabolism by FMO enzymes and microsomes; while it mentions FMO2 polymorphism as a future implication, it does not report actual pharmacogenomic effect sizes on PK/PD parameters in humans. |
 | popPK | Ibrahim_2025 | irrelevant | 0 | 0 | The study is an in silico molecular docking analysis of phytochemicals against Mycobacterium tuberculosis targets, where EthR is a bacterial protein named for ethionamide resistance, not a pharmacokinetic study of the drug ethionamide. |
 | PGx | Imperiale_2014 | not_relevant | 0 | 0 | The paper reports cross-resistance between ethionamide and isoniazid in Mycobacterium tuberculosis strains based on bacterial mutations (katG/inhA), not host pharmacogenomic effects on drug PK/PD parameters. |
+| popPK | Kamunkhwala_2021_PAGE | irrelevant | 1 | 0 | The study is a population PK model for isoniazid, and while ethionamide is co-administered, no quantitative PK parameters (CL, V, etc.) are reported for ethionamide itself. |
+| PGx | Kamunkhwala_2021_PAGE | not_relevant | 0 | 0 | The study investigates isoniazid, not ethionamide. |
 | popPK | Karakitsios_2024 | irrelevant | 0 | 0 | The study focuses on lung PBPK models for rifampicin, pyrazinamide, isoniazid, ethambutol, and moxifloxacin, but ethionamide is not included in the analysis or data. |
 | popPK | Karakitsios_2025 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of bedaquiline, not ethionamide. |
 | popPK | Koele_2025 | irrelevant | 0 | 0 | The study reports population PK parameters for the antituberculosis drug BTZ-043, not ethionamide. |
@@ -162,4 +165,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bethionamide%5D&amp;body=Drug%3A%20ethionamide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ethionamide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-06 16:51 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 16:13 UTC</sub>

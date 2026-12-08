@@ -29,6 +29,8 @@ Savic RM, Ruslami R, Hibma JE, Hesseling A, Ramachandran G, Ganiem AR et al. Ped
 <figure class="pk-models-diagram"><img src="drugs/toxin_rifampin/Rifampin_Savic2015_typical_value_r_s_e_for_a_70_kg_adult/Rifampin_Savic2015_typical_value_r_s_e_for_a_70_kg_adult.svg" alt="Rifampin_Savic2015_typical_value_r_s_e_for_a_70_kg_adult diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_rifampin v_rifampin kabs_rifampin fab_rifampin q_rifampin v2_rifampin auc_ratio_rifampin"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | CL* (L/h) | CL | 5.71 | L/h | 7 |
@@ -38,6 +40,8 @@ Savic RM, Ruslami R, Hibma JE, Hesseling A, Ramachandran G, Ganiem AR et al. Ped
 | Q* (L/h) | Q | 9.46 | L/h | 38 |
 | V2* (L) | V2 | 12.4 | L | 22 |
 | Ratioplasma-CSF | AUC ratio | 0.0807 |  | 30 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_rifampin/Rifampin_Savic2015_typical_value_r_s_e_for_a_70_kg_adult/Rifampin_Savic2015_typical_value_r_s_e_for_a_70_kg_adult_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -149,6 +153,7 @@ A reported unit could not be converted (Fab), so that value has no SI equivalent
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_rifampin/Rifampin_Savic2015_typical_value_r_s_e_for_a_70_kg_adult/Rifampin_Savic2015_typical_value_r_s_e_for_a_70_kg_adult_matlab_simbio.zip" download>Rifampin_Savic2015_typical_value_r_s_e_for_a_70_kg_adult_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_rifampin/Rifampin_Savic2015_typical_value_r_s_e_for_a_70_kg_adult/Rifampin_Savic2015_typical_value_r_s_e_for_a_70_kg_adult_sbml.zip" download>Rifampin_Savic2015_typical_value_r_s_e_for_a_70_kg_adult_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_rifampin/Rifampin_Savic2015_typical_value_r_s_e_for_a_70_kg_adult/Rifampin_Savic2015_typical_value_r_s_e_for_a_70_kg_adult_cellml.zip" download>Rifampin_Savic2015_typical_value_r_s_e_for_a_70_kg_adult_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -168,8 +173,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 0.0006 | kg |
 | input | model | `Cl` | 1.586e-06 | m3/s |
 | input | model | `VdPerKg` | 0.0003557 | m3/kg |
-| input | model | `k12` | 0.0001055 | 1/s |
-| input | model | `k21` | 0.0002119 | 1/s |
+| input | model | `k12` | 0.0001055 | m3/s |
+| input | model | `k21` | 0.0002119 | m3/s |
 | input | model | `ka` | 0.0001789 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
@@ -208,5 +213,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brifampin%5D%20Rifampin_Savic2015_typical_value_r_s_e_for_a_70_kg_adult&body=Drug%3A%20rifampin%0ARecord%3A%20Rifampin_Savic2015_typical_value_r_s_e_for_a_70_kg_adult%0APaper%3A%20Savic_2015%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_rifampin/Rifampin_Savic2015_typical_value_r_s_e_for_a_70_kg_adult%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brifampin%5D%20Rifampin_Savic2015_typical_value_r_s_e_for_a_70_kg_adult&amp;body=Drug%3A%20rifampin%0ARecord%3A%20Rifampin_Savic2015_typical_value_r_s_e_for_a_70_kg_adult%0APaper%3A%20Savic_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_rifampin%2FRifampin_Savic2015_typical_value_r_s_e_for_a_70_kg_adult%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 09:31 UTC</sub>

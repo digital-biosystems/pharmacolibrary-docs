@@ -59,7 +59,7 @@ Triazolam is a benzodiazepine derivative used primarily to treat severe insomnia
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:26 | 0:03 | 4/1/0 | 9/0/0 | 0/0/0 | 3,183/145 | einfracz / qwen3.8-27b | 21 | 1/20 | 20/1 | 0 |
+| 2026-12-07 17:22 | 0:02 | 4/1/0 | 9/0/0 | 0/0/0 | 1,297/75 | einfracz / qwen3.8-27b | 21 | 1/20 | 20/1 | 0 |
 
 ## Coverage
 
@@ -91,12 +91,14 @@ Triazolam is a benzodiazepine derivative used primarily to treat severe insomnia
 | popPK | Bekaii-Saab_2004 | irrelevant | 0 | 0 | Triazolam is used only as an in-vitro probe substrate for CYP3A inhibition studies, not as the subject of pharmacokinetic disposition analysis. |
 | PGx | Bekaii-Saab_2004 | not_relevant | 0 | 0 | The paper studies CYP3A and P-gp inhibition by tamoxifen using triazolam as a probe substrate in vitro, not pharmacogenomic effects of gene variants on triazolam PK/PD in humans. |
 | popPK | Berteina-Raboin_2025 | irrelevant | 0 | 0 | This is a review of fruit juice drug interactions (CYP3A4/OATP/P-gp) with no triazolam PK parameters or numeric disposition values for triazolam. |
+| popPK | Berton_2022_PAGE | irrelevant | 2 | 0 | The paper focuses on PBPK model parameters for obesity (anatomical/physiological) and only uses triazolam for qualitative validation against literature data, with no quantitative triazolam PK parameter values reported in the evidence. |
 | popPK | Brill_2014 | irrelevant | 0 | 0 | This is a population-PK study of midazolam, not triazolam; triazolam is only mentioned as a CYP3A substrate comparator, and no triazolam parameter values appear. |
 | popPK | Brill_2016 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of midazolam and its metabolite, with triazolam only mentioned as a drug for simulation purposes rather than as the subject of the PK data. |
 | PGx | Brill_2016 | not_relevant | 0 | 0 | The paper investigates the PK of midazolam in morbidly obese patients before and after weight loss surgery, focusing on CYP3A activity related to weight loss rather than specific genetic variants or pharmacogenomic effects. |
 | popPK | Cha_2024 | irrelevant | 0 | 0 | This is a population PK study of zolpidem, not triazolam; triazolam is only mentioned as a comparator benzodiazepine class example. |
 | popPK | Chetty_2012 | irrelevant | 1 | 0 | The paper is a mechanistic modeling study using in vitro data and simulators to estimate statistical power for detecting sex differences in clearance, without reporting specific numeric population PK parameters (like CL, V, ka) for triazolam in vivo subjects. |
 | PGx | Chetty_2012 | not_relevant | 1 | 2 | The paper focuses on sex differences in CYP3A4 substrate clearance and statistical power, not on genetic variants (pharmacogenomics) affecting triazolam PK. |
+| popPK | Chetty_2018_PAGE | irrelevant | 0 | 0 | This is a PBPK simulation study comparing predicted exposure in young vs. elderly humans, not a population pharmacokinetic study reporting original quantitative parameter estimates (CL, V, ka, etc.) derived from data. |
 | popPK | Chiba_2011 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of transporter inhibition (IC50/Ki values) and does not report population or compartmental pharmacokinetic disposition parameters (CL, V, etc.) for triazolam. |
 | PGx | Chiba_2011 | not_relevant | 0 | 0 | The study investigates substrate/inhibitor interactions with hOAT1 in vitro, not the effect of a gene variant/genotype on the PK/PD of triazolam. |
 | popPK | Chiba_2013 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of transporter inhibition (hOCT2) and does not report population-pharmacokinetic parameters (CL, V, ka) for triazolam in vivo. |
@@ -124,6 +126,7 @@ Triazolam is a benzodiazepine derivative used primarily to treat severe insomnia
 | PGx | Forster_2001 | not_relevant | 0 | 0 | The paper studies the functional pharmacology of heterologously expressed GABA(A) receptors, not the effect of human gene variants on the PK or PD of triazolam in a clinical or population pharmacogenomic context. |
 | popPK | Fuhr_1998 | irrelevant | 1 | 0 | This is a review article discussing grapefruit juice interactions in general, and triazolam is only mentioned as one of many drugs with a "less pronounced" interaction; no specific quantitative pharmacokinetic parameter values for triazolam are provided in the text. |
 | PGx | Fuhr_1998 | not_relevant | 0 | 0 | The paper discusses drug interactions with grapefruit juice (food-drug interaction via CYP3A4 inhibition) rather than genetic polymorphisms or pharmacogenomic variants. |
+| popPK | Fuhr_2022_PAGE | irrelevant | 2 | 0 | The paper focuses on grapefruit juice PBPK modeling and triazolam is only a secondary victim drug for interaction prediction without reported primary PK parameter values. |
 | popPK | Gaudreault_1995 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of CL 284,846, with triazolam serving only as a comparator for anticonvulsant effect, and no PK parameters for triazolam are reported. |
 | PGx | Gaudreault_1995 | not_relevant | 0 | 0 | The study focuses on the pharmacokinetics and pharmacodynamics of CL 284,846 in rats and does not investigate any gene variants or pharmacogenomic effects on triazolam. |
 | PGx | Gaudreault_1996 | not_relevant | 0 | 0 | The paper characterizes PK/PD in rats but does not investigate the effect of gene variants on these parameters. |

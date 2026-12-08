@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The model describes SDAI via an indirect response mechanism where red blood cell MTX-PG3 concentrations proportionally inhibit the production rate (kin) of the response, with the drug acting according to an IC50 relationship. The paper defines the model equation but does not explicitly state the numerical values for IC50, kin, or kout in the provided excerpts.
+> The indirect response model describes how the RBC concentration of MTX-PG3 inhibits the production of the Simplified Disease Activity Index (SDAI), an effect driven by the input rate constant kin and output rate constant kout. The model characterizes this inhibition using the IC50 of MTX-PG3 (the concentration where the antagonistic effect is half-maximal), although the specific numerical values for IC50 and kout are not provided in the excerpts.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Wang_2025`
 - **model family:** `indirect_response_i`
@@ -49,5 +49,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmethotrexate%5D%20pd_Wang_2025_SDAI&body=Drug%3A%20methotrexate%0ARecord%3A%20pd_Wang_2025_SDAI%0APaper%3A%20Wang_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_methotrexate/pd_Wang_2025_SDAI%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmethotrexate%5D%20pd_Wang_2025_SDAI&amp;body=Drug%3A%20methotrexate%0ARecord%3A%20pd_Wang_2025_SDAI%0APaper%3A%20Wang_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_methotrexate%2Fpd_Wang_2025_SDAI%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Methotrexate](drugs/toxin_methotrexate/)</sub>

@@ -41,7 +41,7 @@ Lee FW, Salmonson T, Metzler CH, Benet LZ. Pharmacokinetics and pharmacodynamics
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.3). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.154). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,7 +55,7 @@ Lee FW, Salmonson T, Metzler CH, Benet LZ. Pharmacokinetics and pharmacodynamics
 
 Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — glyceryl trinitrate: Fab 0.015 mg/kg, t1/2z 45 min, CL/F 16 ml/min/kg.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has apparent, the second reading mechanistic; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has glyceryl_trinitrate, the second reading glyceryl trinitrate; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -97,19 +97,23 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.3 (3/10 fields) | 7 |
+| `gpt-oss-120b` | not confirmed | 0.154 (2/13 fields) | 11 |
 
-<details><summary>7 field discrepancies</summary>
+<details><summary>11 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.bioavailability.theta` | 0.015 |  | only_one_extracted |
-| `gpt-oss-120b` | `model.parameterization` | apparent | mechanistic | mismatch |
+| `gpt-oss-120b` | `model.links` | [['glyceryl_trinitrate', '1,2-glyceryl_dinitrate', 'metabolism'], ['glyceryl_trinitrate', '1,3-glyceryl_dinitrate', 'metabolism']] | [['glyceryl trinitrate', '1,2-glyceryl dinitrate', 'metabolism'], ['glyceryl trinitrate', '1,3-glyceryl dinitrate', 'metabolism']] | mismatch |
 | `gpt-oss-120b` | `parameters[apparent clearances]` | 16 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[bioavailability of oral gtn]` |  | 0.015 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[bioavailability of oral gtn]` | 0.015 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[clapp,m2 low dose]` |  | 107 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[dinitrates apparent clearance]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[dinitrates half-life]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[dose]` |  | 1440 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[half-lives]` | 45 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` | 0.02 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v/f]` | 6.5 |  | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | glyceryl_trinitrate | glyceryl trinitrate | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | glyceryl_trinitrate | glyceryl trinitrate | mismatch |
 
 </details>
 

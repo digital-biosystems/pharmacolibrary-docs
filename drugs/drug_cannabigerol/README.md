@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Cannabigerol&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cannabigerol_SerranoRodrguez2025_estimate&quot;,&quot;label&quot;:&quot;Serrano-Rodr\u00edguez_2025_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Cannabigerol
 
@@ -23,15 +24,22 @@
 | cannabigerol | parent | 316.485 | C21H32O2 | DrugBank | — | Serrano-Rodríguez_2025 |
 | cannabigerol-glucuronide | metabolite | — (mass units only) | — | — | — | — |
 
+## Start here
+
+> **Serrano-Rodríguez_2025_estimate** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy adult horses, n = 8. [Run it in the simulator](drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_estimate.md?tab=Simulation) · [record](drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_estimate.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q47 — no SI value to build from</sub> | [Serrano-Rodríguez_2025_estimate](drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_estimate.md) | — | parent + metabolite (no model) | 10 | Serrano-Rodríguez JM et al., Metabolism, pharmacokinetics, and bioav…, Frontiers in veterinary sci… (2025) | [10.3389/fvets.2025.1688214](https://doi.org/10.3389/fvets.2025.1688214) |
-| <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ cbg_estimate](drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_cbg_estimate.md) | — | parent + metabolite (no model) | 2 |  |  |
-| <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ cbg_g_estimate](drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_cbg_g_estimate.md) | — | parent + metabolite (no model) | 3 |  |  |
-| <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ iv_formulation_of_cbg_at_1_0_mg_kg_cbg](drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_iv_formulation_of_cbg_at_1.md) | — | parent + metabolite (no model) | 4 |  |  |
-| <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ iv_formulation_of_cbg_at_1_0_mg_kg_cbg_g](drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_iv_formulation_of_cbg_at_1.md) | — | parent + metabolite (no model) | 6 |  |  |
+| <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>caveat: a molar mass is missing: the model forms 1 mg of metabolite per mg of parent converted, not one molecule per…</sub><br><sub>blocking: unreported model parameter default(s): q12/q21 (hepatic flow, 90 L/h)</sub> | [Serrano-Rodríguez_2025_estimate](drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_estimate.md) | ▶ model + simulator | parent 2-cmt + liver + 1 metabolite (1-cmt) | 10 | Serrano-Rodríguez JM et al., Metabolism, pharmacokinetics, and bioav…, Frontiers in veterinary sci… (2025) | [10.3389/fvets.2025.1688214](https://doi.org/10.3389/fvets.2025.1688214) |
+| <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'AUC24 (μmol/L·h)…</sub> | [↳ iv_formulation_of_cbg_at_1_0_mg_kg_cbg](drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_iv_formulation_of_cbg_at_1.md) | — | parent + metabolite (no model) | 2 |  |  |
+| <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'AUC24 (μmol/L·h)…</sub><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [↳ iv_formulation_of_cbg_at_1_0_mg_kg_cbg_g](drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_iv_formulation_of_cbg_at_1.md) | — | parent + metabolite (no model) | 3 |  |  |
+| <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ cbg_estimate](drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_cbg_estimate.md) | — | parent + metabolite (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ cbg_g_estimate](drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_cbg_g_estimate.md) | — | parent + metabolite (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference](drugs/drug_cannabigerol/Cannabigerol_SerranoRodrguez2025_reference.md) | — | parent + metabolite (no model) | 0 |  |  |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -45,13 +53,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-25 05:37 | 4:36 | 1/4/0 | 0/0/0 | 0/0/0 | 87,614/20,542 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-11-25 05:37 | 4:36 | 3/3/0 | 0/0/0 | 0/0/0 | 87,614/20,542 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 29 matched, 10 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 5  ·  extracted 0  ·  needs review 1  ·  rejected 4  ·  stale 0
+- **records:** 6  ·  extracted 0  ·  needs review 3  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -68,5 +76,5 @@
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcannabigerol%5D&body=Drug%3A%20cannabigerol%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cannabigerol/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcannabigerol%5D&amp;body=Drug%3A%20cannabigerol%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cannabigerol%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-25 05:34 UTC</sub>

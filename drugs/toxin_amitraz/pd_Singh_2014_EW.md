@@ -20,6 +20,10 @@
 
 **Model:** No model was generated from this record.
 
+> A linear model was used to describe the inhibitory effect of amitraz concentrations (tested in the range of 62.5–1000 ppm) on egg mass weight, yielding a slope of -7.17 (95% CI -14.85 to 0.50). The paper does not specify the mechanistic basis of this effect (e.g., direct Emax, effect compartment, or impact on production/elimination), attributing the trend solely to increasing concentrations causing tick mortality.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Singh_2014`
 - **model family:** `linear`
 - **driver:** `cited_pk`
@@ -74,6 +78,7 @@ Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

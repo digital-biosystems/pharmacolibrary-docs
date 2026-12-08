@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Profenofos Km value 0.516 μM has a unit dimension mismatch, causing rejection of this abstract-only record.
 
 <div class="pk-model-meta" hidden drug="Profenofos" model-id="Profenofos_Dadson2013_reference" status="rejected" stale="false" population="human liver microsomes, Egyptian agriculture workers" measured-compound="4-bromo-2-chlorophenol" parameterization="mechanistic" topology="1C"></div>
 
@@ -52,9 +52,13 @@ Dadson OA, Ellison CA, Singleton ST, Chi LH, McGarrigle BP, Lein PJ et al. Metab
 
 ### Reviewer guidance
 
+**Profenofos Km value 0.516 μM has a unit dimension mismatch, causing rejection of this abstract-only record.**
+
+The Km parameter for profenofos is reported as 0.516 μM, which conflicts with the expected dimension for a structural parameter in the record. The model was built from the paper's abstract alone, so summary statistics stand in for a fitted model rather than derived from full data. A second reader also noted a discrepancy in the parameter identifier for intrinsic clearance, though this did not change the rejection outcome. Extracted — profenofos: Km 0.516 μM, Vmax 47.9 nmol/min/nmol CYP, CLint 48.8 ml/min/nmol CYP.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has 4-bromo-2-chlorophenol, the second reading 4-bromo-2-chlorophenol (BCP); it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

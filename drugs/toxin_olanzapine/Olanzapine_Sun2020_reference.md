@@ -31,6 +31,8 @@ Sun L, von Moltke L, Rowland Yeo K. Physiologically-Based Pharmacokinetic Modeli
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_olanzapine kp_olanzapine fu_olanzapine vss_olanzapine q_olanzapine fg_olanzapine kabs_olanzapine clint_olanzapine cyp1a2_olanzapine cyp2c8_olanzapine cyp3a4_olanzapine ugt1a4_olanzapine clr_olanzapine non_cyp3a4_olanzapine theta_q1_cyp2d6_olanzapine v_olanzapine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Molecular weight | MW | 370.44 | g/mol |
@@ -49,6 +51,8 @@ Sun L, von Moltke L, Rowland Yeo K. Physiologically-Based Pharmacokinetic Modeli
 | non_cyp3a4 | non_cyp3a4 | 5.22 |  |
 | theta_q1_cyp2d6 | theta_q1_cyp2d6 | 41.5 |  |
 | volume of distribution | V | 2182.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_olanzapine/Olanzapine_Sun2020_reference/Olanzapine_Sun2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -175,6 +179,7 @@ A volume and a clearance/elimination estimate from this paper are needed to buil
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -186,5 +191,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bolanzapine%5D%20Olanzapine_Sun2020_reference&body=Drug%3A%20olanzapine%0ARecord%3A%20Olanzapine_Sun2020_reference%0APaper%3A%20Sun_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_olanzapine/Olanzapine_Sun2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bolanzapine%5D%20Olanzapine_Sun2020_reference&amp;body=Drug%3A%20olanzapine%0ARecord%3A%20Olanzapine_Sun2020_reference%0APaper%3A%20Sun_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_olanzapine%2FOlanzapine_Sun2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 02:45 UTC</sub>

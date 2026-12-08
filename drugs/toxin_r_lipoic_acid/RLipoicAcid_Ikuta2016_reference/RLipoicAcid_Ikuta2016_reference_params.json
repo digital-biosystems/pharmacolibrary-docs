@@ -5,6 +5,26 @@
  "observables": [
   "retainedFraction"
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Ikuta_2016:other_prose",
+    "value_si": 0.00168
+   },
+   {
+    "source": "Ikuta_2016:other_prose",
+    "value_si": 0.0040999999999999995
+   },
+   {
+    "source": "Ikuta_2016:discussion_prose",
+    "value_si": 0.0017
+   },
+   {
+    "source": "Ikuta_2016:discussion_prose",
+    "value_si": 0.0034
+   }
+  ]
+ },
  "parameters": {
   "A[1]": 1.0,
   "Tb[1]": 840.0,

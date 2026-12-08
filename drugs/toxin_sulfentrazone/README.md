@@ -24,8 +24,8 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Widianto_2022_GR](drugs/toxin_sulfentrazone/pd_Widianto_2022_GR.md) | Growth reduction ← sulfentrazone · direct sigmoid Emax (Hill) effect | — | Widianto R et al., Acetolactate Synthase-Inhibitor Resista…, Plants (Basel, Switzerland) (2022) | [10.3390/plants11030400](https://doi.org/10.3390/plants11030400) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Widianto_2022_GR_2](drugs/toxin_sulfentrazone/pd_Widianto_2022_GR_2.md) | Growth reduction ← sulfentrazone · direct sigmoid Emax (Hill) effect | — | Widianto R et al., Acetolactate Synthase-Inhibitor Resista…, Plants (Basel, Switzerland) (2022) | [10.3390/plants11030400](https://doi.org/10.3390/plants11030400) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Data from bacteria, fungi or plants, not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">other organism</span> | [Widianto_2022_GR](drugs/toxin_sulfentrazone/pd_Widianto_2022_GR.md) | Growth reduction ← sulfentrazone · direct sigmoid Emax (Hill) effect | — | Widianto R et al., Acetolactate Synthase-Inhibitor Resista…, Plants (Basel, Switzerland) (2022) | [10.3390/plants11030400](https://doi.org/10.3390/plants11030400) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Data from bacteria, fungi or plants, not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">other organism</span> | [Widianto_2022_GR_2](drugs/toxin_sulfentrazone/pd_Widianto_2022_GR_2.md) | Growth reduction ← sulfentrazone · direct sigmoid Emax (Hill) effect | — | Widianto R et al., Acetolactate Synthase-Inhibitor Resista…, Plants (Basel, Switzerland) (2022) | [10.3390/plants11030400](https://doi.org/10.3390/plants11030400) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

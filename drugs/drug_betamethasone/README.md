@@ -21,7 +21,7 @@ Betamethasone is a glucocorticoid steroid used to treat inflammatory conditions 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| betamethasone | parent | 392.461 | C22H29FO5 | DrugBank | [9782](https://pubchem.ncbi.nlm.nih.gov/compound/9782) | Krzyzanski_2021_2, Schoenmakers_2025, Sullivan_2026 |
+| betamethasone | parent | 392.461 | C22H29FO5 | DrugBank | [9782](https://pubchem.ncbi.nlm.nih.gov/compound/9782) | Krzyzanski_2021_2, Schoenmakers_2023_PAGE, Schoenmakers_2025, Sullivan_2026 |
 
 ## Start here
 
@@ -31,7 +31,7 @@ Betamethasone is a glucocorticoid steroid used to treat inflammatory conditions 
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Schoenmakers_2025 · CL</text><circle cx="534.9" cy="30.0" r="4" fill="#ef6c00"><title>Schoenmakers_2025 · CL: 9.35 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Krzyzanski_2021_2 · CL/F</text><circle cx="317.9" cy="46.0" r="4" fill="#ef6c00"><title>Krzyzanski_2021_2 · CL/F: 0.538 L/h</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">0.1</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Schoenmakers_2023_PAGE · CL</text><circle cx="534.9" cy="30.0" r="4" fill="#ef6c00"><title>Schoenmakers_2023_PAGE · CL: 9.35 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Schoenmakers_2025 · CL</text><circle cx="534.9" cy="46.0" r="4" fill="#ef6c00"><title>Schoenmakers_2025 · CL: 9.35 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Krzyzanski_2021_2 · CL/F</text><circle cx="317.9" cy="62.0" r="4" fill="#ef6c00"><title>Krzyzanski_2021_2 · CL/F: 0.538 L/h</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -40,6 +40,7 @@ Betamethasone is a glucocorticoid steroid used to treat inflammatory conditions 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_tmax</sub><br><sub>blocking: T1_t_half_terminal</sub> | [Krzyzanski_2021_2_reference](drugs/drug_betamethasone/Betamethasone_Krzyzanski2021v2_reference.md) | ▶ model + simulator | 1-compartment, oral | 6 | Krzyzanski W et al., Population pharmacokinetic modeling of…, Journal of pharmacokinetics… (2021) | [10.1007/s10928-020-09730-z](https://doi.org/10.1007/s10928-020-09730-z) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Schoenmakers_2023_PAGE_reference](drugs/drug_betamethasone/Betamethasone_Schoenmakers2023_reference.md) | — | 1-compartment (no model) | 2 | Sam Schoenmakers et al., Preeclampsia increases maternal exposur…, PAGE (2023) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Schoenmakers_2025_reference](drugs/drug_betamethasone/Betamethasone_Schoenmakers2025_reference.md) | — | 1-compartment (no model) | 2 | Schoenmakers S et al., Pharmacokinetics of betamethasone in pr…, British journal of clinical… (2025) | [10.1002/bcp.70035](https://doi.org/10.1002/bcp.70035) |
 | <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">horse</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Sullivan_2026_reference](drugs/drug_betamethasone/Betamethasone_Sullivan2026_reference.md) | — | 1-compartment (no model) | 3 | Sullivan J et al., Pharmacokinetics and Anti-Inflammatory…, Journal of veterinary pharm… (2026) | [10.1111/jvp.70052](https://doi.org/10.1111/jvp.70052) |
 
@@ -55,29 +56,24 @@ Betamethasone is a glucocorticoid steroid used to treat inflammatory conditions 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 19:21 | 8:19 | 3/0/0 | 0/0/0 | 0/0/0 | 90,624/31,572 | ollama / qwen3.8:27b-mtp-q8_0 | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 08:03 | 0:43 | 4/0/0 | 0/0/0 | 0/0/0 | 26,873/6,356 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 28 matched, 19 returned
-- **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
+- **screened:** 4  ·  **relevant:** 4
+- **records:** 4  ·  extracted 0  ·  needs review 4  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Foissac_2020.pdf` | Foissac F et al., Maternal Betamethasone for Prevention o…, Clinical pharmacology and t… (2020) | popPK | 10 | [10.1002/cpt.1887](https://doi.org/10.1002/cpt.1887) | [32394434](https://pubmed.ncbi.nlm.nih.gov/32394434) | The study is a population PK analysis of betamethasone in humans, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract text, only qualitative descriptions and specific ratios/odds ratios. |
-| `Schoenmakers_2025.pdf` | Schoenmakers S et al., Pharmacokinetics of betamethasone in pr…, British journal of clinical… (2025) | popPK | 10 | [10.1002/bcp.70035](https://doi.org/10.1002/bcp.70035) | [40083164](https://pubmed.ncbi.nlm.nih.gov/40083164) | The study reports a population PK model for betamethasone in humans with specific quantitative values for clearance (9.35 vs 15.78 L/h) and exposure provided in the abstract. |
-| `Sullivan_2026.pdf` | Sullivan J et al., Pharmacokinetics and Anti-Inflammatory…, Journal of veterinary pharm… (2026) | popPK | 10 | [10.1111/jvp.70052](https://doi.org/10.1111/jvp.70052) | [41653445](https://pubmed.ncbi.nlm.nih.gov/41653445) | The study reports a population PK model for betamethasone in horses with specific numeric values for Cmax, Tmax, and half-life, though detailed clearance and volume parameters are not explicitly listed in the provided text. |
-| `Zhang_2025.pdf` | Zhang C et al., Across-Species Meta-Analysis of Betamet…, Biopharmaceutics & drug dis… (2025) | popPK | 10 | [10.1002/bdd.70017](https://doi.org/10.1002/bdd.70017) | [41250930](https://pubmed.ncbi.nlm.nih.gov/41250930) | The paper reports a population/PBPK model for betamethasone, but specific numeric parameter values (CL, V, etc.) are not explicitly listed in the provided evidence, only model coefficients and R-squared values. |
-| `Loo_1981.pdf` | Loo JC et al., Pharmacokinetic evaluation of betametha…, Biopharmaceutics & drug dis… (1981) | popPK | 9 | [10.1002/bdd.2510020307](https://doi.org/10.1002/bdd.2510020307) | [7295883](https://pubmed.ncbi.nlm.nih.gov/7295883) | The study reports a one-compartment PK model for betamethasone in humans, but the specific numeric parameter values (CL, V, ka, t1/2) are not present in the provided evidence text. |
-| `Samtani_2005.pdf` | Samtani MN et al., Betamethasone pharmacokinetics after tw…, Drug metabolism and disposi… (2005) | popPK | 9 | [10.1124/dmd.105.004309](https://doi.org/10.1124/dmd.105.004309) | [15860658](https://pubmed.ncbi.nlm.nih.gov/15860658) | The study reports compartmental PK modeling and half-lives for betamethasone in sheep, but specific numeric values for clearance, volume, or intercompartmental clearance are not present in the provided text. |
+| `Schoenmakers_2023_PAGE.pdf` | Sam Schoenmakers et al., Preeclampsia increases maternal exposur…, PAGE (2023) | popPK | 10 |  |  | The paper reports a population pharmacokinetic model for betamethasone with specific numeric parameter values (Ka, Vc, Vp, CL, t1/2) for pregnant women in the text. |
 
-<sub>queue written 2026-10-04 19:13 UTC</sub>
+<sub>queue written 2026-12-07 08:03 UTC</sub>
 
 ## Screened and excluded
 
@@ -93,5 +89,5 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbetamethasone%5D&body=Drug%3A%20betamethasone%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_betamethasone/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-04 19:13 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbetamethasone%5D&amp;body=Drug%3A%20betamethasone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_betamethasone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 08:03 UTC</sub>

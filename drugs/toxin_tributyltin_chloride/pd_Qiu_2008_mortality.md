@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Tributyltin chloride concentration acts on binary mortality, with an LC50 of 25 microg l(-1). The mechanism is not given.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Qiu_2008`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

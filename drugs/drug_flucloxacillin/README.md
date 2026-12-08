@@ -44,7 +44,7 @@ Flucloxacillin is a penicillin-class antibiotic that treats skin, bone, and ear 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:04 | 1:53 | 1/4/0 | 0/0/0 | 0/0/0 | 136,311/5,627 | einfracz / qwen3.8-27b | 16 | 2/3 | 5/0 | 0 |
+| 2026-12-07 06:11 | 0:00 | 1/4/0 | 0/0/0 | 0/0/0 | 1,504/89 | einfracz / qwen3.8-27b | 16 | 2/3 | 5/0 | 0 |
 
 ## Coverage
 
@@ -55,16 +55,13 @@ Flucloxacillin is a penicillin-class antibiotic that treats skin, bone, and ear 
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Anderson_1985.pdf` | Anderson P et al., Pharmacokinetics and distribution of fl…, European journal of clinica… (1985) | popPK | 10 | [10.1007/BF00547055](https://doi.org/10.1007/BF00547055) | [3987776](https://pubmed.ncbi.nlm.nih.gov/3987776) | The study reports quantitative two-compartment PK parameters (CL, Vc, Vd, half-lives) for flucloxacillin in humans, with all numeric values explicitly present in the abstract. |
-| `Hermann_2024.pdf` | Hermann L et al., Population pharmacokinetics of flucloxa…, The Journal of antimicrobia… (2024) | popPK | 10 | [10.1093/jac/dkae207](https://doi.org/10.1093/jac/dkae207) | [38946285](https://pubmed.ncbi.nlm.nih.gov/38946285) | The paper is a population pharmacokinetic study of flucloxacillin in humans, but the specific numeric parameter values (clearance, volume, etc.) are not present in the provided evidence, which contains only the abstract. |
-| `Öbrink-Hansen_2022.pdf` | Öbrink-Hansen K et al., Population Pharmacokinetics of Flucloxa…, Pharmaceutical research (2022) | popPK | 10 | [10.1007/s11095-022-03197-y](https://doi.org/10.1007/s11095-022-03197-y) | [35233728](https://pubmed.ncbi.nlm.nih.gov/35233728) | The paper describes a population PK model for flucloxacillin in pigs and humans, but specific numeric parameter estimates (CL, V) are not explicitly listed in the provided text. |
-| `Boast_2026.pdf` | Boast A et al., Effect of ibuprofen on the pharmacokine…, International journal of an… (2026) | popPK | 9 | [10.1016/j.ijantimicag.2025.107684](https://doi.org/10.1016/j.ijantimicag.2025.107684) | [41338520](https://pubmed.ncbi.nlm.nih.gov/41338520) | The study reports a population PK model for flucloxacillin, but the specific numeric parameter estimates (CL, V, etc.) are not listed in the provided evidence text. |
+| `Hermann_2024_PAGE.pdf` | Laura Hermann et al., Total and unbound flucloxacillin popula…, PAGE (2024) | popPK | 10 |  |  | The paper describes a population PK model for flucloxacillin with specific covariates (eGFR, albumin), but the numeric parameter estimates (CL, V, etc.) are not provided in the text, likely residing in supplementary material or figures not included. |
 
-<sub>queue written 2026-10-07 10:02 UTC</sub>
+<sub>queue written 2026-12-07 06:11 UTC</sub>
 
 ## Screened and excluded
 
@@ -72,6 +69,7 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 |---|---|---|---|---|---|
 | popPK | Boast_2026 | relevant | 9 | 2 | The study reports a population PK model for flucloxacillin, but the specific numeric parameter estimates (CL, V, etc.) are not listed in the provided evidence text. |
 | popPK | Hermann_2024 | relevant | 10 | 0 | The paper is a population pharmacokinetic study of flucloxacillin in humans, but the specific numeric parameter values (clearance, volume, etc.) are not present in the provided evidence, which contains only the abstract. |
+| popPK | Hermann_2024_PAGE | relevant | 10 | 0 | The paper describes a population PK model for flucloxacillin with specific covariates (eGFR, albumin), but the numeric parameter estimates (CL, V, etc.) are not provided in the text, likely residing in supplementary material or figures not included. |
 | popPK | Janknegt_1997 | irrelevant | 2 | 0 | This is a review/clinical perspective on antibiotic policy and pharmacoeconomics for staphylococcal infections; it mentions flucloxacillin's efficacy and cost but provides no quantitative PK parameter values. |
 | popPK | Korzilius_2023 | irrelevant | 4 | 2 | The study is a multi-drug bioavailability assessment in SBS patients using non-compartmental analysis (AUC, Cmax) rather than estimating compartmental PK parameters (CL, V, ka) for flucloxacillin, and specific numeric values for flucloxacillin are in Table 2 (not provided). |
 | popPK | Meenks_2023_2 | relevant | 10 | 4 | The study reports a population PK model for flucloxacillin, but the final numeric parameter estimates (CL, V) are in Table 2 which is not provided; only clearance comparisons (77.5 L/h) and unbound fraction estimates are visible in the text. |

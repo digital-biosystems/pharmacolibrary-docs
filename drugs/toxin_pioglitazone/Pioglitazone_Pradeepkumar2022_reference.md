@@ -33,6 +33,8 @@ Pradeepkumar B, Goruntla N, Chinthaginjala H, Reddy KS, Ahad A, Sudheer A et al.
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_pioglitazone aumc_pioglitazone auc_pioglitazone cmax_pioglitazone tmax_pioglitazone t1_2ka_pioglitazone mrt_pioglitazone v_pioglitazone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0-t (ng/ml/h) | AUCt | 3195 | ng/ml/h |
@@ -43,6 +45,8 @@ Pradeepkumar B, Goruntla N, Chinthaginjala H, Reddy KS, Ahad A, Sudheer A et al.
 | Abs t1/2 (h) | t1/2ka | 1.05 | h |
 | MRT (h) | MRT | 11.67 | h |
 | Volume of distribution for the 0.75 mg dose | V | 19.2 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_pioglitazone/Pioglitazone_Pradeepkumar2022_reference/Pioglitazone_Pradeepkumar2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -139,5 +143,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpioglitazone%5D%20Pioglitazone_Pradeepkumar2022_reference&body=Drug%3A%20pioglitazone%0ARecord%3A%20Pioglitazone_Pradeepkumar2022_reference%0APaper%3A%20Pradeepkumar_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_pioglitazone/Pioglitazone_Pradeepkumar2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpioglitazone%5D%20Pioglitazone_Pradeepkumar2022_reference&amp;body=Drug%3A%20pioglitazone%0ARecord%3A%20Pioglitazone_Pradeepkumar2022_reference%0APaper%3A%20Pradeepkumar_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_pioglitazone%2FPioglitazone_Pradeepkumar2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-12 20:20 UTC</sub>

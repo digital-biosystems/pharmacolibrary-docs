@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper provides no evidence of a pharmacodynamic relationship, as the response measured is the plasma concentration of lidocaine itself rather than a biological effect. Consequently, no mechanism of action, potency, or rate parameters (such as EC50, Emax, or kout) for a drug-induced response are described.
+> The record cites a population pharmacokinetic model (Favié_2020) for lidocaine plasma concentrations, but the paper excerpts describe only the model structure (parent-metabolite) and parameter variability without specifying the functional mechanism, effect direction, or potency values (e.g., IC50, Emax) for the response.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Bursi_2017`
 - **model family:** `unknown`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blidocaine%5D%20pd_Bursi_2017_PK&body=Drug%3A%20lidocaine%0ARecord%3A%20pd_Bursi_2017_PK%0APaper%3A%20Bursi_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_lidocaine/pd_Bursi_2017_PK%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blidocaine%5D%20pd_Bursi_2017_PK&amp;body=Drug%3A%20lidocaine%0ARecord%3A%20pd_Bursi_2017_PK%0APaper%3A%20Bursi_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_lidocaine%2Fpd_Bursi_2017_PK%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Lidocaine](drugs/toxin_lidocaine/)</sub>

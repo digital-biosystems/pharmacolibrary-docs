@@ -38,7 +38,7 @@ Oxybutynin is an anticholinergic medication used to treat overactive bladder, ur
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 09:40 | 1:01 | 0/1/0 | 1/0/0 | 0/0/0 | 52,559/2,309 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
+| 2026-12-07 19:27 | 0:01 | 0/1/0 | 1/0/0 | 0/0/0 | 1,331/62 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
@@ -49,21 +49,20 @@ Oxybutynin is an anticholinergic medication used to treat overactive bladder, ur
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Kretschmar_2021.pdf` | Kretschmar M et al., A Population Pharmacokinetic Model of (…, Journal of clinical pharmac… (2021) | popPK | 10 | [10.1002/jcph.1809](https://doi.org/10.1002/jcph.1809) | [33368382](https://pubmed.ncbi.nlm.nih.gov/33368382) | The paper describes a population PK model for oxybutynin in humans, but the abstract only reports qualitative model structure and bioavailability percentages, lacking the specific numeric parameter estimates (CL, V, Q, etc.) likely located in the full text or tables not provided in the evidence. |
-| `Donabella_2015.pdf` | Donabella P et al., Development of supported liquid-phase m…, Bioanalysis (2015) | popPK | 9 | [10.4155/bio.15.7](https://doi.org/10.4155/bio.15.7) | [25871585](https://pubmed.ncbi.nlm.nih.gov/25871585) | The study reports specific quantitative pharmacokinetic parameters (Vd and half-life) for oxybutynin in a two-compartment model. |
-| `Li_2004.pdf` | Li L et al., A population pharmacokinetic model with…, Biometrics (2004) | popPK | 5 | [10.1111/j.0006-341X.2004.00190.x](https://doi.org/10.1111/j.0006-341X.2004.00190.x) | [15180671](https://pubmed.ncbi.nlm.nih.gov/15180671) | The paper describes a population PK model methodology for oxybutynin, but the provided evidence contains no quantitative disposition parameter values (e.g., CL, V) or results tables. |
+| `OlivaresMorales_2016_PAGE.pdf` | Andrés Olivares-Morales et al., Combining population with physiological…, PAGE (2016) | popPK | 5 |  |  | The paper reports a population-PK model for oxybutynin, but no numeric parameter values are present in the text, only qualitative results. |
 
-<sub>queue written 2026-10-07 09:39 UTC</sub>
+<sub>queue written 2026-12-07 19:27 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Alberts_1995 | irrelevant | 0 | 0 | The study is an in vitro pharmacological investigation of receptor subtypes and does not report quantitative pharmacokinetic parameters for oxybutynin. |
+| popPK | Alimpertis_2023_PAGE | irrelevant | 0 | 0 | The paper is a methodology review introducing a new absorption concept and does not report specific quantitative PK parameters (CL, V, ka) for oxybutynin, mentioning it only as an example of complex absorption without providing numeric values. |
 | popPK | Choppin_1998 | irrelevant | 0 | 0 | The study is a pharmacological characterization of muscarinic receptors using oxybutynin as a tool compound to measure pKB values, not a pharmacokinetic study. |
 | popPK | Choppin_2001 | irrelevant | 0 | 0 | The study is a pharmacological receptor characterization (pKB values) in isolated dog tissue, not a pharmacokinetic study, and oxybutynin is used only as a tool compound/antagonist. |
 | popPK | Gup_1989 | irrelevant | 0 | 0 | This is an in-vitro receptor binding and contractility study, not a pharmacokinetic study, and oxybutynin is used only as an antagonist probe. |
@@ -76,6 +75,8 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Matsuo_2000 | irrelevant | 0 | 0 | The study focuses on the receptor binding affinity and pharmacodynamic effects (catalepsy) of oxybutynin in mice, reporting no quantitative pharmacokinetic disposition parameters (CL, V, ka, etc.). |
 | popPK | Mizushima_2007 | relevant | 8 | 4 | Study reports PK/PD for oxybutynin in rats, but specific quantitative disposition parameters (CL, V, ka) are in Table 1/Figs not fully detailed in text, only half-life mentions and unbound fractions are present. |
 | popPK | Ogungbenro_2010 | irrelevant | 0 | 0 | This is a methodological paper describing sample size calculations for pharmacodynamic models; it does not report original quantitative pharmacokinetic parameters for oxybutynin. |
+| popPK | OlivaresMorales_2016_PAGE | relevant | 5 | 0 | The paper reports a population-PK model for oxybutynin, but no numeric parameter values are present in the text, only qualitative results. |
+| popPK | OlivaresMorales_2018_PAGE | irrelevant | 2 | 1 | The study is a PBPK simulation for DDI mechanisms using oxybutynin as a case example, not a primary study reporting quantitative disposition parameters like CL, V, or Ka derived from data. |
 | popPK | Thor_2008 | irrelevant | 0 | 0 | The study is a mechanistic receptor pharmacology investigation involving mutant M3 receptors in yeast and does not report pharmacokinetic parameters for oxybutynin. |
 
 

@@ -34,7 +34,7 @@ LD50: 190 to 615 mg/kg (Oral, Rat)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Sathyapalan_1990_larvae_mortality](drugs/toxin_fenthion/pd_Sathyapalan_1990_larvae_mortality.md) | larvae mortality ← fenthion · inhibition effect | — | Sathyapalan P et al., Laboratory evaluation of some larvicida…, The Journal of communicable… (1990) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Data from bacteria, fungi or plants, not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">other organism</span> | [Sathyapalan_1990_larvae_mortality](drugs/toxin_fenthion/pd_Sathyapalan_1990_larvae_mortality.md) | larvae mortality ← fenthion · inhibition effect | — | Sathyapalan P et al., Laboratory evaluation of some larvicida…, The Journal of communicable… (1990) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

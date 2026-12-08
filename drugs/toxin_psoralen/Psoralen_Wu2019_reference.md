@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Psoralen&quot;,&quot;href&quot;:&quot;drugs/toxin_psoralen/&quot;},{&quot;label&quot;:&quot;Wu_2019 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Psoralen_Feng2010_reference&quot;,&quot;label&quot;:&quot;Feng_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psoralen/Psoralen_Feng2010_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Psoralen_Feng2010_reference&quot;,&quot;label&quot;:&quot;Feng_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_psoralen/Psoralen_Feng2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Psoralen" model-id="Psoralen_Wu2019_reference" status="rejected" stale="false" population="rats (in vivo pharmacokinetic study with dermal microdialysis and plasma sampling)" measured-compound="8-methoxypsoralen (8-MOP)" parameterization="mechanistic" topology="1C"></div>
 
@@ -57,9 +57,13 @@ Wu JY, Li YJ, Liu TT, Ou G, Hu XB, Tang TT et al. Microemulsions vs chitosan der
 
 ### Reviewer guidance
 
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
+
+None of the extracted parameters is psoralen's own; they describe 8-methoxypsoralen (8-MOP). Extracted — 8-methoxypsoralen (8-MOP): tmax 2 hours, Cmax 15.4 ng·mL−1, AUCt 73 h·ng·mL−1.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has 8-methoxypsoralen (8-MOP) in microemulsion, chitosan-coated microemulsion, or tincture, the second reading 8-methoxypsoralen; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J04A&quot;,&quot;href&quot;:&quot;atc/J04A.md&quot;},{&quot;label&quot;:&quot;pyrazinamide&quot;,&quot;href&quot;:&quot;drugs/drug_pyrazinamide/&quot;},{&quot;label&quot;:&quot;Kengo_2026_PAGE \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pyrazinamide_Ray2026_reference&quot;,&quot;label&quot;:&quot;Ray_2026_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pyrazinamide/Pyrazinamide_Ray2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -6,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> No volume or clearance — not a compartmental population PK model; parameter(s) whose unit cannot belong to their code left out: 'On standard dose rifampicin, PZA clearance and volume were 3.84 mg/L, and 39.5 L, respectively.' 3.84 mg/L ≠ Q22; 'On higher dose rifampicin (20-35mg/kg combined), PZA clearance increased to 4.29 mg/L.' 4.29 mg/L ≠ Q22.
 
 <div class="pk-model-meta" hidden drug="pyrazinamide" model-id="Pyrazinamide_Kengo2026_reference" status="rejected" stale="false" population="adults with tuberculosis" measured-compound="pyrazinamide" parameterization="mechanistic" topology="1C"></div>
 
@@ -21,18 +22,16 @@ Allan Kengo, Christopher Cousins, Celina Suresh, Elizabeth Challenger, Rovina Ru
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v_pyrazinamide cl_pyrazinamide auct_pyrazinamide"></div>
+<div class="pk-prov-rows" hidden data-keys="auct_pyrazinamide"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| On standard dose rifampicin, PZA clearance and volume were 3.84 mg/L, and 39.5 L, respectively. | V | 3.84 | mg/L |
-| On higher dose rifampicin (20-35mg/kg combined), PZA clearance increased to 4.29 mg/L. | CL | 4.29 | mg/L |
 | The model estimated median pyrazinamide 24-hour area under the concentration–time curve (AUC0-24, IQR) was 311 mg·h/L (272–347) with standard-dose rifampicin, and 271 mg·h/L (234–310) with higher-dose rifampicin and 331 mg·h/L (288–375) without rifampicin. | AUCt | 311 | mg·h/L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pyrazinamide/Pyrazinamide_Kengo2026_reference/Pyrazinamide_Kengo2026_reference_provenance.json" list="off"></dbs-provenance></details>
@@ -49,16 +48,18 @@ Allan Kengo, Christopher Cousins, Celina Suresh, Elizabeth Challenger, Rovina Ru
 
 ### Reviewer guidance
 
+**No volume or clearance — not a compartmental population PK model; parameter(s) whose unit cannot belong to their code left out: 'On standard dose rifampicin, PZA clearance and volume were 3.84 mg/L, and 39.5 L, respectively.' 3.84 mg/L ≠ Q22; 'On higher dose rifampicin (20-35mg/kg combined), PZA clearance increased to 4.29 mg/L.' 4.29 mg/L ≠ Q22.**
+
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — pyrazinamide: AUCt 311 mg·h/L.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of on higher dose rifampicin (20-35mg/kg combined), pza clearance increased to 4.29: this record has 4.29, the second reading none; it also differs on 4 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| On standard dose rifampicin, PZA clearance and volume were 3.84 mg/L, and 39.5 L, respectively. | `Q61` · V | 3.84 | mg/L |  |  | mg/l | llm_corrected (0.6) | Kengo_2026_PAGE:abstract, Kengo_2026_PAGE:abstract |
-| On higher dose rifampicin (20-35mg/kg combined), PZA clearance increased to 4.29 mg/L. | `Q22` · CL | 4.29 | mg/L |  |  | mg/l | llm_confirmed (0.6) | Kengo_2026_PAGE:abstract |
 | The model estimated median pyrazinamide 24-hour area under the concentration–time curve (AUC0-24, IQR) was 311 mg·h/L (272–347) with standard-dose rifampicin, and 271 mg·h/L (234–310) with higher-dose rifampicin and 331 mg·h/L (288–375) without rifampicin. | `Q19` · AUCt | 311 | mg·h/L | 1120 | kg*s/m3 | (h·mg)/l | llm (0.6) | Kengo_2026_PAGE:abstract, Kengo_2026_PAGE:abstract, Kengo_2026_PAGE:abstract |
 
 <details class="legend">
@@ -69,13 +70,12 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 ## Departures & gaps
 
 **Interpretation flags:**
-- unit_dimension_mismatch: 'On standard dose rifampicin, PZA clearance and volume were 3.84 mg/L, and 39.5 L, respectively.' → Q61 (unit '[mass] / [length] ** 3' vs ontology '[length] ** 3') — route to review
+- unit_dimension_mismatch: 'On standard dose rifampicin, PZA clearance and volume were 3.84 mg/L, and 39.5 L, respectively.' → Q22 (unit '[mass] / [length] ** 3' vs ontology '[length] ** 3 / [time]') — route to review
+- 'On standard dose rifampicin, PZA clearance and volume were 3.84 mg/L, and 39.5 L, respectively.' left out of the parameters: its unit 'mg/L' cannot be Q22 (CL) — see dimension_conflicts
 - unit_dimension_mismatch: 'On higher dose rifampicin (20-35mg/kg combined), PZA clearance increased to 4.29 mg/L.' → Q22 (unit '[mass] / [length] ** 3' vs ontology '[length] ** 3 / [time]') — route to review
-- unit_dimension_mismatch: 'In the regimen where rifampicin was replaced with bedaquiline, PZA clearance was lower at 3.0 mg/L.' → Q22 (unit '[mass] / [length] ** 3' vs ontology '[length] ** 3 / [time]') — route to review
-- dropped duplicate Q22 ('In the regimen where rifampicin was replaced with bedaquiline, PZA clearance was lower at 3.0 mg/L.', value 3.0) — already have one for this compound
+- 'On higher dose rifampicin (20-35mg/kg combined), PZA clearance increased to 4.29 mg/L.' left out of the parameters: its unit 'mg/L' cannot be Q22 (CL) — see dimension_conflicts
+- dropped unlinked row (NIL): 'In the regimen where rifampicin was replaced with bedaquiline, PZA clearance was lower at 3.0 mg/L.' — extend the ontology if this is a real PK parameter (source ['Kengo_2026_PAGE:abstract'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=pyrazinamide
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- status held at "Needs review" — not promoted
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
 **Extraction notes:**
@@ -112,13 +112,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 3 |  |
-| C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q19 | pass | [time] * [mass] / [length] ** 3 |  | ['Kengo_2026_PAGE:abstract', 'Kengo_2026_PAGE:abstract', 'Kengo_2026_PAGE:abstract'] |
-| C5_dimension_Q22 | fail | [length] ** 3 / [time] | mg/L ([mass] / [length] ** 3) | ['Kengo_2026_PAGE:abstract'] |
-| C5_dimension_Q61 | fail | [length] ** 3 | mg/L ([mass] / [length] ** 3) | ['Kengo_2026_PAGE:abstract', 'Kengo_2026_PAGE:abstract'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 4.29 | ['Kengo_2026_PAGE:abstract'] |
+| C0_has_structural_params | pass |  | 1 |  |
+| C0b_disposition_core | fail |  |  |  |
+| C5_dimension_Q19 | pass | [mass] * [time] / [length] ** 3 |  | ['Kengo_2026_PAGE:abstract', 'Kengo_2026_PAGE:abstract', 'Kengo_2026_PAGE:abstract'] |
 | C8_topology | pass |  |  |  |
 
 <details class="legend">

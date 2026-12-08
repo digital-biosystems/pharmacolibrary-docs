@@ -31,6 +31,8 @@ Wang Z, Li L, Huang S, Wang X, Liu S, Li X et al. Joint population pharmacokinet
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_venlafaxine v_f_venlafaxine cl_o_desmethyl_venlafaxine v_o_desmethyl_venlafaxine kabs_venlafaxine fm_venlafaxine clm_f_venlafaxine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F, L/h | CL/F | 80.9 | L/h | 9.7 | 0.219 (13.4% RSE) |
@@ -40,6 +42,8 @@ Wang Z, Li L, Huang S, Wang X, Liu S, Li X et al. Joint population pharmacokinet
 | Ka, 1/h | kabs | 0.63 | 1/h |  |  |
 | FP | fm | 0.048 |  | 18.3 |  |
 | θamisulpride on CLM/F | CLm/F | 0.593 | L/h | 28.7 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_venlafaxine/Venlafaxine_Wang2022_reference/Venlafaxine_Wang2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -169,5 +173,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvenlafaxine%5D%20Venlafaxine_Wang2022_reference&body=Drug%3A%20venlafaxine%0ARecord%3A%20Venlafaxine_Wang2022_reference%0APaper%3A%20Wang_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_venlafaxine/Venlafaxine_Wang2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvenlafaxine%5D%20Venlafaxine_Wang2022_reference&amp;body=Drug%3A%20venlafaxine%0ARecord%3A%20Venlafaxine_Wang2022_reference%0APaper%3A%20Wang_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_venlafaxine%2FVenlafaxine_Wang2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 20:29 UTC</sub>

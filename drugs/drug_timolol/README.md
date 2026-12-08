@@ -29,6 +29,7 @@ Timolol is a non-selective beta blocker prescribed for conditions such as arteri
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Ishizaki_1978_reference](drugs/drug_timolol/Timolol_Ishizaki1978_reference.md) | — | 1-compartment (no model) | 4 | Ishizaki T et al., Clinical pharmacologic observations on…, Journal of clinical pharmac… (1978) | [10.1002/j.1552-4604.1978.tb01580.x](https://doi.org/10.1002/j.1552-4604.1978.tb01580.x) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: Cl left at base-class defaults</sub> | [Ji_1993_reference](drugs/drug_timolol/Timolol_Ji1993_reference.md) | held back | 1-compartment, IV | 5 | Ji XF et al., [The bioavailability of transdermal the…, Yao xue xue bao = Acta phar… (1993) | — |
 | <span class="pk-rf" hidden data-species="rabbit" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rabbit</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Chiang_1996_reference](drugs/drug_timolol/Timolol_Chiang1996_reference.md) | — | 1-compartment (no model) | 1 | Chiang CH et al., Pharmacokinetics and intraocular pressu…, Journal of ocular pharmacol… (1996) | [10.1089/jop.1996.12.471](https://doi.org/10.1089/jop.1996.12.471) |
+| <span class="pk-rf" hidden data-species="rabbit" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Fayyaz_2019_PAGE_reference](drugs/drug_timolol/Timolol_Fayyaz2019_reference.md) | — | 1-compartment (no model) | 0 | Anam Fayyaz et al., Development and Performance Verificatio…, PAGE (2019) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -66,25 +67,21 @@ Timolol is a non-selective beta blocker prescribed for conditions such as arteri
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 01:37 | 9:30 | 2/1/0 | 3/0/0 | 1/0/3 | 160,789/24,724 | ollama / qwen3.8:27b-mtp-q8_0 | 9 | 4/5 | 8/1 | 0 |
+| 2026-12-07 15:28 | 0:00 | 2/2/0 | 3/0/0 | 1/0/3 | 1,560/82 | einfracz / qwen3.8-27b | 9 | 4/5 | 8/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 98 matched, 60 returned
-- **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
+- **screened:** 4  ·  **relevant:** 4
+- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Ishizaki_1978.pdf` | Ishizaki T et al., Clinical pharmacologic observations on…, Journal of clinical pharmac… (1978) | popPK | 10 | [10.1002/j.1552-4604.1978.tb01580.x](https://doi.org/10.1002/j.1552-4604.1978.tb01580.x) | [721948](https://pubmed.ncbi.nlm.nih.gov/721948) | The abstract explicitly reports quantitative pharmacokinetic parameters (half-life, volume of distribution, clearance) for timolol in normal individuals. |
-| `Ji_1993.pdf` | Ji XF et al., [The bioavailability of transdermal the…, Yao xue xue bao = Acta phar… (1993) | popPK | 10 |  | [8285070](https://pubmed.ncbi.nlm.nih.gov/8285070) | The paper reports quantitative pharmacokinetic parameters (Vss, K, AUC, Cmax, Tmax) for timolol in humans. |
-| `Chiang_1996.pdf` | Chiang CH et al., Pharmacokinetics and intraocular pressu…, Journal of ocular pharmacol… (1996) | popPK | 9 | [10.1089/jop.1996.12.471](https://doi.org/10.1089/jop.1996.12.471) | [8951683](https://pubmed.ncbi.nlm.nih.gov/8951683) | The study reports quantitative pharmacokinetic parameters (ka, kd, ke, AUC) for timolol in rabbit eyes using a two-compartment model. |
-| `Fayyaz_2021.pdf` | Fayyaz A et al., Ocular pharmacokinetics of atenolol, ti…, European journal of pharmac… (2021) | popPK | 8 | [10.1016/j.ejpb.2021.06.003](https://doi.org/10.1016/j.ejpb.2021.06.003) | [34139290](https://pubmed.ncbi.nlm.nih.gov/34139290) | The study reports ocular pharmacokinetics for timolol in rabbits, but the evidence only provides relative AUC ratios (e.g., 1.4 times) rather than absolute quantitative disposition parameters like clearance or volume. |
 | `McCrea_1990.pdf` | McCrea JB et al., Transdermal timolol: beta blockade and…, Pharmacotherapy (1990) | pd | 5 |  | [2388875](https://www.ncbi.nlm.nih.gov/pubmed/2388875) | metadata signals extractable PD data (EMAX) |
 | `Yoshida_1991.pdf` | Yoshida S et al., A potassium current evoked by growth ho…, The Journal of physiology (1991) | pd | 5 | [10.1113/jphysiol.1991.sp018856](https://doi.org/10.1113/jphysiol.1991.sp018856) | [1822542](https://www.ncbi.nlm.nih.gov/pubmed/1822542) | metadata signals extractable PD data (EC50) |
 | `Sharif_2024.pdf` | Sharif NA, Human experience and efficacy of omiden…, Current opinion in pharmaco… (2024) | pd | 4 | [10.1016/j.coph.2023.102426](https://doi.org/10.1016/j.coph.2023.102426) | [38168596](https://www.ncbi.nlm.nih.gov/pubmed/38168596) | metadata signals extractable PD data (EC50) |
@@ -98,7 +95,7 @@ _16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `He_2016.pdf` | He A et al., Genotyping for CYP2D6 in Patients with…, Pediatric dermatology (2016) | pgx | 5 | [10.1111/pde.12942](https://doi.org/10.1111/pde.12942) | [27882672](https://www.ncbi.nlm.nih.gov/pubmed/27882672) | metadata signals extractable PGX data (CYP2D6) |
 | `Volotinen_2011.pdf` | Volotinen M et al., Metabolism of ophthalmic timolol: new a…, Basic & clinical pharmacolo… (2011) | pgx | 5 | [10.1111/j.1742-7843.2011.00694.x](https://doi.org/10.1111/j.1742-7843.2011.00694.x) | [21385322](https://www.ncbi.nlm.nih.gov/pubmed/21385322) | metadata signals extractable PGX data (CYP2D6) |
 
-<sub>queue written 2026-10-07 01:29 UTC</sub>
+<sub>queue written 2026-12-07 15:28 UTC</sub>
 
 ## Screened and excluded
 
@@ -108,6 +105,7 @@ _16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Denet_2003 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of transdermal transport mechanisms using diffusion cells, not a pharmacokinetic study reporting disposition parameters like clearance or volume. |
 | popPK | Denet_2003_2 | irrelevant | 0 | 0 | The study is an in-vitro transdermal delivery experiment measuring flux through skin, not a pharmacokinetic study reporting disposition parameters like clearance or volume. |
 | PGx | Elikowski_2022 | not_relevant | 3 | 5 | The paper is a case report describing a clinical outcome (bradycardia) and mentions a CYP2D6 variant as a potential cause for slowed metabolism, but it does not report measured pharmacokinetic parameters (e.g., AUC, Cmax) or quantitative pharmacodynamic effect sizes for the genotype. |
+| popPK | Fayyaz_2019_PAGE_2 | irrelevant | 4 | 2 | The study focuses on a mechanistic semi-PBPK model for local ocular delivery in rabbits, reporting observed Cmax/AUC rather than standard systemic PK parameters (CL, V, ka) or a population PK model for timolol. |
 | popPK | Fayyaz_2021 | relevant | 8 | 2 | The study reports ocular pharmacokinetics for timolol in rabbits, but the evidence only provides relative AUC ratios (e.g., 1.4 times) rather than absolute quantitative disposition parameters like clearance or volume. |
 | PGx | Fishbain_2004 | not_relevant | 2 | 0 | The paper is a structured review that lists timolol as a drug with potential clinical consequences from genetic polymorphisms but does not report specific quantitative PK/PD parameter changes or fitted effect sizes for timolol. |
 | popPK | Floreani_2004 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological investigation of carteolol's intrinsic sympathomimetic activity, using timolol only as a reference antagonist, and reports no pharmacokinetic parameters for timolol. |
@@ -147,4 +145,4 @@ _16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btimolol%5D&amp;body=Drug%3A%20timolol%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_timolol%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 01:29 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 15:28 UTC</sub>

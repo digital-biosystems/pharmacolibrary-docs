@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> No full text is available to describe the specific mechanism by which p,p'-DDE concentrations stimulate the binary response of type 2 diabetes. Consequently, key potency and rate parameters are not provided in the available excerpts.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Han_2020`
 - **model family:** `linear`
 - **driver:** `not_resolved`

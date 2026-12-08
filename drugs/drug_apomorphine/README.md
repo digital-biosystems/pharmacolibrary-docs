@@ -27,9 +27,10 @@ Apomorphine is a non-selective dopamine agonist used to treat Parkinson's diseas
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, depot2, transit3,…</sub> | [Agbo_2021_nlmixr2lib](drugs/drug_apomorphine/Apomorphine_Agbo2021_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Agbo F et al., Population pharmacokinetic analysis of…, Clinical and translational… (2021) | [10.1111/cts.13008](https://doi.org/10.1111/cts.13008) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ reference](drugs/drug_apomorphine/Apomorphine_Agbo2021_reference.md) | — | parent + metabolite (no model) | 8 (+7 cov.) |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Gancher_1989_reference](drugs/drug_apomorphine/Apomorphine_Gancher1989_reference.md) | — | 1-compartment (no model) | 3 | Gancher ST et al., Peripheral pharmacokinetics of apomorph…, Annals of neurology (1989) | [10.1002/ana.410260209](https://doi.org/10.1002/ana.410260209) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Neef_1994_reference](drugs/drug_apomorphine/Apomorphine_Neef1994_reference.md) | — | 1-compartment (no model) | 2 | Neef C et al., Comparison of two software programs to…, International journal of bi… (1994) | [10.1016/0020-7101(94)90107-4](https://doi.org/10.1016/0020-7101(94)90107-4) |
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Agbo_2021_reference](drugs/drug_apomorphine/Apomorphine_Agbo2021_reference.md) | — | parent + metabolite (no model) | 8 (+7 cov.) | Agbo F et al., Population pharmacokinetic analysis of…, Clinical and translational… (2021) | [10.1111/cts.13008](https://doi.org/10.1111/cts.13008) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Aymard_2003_reference](drugs/drug_apomorphine/Apomorphine_Aymard2003_reference.md) | — | 1-compartment (no model) | 0 | Aymard G et al., Pharmacokinetic-pharmacodynamic study o…, Fundamental & clinical phar… (2003) | [10.1046/j.1472-8206.2003.00152.x](https://doi.org/10.1046/j.1472-8206.2003.00152.x) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Nasser_2024_subcutaneous](drugs/drug_apomorphine/Apomorphine_Nasser2024_subcutaneous.md) | — | 1-compartment (no model) | 7 | Nasser A et al., Model-based comparison of subcutaneous…, Journal of pharmacokinetics… (2024) | [10.1007/s10928-024-09914-x](https://doi.org/10.1007/s10928-024-09914-x) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C7 apparent-parameter coherence violated (double correction)</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ sublingual](drugs/drug_apomorphine/Apomorphine_Nasser2024_sublingual.md) | — | 1-compartment (no model) | 9 |  |  |
@@ -45,9 +46,26 @@ Apomorphine is a non-selective dopamine agonist used to treat Parkinson's diseas
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Gardner_1998_stimulation_of_35S_GTPgammaS_binding](drugs/drug_apomorphine/pd_Gardner_1998_stimulation_of_35S_GTPgammaS_binding.md) | stimulation of [35S]-GTPgammaS binding ← apomorphine · stimulation effect | — | Gardner B et al., Agonist action at D2(long) dopamine rec…, British journal of pharmaco… (1998) | [10.1038/sj.bjp.0701926](https://doi.org/10.1038/sj.bjp.0701926) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Miyauchi_2019_GDF_15](drugs/drug_apomorphine/pd_Miyauchi_2019_GDF_15.md) | Growth Differentiation Factor-15 ← apomorphine · inhibition effect | — | Miyauchi A et al., Apomorphine rescues reactive oxygen spe…, Mitochondrion (2019) | [10.1016/j.mito.2019.07.006](https://doi.org/10.1016/j.mito.2019.07.006) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Miyauchi_2019_cell_viability_assay_under_oxidative_stress](drugs/drug_apomorphine/pd_Miyauchi_2019_cell_viability_assay_under_oxidative_stress.md) | cell viability assay under oxidative stress ← apomorphine · inhibition effect | — | Miyauchi A et al., Apomorphine rescues reactive oxygen spe…, Mitochondrion (2019) | [10.1016/j.mito.2019.07.006](https://doi.org/10.1016/j.mito.2019.07.006) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Nasser_2024_UPDRS_Part_III](drugs/drug_apomorphine/pd_Nasser_2024_UPDRS_Part_III.md) | UPDRS motor scores ← apomorphine · direct sigmoid Emax (Hill) effect | — | Nasser A et al., Model-based comparison of subcutaneous…, Journal of pharmacokinetics… (2024) | [10.1007/s10928-024-09914-x](https://doi.org/10.1007/s10928-024-09914-x) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Patel_1995_single_pulse_stimulated_dopamine_release](drugs/drug_apomorphine/pd_Patel_1995_single_pulse_stimulated_dopamine_release.md) | single pulse stimulated dopamine release ← apomorphine · direct Emax (saturable) effect | — | Patel J et al., Biphasic inhibition of stimulated endog…, British journal of pharmaco… (1995) | [10.1111/j.1476-5381.1995.tb16350.x](https://doi.org/10.1111/j.1476-5381.1995.tb16350.x) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Nasser_2024_UPDRS_Part_III](drugs/drug_apomorphine/pd_Nasser_2024_UPDRS_Part_III.md) | UPDRS motor scores ← apomorphine · direct sigmoid Emax (Hill) effect | — | Nasser A et al., Model-based comparison of subcutaneous…, Journal of pharmacokinetics… (2024) | [10.1007/s10928-024-09914-x](https://doi.org/10.1007/s10928-024-09914-x) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Ross_2016_ACoP_self_administration](drugs/drug_apomorphine/pd_Ross_2016_ACoP_self_administration.md) | self-administration ← apomorphine · target-mediated drug disposition | — | Alexander C. Ross et al., A simple PK/PD-based model for maintain… (2016) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Ishima_2025_neurite_outgrowth](drugs/drug_apomorphine/pd_Ishima_2025_neurite_outgrowth.md) | neurite outgrowth biomarker turnover ← APO | — | Ishima T et al., A Highly Potent Apomorphine Derivative…, Antioxidants (Basel, Switze… (2025) | [10.3390/antiox14050537](https://doi.org/10.3390/antiox14050537) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Patel_1995_single_pulse_stimulated_dopamine_release](drugs/drug_apomorphine/pd_Patel_1995_single_pulse_stimulated_dopamine_release.md) | single pulse stimulated dopamine release ← apomorphine · direct Emax (saturable) effect | — | Patel J et al., Biphasic inhibition of stimulated endog…, British journal of pharmaco… (1995) | [10.1111/j.1476-5381.1995.tb16350.x](https://doi.org/10.1111/j.1476-5381.1995.tb16350.x) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=apomorphine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | brain | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| metabolism | brain | `COMT` substrate | DrugBank actor |
+| metabolism | kidney | `COMT` substrate, `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `COMT` substrate, `CYP2B6` substrate, `CYP2C8` substrate, `CYP3A4` unknown, `CYP3A5` substrate, `SULT1A1` substrate, `SULT1E1` substrate, `UGT1A1` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` unknown, `CYP3A5` substrate, `SULT1A1` substrate, `UGT1A1` substrate | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: ADRA2A (target), ADRA2B (target), ADRA2C (target), DRD1 (target), DRD2 (target), DRD3 (target), DRD4 (target), DRD5 (target), HTR1A (target), HTR1B (target), HTR1D (target), HTR2A (target), HTR2B (target), HTR2C (target), SLC18A2 (inducer), SULT1A2 (substrate), SULT1A3 (substrate), SULT1B1 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,29 +79,14 @@ Apomorphine is a non-selective dopamine agonist used to treat Parkinson's diseas
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 09:13 | 11:28 | 2/4/0 | 10/0/0 | 0/0/0 | 423,201/23,405 | einfracz / qwen3.8-27b | 10 | 1/8 | 10/0 | 0 |
+| 2026-12-08 00:13 | 0:14 | 3/4/0 | 11/0/0 | 0/0/0 | 6,718/1,341 | einfracz / qwen3.8-27b | 10 | 1/8 | 10/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 664 matched, 106 returned
 - **screened:** 7  ·  **relevant:** 7
-- **records:** 6  ·  extracted 0  ·  needs review 2  ·  rejected 4  ·  stale 0
+- **records:** 7  ·  extracted 0  ·  needs review 3  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Aymard_2003.pdf` | Aymard G et al., Pharmacokinetic-pharmacodynamic study o…, Fundamental & clinical phar… (2003) | popPK | 10 | [10.1046/j.1472-8206.2003.00152.x](https://doi.org/10.1046/j.1472-8206.2003.00152.x) | [12914551](https://pubmed.ncbi.nlm.nih.gov/12914551) | The study provides a compartmental PK model for apomorphine in humans and explicitly lists numeric values for half-lives (t1/2alpha, t1/2beta) and Emax/EC50 parameters in the text. |
-| `Neef_1994.pdf` | Neef C et al., Comparison of two software programs to…, International journal of bi… (1994) | popPK | 10 | [10.1016/0020-7101(94)90107-4](https://doi.org/10.1016/0020-7101(94)90107-4) | [7927855](https://pubmed.ncbi.nlm.nih.gov/7927855) | The paper reports quantitative population pharmacokinetic parameters (Vslope, Kel, Ka) for apomorphine directly in the abstract/evidence text. |
-| `Paalzow_1986.pdf` | Paalzow LK et al., Concentration-response relations for ap…, The Journal of pharmacy and… (1986) | popPK | 10 | [10.1111/j.2042-7158.1986.tb04462.x](https://doi.org/10.1111/j.2042-7158.1986.tb04462.x) | [2869123](https://pubmed.ncbi.nlm.nih.gov/2869123) | The study reports quantitative PK parameters (clearance, volume of distribution, half-life) for apomorphine in rats, with specific numeric values provided in the abstract text. |
-| `Gancher_1989.pdf` | Gancher ST et al., Peripheral pharmacokinetics of apomorph…, Annals of neurology (1989) | popPK | 9 | [10.1002/ana.410260209](https://doi.org/10.1002/ana.410260209) | [2774511](https://pubmed.ncbi.nlm.nih.gov/2774511) | The abstract reports specific quantitative pharmacokinetic parameters (distribution half-life 5 min, elimination half-life 33 min) for apomorphine in humans. |
-| `Priston_1996.pdf` | Priston MJ et al., Novel liquid chromatographic assay for…, Journal of chromatography.… (1996) | popPK | 9 | [10.1016/0378-4347(95)00534-x](https://doi.org/10.1016/0378-4347(95)00534-x) | [8798925](https://pubmed.ncbi.nlm.nih.gov/8798925) | The study reports specific pharmacokinetic parameters (half-lives, AUC) and model fit (two-compartment) for apomorphine in human plasma. |
-| `Melzacka_1979.pdf` | Melzacka M et al., Behavioral effects and cerebral pharmac…, Polish journal of pharmacol… (1979) | popPK | 7 |  | [574957](https://pubmed.ncbi.nlm.nih.gov/574957) | The study reports pharmacokinetic modeling of apomorphine in rat brain with specific half-times, but lacks the full suite of quantitative disposition parameters (CL, V) typically required. |
-
-<sub>queue written 2026-10-07 09:09 UTC</sub>
 
 ## Screened and excluded
 
@@ -135,6 +138,7 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Patel_1995 | irrelevant | 0 | 0 | This is an in-vitro electrophysiology study measuring dopamine release in rat brain slices, reporting receptor binding affinities (EC50) rather than pharmacokinetic disposition parameters. |
 | popPK | Pich_1986 | irrelevant | 0 | 0 | The study is a behavioral pharmacology experiment in rats examining anxiety models, with no pharmacokinetic parameters (CL, V, etc.) reported for apomorphine or any other drug. |
 | PGx | Rodrigues-Junior_2022 | not_relevant | 0 | 0 | The paper focuses on the in vitro anticancer effects of apomorphine derivatives on glioblastoma cells and does not report any pharmacogenomic effects on pharmacokinetic or pharmacodynamic parameters in human subjects. |
+| popPK | Ross_2016_ACoP | irrelevant | 1 | 0 | The paper describes a PK/PD model for self-administration behavior in rats but does not report quantitative disposition parameters (CL, V, etc.) for apomorphine. |
 | PGx | Salminen_2015 | not_relevant | 0 | 0 | The paper reports on time-dependent inhibition of CYP2C19 by isoquinoline alkaloids (including apomorphine) in vitro, but it does not report on pharmacogenomic effects (gene variants) or changes in pharmacokinetic parameters in humans. |
 | popPK | Simiand_1993 | irrelevant | 0 | 0 | The study focuses on the pharmacological profile of SR 57746A, and apomorphine is only mentioned as a reference drug for stereotypy induction, with no PK parameters reported. |
 | PGx | Simonsen_2002 | not_relevant | 0 | 0 | The paper is a review on drug-drug interactions and cardiovascular comorbidities related to erectile dysfunction; it does not report any pharmacogenomic effects (gene variants altering PK/PD) of apomorphine. |

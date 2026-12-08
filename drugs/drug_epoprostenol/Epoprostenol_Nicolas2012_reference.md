@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 0.25, model 7.23); the covariate scenarios were not simulated (+2 more).
+> The model does not reproduce the paper's terminal half-life (paper 0.25, model 7.23); the covariate scenarios were not simulated (+3 more).
 
 <div class="pk-model-meta" hidden drug="epoprostenol" model-id="Epoprostenol_Nicolas2012_reference" status="model_quarantined" stale="false" population="healthy male subjects" measured-compound="6-keto-prostacyclin F1a" parameterization="apparent" topology="1C"></div>
 
@@ -51,7 +51,7 @@ Nicolas LB, Krause A, Gutierrez MM, Dingemanse J. Integrated pharmacokinetics an
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.083). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.636). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,11 +61,11 @@ Nicolas LB, Krause A, Gutierrez MM, Dingemanse J. Integrated pharmacokinetics an
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 0.25, model 7.23); the covariate scenarios were not simulated (+2 more).**
+**The model does not reproduce the paper's terminal half-life (paper 0.25, model 7.23); the covariate scenarios were not simulated (+3 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — epoprostenol: CLm/F 84.9 l h -1, Vm/F 23.7 l.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has epoprostenol, the second reading unknown; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl].rse_percent`: this record has 3.61, the second reading none; it also differs on 3 more fields. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -107,28 +107,21 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.083 (1/12 fields) | 11 |
+| `gpt-oss-120b` | partly confirmed | 0.636 (7/11 fields) | 4 |
 
-<details><summary>11 field discrepancies</summary>
+<details><summary>4 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.parameterization` | apparent | mechanistic | mismatch |
-| `gpt-oss-120b` | `parameters[cl]` | 84.92 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl]` |  | 84.92 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl].rse_percent` | 3.61 |  | mismatch |
 | `gpt-oss-120b` | `parameters[theta_q44_food]` | 1.69 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q83_food]` | 0.22 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q83_food]` |  | 0.22 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q87_food]` |  | 3.57 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v]` | 23.74 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v]` |  | 23.74 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | epoprostenol | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | 6-keto-prostacyclin F1a | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[theta_q83_food].rse_percent` | 11.33 |  | mismatch |
+| `gpt-oss-120b` | `parameters[v].rse_percent` | 12.12 |  | mismatch |
 
 </details>
 
@@ -161,7 +154,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage |  | skipped |  |  |  | no structural disposition parameters in record |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.636 (7 of 11 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.636 | cross-check contradicted by a second reader: verdict disputed; agreement 0.636 (7 of 11 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_t_half_terminal | reference | fail | 0.25 | 7.231 | 28.92 | reported 0.25 h→SI vs simulated h |
 | T1_t_half_terminal | reference | fail | 0.22 | 7.231 | 32.87 | reported 0.22 h→SI vs simulated h |
 | T1_t_half_terminal | reference | fail | 1.08 | 7.231 | 6.695 | reported 1.08 h→SI vs simulated h |

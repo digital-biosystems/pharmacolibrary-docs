@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Acetamiprid&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Acetamiprid_Wrobel2023_reference&quot;,&quot;label&quot;:&quot;Wrobel_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_acetamiprid/Acetamiprid_Wrobel2023_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Acetamiprid_Wrobel2023_reference&quot;,&quot;label&quot;:&quot;Wrobel_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_acetamiprid/Acetamiprid_Wrobel2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Acetamiprid
 
@@ -31,7 +31,7 @@ Acetamiprid is a neonicotinoid insecticide, which is a class of neuro-active ins
 
 ## Start here
 
-> **Wrobel_2023_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> male volunteers. [Run it in the simulator](drugs/toxin_acetamiprid/Acetamiprid_Wrobel2023_reference.md?tab=Simulation) · [record](drugs/toxin_acetamiprid/Acetamiprid_Wrobel2023_reference.md)
+> **Wrobel_2023_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> male volunteers. [Run it in the simulator](drugs/toxin_acetamiprid/Acetamiprid_Wrobel2023_reference.md?tab=Simulation) · [record](drugs/toxin_acetamiprid/Acetamiprid_Wrobel2023_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -39,7 +39,7 @@ Acetamiprid is a neonicotinoid insecticide, which is a class of neuro-active ins
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Wrobel_2023_reference](drugs/toxin_acetamiprid/Acetamiprid_Wrobel2023_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | Wrobel SA et al., Quantitative Metabolism and Urinary Eli…, Environmental science & tec… (2023) | [10.1021/acs.est.3c05040](https://doi.org/10.1021/acs.est.3c05040) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Wrobel_2023_reference](drugs/toxin_acetamiprid/Acetamiprid_Wrobel2023_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | Wrobel SA et al., Quantitative Metabolism and Urinary Eli…, Environmental science & tec… (2023) | [10.1021/acs.est.3c05040](https://doi.org/10.1021/acs.est.3c05040) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Shao_2026_ace](drugs/toxin_acetamiprid/Acetamiprid_Shao2026_ace.md) | — | 1-compartment (no model) | 0 | Shao J et al., Decoding the Liver-Blood Partitioning o…, Toxics (2026) | [10.3390/toxics14030237](https://doi.org/10.3390/toxics14030237) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ clo](drugs/toxin_acetamiprid/Acetamiprid_Shao2026_clo.md) | — | 1-compartment (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ din](drugs/toxin_acetamiprid/Acetamiprid_Shao2026_din.md) | — | 1-compartment (no model) | 0 |  |  |
@@ -56,7 +56,7 @@ Acetamiprid is a neonicotinoid insecticide, which is a class of neuro-active ins
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--orange">Needs review</span> | [Jones_2010_Mortality](drugs/toxin_acetamiprid/pd_Jones_2010_Mortality.md) | Mortality biomarker turnover ← acetamiprid | — | Jones MM et al., Susceptibility of Oriental fruit moth (…, Journal of economic entomol… (2010) | [10.1603/ec10029](https://doi.org/10.1603/ec10029) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Data from bacteria, fungi or plants, not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">other organism</span> | [Jones_2010_Mortality](drugs/toxin_acetamiprid/pd_Jones_2010_Mortality.md) | Mortality biomarker turnover ← acetamiprid | — | Jones MM et al., Susceptibility of Oriental fruit moth (…, Journal of economic entomol… (2010) | [10.1603/ec10029](https://doi.org/10.1603/ec10029) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

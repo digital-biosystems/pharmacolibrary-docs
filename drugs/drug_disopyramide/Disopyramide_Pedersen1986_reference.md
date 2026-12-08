@@ -19,7 +19,7 @@ Pedersen LE, Hermansen K, Olesen HP, Rasmussen SN. The pharmacokinetics and prot
 
 **Population:** pigs · condition healthy.
 
-**Dosing:** 140, 350, 420 mg, iv, multiple.
+**Dosing:** 140, 350, 420 mg, iv, single.
 
 > **Species: pig.** This record comes from an animal study (pig), not from people. The values, the model and its simulation are shown as the paper reports them — they describe that system, not human pharmacology (read from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).
 
@@ -33,20 +33,19 @@ Pedersen LE, Hermansen K, Olesen HP, Rasmussen SN. The pharmacokinetics and prot
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="equation_variable_disopyramide cl_disopyramide clnorm_disopyramide v_disopyramide"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_disopyramide clb_disopyramide v_disopyramide"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| R, (mgimin.) | equation variable | 0.50 | R, |
-| Clt (ml/min./kg) | CL | 14.4 | ml/min./kg |
-| Clmt (ml/min./kg) | CLnorm | 4.9 | ml/min./kg |
+| Clt (ml/min./kg) | CL | 19.6 | ml/min./kg |
+| Clmt (ml/min./kg) | CLb | 6.7 | ml/min./kg |
 | 2 | V | 32.7 | (liters) |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_disopyramide/Disopyramide_Pedersen1986_reference/Disopyramide_Pedersen1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.833). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">pig</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.625). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">pig</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,9 +57,9 @@ Pedersen LE, Hermansen K, Olesen HP, Rasmussen SN. The pharmacokinetics and prot
 
 **This paper's disposition core is incomplete.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Kelman_1980) cannot stand in for this paper's evidence. A reported unit could not be converted (equation variable, CL and CLnorm), so that value has no SI equivalent. Extracted — disopyramide: CL 14.4 ml/min./kg, CLnorm 4.9 ml/min./kg, V 32.7 (liters).
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Kelman_1980) cannot stand in for this paper's evidence. Extracted — disopyramide: CL 19.6 ml/min./kg, CLb 6.7 ml/min./kg, V 32.7 (liters).
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of dose (mg/kd: this record has none, the second reading 2. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 2: this record has 32.7, the second reading none; it also differs on 2 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -68,9 +67,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| R, (mgimin.) | `Q900` · equation variable | 0.50 | R, |  |  | r | llm (0.6) | Pedersen_1986_table_3:row0:col1, Pedersen_1986_table_3:row0:col3, Pedersen_1986_table_3:row0:col6 |
-| Clt (ml/min./kg) | `Q22` · CL | 14.4 | ml/min./kg |  |  | ml/(min·kg) | exact (1) | Pedersen_1986_table_3:row1:col1, Pedersen_1986_table_3:row1:col3, Pedersen_1986_table_3:row1:col6 |
-| Clmt (ml/min./kg) | `Q354` · CLnorm | 4.9 | ml/min./kg |  |  | ml/(min·kg) | llm (0.6) | Pedersen_1986_table_3:row2:col1, Pedersen_1986_table_3:row2:col3, Pedersen_1986_table_3:row2:col6 |
+| Clt (ml/min./kg) | `Q22` · CL | 19.6 | ml/min./kg | 2.287e-05 | m3/s | ml/(min·kg) | exact (1) | Pedersen_1986_table_3:row1:col1, Pedersen_1986_table_3:row1:col3, Pedersen_1986_table_3:row1:col6 |
+| Clmt (ml/min./kg) | `Q23` · CLb | 6.7 | ml/min./kg | 7.817e-06 | m3/s | ml/(min·kg) | llm (0.6) | Pedersen_1986_table_3:row2:col1, Pedersen_1986_table_3:row2:col3, Pedersen_1986_table_3:row2:col6 |
 | 2 | `Q61` · V | 32.7 | (liters) | 0.0327 | m3 | L | review_gapfill (0.7) | Kelman_1980:review |
 
 <details class="legend">
@@ -81,11 +79,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 ## Departures & gaps
 
 **Interpretation flags:**
-- dropped unlinked row (NIL): 'Dose (mg/kd' — extend the ontology if this is a real PK parameter (source ['tab_1:row1:col2', 'tab_1:row1:col4', 'tab_1:row1:col6', 'tab_1:row1:col9'])
-- unit_dimension_unknown: 'R,' (equation variable)
+- substance matrix tab_1 ('Table 2 . Volume of distribution (Vd.@), body clearance (C1) and p for free and total conc'): no row names this substance — its 2 row(s) (Dose (mg/kd, Free concen-) are other substances' values; none taken
+- dropped unlinked row (NIL): 'R, (mgimin.)' — extend the ontology if this is a real PK parameter (source ['Pedersen_1986_table_3:row0:col1', 'Pedersen_1986_table_3:row0:col3', 'Pedersen_1986_table_3:row0:col6'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=disopyramide
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- status held at "Needs review" — not promoted
+- structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - gap-filled Q61 (V) from Kelman_1980's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
@@ -108,13 +105,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.833 (5/6 fields) | 1 |
+| `gpt-oss-120b` | partly confirmed | 0.625 (5/8 fields) | 3 |
 
-<details><summary>1 field discrepancy</summary>
+<details><summary>3 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[dose (mg/kd]` |  | 2 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[2]` | 32.7 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[clmt]` | 4.9 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[r,]` | 0.50 |  | only_one_extracted |
 
 </details>
 
@@ -132,10 +131,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Pedersen_1986_table_3:row1:col1', 'Pedersen_1986_table_3:row1:col3', 'Pedersen_1986_table_3:row1:col6'] |
-| C5_dimension_Q354 | pass | [length] ** 3 / [time] |  | ['Pedersen_1986_table_3:row2:col1', 'Pedersen_1986_table_3:row2:col3', 'Pedersen_1986_table_3:row2:col6'] |
+| C5_dimension_Q23 | pass | [length] ** 3 / [time] |  | ['Pedersen_1986_table_3:row2:col1', 'Pedersen_1986_table_3:row2:col3', 'Pedersen_1986_table_3:row2:col6'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Kelman_1980:review'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 14.4 | ['Pedersen_1986_table_3:row1:col1', 'Pedersen_1986_table_3:row1:col3', 'Pedersen_1986_table_3:row1:col6'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 6.7 | ['Pedersen_1986_table_3:row2:col1', 'Pedersen_1986_table_3:row2:col3', 'Pedersen_1986_table_3:row2:col6'] |
 | C8_topology | pass |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 82.3 L/h | ['Pedersen_1986_table_3:row1:col1', 'Pedersen_1986_table_3:row1:col3', 'Pedersen_1986_table_3:row1:col6'] |
+| C9_phys_window_Q23 | pass | clearance within physiological range | 28.1 L/h | ['Pedersen_1986_table_3:row2:col1', 'Pedersen_1986_table_3:row2:col3', 'Pedersen_1986_table_3:row2:col6'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 32.7 L | ['Kelman_1980:review'] |
 
 <details class="legend">
@@ -158,6 +159,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

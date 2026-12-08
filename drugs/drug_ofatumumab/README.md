@@ -24,6 +24,7 @@ Ofatumumab is a monoclonal antibody used to treat multiple sclerosis and chronic
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Singh_2013_ACoP_reference](drugs/drug_ofatumumab/Ofatumumab_Singh2013_reference.md) | — | 1-compartment (no model) | 2 | Rajendra P. Singh et al., Population Pharmacokinetics of the Ofat… (2013) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Struemper_2014_reference](drugs/drug_ofatumumab/Ofatumumab_Struemper2014_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Struemper H et al., Population pharmacokinetics of ofatumum…, Journal of clinical pharmac… (2014) | [10.1002/jcph.268](https://doi.org/10.1002/jcph.268) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Coiffier_2010_reference](drugs/drug_ofatumumab/Ofatumumab_Coiffier2010_reference.md) | — | 1-compartment (no model) | 2 | Coiffier B et al., Pharmacokinetics and pharmacokinetic/ph…, British journal of haematol… (2010) | [10.1111/j.1365-2141.2010.08193.x](https://doi.org/10.1111/j.1365-2141.2010.08193.x) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Yu_2022_reference](drugs/drug_ofatumumab/Ofatumumab_Yu2022_reference.md) | — | 2-compartment (no model) | 10 | Yu H et al., Population Pharmacokinetic-B Cell Model…, CNS drugs (2022) | [10.1007/s40263-021-00895-w](https://doi.org/10.1007/s40263-021-00895-w) |
@@ -40,13 +41,13 @@ Ofatumumab is a monoclonal antibody used to treat multiple sclerosis and chronic
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 18:56 | 20:57 | 1/2/0 | 0/0/0 | 0/0/0 | 302,915/58,158 | ollama / qwen3.8:27b-mtp-q8_0 | 3 | 1/2 | 3/0 | 0 |
+| 2026-12-07 17:10 | 2:45 | 2/2/0 | 0/0/0 | 0/0/0 | 12,805/3,332 | einfracz / qwen3.8-27b | 3 | 1/2 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 9 matched, 9 returned
-- **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
+- **screened:** 4  ·  **relevant:** 4
+- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -55,9 +56,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Struemper_2014.pdf` | Struemper H et al., Population pharmacokinetics of ofatumum…, Journal of clinical pharmac… (2014) | popPK | 10 | [10.1002/jcph.268](https://doi.org/10.1002/jcph.268) | [24443277](https://pubmed.ncbi.nlm.nih.gov/24443277) | The paper reports a population PK model for ofatumumab with specific numeric values for linear clearance (7.5 mL/h) and volume of distribution (5.3 L) provided in the text. |
+| `Singh_2013_ACoP.pdf` | Rajendra P. Singh et al., Population Pharmacokinetics of the Ofat… (2013) | popPK | 10 |  |  | The paper provides a population pharmacokinetic model for ofatumumab with explicit numeric values for clearance, volume, and intercompartmental clearance in the main text. |
 
-<sub>queue written 2026-10-07 18:36 UTC</sub>
+<sub>queue written 2026-12-07 17:08 UTC</sub>
 
 ## Screened and excluded
 
@@ -74,4 +75,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bofatumumab%5D&amp;body=Drug%3A%20ofatumumab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ofatumumab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 18:37 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 17:08 UTC</sub>

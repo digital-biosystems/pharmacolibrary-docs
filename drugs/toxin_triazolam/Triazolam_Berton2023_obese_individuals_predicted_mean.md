@@ -30,12 +30,16 @@ Berton M, Bettonte S, Stader F, Battegay M, Marzolini C. Physiologically Based P
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_triazolam t1_2z_triazolam theta_q17_cyp2d6_triazolam theta_q17_cyp2c9_triazolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax ng/mL | Cmax | 16.5 | S.D. |
 | t1/2 h | t1/2z | 326.8 | S.D. |
 | theta_q17_cyp2d6 | theta_q17_cyp2d6 | 260 |  |
 | theta_q17_cyp2c9 | theta_q17_cyp2c9 | 2818 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_triazolam/Triazolam_Berton2023_obese_individuals_predicted_mean/Triazolam_Berton2023_obese_individuals_predicted_mean_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -139,5 +143,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btriazolam%5D%20Triazolam_Berton2023_obese_individuals_predicted_mean&body=Drug%3A%20triazolam%0ARecord%3A%20Triazolam_Berton2023_obese_individuals_predicted_mean%0APaper%3A%20Berton_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_triazolam/Triazolam_Berton2023_obese_individuals_predicted_mean%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btriazolam%5D%20Triazolam_Berton2023_obese_individuals_predicted_mean&amp;body=Drug%3A%20triazolam%0ARecord%3A%20Triazolam_Berton2023_obese_individuals_predicted_mean%0APaper%3A%20Berton_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_triazolam%2FTriazolam_Berton2023_obese_individuals_predicted_mean%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 07:02 UTC</sub>

@@ -22,16 +22,17 @@ Aole Zheng, Tian Han, Qingfeng He, Xiaoqiang Xiang, Tingjie Guo. AN OCULAR EXPOS
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cmax_atropine auct_atropine"></div>
+<div class="pk-prov-rows" hidden data-keys="fu_atropine cmax_atropine auct_atropine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
+| fu, melanin | fu | 59 |  |
 | Cmax | Cmax | 43 | ng/mL |
 | AUC0-t | AUCt | 1492 | ng*h /mL |
 
@@ -57,6 +58,7 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
+| fu, melanin | `Q46` · fu | 59 |  | 0.59 |  |  | llm_confirmed (0.6) | Zheng_2026_PAGE_2:abstract |
 | Cmax | `Q32` · Cmax | 43 | ng/mL | 4.3e-05 | kg/m3 | ng/ml | exact (1) | Zheng_2026_PAGE_2:abstract, Zheng_2026_PAGE_2:abstract, Zheng_2026_PAGE_2:abstract, Zheng_2026_PAGE_2:abstract, Zheng_2026_PAGE_2:abstract, Zheng_2026_PAGE_2:abstract |
 | AUC0-t | `Q19` · AUCt | 1492 | ng*h /mL | 5.371 | kg*s/m3 | (h·ng)/ml | exact (1) | Zheng_2026_PAGE_2:abstract, Zheng_2026_PAGE_2:abstract, Zheng_2026_PAGE_2:abstract, Zheng_2026_PAGE_2:abstract, Zheng_2026_PAGE_2:abstract, Zheng_2026_PAGE_2:abstract |
 
@@ -68,7 +70,7 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 ## Departures & gaps
 
 **Interpretation flags:**
-- dropped unlinked row (NIL): 'fu, melanin' — extend the ontology if this is a real PK parameter (source ['Zheng_2026_PAGE_2:abstract'])
+- 'fu, melanin' → Q46: printed without a unit and above 1 — read as a percentage
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=atropine
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
@@ -107,7 +109,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 2 |  |
+| C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | fail |  |  |  |
 | C5_dimension_Q19 | pass | [mass] * [time] / [length] ** 3 |  | ['Zheng_2026_PAGE_2:abstract', 'Zheng_2026_PAGE_2:abstract', 'Zheng_2026_PAGE_2:abstract', 'Zheng_2026_PAGE_2:abstract', 'Zheng_2026_PAGE_2:abstract', 'Zheng_2026_PAGE_2:abstract'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Zheng_2026_PAGE_2:abstract', 'Zheng_2026_PAGE_2:abstract', 'Zheng_2026_PAGE_2:abstract', 'Zheng_2026_PAGE_2:abstract', 'Zheng_2026_PAGE_2:abstract', 'Zheng_2026_PAGE_2:abstract'] |

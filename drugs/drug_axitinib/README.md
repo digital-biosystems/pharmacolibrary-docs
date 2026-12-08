@@ -67,19 +67,30 @@ Axitinib is a small molecule tyrosine kinase inhibitor that treats renal cell ca
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 23:36 | 0:01 | 6/0/0 | 4/0/0 | 0/0/0 | 4,868/96 | einfracz / qwen3.8-27b | 6 | 2/4 | 6/0 | 0 |
+| 2026-12-07 18:44 | 0:01 | 6/0/0 | 4/0/0 | 0/0/0 | 2,646/216 | einfracz / qwen3.8-27b | 6 | 2/4 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 17 matched, 15 returned
-- **screened:** 5  ·  **relevant:** 5
+- **screened:** 6  ·  **relevant:** 6
 - **records:** 6  ·  extracted 2  ·  needs review 4  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Venezia_2019_PAGE.pdf` | Filippo Venezia et al., Preclinical Pharmacokinetic/Pharmacodyn…, PAGE (2019) | popPK | 5 |  |  | The paper describes a preclinical PK/PD study in mice involving axitinib, but no numeric PK parameter values (CL, V, etc.) are present in the provided abstract or text. |
+
+<sub>queue written 2026-12-07 13:41 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Alimpertis_2023_PAGE | irrelevant | 0 | 0 | The paper is a methodological review of absorption modeling concepts, and axitinib is only mentioned as one of many examples of drugs analyzed for bioequivalence comparisons; no specific quantitative PK parameters (CL, V, ka, etc.) for axitinib are reported in the text. |
 | popPK | Chen_2013 | relevant | 5 | 0 | The paper is a clinical pharmacology review that discusses a population PK model and reports derived summary statistics (half-life, bioavailability, Cmax, AUC) rather than the primary compartmental parameter estimates (CL, V, Q, ka) required for extraction. |
 | PGx | Chen_2013 | not_relevant | 0 | 0 | The paper explicitly states that no clinically relevant effects of UGT1A1 genotype or CYP2C19 phenotype on axitinib clearance were identified, reporting the absence of pharmacogenomic influence. |
 | popPK | Chen_2015 | irrelevant | 0 | 0 | The paper discusses the lack of ethnic differences in axitinib pharmacokinetics but does not report quantitative population PK parameter values (CL, V, etc.) in the provided evidence. |
@@ -101,6 +112,7 @@ Axitinib is a small molecule tyrosine kinase inhibitor that treats renal cell ca
 | PGx | Rini_2013_2 | not_relevant | 0 | 0 | The paper describes a clinical dose titration trial based on blood pressure and toxicity, with no mention of genetic variants, genotypes, or pharmacogenomic effects. |
 | popPK | Shafrin_2017 | irrelevant | 3 | 2 | This simulates axitinib exposure using previously published PK models and reports AUCs, but no numeric disposition-model parameters are provided. |
 | PGx | Tortorici_2014 | not_relevant | 0 | 0 | The study evaluates axitinib PK across different tumor types and demographics (gender/weight), but does not investigate any pharmacogenomic gene variants or genotypes. |
+| popPK | Venezia_2019_PAGE | irrelevant | 5 | 0 | The paper describes a preclinical PK/PD study in mice involving axitinib, but no numeric PK parameter values (CL, V, etc.) are present in the provided abstract or text. |
 
 
 </details>

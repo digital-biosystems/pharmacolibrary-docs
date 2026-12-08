@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper does not provide specific model equations or kinetic parameters, but the extracted record indicates that linezolid concentrations in µM exert a proportional inhibitory effect on bacterial growth measured as a percentage. No potency values such as IC50 or EC50, nor rate constants, are stated in the provided excerpts.
+> No mechanism or kinetic parameters are specified because the full text is unavailable, although the record indicates linezolid concentrations act on bacterial growth. The drug is reported to inhibit bacterial growth, but specific potency values such as IC50 or Emax are not provided in the available excerpts.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Schlachter_2026`
 - **model family:** `unknown`
@@ -50,6 +50,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -61,5 +62,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blinezolid%5D%20pd_Schlachter_2026_growth&body=Drug%3A%20linezolid%0ARecord%3A%20pd_Schlachter_2026_growth%0APaper%3A%20Schlachter_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_linezolid/pd_Schlachter_2026_growth%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blinezolid%5D%20pd_Schlachter_2026_growth&amp;body=Drug%3A%20linezolid%0ARecord%3A%20pd_Schlachter_2026_growth%0APaper%3A%20Schlachter_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_linezolid%2Fpd_Schlachter_2026_growth%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Linezolid](drugs/toxin_linezolid/)</sub>

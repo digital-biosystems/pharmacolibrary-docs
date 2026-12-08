@@ -31,6 +31,8 @@ Sun L, Mills R, Sadler BM, Rege B. Population Pharmacokinetics of Olanzapine and
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_olanzapine v1_f_olanzapine kabs_olanzapine tlag_olanzapine v2_f_olanzapine q_f_olanzapine wt_on_cl_f_olanzapine food_fed_vs_fasted_on_f_olanzapine age_on_vc_f_olanzapine formulation_samidorphan_tablet_vs_olz_sam_bilayer_tablet_on_alag_olanzapine theta_v1_f_wt_olanzapine theta_cl_f_smoking_olanzapine theta_q31_hepatic_olanzapine theta_cl_f_renal_olanzapine theta_cl_f_race_olanzapine theta_cl_f_sex_olanzapine theta_cl_f_wt_olanzapine theta_v1_f_wt_olanzapine_2 theta_cl_f_hepatic_olanzapine theta_kabs_food_olanzapine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/h) | CL/F | 35.4 | L/h | 1.65 | 0.171 (10.0% RSE) |
@@ -53,6 +55,8 @@ Sun L, Mills R, Sadler BM, Rege B. Population Pharmacokinetics of Olanzapine and
 | theta_v1_f_wt | theta_v1_f_wt | 1.0 |  |  |  |
 | theta_cl_f_hepatic | theta_cl_f_hepatic | 0.810 |  | 9.04 |  |
 | theta_kabs_food | theta_kabs_food | 0.107 |  | 36.9 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_olanzapine/Olanzapine_Sun2021_reference/Olanzapine_Sun2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -177,5 +181,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bolanzapine%5D%20Olanzapine_Sun2021_reference&body=Drug%3A%20olanzapine%0ARecord%3A%20Olanzapine_Sun2021_reference%0APaper%3A%20Sun_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_olanzapine/Olanzapine_Sun2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bolanzapine%5D%20Olanzapine_Sun2021_reference&amp;body=Drug%3A%20olanzapine%0ARecord%3A%20Olanzapine_Sun2021_reference%0APaper%3A%20Sun_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_olanzapine%2FOlanzapine_Sun2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 02:45 UTC</sub>

@@ -33,6 +33,8 @@ Rodrigues C, Chiron C, Rey E, Dulac O, Comets E, Pons G et al. Population pharma
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clnorm_mhd_monohydroxy_derivative v1_mhd_monohydroxy_derivative v2_mhd_monohydroxy_derivative q_mhd_monohydroxy_derivative clm_f_mhd_monohydroxy_derivative vnorm_mhd_monohydroxy_derivative cl_mhd_monohydroxy_derivative"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | oxcarbazepine clearance | CLnorm | 140 | l h-1 70 kg-1 |
@@ -42,6 +44,8 @@ Rodrigues C, Chiron C, Rey E, Dulac O, Comets E, Pons G et al. Population pharma
 | MHD clearance | CLm/F | 4.11 | l h-1 70 kg-1 |
 | MHD distribution volume | Vnorm | 54.8 | l 70 kg-1 |
 | EIAEDs increased MHD clearance | CL | 29.3 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_oxcarbazepine/Oxcarbazepine_Rodrigues2017_reference/Oxcarbazepine_Rodrigues2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -138,16 +142,18 @@ Without a unit the value cannot be converted, so the model cannot use it. Only t
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_oxcarbazepine/Oxcarbazepine_Rodrigues2017_reference/Oxcarbazepine_Rodrigues2017_reference_modelica.zip" download>Oxcarbazepine_Rodrigues2017_reference_modelica.zip</a> <span class="pk-size">(4.8 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_oxcarbazepine/Oxcarbazepine_Rodrigues2017_reference/Oxcarbazepine_Rodrigues2017_reference_fmi.zip" download>Oxcarbazepine_Rodrigues2017_reference_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_oxcarbazepine/Oxcarbazepine_Rodrigues2017_reference/Oxcarbazepine_Rodrigues2017_reference_modelica.zip" download>Oxcarbazepine_Rodrigues2017_reference_modelica.zip</a> <span class="pk-size">(4.8 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/toxin_oxcarbazepine/Oxcarbazepine_Rodrigues2017_reference/Oxcarbazepine_Rodrigues2017_reference_fmi.zip" download>Oxcarbazepine_Rodrigues2017_reference_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-01).</p>
 </div></div>
 
 ## Model interface
@@ -163,8 +169,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 0.001 | kg |
 | input | model | `Cl` | 1.142e-06 | m3/s |
 | input | model | `VdPerKg` | 0.004814 | m3/kg |
-| input | model | `k12` | 5.152e-05 | 1/s |
-| input | model | `k21` | 0.000286 | 1/s |
+| input | model | `k12` | 5.152e-05 | m3/s |
+| input | model | `k21` | 0.000286 | m3/s |
 | input | model | `ka` | 0.0001389 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
@@ -205,5 +211,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Boxcarbazepine%5D%20Oxcarbazepine_Rodrigues2017_reference&body=Drug%3A%20oxcarbazepine%0ARecord%3A%20Oxcarbazepine_Rodrigues2017_reference%0APaper%3A%20Rodrigues_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_oxcarbazepine/Oxcarbazepine_Rodrigues2017_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Boxcarbazepine%5D%20Oxcarbazepine_Rodrigues2017_reference&amp;body=Drug%3A%20oxcarbazepine%0ARecord%3A%20Oxcarbazepine_Rodrigues2017_reference%0APaper%3A%20Rodrigues_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_oxcarbazepine%2FOxcarbazepine_Rodrigues2017_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 12:12 UTC</sub>

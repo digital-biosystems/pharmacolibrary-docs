@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N06A&quot;,&quot;href&quot;:&quot;atc/N06A.md&quot;},{&quot;label&quot;:&quot;escitalopram&quot;,&quot;href&quot;:&quot;drugs/drug_escitalopram/&quot;},{&quot;label&quot;:&quot;Liu_2023 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Escitalopram_Friberg2006_reference&quot;,&quot;label&quot;:&quot;Friberg_2006_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_escitalopram/Escitalopram_Friberg2006_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Escitalopram_Poweleit2023_reference&quot;,&quot;label&quot;:&quot;Poweleit_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_escitalopram/Escitalopram_Poweleit2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Friberg_2006_QTci&quot;,&quot;label&quot;:&quot;Friberg_2006 \u00b7 QTci&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_escitalopram/pd_Friberg_2006_QTci.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Escitalopram_Friberg2006_reference&quot;,&quot;label&quot;:&quot;Friberg_2006_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_escitalopram/Escitalopram_Friberg2006_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Escitalopram_Poweleit2023_reference&quot;,&quot;label&quot;:&quot;Poweleit_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_escitalopram/Escitalopram_Poweleit2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Friberg_2006_QTci&quot;,&quot;label&quot;:&quot;Friberg_2006 \u00b7 QTci&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_escitalopram/pd_Friberg_2006_QTci.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Khariton_2013_ACoP_QTcNi&quot;,&quot;label&quot;:&quot;Khariton_2013_ACoP \u00b7 QTcNi&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_escitalopram/pd_Khariton_2013_ACoP_QTcNi.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kim_2016_PAGE_QTcI&quot;,&quot;label&quot;:&quot;Kim_2016_PAGE \u00b7 QTcI&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_escitalopram/pd_Kim_2016_PAGE_QTcI.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -31,7 +31,7 @@ Liu X, Ju G, Yang W, Chen L, Xu N, He Q et al. Escitalopram Personalized Dosing:
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v_f_escitalopram cl_f_escitalopram v1_f_escitalopram cl_escitalopram theta_cl_f_im_escitalopram theta_cl_f_pm_escitalopram theta_cl_f_age_power_escitalopram theta_cl_f_age_power_escitalopram_2 theta_q352_bmi_power_escitalopram v_ka_escitalopram"></div>
+<div class="pk-prov-rows" hidden data-keys="v_f_escitalopram cl_f_escitalopram v1_f_escitalopram cl_escitalopram theta_cl_f_im_escitalopram theta_cl_f_pm_escitalopram theta_cl_f_age_power_escitalopram theta_cl_f_age_power_escitalopram_2 theta_q61_bmi_power_escitalopram cl_ka_escitalopram"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -43,8 +43,8 @@ Liu X, Ju G, Yang W, Chen L, Xu N, He Q et al. Escitalopram Personalized Dosing:
 | theta_cl_f_pm | theta_cl_f_pm | 31.2 |  |
 | theta_cl_f_age_power | theta_cl_f_age_power | 62.29 |  |
 | theta_cl_f_age_power | theta_cl_f_age_power | 48.5 |  |
-| theta_q352_bmi_power | theta_q352_bmi_power | 62 |  |
-| V,Ka | V,Ka | 81.3 | 1/h |
+| theta_q61_bmi_power | theta_q61_bmi_power | 62 |  |
+| CL,Ka | CL,Ka | 47.8 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_escitalopram/Escitalopram_Liu2023_reference/Escitalopram_Liu2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -80,8 +80,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | theta_cl_f_pm | `Q900` · theta_cl_f_pm | 31.2 |  |  |  |  |  | Liu_2023_table_2:row10:col1 |
 | theta_cl_f_age_power | `Q900` · theta_cl_f_age_power | 62.29 |  |  |  |  |  | Liu_2023_table_2:row16:col1 |
 | theta_cl_f_age_power | `Q900` · theta_cl_f_age_power | 48.5 |  |  |  |  |  | Liu_2023_table_2:row23:col1 |
-| theta_q352_bmi_power | `Q900` · theta_q352_bmi_power | 62 |  |  |  |  |  | Liu_2023_table_2:row24:col1 |
-| V,Ka | `Q900` · V,Ka | 81.3 | 1/h | 0.02258 | 1/s |  |  | Liu_2023_table_2:row27:col1 |
+| theta_q61_bmi_power | `Q900` · theta_q61_bmi_power | 62 |  |  |  |  |  | Liu_2023_table_2:row24:col1 |
+| CL,Ka | `Q900` · CL,Ka | 47.8 | 1/h | 0.01328 | 1/s |  |  | Liu_2023_table_2:row26:col1 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -92,8 +92,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 | label (paper) | Q-code | link |
 |---|---|---|
-| Van (2012)22 | Q61 | llm |
-| V,Ka | Q49 | llm_confirmed |
+| CL,Ka | Q49 | llm_corrected |
+| V | Q61 | exact |
 
 ## Departures & gaps
 
@@ -102,9 +102,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - table section iiv: 'Van (2012)22' routed out of structural estimates ('Between-Subject Variability (%)')
 - table section iiv: 'Jin (2010)19' routed out of structural estimates ('Between-Subject Variability (%)')
 - table section iiv: 'Jin (2009)18' routed out of structural estimates ('Between-Subject Variability (%)')
-- column 'fixed effect parameters' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - column 'software/algorithm' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
-- column 'residual unexplained variability' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - column 'external validation (n)' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - dropped unlinked row (NIL): 'Liu (2022)21' — extend the ontology if this is a real PK parameter (source ['Liu_2023_table_2:row0:col2'])
 - dropped unlinked row (NIL): 'Kim (2021)20' — extend the ontology if this is a real PK parameter (source ['Liu_2023_table_2:row3:col2'])
@@ -114,25 +112,28 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - dropped duplicate Q27 ('CL/F=23.1*e−0.19(IF inhibitor)', value '71.41') — already have one for this compound
 - dropped unlinked row (NIL): 'Akil (2016)16' — extend the ontology if this is a real PK parameter (source ['Liu_2023_table_2:row15:col2'])
 - dropped duplicate Q76 ('V/F=1390', value '86.81') — already have one for this compound
+- dropped unlinked row (NIL): 'Van (2012)22' — extend the ontology if this is a real PK parameter (source ['Liu_2023_table_2:row19:col2', 'Liu_2023_table_2:row19:col4'])
 - dropped duplicate Q27 ('CL/F=33.5', value '74.4') — already have one for this compound
 - dropped duplicate Q76 ('Vd/F=1285', value '63.2') — already have one for this compound
 - dropped unlinked row (NIL): 'Jin (2010)19' — extend the ontology if this is a real PK parameter (source ['Liu_2023_table_2:row22:col2'])
-- dropped duplicate Q22 ('CL,V', value '9.4') — already have one for this compound
-- dropped duplicate Q22 ('CL,Ka', value '47.8') — already have one for this compound
+- dropped unlinked row (NIL): 'CL,V' — extend the ontology if this is a real PK parameter (source ['Liu_2023_table_2:row25:col1'])
+- dropped duplicate Q49 ('V,Ka', value '81.3') — already have one for this compound
 - dropped unlinked row (NIL): 'Jin (2009)18' — extend the ontology if this is a real PK parameter (source ['Liu_2023_table_2:row28:col2'])
 - dropped duplicate Q27 ('CL/F=25.5', value '53.5') — already have one for this compound
 - dropped duplicate Q76 ('V/F=1000', value '64.3') — already have one for this compound
-- covariate effect for Q352 has no base parameter row (kept as unattached equation-variable)
-- implicit units: 'V/F=815' → L (from the popPK convention: 'No unit stated for V/F in text or footnotes; apparent volumes of distribution in population PK are conventionally in L, ')
-- implicit units: 'CL/F=22.8' → L/h (from the popPK convention: 'No unit stated for CL/F; apparent oral clearance is conventionally in L/h, consistent with value 22.8 L/h for SCIT.')
-- implicit units: 'Vc/F=867*(BW/70)°.741' → L (from the popPK convention: 'No unit stated for Vc/F; central volume of distribution is conventionally in L, consistent with value 867 L (allometric ')
-- implicit units: 'CLp,V' → L/h (from the popPK convention: 'No unit stated for CLp (intercompartmental/central clearance of two-compartment model); clearances are conventionally in')
-- implicit units: 'V,Ka' → 1/h (from the popPK convention: 'No unit stated for Ka; first-order absorption rate constants are conventionally in 1/h, consistent with value 81.3 (per ')
+- covariate effect for Q61 has no base parameter row (kept as unattached equation-variable)
+- implicit units: 'V/F=815' → L (from the popPK convention: 'The parameter is Volume of distribution (V/F) with a value of 815. In population pharmacokinetics, total volumes of dist')
+- implicit units: 'CL/F=22.8' → L/h (from the popPK convention: 'The parameter is Apparent Clearance (CL/F) with a value of 22.8. In population pharmacokinetics, clearance parameters ar')
+- implicit units: 'Vc/F=867*(BW/70)°.741' → L (from the popPK convention: 'The parameter is Central Volume of distribution (Vc/F or V1/F) with a value of 867. Volumes in pharmacokinetic models ar')
+- implicit units: 'CLp,V' → L/h (from the popPK convention: 'The parameter is Total Clearance (CL) with a value of 68.63. Clearances in population pharmacokinetics are conventionall')
+- implicit units: 'CL,Ka' → 1/h (from the popPK convention: 'The parameter is the absorption rate constant (Ka, labeled as CL,Ka in the input list which appears to be a typo for Ka ')
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=escitalopram
 - bound model equation to Q61 (V): V = 947*(BMI/27)^1.11
 - bound model equation to Q49 (kabs): Ka = 5.46 CL/F=22.8 Vc/F=867*(BW/70)^0.741 Q/F=34.4 Vp/F=234 ALAG=0.98
-- Q61 (V) is equation-defined: value moved to equation-variable 'Van (2012)22'; equation kept verbatim
-- Q49 (kabs) is equation-defined: value moved to equation-variable 'V,Ka'; equation kept verbatim
+- Q61 (V) is equation-defined: value moved to equation-variable 'V'; equation kept verbatim
+- Q49 (kabs) is equation-defined: value moved to equation-variable 'CL,Ka'; equation kept verbatim
+- pharmacogenetic covariate 'theta_cl_f_im' (im) — PGx domain
+- pharmacogenetic covariate 'theta_cl_f_pm' (pm) — PGx domain
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
@@ -187,7 +188,7 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Liu_2023_table_2:row18:col1'] |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Liu_2023_table_2:row4:col1'] |
 | C5_dimension_Q290 | pass | [length] ** 3 |  | ['Liu_2023_table_2:row5:col1'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Liu_2023_table_2:row27:col1'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Liu_2023_table_2:row26:col1'] |
 | C5_dimension_Q76 | pass | [length] ** 3 |  | ['Liu_2023_table_2:row2:col1'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
@@ -216,6 +217,7 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

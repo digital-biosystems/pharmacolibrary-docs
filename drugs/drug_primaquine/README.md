@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;P01B&quot;,&quot;href&quot;:&quot;atc/P01B.md&quot;},{&quot;label&quot;:&quot;primaquine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Primaquine_Sridharan2019_reference&quot;,&quot;label&quot;:&quot;Sridharan_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_primaquine/Primaquine_Sridharan2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Primaquine_Sridharan2019_nlmixr2lib&quot;,&quot;label&quot;:&quot;Sridharan_2019_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_primaquine/Primaquine_Sridharan2019_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # primaquine
 
@@ -21,19 +21,19 @@ Primaquine is an antimalarial aminoquinoline used to treat and prevent malaria. 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| primaquine | parent | 259.347 | C15H21N3O | DrugBank | [4908](https://pubchem.ncbi.nlm.nih.gov/compound/4908) | Chairat_2018, Chotsiri_2024_2, Lee_2021, Sridharan_2019, Wattanakul_2024_2 |
+| primaquine | parent | 259.347 | C15H21N3O | DrugBank | [4908](https://pubchem.ncbi.nlm.nih.gov/compound/4908) | Chairat_2018, Chotsiri_2024_2, Goncalves_2017, Lee_2021, Sridharan_2019, Wattanakul_2024_2 |
 | carboxyprimaquine (carboxy-primaquine) | metabolite | 274.32 | C15H18N2O3 | PubChem | [127542](https://pubchem.ncbi.nlm.nih.gov/compound/127542) | Chairat_2018, Chotsiri_2024_2, Lee_2021, Wattanakul_2024_2 |
 | primaquine carbamoyl-glucuronide | metabolite | — (mass units only) | — | — | — | — |
 
 ## Start here
 
-> **Sridharan_2019_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy volunteers and patients with hepatic or renal dysfunction, n = 53. [Run it in the simulator](drugs/drug_primaquine/Primaquine_Sridharan2019_reference.md?tab=Simulation) · [record](drugs/drug_primaquine/Primaquine_Sridharan2019_reference.md)
+> **Sridharan_2019_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> 13 normal healthy individuals, 12 patients with mild and 6 with moderate hepatic dysfunction graded by Child-Pugh criteria, and 22 patients with renal dysfunction diagnosed by National Kidney Foundation KDOQI criteria from serum creatinine., n = 53. [Run it in the simulator](drugs/drug_primaquine/Primaquine_Sridharan2019_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_primaquine/Primaquine_Sridharan2019_nlmixr2lib.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Sridharan_2019 · CL</text><circle cx="195.1" cy="30.0" r="4" fill="#ef6c00"><title>Sridharan_2019 · CL: 10.34 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Chairat_2018 · CL/F</text><circle cx="317.3" cy="46.0" r="4" fill="#ef6c00"><title>Chairat_2018 · CL/F: 23.1 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Sridharan_2019 · V</text><circle cx="216.4" cy="30.0" r="4" fill="#ef6c00"><title>Sridharan_2019 · V: 11.9 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Chairat_2018 · V/F</text><circle cx="311.9" cy="46.0" r="4" fill="#ef6c00"><title>Chairat_2018 · V/F: 22.3 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Sridharan_2019 · CL</text><circle cx="397.4" cy="30.0" r="4" fill="#ef6c00"><title>Sridharan_2019 · CL: 39.14 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Chairat_2018 · CL/F</text><circle cx="317.3" cy="46.0" r="4" fill="#ef6c00"><title>Chairat_2018 · CL/F: 23.1 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Sridharan_2019 · CL/F</text><circle cx="397.4" cy="62.0" r="4" fill="#66bb6a"><title>Sridharan_2019 · CL/F: 39.14 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Sridharan_2019 · V</text><circle cx="477.3" cy="30.0" r="4" fill="#ef6c00"><title>Sridharan_2019 · V: 438 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Chairat_2018 · V/F</text><circle cx="251.0" cy="46.0" r="4" fill="#ef6c00"><title>Chairat_2018 · V/F: 22.3 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Sridharan_2019 · V1/F</text><circle cx="477.3" cy="62.0" r="4" fill="#66bb6a"><title>Sridharan_2019 · V1/F: 438 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -41,18 +41,46 @@ Primaquine is an antimalarial aminoquinoline used to treat and prevent malaria. 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Sridharan_2019_nlmixr2lib](drugs/drug_primaquine/Primaquine_Sridharan2019_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Sridharan K et al., Population pharmacokinetics of primaqui…, Indian journal of pharmacol… (2019) | [10.4103/ijp.IJP_230_16](https://doi.org/10.4103/ijp.IJP_230_16) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q1 — no SI value to build from</sub> | [↳ reference](drugs/drug_primaquine/Primaquine_Sridharan2019_reference.md) | — | 1-compartment (no model) | 4 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q81 — no SI value to build from</sub> | [Chairat_2018_reference](drugs/drug_primaquine/Primaquine_Chairat2018_reference.md) | — | parent + metabolite (no model) | 10 | Chairat K et al., Enantiospecific pharmacokinetics and dr…, The Journal of antimicrobia… (2018) | [10.1093/jac/dky297](https://doi.org/10.1093/jac/dky297) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Sridharan_2019_reference](drugs/drug_primaquine/Primaquine_Sridharan2019_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Sridharan K et al., Population pharmacokinetics of primaqui…, Indian journal of pharmacol… (2019) | [10.4103/ijp.IJP_230_16](https://doi.org/10.4103/ijp.IJP_230_16) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Chotsiri_2024_2_reference](drugs/drug_primaquine/Primaquine_Chotsiri2024v2_reference.md) | — | 2-compartment (no model) | 4 | Chotsiri P et al., Population pharmacokinetics of primaqui…, Malaria journal (2024) | [10.1186/s12936-024-04979-y](https://doi.org/10.1186/s12936-024-04979-y) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Lee_2021_reference](drugs/drug_primaquine/Primaquine_Lee2021_reference.md) | — | parent + metabolite (no model) | 0 | Lee WY et al., Population Pharmacokinetics of Primaqui…, Pharmaceutics (2021) | [10.3390/pharmaceutics13050652](https://doi.org/10.3390/pharmaceutics13050652) |
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Wattanakul_2024_2_reference](drugs/drug_primaquine/Primaquine_Wattanakul2024v2_reference.md) | — | parent + metabolite (no model) | 0 | Wattanakul T et al., Population pharmacokinetic modelling of…, Nature communications (2024) | [10.1038/s41467-024-47908-y](https://doi.org/10.1038/s41467-024-47908-y) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, transit4…</sub> | [Chotsiri_2024_2_nlmixr2lib](drugs/drug_primaquine/Primaquine_Chotsiri2024v2_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Chotsiri P et al., Population pharmacokinetics of primaqui…, Malaria journal (2024) | [10.1186/s12936-024-04979-y](https://doi.org/10.1186/s12936-024-04979-y) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ reference](drugs/drug_primaquine/Primaquine_Chotsiri2024v2_reference.md) | — | 2-compartment (no model) | 4 |  |  |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, liver, central_cpq</sub> | [Goncalves_2017_nlmixr2lib](drugs/drug_primaquine/Primaquine_Goncalves2017_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Goncalves (2017) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states liver, central_cpq</sub> | [Lee_2021_nlmixr2lib](drugs/drug_primaquine/Primaquine_Lee2021_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Lee WY et al., Population Pharmacokinetics of Primaqui…, Pharmaceutics (2021) | [10.3390/pharmaceutics13050652](https://doi.org/10.3390/pharmaceutics13050652) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference](drugs/drug_primaquine/Primaquine_Lee2021_reference.md) | — | parent + metabolite (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, transit4…</sub> | [Wattanakul_2024_2_nlmixr2lib](drugs/drug_primaquine/Primaquine_Wattanakul2024v2_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Wattanakul T et al., Population pharmacokinetic modelling of…, Nature communications (2024) | [10.1038/s41467-024-47908-y](https://doi.org/10.1038/s41467-024-47908-y) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, transit4…</sub> | [↳ nlmixr2lib_motherinfant](drugs/drug_primaquine/Primaquine_Wattanakul2024v2_nlmixr2lib_motherinfant.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference](drugs/drug_primaquine/Primaquine_Wattanakul2024v2_reference.md) | — | parent + metabolite (no model) | 0 |  |  |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 0.00).">in vitro</span> | [Chotivanich_2006_oocysts](drugs/drug_primaquine/pd_Chotivanich_2006_oocysts.md) | oocyst development ← primaquine · direct sigmoid Emax (Hill) effect | — | Chotivanich K et al., Transmission-blocking activities of qui…, Antimicrobial agents and ch… (2006) | [10.1128/AAC.01472-05](https://doi.org/10.1128/AAC.01472-05) |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Marino_1994_percentage_methemoglobin_2](drugs/drug_primaquine/pd_Marino_1994_percentage_methemoglobin_2.md) | methemoglobinemia ← metabolite · indirect response — drug inhibits the loss of methemoglobinemia | — | Marino MT et al., Pharmacokinetics and kinetic-dynamic mo…, Drug metabolism and disposi… (1994) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Chotsiri_2019_PAGE_gametocyte_clearance](drugs/drug_primaquine/pd_Chotsiri_2019_PAGE_gametocyte_clearance.md) | gametocyte clearance ← primaquine · direct Emax (saturable) effect | — | Palang Chotsiri et al., Mechanistic modelling of primaquine pha…, PAGE (2019) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Chotsiri_2019_PAGE_mosquito_infectivity](drugs/drug_primaquine/pd_Chotsiri_2019_PAGE_mosquito_infectivity.md) | mosquito infectivity ← primaquine · direct Emax (saturable) effect | — | Palang Chotsiri et al., Mechanistic modelling of primaquine pha…, PAGE (2019) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Marino_1994_percentage_methemoglobin_2](drugs/drug_primaquine/pd_Marino_1994_percentage_methemoglobin_2.md) | methemoglobinemia ← metabolite · indirect response — drug inhibits the loss of methemoglobinemia | — | Marino MT et al., Pharmacokinetics and kinetic-dynamic mo…, Drug metabolism and disposi… (1994) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=primaquine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP1A2` inducer/substrate, `CYP2D6` inhibitor, `CYP3A4` inhibitor/substrate | DrugBank actor |
+| metabolism | lung | `CYP1A1` inducer, `CYP1B1` inducer | DrugBank actor |
+| metabolism | skin | `CYP1B1` inducer | DrugBank actor |
+| metabolism | small intestine | `CYP1A1` inducer, `CYP3A4` inhibitor/substrate | DrugBank actor |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: KRT7 (other/unknown), NQO2 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -66,19 +94,20 @@ Primaquine is an antimalarial aminoquinoline used to treat and prevent malaria. 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 03:48 | 0:22 | 2/3/0 | 1/1/0 | 0/0/0 | 6,002/1,739 | einfracz / qwen3.8-27b | 30 | 1/14 | 14/1 | 1 |
+| 2026-12-07 16:55 | 0:00 | 8/3/0 | 4/0/0 | 0/0/0 | 1,435/64 | einfracz / qwen3.8-27b | 30 | 1/14 | 14/1 | 3 |
 
 ## Coverage
 
 - **PubMed hits:** 33 matched, 20 returned
 - **screened:** 6  ·  **relevant:** 6
-- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
+- **records:** 11  ·  extracted 1  ·  needs review 7  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Abla_2018_PAGE | irrelevant | 1 | 0 | The text describes the development of PBPK models for primaquine but contains no quantitative PK parameter values (CL, V, etc.) in the provided evidence. |
 | popPK | Araujo-Lima_2023 | irrelevant | 0 | 0 | The study focuses on new synthetic hybrids of atorvastatin and aminoquinolines, using primaquine only as a structural reference or comparator, and the pharmacokinetic data are in silico predictions for the hybrids, not quantitative parameters for primaquine itself. |
 | PGx | Araujo-Lima_2023 | not_relevant | 0 | 0 | The paper evaluates in silico PK and in vitro efficacy of new hybrids, and does not report genetic variants or gene-based changes in the PK/PD of primaquine. |
 | popPK | Bolchoz_2001 | irrelevant | 1 | 0 | The study focuses on the in vitro metabolism and in vivo hemotoxicity of a primaquine metabolite (MAQ-NOH) rather than reporting population pharmacokinetic parameters (CL, V, etc.) for primaquine itself. |
@@ -87,11 +116,13 @@ Primaquine is an antimalarial aminoquinoline used to treat and prevent malaria. 
 | PGx | Boonyasuppayakorn_2014 | not_relevant | 0 | 0 | The paper investigates the antiviral activity of amodiaquine against dengue virus and contains no information on primaquine or pharmacogenomics. |
 | popPK | Brueckner_1991 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of the compound WR 238605 (a primaquine analogue), not primaquine itself. |
 | PGx | Brueckner_1991 | not_relevant | 0 | 0 | The study focuses on PK/PD modeling of a primaquine analogue in dogs and does not investigate any gene variants or pharmacogenomic effects. |
+| popPK | Butler_2024_PAGE_2 | irrelevant | 0 | 0 | The study models milk-to-plasma partitioning ratios for anti-malarials, not the systemic pharmacokinetic parameters (CL, V, ka, etc.) of primaquine. |
 | popPK | Capela_2018 | irrelevant | 0 | 0 | The paper is a medicinal chemistry and in-vitro pharmacology study focusing on the synthesis and anti-plasmodial activity of hybrid compounds, with no population pharmacokinetic modeling or quantitative disposition parameters for primaquine. |
 | PGx | Capela_2018 | not_relevant | 0 | 0 | The paper describes the synthesis and preclinical activity of novel hybrid compounds, with no human pharmacogenomic or pharmacokinetic data reported. |
 | popPK | Chotivanich_2006 | irrelevant | 0 | 0 | The study is an in vitro assessment of the transmission-blocking activity (gametocytocidal effect) of primaquine on malaria parasites in mosquitoes, reporting EC50/EC90 values rather than pharmacokinetic disposition parameters (CL, V, ka, etc.) for the drug itself. |
 | PGx | Chotivanich_2006 | not_relevant | 0 | 0 | The paper evaluates the in vitro transmission-blocking activity (EC50/EC90) of primaquine, but does not report any pharmacogenomic effects or genetic variations influencing these pharmacokinetic or pharmacodynamic parameters. |
 | popPK | Chotsiri_2017 | irrelevant | 2 | 1 | Primaquine is only a co-administered probe/placebo arm; the population-PK parameters (CL/F, V, ka, t1/2) reported are for DHA and piperaquine, with no quantitative primaquine PK model values. |
+| popPK | Chotsiri_2019_PAGE | irrelevant | 9 | 0 | The evidence describes a PK/PD modeling study for primaquine but contains no actual numeric parameter values (CL, V, etc.). |
 | popPK | Commons_2019 | irrelevant | 0 | 0 | This is a haematological (haemoglobin response) IPD meta-analysis of vivax malaria; primaquine is a co-intervention, with no PK parameters (CL, V, ka, half-life, or population-PK model) reported anywhere in the evidence. |
 | popPK | Daher_2019_2 | irrelevant | 2 | 1 | PK parameters (AUC, half-life) are for chloroquine/mefloquine/lumefantrine; primaquine PK was not modelled and no numeric primaquine parameters are present. |
 | popPK | Marino_1994 | irrelevant | 2 | 1 | The study focuses on the pharmacokinetics of the analog WR242511, not primaquine, despite mentioning primaquine as a comparator. |

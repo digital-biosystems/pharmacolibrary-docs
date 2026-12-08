@@ -33,11 +33,15 @@ Wooten AL, Aweda TA, Lewis BC, Gross RB, Lapi SE. Biodistribution and PET Imagin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="body_burden_manganese_52_chloride_52mn_mncl2 t1_2z_manganese_52_52mn v_manganese_52_52mn"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Brain | body_burden | 0.09 |  |
 | t1/2 | t1/2z | 5.6 | d |
 | volume | V | 5.5 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_manganese_chloride/ManganeseChloride_Wooten2017_uptake_of_52mn_id_g_inhalation/ManganeseChloride_Wooten2017_uptake_of_52mn_id_g_inhalation_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -152,5 +156,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmanganese_chloride%5D%20ManganeseChloride_Wooten2017_uptake_of_52mn_id_g_inhalation&body=Drug%3A%20manganese_chloride%0ARecord%3A%20ManganeseChloride_Wooten2017_uptake_of_52mn_id_g_inhalation%0APaper%3A%20Wooten_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_manganese_chloride/ManganeseChloride_Wooten2017_uptake_of_52mn_id_g_inhalation%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmanganese_chloride%5D%20ManganeseChloride_Wooten2017_uptake_of_52mn_id_g_inhalation&amp;body=Drug%3A%20manganese_chloride%0ARecord%3A%20ManganeseChloride_Wooten2017_uptake_of_52mn_id_g_inhalation%0APaper%3A%20Wooten_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_manganese_chloride%2FManganeseChloride_Wooten2017_uptake_of_52mn_id_g_inhalation%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-18 10:43 UTC</sub>

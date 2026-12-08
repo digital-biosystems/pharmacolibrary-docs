@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01B&quot;,&quot;href&quot;:&quot;atc/L01B.md&quot;},{&quot;label&quot;:&quot;pemetrexed&quot;,&quot;href&quot;:&quot;drugs/drug_pemetrexed/&quot;},{&quot;label&quot;:&quot;Cao_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pemetrexed_Boosman2023_reference&quot;,&quot;label&quot;:&quot;Boosman_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pemetrexed/Pemetrexed_Boosman2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pemetrexed_Cao2022_reference&quot;,&quot;label&quot;:&quot;Cao_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pemetrexed/Pemetrexed_Cao2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Pemetrexed_Srinivasan2019_reference&quot;,&quot;label&quot;:&quot;Srinivasan_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pemetrexed/Pemetrexed_Srinivasan2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pemetrexed_Cao2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Cao_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pemetrexed/Pemetrexed_Cao2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pemetrexed_deRouw2024_nlmixr2lib_ckdepicr&quot;,&quot;label&quot;:&quot;deRouw_2024_nlmixr2lib_ckdepicr&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pemetrexed/Pemetrexed_deRouw2024_nlmixr2lib_ckdepicr.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pemetrexed_deRouw2024_nlmixr2lib_ckdepicrcys&quot;,&quot;label&quot;:&quot;deRouw_2024_nlmixr2lib_ckdepicrcys&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pemetrexed/Pemetrexed_deRouw2024_nlmixr2lib_ckdepicrcys.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pemetrexed_deRouw2024_nlmixr2lib_ckdepicys&quot;,&quot;label&quot;:&quot;deRouw_2024_nlmixr2lib_ckdepicys&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pemetrexed/Pemetrexed_deRouw2024_nlmixr2lib_ckdepicys.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pemetrexed_deRouw2024_nlmixr2lib_ckdepicyspenk&quot;,&quot;label&quot;:&quot;deRouw_2024_nlmixr2lib_ckdepicyspenk&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pemetrexed/Pemetrexed_deRouw2024_nlmixr2lib_ckdepicyspenk.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pemetrexed_deRouw2024_nlmixr2lib_egfrpenkcr&quot;,&quot;label&quot;:&quot;deRouw_2024_nlmixr2lib_egfrpenkcr&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pemetrexed/Pemetrexed_deRouw2024_nlmixr2lib_egfrpenkcr.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pemetrexed_deRouw2024_nlmixr2lib_penk&quot;,&quot;label&quot;:&quot;deRouw_2024_nlmixr2lib_penk&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pemetrexed/Pemetrexed_deRouw2024_nlmixr2lib_penk.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pemetrexed_Srinivasan2019_reference&quot;,&quot;label&quot;:&quot;Srinivasan_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pemetrexed/Pemetrexed_Srinivasan2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Boosman_2021_PAGE_neutropenia&quot;,&quot;label&quot;:&quot;Boosman_2021_PAGE \u00b7 neutropenia&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_pemetrexed/pd_Boosman_2021_PAGE_neutropenia.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> cross_check_disputed; x1_cross_check.
+> Q3 has no unit.
 
 <div class="pk-model-meta" hidden drug="pemetrexed" model-id="Pemetrexed_Cao2022_reference" status="needs_review" stale="false" population="Chinese patients with primary advanced non-small cell lung carcinoma" measured-compound="pemetrexed" parameterization="mechanistic" topology="2C"></div>
 
@@ -19,29 +19,27 @@ Cao P, Guo W, Wang J, Wu S, Huang Y, Wang Y et al. Population pharmacokinetic st
 
 **Population:** Chinese patients with primary advanced non-small cell lung carcinoma · condition non-small cell lung carcinoma · age group adult.
 
-**Dosing:** 500 mg/m2, iv, multiple.
+**Dosing:** 500 mg/m2, iv, single.
 
 ## Model
 
-**Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
+**Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
-**Availability:** Model and browser simulation available in **Models** and **Simulation**.
-
-<figure class="pk-models-diagram"><img src="drugs/drug_pemetrexed/Pemetrexed_Cao2022_reference/Pemetrexed_Cao2022_reference.svg" alt="Pemetrexed_Cao2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
+**Parameters:** 5 extracted.  
+**Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v1_pemetrexed v2_pemetrexed cl_pemetrexed q_pemetrexed equation_variable_pemetrexed"></div>
+<div class="pk-prov-rows" hidden data-keys="v1_pemetrexed v2_pemetrexed cl_pemetrexed q_pemetrexed q3_pemetrexed"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| V1 (L) | V1 | 17.53 | L |
-| V2 (L) | V2 | 3.86 | L |
-| CL (L·h−1) | CL | 7.63 | L·h−1 |
-| Q (L·h−1) | Q | 0.08 | L·h−1 |
-| θ3 | equation variable | 0.11 |  |
+| V1 (L) | V1 | 18.94 | L |
+| V2 (L) | V2 | 5.12 | L |
+| CL (L·h−1) | CL | 8.29 | L·h−1 |
+| Q (L·h−1) | Q | 0.10 | L·h−1 |
+| θ3 | Q3 | 0.62 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pemetrexed/Pemetrexed_Cao2022_reference/Pemetrexed_Cao2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -57,23 +55,23 @@ Cao P, Guo W, Wang J, Wu S, Huang Y, Wang Y et al. Population pharmacokinetic st
 
 ### Reviewer guidance
 
-**cross_check_disputed; x1_cross_check.**
+**Q3 has no unit.**
 
-Extracted — pemetrexed: V1 17.5 L, V2 3.86 L, CL 7.63 L·h−1, Q 0.08 L·h−1.
+Without a unit the value cannot be converted, so the model cannot use it. Extracted — pemetrexed: V1 18.9 L, V2 5.12 L, CL 8.29 L·h−1, Q 0.1 L·h−1, Q3 0.62.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has pemetrexed, the second reading unknown; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| V1 (L) | `Q63` · V1 | 17.53 | L | 0.01753 | m3 | l | exact (1) | T2:row2:col1, T2:row2:col2, T2:row2:col4, T2:row2:col5, T2:row2:col6 |
-| V2 (L) | `Q64` · V2 | 3.86 | L | 0.00386 | m3 | l | exact (1) | T2:row3:col1, T2:row3:col2, T2:row3:col4, T2:row3:col5, T2:row3:col6 |
-| CL (L·h−1) | `Q22` · CL | 7.63 | L·h−1 | 2.119e-06 | m3/s | l/h | exact (1) | T2:row4:col1, T2:row4:col2, T2:row4:col3, T2:row4:col4, T2:row4:col5, T2:row4:col6 |
-| Q (L·h−1) | `Q30` · Q | 0.08 | L·h−1 | 2.222e-08 | m3/s | l/h | exact (1) | T2:row5:col1, T2:row5:col2, T2:row5:col3, T2:row5:col4, T2:row5:col5, T2:row5:col6 |
-| θ3 | `Q900` · equation variable | 0.11 |  |  |  |  | llm (0.6) | T2:row8:col1, T2:row8:col2, T2:row8:col4, T2:row8:col5, T2:row8:col6 |
+| V1 (L) | `Q63` · V1 | 18.94 | L | 0.01894 | m3 | l | exact (1) | T2:row2:col1, T2:row2:col2, T2:row2:col4, T2:row2:col5 |
+| V2 (L) | `Q64` · V2 | 5.12 | L | 0.00512 | m3 | l | exact (1) | T2:row3:col1, T2:row3:col2, T2:row3:col4, T2:row3:col5 |
+| CL (L·h−1) | `Q22` · CL | 8.29 | L·h−1 | 2.303e-06 | m3/s | l/h | exact (1) | T2:row4:col1, T2:row4:col2, T2:row4:col3, T2:row4:col4, T2:row4:col5 |
+| Q (L·h−1) | `Q30` · Q | 0.10 | L·h−1 | 2.778e-08 | m3/s | l/h | exact (1) | T2:row5:col1, T2:row5:col2, T2:row5:col3, T2:row5:col4, T2:row5:col5 |
+| θ3 | `Q308` · Q3 | 0.62 |  |  |  |  | llm (0.6) | T2:row8:col1, T2:row8:col2, T2:row8:col4, T2:row8:col5 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -86,11 +84,17 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - table section residual_error: 'σ (%)' routed out of structural estimates ('Residual variability')
 - table section residual_error: 'ε-shrinkage (%)' routed out of structural estimates ('Residual variability')
 - column 'bias (%)' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
-- dropped unlinked row (NIL): 'θ1' — extend the ontology if this is a real PK parameter (source ['T2:row6:col1', 'T2:row6:col2', 'T2:row6:col4', 'T2:row6:col5', 'T2:row6:col6'])
-- dropped unlinked row (NIL): 'θ2' — extend the ontology if this is a real PK parameter (source ['T2:row7:col1', 'T2:row7:col2', 'T2:row7:col4', 'T2:row7:col5', 'T2:row7:col6'])
-- dropped diagnostic row 'ηCL -shrinkage (%)' → Q318 (shrinkage) — reported statistic, not a parameter
-- dropped diagnostic row 'ηQ -shrinkage (%)' → Q318 (shrinkage) — reported statistic, not a parameter
+- 'V1 (L)': column 'bias (%)' names a statistic — its '0.11' is not the estimate (kept '18.94')
+- 'V2 (L)': column 'bias (%)' names a statistic — its '0.59' is not the estimate (kept '5.12')
+- 'CL (L·h−1)': column 'bias (%)' names a statistic — its '0.12' is not the estimate (kept '8.29')
+- 'Q (L·h−1)': column 'bias (%)' names a statistic — its '0' is not the estimate (kept '0.10')
+- 'θ1': column 'bias (%)' names a statistic — its '0' is not the estimate (kept '0.58')
+- 'θ2': column 'bias (%)' names a statistic — its '-6.02' is not the estimate (kept '0.83')
+- 'θ3': column 'bias (%)' names a statistic — its '3.23' is not the estimate (kept '0.62')
+- routed 'θ1' → Q314 (omega_cov) to covariance — variability estimate, not a structural parameter
+- dropped unlinked row (NIL): 'θ2' — extend the ontology if this is a real PK parameter (source ['T2:row7:col1', 'T2:row7:col2', 'T2:row7:col4', 'T2:row7:col5'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=pemetrexed
+- structure disagreement: deterministic 2C vs LLM 3C — review compartment count
 - model equation 'θi = θ×exp(θCov)' not bound — neither LHS nor base term 'θ' linked to an ontology parameter
 
 **Extraction notes:**
@@ -130,30 +134,19 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 4 |  |
+| C0_has_structural_params | pass |  | 5 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['T2:row4:col1', 'T2:row4:col2', 'T2:row4:col3', 'T2:row4:col4', 'T2:row4:col5', 'T2:row4:col6'] |
-| C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['T2:row5:col1', 'T2:row5:col2', 'T2:row5:col3', 'T2:row5:col4', 'T2:row5:col5', 'T2:row5:col6'] |
-| C5_dimension_Q63 | pass | [length] ** 3 |  | ['T2:row2:col1', 'T2:row2:col2', 'T2:row2:col4', 'T2:row2:col5', 'T2:row2:col6'] |
-| C5_dimension_Q64 | pass | [length] ** 3 |  | ['T2:row3:col1', 'T2:row3:col2', 'T2:row3:col4', 'T2:row3:col5', 'T2:row3:col6'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 7.63 | ['T2:row4:col1', 'T2:row4:col2', 'T2:row4:col3', 'T2:row4:col4', 'T2:row4:col5', 'T2:row4:col6'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['T2:row4:col1', 'T2:row4:col2', 'T2:row4:col3', 'T2:row4:col4', 'T2:row4:col5'] |
+| C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['T2:row5:col1', 'T2:row5:col2', 'T2:row5:col3', 'T2:row5:col4', 'T2:row5:col5'] |
+| C5_dimension_Q63 | pass | [length] ** 3 |  | ['T2:row2:col1', 'T2:row2:col2', 'T2:row2:col4', 'T2:row2:col5'] |
+| C5_dimension_Q64 | pass | [length] ** 3 |  | ['T2:row3:col1', 'T2:row3:col2', 'T2:row3:col4', 'T2:row3:col5'] |
+| C5_unit_missing_Q308 | fail | [length] ** 3 / [time] |  | ['T2:row8:col1', 'T2:row8:col2', 'T2:row8:col4', 'T2:row8:col5'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 8.29 | ['T2:row4:col1', 'T2:row4:col2', 'T2:row4:col3', 'T2:row4:col4', 'T2:row4:col5'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 7.63 L/h | ['T2:row4:col1', 'T2:row4:col2', 'T2:row4:col3', 'T2:row4:col4', 'T2:row4:col5', 'T2:row4:col6'] |
-| C9_phys_window_Q63 | pass | volume within physiological range | 17.5 L | ['T2:row2:col1', 'T2:row2:col2', 'T2:row2:col4', 'T2:row2:col5', 'T2:row2:col6'] |
-| C9_phys_window_Q64 | pass | volume within physiological range | 3.86 L | ['T2:row3:col1', 'T2:row3:col2', 'T2:row3:col4', 'T2:row3:col5', 'T2:row3:col6'] |
-
-**Reviewer per-scenario checks:**
-
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=pemetrexed) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.462 (6 of 13 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.462 | cross-check contradicted by a second reader: verdict disputed; agreement 0.462 (6 of 13 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 8.29 L/h | ['T2:row4:col1', 'T2:row4:col2', 'T2:row4:col3', 'T2:row4:col4', 'T2:row4:col5'] |
+| C9_phys_window_Q63 | pass | volume within physiological range | 18.9 L | ['T2:row2:col1', 'T2:row2:col2', 'T2:row2:col4', 'T2:row2:col5'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 5.12 L | ['T2:row3:col1', 'T2:row3:col2', 'T2:row3:col4', 'T2:row3:col5'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -169,67 +162,20 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_pemetrexed/Pemetrexed_Cao2022_reference/Pemetrexed_Cao2022_reference_modelica.zip" download>Pemetrexed_Cao2022_reference_modelica.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_pemetrexed/Pemetrexed_Cao2022_reference/Pemetrexed_Cao2022_reference_fmi.zip" download>Pemetrexed_Cao2022_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_2C.fmu" download>PK_2C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_pemetrexed/Pemetrexed_Cao2022_reference/Pemetrexed_Cao2022_reference_matlab.zip" download>Pemetrexed_Cao2022_reference_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_pemetrexed/Pemetrexed_Cao2022_reference/Pemetrexed_Cao2022_reference_matlab_simbio.zip" download>Pemetrexed_Cao2022_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_pemetrexed/Pemetrexed_Cao2022_reference/Pemetrexed_Cao2022_reference_sbml.zip" download>Pemetrexed_Cao2022_reference_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_pemetrexed/Pemetrexed_Cao2022_reference/Pemetrexed_Cao2022_reference_cellml.zip" download>Pemetrexed_Cao2022_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p>No model archives available.</p>
 </div></div>
-
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | compound | `MM` | 0.4274 | kg/mol |
-| input | dosing | `F` | 1 | 1 |
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 1e-05 | kg |
-| input | model | `Cl` | 2.119e-06 | m3/s |
-| input | model | `VdPerKg` | 0.0002504 | m3/kg |
-| input | model | `VdpPerKg` | 5.514e-05 | m3/kg |
-| input | model | `k12` | 2.222e-08 | m3/s |
-| input | model | `k21` | 2.222e-08 | m3/s |
-| input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
-
-## Tested with
-
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
-
-## How to cite
-
-**Source paper** (the parameters are its): Cao P, Guo W, Wang J, Wu S, Huang Y, Wang Y et al. Population pharmacokinetic study of pemetrexed in chinese primary advanced non-small cell lung carcinoma patients. Frontiers in pharmacology 13:954242 (2022). [doi:10.3389/fphar.2022.954242](https://doi.org/10.3389/fphar.2022.954242)
-
-**This record:** Pharmacolibrary, model `Pemetrexed_Cao2022_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_pemetrexed/Pemetrexed_Cao2022_reference>
-
-```bibtex
-@misc{pharmacolibrary_PemetrexedCao2022reference,
-  title  = {{Pharmacolibrary model Pemetrexed_Cao2022_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_pemetrexed/Pemetrexed_Cao2022_reference},
-  note   = {Parameters from doi:10.3389/fphar.2022.954242},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: intravenous** — 10 mg infusion over 10 min, single dose. _The paper's dose was not captured; the simulator's default is used._
-
-<dbs-fmusim paramsurl="drugs/drug_pemetrexed/Pemetrexed_Cao2022_reference/Pemetrexed_Cao2022_reference_params.json" metaurl="assets/fmu/PK_2C.vr.json" wasmurl="assets/fmu/PK_2C.js" controlsurl="drugs/drug_pemetrexed/Pemetrexed_Cao2022_reference/Pemetrexed_Cao2022_reference_sim_controls.json"></dbs-fmusim>
-
-<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C` · parameters `Pemetrexed_Cao2022_reference_params.json` · controls `Pemetrexed_Cao2022_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
+_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
 
 <div class="pk-tab-end"></div>
 

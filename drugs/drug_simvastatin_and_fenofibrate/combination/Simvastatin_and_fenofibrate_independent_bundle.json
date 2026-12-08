@@ -1,0 +1,138 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Simvastatin_and_fenofibrate_independent",
+ "combination": "drug_simvastatin_and_fenofibrate",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 4,
+   "dose_mg": 20.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_simvastatin",
+   "drugbank_id": "DB00641",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Simvastatin_Kaleem2018_simvastatin_20_mg_alone",
+   "molar_mass_kg_per_mol": 0.4185662,
+   "name": "simvastatin",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_simvastatin/Simvastatin_Kaleem2018_simvastatin_20_mg_alone",
+   "paramsurl": "drugs/drug_simvastatin_and_fenofibrate/combination/Simvastatin_Kaleem2018_simvastatin_20_mg_alone_params.json",
+   "population": "healthy adult male subjects",
+   "record_key": "Kaleem_2018::simvastatin_20_mg_alone",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": "Simvastatin_Kaleem2018_simvastatin_20_mg_with_clarithromycin",
+   "selection_reason": "ranked first: needs_review, healthy adult male subjects, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  },
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 250.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_fenofibrate",
+   "drugbank_id": "DB01039",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Fenofibrate_Back2018_reference",
+   "molar_mass_kg_per_mol": 0.318753,
+   "name": "fenofibrate",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_fenofibrate/Fenofibrate_Back2018_reference",
+   "paramsurl": "drugs/drug_simvastatin_and_fenofibrate/combination/Fenofibrate_Back2018_reference_params.json",
+   "population": "healthy adults",
+   "record_key": "Back_2018::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: needs_review, healthy adults, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  }
+ ],
+ "generic_name": "simvastatin and fenofibrate",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "CYP2C8",
+    "drug_a": "fenofibrate",
+    "drug_b": "simvastatin",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor"
+    ],
+    "roles_b": [
+     "inhibitor",
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "CYP2C19",
+    "drug_a": "fenofibrate",
+    "drug_b": "simvastatin",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "CES1",
+    "drug_a": "fenofibrate",
+    "drug_b": "simvastatin",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "inhibitor"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "ABCB11",
+    "drug_a": "fenofibrate",
+    "drug_b": "simvastatin",
+    "kind": "shared_substrate",
+    "roles_a": [
+     "substrate"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 86400.0,
+ "warnings": [
+  "population differs: healthy adult male subjects vs healthy adults",
+  "doses not from the product label: simvastatin paper, fenofibrate paper",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): ABCB11, CES1, CYP2C19, CYP2C8",
+  "needs review: simvastatin, fenofibrate"
+ ],
+ "weight_kg": 70.0
+}

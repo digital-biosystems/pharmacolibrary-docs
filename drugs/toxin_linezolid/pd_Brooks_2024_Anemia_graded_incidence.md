@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The provided text describes a model relating linezolid pharmacokinetic exposure (mg/L × h) to the graded incidence of anemia using a categorical framework, but the specific mechanistic relationship is not defined. Key pharmacodynamic parameters such as Imax, IC50, EC50, Emax, kin, kout, ke0, or gamma are not stated in the available excerpts.
+> The mechanism of linezolid's effect on graded anemia incidence is not described in the provided paper excerpts. No potency or rate values are available to summarize the pharmacodynamic relationship.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Brooks_2024`
 - **model family:** `categorical`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blinezolid%5D%20pd_Brooks_2024_Anemia_graded_incidence&body=Drug%3A%20linezolid%0ARecord%3A%20pd_Brooks_2024_Anemia_graded_incidence%0APaper%3A%20Brooks_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_linezolid/pd_Brooks_2024_Anemia_graded_incidence%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blinezolid%5D%20pd_Brooks_2024_Anemia_graded_incidence&amp;body=Drug%3A%20linezolid%0ARecord%3A%20pd_Brooks_2024_Anemia_graded_incidence%0APaper%3A%20Brooks_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_linezolid%2Fpd_Brooks_2024_Anemia_graded_incidence%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Linezolid](drugs/toxin_linezolid/)</sub>

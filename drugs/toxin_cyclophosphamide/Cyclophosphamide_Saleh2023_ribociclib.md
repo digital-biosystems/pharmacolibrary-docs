@@ -31,6 +31,8 @@ Saleh MAA, Gülave B, Campagne O, Stewart CF, Elassaiss-Schaap J, de Lange ECM. 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_cyclophosphamide k41_cyclophosphamide qb_cyclophosphamide km_cyclophosphamide kp_cyclophosphamide css_ratio_cyclophosphamide fu_cyclophosphamide cl_cyclophosphamide q_cyclophosphamide v1_cyclophosphamide v2_cyclophosphamide kabs_cyclophosphamide"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | [28] | MW | 360 |  |  |
@@ -45,6 +47,8 @@ Saleh MAA, Gülave B, Campagne O, Stewart CF, Elassaiss-Schaap J, de Lange ECM. 
 | Central compartment volume (ml) | V1 | 18.53 | ml | 0 (None% RSE) |
 | Peripheral compartment volume (ml) | V2 | 1.77 | ml | 0 (None% RSE) |
 | K a | kabs | 0.773 | day -1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_cyclophosphamide/Cyclophosphamide_Saleh2023_ribociclib/Cyclophosphamide_Saleh2023_ribociclib_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -197,5 +201,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcyclophosphamide%5D%20Cyclophosphamide_Saleh2023_ribociclib&body=Drug%3A%20cyclophosphamide%0ARecord%3A%20Cyclophosphamide_Saleh2023_ribociclib%0APaper%3A%20Saleh_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_cyclophosphamide/Cyclophosphamide_Saleh2023_ribociclib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcyclophosphamide%5D%20Cyclophosphamide_Saleh2023_ribociclib&amp;body=Drug%3A%20cyclophosphamide%0ARecord%3A%20Cyclophosphamide_Saleh2023_ribociclib%0APaper%3A%20Saleh_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_cyclophosphamide%2FCyclophosphamide_Saleh2023_ribociclib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 05:24 UTC</sub>

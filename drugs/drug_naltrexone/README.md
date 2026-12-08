@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A08A&quot;,&quot;href&quot;:&quot;atc/A08A.md&quot;},{&quot;label&quot;:&quot;naltrexone&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Naltrexone_Pastoor2014_reference&quot;,&quot;label&quot;:&quot;Pastoor_2014_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_naltrexone/Naltrexone_Pastoor2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # naltrexone
 
@@ -20,13 +21,19 @@ Naltrexone is an opioid antagonist used to manage alcohol and opioid use disorde
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| naltrexone | parent | 341.401 | C20H23NO4 | DrugBank | [5360515](https://pubchem.ncbi.nlm.nih.gov/compound/5360515) | Dunbar_2007, Li_1996, Reuning_1979 |
+| naltrexone | parent | 341.401 | C20H23NO4 | DrugBank | [5360515](https://pubchem.ncbi.nlm.nih.gov/compound/5360515) | Dunbar_2007, Li_1996, Pastoor_2014_ACoP, Reuning_1979 |
 | 6beta-naltrexol | metabolite | 343.423 | C20H25NO4 | PubChem | [631219](https://pubchem.ncbi.nlm.nih.gov/compound/631219) | Dunbar_2007 |
 | naltrexone glucuronide | metabolite | — (mass units only) | — | — | — | — |
 
+## Start here
+
+> **Pastoor_2014_ACoP_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy volunteers, n = 24. [Run it in the simulator](drugs/drug_naltrexone/Naltrexone_Pastoor2014_reference.md?tab=Simulation) · [record](drugs/drug_naltrexone/Naltrexone_Pastoor2014_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Dunbar_2007 · CL</text><circle cx="241.1" cy="30.0" r="4" fill="#ef6c00"><title>Dunbar_2007 · CL: 140 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Reuning_1979 · CL ·/kg</text><circle cx="340.3" cy="46.0" r="4" fill="#ef6c00"><title>Reuning_1979 · CL ·/kg: 268.8 L/h</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">1</text><line x1="306.7" y1="18" x2="306.7" y2="90" stroke="#ddd"/><text x="306.7" y="104" font-size="10" text-anchor="middle">10</text><line x1="423.3" y1="18" x2="423.3" y2="90" stroke="#ddd"/><text x="423.3" y="104" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Pastoor_2014_ACoP · CL</text><circle cx="305.6" cy="30.0" r="4" fill="#ef6c00"><title>Pastoor_2014_ACoP · CL: 9.79 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Dunbar_2007 · CL</text><circle cx="440.4" cy="46.0" r="4" fill="#ef6c00"><title>Dunbar_2007 · CL: 140 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Reuning_1979 · CL ·/kg</text><circle cx="473.4" cy="62.0" r="4" fill="#ef6c00"><title>Reuning_1979 · CL ·/kg: 268.8 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Pastoor_2014_ACoP · CL/F</text><circle cx="225.1" cy="78.0" r="4" fill="#ef6c00"><title>Pastoor_2014_ACoP · CL/F: 2 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Dunbar_2007 · V</text><circle cx="466.5" cy="30.0" r="4" fill="#ef6c00"><title>Dunbar_2007 · V: 38 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Pastoor_2014_ACoP · V1</text><circle cx="242.7" cy="46.0" r="4" fill="#ef6c00"><title>Pastoor_2014_ACoP · V1: 2 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -35,6 +42,7 @@ Naltrexone is an opioid antagonist used to manage alcohol and opioid use disorde
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Dunbar_2007_reference](drugs/drug_naltrexone/Naltrexone_Dunbar2007_reference.md) | — | parent + metabolite (no model) | 3 | Dunbar JL et al., Population pharmacokinetics of extended…, Journal of studies on alcoh… (2007) | [10.15288/jsad.2007.68.862](https://doi.org/10.15288/jsad.2007.68.862) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Pastoor_2014_ACoP_reference](drugs/drug_naltrexone/Naltrexone_Pastoor2014_reference.md) | ▶ model + simulator | 2-compartment, oral | 5 | Devin Pastoor et al., A Population Pharmacokinetic Model Char… (2014) | — |
 | <span class="pk-rf" hidden data-species="dog" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Reuning_1979_reference](drugs/drug_naltrexone/Naltrexone_Reuning1979_reference.md) | — | 1-compartment (no model) | 2 | Reuning RH et al., Plasma naltrexone kinetics after intrav…, Journal of pharmaceutical s… (1979) | [10.1002/jps.2600680405](https://doi.org/10.1002/jps.2600680405) |
 | <span class="pk-rf" hidden data-species="dog" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Li_1996_reference](drugs/drug_naltrexone/Naltrexone_Li1996_reference.md) | — | parent + metabolite (no model) | 1 | Li H et al., [Pharmacokinetics of naltrexone hydroch…, Yao xue xue bao = Acta phar… (1996) | — |
 
@@ -58,27 +66,24 @@ Naltrexone is an opioid antagonist used to manage alcohol and opioid use disorde
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 20:59 | 21:29 | 2/1/0 | 3/0/0 | 0/0/0 | 502,629/53,217 | ollama / qwen3.8:27b-mtp-q8_0 | 23 | 9/5 | 14/0 | 0 |
+| 2026-12-07 19:45 | 0:27 | 3/1/0 | 3/0/0 | 0/0/0 | 7,356/3,374 | einfracz / qwen3.8-27b | 23 | 9/5 | 14/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 72 matched, 60 returned
-- **screened:** 4  ·  **relevant:** 4
-- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
+- **screened:** 5  ·  **relevant:** 5
+- **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Dunbar_2007.pdf` | Dunbar JL et al., Population pharmacokinetics of extended…, Journal of studies on alcoh… (2007) | popPK | 10 | [10.15288/jsad.2007.68.862](https://doi.org/10.15288/jsad.2007.68.862) | [17960304](https://pubmed.ncbi.nlm.nih.gov/17960304) | The abstract explicitly reports quantitative population pharmacokinetic parameters (CL, V) for naltrexone and its metabolite in humans. |
-| `Li_1996.pdf` | Li H et al., [Pharmacokinetics of naltrexone hydroch…, Yao xue xue bao = Acta phar… (1996) | popPK | 10 |  | [9208648](https://pubmed.ncbi.nlm.nih.gov/9208648) | The study reports quantitative PK parameters (half-lives, bioavailability, compartmental model fit) for naltrexone in dogs, with specific numeric values provided in the abstract. |
-| `Reuning_1979.pdf` | Reuning RH et al., Plasma naltrexone kinetics after intrav…, Journal of pharmaceutical s… (1979) | popPK | 10 | [10.1002/jps.2600680405](https://doi.org/10.1002/jps.2600680405) | [108382](https://pubmed.ncbi.nlm.nih.gov/108382) | The abstract explicitly reports quantitative pharmacokinetic parameters including total body clearance (51-55 ml/min/kg in dogs, 64 ml/min/kg in monkeys) and terminal half-life (7.8 hr in monkeys) for naltrexone. |
-| `Yun_2007.pdf` | Yun HY et al., Simultaneous analysis of naltrexone and…, Talanta (2007) | popPK | 9 | [10.1016/j.talanta.2006.07.035](https://doi.org/10.1016/j.talanta.2006.07.035) | [19071491](https://pubmed.ncbi.nlm.nih.gov/19071491) | The study describes a parent-metabolite PK model for naltrexone in humans, but the specific numeric parameter values are not present in the provided evidence. |
+| `Pastoor_2014_ACoP.pdf` | Devin Pastoor et al., A Population Pharmacokinetic Model Char… (2014) | popPK | 10 |  |  | The paper provides a population pharmacokinetic model for naltrexone (VIVITROL) in humans with explicit numeric values for clearance (CL), volume (Vc, Vp), and intercompartmental clearance (Q) in the results section. |
 
-<sub>queue written 2026-10-04 20:41 UTC</sub>
+<sub>queue written 2026-12-07 19:45 UTC</sub>
 
 ## Screened and excluded
 
@@ -167,4 +172,4 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnaltrexone%5D&amp;body=Drug%3A%20naltrexone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_naltrexone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-04 20:41 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 19:45 UTC</sub>

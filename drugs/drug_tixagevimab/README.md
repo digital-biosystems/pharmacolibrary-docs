@@ -37,7 +37,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 15:07 | 8:15 | 0/0/0 | 2/1/0 | 0/0/0 | 316,117/4,322 | einfracz / qwen3.8-27b | 29 | 4/22 | 29/0 | 0 |
+| 2026-12-07 07:30 | 0:00 | 0/0/0 | 2/1/0 | 0/0/0 | 1,796/78 | einfracz / qwen3.8-27b | 29 | 4/22 | 29/0 | 0 |
 
 ## Coverage
 
@@ -66,6 +66,7 @@ _not available_
 | PGx | Huygens_2024 | not_relevant | 0 | 0 | The paper reports clinical and virological outcomes of monoclonal antibody therapy in immunocompromised patients but does not contain pharmacokinetic data or investigate human genetic variants affecting drug metabolism or response. |
 | popPK | Jansen_2026 | irrelevant | 0 | 0 | The study evaluates the pharmacokinetics of rimteravimab (XVR011), a different antibody drug, and mentions tixagevimab only as a background comparator. |
 | PGx | Jiménez_2026 | not_relevant | 0 | 0 | The paper reports on clinical outcomes and viral evolution of prolonged SARS-CoV-2 infection, noting viral mutations in tixagevimab epitopes, but does not report any pharmacokinetic or pharmacodynamic parameters (e.g., exposure levels, binding affinity, clearance) altered by a human gene variant. |
+| popPK | Kekic_2024_PAGE | irrelevant | 2 | 0 | The paper is a methodology study on machine learning for covariate selection using tixagevimab data as a validation set, but it does not report quantitative PK parameter values (CL, V, etc.) for the drug. |
 | popPK | Kekic_2026 | irrelevant | 2 | 0 | The paper applies a machine learning method to select covariates for tixagevimab but does not report any quantitative population PK parameter values (e.g., CL, V, ka estimates). |
 | popPK | Li_2023 | irrelevant | 0 | 0 | The study evaluates the pharmacokinetics of a different monoclonal antibody (HFB30132A), not tixagevimab. |
 | PGx | Li_2025 | not_relevant | 0 | 0 | The paper is a standard Phase 1 safety and PK study in a specific population (healthy Chinese adults) and does not investigate the impact of specific genetic variants or genotypes on drug pharmacokinetics or pharmacodynamics. |
@@ -87,5 +88,5 @@ _not available_
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btixagevimab%5D&body=Drug%3A%20tixagevimab%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_tixagevimab/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btixagevimab%5D&amp;body=Drug%3A%20tixagevimab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tixagevimab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

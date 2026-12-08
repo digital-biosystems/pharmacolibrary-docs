@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The record indicates that ethephon inhibits plasma butyrylcholinesterase activity, but the paper excerpts are unavailable. Consequently, the specific mechanism (e.g., direct inhibition versus effect compartment) and key potency or rate parameters are not described in the provided text.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Haux_2000`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

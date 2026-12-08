@@ -41,7 +41,7 @@ Trocóniz IF, Tillmann C, Liesenfeld KH, Schäfer HG, Stangier J. Population pha
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.222). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.364). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,7 +55,7 @@ Trocóniz IF, Tillmann C, Liesenfeld KH, Schäfer HG, Stangier J. Population pha
 
 A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — dabigatran etexilate: CLm/F 70.9 L/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has dabigatran etexilate, the second reading unknown; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of bibr 953 zw plasma concentrations: this record has none, the second reading 4604; it also differs on 6 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -90,12 +90,12 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.222 (2/9 fields) | 7 |
+| `gpt-oss-120b` | partly confirmed | 0.364 (4/11 fields) | 7 |
 
 <details><summary>7 field discrepancies</summary>
 
@@ -105,9 +105,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | `gpt-oss-120b` | `parameters[cl/f on days 0 and 1]` | 70.87 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[cl/f]` |  | 70.87 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[creatinine clearance]` |  | 76.16 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[dose]` |  | 12.5 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | dabigatran etexilate | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | dabigatran | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[dose of bibr 1048]` |  | 12.5 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[gastrin]` |  | 34.58 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[p]` |  | .001 | only_one_extracted |
 
 </details>
 

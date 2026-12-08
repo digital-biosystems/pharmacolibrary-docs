@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01X&quot;,&quot;href&quot;:&quot;atc/L01X.md&quot;},{&quot;label&quot;:&quot;venetoclax&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/&quot;},{&quot;label&quot;:&quot;Alimpertis_2026_PAGE_3 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Venetoclax_Liu2026_reference&quot;,&quot;label&quot;:&quot;Liu_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Liu2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_deng_201915&quot;,&quot;label&quot;:&quot;Zhao_2024_deng_201915&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_deng_201915.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_gong_202316&quot;,&quot;label&quot;:&quot;Zhao_2024_gong_202316&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_gong_202316.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_jones_201611&quot;,&quot;label&quot;:&quot;Zhao_2024_jones_201611&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_jones_201611.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_minocha_201817&quot;,&quot;label&quot;:&quot;Zhao_2024_minocha_201817&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_minocha_201817.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_samineni_2022a18&quot;,&quot;label&quot;:&quot;Zhao_2024_samineni_2022a18&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_samineni_2022a18.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_samineni_2022b19&quot;,&quot;label&quot;:&quot;Zhao_2024_samineni_2022b19&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_samineni_2022b19.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Dave_2019_B_lymphocytes&quot;,&quot;label&quot;:&quot;Dave_2019 \u00b7 B-lymphocytes&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/pd_Dave_2019_B_lymphocytes.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Venetoclax_Liu2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Liu_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Liu2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Liu2026_reference&quot;,&quot;label&quot;:&quot;Liu_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Liu2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Yang2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Yang_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Yang2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhao_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Dave2019_reference&quot;,&quot;label&quot;:&quot;Dave_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Dave2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_deng_201915&quot;,&quot;label&quot;:&quot;Zhao_2024_deng_201915&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_deng_201915.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_gong_202316&quot;,&quot;label&quot;:&quot;Zhao_2024_gong_202316&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_gong_202316.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_jones_201611&quot;,&quot;label&quot;:&quot;Zhao_2024_jones_201611&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_jones_201611.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_minocha_201817&quot;,&quot;label&quot;:&quot;Zhao_2024_minocha_201817&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_minocha_201817.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_samineni_2022a18&quot;,&quot;label&quot;:&quot;Zhao_2024_samineni_2022a18&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_samineni_2022a18.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_samineni_2022b19&quot;,&quot;label&quot;:&quot;Zhao_2024_samineni_2022b19&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_samineni_2022b19.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Dave_2019_B_lymphocytes&quot;,&quot;label&quot;:&quot;Dave_2019 \u00b7 B-lymphocytes&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/pd_Dave_2019_B_lymphocytes.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # venetoclax — `Venetoclax_Alimpertis2026_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Only clearance was extracted — no volume; parameter(s) whose unit cannot belong to their code left out: 'C(0)= (Dose/V)iv' 0.0198 μg/mL ≠ Q86.
 
-<div class="pk-model-meta" hidden drug="venetoclax" model-id="Venetoclax_Alimpertis2026_reference" status="rejected" stale="false" population="healthy volunteers" measured-compound="venetoclax" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="venetoclax" model-id="Venetoclax_Alimpertis2026_reference" status="needs_review" stale="false" population="healthy volunteers" measured-compound="venetoclax" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Nikos Alimpertis, Athanasios Tsekouras, Panos Macheras. Finite Pharmacokinetics (FTPK) software: Strategic Acceleration of Oral Drug Development via Single-Point IV Pharmacokinetic Profiling. PAGE 34 (2026) (2026).
@@ -26,26 +26,25 @@ Nikos Alimpertis, Athanasios Tsekouras, Panos Macheras. Finite Pharmacokinetics 
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="equation_variable_venetoclax c0_venetoclax tau_interdialytic_venetoclax kel_venetoclax k12_venetoclax k21_venetoclax 1_venetoclax fab_venetoclax"></div>
+<div class="pk-prov-rows" hidden data-keys="tau_interdialytic_venetoclax kel_venetoclax k12_venetoclax k21_venetoclax 1_venetoclax fab_venetoclax kabs_venetoclax"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| Fip | equation variable | 1.1 | ip-iv |
-| C(0)= (Dose/V)iv | C0 | 0.0198 | μg/mL |
 | τ | tau_interdialytic | 3.8 | h |
 | k10 | kel | 0.011 | h-1 |
 | k12 | k12 | 0.066 | h-1 |
 | k21 | k21 | 0.016 | h-1 |
 | α | λ1 | 0.2 | h-1 |
 | F(%) | Fab | 1.1 | % |
+| ka value | kabs | 0.16 | /h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_venetoclax/Venetoclax_Alimpertis2026_reference/Venetoclax_Alimpertis2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.714). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.714). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,22 +54,25 @@ Nikos Alimpertis, Athanasios Tsekouras, Panos Macheras. Finite Pharmacokinetics 
 
 ### Reviewer guidance
 
+**Only clearance was extracted — no volume; parameter(s) whose unit cannot belong to their code left out: 'C(0)= (Dose/V)iv' 0.0198 μg/mL ≠ Q86.**
+
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — venetoclax: tau_interdialytic 3.8 h, kel 0.011 h-1, k12 0.066 h-1, k21 0.016 h-1, λ1 0.2 h-1, Fab 1.1 %, kabs 0.16 /h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of c: this record has none, the second reading 0.0198; it also differs on 3 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| Fip | `Q900` · equation variable | 1.1 | ip-iv |  |  | ip·iv | llm (0.6) | Alimpertis_2026_PAGE_3:abstract, Alimpertis_2026_PAGE_3:abstract |
-| C(0)= (Dose/V)iv | `Q86` · C0 | 0.0198 | μg/mL |  |  | µg/ml | llm (0.6) | Alimpertis_2026_PAGE_3:abstract |
 | τ | `Q362` · tau_interdialytic | 3.8 | h | 1.368e+04 | s | h | llm (0.6) | Alimpertis_2026_PAGE_3:abstract |
 | k10 | `Q47` · kel | 0.011 | h-1 | 3.056e-06 | 1/s | 1/h | exact (1) | Alimpertis_2026_PAGE_3:abstract |
 | k12 | `Q301` · k12 | 0.066 | h-1 | 1.833e-05 | 1/s | 1/h | exact (1) | Alimpertis_2026_PAGE_3:abstract |
 | k21 | `Q302` · k21 | 0.016 | h-1 | 4.444e-06 | 1/s | 1/h | exact (1) | Alimpertis_2026_PAGE_3:abstract |
 | α | `Q67` · λ1 | 0.2 | h-1 | 5.556e-05 | 1/s | 1/h | exact (1) | Alimpertis_2026_PAGE_3:abstract |
 | F(%) | `Q40` · Fab | 1.1 | % |  |  |  | exact (1) | Alimpertis_2026_PAGE_3:abstract, Alimpertis_2026_PAGE_3:abstract |
+| ka value | `Q49` · kabs | 0.16 | /h | 4.444e-05 | 1/s | 1/h | review_gapfill (0.7) | Liu_2026:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -80,18 +82,22 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 ## Departures & gaps
 
 **Interpretation flags:**
-- unit_dimension_unknown: 'ip-iv' (equation variable)
+- dropped unlinked row (NIL): 'Fip' — extend the ontology if this is a real PK parameter (source ['Alimpertis_2026_PAGE_3:abstract', 'Alimpertis_2026_PAGE_3:abstract'])
 - unit_dimension_mismatch: 'C(0)= (Dose/V)iv' → Q86 (unit '[mass] / [length] ** 3' vs ontology '[mass] * [time] / [length] ** 3') — route to review
+- 'C(0)= (Dose/V)iv' left out of the parameters: its unit 'μg/mL' cannot be Q86 (C0) — see dimension_conflicts
 - dropped unlinked row (NIL): '(FD/V)' — extend the ontology if this is a real PK parameter (source ['Alimpertis_2026_PAGE_3:abstract'])
 - dropped duplicate Q47 ('β', value 0.02) — already have one for this compound
-- unit_dimension_unknown: 'null' (equation variable)
-- dropped duplicate Q900 ('R2', value 0.995) — already have one for this compound
+- dropped unlinked row (NIL): 'R2' — extend the ontology if this is a real PK parameter (source ['Alimpertis_2026_PAGE_3:abstract'])
 - dropped unlinked row (NIL): 'χ2' — extend the ontology if this is a real PK parameter (source ['Alimpertis_2026_PAGE_3:abstract'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=venetoclax
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- structure disagreement: deterministic 1C vs LLM 3C — review compartment count
+- structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - status held at "Needs review" — not promoted
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- skipped review gap-fill of CL: primary's parameterization (rate-constant / ka-only) does not use it
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
+- gap-filled Q49 (kabs) from Liu_2026's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Alimpertis_2026_PAGE_3_metadata.yaml (14 record(s)); values are summary statistics, not a fitted model
@@ -126,15 +132,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 7 |  |
+| C0_has_structural_params | pass |  | 6 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q301 | pass | 1 / [time] |  | ['Alimpertis_2026_PAGE_3:abstract'] |
 | C5_dimension_Q302 | pass | 1 / [time] |  | ['Alimpertis_2026_PAGE_3:abstract'] |
 | C5_dimension_Q362 | pass | [time] |  | ['Alimpertis_2026_PAGE_3:abstract'] |
 | C5_dimension_Q47 | pass | 1 / [time] |  | ['Alimpertis_2026_PAGE_3:abstract'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Liu_2026:review'] |
 | C5_dimension_Q67 | pass | 1 / [time] |  | ['Alimpertis_2026_PAGE_3:abstract'] |
-| C5_dimension_Q86 | fail | [mass] * [time] / [length] ** 3 | μg/mL ([mass] / [length] ** 3) | ['Alimpertis_2026_PAGE_3:abstract'] |
 | C8_topology | pass |  |  |  |
 
 <details class="legend">
@@ -147,9 +153,20 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

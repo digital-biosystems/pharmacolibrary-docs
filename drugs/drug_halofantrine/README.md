@@ -47,7 +47,7 @@ Halofantrine is an antimalarial medication indicated for the treatment of malari
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 22:11 | 0:04 | 0/2/0 | 1/0/0 | 0/0/0 | 4,096/171 | einfracz / qwen3.8-27b | 2 | 1/1 | 2/0 | 0 |
+| 2026-12-07 17:58 | 0:01 | 0/2/0 | 1/0/0 | 0/0/0 | 4,163/110 | einfracz / qwen3.8-27b | 2 | 1/1 | 2/0 | 0 |
 
 ## Coverage
 
@@ -65,6 +65,7 @@ Halofantrine is an antimalarial medication indicated for the treatment of malari
 | PGx | Krishna_1993 | not_relevant | 0 | 0 | The study evaluates the pharmacokinetics of halofantrine in malaria patients but does not assess any genetic variants or genotypes. |
 | popPK | Philipps_1998 | irrelevant | 0 | 0 | This is an in-vitro parasite susceptibility study reporting EC50 values for Plasmodium falciparum, not a pharmacokinetic study of the drug. |
 | PGx | Philipps_1998 | not_relevant | 0 | 0 | The paper describes in vitro drug susceptibility of Plasmodium falciparum, not the effect of human genetic variants on pharmacokinetic or pharmacodynamic parameters. |
+| popPK | Polak_2017_PAGE_2 | irrelevant | 4 | 2 | The study uses a simple empirical two-compartmental model to fit clinical plasma concentration data for cardiac safety prediction, but does not report the specific quantitative PK parameter values (CL, V, etc.) derived from that fit. |
 
 
 </details>

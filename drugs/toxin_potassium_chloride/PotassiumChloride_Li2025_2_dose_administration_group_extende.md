@@ -31,6 +31,8 @@ Li X, Qu M, Li H, Li T. Plasma pharmacokinetics of the combination of potassium 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="c0_plasma_potassium tmax_plasma_potassium cmax_plasma_potassium ct_plasma_potassium kabs_plasma_potassium t1_2z_plasma_potassium auc_plasma_potassium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | C0(mmol/L) | C0 | 3.56 | mmol/L |
@@ -40,6 +42,8 @@ Li X, Qu M, Li H, Li T. Plasma pharmacokinetics of the combination of potassium 
 | Ka(per hour) | kabs | 0.37 | per hour |
 | t1/2(h) | t1/2z | 13.53 | h |
 | AUClimit(mmol·h/L) | AUC | 106.89 | mmol·h/L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_potassium_chloride/PotassiumChloride_Li2025_2_dose_administration_group_extende/PotassiumChloride_Li2025_2_dose_administration_group_extende_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -161,5 +165,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpotassium_chloride%5D%20PotassiumChloride_Li2025_2_dose_administration_group_extende&body=Drug%3A%20potassium_chloride%0ARecord%3A%20PotassiumChloride_Li2025_2_dose_administration_group_extende%0APaper%3A%20Li_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_potassium_chloride/PotassiumChloride_Li2025_2_dose_administration_group_extende%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpotassium_chloride%5D%20PotassiumChloride_Li2025_2_dose_administration_group_extende&amp;body=Drug%3A%20potassium_chloride%0ARecord%3A%20PotassiumChloride_Li2025_2_dose_administration_group_extende%0APaper%3A%20Li_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_potassium_chloride%2FPotassiumChloride_Li2025_2_dose_administration_group_extende%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 17:24 UTC</sub>

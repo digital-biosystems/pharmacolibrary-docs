@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record was rejected due to unit dimension mismatches on structural parameters and missing values for several distribution rate constants.
 
 <div class="pk-model-meta" hidden drug="Prochloraz" model-id="Prochloraz_Ly2025_reference" status="rejected" stale="false" population="female zebrafish" measured-compound="Prochloraz" parameterization="mechanistic" topology="1C"></div>
 
@@ -56,9 +56,13 @@ Ly TK, Chadili E, Palluel O, Le Menach K, Budzinski H, Tebby C et al. PBK-TD mod
 
 ### Reviewer guidance
 
+**The record was rejected due to unit dimension mismatches on structural parameters and missing values for several distribution rate constants.**
+
+Specific parameters, including one with a unit of 1/d and another with pmol/mL, showed dimension conflicts with their expected mass-based units. Additionally, the second reader identified multiple parameters as missing values in this record, while the current record contained values for different identifiers like a 141.5 1/d parameter and a 2.6E-2 pmol/mL parameter. These inconsistencies prevented the calculation of valid SI values for the model structure. Extracted — prochloraz: kel 21.5 1/d, Km 0.52 pmol/mL, Vmax 21.5 pmol/d/mL, E 1.87 ml/pmol/d, Q 142 1/d, Kp 0.026 pmol/mL.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of k1_e2er_brain: this record has none, the second reading 2.72; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

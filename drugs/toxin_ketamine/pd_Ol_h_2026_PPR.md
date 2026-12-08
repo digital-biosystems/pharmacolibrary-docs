@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper describes ketamine administered systemically as a dose, reporting no significant differences in paired-pulse ratio between ketamine and vehicle groups in both wild-type and GluN2D knockout mice. The mechanism underlying ketamine's effect on this response is not specified, and the provided excerpts attribute presynaptic modulation mechanisms to GluN2D agonists or antagonists rather than ketamine.
+> The paper does not describe a pharmacodynamic mechanism by which ketamine acts on the paired-pulse ratio (PPR), reporting instead that there were no significant differences between vehicle and ketamine groups in PPR. Consequently, no potency or rate parameters are provided for a ketamine-PPR model.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Oláh_2026`
 - **model family:** `unknown`
@@ -50,6 +50,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -61,5 +62,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bketamine%5D%20pd_Ol_h_2026_PPR&body=Drug%3A%20ketamine%0ARecord%3A%20pd_Ol_h_2026_PPR%0APaper%3A%20Ol%C3%A1h_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ketamine/pd_Ol_h_2026_PPR%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bketamine%5D%20pd_Ol_h_2026_PPR&amp;body=Drug%3A%20ketamine%0ARecord%3A%20pd_Ol_h_2026_PPR%0APaper%3A%20Ol%C3%A1h_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ketamine%2Fpd_Ol_h_2026_PPR%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Ketamine](drugs/toxin_ketamine/)</sub>

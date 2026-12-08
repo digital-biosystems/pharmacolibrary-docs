@@ -79,7 +79,7 @@ It is taken orally or by intramuscular injection, with the injectable form used 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 07:23 | 0:06 | 2/0/0 | 4/0/0 | 0/0/4 | 3,533/164 | einfracz / qwen3.8-27b | 32 | 4/25 | 31/1 | 0 |
+| 2026-12-07 20:21 | 0:06 | 2/0/0 | 4/0/0 | 0/0/4 | 4,001/112 | einfracz / qwen3.8-27b | 32 | 4/25 | 31/1 | 0 |
 
 ## Coverage
 
@@ -273,6 +273,7 @@ It is taken orally or by intramuscular injection, with the injectable form used 
 | popPK | Sheehan_2010 | irrelevant | 0 | 0 | The paper is a narrative review of excretion and metabolism profiles for multiple drugs, lacking original quantitative PK parameters (CL, V, ka) or compartmental models for ziprasidone. |
 | PGx | Sheehan_2010 | not_relevant | 0 | 0 | The paper is a review of general metabolism and excretion profiles of atypical antipsychotics and does not report specific pharmacogenomic variants affecting ziprasidone's PK or PD. |
 | popPK | Sherer_2012 | relevant | 7 | 3 | Ziprasidone is one of seven compounds with a population PK model built (233 schizophrenia patients, 568 concentrations), but the numeric parameter values for ziprasidone are not shown in the evidence—tables list other drugs and ziprasidone values appear to live in supplementary material. |
+| popPK | Sherer_2014_ACoP | irrelevant | 2 | 0 | The paper is a methodology comparison using ziprasidone as one of three case studies, but it provides no specific quantitative PK parameters (CL, V, etc.) for ziprasidone, only referring to OFV values and citing an external source for the data. |
 | popPK | Siafis_2025 | irrelevant | 0 | 0 | This is a protocol for an IPD meta-analysis of antipsychotic efficacy/tolerability; ziprasidone is only listed among included drugs, with no PK parameters reported. |
 | popPK | Simon_2022 | irrelevant | 2 | 0 | This is a review article discussing the impact of comorbidities on antipsychotic pharmacokinetics, and the provided evidence contains no specific quantitative PK parameter values (CL, V, etc.) for ziprasidone. |
 | PGx | Simon_2022 | not_relevant | 0 | 0 | The paper reviews the impact of comorbidities (renal/hepatic impairment) on pharmacokinetics, but does not report pharmacogenomic effects of gene variants on ziprasidone. |
@@ -310,6 +311,7 @@ It is taken orally or by intramuscular injection, with the injectable form used 
 | PGx | Yu_2018 | not_relevant | 1 | 0 | The paper reports GWAS associations with clinical treatment response (PANSS change) and does not identify specific PK or PD parameters altered by gene variants for ziprasidone. |
 | popPK | Yu_2021 | irrelevant | 2 | 0 | This is a study protocol for an observational safety/efficacy cohort; population-PK analysis is only mentioned as a planned secondary aim with no quantitative PK parameters reported. |
 | PGx | Yu_2021 | not_relevant | 3 | 0 | Study protocol only; pharmacogenomic analyses are planned but no gene-variant effect on ziprasidone PK/PD is reported. |
+| popPK | Yuraszeck_2014_ACoP_2 | irrelevant | 1 | 0 | The paper focuses on a PBPKPD model for predicting receptor occupancy and notes ziprasidone predictions were under-predicted, but it does not report quantitative population PK parameters (CL, V, etc.) for ziprasidone in the text. |
 | popPK | Zahodne_2008 | irrelevant | 0 | 0 | This is a review article on the pathophysiology and treatment of psychosis in Parkinson's disease, and it contains no quantitative pharmacokinetic parameters or disposition data for ziprasidone. |
 | PGx | Zahodne_2008 | not_relevant | 0 | 0 | The paper is a review of the pathophysiology and treatment of psychosis in Parkinson's disease and does not report any pharmacogenomic studies or effects of gene variants on the pharmacokinetics or pharmacodynamics of ziprasidone. |
 | popPK | Zeng_1997 | irrelevant | 0 | 0 | The study is a receptor binding/functional assay examining muscarinic receptor activity, not a pharmacokinetic study of ziprasidone. |

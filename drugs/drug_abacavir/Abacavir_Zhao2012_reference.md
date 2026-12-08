@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;abacavir&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/&quot;},{&quot;label&quot;:&quot;Zhao_2012 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Abacavir_Cella2011_model_2_mean&quot;,&quot;label&quot;:&quot;Cella_2011_model_2_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Cella2011_model_2_mean.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Chupradit2023_reference&quot;,&quot;label&quot;:&quot;Chupradit_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Chupradit2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Fauchet2014_reference&quot;,&quot;label&quot;:&quot;Fauchet_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Fauchet2014_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Rabie2020_typical_value_value&quot;,&quot;label&quot;:&quot;Rabie_2020_typical_value_value&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Rabie2020_typical_value_value.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Zhao2012_reference&quot;,&quot;label&quot;:&quot;Zhao_2012_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Zhao2012_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Abacavir_Capparelli2005_reference&quot;,&quot;label&quot;:&quot;Capparelli_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Capparelli2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Cella2011_model_1_mean&quot;,&quot;label&quot;:&quot;Cella_2011_model_1_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Cella2011_model_1_mean.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Jullien2005_reference&quot;,&quot;label&quot;:&quot;Jullien_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Jullien2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Abacavir_Cella2011_model_2_mean&quot;,&quot;label&quot;:&quot;Cella_2011_model_2_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Cella2011_model_2_mean.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Chupradit2023_reference&quot;,&quot;label&quot;:&quot;Chupradit_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Chupradit2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Fauchet2014_reference&quot;,&quot;label&quot;:&quot;Fauchet_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Fauchet2014_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Rabie2020_typical_value_value&quot;,&quot;label&quot;:&quot;Rabie_2020_typical_value_value&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Rabie2020_typical_value_value.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Zhao2012_reference&quot;,&quot;label&quot;:&quot;Zhao_2012_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Zhao2012_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Abacavir_Capparelli2005_reference&quot;,&quot;label&quot;:&quot;Capparelli_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Capparelli2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Cella2011_model_1_mean&quot;,&quot;label&quot;:&quot;Cella_2011_model_1_mean&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Cella2011_model_1_mean.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Jullien2005_reference&quot;,&quot;label&quot;:&quot;Jullien_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Jullien2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Archary2019_nlmixr2lib&quot;,&quot;label&quot;:&quot;Archary_2019_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Archary2019_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Chandasana2024v2_nlmixr2lib_chandasana_2024b&quot;,&quot;label&quot;:&quot;Chandasana_2024_2_nlmixr2lib_chandasana_2024b&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Chandasana2024v2_nlmixr2lib_chandasana_2024b.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Jullien2005_nlmixr2lib&quot;,&quot;label&quot;:&quot;Jullien_2005_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Jullien2005_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Rabie2020_nlmixr2lib&quot;,&quot;label&quot;:&quot;Rabie_2020_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Rabie2020_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Zhao2012_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhao_2012_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Zhao2012_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abacavir_Zhao2013_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhao_2013_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abacavir/Abacavir_Zhao2013_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -29,15 +29,16 @@ Zhao W, Cella M, Della Pasqua O, Burger D, Jacqz-Aigrain E. Population pharmacok
 <figure class="pk-models-diagram"><img src="drugs/drug_abacavir/Abacavir_Zhao2012_reference/Abacavir_Zhao2012_reference.svg" alt="Abacavir_Zhao2012_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-<div class="pk-prov-rows" hidden data-keys="kabs_abacavir v1_f_abacavir v2_f_abacavir q_f_abacavir cl_f_abacavir"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_abacavir v1_f_abacavir v2_f_abacavir q_f_abacavir equation_variable_abacavir cl_f_abacavir"></div>
 
-| label | parameter | value | unit | RSE% | IIV |
-|---|---|---|---|---|---|
-| Absorption rate constant (h⁻¹) Kₐ | kabs | 0.757 | h⁻¹ | 5.8 |  |
-| Apparent central volume of distribution (l) V₁/F | V1/F | 4.91 | l | 28.7 |  |
-| Apparent peripheral volume of distribution (l) V₂/F | V2/F | 8.04 | l | 14.2 | 40.2 (None% RSE) |
-| Apparent inter-compartment clearance (l h⁻¹) Q/F | Q/F | 1.25 | l h⁻¹ | 16.9 | 30.9 (None% RSE) |
-| CL/F | CL/F | 21.8 | L/h | 30.8 | 19.9 (None% RSE) |
+| label | parameter | value | unit | IIV |
+|---|---|---|---|---|
+| Absorption rate constant (h⁻¹) Kₐ | kabs | 0.758 | h⁻¹ |  |
+| Apparent central volume of distribution (l) V₁/F | V1/F | 4.94 | l |  |
+| Apparent peripheral volume of distribution (l) V₂/F | V2/F | 8.12 | l | 40.2 (None% RSE) |
+| Apparent inter-compartment clearance (l h⁻¹) Q/F | Q/F | 1.25 | l h⁻¹ | 30.9 (None% RSE) |
+| 04 | equation variable | 13.4 |  |  |
+| CL/F | CL/F | 21.6 | L/h | 19.9 (None% RSE) |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abacavir/Abacavir_Zhao2012_reference/Abacavir_Zhao2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -61,17 +62,18 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source | IIV |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Absorption rate constant (h⁻¹) Kₐ | `Q49` · kabs | 0.757 | h⁻¹ | 0.0002103 | 1/s | 1/h | 5.8 | llm_confirmed (0.6) | Zhao_2012_table_p6_1:row0:col1, Zhao_2012_table_p6_1:row0:col3 |  |
-| Apparent central volume of distribution (l) V₁/F | `Q290` · V1/F | 4.91 | l | 0.00491 | m3 | l | 28.7 | llm_confirmed (0.6) | Zhao_2012_table_p6_1:row1:col1, Zhao_2012_table_p6_1:row1:col3 |  |
-| Apparent peripheral volume of distribution (l) V₂/F | `Q82` · V2/F | 8.04 | l | 0.00804 | m3 | l | 14.2 | llm_confirmed (0.6) | Zhao_2012_table_p6_1:row2:col1, Zhao_2012_table_p6_1:row2:col3 | 40.2 (None% RSE) |
-| Apparent inter-compartment clearance (l h⁻¹) Q/F | `Q69` · Q/F | 1.25 | l h⁻¹ | 3.472e-07 | m3/s | l/h | 16.9 | llm_corrected (0.6) | Zhao_2012_table_p6_1:row3:col1, Zhao_2012_table_p6_1:row3:col3 | 30.9 (None% RSE) |
-| CL/F | `Q27` · CL/F | 21.8 | L/h | 6.056e-06 | m3/s | L/h | 30.8 | exact (1) | Zhao_2012_table_p6_1:row14:col1, Zhao_2012_table_p6_1:row14:col3 | 19.9 (None% RSE) |
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source | IIV |
+|---|---|---|---|---|---|---|---|---|---|
+| Absorption rate constant (h⁻¹) Kₐ | `Q49` · kabs | 0.758 | h⁻¹ | 0.0002106 | 1/s | 1/h | llm_confirmed (0.6) | Zhao_2012_table_p6_1:row0:col1, Zhao_2012_table_p6_1:row0:col3 |  |
+| Apparent central volume of distribution (l) V₁/F | `Q290` · V1/F | 4.94 | l | 0.00494 | m3 | l | llm_confirmed (0.6) | Zhao_2012_table_p6_1:row1:col1, Zhao_2012_table_p6_1:row1:col3 |  |
+| Apparent peripheral volume of distribution (l) V₂/F | `Q82` · V2/F | 8.12 | l | 0.00812 | m3 | l | llm_confirmed (0.6) | Zhao_2012_table_p6_1:row2:col1, Zhao_2012_table_p6_1:row2:col3 | 40.2 (None% RSE) |
+| Apparent inter-compartment clearance (l h⁻¹) Q/F | `Q69` · Q/F | 1.25 | l h⁻¹ | 3.472e-07 | m3/s | l/h | llm_corrected (0.6) | Zhao_2012_table_p6_1:row3:col1, Zhao_2012_table_p6_1:row3:col3 | 30.9 (None% RSE) |
+| 04 | `Q900` · equation variable | 13.4 |  | 13.4 |  |  | llm (0.6) | Zhao_2012_table_p6_1:row6:col1, Zhao_2012_table_p6_1:row6:col3 |  |
+| CL/F | `Q27` · CL/F | 21.6 | L/h | 6e-06 | m3/s | L/h | exact (1) | Zhao_2012_table_p6_1:row14:col1, Zhao_2012_table_p6_1:row14:col3 | 19.9 (None% RSE) |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>RSE%</code></td><td>Reported relative standard error (%).</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><td><code>IIV</code></td><td>Reported interindividual variability.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><td><code>IIV</code></td><td>Reported interindividual variability.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ### Unresolved rows _(no Q-code or no value — not parameters)_
@@ -90,9 +92,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - table section iiv: 'Q/F' routed out of structural estimates ('Interindividual variability (%)')
 - table section iiv: 'V₂/F' routed out of structural estimates ('Interindividual variability (%)')
 - table section iiv: 'CL/F' routed out of structural estimates ('Interindividual variability (%)')
-- dropped unlinked row (NIL): '04' — extend the ontology if this is a real PK parameter (source ['Zhao_2012_table_p6_1:row6:col1', 'Zhao_2012_table_p6_1:row6:col3'])
-- dropped unlinked row (NIL): '05' — extend the ontology if this is a real PK parameter (source ['Zhao_2012_table_p6_1:row7:col1', 'Zhao_2012_table_p6_1:row7:col3'])
-- implicit units: 'CL/F' → L/h (from the paper text: "The paper states in the RESULTS section: 'apparent systemic clearance (CL) 13.4 l h -1'. Additionally, the modeling sect")
+- dropped duplicate Q900 ('05', value '1.14') — already have one for this compound
+- implicit units: 'CL/F' → L/h (from the paper text: "The paper states in the Results section: 'apparent systemic clearance (CL) 13.4 l h -1' and later in the modelling secti")
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=abacavir
 - bound model equation to Q22 (CL): CL = 04 * (WT/12)^05
 - Q22 (CL) is equation-defined: value moved to equation-variable 'CL'; equation kept verbatim
@@ -139,22 +140,22 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q82 | pass | [length] ** 3 |  | ['Zhao_2012_table_p6_1:row2:col1', 'Zhao_2012_table_p6_1:row2:col3'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 21.8 L/h | ['Zhao_2012_table_p6_1:row14:col1', 'Zhao_2012_table_p6_1:row14:col3'] |
-| C9_phys_window_Q290 | pass | volume within physiological range | 4.91 L | ['Zhao_2012_table_p6_1:row1:col1', 'Zhao_2012_table_p6_1:row1:col3'] |
-| C9_phys_window_Q82 | pass | volume within physiological range | 8.04 L | ['Zhao_2012_table_p6_1:row2:col1', 'Zhao_2012_table_p6_1:row2:col3'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 21.6 L/h | ['Zhao_2012_table_p6_1:row14:col1', 'Zhao_2012_table_p6_1:row14:col3'] |
+| C9_phys_window_Q290 | pass | volume within physiological range | 4.94 L | ['Zhao_2012_table_p6_1:row1:col1', 'Zhao_2012_table_p6_1:row1:col3'] |
+| C9_phys_window_Q82 | pass | volume within physiological range | 8.12 L | ['Zhao_2012_table_p6_1:row2:col1', 'Zhao_2012_table_p6_1:row2:col3'] |
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_output_variable | pass | C_central (measured=abacavir) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check | pass |  | verdict partial; agreement 0.875 (14 of 16 compared fields agree, 2 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.875 | a second reader did not contradict the extraction |
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
+| T3_output_variable | pass | C_central (measured=abacavir) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 5 scholar param(s) emitted or defaulted | 5 covered | all structural parameters accounted for |
+| T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral | engineer template must match the scholar topology |
+| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -170,16 +171,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_abacavir/Abacavir_Zhao2012_reference/Abacavir_Zhao2012_reference_modelica.zip" download>Abacavir_Zhao2012_reference_modelica.zip</a> <span class="pk-size">(4.7 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_abacavir/Abacavir_Zhao2012_reference/Abacavir_Zhao2012_reference_modelica.zip" download>Abacavir_Zhao2012_reference_modelica.zip</a> <span class="pk-size">(4.6 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_abacavir/Abacavir_Zhao2012_reference/Abacavir_Zhao2012_reference_fmi.zip" download>Abacavir_Zhao2012_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_abacavir/Abacavir_Zhao2012_reference/Abacavir_Zhao2012_reference_matlab.zip" download>Abacavir_Zhao2012_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_abacavir/Abacavir_Zhao2012_reference/Abacavir_Zhao2012_reference_matlab_simbio.zip" download>Abacavir_Zhao2012_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_abacavir/Abacavir_Zhao2012_reference/Abacavir_Zhao2012_reference_sbml.zip" download>Abacavir_Zhao2012_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_abacavir/Abacavir_Zhao2012_reference/Abacavir_Zhao2012_reference_cellml.zip" download>Abacavir_Zhao2012_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_abacavir/Abacavir_Zhao2012_reference/Abacavir_Zhao2012_reference_nlmixr2.zip" download>Abacavir_Zhao2012_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -194,12 +196,12 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 0.0006 | kg |
-| input | model | `Cl` | 6.056e-06 | m3/s |
-| input | model | `VdPerKg` | 7.014e-05 | m3/kg |
-| input | model | `VdpPerKg` | 0.0001149 | m3/kg |
+| input | model | `Cl` | 6e-06 | m3/s |
+| input | model | `VdPerKg` | 7.057e-05 | m3/kg |
+| input | model | `VdpPerKg` | 0.000116 | m3/kg |
 | input | model | `k12` | 3.472e-07 | m3/s |
 | input | model | `k21` | 3.472e-07 | m3/s |
-| input | model | `ka` | 0.0002103 | 1/s |
+| input | model | `ka` | 0.0002106 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -228,7 +230,7 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 600 mg, single dose, first-order absorption (ka 0.757 /h, F 1). _The paper's dose was not captured; the default is the WHO ATC DDD 600 mg oral (J05AF06) (defined daily dose)._
+**Administration: oral** — 600 mg, single dose, first-order absorption (ka 0.758 /h, F 1). _The paper's dose was not captured; the default is the WHO ATC DDD 600 mg oral (J05AF06) (defined daily dose)._
 
 <dbs-fmusim paramsurl="drugs/drug_abacavir/Abacavir_Zhao2012_reference/Abacavir_Zhao2012_reference_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_abacavir/Abacavir_Zhao2012_reference/Abacavir_Zhao2012_reference_sim_controls.json"></dbs-fmusim>
 

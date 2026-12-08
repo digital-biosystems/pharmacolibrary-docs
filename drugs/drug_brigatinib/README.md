@@ -20,11 +20,11 @@ Brigatinib is a protein kinase inhibitor used to treat non-small-cell lung cance
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| brigatinib | parent | 584.1 | C29H39ClN7O2P | DrugBank | [68165256](https://pubchem.ncbi.nlm.nih.gov/compound/68165256) | Gupta_2021, Gupta_2023, Wu_2025_PAGE |
+| brigatinib | parent | 584.1 | C29H39ClN7O2P | DrugBank | [68165256](https://pubchem.ncbi.nlm.nih.gov/compound/68165256) | Gupta_2021, Gupta_2023, Wu_2024_PAGE, Wu_2025_PAGE |
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Wu_2025_PAGE · CL</text><circle cx="241.1" cy="30.0" r="4" fill="#ef6c00"><title>Wu_2025_PAGE · CL: 14 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Gupta_2021 · CL/F</text><circle cx="198.9" cy="46.0" r="4" fill="#ef6c00"><title>Gupta_2021 · CL/F: 10.6 L/h</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Wu_2025_PAGE · CL</text><circle cx="241.1" cy="30.0" r="4" fill="#ef6c00"><title>Wu_2025_PAGE · CL: 14 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Gupta_2021 · CL/F</text><circle cx="198.9" cy="46.0" r="4" fill="#ef6c00"><title>Gupta_2021 · CL/F: 10.6 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Wu_2024_PAGE · CL/F</text><circle cx="241.1" cy="62.0" r="4" fill="#ef6c00"><title>Wu_2024_PAGE · CL/F: 14 L/h</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -33,6 +33,7 @@ Brigatinib is a protein kinase inhibitor used to treat non-small-cell lung cance
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q81 — no SI value to build from</sub> | [Gupta_2021_reference](drugs/drug_brigatinib/Brigatinib_Gupta2021_reference.md) | — | 2-compartment (no model) | 7 (+1 cov.) | Gupta N et al., Population Pharmacokinetics of Brigatin…, Clinical pharmacokinetics (2021) | [10.1007/s40262-020-00929-4](https://doi.org/10.1007/s40262-020-00929-4) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Wu_2024_PAGE_reference](drugs/drug_brigatinib/Brigatinib_Wu2024_reference.md) | — | 1-compartment (no model) | 2 | Jen-Hao Wu et al., Clinical trial design evaluation in ped…, PAGE (2024) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Wu_2025_PAGE_reference](drugs/drug_brigatinib/Brigatinib_Wu2025_reference.md) | — | 1-compartment (no model) | 1 | Jen-Hao Wu et al., Population modeling to exploit Phase I…, PAGE (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Gupta_2022_reference](drugs/drug_brigatinib/Brigatinib_Gupta2022_reference.md) | — | 1-compartment (no model) | 0 | Gupta N et al., Population pharmacokinetic and exposure…, Clinical and translational… (2022) | [10.1111/cts.13231](https://doi.org/10.1111/cts.13231) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Gupta_2023_fasted](drugs/drug_brigatinib/Brigatinib_Gupta2023_fasted.md) | — | 1-compartment (no model) | 0 | Gupta N et al., Clinical Pharmacology of Brigatinib: A…, Clinical pharmacokinetics (2023) | [10.1007/s40262-023-01284-w](https://doi.org/10.1007/s40262-023-01284-w) |
@@ -86,31 +87,23 @@ Brigatinib is a protein kinase inhibitor used to treat non-small-cell lung cance
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 01:58 | 0:32 | 2/3/0 | 31/0/0 | 0/0/0 | 27,139/4,990 | einfracz / qwen3.8-27b | 7 | 0/7 | 7/0 | 0 |
+| 2026-12-07 11:36 | 0:02 | 3/3/0 | 31/0/0 | 0/0/0 | 3,322/165 | einfracz / qwen3.8-27b | 7 | 0/7 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 8 matched, 8 returned
-- **screened:** 5  ·  **relevant:** 5
-- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
+- **screened:** 6  ·  **relevant:** 6
+- **records:** 6  ·  extracted 0  ·  needs review 3  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Wu_2025_PAGE.pdf` | Jen-Hao Wu et al., Population modeling to exploit Phase I…, PAGE (2025) | popPK | 10 |  |  | The paper reports a population PK model for brigatinib in pediatric patients with explicit quantitative values for clearance (14.0 L/h) and model structure parameters. |
-
-<sub>queue written 2026-12-07 01:57 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Damoiseaux_2021_PAGE | irrelevant | 4 | 1 | The study focuses on preclinical mouse PK models and extrapolation, lacking direct quantitative human disposition parameters (CL, V, etc.) for brigatinib in the provided text. |
 | popPK | Damoiseaux_2022 | relevant | 10 | 2 | Mouse population-PK models include brigatinib, but numeric CL and other model parameter values are only referenced in supplementary material not provided. |
 | popPK | Gupta_2020 | irrelevant | 2 | 0 | This human exposure–response analysis uses a previously developed population-PK model but reports no numeric brigatinib disposition parameters. |
+| popPK | Koele_2021_PAGE | irrelevant | 1 | 0 | The paper is an in silico simulation study using a previously published PK model; it reports clinical outcomes (PFS, safety) rather than original quantitative PK parameters for brigatinib, and no specific numeric PK parameter values are present in the provided text. |
 | popPK | unknown_2021 | irrelevant | 1 | 0 | This is an exposure–response corrigendum with efficacy values, not quantitative brigatinib disposition parameters. |
 
 
@@ -118,4 +111,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbrigatinib%5D&amp;body=Drug%3A%20brigatinib%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_brigatinib%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-12-07 01:57 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 05:44 UTC</sub>

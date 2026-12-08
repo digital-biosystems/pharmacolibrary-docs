@@ -5,11 +5,11 @@
 
 # ertapenem — `Ertapenem_Liu2022_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q61 unit L/h ([length] ** 3 / [time]) vs [length] ** 3.
+> Only clearance was extracted — no volume.
 
-<div class="pk-model-meta" hidden drug="ertapenem" model-id="Ertapenem_Liu2022_reference" status="rejected" stale="false" population="osteoarticular infection patients" measured-compound="unknown" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="ertapenem" model-id="Ertapenem_Liu2022_reference" status="needs_review" stale="false" population="osteoarticular infection patients" measured-compound="unknown" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Liu L, Wang J, Zhang H, Chen M, Cai Y. Model-Informed Precision Dosing of Antibiotics in Osteoarticular Infections. Infection and drug resistance 15:99-110 (2022).
@@ -23,24 +23,24 @@ Liu L, Wang J, Zhang H, Chen M, Cai Y. Model-Informed Precision Dosing of Antibi
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="q_unknown cl_unknown"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_unknown equation_variable_unknown"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| Cloxacillin36 | Q | 16.2 | L/h |
-| Clindamycin44 | CL | 66.2 | L/h |
+| Dalbavancin64 | CL | 0.106 | L/h |
+| Daptomycin70 | equation variable | 0.365 | L/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ertapenem/Ertapenem_Liu2022_reference/Ertapenem_Liu2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.625). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.625). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,20 +50,20 @@ Liu L, Wang J, Zhang H, Chen M, Cai Y. Model-Informed Precision Dosing of Antibi
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q61 unit L/h ([length] ** 3 / [time]) vs [length] ** 3.**
+**Only clearance was extracted — no volume.**
 
-None of the extracted parameters is ertapenem's own; they describe unknown. Extracted — unknown: Q 16.2 L/h, CL 66.2 L/h.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. A reported unit could not be converted (equation variable), so that value has no SI equivalent. None of the extracted parameters is ertapenem's own; they describe unknown. Extracted — unknown: CL 0.106 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of clindamycin44: this record has 66.2, the second reading none; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| Cloxacillin36 | `Q30` · Q | 16.2 | L/h | 4.5e-06 | m3/s | l/h | llm (0.6) | t0002:row2:col1, t0002:row2:col3, t0002:row2:col4 |
-| Clindamycin44 | `Q22` · CL | 66.2 | L/h | 1.839e-05 | m3/s | l/h | llm (0.6) | t0002:row4:col1, t0002:row4:col2, t0002:row4:col4, t0002:row4:col5 |
+| Dalbavancin64 | `Q22` · CL | 0.106 | L/h | 2.944e-08 | m3/s | l/h | llm (0.6) | t0002:row10:col1, t0002:row10:col4, t0002:row10:col5 |
+| Daptomycin70 | `Q900` · equation variable | 0.365 | L/h |  |  | l/h | llm (0.6) | t0002:row12:col1, t0002:row12:col3, t0002:row12:col4, t0002:row12:col5 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -74,30 +74,26 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 | label (paper) | Q-code | link |
 |---|---|---|
-| Dalbavancin63 | Q61 | llm |
+| Cephalexin41 | Q30 | llm |
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - column 'dosing recommendations for oai patients' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - column 'target' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
-- dropped unlinked row (NIL): 'Cephalexin41' — extend the ontology if this is a real PK parameter (source ['t0002:row3:col1', 't0002:row3:col2', 't0002:row3:col3', 't0002:row3:col4'])
-- dropped duplicate Q30 ('Ciprofloxacin49', value '20.7') — already have one for this compound
-- dropped duplicate Q22 ('Ciprofloxacin50', value None) — already have one for this compound
-- dropped duplicate Q22 ('Levofloxacin55', value None) — already have one for this compound
-- dropped duplicate Q22 ('Rifampicin58', value None) — already have one for this compound
-- unit_dimension_mismatch: 'Dalbavancin63' → Q61 (unit '[length] ** 3 / [time]' vs ontology '[length] ** 3') — route to review
-- dropped unlinked row (NIL): 'Dalbavancin64' — extend the ontology if this is a real PK parameter (source ['t0002:row10:col1', 't0002:row10:col4', 't0002:row10:col5'])
-- dropped unlinked row (NIL): 'Daptomycin69' — extend the ontology if this is a real PK parameter (source ['t0002:row11:col1', 't0002:row11:col3', 't0002:row11:col4', 't0002:row11:col5'])
-- dropped unlinked row (NIL): 'Daptomycin70' — extend the ontology if this is a real PK parameter (source ['t0002:row12:col1', 't0002:row12:col3', 't0002:row12:col4', 't0002:row12:col5'])
+- dropped unlinked row (NIL): 'Cloxacillin36' — extend the ontology if this is a real PK parameter (source ['t0002:row2:col1', 't0002:row2:col3', 't0002:row2:col4'])
+- dropped unlinked row (NIL): 'Clindamycin44' — extend the ontology if this is a real PK parameter (source ['t0002:row4:col1', 't0002:row4:col2', 't0002:row4:col4', 't0002:row4:col5'])
+- dropped unlinked row (NIL): 'Ciprofloxacin49' — extend the ontology if this is a real PK parameter (source ['t0002:row5:col1', 't0002:row5:col3', 't0002:row5:col4', 't0002:row5:col5'])
+- dropped unlinked row (NIL): 'Ciprofloxacin50' — extend the ontology if this is a real PK parameter (source ['t0002:row6:col1', 't0002:row6:col2', 't0002:row6:col3', 't0002:row6:col4', 't0002:row6:col5'])
+- dropped duplicate Q30 ('Levofloxacin55', value None) — already have one for this compound
+- dropped unlinked row (NIL): 'Rifampicin58' — extend the ontology if this is a real PK parameter (source ['t0002:row8:col1', 't0002:row8:col2', 't0002:row8:col4', 't0002:row8:col5'])
+- dropped unlinked row (NIL): 'Dalbavancin63' — extend the ontology if this is a real PK parameter (source ['t0002:row9:col4', 't0002:row9:col5'])
+- dropped duplicate Q30 ('Daptomycin69', value '0.585') — already have one for this compound
 - dropped unlinked row (NIL): 'Ertapenem72' — extend the ontology if this is a real PK parameter (source ['t0002:row13:col1', 't0002:row13:col4'])
-- dropped duplicate Q22 ('Ertapenem73', value '0.055') — already have one for this compound
+- dropped unlinked row (NIL): 'Ertapenem73' — extend the ontology if this is a real PK parameter (source ['t0002:row14:col1', 't0002:row14:col4'])
 - dropped unlinked row (NIL): 'Fosfomycin80' — extend the ontology if this is a real PK parameter (source ['t0002:row15:col1', 't0002:row15:col3', 't0002:row15:col4'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=unknown
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - structure disagreement: deterministic 1C vs LLM 3C — review compartment count
-- status held at "Needs review" — not promoted
-- molar mass: no plausible PubChem entry for 'unknown' ('no full name in the paper') — left in mass units
 - molar mass: none found for 'unknown' — its concentrations stay mass-only
 - review gap-fill skipped: this record measures 'unknown', not ertapenem — the review values are the parent's
 
@@ -151,15 +147,14 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 2 |  |
+| C0_has_structural_params | pass |  | 1 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['t0002:row4:col1', 't0002:row4:col2', 't0002:row4:col4', 't0002:row4:col5'] |
-| C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['t0002:row2:col1', 't0002:row2:col3', 't0002:row2:col4'] |
-| C5_dimension_Q61 | fail | [length] ** 3 | L/h ([length] ** 3 / [time]) | ['t0002:row9:col4', 't0002:row9:col5'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 66.2 | ['t0002:row4:col1', 't0002:row4:col2', 't0002:row4:col4', 't0002:row4:col5'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['t0002:row10:col1', 't0002:row10:col4', 't0002:row10:col5'] |
+| C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['t0002:row3:col1', 't0002:row3:col2', 't0002:row3:col3', 't0002:row3:col4'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.106 | ['t0002:row10:col1', 't0002:row10:col4', 't0002:row10:col5'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 66.2 L/h | ['t0002:row4:col1', 't0002:row4:col2', 't0002:row4:col4', 't0002:row4:col5'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.106 L/h | ['t0002:row10:col1', 't0002:row10:col4', 't0002:row10:col5'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -171,9 +166,20 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

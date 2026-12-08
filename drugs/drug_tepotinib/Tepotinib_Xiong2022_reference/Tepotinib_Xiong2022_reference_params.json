@@ -1,0 +1,43 @@
+{
+ "dose_source": "paper",
+ "model_id": "Tepotinib_Xiong2022_reference",
+ "molar_masses": {
+  "central.C": 0.49258300000000005
+ },
+ "note": "Values for the shared PK_3C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "range",
+ "paper_doses_mg": [
+  30.0,
+  1400.0
+ ],
+ "parameters": {
+  "Cl": 5.666666666666666e-06,
+  "F": 1.0,
+  "MM": 0.49258300000000005,
+  "Tlag": 0.0,
+  "VdPerKg": 0.014571428571428572,
+  "Vdp2PerKg": 0.0021714285714285715,
+  "VdpPerKg": 0.016857142857142855,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 3e-05,
+  "k12": 3.6666666666666667e-07,
+  "k13": 2.9444444444444445e-05,
+  "k21": 3.6666666666666667e-07,
+  "k31": 2.9444444444444445e-05,
+  "ka": 7.722222222222223e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 37399.59919839679
+ },
+ "reference_peaks": {
+  "central.C": 2.107531675292018e-05
+ },
+ "stop_time": 691200.0,
+ "template": "PK_3C_enteral",
+ "template_fmu": "PK_3C_enteral.fmu"
+}

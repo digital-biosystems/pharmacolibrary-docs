@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper models the percentage inhibition of Stemphylium vesicarium mycelial radial growth as a linear function of the log concentration of the boscalid + pyraclostrobin mixture (ppm), with a slope of 31.74%/unit and an intercept of 49.18%. The text does not specify a dynamic pharmacodynamic mechanism (such as Emax or effect compartment), nor does it state an EC50 or Imax for this specific mixture in the provided record.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Gálvez_2016`
 - **model family:** `log_linear`
 - **driver:** `not_resolved`
@@ -79,6 +83,7 @@ Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

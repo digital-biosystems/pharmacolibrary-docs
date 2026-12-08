@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Chlorpyrifos&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpyrifos/&quot;},{&quot;label&quot;:&quot;Zhao_2022 \u00b7 biotransformation_of_cpf_cyp1a2&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chlorpyrifos_Smith2010_reference&quot;,&quot;label&quot;:&quot;Smith_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpyrifos/Chlorpyrifos_Smith2010_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chlorpyrifos_Smith2010_reference&quot;,&quot;label&quot;:&quot;Smith_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlorpyrifos/Chlorpyrifos_Smith2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Chlorpyrifos record rejected because apparent affinity and Vmax parameters use the undefined 'app' unit, preventing conversion to standard PK dimensions.
 
 <div class="pk-model-meta" hidden drug="Chlorpyrifos" model-id="Chlorpyrifos_Zhao2022_biotransformation_of_cpf_cyp1a2" status="rejected" stale="false" population="Caucasian adults" measured-compound="Chlorpyrifos" parameterization="mechanistic" topology="1C"></div>
 
@@ -53,9 +53,13 @@ Zhao S, Wesseling S, Rietjens IMCM, Strikwold M. Inter-individual variation in c
 
 ### Reviewer guidance
 
+**Chlorpyrifos record rejected because apparent affinity and Vmax parameters use the undefined 'app' unit, preventing conversion to standard PK dimensions.**
+
+The Michaelis constant (0.61) and maximum metabolic rate (3.96) both carry the non-standard unit 'app', which has no recognized dimension in pharmacokinetic modeling. This omission blocked the validation of the intrinsic clearance parameter (84.93) and caused a structural dimension conflict. A second reader further questioned the primary analyte designation and the presence of these parameter values in the source. Extracted — chlorpyrifos: Km 0.61 app, Vmax 3.96 app, CLint 84.9.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has Chlorpyrifos, the second reading Chlorpyrifos-oxon; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

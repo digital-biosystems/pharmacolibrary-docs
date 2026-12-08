@@ -31,6 +31,8 @@ Müllauer J, Kuntner C, Bauer M, Bankstahl JP, Müller M, Voskuyl RA et al. Phar
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v1_r_11c_verapamil v2_r_11c_verapamil q_r_11c_verapamil qb_r_11c_verapamil d1_r_11c_verapamil cl_r_11c_verapamil kabs_r_11c_verapamil"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vbr1 (ml) | V1 | 2.29 | ml |
@@ -40,6 +42,8 @@ Müllauer J, Kuntner C, Bauer M, Bankstahl JP, Müller M, Voskuyl RA et al. Phar
 | Efftariquidar (3 mg/kg or 2 mg/kg)d | D1 | 0.993 |  |
 | CL | CL | 23.0 | L/h |
 | first-order absorption rate constant (ka) | kabs | 1.0 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_verapamil/Verapamil_Mllauer2012_species_human/Verapamil_Mllauer2012_species_human_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -165,5 +169,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bverapamil%5D%20Verapamil_Mllauer2012_species_human&body=Drug%3A%20verapamil%0ARecord%3A%20Verapamil_Mllauer2012_species_human%0APaper%3A%20M%C3%BCllauer_2012%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_verapamil/Verapamil_Mllauer2012_species_human%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bverapamil%5D%20Verapamil_Mllauer2012_species_human&amp;body=Drug%3A%20verapamil%0ARecord%3A%20Verapamil_Mllauer2012_species_human%0APaper%3A%20M%C3%BCllauer_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_verapamil%2FVerapamil_Mllauer2012_species_human%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 21:31 UTC</sub>

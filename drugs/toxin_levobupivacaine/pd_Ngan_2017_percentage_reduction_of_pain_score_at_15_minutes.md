@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> Levobupivacaine dose inhibits the pain score, modeled as a sigmoid Emax effect on the percentage reduction of pain score at 15 minutes. The potency is characterized by a D50 value of 2.20 mg.
+> The record models the percentage reduction of pain score at 15 minutes as a sigmoidal Emax response to levobupivacaine dose with a D50 of 2.20 mg. Because no full text is available, the specific mechanism of action (e.g., effect compartment vs. direct dose effect) and other potency parameters like Imax are not described in the provided excerpts.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Ngan_2017`
 - **model family:** `sigmoid_emax`
@@ -55,6 +55,7 @@ Ngan Kee WD et al., Dose-Response Curves for Intrathecal Bu…, Regional anesthe
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -66,5 +67,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevobupivacaine%5D%20pd_Ngan_2017_percentage_reduction_of_pain_score_at_15_minutes&body=Drug%3A%20levobupivacaine%0ARecord%3A%20pd_Ngan_2017_percentage_reduction_of_pain_score_at_15_minutes%0APaper%3A%20Ngan_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_levobupivacaine/pd_Ngan_2017_percentage_reduction_of_pain_score_at_15_minutes%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevobupivacaine%5D%20pd_Ngan_2017_percentage_reduction_of_pain_score_at_15_minutes&amp;body=Drug%3A%20levobupivacaine%0ARecord%3A%20pd_Ngan_2017_percentage_reduction_of_pain_score_at_15_minutes%0APaper%3A%20Ngan_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_levobupivacaine%2Fpd_Ngan_2017_percentage_reduction_of_pain_score_at_15_minutes%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Levobupivacaine](drugs/toxin_levobupivacaine/)</sub>

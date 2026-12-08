@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.60).">human + animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Myristicin" model-id="Myristicin_AlMalahmeh2017_5_allyl_2_3_dihydroxyanisole" status="rejected" stale="false" population="PBK model of male rat and human liver kinetics" measured-compound="Myristicin" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -57,9 +57,13 @@ Al-Malahmeh AJ, Al-Ajlouni A, Wesseling S, Soffers AE, Al-Subeihi A, Kiwamoto R 
 
 ### Reviewer guidance
 
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
+
+No model template covers this structure. Extracted — myristicin: VH 3.4, blood_air_partition 7.4, Q 5.4 l/h; 1'-oxomyristicin: A1 5.92e+03 c.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has myristicin → 1'-hydroxymyristicin (metabolite); myristicin → 2',3'-dihydroxymyristicin (metabolite); myristicin → 3'-hydroxymyristicin (metabolite) …, the second reading myristicin → 1′-hydroxymyristicin (hydroxylation); myristicin → 2′,3′-dihydroxymyristicin (epoxidation); myristicin → 3′-hydroxymyristicin (hydroxylation) …; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

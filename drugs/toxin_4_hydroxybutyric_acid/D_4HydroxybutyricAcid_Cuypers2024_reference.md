@@ -31,11 +31,15 @@ Cuypers C, Devreese M, Van Uytfanghe K, Stove C, Schauvliege S. Pharmacokinetics
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="c0_gamma_hydroxybutyric_acid v_gamma_hydroxybutyric_acid cl_gamma_hydroxybutyric_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Whole blood concentration at time point 0 after IV administration | C0 | 1727.21 | μg/mL |
 | volume of distribution | V | 339.45 | mL/kg |
 | clearance | CL | 164.94 | kg h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_4_hydroxybutyric_acid/D_4HydroxybutyricAcid_Cuypers2024_reference/D_4HydroxybutyricAcid_Cuypers2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -127,5 +131,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5B4_hydroxybutyric_acid%5D%20D_4HydroxybutyricAcid_Cuypers2024_reference&body=Drug%3A%204_hydroxybutyric_acid%0ARecord%3A%20D_4HydroxybutyricAcid_Cuypers2024_reference%0APaper%3A%20Cuypers_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_4_hydroxybutyric_acid/D_4HydroxybutyricAcid_Cuypers2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5B4_hydroxybutyric_acid%5D%20D_4HydroxybutyricAcid_Cuypers2024_reference&amp;body=Drug%3A%204_hydroxybutyric_acid%0ARecord%3A%20D_4HydroxybutyricAcid_Cuypers2024_reference%0APaper%3A%20Cuypers_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_4_hydroxybutyric_acid%2FD_4HydroxybutyricAcid_Cuypers2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-09 15:48 UTC</sub>

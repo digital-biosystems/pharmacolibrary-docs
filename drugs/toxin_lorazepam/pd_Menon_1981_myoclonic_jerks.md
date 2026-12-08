@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper does not specify the pharmacodynamic mechanism, merely reporting a dose-effect relationship where lorazepam inhibits the count of myoclonic jerks. The key potency parameter is an ED50 of 3.01, expressed as relative to diazepam.
+> The paper states that lorazepam dose inhibits the count of myoclonic jerks, with an estimated ED50 of 3.01 relative to diazepam. The specific mechanism of action is not provided in the available excerpts.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Menon_1981`
 - **model family:** `unknown`
@@ -57,6 +57,7 @@ Menon MK et al., A new method for the evaluation of benz…, Psychopharmacology 
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -68,5 +69,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blorazepam%5D%20pd_Menon_1981_myoclonic_jerks&body=Drug%3A%20lorazepam%0ARecord%3A%20pd_Menon_1981_myoclonic_jerks%0APaper%3A%20Menon_1981%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_lorazepam/pd_Menon_1981_myoclonic_jerks%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blorazepam%5D%20pd_Menon_1981_myoclonic_jerks&amp;body=Drug%3A%20lorazepam%0ARecord%3A%20pd_Menon_1981_myoclonic_jerks%0APaper%3A%20Menon_1981%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_lorazepam%2Fpd_Menon_1981_myoclonic_jerks%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Lorazepam](drugs/toxin_lorazepam/)</sub>

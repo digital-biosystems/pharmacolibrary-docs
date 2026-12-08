@@ -31,6 +31,8 @@ Wang WJ, Li Y, Hu YH, Wang J, Zhang YY, Fan L et al. Population pharmacokinetics
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_valproic_acid v_f_valproic_acid allometric_exponent_valproic_acid kabs_valproic_acid theta_q900_sex_valproic_acid"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F (L/h) | CL/F | 0.196 | L/h | 3 | 11.9 (6% RSE) |
@@ -38,6 +40,8 @@ Wang WJ, Li Y, Hu YH, Wang J, Zhang YY, Fan L et al. Population pharmacokinetics
 | BW on CL/F | allometric_exponent | 0.717 |  | 4 |  |
 | K a1 | kabs | 2.64 |  |  |  |
 | theta_q900_sex | theta_q900_sex | -0.0436 |  | 29 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_valproic_acid/ValproicAcid_Wang2024_reference/ValproicAcid_Wang2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -135,6 +139,7 @@ Without a unit the value cannot be converted, so the model cannot use it. Extrac
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_valproic_acid/ValproicAcid_Wang2024_reference/ValproicAcid_Wang2024_reference_matlab_simbio.zip" download>ValproicAcid_Wang2024_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_valproic_acid/ValproicAcid_Wang2024_reference/ValproicAcid_Wang2024_reference_sbml.zip" download>ValproicAcid_Wang2024_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_valproic_acid/ValproicAcid_Wang2024_reference/ValproicAcid_Wang2024_reference_cellml.zip" download>ValproicAcid_Wang2024_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -193,5 +198,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvalproic_acid%5D%20ValproicAcid_Wang2024_reference&body=Drug%3A%20valproic_acid%0ARecord%3A%20ValproicAcid_Wang2024_reference%0APaper%3A%20Wang_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_valproic_acid/ValproicAcid_Wang2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvalproic_acid%5D%20ValproicAcid_Wang2024_reference&amp;body=Drug%3A%20valproic_acid%0ARecord%3A%20ValproicAcid_Wang2024_reference%0APaper%3A%20Wang_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_valproic_acid%2FValproicAcid_Wang2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 16:52 UTC</sub>

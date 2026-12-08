@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;2,3,4,8-Tetrachlorodibenzofuran&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_2348Tetrachlorodibenzofuran_DeVito1995_reference&quot;,&quot;label&quot;:&quot;DeVito_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2348_tetrachlorodibenzofuran/D_2348Tetrachlorodibenzofuran_DeVito1995_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_2348Tetrachlorodibenzofuran_Ioannou1983_reference&quot;,&quot;label&quot;:&quot;Ioannou_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2348_tetrachlorodibenzofuran/D_2348Tetrachlorodibenzofuran_Ioannou1983_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_2348Tetrachlorodibenzofuran_DeVito1995_reference&quot;,&quot;label&quot;:&quot;DeVito_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2348_tetrachlorodibenzofuran/D_2348Tetrachlorodibenzofuran_DeVito1995_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_2348Tetrachlorodibenzofuran_Ioannou1983_reference&quot;,&quot;label&quot;:&quot;Ioannou_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_2348_tetrachlorodibenzofuran/D_2348Tetrachlorodibenzofuran_Ioannou1983_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # 2,3,4,8-Tetrachlorodibenzofuran
 
@@ -29,18 +29,12 @@ Chlorinated dibenzofurans (CDFs) are a family of chemical that contain one to ei
 |---|---|---|---|---|---|---|
 | 2348_tetrachlorodibenzofuran | metabolite | 306 | C12H4Cl4O | PubChem | [55112](https://pubchem.ncbi.nlm.nih.gov/compound/55112) | DeVito_1995, Ioannou_1983 |
 
-## Start here
-
-> **DeVito_1995_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> female B6C3F1 mice. [Run it in the simulator](drugs/toxin_2348_tetrachlorodibenzofuran/D_2348Tetrachlorodibenzofuran_DeVito1995_reference.md?tab=Simulation) · [record](drugs/toxin_2348_tetrachlorodibenzofuran/D_2348Tetrachlorodibenzofuran_DeVito1995_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [DeVito_1995_reference](drugs/toxin_2348_tetrachlorodibenzofuran/D_2348Tetrachlorodibenzofuran_DeVito1995_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | DeVito MJ et al., The importance of pharmacokinetics in d…, Fundamental and applied tox… (1995) | [10.1006/faat.1995.1016](https://doi.org/10.1006/faat.1995.1016) |
-| <span class="pk-rf" hidden data-species="pig" data-age="mixed" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span> | [Ioannou_1983_reference](drugs/toxin_2348_tetrachlorodibenzofuran/D_2348Tetrachlorodibenzofuran_Ioannou1983_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Ioannou YM et al., Toxicity and distribution of 2,3,7,8-te…, Journal of toxicology and e… (1983) | [10.1080/15287398309530448](https://doi.org/10.1080/15287398309530448) |
+| <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [DeVito_1995_reference](drugs/toxin_2348_tetrachlorodibenzofuran/D_2348Tetrachlorodibenzofuran_DeVito1995_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | DeVito MJ et al., The importance of pharmacokinetics in d…, Fundamental and applied tox… (1995) | [10.1006/faat.1995.1016](https://doi.org/10.1006/faat.1995.1016) |
+| <span class="pk-rf" hidden data-species="pig" data-age="mixed" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Ioannou_1983_reference](drugs/toxin_2348_tetrachlorodibenzofuran/D_2348Tetrachlorodibenzofuran_Ioannou1983_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Ioannou YM et al., Toxicity and distribution of 2,3,7,8-te…, Journal of toxicology and e… (1983) | [10.1080/15287398309530448](https://doi.org/10.1080/15287398309530448) |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [King_1983_reference](drugs/toxin_2348_tetrachlorodibenzofuran/D_2348Tetrachlorodibenzofuran_King1983_reference.md) | — | 1-compartment (no model) | 0 | King FG et al., Physiological model for the pharmacokin…, Toxicology and applied phar… (1983) | [10.1016/0041-008x(83)90323-x](https://doi.org/10.1016/0041-008x(83)90323-x) |
 
 <details class="legend">
@@ -55,13 +49,13 @@ Chlorinated dibenzofurans (CDFs) are a family of chemical that contain one to ei
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 00:46 | 3:17 | 2/1/0 | 0/0/0 | 0/0/0 | 61,424/15,495 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-06 00:46 | 3:17 | 0/3/0 | 0/0/0 | 0/0/0 | 61,424/15,495 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 10 matched, 10 returned
 - **screened:** 5  ·  **relevant:** 5
-- **records:** 3  ·  extracted 2  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 0  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

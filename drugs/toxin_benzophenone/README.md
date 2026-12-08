@@ -40,9 +40,18 @@ Benzophenone is found in fruits. Benzophenone is present in grapes. Benzophenone
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Sun_2016_EC50](drugs/toxin_benzophenone/pd_Sun_2016_EC50.md) | Acute toxic effects on C. vulgaris ← Benzophenone · model not identified | — | Sun HQ et al., Acute Toxicity and Ecological Risk Asse…, International journal of en… (2016) | [10.3390/ijerph13090925](https://doi.org/10.3390/ijerph13090925) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Sun_2016_LC50](drugs/toxin_benzophenone/pd_Sun_2016_LC50.md) | Acute toxic effects on D. magana ← Benzophenone · model not identified | — | Sun HQ et al., Acute Toxicity and Ecological Risk Asse…, International journal of en… (2016) | [10.3390/ijerph13090925](https://doi.org/10.3390/ijerph13090925) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Sun_2016_LC50_2](drugs/toxin_benzophenone/pd_Sun_2016_LC50_2.md) | Acute toxic effects on B. rerio ← Benzophenone · model not identified | — | Sun HQ et al., Acute Toxicity and Ecological Risk Asse…, International journal of en… (2016) | [10.3390/ijerph13090925](https://doi.org/10.3390/ijerph13090925) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">fish</span> | [Sun_2016_EC50](drugs/toxin_benzophenone/pd_Sun_2016_EC50.md) | Acute toxic effects on C. vulgaris ← Benzophenone · model not identified | — | Sun HQ et al., Acute Toxicity and Ecological Risk Asse…, International journal of en… (2016) | [10.3390/ijerph13090925](https://doi.org/10.3390/ijerph13090925) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">fish</span> | [Sun_2016_LC50](drugs/toxin_benzophenone/pd_Sun_2016_LC50.md) | Acute toxic effects on D. magana ← Benzophenone · model not identified | — | Sun HQ et al., Acute Toxicity and Ecological Risk Asse…, International journal of en… (2016) | [10.3390/ijerph13090925](https://doi.org/10.3390/ijerph13090925) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">fish</span> | [Sun_2016_LC50_2](drugs/toxin_benzophenone/pd_Sun_2016_LC50_2.md) | Acute toxic effects on B. rerio ← Benzophenone · model not identified | — | Sun HQ et al., Acute Toxicity and Ecological Risk Asse…, International journal of en… (2016) | [10.3390/ijerph13090925](https://doi.org/10.3390/ijerph13090925) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=benzophenone).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: ESR1 (unknown), ESR2 (unknown).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

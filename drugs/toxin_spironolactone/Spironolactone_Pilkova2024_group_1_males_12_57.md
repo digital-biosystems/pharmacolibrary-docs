@@ -33,9 +33,13 @@ Pilkova A, Sima M, Hartinger JM, Nikrynova Nguyen TMP, Maresova V, Kurcova I et 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_canrenone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | spironolactone absorption rate constant (K a) | kabs | 0.294 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_spironolactone/Spironolactone_Pilkova2024_group_1_males_12_57/Spironolactone_Pilkova2024_group_1_males_12_57_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -142,5 +146,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bspironolactone%5D%20Spironolactone_Pilkova2024_group_1_males_12_57&body=Drug%3A%20spironolactone%0ARecord%3A%20Spironolactone_Pilkova2024_group_1_males_12_57%0APaper%3A%20Pilkova_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_spironolactone/Spironolactone_Pilkova2024_group_1_males_12_57%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bspironolactone%5D%20Spironolactone_Pilkova2024_group_1_males_12_57&amp;body=Drug%3A%20spironolactone%0ARecord%3A%20Spironolactone_Pilkova2024_group_1_males_12_57%0APaper%3A%20Pilkova_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_spironolactone%2FSpironolactone_Pilkova2024_group_1_males_12_57%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-12 19:24 UTC</sub>

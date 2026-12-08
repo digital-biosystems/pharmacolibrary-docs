@@ -49,7 +49,7 @@ Deferiprone is an iron chelating agent used to treat thalassemia and other condi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:12 | 0:01 | 0/4/0 | 1/0/0 | 0/0/0 | 5,167/103 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 17:44 | 0:01 | 0/4/0 | 1/0/0 | 0/0/0 | 5,535/104 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
@@ -67,6 +67,7 @@ Deferiprone is an iron chelating agent used to treat thalassemia and other condi
 | PGx | Bellanti_2014 | not_relevant | 0 | 0 | The study assesses demographic (gender, age, weight) and physiological (CLcr) covariates, not genetic variants or phenotypes. |
 | PGx | Bellanti_2016 | not_relevant | 0 | 0 | The paper focuses on optimizing sampling designs for a pharmacokinetic bridging study in children and does not investigate the impact of genetic variants or genotypes on deferiprone PK or PD parameters. |
 | PGx | Bellanti_2017 | not_relevant | 0 | 0 | The paper focuses on developmental pharmacokinetics in children (body weight/age) and does not report any pharmacogenomic effects on deferiprone PK parameters. |
+| popPK | Borella_2017_PAGE | irrelevant | 3 | 2 | The study focuses on deferasirox (DFX) PK models and deferiprone (DFP) as a non-inferiority comparator, with no quantitative PK parameter values reported for deferiprone. |
 | popPK | Borella_2022 | irrelevant | 3 | 2 | This is a drug–disease (ferritin/iron) PD model; deferiprone PK is only cited from prior literature (Bellanti) and no deferiprone CL/V/ka values are reported here. |
 | popPK | Calvaruso_2014 | irrelevant | 0 | 0 | The paper is a clinical trial comparing efficacy and safety (serum ferritin reduction) of deferiprone vs deferoxamine, with no pharmacokinetic parameters reported. |
 | PGx | Calvaruso_2014 | not_relevant | 0 | 0 | The paper compares two drugs in sickle cell disease and does not report any pharmacogenomic analysis or gene-variant effects on pharmacokinetic or pharmacodynamic parameters. |

@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 2 mg oral (L01EE01)",
+ "model_id": "Trametinib_Balakirouchenane2020_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.6153948
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 1.6194444444444445e-06,
+  "F": 1.0,
+  "MM": 0.6153948,
+  "Tlag": 2552.4,
+  "VdPerKg": 0.0008842857142857142,
+  "VdpPerKg": 0.005957142857142857,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 2e-06,
+  "k12": 1.8027777777777783e-05,
+  "k21": 1.8027777777777783e-05,
+  "ka": 0.00025361111111111114,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 6803.206412825652
+ },
+ "reference_peaks": {
+  "C_central": 1.093832769132003e-05
+ },
+ "stop_time": 147600.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

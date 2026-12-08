@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Emamectin benzoate&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/&quot;},{&quot;label&quot;:&quot;Sun_2023 \u00b7 administration_po_g_kg_bw_50&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;EmamectinBenzoate_Pathak2026_reference&quot;,&quot;label&quot;:&quot;Pathak_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Pathak2026_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;EmamectinBenzoate_Samuelsen2010_reference&quot;,&quot;label&quot;:&quot;Samuelsen_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Samuelsen2010_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;EmamectinBenzoate_Sevatdal2005_reference&quot;,&quot;label&quot;:&quot;Sevatdal_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Sevatdal2005_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;EmamectinBenzoate_Sun2023_administration_iv_g_kg_bw_50&quot;,&quot;label&quot;:&quot;Sun_2023_administration_iv_g_kg_bw_50&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Sun2023_administration_iv_g_kg_bw_50.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_200&quot;,&quot;label&quot;:&quot;Sun_2023_administration_po_g_kg_bw_200&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_200.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_50&quot;,&quot;label&quot;:&quot;Sun_2023_administration_po_g_kg_bw_50&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_50.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_500&quot;,&quot;label&quot;:&quot;Sun_2023_administration_po_g_kg_bw_500&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_500.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;EmamectinBenzoate_Pathak2026_reference&quot;,&quot;label&quot;:&quot;Pathak_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Pathak2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;EmamectinBenzoate_Sevatdal2005_reference&quot;,&quot;label&quot;:&quot;Sevatdal_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Sevatdal2005_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;EmamectinBenzoate_Samuelsen2010_reference&quot;,&quot;label&quot;:&quot;Samuelsen_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Samuelsen2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;EmamectinBenzoate_Sun2023_administration_iv_g_kg_bw_50&quot;,&quot;label&quot;:&quot;Sun_2023_administration_iv_g_kg_bw_50&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Sun2023_administration_iv_g_kg_bw_50.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_200&quot;,&quot;label&quot;:&quot;Sun_2023_administration_po_g_kg_bw_200&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_200.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_50&quot;,&quot;label&quot;:&quot;Sun_2023_administration_po_g_kg_bw_50&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_50.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_500&quot;,&quot;label&quot;:&quot;Sun_2023_administration_po_g_kg_bw_500&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_500.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Emamectin benzoate — `EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_50`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 9.96e-06, model 0.996); the model does not reproduce the paper's time of the peak (tmax) (paper 8, model 0.183) (+1 more).
 
-<div class="pk-model-meta" hidden drug="Emamectin benzoate" model-id="EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_50" status="extracted" stale="false" population="crucian carp" measured-compound="Emamectin benzoate" parameterization="mechanistic" topology="retention"></div>
+<div class="pk-model-meta" hidden drug="Emamectin benzoate" model-id="EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_50" status="needs_review" stale="false" population="crucian carp" measured-compound="Emamectin benzoate" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Sun R, Liu Y, Ai X, Du X, Zhang X. Effects of emamectin benzoate on pharmacokinetic profiles, bioavailability, and serum biochemical indices in crucian carp (Carassius carassius) following oral administration with multiple dosage levels. Frontiers in veterinary science 10:1127788 (2023).
@@ -31,6 +31,8 @@ Sun R, Liu Y, Ai X, Du X, Zhang X. Effects of emamectin benzoate on pharmacokine
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="kel_emamectin_benzoate t1_2z_emamectin_benzoate tmax_emamectin_benzoate cmax_emamectin_benzoate auct_emamectin_benzoate mrt_emamectin_benzoate"></div>
 
 | label | parameter | value | unit |
@@ -46,7 +48,7 @@ Sun R, Liu Y, Ai X, Du X, Zhang X. Effects of emamectin benzoate on pharmacokine
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,9 +58,13 @@ Sun R, Liu Y, Ai X, Du X, Zhang X. Effects of emamectin benzoate on pharmacokine
 
 ### Reviewer guidance
 
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 9.96e-06, model 0.996); the model does not reproduce the paper's time of the peak (tmax) (paper 8, model 0.183) (+1 more).**
+
+Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — emamectin benzoate: kel 0.019 1/h, t1/2z 15 h, tmax 8 h, Cmax 9.96 µg/L, AUCt 382 h·µg/L, MRT 51.9 h.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -137,6 +143,56 @@ _All readers agree on the compared fields of this record._
 | C5_dimension_Q57 | pass | [time] |  | ['Sun_2023_table_3:row1:col2'] |
 | C8_topology | pass |  |  |  |
 
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | retainedFraction (measured=Emamectin benzoate) | retainedFraction |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (10 of 10 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
+| T1_cmax | reference | fail | 9.96e-06 | 0.9962 | 1e+05 | reported 9.96 μg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 2.177e-05 | 0.9962 | 4.576e+04 | reported 21.77 μg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 5.386e-05 | 0.9962 | 1.85e+04 | reported 53.86 μg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | skipped | 71.03 | 0.9962 |  | unresolved concentration unit (exp 'μg/kg', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 93.95 | 0.9962 |  | unresolved concentration unit (exp 'μg/kg', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 226.8 | 0.9962 |  | unresolved concentration unit (exp 'μg/kg', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 54.69 | 0.9962 |  | unresolved concentration unit (exp 'μg/kg', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 199.8 | 0.9962 |  | unresolved concentration unit (exp 'μg/kg', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 365.1 | 0.9962 |  | unresolved concentration unit (exp 'μg/kg', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 99.16 | 0.9962 |  | unresolved concentration unit (exp 'μg/kg', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 194.1 | 0.9962 |  | unresolved concentration unit (exp 'μg/kg', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 375.9 | 0.9962 |  | unresolved concentration unit (exp 'μg/kg', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 104.4 | 0.9962 |  | unresolved concentration unit (exp 'μg/kg', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 250.1 | 0.9962 |  | unresolved concentration unit (exp 'μg/kg', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 506.7 | 0.9962 |  | unresolved concentration unit (exp 'μg/kg', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 41.71 | 0.9962 |  | unresolved concentration unit (exp 'μg/kg', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 46.59 | 0.9962 |  | unresolved concentration unit (exp 'μg/kg', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 358.2 | 0.9962 |  | unresolved concentration unit (exp 'μg/kg', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 102.5 | 0.9962 |  | unresolved concentration unit (exp 'μg/kg', sim 'kg/m3') |
+| T1_t_half_terminal | reference | pass | 14.99 | 14.99 | 1 | reported 14.99 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 39.03 | 14.99 | 0.3841 | reported 39.03 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 64.87 | 14.99 | 0.2311 | reported 64.87 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 18.04 | 14.99 | 0.831 | reported 18.04 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 103.4 | 14.99 | 0.145 | reported 103.4 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 22.22 | 14.99 | 0.6747 | reported 22.22 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 116.9 | 14.99 | 0.1282 | reported 116.93 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 78.13 | 14.99 | 0.1919 | reported 78.13 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 14.99 | 14.99 | 1 | reported 14.99 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 64.87 | 14.99 | 0.2311 | reported 64.87 h→SI vs simulated h |
+| T1_t_half_terminal | reference | skipped |  | 14.99 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 103.4 | 14.99 | 0.145 | reported 103.4 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 29.75 | 14.99 | 0.5039 | reported 29.75 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 56.78 | 14.99 | 0.264 | reported 56.78 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 91.62 | 14.99 | 0.1636 | reported 91.62 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 266.4 | 14.99 | 0.0563 | reported 11.1 days→SI vs simulated h |
+| T1_tmax | reference | fail | 8 | 0.1833 | 0.0229 | reported 8.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 8 | 0.1833 | 0.0229 | reported 8.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 8 | 0.1833 | 0.0229 | reported 8.0 h→SI vs simulated h |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -157,6 +213,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_50/EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_50_sbml.zip" download>EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_50_sbml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_emamectin_benzoate/EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_50/EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_50_cellml.zip" download>EmamectinBenzoate_Sun2023_administration_po_g_kg_bw_50_cellml.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

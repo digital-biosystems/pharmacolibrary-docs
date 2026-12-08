@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A02B&quot;,&quot;href&quot;:&quot;atc/A02B.md&quot;},{&quot;label&quot;:&quot;omeprazole&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/&quot;},{&quot;label&quot;:&quot;Zhao_2018 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Omeprazole_Litalien2005_reference&quot;,&quot;label&quot;:&quot;Litalien_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/Omeprazole_Litalien2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Omeprazole_Marier2004_children&quot;,&quot;label&quot;:&quot;Marier_2004_children&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/Omeprazole_Marier2004_children.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kirchheiner_2009_pH&quot;,&quot;label&quot;:&quot;Kirchheiner_2009 \u00b7 pH&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kirchheiner_2009_pH.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kirchheiner_2009_2_pH&quot;,&quot;label&quot;:&quot;Kirchheiner_2009_2 \u00b7 pH&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kirchheiner_2009_2_pH.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kato_2005_CYP1A&quot;,&quot;label&quot;:&quot;Kato_2005 \u00b7 CYP1A&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kato_2005_CYP1A.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kato_2005_CYP3A&quot;,&quot;label&quot;:&quot;Kato_2005 \u00b7 CYP3A&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kato_2005_CYP3A.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Simon_2015_IPA&quot;,&quot;label&quot;:&quot;Simon_2015 \u00b7 IPA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Simon_2015_IPA.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Omeprazole_Litalien2005_reference&quot;,&quot;label&quot;:&quot;Litalien_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/Omeprazole_Litalien2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Omeprazole_Marier2004_children&quot;,&quot;label&quot;:&quot;Marier_2004_children&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/Omeprazole_Marier2004_children.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Omeprazole_Na2022_reference&quot;,&quot;label&quot;:&quot;Na_2022_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/Omeprazole_Na2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Omeprazole_Solana2014_nlmixr2lib&quot;,&quot;label&quot;:&quot;Solana_2014_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/Omeprazole_Solana2014_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kirchheiner_2009_pH&quot;,&quot;label&quot;:&quot;Kirchheiner_2009 \u00b7 pH&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kirchheiner_2009_pH.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kirchheiner_2009_2_pH&quot;,&quot;label&quot;:&quot;Kirchheiner_2009_2 \u00b7 pH&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kirchheiner_2009_2_pH.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kato_2005_CYP1A&quot;,&quot;label&quot;:&quot;Kato_2005 \u00b7 CYP1A&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kato_2005_CYP1A.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kato_2005_CYP3A&quot;,&quot;label&quot;:&quot;Kato_2005 \u00b7 CYP3A&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kato_2005_CYP3A.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Simon_2015_IPA&quot;,&quot;label&quot;:&quot;Simon_2015 \u00b7 IPA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Simon_2015_IPA.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The covariate scenarios were not simulated; model_quarantined: core parameter(s) left to base-class default: CLelim[central] (+3 more).
+> The covariate scenarios were not simulated; model_quarantined: core parameter(s) left to base-class default: CLelim[central] (+2 more).
 
 <div class="pk-model-meta" hidden drug="omeprazole" model-id="Omeprazole_Zhao2018_reference" status="model_quarantined" stale="false" population="neonates and young infants" measured-compound="omeprazole" parameterization="apparent" topology="general_linear"></div>
 
@@ -25,28 +25,25 @@ Zhao W, Leroux S, Biran V, Jacqz-Aigrain E. Developmental pharmacogenetics of CY
 
 **Structure:** 1-compartment general linear model (non-mammillary edges) — template `PK_General_Linear`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 8 extracted, plus 3 covariate effects.  
+**Parameters:** 8 extracted, plus 1 covariate effect.  
 **Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_omeprazole fab_omeprazole v1_f_omeprazole v1_f_5_hydroxy_omeprazole v1_f_omeprazole_sulfone fcyp2c19_em_um_omeprazole fcyp2c19_im_omeprazole fcyp2c19_pm_omeprazole equation_variable_omeprazole clfm_omeprazole_sulfone cl_f_5_hydroxy_omeprazole cl_f_omeprazole_sulfone"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_omeprazole fab_omeprazole v1_f_omeprazole v1_f_5_hydroxy_omeprazole v1_f_omeprazole_sulfone fcyp2c19_em_um_5_hydroxy_omeprazole clfm_omeprazole_sulfone cl_f_5_hydroxy_omeprazole cl_f_omeprazole_sulfone"></div>
 
-| label | parameter | value | unit | RSE% | IIV |
-|---|---|---|---|---|---|
-| Ka = 01× FABCB1 | kabs | 0.0509 | h-1 | 29.4 | 130.0 (None% RSE) |
-| FABCB1 HET | Fab | 1.78 | h-1 | 44.4 |  |
-| V1/F (l) | V1/F | 0.508 | l | 25.2 | 99.0 (None% RSE) |
-| V2/F (l) | V1/F | 1 | l |  |  |
-| V3/F (l) | V1/F | 1 | l |  |  |
-| fcyp2c19_em_um | fcyp2c19_em_um | 1 |  |  |  |
-| fcyp2c19_im | fcyp2c19_im | 0.463 |  | 25.6 |  |
-| fcyp2c19_pm | fcyp2c19_pm | 0.111 |  | 44.5 |  |
-| FPNA = (PNA/38) 03 | equation variable | 0.482 |  | 29.2 |  |
-| CLOMZ-M2 (l h-1) | CLfm | 0.142 | l h-1 | 8.4 |  |
-| CLM1/F (l h-1) | CL/F | 0.863 | l h-1 | 18.4 |  |
-| CLM2/F (l h-1) | CL/F | 0.135 | l h-1 | 27.3 |  |
+| label | parameter | value | unit | IIV |
+|---|---|---|---|---|
+| Ka = 01× FABCB1 | kabs | 0.0497 | h-1 | 130.0 (None% RSE) |
+| FABCB1 WT | Fab | 1 | h-1 |  |
+| V1/F (l) | V1/F | 0.513 | l | 99.0 (None% RSE) |
+| V2/F (l) | V1/F | 1 | l |  |
+| V3/F (l) | V1/F | 1 | l |  |
+| fcyp2c19_em_um | fcyp2c19_em_um | 1 |  |  |
+| CLOMZ-M2 (l h-1) | CLfm | 0.140 | l h-1 |  |
+| CLM1/F (l h-1) | CL/F | 0.846 | l h-1 |  |
+| CLM2/F (l h-1) | CL/F | 0.130 | l h-1 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omeprazole/Omeprazole_Zhao2018_reference/Omeprazole_Zhao2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -66,9 +63,9 @@ Zhao W, Leroux S, Biran V, Jacqz-Aigrain E. Developmental pharmacogenetics of CY
 
 ### Reviewer guidance
 
-**The covariate scenarios were not simulated; model_quarantined: core parameter(s) left to base-class default: CLelim[central] (+3 more).**
+**The covariate scenarios were not simulated; model_quarantined: core parameter(s) left to base-class default: CLelim[central] (+2 more).**
 
-The base model was simulated, not the covariate effects the record defines. A reported unit could not be converted (Fab), so that value has no SI equivalent. Extracted — omeprazole: kabs 0.0509 h-1, Fab 1.78 h-1, V1/F 0.508 l; 5-hydroxy-omeprazole: V1/F 1 l, CL/F 0.863 l h-1; omeprazole sulfone: V1/F 1 l, CLfm 0.142 l h-1, CL/F 0.135 l h-1.
+The base model was simulated, not the covariate effects the record defines. A reported unit could not be converted (Fab), so that value has no SI equivalent. Extracted — omeprazole: kabs 0.0497 h-1, Fab 1 h-1, V1/F 0.513 l; 5-hydroxy-omeprazole: V1/F 1 l, CL/F 0.846 l h-1; omeprazole sulfone: V1/F 1 l, CLfm 0.14 l h-1, CL/F 0.13 l h-1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has omeprazole → 5-hydroxy-omeprazole (metabolism); omeprazole → omeprazole sulfone (metabolism), the second reading none; it also differs on 16 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -76,24 +73,21 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source | IIV |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Ka = 01× FABCB1 | `Q49` · kabs | 0.0509 | h-1 | 1.414e-05 | 1/s | 1/h | 29.4 | exact (1) | Zhao_2018_table_p7_1:row1:col1, Zhao_2018_table_p7_1:row1:col3 | 130.0 (None% RSE) |
-| FABCB1 HET | `Q40` · Fab | 1.78 | h-1 |  |  | 1/h | 44.4 | llm (0.6) | Zhao_2018_table_p7_1:row3:col1, Zhao_2018_table_p7_1:row3:col3 |  |
-| V1/F (l) | `Q290` · V1/F | 0.508 | l | 0.000508 | m3 | l | 25.2 | exact (1) | Zhao_2018_table_p7_1:row5:col1, Zhao_2018_table_p7_1:row5:col3 | 99.0 (None% RSE) |
-| V2/F (l) | `Q290` · V1/F | 1 | l | 0.001 | m3 | l |  | exact (1) | Zhao_2018_table_p7_1:row6:col1 |  |
-| V3/F (l) | `Q290` · V1/F | 1 | l | 0.001 | m3 | l |  | exact (1) | Zhao_2018_table_p7_1:row7:col1 |  |
-| fcyp2c19_em_um | `Q900` · fcyp2c19_em_um | 1 |  |  |  |  |  |  | Zhao_2018_table_p7_1:row11:col1 |  |
-| fcyp2c19_im | `Q900` · fcyp2c19_im | 0.463 |  |  |  |  | 25.6 |  | Zhao_2018_table_p7_1:row12:col1, Zhao_2018_table_p7_1:row12:col3 |  |
-| fcyp2c19_pm | `Q900` · fcyp2c19_pm | 0.111 |  |  |  |  | 44.5 |  | Zhao_2018_table_p7_1:row13:col1, Zhao_2018_table_p7_1:row13:col3 |  |
-| FPNA = (PNA/38) 03 | `Q900` · equation variable | 0.482 |  | 0.482 |  |  | 29.2 | llm (0.6) | Zhao_2018_table_p7_1:row14:col1, Zhao_2018_table_p7_1:row14:col3 |  |
-| CLOMZ-M2 (l h-1) | `Q370` · CLfm | 0.142 | l h-1 | 3.944e-08 | m3/s | l/h | 8.4 | exact (1) | Zhao_2018_table_p7_1:row15:col1, Zhao_2018_table_p7_1:row15:col3 |  |
-| CLM1/F (l h-1) | `Q27` · CL/F | 0.863 | l h-1 | 2.397e-07 | m3/s | l/h | 18.4 | exact (1) | Zhao_2018_table_p7_1:row16:col1, Zhao_2018_table_p7_1:row16:col3 |  |
-| CLM2/F (l h-1) | `Q27` · CL/F | 0.135 | l h-1 | 3.75e-08 | m3/s | l/h | 27.3 | exact (1) | Zhao_2018_table_p7_1:row17:col1, Zhao_2018_table_p7_1:row17:col3 |  |
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source | IIV |
+|---|---|---|---|---|---|---|---|---|---|
+| Ka = 01× FABCB1 | `Q49` · kabs | 0.0497 | h-1 | 1.381e-05 | 1/s | 1/h | exact (1) | Zhao_2018_table_p7_1:row1:col1, Zhao_2018_table_p7_1:row1:col3 | 130.0 (None% RSE) |
+| FABCB1 WT | `Q40` · Fab | 1 | h-1 |  |  | 1/h | llm (0.6) | Zhao_2018_table_p7_1:row2:col1 |  |
+| V1/F (l) | `Q290` · V1/F | 0.513 | l | 0.000513 | m3 | l | exact (1) | Zhao_2018_table_p7_1:row5:col1, Zhao_2018_table_p7_1:row5:col3 | 99.0 (None% RSE) |
+| V2/F (l) | `Q290` · V1/F | 1 | l | 0.001 | m3 | l | exact (1) | Zhao_2018_table_p7_1:row6:col1 |  |
+| V3/F (l) | `Q290` · V1/F | 1 | l | 0.001 | m3 | l | exact (1) | Zhao_2018_table_p7_1:row7:col1 |  |
+| fcyp2c19_em_um | `Q900` · fcyp2c19_em_um | 1 |  |  |  |  |  | Zhao_2018_table_p7_1:row11:col1 |  |
+| CLOMZ-M2 (l h-1) | `Q370` · CLfm | 0.140 | l h-1 | 3.889e-08 | m3/s | l/h | exact (1) | Zhao_2018_table_p7_1:row15:col1, Zhao_2018_table_p7_1:row15:col3 |  |
+| CLM1/F (l h-1) | `Q27` · CL/F | 0.846 | l h-1 | 2.35e-07 | m3/s | l/h | exact (1) | Zhao_2018_table_p7_1:row16:col1, Zhao_2018_table_p7_1:row16:col3 |  |
+| CLM2/F (l h-1) | `Q27` · CL/F | 0.130 | l h-1 | 3.611e-08 | m3/s | l/h | exact (1) | Zhao_2018_table_p7_1:row17:col1, Zhao_2018_table_p7_1:row17:col3 |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>RSE%</code></td><td>Reported relative standard error (%).</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><td><code>IIV</code></td><td>Reported interindividual variability.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><td><code>IIV</code></td><td>Reported interindividual variability.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ## Departures & gaps
@@ -107,21 +101,16 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - table section iiv: 'CLM1/F' routed out of structural estimates ('Interindividual variability (%)')
 - table section iiv: 'CLM2/F' routed out of structural estimates ('Interindividual variability (%)')
 - table section iiv: 'Residual additive (ng ml-1)' routed out of structural estimates ('Interindividual variability (%)')
-- dropped duplicate Q49 ('FABCB1 WT', value '1') — already have one for this compound
-- dropped unlinked row (NIL): 'FABCB1 MUT' — extend the ontology if this is a real PK parameter (source ['Zhao_2018_table_p7_1:row4:col1', 'Zhao_2018_table_p7_1:row4:col3'])
 - dropped unlinked row (NIL): '02' — extend the ontology if this is a real PK parameter (source ['Zhao_2018_table_p7_1:row10:col1', 'Zhao_2018_table_p7_1:row10:col3'])
 - covariate level 'FCYP2C19 EM/UM' → Q900:fcyp2c19_em_um = 1 (linear_fractional on the model)
-- covariate level 'FCYP2C19 IM' → Q900:fcyp2c19_im = 0.463 (linear_fractional on the model)
-- covariate level 'FCYP2C19 PM' → Q900:fcyp2c19_pm = 0.111 (linear_fractional on the model)
+- dropped unlinked row (NIL): 'FPNA = (PNA/38) 03' — extend the ontology if this is a real PK parameter (source ['Zhao_2018_table_p7_1:row14:col1', 'Zhao_2018_table_p7_1:row14:col3'])
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=omeprazole
 - topology: 2 first-order transfer(s) across 3 compounds → general_linear
 - template fit: PK_3M_9C — formed from central; parent 1, metabolites [1, 1]
 - model equation 'FPNA = (PNA/38)^03' not bound — neither LHS nor base term 'PNA' linked to an ontology parameter
 - pharmacogenetic covariate 'fcyp2c19_em_um' (em) — PGx domain
-- pharmacogenetic covariate 'fcyp2c19_im' (im) — PGx domain
-- pharmacogenetic covariate 'fcyp2c19_pm' (pm) — PGx domain
-- row roles: 6 per-group rows of none covariate_effect but 2 reference group(s) — kept as printed
-- row roles (LLM): model_class=compartmental; 22/22 row label(s) assigned, 24 linked by role; re-tagged parent→5-hydroxy-omeprazole ×7, parent→omeprazole sulfone ×9
+- row roles: per-genotype parameters — typical value from the reference group: FABCB1 WT, FCYP2C19 EM/UM
+- row roles (LLM): model_class=compartmental; 22/22 row label(s) assigned, 12 linked by role; re-tagged parent→5-hydroxy-omeprazole ×6, parent→omeprazole sulfone ×5
 - molar mass: none of 1 PubChem candidate(s) is 'omeprazole sulfone' (LLM) — left in mass units
 - molar mass: none found for 'omeprazole sulfone' — its concentrations stay mass-only
 - skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
@@ -187,25 +176,25 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Zhao_2018_table_p7_1:row1:col1', 'Zhao_2018_table_p7_1:row1:col3'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 0.863 L/h | ['Zhao_2018_table_p7_1:row16:col1', 'Zhao_2018_table_p7_1:row16:col3'] |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 0.135 L/h | ['Zhao_2018_table_p7_1:row17:col1', 'Zhao_2018_table_p7_1:row17:col3'] |
-| C9_phys_window_Q290 | pass | volume within physiological range | 0.508 L | ['Zhao_2018_table_p7_1:row5:col1', 'Zhao_2018_table_p7_1:row5:col3'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 0.846 L/h | ['Zhao_2018_table_p7_1:row16:col1', 'Zhao_2018_table_p7_1:row16:col3'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 0.13 L/h | ['Zhao_2018_table_p7_1:row17:col1', 'Zhao_2018_table_p7_1:row17:col3'] |
+| C9_phys_window_Q290 | pass | volume within physiological range | 0.513 L | ['Zhao_2018_table_p7_1:row5:col1', 'Zhao_2018_table_p7_1:row5:col3'] |
 | C9_phys_window_Q290 | pass | volume within physiological range | 1 L | ['Zhao_2018_table_p7_1:row6:col1'] |
 | C9_phys_window_Q290 | pass | volume within physiological range | 1 L | ['Zhao_2018_table_p7_1:row7:col1'] |
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|---|
-| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_output_variable |  | pass | C_central (measured=omeprazole) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
-| T3_shared_parameters |  | pass | 5 shared param(s) bound once | bound once |  | shared params must bind one value to both compartments |
-| T3_topology_template |  | fail | parent_metabolite_central → PK_3M_9C* | PK_General_Linear |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.452 (14 of 31 compared fields agree, 13 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.452 | cross-check contradicted by a second reader: verdict disputed; agreement 0.452 (14 of 31 compared fields agree, 13 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| check | scenario | status | expected | obtained | note |
+|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
+| T3_output_variable |  | pass | C_central (measured=omeprazole) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered | all structural parameters accounted for |
+| T3_shared_parameters |  | pass | 6 shared param(s) bound once | bound once | shared params must bind one value to both compartments |
+| T3_topology_template |  | fail | parent_metabolite_central → PK_3M_9C* | PK_General_Linear | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -227,6 +216,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -41,7 +41,7 @@ Raaflaub J, Haefelfinger P, Trautmann KH. Single-dose pharmacokinetics of the MA
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.538). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.583). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,7 +55,7 @@ Raaflaub J, Haefelfinger P, Trautmann KH. Single-dose pharmacokinetics of the MA
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Główka_2019) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — moclobemide: t1/2β 1 h, Fab 44, kabs 95 1/wk, tmax 1 h, CL 63.5 l/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of absorbed: this record has 95, the second reading none; it also differs on 5 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of absorbed: this record has 95, the second reading none; it also differs on 4 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -97,18 +97,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.538 (7/13 fields) | 6 |
+| `gpt-oss-120b` | partly confirmed | 0.583 (7/12 fields) | 5 |
 
-<details><summary>6 field discrepancies</summary>
+<details><summary>5 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[absorbed]` | 95 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[dosage]` |  | 50 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[i.v. ampoule volume]` |  | 2.0 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[mean half-life t 1/2 beta]` |  | 1 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[t 1/2 beta]` | 1 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[volume of distribution vss]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[relatively high systemic clearance]` | 63.5 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[tmax-values]` |  | 1 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[tmax]` | 1 |  | only_one_extracted |
 
 </details>
 

@@ -29,7 +29,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 21:29 | 1:46 | 0/0/0 | 0/0/0 | 0/0/0 | 67,585/1,447 | ollama / qwen3.8:27b-mtp-q8_0 | 4 | 3/10 | 4/0 | 0 |
+| 2026-12-07 06:39 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 4,838/120 | einfracz / qwen3.8-27b | 4 | 3/10 | 4/0 | 0 |
 
 ## Coverage
 
@@ -44,11 +44,11 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Chanu_2020.pdf` | Chanu P et al., Model-based approach for methoxy polyet…, British journal of clinical… (2020) | popPK | 9 | [10.1111/bcp.14186](https://doi.org/10.1111/bcp.14186) | [31770451](https://pubmed.ncbi.nlm.nih.gov/31770451) | The paper describes a population PK/PD model for methoxy polyethylene glycol-epoetin beta, but specific quantitative parameter values (CL, V, etc.) are not listed in the provided abstract text. |
+| `Mouksassi_2024_PAGE.pdf` | Samer Mouksassi et al., Streamlining Clinical Development of C.…, PAGE (2024) | popPK | 6 |  |  | The paper reports quantitative PK parameters (bioavailability F_SC of 0.67 for pediatric and 0.31 for adult C.E.R.A.) and PD parameters, though full compartmental PK metrics (CL, V) are not explicitly listed in the abstract text. |
 | `Mouksassi_2025.pdf` | Mouksassi S et al., Pharmacokinetic and pharmacodynamic mod…, British journal of clinical… (2025) | pd | 5 | [10.1002/bcp.70165](https://doi.org/10.1002/bcp.70165) | [40662229](https://www.ncbi.nlm.nih.gov/pubmed/40662229) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Reynaldo-Fernandez_2026.pdf` | Reynaldo-Fernandez G et al., Forecasting the Biological Effect of PE…, Pharmaceutical research (2026) | pd | 5 | [10.1007/s11095-025-04013-z](https://doi.org/10.1007/s11095-025-04013-z) | [41540295](https://www.ncbi.nlm.nih.gov/pubmed/41540295) | metadata signals extractable PD data (pharmacodynamicmodel) |
 
-<sub>queue written 2026-10-05 21:29 UTC</sub>
+<sub>queue written 2026-12-07 06:39 UTC</sub>
 
 ## Screened and excluded
 
@@ -76,6 +76,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Locatelli_2020 | not_relevant | 1 | 0 | The text is a narrative review discussing clinical outcomes and safety profiles of ESAs, mentioning methoxy polyethylene glycol-epoetin beta only in the context of a randomized trial with no significant differences, without providing any numeric pharmacodynamic parameters or exposure-response data. |
 | popPK | Mesgarpour_2017 | irrelevant | 0 | 0 | The paper is a systematic review of clinical outcomes (harm/mortality) for erythropoiesis-stimulating agents in critically ill patients and does not report pharmacokinetic parameters for methoxy_polyethylene_glycol_epoetin_beta. |
 | PD | Mesgarpour_2017 | not_relevant | 0 | 0 | The paper is a systematic review of clinical outcomes (mortality, adverse events) and does not report any pharmacokinetic or pharmacodynamic modeling or numeric PD parameters. |
+| popPK | Mouksassi_2024_PAGE | relevant | 6 | 4 | The paper reports quantitative PK parameters (bioavailability F_SC of 0.67 for pediatric and 0.31 for adult C.E.R.A.) and PD parameters, though full compartmental PK metrics (CL, V) are not explicitly listed in the abstract text. |
 | popPK | Mouksassi_2025 | irrelevant | 0 | 0 | no_text gate: only 162 chars of text extracted (&lt; 400) |
 | PD | Mouksassi_2025 | not_relevant | 0 | 0 | The paper focuses on continuous erythropoiesis receptor activator (CERA), not methoxy polyethylene glycol-epoetin beta. |
 | popPK | Parrot_2026 | irrelevant | 0 | 0 | The paper is a review on nanoparticle pharmacokinetic modeling and does not report any quantitative PK parameters for methoxy_polyethylene_glycol_epoetin_beta. |
@@ -109,5 +110,5 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmethoxy_polyethylene_glycol_epoetin_beta%5D&body=Drug%3A%20methoxy_polyethylene_glycol_epoetin_beta%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_methoxy_polyethylene_glycol_epoetin_beta/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmethoxy_polyethylene_glycol_epoetin_beta%5D&amp;body=Drug%3A%20methoxy_polyethylene_glycol_epoetin_beta%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_methoxy_polyethylene_glycol_epoetin_beta%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

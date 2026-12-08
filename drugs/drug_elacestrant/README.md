@@ -14,9 +14,19 @@ Elacestrant is a selective estrogen receptor degrader used to treat breast cance
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q27278069](https://www.wikidata.org/wiki/Q27278069), [Wikipedia](https://en.wikipedia.org/wiki/Elacestrant?oldid=1329034709) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| elacestrant | parent | 458.646 | C30H38N2O2 | DrugBank | — | Borella_2023_PAGE |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Borella_2023_PAGE_reference](drugs/drug_elacestrant/Elacestrant_Borella2023_reference.md) | — | 2-compartment (no model) | 8 | E. Borella et al., Elacestrant Population Pharmacokinetic…, PAGE (2023) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -30,24 +40,25 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 22:20 | 0:58 | 0/0/0 | 0/0/0 | 0/0/0 | 10,678/416 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 08:39 | 2:49 | 1/0/0 | 0/0/0 | 0/0/0 | 31,731/5,432 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 9 matched, 9 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 1  ·  **relevant:** 1
+- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Borella_2023_PAGE.pdf` | E. Borella et al., Elacestrant Population Pharmacokinetic…, PAGE (2023) | popPK | 10 |  |  | The paper is a population pharmacokinetic study of elacestrant that explicitly reports all key quantitative disposition parameters (CL/F, Vc/F, Q/F, Vp/F, ka) in the text. |
 | `Beumer_2023.pdf` | Beumer JH et al., Pharmacology and pharmacokinetics of el…, Cancer chemotherapy and pha… (2023) | pgx | 7 | [10.1007/s00280-023-04550-7](https://doi.org/10.1007/s00280-023-04550-7) | [37314500](https://www.ncbi.nlm.nih.gov/pubmed/37314500) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-06 22:20 UTC</sub>
+<sub>queue written 2026-12-07 08:36 UTC</sub>
 
 ## Screened and excluded
 
@@ -65,5 +76,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Belacestrant%5D&body=Drug%3A%20elacestrant%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_elacestrant/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Belacestrant%5D&amp;body=Drug%3A%20elacestrant%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_elacestrant%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 08:36 UTC</sub>

@@ -14,6 +14,18 @@
   2100.0,
   7000.0
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Huang_2025:other_prose",
+    "value_si": 0.00245315
+   },
+   {
+    "source": "Huang_2025:other_prose",
+    "value_si": 0.00910617
+   }
+  ]
+ },
  "parameters": {
   "Cl": 3.1388888888888887e-07,
   "F": 1.0,

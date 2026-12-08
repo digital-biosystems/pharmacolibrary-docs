@@ -35,6 +35,8 @@ Qin J, Zhang Q, Ren N, Su Z, Zheng Z, Yin T et al. Toxicokinetics, Biotransforma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_beta_zearalenol cmax_beta_zearalenol auc_zearalenone t1_2z_zearalenone clm_f_zearalenone vm_f_zearalenone tlag_zearalenone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tmax | tmax | 3.00 | h |
@@ -44,6 +46,8 @@ Qin J, Zhang Q, Ren N, Su Z, Zheng Z, Yin T et al. Toxicokinetics, Biotransforma
 | The clearance of Z14G | CLm/F | 412.12 | L·kg−1·h−1 |
 | The apparent volumes of distribution (Vz/F) of Z14G | Vm/F | 1037.13 | L·kg−1 |
 | Aflatoxin B2 tRa | tlag | 5.0 | min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_se_zearalenone/SEZearalenone_Qin2026_zal/SEZearalenone_Qin2026_zal_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -146,5 +150,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bse_zearalenone%5D%20SEZearalenone_Qin2026_zal&body=Drug%3A%20se_zearalenone%0ARecord%3A%20SEZearalenone_Qin2026_zal%0APaper%3A%20Qin_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_se_zearalenone/SEZearalenone_Qin2026_zal%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bse_zearalenone%5D%20SEZearalenone_Qin2026_zal&amp;body=Drug%3A%20se_zearalenone%0ARecord%3A%20SEZearalenone_Qin2026_zal%0APaper%3A%20Qin_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_se_zearalenone%2FSEZearalenone_Qin2026_zal%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-19 01:01 UTC</sub>

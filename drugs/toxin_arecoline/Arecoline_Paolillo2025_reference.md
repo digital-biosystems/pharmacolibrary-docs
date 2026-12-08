@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Arecoline&quot;,&quot;href&quot;:&quot;drugs/toxin_arecoline/&quot;},{&quot;label&quot;:&quot;Paolillo_2025 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Arecoline_Asthana1996_reference&quot;,&quot;label&quot;:&quot;Asthana_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_arecoline/Arecoline_Asthana1996_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Arecoline_Asthana1996_reference&quot;,&quot;label&quot;:&quot;Asthana_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_arecoline/Arecoline_Asthana1996_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Arecoline’s Km of 8.68 mM was refused because its substance-concentration unit conflicts with the expected mass-concentration dimension.
 
 <div class="pk-model-meta" hidden drug="Arecoline" model-id="Arecoline_Paolillo2025_reference" status="rejected" stale="false" population="Human liver microsomes and cytosol (in vitro)" measured-compound="Arecoline" parameterization="mechanistic" topology="retention"></div>
 
@@ -55,7 +55,13 @@ Paolillo V, Jayakumar M, Sheperd C, Tran A, Hoang S, Dao N et al. In vitro hydro
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**Arecoline’s Km of 8.68 mM was refused because its substance-concentration unit conflicts with the expected mass-concentration dimension.**
+
+The record defines Km as a measure of enzyme affinity for its substrate and reports it as 8.68 mM. The reported unit could not be converted to an SI value, and its substance-concentration dimension conflicts with the expected mass-concentration dimension. Extracted — arecoline: Km 8.68 mM, CLH 15.4 ml/min/kg, EH 0.733, fu 0.978, t1/2z 15.7 min; Arecaidine: kfm 783 nmol/min/mg protein, CLfm 90.3 μl/min/mg protein.
+
+<sub>reviewed by gpt-6-luna</sub>
 
 ### All parameter columns
 

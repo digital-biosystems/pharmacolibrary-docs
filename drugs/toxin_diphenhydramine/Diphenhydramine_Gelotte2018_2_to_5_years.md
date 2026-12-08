@@ -33,6 +33,8 @@ Gelotte CK, Zimmerman BA, Thompson GA. Single-Dose Pharmacokinetic Study of Diph
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="d1_diphenhydramine cmax_diphenhydramine tmax_diphenhydramine auc_diphenhydramine cl_f_diphenhydramine clnorm_f_diphenhydramine t1_2_diphenhydramine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Dose (mg/kg) | D1 | 0.556 | mg/kg |
@@ -42,6 +44,8 @@ Gelotte CK, Zimmerman BA, Thompson GA. Single-Dose Pharmacokinetic Study of Diph
 | CL/F,obs (mL/min) | CL/F | 510.9 | mL/min |
 | CL/F, scaled (mL/min; scaled to 70 kg) | CLnorm/F | 1486 | mL/min; scaled to 70 kg |
 | t½, β (h) | t1/2β | 7.62 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_diphenhydramine/Diphenhydramine_Gelotte2018_2_to_5_years/Diphenhydramine_Gelotte2018_2_to_5_years_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -159,5 +163,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdiphenhydramine%5D%20Diphenhydramine_Gelotte2018_2_to_5_years&body=Drug%3A%20diphenhydramine%0ARecord%3A%20Diphenhydramine_Gelotte2018_2_to_5_years%0APaper%3A%20Gelotte_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_diphenhydramine/Diphenhydramine_Gelotte2018_2_to_5_years%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdiphenhydramine%5D%20Diphenhydramine_Gelotte2018_2_to_5_years&amp;body=Drug%3A%20diphenhydramine%0ARecord%3A%20Diphenhydramine_Gelotte2018_2_to_5_years%0APaper%3A%20Gelotte_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_diphenhydramine%2FDiphenhydramine_Gelotte2018_2_to_5_years%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 02:54 UTC</sub>

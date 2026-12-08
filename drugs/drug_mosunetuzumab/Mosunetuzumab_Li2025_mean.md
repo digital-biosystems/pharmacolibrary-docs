@@ -34,9 +34,9 @@ Li J, Liao MZ, Wilkins J, Penuel E, Wang B, Vadhavkar S et al. Ethnic Sensitivit
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| Half‐life (day) | t1/2z | 22.1 | day |
-| Tmax (day) | tmax | 17.9 | day |
-| Cmax (μg/mL) | Cmax | 256 | μg/mL |
+| Half‐life (day) | t1/2z | 21.0 | day |
+| Tmax (day) | tmax | 20.0 | day |
+| Cmax (μg/mL) | Cmax | 215 | μg/mL |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mosunetuzumab/Mosunetuzumab_Li2025_mean/Mosunetuzumab_Li2025_mean_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,7 +54,7 @@ Li J, Liao MZ, Wilkins J, Penuel E, Wang B, Vadhavkar S et al. Ethnic Sensitivit
 
 **Only clearance was extracted — no volume.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. A reported unit could not be converted (Cmax), so that value has no SI equivalent. Extracted — mosunetuzumab: t1/2z 22.1 day, tmax 17.9 day, Cmax 256 μg/mL.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — mosunetuzumab: t1/2z 21 day, tmax 20 day, Cmax 215 μg/mL.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of linear cl estimate: this record has 0.725, the second reading none. That field does not shape the model.
 
@@ -64,9 +64,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| Half‐life (day) | `Q57` · t1/2z | 22.1 | day | 1.909e+06 | s | d | llm (0.6) | Li_2025_table_2:row1:col2, Li_2025_table_2:row1:col6 |
-| Tmax (day) | `Q56` · tmax | 17.9 | day | 1.547e+06 | s | d | exact (1) | Li_2025_table_2:row2:col2, Li_2025_table_2:row2:col6 |
-| Cmax (μg/mL) | `Q32` · Cmax | 256 | μg/mL |  |  | µg/ml | exact (1) | Li_2025_table_2:row3:col2, Li_2025_table_2:row3:col6 |
+| Half‐life (day) | `Q57` · t1/2z | 21.0 | day | 1.814e+06 | s | d | llm (0.6) | Li_2025_table_2:row1:col2, Li_2025_table_2:row1:col6 |
+| Tmax (day) | `Q56` · tmax | 20.0 | day | 1.728e+06 | s | d | exact (1) | Li_2025_table_2:row2:col2, Li_2025_table_2:row2:col6 |
+| Cmax (μg/mL) | `Q32` · Cmax | 215 | μg/mL | 0.215 | kg/m3 | µg/ml | exact (1) | Li_2025_table_2:row3:col2, Li_2025_table_2:row3:col6 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -158,6 +158,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

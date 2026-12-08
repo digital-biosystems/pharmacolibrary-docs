@@ -54,7 +54,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 07:09 | 2:21 | 0/0/0 | 0/0/0 | 1/0/11 | 108,499/8,223 | einfracz / qwen3.8-27b | 14 | 16/17 | 11/3 | 0 |
+| 2026-12-07 12:25 | 0:02 | 0/0/0 | 0/0/0 | 1/0/11 | 3,003/163 | einfracz / qwen3.8-27b | 14 | 16/17 | 11/3 | 0 |
 
 ## Coverage
 
@@ -126,7 +126,7 @@ _56 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `de_1993.pdf` | de Morais SM et al., Gene structure and upstream regulatory…, Biochemical and biophysical… (1993) | pgx | 5 | [10.1006/bbrc.1993.1803](https://doi.org/10.1006/bbrc.1993.1803) | [8333835](https://www.ncbi.nlm.nih.gov/pubmed/8333835) | metadata signals extractable PGX data (CYP2C9) |
 | `de_1995.pdf` | de Morais SM et al., Genetic analysis of the S-mephenytoin p…, Clinical pharmacology and t… (1995) | pgx | 5 | [10.1016/0009-9236(95)90053-5](https://doi.org/10.1016/0009-9236(95)90053-5) | [7586932](https://www.ncbi.nlm.nih.gov/pubmed/7586932) | metadata signals extractable PGX data (CYP2C19) |
 
-<sub>queue written 2026-10-07 07:07 UTC</sub>
+<sub>queue written 2026-12-07 12:25 UTC</sub>
 
 ## Screened and excluded
 
@@ -230,6 +230,7 @@ _56 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Kahma_2021 | irrelevant | 0 | 0 | The paper describes an in vitro CYP inhibition assay and does not report pharmacokinetic parameters for mephenytoin. |
 | PD | Kahma_2021 | not_relevant | 0 | 0 | The paper describes an in vitro cocktail method for CYP inhibition and does not report any pharmacodynamic or exposure-response data for mephenytoin. |
 | PGx | Kahma_2021 | not_relevant | 0 | 0 | The paper describes an in vitro method for CYP inhibition and does not report pharmacogenomic effects on mephenytoin PK/PD. |
+| popPK | Kanacher_2021_PAGE | irrelevant | 2 | 0 | This is a PBPK modeling study where S-mephenytoin serves as a probe substrate to characterize CYP2C19 enzyme kinetics and drug-drug interactions, rather than a primary study reporting its own disposition parameters (CL, V, ka, etc.). |
 | popPK | Kappers_2001 | irrelevant | 0 | 0 | The study focuses on the in-vitro metabolism of diazinon by CYP enzymes, using mephenytoin only as a probe substrate for enzyme activity correlation, and reports no pharmacokinetic parameters for mephenytoin. |
 | PD | Kappers_2001 | not_relevant | 0 | 0 | The paper describes the metabolic activation of diazinon by CYP2C19 and uses mephenytoin only as a phenotypic marker for enzyme activity; it does not report a pharmacodynamic or exposure-response relationship for mephenytoin itself. |
 | popPK | Khwarg_2024 | irrelevant | 0 | 0 | The paper studies the pharmacokinetics of proguanil and its metabolite cycloguanil, not mephenytoin. |
@@ -266,6 +267,8 @@ _56 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Liu_2006 | not_relevant | 0 | 0 | The paper reports in vitro enzyme inhibition (IC50) of CYP2C19 by herbal extracts, not a pharmacodynamic exposure-response or dose-response relationship for the drug mephenytoin itself. |
 | popPK | Liu_2022 | irrelevant | 0 | 0 | The study is an in-vitro enzyme inhibition assay using S-mephenytoin as a probe substrate, not a pharmacokinetic study reporting disposition parameters for mephenytoin. |
 | PD | Liu_2022 | not_relevant | 0 | 0 | The paper reports in vitro enzyme inhibition constants (IC50, Ki) for vicagrel and PBPK predictions, but does not report a pharmacodynamic (exposure-response) relationship or numeric PD parameters for mephenytoin. |
+| popPK | Lootens_2024_PAGE | irrelevant | 2 | 0 | The study uses mephenytoin only as a CYP2C19 probe substrate for PBPK population qualification and does not report original quantitative PK parameter values for mephenytoin in the provided evidence. |
+| PGx | Lootens_2024_PAGE | not_relevant | 8 | 2 | The paper uses CYP2C19 phenotype frequencies to build PBPK simulations for mephenytoin, but it does not report a specific pharmacogenomic effect (e.g., genotype-driven change in PK parameters) as a fitted parameter or explicit comparison of genotype groups; it focuses on regional population differences. |
 | PGx | Madsen_1995 | not_relevant | 3 | 5 | The study reports pharmacokinetic effects of the mephenytoin CYP2C19 polymorphism on the *disposition of imipramine*, not on the pharmacokinetic or pharmacodynamic parameters of mephenytoin itself. |
 | PGx | Mangó_2022 | not_relevant | 0 | 0 | The study investigates CYP2B6 metabolism in liver tissues and explicitly states mephenytoin is not listed among the major drugs for this enzyme in the context of the primary clinical focus (though it uses S-mephenytoin N-demethylation as the *activity assay* marker, it does not report pharmacokinetic or pharmacodynamic parameters of mephenytoin administration). |
 | PGx | Marzo_1996 | not_relevant | 0 | 0 | The text is a methodological review discussing the use of mephenytoin as a probe substrate for CYP2C19 phenotyping, but it does not report new pharmacokinetic or pharmacodynamic data for mephenytoin itself. |
@@ -349,5 +352,5 @@ _56 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmephenytoin%5D&body=Drug%3A%20mephenytoin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_mephenytoin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmephenytoin%5D&amp;body=Drug%3A%20mephenytoin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mephenytoin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

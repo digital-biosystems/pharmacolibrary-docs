@@ -33,6 +33,8 @@ Clark AR, Hsu CG, Talukder MAH, Noble M, Elfar JC. Transdermal delivery of 4-ami
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_4_aminopyridine cmax_4_aminopyridine auc_4_aminopyridine mrt_4_aminopyridine t1_2z_4_aminopyridine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tmax (minute) | tmax | 53.68 | minute |
@@ -40,6 +42,8 @@ Clark AR, Hsu CG, Talukder MAH, Noble M, Elfar JC. Transdermal delivery of 4-ami
 | AUC (μM•min) | AUC | 760.00 | μM•min |
 | MRT (minute) | MRT | 107.42 | minute |
 | mean half-life | t1/2z | 3.5 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_4_aminopyridine/D_4Aminopyridine_Clark2020_reference/D_4Aminopyridine_Clark2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -145,5 +149,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5B4_aminopyridine%5D%20D_4Aminopyridine_Clark2020_reference&body=Drug%3A%204_aminopyridine%0ARecord%3A%20D_4Aminopyridine_Clark2020_reference%0APaper%3A%20Clark_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_4_aminopyridine/D_4Aminopyridine_Clark2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5B4_aminopyridine%5D%20D_4Aminopyridine_Clark2020_reference&amp;body=Drug%3A%204_aminopyridine%0ARecord%3A%20D_4Aminopyridine_Clark2020_reference%0APaper%3A%20Clark_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_4_aminopyridine%2FD_4Aminopyridine_Clark2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-12 09:16 UTC</sub>

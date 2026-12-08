@@ -1,0 +1,58 @@
+{
+ "dose_source": "paper",
+ "model_id": "Asenapine_Dogterom2018_reference",
+ "molar_masses": {
+  "C_central": 0.28576999999999997
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  1.0,
+  2.5,
+  5.0,
+  10.0
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Dogterom_2018:other_prose",
+    "value_si": 45.0
+   },
+   {
+    "source": "Dogterom_2018:other_prose",
+    "value_si": 18.0
+   },
+   {
+    "source": "Dogterom_2018:other_prose",
+    "value_si": 11.0
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 8.222222222222222e-05,
+  "F": 1.0,
+  "MM": 0.28576999999999997,
+  "Tlag": 0.0,
+  "VdPerKg": 0.039142857142857146,
+  "VdpPerKg": 0.03557142857142857,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-06,
+  "k12": 3.3333333333333335e-05,
+  "k21": 3.3333333333333335e-05,
+  "ka": 0.0008277777777777778,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 4155.511022044088
+ },
+ "reference_peaks": {
+  "C_central": 3.107310608064166e-07
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

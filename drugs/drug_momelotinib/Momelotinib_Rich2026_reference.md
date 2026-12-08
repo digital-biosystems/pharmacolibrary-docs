@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> CLm/F has no unit.
+> V1 has no unit.
 
 <div class="pk-model-meta" hidden drug="momelotinib" model-id="Momelotinib_Rich2026_reference" status="needs_review" stale="false" population="patients with myelofibrosis and healthy or special-population participants" measured-compound="momelotinib" parameterization="apparent" topology="parent_metabolite"></div>
 
@@ -23,36 +23,34 @@ Rich B, Srinivasan M, Ho YL, Visser SAG, Ferron-Brady G, Vlasakakis G. Populatio
 ## Model
 
 **Structure:** parent + metabolite; no model was built for this record.  
-**Parameterization:** CL/F, CLm/F, Q/F, V/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 10 extracted, plus 9 covariate effects.  
+**Parameterization:** CL/F, Q/F, V/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 11 extracted, plus 6 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_momelotinib q_f_momelotinib v_f_momelotinib kabs_momelotinib frel_momelotinib cl_f_m21 v1_f_m21 v2_f_m21 q_f_m21 clm_f_m21 theta_cl_f_hepatic_momelotinib theta_cl_f_hepatic_momelotinib_2 theta_cl_f_hepatic_momelotinib_3 theta_cl_f_cyp3a4_momelotinib theta_cl_f_cyp3a4_momelotinib_2 theta_q900_crcl_m21 theta_q45_hepatic_m21 theta_q45_hepatic_m21_2 theta_q45_hepatic_m21_3"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_momelotinib q_f_momelotinib v_f_momelotinib v1_momelotinib ktr_momelotinib kabs_momelotinib mild_hepatic_dysfunction_nci_on_cl_f_momelotinib moderate_hepatic_dysfunction_nci_on_cl_f_momelotinib severe_hepatic_dysfunction_nci_on_cl_f_momelotinib strong_cyp3a4_inducer_on_cl_f_momelotinib moderate_cyp3a4_inducer_on_cl_f_momelotinib frel_momelotinib cl_f_m21 v1_f_m21 v2_f_m21 q_f_m21 crcl_at_baseline_on_clm_f_m21"></div>
 
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
-| CL/F, L/h | CL/F | 64.7 | L/h | 3.48 | 0.650 (None% RSE) |
-| Q/F, L/h | Q/F | 36.1 | L/h | 7.57 |  |
-| Total V/F, L | V/F | 383 | L | 5.87 | 0.476 (None% RSE) |
-| k tr, 1/h | kabs | 8.63 | 1/h | 6.88 |  |
-| OATP1B1/1B3 inhibitor on relative bioavailability | Frel | 1.64 |  | 4.07 |  |
-| CLm/F of M21, L/h | CL/F | 24.9 | L/h | 2.59 |  |
-| Vcm/F of M21, L | V1/F | 2.77 | L | 18.6 |  |
-| Vpm/F of M21, L | V2/F | 45.7 | L | 7.83 |  |
+| CL/F, L/h | CL/F | 64.9 | L/h | 3.48 | 0.650 (None% RSE) |
+| Q/F, L/h | Q/F | 35.9 | L/h | 7.57 |  |
+| Total V/F, L | V/F | 389 | L | 5.87 | 0.476 (None% RSE) |
+| Fraction V central | V1 | 0.285 |  | 9.60 |  |
+| k tr, 1/h | ktr | 8.44 | 1/h | 6.88 |  |
+| k a, 1/h | kabs | 0.305 | 1/h | 8.53 |  |
+| mild_hepatic_dysfunction_nci_on_cl_f | mild_hepatic_dysfunction_nci_on_cl_f | 0.917 |  | 6.93 |  |
+| moderate_hepatic_dysfunction_nci_on_cl_f | moderate_hepatic_dysfunction_nci_on_cl_f | 0.767 |  | 13.3 |  |
+| severe_hepatic_dysfunction_nci_on_cl_f | severe_hepatic_dysfunction_nci_on_cl_f | 0.479 |  | 21.8 |  |
+| strong_cyp3a4_inducer_on_cl_f | strong_cyp3a4_inducer_on_cl_f | 2.03 |  | 3.90 |  |
+| moderate_cyp3a4_inducer_on_cl_f | moderate_cyp3a4_inducer_on_cl_f | 1.41 |  | 12.6 |  |
+| OATP1B1/1B3 inhibitor on relative bioavailability | Frel | 1.63 |  | 4.07 |  |
+| CLm/F of M21, L/h | CL/F | 25.0 | L/h | 2.59 |  |
+| Vcm/F of M21, L | V1/F | 2.72 | L | 18.6 |  |
+| Vpm/F of M21, L | V2/F | 46.0 | L | 7.83 |  |
 | Q m/F of M21, L/h | Q/F | 8.84 | L/h | 9.90 |  |
-| CL/F of momelotinib on CLm/F | CLm/F | 0.481 |  | 7.66 | 0.371 (None% RSE) |
-| theta_cl_f_hepatic | theta_cl_f_hepatic | 0.914 |  | 6.93 |  |
-| theta_cl_f_hepatic | theta_cl_f_hepatic | 0.779 |  | 13.3 |  |
-| theta_cl_f_hepatic | theta_cl_f_hepatic | 0.477 |  | 21.8 |  |
-| theta_cl_f_cyp3a4 | theta_cl_f_cyp3a4 | 2.01 |  | 3.90 |  |
-| theta_cl_f_cyp3a4 | theta_cl_f_cyp3a4 | 1.39 |  | 12.6 |  |
-| theta_q900_crcl | theta_q900_crcl | 0.418 |  | 14.1 |  |
-| theta_q45_hepatic | theta_q45_hepatic | -0.359 |  | 38.0 |  |
-| theta_q45_hepatic | theta_q45_hepatic | -0.679 |  | 49.2 |  |
-| theta_q45_hepatic | theta_q45_hepatic | -1.84 |  | 10.2 |  |
+| crcl_at_baseline_on_clm_f | crcl_at_baseline_on_clm_f | 0.417 |  | 14.1 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_momelotinib/Momelotinib_Rich2026_reference/Momelotinib_Rich2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -68,9 +66,9 @@ Rich B, Srinivasan M, Ho YL, Visser SAG, Ferron-Brady G, Vlasakakis G. Populatio
 
 ### Reviewer guidance
 
-**CLm/F has no unit.**
+**V1 has no unit.**
 
-Without a unit the value cannot be converted, so the model cannot use it. Extracted — momelotinib: CL/F 64.7 L/h, Q/F 36.1 L/h, V/F 383 L, kabs 8.63 1/h, Frel 1.64; M21: CL/F 24.9 L/h, V1/F 2.77 L, V2/F 45.7 L, Q/F 8.84 L/h, CLm/F 0.481.
+Without a unit the value cannot be converted, so the model cannot use it. Extracted — momelotinib: CL/F 64.9 L/h, Q/F 35.9 L/h, V/F 389 L, V1 0.285, ktr 8.44 1/h, kabs 0.305 1/h, Frel 1.63; M21: CL/F 25 L/h, V1/F 2.72 L, V2/F 46 L, Q/F 8.84 L/h.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of median a: this record has none, the second reading none; it also differs on 11 more fields. That field does not shape the model.
 
@@ -80,36 +78,28 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source | IIV |
 |---|---|---|---|---|---|---|---|---|---|---|
-| CL/F, L/h | `Q27` · CL/F | 64.7 | L/h | 1.797e-05 | m3/s | l/h | 3.48 | exact (1) | cpt70076-tbl-0001:row4:col1, cpt70076-tbl-0001:row4:col2, cpt70076-tbl-0001:row4:col4 | 0.650 (None% RSE) |
-| Q/F, L/h | `Q69` · Q/F | 36.1 | L/h | 1.003e-05 | m3/s | l/h | 7.57 | exact (1) | cpt70076-tbl-0001:row5:col1, cpt70076-tbl-0001:row5:col2, cpt70076-tbl-0001:row5:col4 |  |
-| Total V/F, L | `Q76` · V/F | 383 | L | 0.383 | m3 | l | 5.87 | llm_confirmed (0.6) | cpt70076-tbl-0001:row6:col1, cpt70076-tbl-0001:row6:col2, cpt70076-tbl-0001:row6:col4 | 0.476 (None% RSE) |
-| k tr, 1/h | `Q49` · kabs | 8.63 | 1/h | 0.002397 | 1/s | 1/h | 6.88 | exact (1) | cpt70076-tbl-0001:row8:col1, cpt70076-tbl-0001:row8:col2, cpt70076-tbl-0001:row8:col4 |  |
-| OATP1B1/1B3 inhibitor on relative bioavailability | `Q87` · Frel | 1.64 |  |  |  |  | 4.07 | llm_confirmed (0.6) | cpt70076-tbl-0001:row16:col1, cpt70076-tbl-0001:row16:col2, cpt70076-tbl-0001:row16:col4 |  |
-| CLm/F of M21, L/h | `Q27` · CL/F | 24.9 | L/h | 6.917e-06 | m3/s | l/h | 2.59 | exact (1) | cpt70076-tbl-0001:row28:col1, cpt70076-tbl-0001:row28:col2, cpt70076-tbl-0001:row28:col4 |  |
-| Vcm/F of M21, L | `Q290` · V1/F | 2.77 | L | 0.00277 | m3 | l | 18.6 | exact (1) | cpt70076-tbl-0001:row29:col1, cpt70076-tbl-0001:row29:col2, cpt70076-tbl-0001:row29:col4 |  |
-| Vpm/F of M21, L | `Q82` · V2/F | 45.7 | L | 0.0457 | m3 | l | 7.83 | exact (1) | cpt70076-tbl-0001:row30:col1, cpt70076-tbl-0001:row30:col2, cpt70076-tbl-0001:row30:col4 |  |
+| CL/F, L/h | `Q27` · CL/F | 64.9 | L/h | 1.803e-05 | m3/s | l/h | 3.48 | exact (1) | cpt70076-tbl-0001:row4:col1, cpt70076-tbl-0001:row4:col2, cpt70076-tbl-0001:row4:col4 | 0.650 (None% RSE) |
+| Q/F, L/h | `Q69` · Q/F | 35.9 | L/h | 9.972e-06 | m3/s | l/h | 7.57 | exact (1) | cpt70076-tbl-0001:row5:col1, cpt70076-tbl-0001:row5:col2, cpt70076-tbl-0001:row5:col4 |  |
+| Total V/F, L | `Q76` · V/F | 389 | L | 0.389 | m3 | l | 5.87 | llm_confirmed (0.6) | cpt70076-tbl-0001:row6:col1, cpt70076-tbl-0001:row6:col2, cpt70076-tbl-0001:row6:col4 | 0.476 (None% RSE) |
+| Fraction V central | `Q63` · V1 | 0.285 |  |  |  |  | 9.60 | llm (0.6) | cpt70076-tbl-0001:row7:col1, cpt70076-tbl-0001:row7:col2, cpt70076-tbl-0001:row7:col4 |  |
+| k tr, 1/h | `Q306` · ktr | 8.44 | 1/h | 0.002344 | 1/s | 1/h | 6.88 | space_fold (0.95) | cpt70076-tbl-0001:row8:col1, cpt70076-tbl-0001:row8:col2, cpt70076-tbl-0001:row8:col4 |  |
+| k a, 1/h | `Q49` · kabs | 0.305 | 1/h | 8.472e-05 | 1/s | 1/h | 8.53 | exact (1) | cpt70076-tbl-0001:row9:col1, cpt70076-tbl-0001:row9:col2, cpt70076-tbl-0001:row9:col4 |  |
+| mild_hepatic_dysfunction_nci_on_cl_f | `Q900` · mild_hepatic_dysfunction_nci_on_cl_f | 0.917 |  |  |  |  | 6.93 |  | cpt70076-tbl-0001:row11:col1, cpt70076-tbl-0001:row11:col2, cpt70076-tbl-0001:row11:col4 |  |
+| moderate_hepatic_dysfunction_nci_on_cl_f | `Q900` · moderate_hepatic_dysfunction_nci_on_cl_f | 0.767 |  |  |  |  | 13.3 |  | cpt70076-tbl-0001:row12:col1, cpt70076-tbl-0001:row12:col2, cpt70076-tbl-0001:row12:col4 |  |
+| severe_hepatic_dysfunction_nci_on_cl_f | `Q900` · severe_hepatic_dysfunction_nci_on_cl_f | 0.479 |  |  |  |  | 21.8 |  | cpt70076-tbl-0001:row13:col1, cpt70076-tbl-0001:row13:col2, cpt70076-tbl-0001:row13:col4 |  |
+| strong_cyp3a4_inducer_on_cl_f | `Q900` · strong_cyp3a4_inducer_on_cl_f | 2.03 |  |  |  |  | 3.90 |  | cpt70076-tbl-0001:row14:col1, cpt70076-tbl-0001:row14:col2, cpt70076-tbl-0001:row14:col4 |  |
+| moderate_cyp3a4_inducer_on_cl_f | `Q900` · moderate_cyp3a4_inducer_on_cl_f | 1.41 |  |  |  |  | 12.6 |  | cpt70076-tbl-0001:row15:col1, cpt70076-tbl-0001:row15:col2, cpt70076-tbl-0001:row15:col4 |  |
+| OATP1B1/1B3 inhibitor on relative bioavailability | `Q87` · Frel | 1.63 |  |  |  |  | 4.07 | llm_confirmed (0.6) | cpt70076-tbl-0001:row16:col1, cpt70076-tbl-0001:row16:col2, cpt70076-tbl-0001:row16:col4 |  |
+| CLm/F of M21, L/h | `Q27` · CL/F | 25.0 | L/h | 6.944e-06 | m3/s | l/h | 2.59 | exact (1) | cpt70076-tbl-0001:row28:col1, cpt70076-tbl-0001:row28:col2, cpt70076-tbl-0001:row28:col4 |  |
+| Vcm/F of M21, L | `Q290` · V1/F | 2.72 | L | 0.00272 | m3 | l | 18.6 | exact (1) | cpt70076-tbl-0001:row29:col1, cpt70076-tbl-0001:row29:col2, cpt70076-tbl-0001:row29:col4 |  |
+| Vpm/F of M21, L | `Q82` · V2/F | 46.0 | L | 0.046 | m3 | l | 7.83 | exact (1) | cpt70076-tbl-0001:row30:col1, cpt70076-tbl-0001:row30:col2, cpt70076-tbl-0001:row30:col4 |  |
 | Q m/F of M21, L/h | `Q69` · Q/F | 8.84 | L/h | 2.456e-06 | m3/s | l/h | 9.90 | exact (1) | cpt70076-tbl-0001:row31:col1, cpt70076-tbl-0001:row31:col2, cpt70076-tbl-0001:row31:col4 |  |
-| CL/F of momelotinib on CLm/F | `Q351` · CLm/F | 0.481 |  |  |  |  | 7.66 | llm_confirmed (0.6) | cpt70076-tbl-0001:row33:col1, cpt70076-tbl-0001:row33:col2, cpt70076-tbl-0001:row33:col4 | 0.371 (None% RSE) |
-| theta_cl_f_hepatic | `Q900` · theta_cl_f_hepatic | 0.914 |  |  |  |  | 6.93 |  | cpt70076-tbl-0001:row11:col1, cpt70076-tbl-0001:row11:col2, cpt70076-tbl-0001:row11:col4 |  |
-| theta_cl_f_hepatic | `Q900` · theta_cl_f_hepatic | 0.779 |  |  |  |  | 13.3 |  | cpt70076-tbl-0001:row12:col1, cpt70076-tbl-0001:row12:col2, cpt70076-tbl-0001:row12:col4 |  |
-| theta_cl_f_hepatic | `Q900` · theta_cl_f_hepatic | 0.477 |  |  |  |  | 21.8 |  | cpt70076-tbl-0001:row13:col1, cpt70076-tbl-0001:row13:col2, cpt70076-tbl-0001:row13:col4 |  |
-| theta_cl_f_cyp3a4 | `Q900` · theta_cl_f_cyp3a4 | 2.01 |  |  |  |  | 3.90 |  | cpt70076-tbl-0001:row14:col1, cpt70076-tbl-0001:row14:col2, cpt70076-tbl-0001:row14:col4 |  |
-| theta_cl_f_cyp3a4 | `Q900` · theta_cl_f_cyp3a4 | 1.39 |  |  |  |  | 12.6 |  | cpt70076-tbl-0001:row15:col1, cpt70076-tbl-0001:row15:col2, cpt70076-tbl-0001:row15:col4 |  |
-| theta_q900_crcl | `Q900` · theta_q900_crcl | 0.418 |  |  |  |  | 14.1 |  | cpt70076-tbl-0001:row34:col1, cpt70076-tbl-0001:row34:col2, cpt70076-tbl-0001:row34:col4 |  |
-| theta_q45_hepatic | `Q900` · theta_q45_hepatic | -0.359 |  |  |  |  | 38.0 |  | cpt70076-tbl-0001:row35:col1, cpt70076-tbl-0001:row35:col2, cpt70076-tbl-0001:row35:col4 |  |
-| theta_q45_hepatic | `Q900` · theta_q45_hepatic | -0.679 |  |  |  |  | 49.2 |  | cpt70076-tbl-0001:row36:col1, cpt70076-tbl-0001:row36:col2, cpt70076-tbl-0001:row36:col4 |  |
-| theta_q45_hepatic | `Q900` · theta_q45_hepatic | -1.84 |  |  |  |  | 10.2 |  | cpt70076-tbl-0001:row37:col1, cpt70076-tbl-0001:row37:col2, cpt70076-tbl-0001:row37:col4 |  |
+| crcl_at_baseline_on_clm_f | `Q900` · crcl_at_baseline_on_clm_f | 0.417 |  |  |  |  | 14.1 |  | cpt70076-tbl-0001:row34:col1, cpt70076-tbl-0001:row34:col2, cpt70076-tbl-0001:row34:col4 |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>RSE%</code></td><td>Reported relative standard error (%).</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><td><code>IIV</code></td><td>Reported interindividual variability.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
-
-### Unresolved rows _(no Q-code or no value — not parameters)_
-
-| label (paper) | Q-code | link |
-|---|---|---|
-| Median a | Q900 | llm |
 
 ## Departures & gaps
 
@@ -123,23 +113,30 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 - table section residual_error: 'Additive error phase I/II studies, ng/mL' routed out of structural estimates ('Residual error')
 - table section iiv: 'On CLm/F of M21' routed out of structural estimates ('Interindividual variability')
 - table section iiv: 'On Vcm/F of M21' routed out of structural estimates ('Interindividual variability')
-- dropped unlinked row (NIL): 'Fraction V central' — extend the ontology if this is a real PK parameter (source ['cpt70076-tbl-0001:row7:col1', 'cpt70076-tbl-0001:row7:col2', 'cpt70076-tbl-0001:row7:col4'])
-- dropped duplicate Q49 ('k a, 1/h', value '0.303') — already have one for this compound
+- routed 'Median a' → Q312 (IIV) to iiv — variability estimate, not a structural parameter
+- covariate level 'Mild hepatic dysfunction (NCI) on CL/F' → Q900:mild_hepatic_dysfunction_nci_on_cl_f = 0.917 (linear_fractional on Q27)
+- covariate level 'Moderate hepatic dysfunction (NCI) on CL/F' → Q900:moderate_hepatic_dysfunction_nci_on_cl_f = 0.767 (linear_fractional on Q27)
+- covariate level 'Severe hepatic dysfunction (NCI) on CL/F' → Q900:severe_hepatic_dysfunction_nci_on_cl_f = 0.479 (linear_fractional on Q27)
+- covariate level 'Strong CYP3A4 inducer on CL/F' → Q900:strong_cyp3a4_inducer_on_cl_f = 2.03 (linear_fractional on Q27)
+- covariate level 'Moderate CYP3A4 inducer on CL/F' → Q900:moderate_cyp3a4_inducer_on_cl_f = 1.41 (linear_fractional on Q27)
+- dropped unlinked row (NIL): 'CL/F of momelotinib on CLm/F' — extend the ontology if this is a real PK parameter (source ['cpt70076-tbl-0001:row33:col1', 'cpt70076-tbl-0001:row33:col2', 'cpt70076-tbl-0001:row33:col4'])
+- covariate level 'CrCL at baseline on CLm/F' → Q900:crcl_at_baseline_on_clm_f = 0.417 (linear_fractional on Q27)
 - NIL: refused to back-fill base 'NIL' from footnote/prose loose number '0.914' (source ['cpt70076-tbl-0001:footnote', 'cpt70076-tbl-0001:footnote']); the table cell was unparseable — needs review
 - NIL: refused to back-fill base 'NIL' from footnote/prose loose number '0.779' (source ['cpt70076-tbl-0001:footnote', 'cpt70076-tbl-0001:footnote']); the table cell was unparseable — needs review
-- NIL: refused to back-fill base 'equation variable' from footnote/prose loose number '0.477' (source ['cpt70076-tbl-0001:footnote', 'cpt70076-tbl-0001:footnote']); the table cell was unparseable — needs review
-- NIL: refused to back-fill base 'NIL' from footnote/prose loose number '1.39' (source ['cpt70076-tbl-0001:footnote']); the table cell was unparseable — needs review
-- NIL: refused to back-fill base 'CL' from footnote/prose loose number '1.64' (source ['cpt70076-tbl-0001:footnote']); the table cell was unparseable — needs review
+- NIL: refused to back-fill base 'NIL' from footnote/prose loose number '0.477' (source ['cpt70076-tbl-0001:footnote', 'cpt70076-tbl-0001:footnote']); the table cell was unparseable — needs review
+- NIL: refused to back-fill base 'CL' from footnote/prose loose number '1.39' (source ['cpt70076-tbl-0001:footnote']); the table cell was unparseable — needs review
 - NIL: refused to back-fill base 'NIL' from footnote/prose loose number '1.64' (source ['cpt70076-tbl-0001:footnote']); the table cell was unparseable — needs review
 - NIL: refused to back-fill base 'NIL' from footnote/prose loose number '0.481' (source ['cpt70076-tbl-0001:footnote']); the table cell was unparseable — needs review
 - NIL: refused to back-fill base 'NIL' from footnote/prose loose number '0.418' (source ['cpt70076-tbl-0001:footnote']); the table cell was unparseable — needs review
-- NIL: refused to back-fill base 'fm' from footnote/prose loose number '0.640' (source ['cpt70076-tbl-0001:footnote']); the table cell was unparseable — needs review
-- covariate effect for Q900 has no base parameter row (kept as unattached equation-variable)
-- covariate effect for Q45 has no base parameter row (kept as unattached equation-variable)
+- NIL: refused to back-fill base 'NIL' from footnote/prose loose number '0.640' (source ['cpt70076-tbl-0001:footnote']); the table cell was unparseable — needs review
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=momelotinib
 - template fit: PK_3M_9C — formed from central; parent 1, metabolites [2]
-- row roles (LLM): model_class=compartmental; 40/40 row label(s) assigned, 25 linked by role; re-tagged parent→M21 ×33, momelotinib→parent ×9, momelotinib→M21 ×3
-- molar mass: no plausible PubChem entry for 'M21' ('Momelotinib M21 metabolite') — left in mass units
+- pharmacogenetic covariate 'strong_cyp3a4_inducer_on_cl_f' (cyp3a4) — PGx domain
+- pharmacogenetic covariate 'moderate_cyp3a4_inducer_on_cl_f' (cyp3a4) — PGx domain
+- row roles: 12 per-group rows of momelotinib covariate_effect but 0 reference group(s) — kept as printed
+- row roles: per-genotype parameters — typical value from the reference group: if normal hepatic function (NCI‐ODWG classification)
+- row roles (LLM): model_class=compartmental; 40/40 row label(s) assigned, 24 linked by role; re-tagged parent→M21 ×24, momelotinib→parent ×9, momelotinib→M21 ×3
+- molar mass: no plausible PubChem entry for 'M21' ('Momelotinib active metabolite') — left in mass units
 - molar mass: none found for 'M21' — its concentrations stay mass-only
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
@@ -256,26 +253,27 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 10 |  |
+| C0_has_structural_params | pass |  | 11 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C2_reference | pass |  |  |  |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['cpt70076-tbl-0001:row4:col1', 'cpt70076-tbl-0001:row4:col2', 'cpt70076-tbl-0001:row4:col4'] |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['cpt70076-tbl-0001:row28:col1', 'cpt70076-tbl-0001:row28:col2', 'cpt70076-tbl-0001:row28:col4'] |
 | C5_dimension_Q290 | pass | [length] ** 3 |  | ['cpt70076-tbl-0001:row29:col1', 'cpt70076-tbl-0001:row29:col2', 'cpt70076-tbl-0001:row29:col4'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['cpt70076-tbl-0001:row8:col1', 'cpt70076-tbl-0001:row8:col2', 'cpt70076-tbl-0001:row8:col4'] |
+| C5_dimension_Q306 | pass | 1 / [time] |  | ['cpt70076-tbl-0001:row8:col1', 'cpt70076-tbl-0001:row8:col2', 'cpt70076-tbl-0001:row8:col4'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['cpt70076-tbl-0001:row9:col1', 'cpt70076-tbl-0001:row9:col2', 'cpt70076-tbl-0001:row9:col4'] |
 | C5_dimension_Q69 | pass | [length] ** 3 / [time] |  | ['cpt70076-tbl-0001:row5:col1', 'cpt70076-tbl-0001:row5:col2', 'cpt70076-tbl-0001:row5:col4'] |
 | C5_dimension_Q69 | pass | [length] ** 3 / [time] |  | ['cpt70076-tbl-0001:row31:col1', 'cpt70076-tbl-0001:row31:col2', 'cpt70076-tbl-0001:row31:col4'] |
 | C5_dimension_Q76 | pass | [length] ** 3 |  | ['cpt70076-tbl-0001:row6:col1', 'cpt70076-tbl-0001:row6:col2', 'cpt70076-tbl-0001:row6:col4'] |
 | C5_dimension_Q82 | pass | [length] ** 3 |  | ['cpt70076-tbl-0001:row30:col1', 'cpt70076-tbl-0001:row30:col2', 'cpt70076-tbl-0001:row30:col4'] |
-| C5_unit_missing_Q351 | fail | [length] ** 3 / [time] |  | ['cpt70076-tbl-0001:row33:col1', 'cpt70076-tbl-0001:row33:col2', 'cpt70076-tbl-0001:row33:col4'] |
+| C5_unit_missing_Q63 | fail | [length] ** 3 |  | ['cpt70076-tbl-0001:row7:col1', 'cpt70076-tbl-0001:row7:col2', 'cpt70076-tbl-0001:row7:col4'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 64.7 L/h | ['cpt70076-tbl-0001:row4:col1', 'cpt70076-tbl-0001:row4:col2', 'cpt70076-tbl-0001:row4:col4'] |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 24.9 L/h | ['cpt70076-tbl-0001:row28:col1', 'cpt70076-tbl-0001:row28:col2', 'cpt70076-tbl-0001:row28:col4'] |
-| C9_phys_window_Q290 | pass | volume within physiological range | 2.77 L | ['cpt70076-tbl-0001:row29:col1', 'cpt70076-tbl-0001:row29:col2', 'cpt70076-tbl-0001:row29:col4'] |
-| C9_phys_window_Q76 | pass | volume within physiological range | 383 L | ['cpt70076-tbl-0001:row6:col1', 'cpt70076-tbl-0001:row6:col2', 'cpt70076-tbl-0001:row6:col4'] |
-| C9_phys_window_Q82 | pass | volume within physiological range | 45.7 L | ['cpt70076-tbl-0001:row30:col1', 'cpt70076-tbl-0001:row30:col2', 'cpt70076-tbl-0001:row30:col4'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 64.9 L/h | ['cpt70076-tbl-0001:row4:col1', 'cpt70076-tbl-0001:row4:col2', 'cpt70076-tbl-0001:row4:col4'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 25 L/h | ['cpt70076-tbl-0001:row28:col1', 'cpt70076-tbl-0001:row28:col2', 'cpt70076-tbl-0001:row28:col4'] |
+| C9_phys_window_Q290 | pass | volume within physiological range | 2.72 L | ['cpt70076-tbl-0001:row29:col1', 'cpt70076-tbl-0001:row29:col2', 'cpt70076-tbl-0001:row29:col4'] |
+| C9_phys_window_Q76 | pass | volume within physiological range | 389 L | ['cpt70076-tbl-0001:row6:col1', 'cpt70076-tbl-0001:row6:col2', 'cpt70076-tbl-0001:row6:col4'] |
+| C9_phys_window_Q82 | pass | volume within physiological range | 46 L | ['cpt70076-tbl-0001:row30:col1', 'cpt70076-tbl-0001:row30:col2', 'cpt70076-tbl-0001:row30:col4'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -297,6 +295,7 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

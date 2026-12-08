@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> The provided paper excerpts do not contain a full text to determine the mechanism by which amidochlor affects male DNA (cfDNA) or any associated potency and rate parameters.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Zimmermann_2005`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

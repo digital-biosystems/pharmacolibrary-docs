@@ -37,11 +37,11 @@ Abbara C, Rousseau JM, Lelièvre B, Turcant A, Lallement G, Ferec S et al. Pharm
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| Vc (L) | V | 311.7 | L |
+| Vc (L) | V | 197.2 | L |
 | Ka (h -1 ) | kabs | 10.07 | h -1 |
-| Ke (h -1 ) | kel | 0.45 | h -1 |
-| K12 (h -1 ) | k12 | 0.079 | h -1 |
-| K21 (h -1 ) | k21 | 0.25 | h -1 |
+| Ke (h -1 ) | kel | 0.685 | h -1 |
+| K12 (h -1 ) | k12 | 0.527 | h -1 |
+| K21 (h -1 ) | k21 | 0.357 | h -1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pralidoxime/Pralidoxime_Abbara2010_reference/Pralidoxime_Abbara2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -59,7 +59,7 @@ Abbara C, Rousseau JM, Lelièvre B, Turcant A, Lallement G, Ferec S et al. Pharm
 
 **F use library defaults, not estimates from this paper; t6_deviations.**
 
-These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — pralidoxime: V 312 L, kabs 10.1 h -1, kel 0.45 h -1, k12 0.079 h -1, k21 0.25 h -1.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — pralidoxime: V 197 L, kabs 10.1 h -1, kel 0.685 h -1, k12 0.527 h -1, k21 0.357 h -1.
 
 Independently confirmed by `gpt-oss-120b`.
 
@@ -69,11 +69,11 @@ Independently confirmed by `gpt-oss-120b`.
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| Vc (L) | `Q61` · V | 311.7 | L | 0.3117 | m3 | l | exact (1) | tab_3:row2:col1, tab_3:row2:col3 |
+| Vc (L) | `Q61` · V | 197.2 | L | 0.1972 | m3 | l | exact (1) | tab_3:row2:col1, tab_3:row2:col3 |
 | Ka (h -1 ) | `Q49` · kabs | 10.07 | h -1 | 0.002797 | 1/s | 1/h | exact (1) | tab_3:row3:col3 |
-| Ke (h -1 ) | `Q47` · kel | 0.45 | h -1 | 0.000125 | 1/s | 1/h | exact (1) | tab_3:row4:col1, tab_3:row4:col3 |
-| K12 (h -1 ) | `Q301` · k12 | 0.079 | h -1 | 2.194e-05 | 1/s | 1/h | exact (1) | tab_3:row5:col1, tab_3:row5:col3 |
-| K21 (h -1 ) | `Q302` · k21 | 0.25 | h -1 | 6.944e-05 | 1/s | 1/h | exact (1) | tab_3:row6:col1, tab_3:row6:col3 |
+| Ke (h -1 ) | `Q47` · kel | 0.685 | h -1 | 0.0001903 | 1/s | 1/h | exact (1) | tab_3:row4:col1, tab_3:row4:col3 |
+| K12 (h -1 ) | `Q301` · k12 | 0.527 | h -1 | 0.0001464 | 1/s | 1/h | exact (1) | tab_3:row5:col1, tab_3:row5:col3 |
+| K21 (h -1 ) | `Q302` · k21 | 0.357 | h -1 | 9.917e-05 | 1/s | 1/h | exact (1) | tab_3:row6:col1, tab_3:row6:col3 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -97,17 +97,17 @@ Independently confirmed by `gpt-oss-120b`.
 - table representations disagree for 'K12'; source reconciliation required
 - table representations disagree for 'K21'; source reconciliation required
 - table representations disagree for 'Residual error'; source reconciliation required
-- dropped duplicate Q63 ('Vc', value '31.10') — already have one for this compound
+- dropped duplicate Q63 ('Vc', value '39.70') — already have one for this compound
 - dropped duplicate Q49 ('Ka', value '70.70') — already have one for this compound
-- dropped duplicate Q47 ('Ke', value '16.6') — already have one for this compound
-- dropped duplicate Q301 ('K12', value '2.28') — already have one for this compound
-- dropped duplicate Q302 ('K21', value '7.48') — already have one for this compound
+- dropped duplicate Q47 ('Ke', value '22.90') — already have one for this compound
+- dropped duplicate Q301 ('K12', value '144') — already have one for this compound
+- dropped duplicate Q302 ('K21', value '89.70') — already have one for this compound
 - apparent-by-design (ADVISORY, codes unchanged): extravascular dosing with no identifiable F, so these reported disposition parameters are likely apparent unless the model puts first-pass in its structure — Q63 (Vc (L))
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=pralidoxime
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - 1C volume normalization: Q63→Q61 (single-compartment model has no central/peripheral split; 'Vc (L)' is the general volume)
 - status held at "Needs review" — not promoted
-- derived CL=140.265 L/h from Ke × V = CL (Q47 × Q61); not separately reported
+- derived CL=135.082 L/h from Ke × V = CL (Q47 × Q61); not separately reported
 
 **Extraction notes:**
 - table tab_3: unbound_uncertainty
@@ -144,20 +144,20 @@ _All readers agree on the compared fields of this record._
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['tab_3:row3:col3'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['tab_3:row2:col1', 'tab_3:row2:col3'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | pass | volume within physiological range | 312 L | ['tab_3:row2:col1', 'tab_3:row2:col3'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 197 L | ['tab_3:row2:col1', 'tab_3:row2:col3'] |
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_derived_parameters | pass | 1 deterministic parameter derivation(s) emitted | derived values and bindings match the report |  | rate-derived clearance must be the value the Modelica model uses |
-| T3_output_variable | pass | C_central (measured=pralidoxime) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check | pass |  | verdict confirmed; agreement 1.0 (9 of 9 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_derived_parameters | pass | 1 deterministic parameter derivation(s) emitted | derived values and bindings match the report | rate-derived clearance must be the value the Modelica model uses |
+| T3_output_variable | pass | C_central (measured=pralidoxime) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 5 scholar param(s) emitted or defaulted | 5 covered | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -173,16 +173,17 @@ _All readers agree on the compared fields of this record._
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_pralidoxime/Pralidoxime_Abbara2010_reference/Pralidoxime_Abbara2010_reference_modelica.zip" download>Pralidoxime_Abbara2010_reference_modelica.zip</a> <span class="pk-size">(4.6 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_pralidoxime/Pralidoxime_Abbara2010_reference/Pralidoxime_Abbara2010_reference_modelica.zip" download>Pralidoxime_Abbara2010_reference_modelica.zip</a> <span class="pk-size">(4.7 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_pralidoxime/Pralidoxime_Abbara2010_reference/Pralidoxime_Abbara2010_reference_fmi.zip" download>Pralidoxime_Abbara2010_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_pralidoxime/Pralidoxime_Abbara2010_reference/Pralidoxime_Abbara2010_reference_matlab.zip" download>Pralidoxime_Abbara2010_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_pralidoxime/Pralidoxime_Abbara2010_reference/Pralidoxime_Abbara2010_reference_matlab_simbio.zip" download>Pralidoxime_Abbara2010_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_pralidoxime/Pralidoxime_Abbara2010_reference/Pralidoxime_Abbara2010_reference_sbml.zip" download>Pralidoxime_Abbara2010_reference_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_pralidoxime/Pralidoxime_Abbara2010_reference/Pralidoxime_Abbara2010_reference_sbml.zip" download>Pralidoxime_Abbara2010_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_pralidoxime/Pralidoxime_Abbara2010_reference/Pralidoxime_Abbara2010_reference_cellml.zip" download>Pralidoxime_Abbara2010_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_pralidoxime/Pralidoxime_Abbara2010_reference/Pralidoxime_Abbara2010_reference_nlmixr2.zip" download>Pralidoxime_Abbara2010_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -197,8 +198,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 0.00035 | kg |
-| input | model | `Cl` | 3.896e-05 | m3/s |
-| input | model | `VdPerKg` | 0.004453 | m3/kg |
+| input | model | `Cl` | 3.752e-05 | m3/s |
+| input | model | `VdPerKg` | 0.002817 | m3/kg |
 | input | model | `ka` | 0.002797 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
@@ -237,5 +238,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpralidoxime%5D%20Pralidoxime_Abbara2010_reference&body=Drug%3A%20pralidoxime%0ARecord%3A%20Pralidoxime_Abbara2010_reference%0APaper%3A%20Abbara_2010%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_pralidoxime/Pralidoxime_Abbara2010_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpralidoxime%5D%20Pralidoxime_Abbara2010_reference&amp;body=Drug%3A%20pralidoxime%0ARecord%3A%20Pralidoxime_Abbara2010_reference%0APaper%3A%20Abbara_2010%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pralidoxime%2FPralidoxime_Abbara2010_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 14:59 UTC</sub>

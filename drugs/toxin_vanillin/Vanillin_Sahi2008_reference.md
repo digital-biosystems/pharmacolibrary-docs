@@ -33,11 +33,15 @@ Sahi J, Khan KK, Black CB. Aldehyde oxidase activity and inhibition in hepatocyt
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kfm_vanillic_acid clint_vanillic_acid kel_vanillic_acid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | rate of vanillic acid formation (human liver cytosol) | kfm | 2 | nmol/min/mg |
 | rate of vanillic acid formation (cryopreserved human hepatocytes) | CLint | 0.79 | nmol/min/million cells |
 | K(m,app) (mouse liver cytosol) | kel | 1.44 | microM |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_vanillin/Vanillin_Sahi2008_reference/Vanillin_Sahi2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -162,5 +166,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvanillin%5D%20Vanillin_Sahi2008_reference&body=Drug%3A%20vanillin%0ARecord%3A%20Vanillin_Sahi2008_reference%0APaper%3A%20Sahi_2008%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_vanillin/Vanillin_Sahi2008_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvanillin%5D%20Vanillin_Sahi2008_reference&amp;body=Drug%3A%20vanillin%0ARecord%3A%20Vanillin_Sahi2008_reference%0APaper%3A%20Sahi_2008%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_vanillin%2FVanillin_Sahi2008_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 19:56 UTC</sub>

@@ -41,7 +41,7 @@ Khayat CD, Navarro-Puerto J, Ross CR, Subramanian K, Kalappanavar NK, Rucker K e
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.857). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.222). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,7 +55,7 @@ Khayat CD, Navarro-Puerto J, Ross CR, Subramanian K, Kalappanavar NK, Rucker K e
 
 A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — fibrinogen human: Cmax 1.3 g/l, t1/2z 60.6 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of incremental in vivo recovery: this record has none, the second reading 1.86. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has fibrinogen concentrate, the second reading fibrinogen concentrate (FIB Grifols); it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -87,18 +87,24 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.857 (6/7 fields) | 1 |
+| `gpt-oss-120b` | not confirmed | 0.222 (2/9 fields) | 7 |
 
-<details><summary>1 field discrepancy</summary>
+<details><summary>7 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[cmax]` | 1.3 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cmax]` |  | 1.3 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[half-life]` | 60.6 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[half-life]` |  | 60.6 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[incremental in vivo recovery]` |  | 1.86 | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | fibrinogen concentrate | fibrinogen concentrate (FIB Grifols) | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | fibrinogen | fibrinogen concentrate (FIB Grifols) | mismatch |
 
 </details>
 

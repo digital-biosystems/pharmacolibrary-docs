@@ -4,11 +4,11 @@
 
 # palivizumab — `Palivizumab_Hardiansyah2018v2_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> This paper's disposition core is incomplete; q2 has no unit (+1 more).
+> C8 unreachable/orphan compartment or unlinked metabolite; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
-<div class="pk-model-meta" hidden drug="palivizumab" model-id="Palivizumab_Hardiansyah2018v2_reference" status="needs_review" stale="false" population="normal volunteers and FIHH patient" measured-compound="palivizumab" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="palivizumab" model-id="Palivizumab_Hardiansyah2018v2_reference" status="rejected" stale="false" population="normal volunteers and FIHH patient" measured-compound="palivizumab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Hardiansyah D, Ng CM. Two-Pore Minimum Physiologically-based Pharmacokinetic Model to Describe the Disposition of Therapeutic Monoclonal IgG Antibody in Humans. Pharmaceutical research 35(3):47 (2018).
@@ -16,33 +16,35 @@ Hardiansyah D, Ng CM. Two-Pore Minimum Physiologically-based Pharmacokinetic Mod
 
 ## Population and dosing
 
-**Population:** normal volunteers and FIHH patients · condition healthy and familial hypercatabolic hypoproteinemia · age group adult.
+**Population:** normal volunteers and FIHH patient · condition healthy and familial hypercatabolic hypoproteinemia · age group adult.
 
 **Dosing:** 700, 1050 mg, iv, single.
 
 ## Model
 
-**Structure:** 1-compartment; no model was built for this record.  
+**Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="q2_palivizumab equation_variable_palivizumab cl_palivizumab"></div>
+<div class="pk-prov-rows" hidden data-keys="equation_variable_palivizumab d1_palivizumab cl_palivizumab v1_palivizumab v2_palivizumab"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| 2 | Q2 | -282 |  |
-| 6 | equation variable | 0 |  |
-| CL reported in a population PK analysis for adults | CL | 198.0 | ml/day |
+| 4 | equation variable | -291 |  |
+| 5 | D1 | -302 | h |
+| clearance | CL | 0.0082 | l/h |
+| distribution volume at central compartment | V1 | 0.409 | l |
+| distribution volume at peripheral compartment | V2 | 2.23 | l |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_palivizumab/Palivizumab_Hardiansyah2018v2_reference/Palivizumab_Hardiansyah2018v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.286). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.4). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,21 +54,23 @@ Hardiansyah D, Ng CM. Two-Pore Minimum Physiologically-based Pharmacokinetic Mod
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete; q2 has no unit (+1 more).**
+**C8 unreachable/orphan compartment or unlinked metabolite; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Basu_2020) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — palivizumab: Q2 -282, CL 198 ml/day.
+Extracted — palivizumab: D1 -302 h, CL 0.0082 l/h, V1 0.409 l, V2 2.23 l.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has palivizumab, the second reading unknown; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 2: this record has -282, the second reading none; it also differs on 5 more fields. That field does not shape the model.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| 2 | `Q99` · Q2 | -282 |  |  |  |  | llm (0.6) | Hardiansyah_2018_2_table_p7_1:row6:col2, Hardiansyah_2018_2_table_p7_1:row6:col3, Hardiansyah_2018_2_table_p7_1:row7:col3, Hardiansyah_2018_2_table_p7_1:row8:col2, Hardiansyah_2018_2_table_p7_1:row8:col3, Hardiansyah_2018_2_table_p7_1:row9:col3, Hardiansyah_2018_2_table_p7_1:row10:col2, Hardiansyah_2018_2_table_p7_1:row10:col3, Hardiansyah_2018_2_table_p7_1:row11:col2, Hardiansyah_2018_2_table_p7_1:row11:col3 |
-| 6 | `Q900` · equation variable | 0 |  |  |  |  | llm (0.6) | Hardiansyah_2018_2_table_p7_1:row28:col2, Hardiansyah_2018_2_table_p7_1:row28:col3, Hardiansyah_2018_2_table_p7_1:row29:col2, Hardiansyah_2018_2_table_p7_1:row29:col3, Hardiansyah_2018_2_table_p7_1:row30:col2, Hardiansyah_2018_2_table_p7_1:row30:col3, Hardiansyah_2018_2_table_p7_1:row31:col2, Hardiansyah_2018_2_table_p7_1:row31:col3, Hardiansyah_2018_2_table_p7_1:row32:col2, Hardiansyah_2018_2_table_p7_1:row32:col3 |
-| CL reported in a population PK analysis for adults | `Q22` · CL | 198.0 | ml/day | 2.292e-09 | m3/s | L/h | review_gapfill (0.7) | Basu_2020:review |
+| 4 | `Q900` · equation variable | -291 |  | -291 |  |  | llm (0.6) | Hardiansyah_2018_2_table_p7_1:row18:col1, Hardiansyah_2018_2_table_p7_1:row18:col3, Hardiansyah_2018_2_table_p7_1:row19:col1, Hardiansyah_2018_2_table_p7_1:row19:col3, Hardiansyah_2018_2_table_p7_1:row20:col2, Hardiansyah_2018_2_table_p7_1:row20:col3, Hardiansyah_2018_2_table_p7_1:row21:col2, Hardiansyah_2018_2_table_p7_1:row21:col3 |
+| 5 | `Q310` · D1 | -302 | h | -1.087e+06 | s | h | llm (0.6) | Hardiansyah_2018_2_table_p7_1:row22:col3, Hardiansyah_2018_2_table_p7_1:row23:col3, Hardiansyah_2018_2_table_p7_1:row24:col3, Hardiansyah_2018_2_table_p7_1:row25:col3, Hardiansyah_2018_2_table_p7_1:row26:col2, Hardiansyah_2018_2_table_p7_1:row26:col3, Hardiansyah_2018_2_table_p7_1:row27:col2, Hardiansyah_2018_2_table_p7_1:row27:col3 |
+| clearance | `Q22` · CL | 0.0082 | l/h | 2.278e-09 | m3/s | L/h | exact (1) | Hardiansyah_2018_2:other_prose |
+| distribution volume at central compartment | `Q63` · V1 | 0.409 | l | 0.000409 | m3 | L | boundary_compartment (0.9) | Hardiansyah_2018_2:other_prose |
+| distribution volume at peripheral compartment | `Q64` · V2 | 2.23 | l | 0.00223 | m3 | L | boundary_compartment (0.9) | Hardiansyah_2018_2:other_prose |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -79,15 +83,17 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - column 'aicc' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - column 'parameters' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - dropped unlinked row (NIL): '1' — extend the ontology if this is a real PK parameter (source ['Hardiansyah_2018_2_table_p7_1:row0:col2', 'Hardiansyah_2018_2_table_p7_1:row0:col3', 'Hardiansyah_2018_2_table_p7_1:row1:col2', 'Hardiansyah_2018_2_table_p7_1:row1:col3', 'Hardiansyah_2018_2_table_p7_1:row2:col2', 'Hardiansyah_2018_2_table_p7_1:row2:col3', 'Hardiansyah_2018_2_table_p7_1:row3:col2', 'Hardiansyah_2018_2_table_p7_1:row3:col3', 'Hardiansyah_2018_2_table_p7_1:row4:col2', 'Hardiansyah_2018_2_table_p7_1:row4:col3', 'Hardiansyah_2018_2_table_p7_1:row5:col2', 'Hardiansyah_2018_2_table_p7_1:row5:col3'])
+- dropped unlinked row (NIL): '2' — extend the ontology if this is a real PK parameter (source ['Hardiansyah_2018_2_table_p7_1:row6:col2', 'Hardiansyah_2018_2_table_p7_1:row6:col3', 'Hardiansyah_2018_2_table_p7_1:row7:col3', 'Hardiansyah_2018_2_table_p7_1:row8:col2', 'Hardiansyah_2018_2_table_p7_1:row8:col3', 'Hardiansyah_2018_2_table_p7_1:row9:col3', 'Hardiansyah_2018_2_table_p7_1:row10:col2', 'Hardiansyah_2018_2_table_p7_1:row10:col3', 'Hardiansyah_2018_2_table_p7_1:row11:col2', 'Hardiansyah_2018_2_table_p7_1:row11:col3'])
 - dropped unlinked row (NIL): '3' — extend the ontology if this is a real PK parameter (source ['Hardiansyah_2018_2_table_p7_1:row12:col3', 'Hardiansyah_2018_2_table_p7_1:row13:col2', 'Hardiansyah_2018_2_table_p7_1:row13:col3', 'Hardiansyah_2018_2_table_p7_1:row14:col3', 'Hardiansyah_2018_2_table_p7_1:row15:col2', 'Hardiansyah_2018_2_table_p7_1:row15:col3', 'Hardiansyah_2018_2_table_p7_1:row16:col2', 'Hardiansyah_2018_2_table_p7_1:row16:col3', 'Hardiansyah_2018_2_table_p7_1:row17:col2', 'Hardiansyah_2018_2_table_p7_1:row17:col3'])
-- dropped unlinked row (NIL): '4' — extend the ontology if this is a real PK parameter (source ['Hardiansyah_2018_2_table_p7_1:row18:col1', 'Hardiansyah_2018_2_table_p7_1:row18:col3', 'Hardiansyah_2018_2_table_p7_1:row19:col1', 'Hardiansyah_2018_2_table_p7_1:row19:col3', 'Hardiansyah_2018_2_table_p7_1:row20:col2', 'Hardiansyah_2018_2_table_p7_1:row20:col3', 'Hardiansyah_2018_2_table_p7_1:row21:col2', 'Hardiansyah_2018_2_table_p7_1:row21:col3'])
-- dropped unlinked row (NIL): '5' — extend the ontology if this is a real PK parameter (source ['Hardiansyah_2018_2_table_p7_1:row22:col3', 'Hardiansyah_2018_2_table_p7_1:row23:col3', 'Hardiansyah_2018_2_table_p7_1:row24:col3', 'Hardiansyah_2018_2_table_p7_1:row25:col3', 'Hardiansyah_2018_2_table_p7_1:row26:col2', 'Hardiansyah_2018_2_table_p7_1:row26:col3', 'Hardiansyah_2018_2_table_p7_1:row27:col2', 'Hardiansyah_2018_2_table_p7_1:row27:col3'])
+- dropped unlinked row (NIL): '6' — extend the ontology if this is a real PK parameter (source ['Hardiansyah_2018_2_table_p7_1:row28:col2', 'Hardiansyah_2018_2_table_p7_1:row28:col3', 'Hardiansyah_2018_2_table_p7_1:row29:col2', 'Hardiansyah_2018_2_table_p7_1:row29:col3', 'Hardiansyah_2018_2_table_p7_1:row30:col2', 'Hardiansyah_2018_2_table_p7_1:row30:col3', 'Hardiansyah_2018_2_table_p7_1:row31:col2', 'Hardiansyah_2018_2_table_p7_1:row31:col3', 'Hardiansyah_2018_2_table_p7_1:row32:col2', 'Hardiansyah_2018_2_table_p7_1:row32:col3'])
+- salvaged Q22 ('clearance'=0.0082) from results prose — parameter table was unreadable
+- salvaged Q63 ('distribution volume at central compartment'=0.409) from results prose — parameter table was unreadable
+- salvaged Q64 ('distribution volume at peripheral compartment'=2.23) from results prose — parameter table was unreadable
+- implicit units: '5' → h (from the popPK convention: 'Parameter D1 represents the duration of a zero-order input (infusion/absorption). In pharmacokinetic modeling, time dura')
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=palivizumab
-- structure disagreement: deterministic 1C vs LLM 2C — review compartment count
+- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
+- status held at "Needs review" — not promoted
 - molar mass: none found for 'palivizumab' — its concentrations stay mass-only
-- gap-filled Q22 (CL) from Basu_2020's review values (primary lacked it)
-- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
-- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
 **Extraction notes:**
 - no TEI final-model table id; trying text-pointer table recovery
@@ -96,22 +102,23 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.286 (2/7 fields) | 5 |
+| `gpt-oss-120b` | partly confirmed | 0.4 (4/10 fields) | 6 |
 
-<details><summary>5 field discrepancies</summary>
+<details><summary>6 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [] | [['palivizumab', 'endogenous igg', 'competition'], ['motavizumab-yte', 'endogenous igg', 'competition']] | mismatch |
-| `gpt-oss-120b` | `parameters[2].parameter_id` | Q99 | Q61 | mismatch |
+| `gpt-oss-120b` | `parameters[2]` | -282 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[6]` | 0 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | palivizumab | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | palivizumab | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[cl reported in a population pk analysis for adults]` | 198.0 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[clearance]` |  | 0.0082 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[distribution volume at central compartment]` |  | 0.409 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[distribution volume at peripheral compartment]` |  | 2.23 | only_one_extracted |
 
 </details>
 
@@ -125,13 +132,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 1 |  |
-| C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Basu_2020:review'] |
-| C5_unit_missing_Q99 | fail | [length] ** 3 / [time] |  | ['Hardiansyah_2018_2_table_p7_1:row6:col2', 'Hardiansyah_2018_2_table_p7_1:row6:col3', 'Hardiansyah_2018_2_table_p7_1:row7:col3', 'Hardiansyah_2018_2_table_p7_1:row8:col2', 'Hardiansyah_2018_2_table_p7_1:row8:col3', 'Hardiansyah_2018_2_table_p7_1:row9:col3', 'Hardiansyah_2018_2_table_p7_1:row10:col2', 'Hardiansyah_2018_2_table_p7_1:row10:col3', 'Hardiansyah_2018_2_table_p7_1:row11:col2', 'Hardiansyah_2018_2_table_p7_1:row11:col3'] |
-| C6_cl_magnitude | fail | &lt;= 90.0 L/h | 198 | ['Basu_2020:review'] |
-| C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.00825 L/h | ['Basu_2020:review'] |
+| C0_has_structural_params | pass |  | 4 |  |
+| C0b_disposition_core | pass |  |  |  |
+| C0c_disposition_complete | pass |  |  |  |
+| C5_dimension_Q310 | pass | [time] |  | ['Hardiansyah_2018_2_table_p7_1:row22:col3', 'Hardiansyah_2018_2_table_p7_1:row23:col3', 'Hardiansyah_2018_2_table_p7_1:row24:col3', 'Hardiansyah_2018_2_table_p7_1:row25:col3', 'Hardiansyah_2018_2_table_p7_1:row26:col2', 'Hardiansyah_2018_2_table_p7_1:row26:col3', 'Hardiansyah_2018_2_table_p7_1:row27:col2', 'Hardiansyah_2018_2_table_p7_1:row27:col3'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.0082 | ['Hardiansyah_2018_2:other_prose'] |
+| C8_topology | fail |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.0082 L/h | ['Hardiansyah_2018_2:other_prose'] |
+| C9_phys_window_Q63 | fail | volume within physiological range | 0.409 L | ['Hardiansyah_2018_2:other_prose'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 2.23 L | ['Hardiansyah_2018_2:other_prose'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -143,19 +152,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-</tbody></table>
-<p>No model archives available.</p>
-</div></div>
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

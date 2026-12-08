@@ -39,7 +39,7 @@ Jin Y, Pollock BG, Coley K, Miller D, Marder SR, Florian J et al. Population pha
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.714). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.833). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,7 +53,7 @@ Jin Y, Pollock BG, Coley K, Miller D, Marder SR, Florian J et al. Population pha
 
 The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — perphenazine: CL 483 L/h, V 18 L.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 48% higher: this record has none, the second reading 48; it also differs on 1 more field. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of population mean volume of distribution: this record has 18, the second reading none. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -89,13 +89,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.714 (5/7 fields) | 2 |
+| `gpt-oss-120b` | partly confirmed | 0.833 (5/6 fields) | 1 |
 
-<details><summary>2 field discrepancies</summary>
+<details><summary>1 field discrepancy</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[48% higher]` |  | 48 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[population mean volume of distribution]` | 18 |  | only_one_extracted |
 
 </details>

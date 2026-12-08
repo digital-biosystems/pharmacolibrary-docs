@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A02B&quot;,&quot;href&quot;:&quot;atc/A02B.md&quot;},{&quot;label&quot;:&quot;omeprazole&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/&quot;},{&quot;label&quot;:&quot;Hassan-Alin_2005 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Omeprazole_Litalien2005_reference&quot;,&quot;label&quot;:&quot;Litalien_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/Omeprazole_Litalien2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Omeprazole_Marier2004_children&quot;,&quot;label&quot;:&quot;Marier_2004_children&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/Omeprazole_Marier2004_children.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kirchheiner_2009_pH&quot;,&quot;label&quot;:&quot;Kirchheiner_2009 \u00b7 pH&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kirchheiner_2009_pH.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kirchheiner_2009_2_pH&quot;,&quot;label&quot;:&quot;Kirchheiner_2009_2 \u00b7 pH&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kirchheiner_2009_2_pH.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kato_2005_CYP1A&quot;,&quot;label&quot;:&quot;Kato_2005 \u00b7 CYP1A&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kato_2005_CYP1A.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kato_2005_CYP3A&quot;,&quot;label&quot;:&quot;Kato_2005 \u00b7 CYP3A&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kato_2005_CYP3A.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Simon_2015_IPA&quot;,&quot;label&quot;:&quot;Simon_2015 \u00b7 IPA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Simon_2015_IPA.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Omeprazole_Litalien2005_reference&quot;,&quot;label&quot;:&quot;Litalien_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/Omeprazole_Litalien2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Omeprazole_Marier2004_children&quot;,&quot;label&quot;:&quot;Marier_2004_children&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/Omeprazole_Marier2004_children.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Omeprazole_Na2022_reference&quot;,&quot;label&quot;:&quot;Na_2022_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/Omeprazole_Na2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Omeprazole_Solana2014_nlmixr2lib&quot;,&quot;label&quot;:&quot;Solana_2014_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/Omeprazole_Solana2014_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kirchheiner_2009_pH&quot;,&quot;label&quot;:&quot;Kirchheiner_2009 \u00b7 pH&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kirchheiner_2009_pH.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kirchheiner_2009_2_pH&quot;,&quot;label&quot;:&quot;Kirchheiner_2009_2 \u00b7 pH&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kirchheiner_2009_2_pH.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kato_2005_CYP1A&quot;,&quot;label&quot;:&quot;Kato_2005 \u00b7 CYP1A&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kato_2005_CYP1A.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kato_2005_CYP3A&quot;,&quot;label&quot;:&quot;Kato_2005 \u00b7 CYP3A&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kato_2005_CYP3A.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Simon_2015_IPA&quot;,&quot;label&quot;:&quot;Simon_2015 \u00b7 IPA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Simon_2015_IPA.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit µmol/l ([substance] / [length] ** 3) vs [mass] / [length] ** 3; c8 unreachable/orphan compartment or unlinked metabolite.
+> C8 unreachable/orphan compartment or unlinked metabolite; parameter(s) whose unit cannot belong to their code left out: 'Cmax (µmol/l)' 1.30 µmol/l ≠ Q32.
 
 <div class="pk-model-meta" hidden drug="omeprazole" model-id="Omeprazole_HassanAlin2005_reference" status="rejected" stale="false" population="healthy subjects" measured-compound="omeprazole" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -25,19 +25,18 @@ Hassan-Alin M, Andersson T, Niazi M, Röhss K. A pharmacokinetic study comparing
 
 **Structure:** general linear; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="auc_omeprazole cmax_omeprazole t1_2z_omeprazole cl_omeprazole kabs_omeprazole"></div>
+<div class="pk-prov-rows" hidden data-keys="auc_omeprazole t1_2z_omeprazole cl_omeprazole kabs_omeprazole"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| AUC (µmol×h/l) | AUC | 5.79 | µmol×h/l |
-| Cmax (µmol/l) | Cmax | 3.87 | µmol/l |
-| t1/2 (h) | t1/2z | 0.99 | h |
+| AUC (µmol×h/l) | AUC | 1.52 | µmol×h/l |
+| t1/2 (h) | t1/2z | 0.75 | h |
 | systemic caffeine clearance (CLcaffeine) | CL | 6.67 | L/h |
 | K a | kabs | 6.0 | h−1 |
 
@@ -55,9 +54,9 @@ Hassan-Alin M, Andersson T, Niazi M, Röhss K. A pharmacokinetic study comparing
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit µmol/l ([substance] / [length] ** 3) vs [mass] / [length] ** 3; c8 unreachable/orphan compartment or unlinked metabolite.**
+**C8 unreachable/orphan compartment or unlinked metabolite; parameter(s) whose unit cannot belong to their code left out: 'Cmax (µmol/l)' 1.30 µmol/l ≠ Q32.**
 
-A reported unit could not be converted (AUC and Cmax), so that value has no SI equivalent. Extracted — omeprazole: AUC 5.79 µmol×h/l, Cmax 3.87 µmol/l, t1/2z 0.99 h, CL 6.67 L/h, kabs 6 h−1.
+A reported unit could not be converted (AUC), so that value has no SI equivalent. Extracted — omeprazole: AUC 1.52 µmol×h/l, t1/2z 0.75 h, CL 6.67 L/h, kabs 6 h−1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has omeprazole, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -67,9 +66,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| AUC (µmol×h/l) | `Q88` · AUC | 5.79 | µmol×h/l |  |  | (h·µM·ol)/l | exact (1) | Hassan-Alin_2005_table_p3_1:row1:col1, Hassan-Alin_2005_table_p3_1:row1:col2, Hassan-Alin_2005_table_p3_1:row2:col1, Hassan-Alin_2005_table_p3_1:row2:col2, Hassan-Alin_2005_table_p3_1:row3:col1, Hassan-Alin_2005_table_p3_1:row3:col2, Hassan-Alin_2005_table_p3_1:row5:col1, Hassan-Alin_2005_table_p3_1:row5:col2, Hassan-Alin_2005_table_p3_1:row6:col1, Hassan-Alin_2005_table_p3_1:row6:col2, Hassan-Alin_2005_table_p3_1:row7:col1, Hassan-Alin_2005_table_p3_1:row7:col2 |
-| Cmax (µmol/l) | `Q32` · Cmax | 3.87 | µmol/l |  |  | (µM·ol)/l | exact (1) | Hassan-Alin_2005_table_p3_1:row1:col3, Hassan-Alin_2005_table_p3_1:row1:col4, Hassan-Alin_2005_table_p3_1:row2:col3, Hassan-Alin_2005_table_p3_1:row2:col4, Hassan-Alin_2005_table_p3_1:row3:col3, Hassan-Alin_2005_table_p3_1:row3:col4, Hassan-Alin_2005_table_p3_1:row5:col3, Hassan-Alin_2005_table_p3_1:row5:col4, Hassan-Alin_2005_table_p3_1:row6:col3, Hassan-Alin_2005_table_p3_1:row6:col4, Hassan-Alin_2005_table_p3_1:row7:col3, Hassan-Alin_2005_table_p3_1:row7:col4 |
-| t1/2 (h) | `Q57` · t1/2z | 0.99 | h | 3564 | s | h | half_life_rule (0.95) | Hassan-Alin_2005_table_p3_1:row1:col5, Hassan-Alin_2005_table_p3_1:row1:col6, Hassan-Alin_2005_table_p3_1:row2:col5, Hassan-Alin_2005_table_p3_1:row2:col6, Hassan-Alin_2005_table_p3_1:row3:col5, Hassan-Alin_2005_table_p3_1:row3:col6, Hassan-Alin_2005_table_p3_1:row5:col5, Hassan-Alin_2005_table_p3_1:row5:col6, Hassan-Alin_2005_table_p3_1:row6:col5, Hassan-Alin_2005_table_p3_1:row6:col6, Hassan-Alin_2005_table_p3_1:row7:col5, Hassan-Alin_2005_table_p3_1:row7:col6 |
+| AUC (µmol×h/l) | `Q88` · AUC | 1.52 | µmol×h/l |  |  | (h·µM·ol)/l | exact (1) | Hassan-Alin_2005_table_p3_1:row1:col1, Hassan-Alin_2005_table_p3_1:row1:col2, Hassan-Alin_2005_table_p3_1:row2:col1, Hassan-Alin_2005_table_p3_1:row2:col2, Hassan-Alin_2005_table_p3_1:row3:col1, Hassan-Alin_2005_table_p3_1:row3:col2, Hassan-Alin_2005_table_p3_1:row5:col1, Hassan-Alin_2005_table_p3_1:row5:col2, Hassan-Alin_2005_table_p3_1:row6:col1, Hassan-Alin_2005_table_p3_1:row6:col2, Hassan-Alin_2005_table_p3_1:row7:col1, Hassan-Alin_2005_table_p3_1:row7:col2 |
+| t1/2 (h) | `Q57` · t1/2z | 0.75 | h | 2700 | s | h | half_life_rule (0.95) | Hassan-Alin_2005_table_p3_1:row1:col5, Hassan-Alin_2005_table_p3_1:row1:col6, Hassan-Alin_2005_table_p3_1:row2:col5, Hassan-Alin_2005_table_p3_1:row2:col6, Hassan-Alin_2005_table_p3_1:row3:col5, Hassan-Alin_2005_table_p3_1:row3:col6, Hassan-Alin_2005_table_p3_1:row5:col5, Hassan-Alin_2005_table_p3_1:row5:col6, Hassan-Alin_2005_table_p3_1:row6:col5, Hassan-Alin_2005_table_p3_1:row6:col6, Hassan-Alin_2005_table_p3_1:row7:col5, Hassan-Alin_2005_table_p3_1:row7:col6 |
 | systemic caffeine clearance (CLcaffeine) | `Q22` · CL | 6.67 | L/h | 1.853e-06 | m3/s | L/h | review_gapfill (0.7) | Lammers_2017:review |
 | K a | `Q49` · kabs | 6.0 | h−1 | 0.001667 | 1/s | 1/h | review_gapfill (0.7) | Lammers_2017:review |
 
@@ -81,9 +79,12 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 ## Departures & gaps
 
 **Interpretation flags:**
+- column 'e' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - column 'r-o' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- column 'o' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - unit_dimension_unknown: 'µmol×h/l' (AUC)
 - unit_dimension_mismatch: 'Cmax (µmol/l)' → Q32 (unit '[substance] / [length] ** 3' vs ontology '[mass] / [length] ** 3') — route to review
+- 'Cmax (µmol/l)' left out of the parameters: its unit 'µmol/l' cannot be Q32 (Cmax) — see dimension_conflicts
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=omeprazole
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - topology: transfer parameter unlinked (Q100) — add Kfm/formation-rate/rate-constant to the ontology; routing to review
@@ -130,11 +131,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 3 |  |
+| C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Lammers_2017:review'] |
-| C5_dimension_Q32 | fail | [mass] / [length] ** 3 | µmol/l ([substance] / [length] ** 3) | ['Hassan-Alin_2005_table_p3_1:row1:col3', 'Hassan-Alin_2005_table_p3_1:row1:col4', 'Hassan-Alin_2005_table_p3_1:row2:col3', 'Hassan-Alin_2005_table_p3_1:row2:col4', 'Hassan-Alin_2005_table_p3_1:row3:col3', 'Hassan-Alin_2005_table_p3_1:row3:col4', 'Hassan-Alin_2005_table_p3_1:row5:col3', 'Hassan-Alin_2005_table_p3_1:row5:col4', 'Hassan-Alin_2005_table_p3_1:row6:col3', 'Hassan-Alin_2005_table_p3_1:row6:col4', 'Hassan-Alin_2005_table_p3_1:row7:col3', 'Hassan-Alin_2005_table_p3_1:row7:col4'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Lammers_2017:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Hassan-Alin_2005_table_p3_1:row1:col5', 'Hassan-Alin_2005_table_p3_1:row1:col6', 'Hassan-Alin_2005_table_p3_1:row2:col5', 'Hassan-Alin_2005_table_p3_1:row2:col6', 'Hassan-Alin_2005_table_p3_1:row3:col5', 'Hassan-Alin_2005_table_p3_1:row3:col6', 'Hassan-Alin_2005_table_p3_1:row5:col5', 'Hassan-Alin_2005_table_p3_1:row5:col6', 'Hassan-Alin_2005_table_p3_1:row6:col5', 'Hassan-Alin_2005_table_p3_1:row6:col6', 'Hassan-Alin_2005_table_p3_1:row7:col5', 'Hassan-Alin_2005_table_p3_1:row7:col6'] |
 | C5_unit_missing_Q88 | fail | [mass] * [time] / [length] ** 3 | µmol×h/l | ['Hassan-Alin_2005_table_p3_1:row1:col1', 'Hassan-Alin_2005_table_p3_1:row1:col2', 'Hassan-Alin_2005_table_p3_1:row2:col1', 'Hassan-Alin_2005_table_p3_1:row2:col2', 'Hassan-Alin_2005_table_p3_1:row3:col1', 'Hassan-Alin_2005_table_p3_1:row3:col2', 'Hassan-Alin_2005_table_p3_1:row5:col1', 'Hassan-Alin_2005_table_p3_1:row5:col2', 'Hassan-Alin_2005_table_p3_1:row6:col1', 'Hassan-Alin_2005_table_p3_1:row6:col2', 'Hassan-Alin_2005_table_p3_1:row7:col1', 'Hassan-Alin_2005_table_p3_1:row7:col2'] |

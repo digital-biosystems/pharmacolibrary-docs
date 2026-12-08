@@ -42,13 +42,38 @@ Cobimetinib is a MEK inhibitor used to treat melanoma and histiocytic neoplasms.
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_tmax</sub> | [Duong_2026_model_h_h](drugs/drug_cobimetinib/Cobimetinib_Duong2026_model_h_h.md) | ▶ model + simulator | 1-compartment, oral | 3 | Duong NH et al., Cellular Heterogeneity in Drug Uptake A…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70282](https://doi.org/10.1002/psp4.70282) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_tmax</sub> | [↳ model_pk_h](drugs/drug_cobimetinib/Cobimetinib_Duong2026_model_pk_h.md) | ▶ model + simulator | 1-compartment, oral | 3 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_tmax</sub> | [↳ model_pkpd_h](drugs/drug_cobimetinib/Cobimetinib_Duong2026_model_pkpd_h.md) | ▶ model + simulator | 1-compartment, oral | 3 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--stale">stale</span><br><sub>stale — current check: Needs review</sub><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states int_tumor, cumhaz</sub> | [↳ nlmixr2lib](drugs/drug_cobimetinib/Cobimetinib_Duong2026_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Han_2015_reference](drugs/drug_cobimetinib/Cobimetinib_Han2015_reference.md) | — | 1-compartment (no model) | 0 | Han K et al., Population pharmacokinetics and dosing…, Cancer chemotherapy and pha… (2015) | [10.1007/s00280-015-2862-0](https://doi.org/10.1007/s00280-015-2862-0) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Budha_2015_ACoP_QTc](drugs/drug_cobimetinib/pd_Budha_2015_ACoP_QTc.md) | QTc interval ← cobimetinib · direct linear effect | — | Nageshwar R Budha et al., Analysis of Exposure–Response Relations… (2015) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Budha_2015_ACoP_tumor_size_ratio](drugs/drug_cobimetinib/pd_Budha_2015_ACoP_tumor_size_ratio.md) | tumor size ratio ← cobimetinib · model not identified | — | Nageshwar R Budha et al., Analysis of Exposure–Response Relations… (2015) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Duong_2026_resp](drugs/drug_cobimetinib/pd_Duong_2026_resp.md) | instantaneous death rate ← cobimetinib · direct sigmoid Emax (Hill) effect | — | Duong NH et al., Cellular Heterogeneity in Drug Uptake A…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70282](https://doi.org/10.1002/psp4.70282) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=cobimetinib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate, `ABCG2` weak inhibitor | DrugBank actor |
+| distribution | blood | `ORM1` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate, `ABCG2` weak inhibitor | DrugBank actor |
+| distribution | mammary gland | `ABCG2` weak inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate, `ABCG2` weak inhibitor | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor | DrugBank actor |
+| metabolism | kidney | `CYP3A5` unknown, `UGT2B7` substrate | DrugBank actor |
+| metabolism | liver | `CYP2D6` inhibitor, `CYP3A4` inhibitor/substrate, `CYP3A5` unknown, `SLCO1B1` weak inhibitor, `SLCO1B3` inhibitor, `UGT2B7` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` unknown, `UGT2B7` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate, `ABCG2` weak inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: MAP2K1 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,13 +87,13 @@ Cobimetinib is a MEK inhibitor used to treat melanoma and histiocytic neoplasms.
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 18:32 | 0:04 | 3/1/0 | 1/0/0 | 0/0/0 | 3,694/166 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 22:00 | 0:14 | 4/1/0 | 3/0/0 | 0/0/0 | 5,041/2,169 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 3 matched, 3 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
+- **records:** 5  ·  extracted 0  ·  needs review 4  ·  rejected 1  ·  stale 1
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -78,6 +103,7 @@ Cobimetinib is a MEK inhibitor used to treat melanoma and histiocytic neoplasms.
 | PGx | Han_2015 | not_relevant | 0 | 0 | The paper reports that patient subgroups based on race had no significant difference in pharmacokinetics, but it does not report the impact of specific gene variants, genotypes, or pharmacogenomic phenotypes on the pharmacokinetic or pharmacodynamic parameters. |
 | popPK | Kim_2019 | irrelevant | 3 | 0 | This is a narrative review of melanoma therapies; while it mentions population PK modeling for cobimetinib, it does not present original quantitative parameter values (CL, V, etc.) in the provided evidence. |
 | PGx | Kim_2019 | not_relevant | 0 | 0 | The paper is a general review of melanoma treatments and does not report specific pharmacogenomic effects on cobimetinib PK/PD parameters. |
+| popPK | Truong_2021_PAGE | irrelevant | 2 | 0 | The paper uses cobimetinib's PK from a different source (Wong et al.) as a driver for a modeling comparison (ODE vs ABM) and does not report new quantitative disposition parameters (CL, V, etc.) for cobimetinib in the text. |
 
 
 </details>

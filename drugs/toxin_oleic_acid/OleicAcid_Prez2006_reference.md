@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="Oleic acid" model-id="OleicAcid_Prez2006_reference" status="rejected" stale="false" population="male Wistar rats" measured-compound="total radioactivity expressed as μgEq of radiolabeled oleic acid" parameterization="mechanistic" topology="1C"></div>
 
@@ -53,9 +53,13 @@ Pérez LY, Menéndez R, Más R, González RM. Plasma levels, tissue distribution
 
 ### Reviewer guidance
 
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is oleic acid's own; they describe total radioactivity expressed as μgEq of radiolabeled oleic acid. Extracted — total radioactivity expressed as μgEq of radiolabeled oleic acid: Cmax 196 μgEq/mL, tmax 2 hours.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has (3)H-oleic acid mixed with D-004 (lipid extract of Roystonea regia fruit), the second reading D-004 (radiolabeled ((3)H)-oleic acid); it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

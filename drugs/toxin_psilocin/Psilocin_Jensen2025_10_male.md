@@ -33,6 +33,8 @@ Jensen ME, Stenbæk DS, Messell CD, Poulsen ED, Varga TV, Fisher PM et al. Singl
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_psilocin tmax_psilocin t1_2z_psilocin auclast_psilocin cl_psilocin v_psilocin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Pharmacokinetics Cmax (µg/L) | Cmax | 14.7 | µg/L |
@@ -41,6 +43,8 @@ Jensen ME, Stenbæk DS, Messell CD, Poulsen ED, Varga TV, Fisher PM et al. Singl
 | Pharmacokinetics AUCPPC (ug x h/L) | AUClast | 51.5 | 0-10 |
 | Clearance | CL | 155.0 | L/h |
 | Vd | V | 277.0 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_psilocin/Psilocin_Jensen2025_10_male/Psilocin_Jensen2025_10_male_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -147,5 +151,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpsilocin%5D%20Psilocin_Jensen2025_10_male&body=Drug%3A%20psilocin%0ARecord%3A%20Psilocin_Jensen2025_10_male%0APaper%3A%20Jensen_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_psilocin/Psilocin_Jensen2025_10_male%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpsilocin%5D%20Psilocin_Jensen2025_10_male&amp;body=Drug%3A%20psilocin%0ARecord%3A%20Psilocin_Jensen2025_10_male%0APaper%3A%20Jensen_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_psilocin%2FPsilocin_Jensen2025_10_male%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-18 20:52 UTC</sub>

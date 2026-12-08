@@ -4,11 +4,11 @@
 
 # Lampalizumab — `Lampalizumab_Jairam2025_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
 
 > The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="Lampalizumab" model-id="Lampalizumab_Jairam2025_reference" status="rejected" stale="false" population="rabbits and monkeys" measured-compound="lampalizumab" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Lampalizumab" model-id="Lampalizumab_Jairam2025_reference" status="needs_review" stale="false" population="rabbits and monkeys" measured-compound="lampalizumab" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Ravi Kumar Jairam, Maria Franz, Dr. Anna-Kaisa Rimpelä, Dr. Nina Hanke, Dr. Prof. Lars Kuepfer. Physiologically based ocular models for protein therapeutics in rabbits and monkeys. PAGE 33 (2025) (2025).
@@ -23,25 +23,24 @@ Ravi Kumar Jairam, Maria Franz, Dr. Anna-Kaisa Rimpelä, Dr. Nina Hanke, Dr. Pro
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2z_lampalizumab cl_lampalizumab clu_lampalizumab"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2z_lampalizumab cl_lampalizumab"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | vitreal half-life in monkeys (bevacizumab) | t1/2z | 3.20 | days |
 | aqueous clearance (bevacizumab, Dutch Belted rabbits) | CL | 2.12 | µL/min |
-| aqueous clearance (TMAB001, monkeys) | CLu | 1.71 | µL/min |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lampalizumab/Lampalizumab_Jairam2025_reference/Lampalizumab_Jairam2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,7 +60,6 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 |---|---|---|---|---|---|---|---|---|
 | vitreal half-life in monkeys (bevacizumab) | `Q57` · t1/2z | 3.20 | days | 2.765e+05 | s | d | llm (0.6) | Jairam_2025_PAGE:abstract |
 | aqueous clearance (bevacizumab, Dutch Belted rabbits) | `Q22` · CL | 2.12 | µL/min | 3.533e-11 | m3/s | µl/min | llm_confirmed (0.6) | Jairam_2025_PAGE:abstract |
-| aqueous clearance (TMAB001, monkeys) | `Q24` · CLu | 1.71 | µL/min | 2.85e-11 | m3/s | µl/min | llm_corrected (0.6) | Jairam_2025_PAGE:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -75,6 +73,7 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 - dropped duplicate Q57 ('vitreal half-life in monkeys (lampalizumab)', value '1.91') — already have one for this compound
 - dropped duplicate Q22 ('aqueous clearance (bevacizumab, New Zealand White rabbits)', value '2.89') — already have one for this compound
 - dropped duplicate Q22 ('aqueous clearance (lampalizumab, New Zealand White rabbits)', value '2.99') — already have one for this compound
+- dropped duplicate Q22 ('aqueous clearance (TMAB001, monkeys)', value '1.71') — already have one for this compound
 - dropped duplicate Q22 ('aqueous clearance (lampalizumab, monkeys)', value '1.71') — already have one for this compound
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=lampalizumab
 - molar mass: none found for 'lampalizumab' — its concentrations stay mass-only
@@ -115,16 +114,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 3 |  |
+| C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Jairam_2025_PAGE:abstract'] |
-| C5_dimension_Q24 | pass | [length] ** 3 / [time] |  | ['Jairam_2025_PAGE:abstract'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Jairam_2025_PAGE:abstract'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 2.12 | ['Jairam_2025_PAGE:abstract'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | fail | clearance within physiological range | 0.000127 L/h | ['Jairam_2025_PAGE:abstract'] |
-| C9_phys_window_Q24 | fail | clearance within physiological range | 0.000103 L/h | ['Jairam_2025_PAGE:abstract'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -136,9 +133,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

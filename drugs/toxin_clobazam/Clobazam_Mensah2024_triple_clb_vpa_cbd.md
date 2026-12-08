@@ -33,12 +33,16 @@ Mensah JA, Johnson K, Freeman T, Reilly CA, Rower JE, Metcalf CS et al. Utilizin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_clobazam_with_n_desmethylclobazam_metabolite cmax_clobazam_with_n_desmethylclobazam_metabolite t1_2z_clobazam_with_n_desmethylclobazam_metabolite auc_clobazam_with_n_desmethylclobazam_metabolite_2"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Plasma AUC (μg*hr/mL) | AUC∞ | 2.05 | μg*hr/mL |
 | Plasma Cmax (μg/mL) | Cmax | 0.579 | μg/mL |
 | Plasma t1/2 (hr) | t1/2z | 2.11 | hr |
 | Brain AUC (μg*hr/g) | AUC | 2.87 | μg*hr/g |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_clobazam/Clobazam_Mensah2024_triple_clb_vpa_cbd/Clobazam_Mensah2024_triple_clb_vpa_cbd_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -168,5 +172,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bclobazam%5D%20Clobazam_Mensah2024_triple_clb_vpa_cbd&body=Drug%3A%20clobazam%0ARecord%3A%20Clobazam_Mensah2024_triple_clb_vpa_cbd%0APaper%3A%20Mensah_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_clobazam/Clobazam_Mensah2024_triple_clb_vpa_cbd%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bclobazam%5D%20Clobazam_Mensah2024_triple_clb_vpa_cbd&amp;body=Drug%3A%20clobazam%0ARecord%3A%20Clobazam_Mensah2024_triple_clb_vpa_cbd%0APaper%3A%20Mensah_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_clobazam%2FClobazam_Mensah2024_triple_clb_vpa_cbd%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 13:10 UTC</sub>

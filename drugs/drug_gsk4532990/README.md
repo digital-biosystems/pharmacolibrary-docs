@@ -15,7 +15,7 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--red">Rejected</span> | [IrurzunArana_2026_PAGE_HSD17B13_mRNA](drugs/drug_gsk4532990/pd_IrurzunArana_2026_PAGE_HSD17B13_mRNA.md) | HSD17B13 mRNA ← GSK4532990 (liver/hepatocyte) · indirect response — drug inhibits the production of HSD17B13 mRNA | — | Itziar Irurzun-Arana et al., PHARMACOKINETIC (PK) AND PHARMACODYNAMI…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [IrurzunArana_2026_PAGE_HSD17B13_mRNA](drugs/drug_gsk4532990/pd_IrurzunArana_2026_PAGE_HSD17B13_mRNA.md) | HSD17B13 mRNA ← GSK4532990 (liver/hepatocyte) · indirect response — drug inhibits the production of HSD17B13 mRNA | — | Itziar Irurzun-Arana et al., PHARMACOKINETIC (PK) AND PHARMACODYNAMI…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -29,7 +29,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:12 | 0:08 | 0/0/0 | 0/1/0 | 0/0/0 | 8,426/1,758 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 00:12 | 0:08 | 0/0/0 | 1/0/0 | 0/0/0 | 8,426/1,758 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 

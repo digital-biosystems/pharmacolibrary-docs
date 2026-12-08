@@ -33,6 +33,8 @@ Ingabire D, Qin C, Meng T, Raynold AAM, Sudarjat H, Townsend EA et al. Nor-LAAM 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_nor_levo_acetylmethadol auct_nor_levo_acetylmethadol cmax_nor_levo_acetylmethadol t1_2z_nor_levo_acetylmethadol cl_nor_levo_acetylmethadol vss_nor_levo_acetylmethadol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUCinf (h×ng/mL) | AUC∞ | 124.5 | h×ng/mL |
@@ -41,6 +43,8 @@ Ingabire D, Qin C, Meng T, Raynold AAM, Sudarjat H, Townsend EA et al. Nor-LAAM 
 | t1/2 (h) | t1/2z | 3.9 | h |
 | CL (mL/h/kg) | CL | 866.5 | mL/h/kg |
 | Vss (mL/kg) | Vss | 4726.5 | mL/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_levomethadyl_acetate/LevomethadylAcetate_Ingabire2024_nor_laam_solution/LevomethadylAcetate_Ingabire2024_nor_laam_solution_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -133,6 +137,7 @@ The check had no reference to compare the clearance against, so the value is unv
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_levomethadyl_acetate/LevomethadylAcetate_Ingabire2024_nor_laam_solution/LevomethadylAcetate_Ingabire2024_nor_laam_solution_matlab_simbio.zip" download>LevomethadylAcetate_Ingabire2024_nor_laam_solution_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_levomethadyl_acetate/LevomethadylAcetate_Ingabire2024_nor_laam_solution/LevomethadylAcetate_Ingabire2024_nor_laam_solution_sbml.zip" download>LevomethadylAcetate_Ingabire2024_nor_laam_solution_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_levomethadyl_acetate/LevomethadylAcetate_Ingabire2024_nor_laam_solution/LevomethadylAcetate_Ingabire2024_nor_laam_solution_cellml.zip" download>LevomethadylAcetate_Ingabire2024_nor_laam_solution_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -161,5 +166,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevomethadyl_acetate%5D%20LevomethadylAcetate_Ingabire2024_nor_laam_solution&body=Drug%3A%20levomethadyl_acetate%0ARecord%3A%20LevomethadylAcetate_Ingabire2024_nor_laam_solution%0APaper%3A%20Ingabire_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_levomethadyl_acetate/LevomethadylAcetate_Ingabire2024_nor_laam_solution%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevomethadyl_acetate%5D%20LevomethadylAcetate_Ingabire2024_nor_laam_solution&amp;body=Drug%3A%20levomethadyl_acetate%0ARecord%3A%20LevomethadylAcetate_Ingabire2024_nor_laam_solution%0APaper%3A%20Ingabire_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_levomethadyl_acetate%2FLevomethadylAcetate_Ingabire2024_nor_laam_solution%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 08:13 UTC</sub>

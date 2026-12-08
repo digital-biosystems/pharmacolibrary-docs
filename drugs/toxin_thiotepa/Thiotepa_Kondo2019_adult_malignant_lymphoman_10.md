@@ -31,6 +31,8 @@ Kondo E, Ikeda T, Goto H, Nishikori M, Maeda N, Matsumoto K et al. Pharmacokinet
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="decreased_appetite_thiotepa v_thiotepa cl_thiotepa t1_2z_thiotepa auct_thiotepa auc_thiotepa kel_thiotepa"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | decreased_appetite | decreased_appetite | 7 |  |
@@ -40,6 +42,8 @@ Kondo E, Ikeda T, Goto H, Nishikori M, Maeda N, Matsumoto K et al. Pharmacokinet
 | AUC0-t (h*ng/mL)a | AUCt | 17820.1 | h*ng/mL |
 | AUC0-∞(h*ng/mL) | AUC∞ | 18071.6 | h*ng/mL |
 | λz (/h) | kel | 0.5 | /h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_thiotepa/Thiotepa_Kondo2019_adult_malignant_lymphoman_10/Thiotepa_Kondo2019_adult_malignant_lymphoman_10_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 
@@ -228,6 +232,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_thiotepa/Thiotepa_Kondo2019_adult_malignant_lymphoman_10/Thiotepa_Kondo2019_adult_malignant_lymphoman_10_matlab_simbio.zip" download>Thiotepa_Kondo2019_adult_malignant_lymphoman_10_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_thiotepa/Thiotepa_Kondo2019_adult_malignant_lymphoman_10/Thiotepa_Kondo2019_adult_malignant_lymphoman_10_sbml.zip" download>Thiotepa_Kondo2019_adult_malignant_lymphoman_10_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_thiotepa/Thiotepa_Kondo2019_adult_malignant_lymphoman_10/Thiotepa_Kondo2019_adult_malignant_lymphoman_10_cellml.zip" download>Thiotepa_Kondo2019_adult_malignant_lymphoman_10_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -283,5 +288,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bthiotepa%5D%20Thiotepa_Kondo2019_adult_malignant_lymphoman_10&body=Drug%3A%20thiotepa%0ARecord%3A%20Thiotepa_Kondo2019_adult_malignant_lymphoman_10%0APaper%3A%20Kondo_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_thiotepa/Thiotepa_Kondo2019_adult_malignant_lymphoman_10%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bthiotepa%5D%20Thiotepa_Kondo2019_adult_malignant_lymphoman_10&amp;body=Drug%3A%20thiotepa%0ARecord%3A%20Thiotepa_Kondo2019_adult_malignant_lymphoman_10%0APaper%3A%20Kondo_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_thiotepa%2FThiotepa_Kondo2019_adult_malignant_lymphoman_10%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 03:28 UTC</sub>

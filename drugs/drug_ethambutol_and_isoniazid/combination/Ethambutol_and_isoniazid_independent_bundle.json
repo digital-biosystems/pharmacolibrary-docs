@@ -1,0 +1,100 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Ethambutol_and_isoniazid_independent",
+ "combination": "drug_ethambutol_and_isoniazid",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 3,
+   "dose_mg": 1200.0,
+   "dose_note": "WHO ATC DDD 1200 mg oral (J04AK02)",
+   "dose_source": "component_ddd",
+   "drug_dir": "drug_ethambutol",
+   "drugbank_id": "DB00330",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Ethambutol_Sundell2020_reference",
+   "molar_mass_kg_per_mol": 0.20430979999999999,
+   "name": "ethambutol",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_ethambutol/Ethambutol_Sundell2020_reference",
+   "paramsurl": "drugs/drug_ethambutol_and_isoniazid/combination/Ethambutol_Sundell2020_reference_params.json",
+   "population": "adult patients coinfected with tuberculosis and HIV",
+   "record_key": "Sundell_2020::reference",
+   "review_status": "simulated",
+   "route": "oral",
+   "runner_up": "Ethambutol_Srivastava2022v2_reference",
+   "selection_reason": "ranked first: simulated, adult patients coinfected with tuberculosis and HIV, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  },
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 2,
+   "dose_mg": 350.0,
+   "dose_note": "paper",
+   "dose_source": "paper",
+   "drug_dir": "drug_isoniazid",
+   "drugbank_id": "DB00951",
+   "metaurl": "assets/fmu/PK_1C_enteral.vr.json",
+   "model_id": "Isoniazid_Calderin2025_reference",
+   "molar_mass_kg_per_mol": 0.12311,
+   "name": "isoniazid",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_isoniazid/Isoniazid_Calderin2025_reference",
+   "paramsurl": "drugs/drug_ethambutol_and_isoniazid/combination/Isoniazid_Calderin2025_reference_params.json",
+   "population": "South African adults with tuberculous meningitis",
+   "record_key": "Calderin_2025::reference",
+   "review_status": "needs_review",
+   "route": "oral",
+   "runner_up": "Isoniazid_Tikiso2022_reference",
+   "selection_reason": "ranked first: needs_review, South African adults with tuberculous meningitis, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 140400.0,
+   "template": "PK_1C_enteral",
+   "template_fmu": "PK_1C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_1C_enteral.js"
+  }
+ ],
+ "generic_name": "ethambutol and isoniazid",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "CYP2E1",
+    "drug_a": "ethambutol",
+    "drug_b": "isoniazid",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor"
+    ],
+    "roles_b": [
+     "inducer",
+     "inhibitor",
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 140400.0,
+ "warnings": [
+  "population differs: South African adults with tuberculous meningitis vs adult patients coinfected with tuberculosis and HIV",
+  "doses not from the product label: ethambutol component_ddd, isoniazid paper",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): CYP2E1",
+  "needs review: isoniazid"
+ ],
+ "weight_kg": 70.0
+}

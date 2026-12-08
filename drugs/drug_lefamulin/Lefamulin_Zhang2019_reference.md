@@ -47,7 +47,7 @@ Zhang L, Wicha WW, Bhavnani SM, Rubino CM. Prediction of lefamulin epithelial li
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.286). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.476). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,7 +61,7 @@ Zhang L, Wicha WW, Bhavnani SM, Rubino CM. Prediction of lefamulin epithelial li
 
 Without a unit the value cannot be converted, so the model cannot use it. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — lefamulin: CL 159 L/h, V1 53.1 L, V2 656 L, Q 199 L/h, V3 259 L, kabs 1.2, t1/2ka 0.04.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl].value`: this record has 159, the second reading 5.61; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl].rse_percent`: this record has none, the second reading 5.61; it also differs on 10 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -119,27 +119,28 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.286 (4/14 fields) | 10 |
+| `gpt-oss-120b` | partly confirmed | 0.476 (10/21 fields) | 11 |
 
-<details><summary>10 field discrepancies</summary>
+<details><summary>11 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cl].value` | 159 | 5.61 | mismatch |
-| `gpt-oss-120b` | `parameters[cld2].value` | 199 | 16.1 | mismatch |
-| `gpt-oss-120b` | `parameters[fs]` |  | 8.35 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ftot]` |  | 7.99 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl].rse_percent` |  | 5.61 | mismatch |
+| `gpt-oss-120b` | `parameters[cld2].rse_percent` |  | 16.1 | mismatch |
+| `gpt-oss-120b` | `parameters[cup50]` |  | 1.35 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ftot]` |  | 0.24 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[fumin]` |  | 0.0997 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka].value` | 1.20 | 11.6 | mismatch |
+| `gpt-oss-120b` | `parameters[ka].rse_percent` |  | 11.6 | mismatch |
+| `gpt-oss-120b` | `parameters[proportion of ftot when fed]` |  | 0.81 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[proportion of ka when fed]` | 0.04 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc].value` | 53.1 | 9.66 | mismatch |
-| `gpt-oss-120b` | `parameters[vp1].value` | 656 | 27.4 | mismatch |
-| `gpt-oss-120b` | `parameters[vp2].value` | 259 | 8.17 | mismatch |
+| `gpt-oss-120b` | `parameters[vc].rse_percent` |  | 9.66 | mismatch |
+| `gpt-oss-120b` | `parameters[vp1].rse_percent` |  | 27.4 | mismatch |
+| `gpt-oss-120b` | `parameters[vp2].rse_percent` |  | 8.17 | mismatch |
 
 </details>
 

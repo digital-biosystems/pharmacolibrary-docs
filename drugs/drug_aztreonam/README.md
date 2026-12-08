@@ -41,7 +41,7 @@ Aztreonam is a monobactam antibiotic used to treat serious infections caused by 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 23:37 | 0:01 | 0/2/0 | 0/0/0 | 0/0/0 | 4,895/104 | einfracz / qwen3.8-27b | 11 | 3/8 | 11/0 | 0 |
+| 2026-12-07 13:42 | 0:00 | 0/2/0 | 0/0/0 | 0/0/0 | 3,074/29 | einfracz / qwen3.8-27b | 11 | 3/8 | 11/0 | 0 |
 
 ## Coverage
 

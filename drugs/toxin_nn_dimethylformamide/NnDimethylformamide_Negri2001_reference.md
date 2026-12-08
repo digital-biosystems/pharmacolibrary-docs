@@ -26,9 +26,13 @@ Negri S, Alessio A, Maestri L, Sgroi M, Ghittori S, Imbriani M. [High-pressure l
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_n_acetyl_s_n_methylcarbamoyl_cysteine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean half-life | t1/2z | 23 | hours |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_nn_dimethylformamide/NnDimethylformamide_Negri2001_reference/NnDimethylformamide_Negri2001_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -120,6 +124,7 @@ Only the abstract was available, so reported summary statistics stand in for a f
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -133,5 +138,5 @@ Only the abstract was available, so reported summary statistics stand in for a f
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnn_dimethylformamide%5D%20NnDimethylformamide_Negri2001_reference&body=Drug%3A%20nn_dimethylformamide%0ARecord%3A%20NnDimethylformamide_Negri2001_reference%0APaper%3A%20Negri_2001%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_nn_dimethylformamide/NnDimethylformamide_Negri2001_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnn_dimethylformamide%5D%20NnDimethylformamide_Negri2001_reference&amp;body=Drug%3A%20nn_dimethylformamide%0ARecord%3A%20NnDimethylformamide_Negri2001_reference%0APaper%3A%20Negri_2001%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_nn_dimethylformamide%2FNnDimethylformamide_Negri2001_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 01:05 UTC</sub>

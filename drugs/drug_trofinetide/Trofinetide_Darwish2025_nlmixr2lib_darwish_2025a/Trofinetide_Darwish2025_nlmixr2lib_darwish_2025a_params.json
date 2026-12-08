@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Trofinetide_Darwish2025_nlmixr2lib_darwish_2025a",
+ "molar_masses": {
+  "central.C": 0.315326
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 3.277777777777778e-06,
+  "F": 0.828,
+  "MM": 0.315326,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0003557142857142857,
+  "VdpPerKg": 0.0005042857142857143,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 4e-07,
+  "k21": 4e-07,
+  "ka": 0.00010861111111111111,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 8275.431719150605
+ },
+ "reference_peaks": {
+  "central.C": 0.001042966517768465
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

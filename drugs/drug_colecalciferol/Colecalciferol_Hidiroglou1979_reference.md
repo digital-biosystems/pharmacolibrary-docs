@@ -43,7 +43,7 @@ Hidiroglou M, Williams CJ, Ivan M. Pharmacokinetics and amounts of 25-hydroxycho
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.571). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.429). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,7 +57,7 @@ Hidiroglou M, Williams CJ, Ivan M. Pharmacokinetics and amounts of 25-hydroxycho
 
 A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is colecalciferol's own; they describe 25-hydroxycholecalciferol. Extracted — 25-hydroxycholecalciferol: Cmax 0.6 ng/mL, t1/2z 3.1 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has colecalciferol, the second reading unknown; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has colecalciferol, the second reading unknown; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -100,13 +100,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.571 (4/7 fields) | 3 |
+| `gpt-oss-120b` | not confirmed | 0.429 (3/7 fields) | 4 |
 
-<details><summary>3 field discrepancies</summary>
+<details><summary>4 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[peak 25-hydroxycholecalciferol].parameter_id` | Q32 | Q56 | mismatch |
+| `gpt-oss-120b` | `parameters[peak 25-hydroxycholecalciferol occurred at]` |  | .6 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[peak 25-hydroxycholecalciferol]` | 0.6 |  | only_one_extracted |
 | `gpt-oss-120b` | `screen.dose_compound` | colecalciferol | unknown | mismatch |
 | `gpt-oss-120b` | `screen.primary_analyte` | 25-hydroxycholecalciferol | unknown | mismatch |
 

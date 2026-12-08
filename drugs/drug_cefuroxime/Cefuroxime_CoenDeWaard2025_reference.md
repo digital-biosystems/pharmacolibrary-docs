@@ -5,11 +5,11 @@
 
 # cefuroxime — `Cefuroxime_CoenDeWaard2025_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
 > The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="cefuroxime" model-id="Cefuroxime_CoenDeWaard2025_reference" status="rejected" stale="false" population="prosthetic joint infection patients" measured-compound="cefuroxime" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="cefuroxime" model-id="Cefuroxime_CoenDeWaard2025_reference" status="needs_review" stale="false" population="prosthetic joint infection patients" measured-compound="cefuroxime" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Gerbert Coen De Waard, Qiaolin Zhao, Dr. E.S. (Wout) Veltman, Dr P.K. (Koen) Bos, Dr. J. (Jakob) van Oldenrijk, Dr. A.E. (Anouk) Muller et al. Unraveling the PK of target site cefuroxime exposure in prosthetic joint infection patients: a population PK analysis. PAGE 33 (2025) (2025).
@@ -26,7 +26,7 @@ Gerbert Coen De Waard, Qiaolin Zhao, Dr. E.S. (Wout) Veltman, Dr P.K. (Koen) Bos
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="v1_cefuroxime v2_cefuroxime cl_cefuroxime k12_cefuroxime k21_cefuroxime"></div>
 
@@ -42,7 +42,7 @@ Gerbert Coen De Waard, Qiaolin Zhao, Dr. E.S. (Wout) Veltman, Dr P.K. (Koen) Bos
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.9). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.9). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -132,9 +132,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

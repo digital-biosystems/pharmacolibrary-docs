@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Animal toxins&quot;,&quot;href&quot;:&quot;toxins/ANIM.md&quot;},{&quot;label&quot;:&quot;Liothyronine&quot;,&quot;href&quot;:&quot;drugs/toxin_liothyronine/&quot;},{&quot;label&quot;:&quot;Gomaa_2026 \u00b7 mnp_m_10_g_lt3&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Liothyronine_Gomaa2026_mnp_m_10_g_lt3&quot;,&quot;label&quot;:&quot;Gomaa_2026_mnp_m_10_g_lt3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_liothyronine/Liothyronine_Gomaa2026_mnp_m_10_g_lt3.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Liothyronine_Gomaa2026_mnp_n_100_g_lt3&quot;,&quot;label&quot;:&quot;Gomaa_2026_mnp_n_100_g_lt3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_liothyronine/Liothyronine_Gomaa2026_mnp_n_100_g_lt3.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Liothyronine_Gomaa2026_mnp_o_1000_g_lt3&quot;,&quot;label&quot;:&quot;Gomaa_2026_mnp_o_1000_g_lt3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_liothyronine/Liothyronine_Gomaa2026_mnp_o_1000_g_lt3.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Liothyronine_Van2019_reference&quot;,&quot;label&quot;:&quot;Van_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_liothyronine/Liothyronine_Van2019_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Liothyronine_Gomaa2026_mnp_m_10_g_lt3&quot;,&quot;label&quot;:&quot;Gomaa_2026_mnp_m_10_g_lt3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_liothyronine/Liothyronine_Gomaa2026_mnp_m_10_g_lt3.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Liothyronine_Gomaa2026_mnp_n_100_g_lt3&quot;,&quot;label&quot;:&quot;Gomaa_2026_mnp_n_100_g_lt3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_liothyronine/Liothyronine_Gomaa2026_mnp_n_100_g_lt3.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Liothyronine_Gomaa2026_mnp_o_1000_g_lt3&quot;,&quot;label&quot;:&quot;Gomaa_2026_mnp_o_1000_g_lt3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_liothyronine/Liothyronine_Gomaa2026_mnp_o_1000_g_lt3.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Liothyronine_Van2019_reference&quot;,&quot;label&quot;:&quot;Van_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_liothyronine/Liothyronine_Van2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Liothyronine — `Liothyronine_Gomaa2026_mnp_m_10_g_lt3`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-<div class="pk-model-meta" hidden drug="Liothyronine" model-id="Liothyronine_Gomaa2026_mnp_m_10_g_lt3" status="not_simulated" stale="false" population="hypothyroid rats" measured-compound="Liothyronine" parameterization="mechanistic" topology="retention"></div>
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 8e-06, model 0.997); the model does not reproduce the paper's time of the peak (tmax) (paper 7.14, model 0.183).
+
+<div class="pk-model-meta" hidden drug="Liothyronine" model-id="Liothyronine_Gomaa2026_mnp_m_10_g_lt3" status="needs_review" stale="false" population="hypothyroid rats" measured-compound="Liothyronine" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Gomaa Y, Hasin T, Griffin MN, Nguyen TC, Noel RK, O'Farrell L et al. Delivery of liothyronine by microneedle patch for the treatment of hypothyroidism. Drug delivery and translational research 16(11):4382–4394 (2026).
@@ -29,7 +31,7 @@ Gomaa Y, Hasin T, Griffin MN, Nguyen TC, Noel RK, O'Farrell L et al. Delivery of
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
-> ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="tmax_liothyronine cmax_liothyronine t1_2z_liothyronine auc_liothyronine"></div>
 
@@ -44,7 +46,7 @@ Gomaa Y, Hasin T, Griffin MN, Nguyen TC, Noel RK, O'Farrell L et al. Delivery of
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,7 +56,9 @@ Gomaa Y, Hasin T, Griffin MN, Nguyen TC, Noel RK, O'Farrell L et al. Delivery of
 
 ### Reviewer guidance
 
-**The model was built but has not been simulated yet.**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 8e-06, model 0.997); the model does not reproduce the paper's time of the peak (tmax) (paper 7.14, model 0.183).**
+
+Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — liothyronine: tmax 7.14 h, Cmax 8 ng/mL, t1/2z 22.2 h, AUC 202 ng h/mL.
 
 Independently confirmed by `gpt-oss-120b`.
 
@@ -126,16 +130,17 @@ _All readers agree on the compared fields of this record._
 |---|---|---|---|---|---|---|
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | retainedFraction (measured=Liothyronine) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (8 of 8 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
-| T1_cmax | reference | skipped | 8 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_cmax | reference | skipped | 8.56 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_cmax | reference | skipped | 987 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_tmax | reference | skipped | 7.14 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_tmax | reference | skipped | 5.22 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_tmax | reference | skipped | 7.33 |  |  | no simulated metric for this quantity (single reference sim) |
+| T1_cmax | reference | fail | 8e-06 | 0.9974 | 1.247e+05 | reported 8.0 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 8.56e-06 | 0.9974 | 1.165e+05 | reported 8.56 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000987 | 0.9974 | 1011 | reported 987.0 ng/mL→SI vs simulated kg/m3 |
+| T1_tmax | reference | fail | 7.14 | 0.1833 | 0.0257 | reported 7.14 h→SI vs simulated h |
+| T1_tmax | reference | fail | 5.22 | 0.1833 | 0.0351 | reported 5.22 h→SI vs simulated h |
+| T1_tmax | reference | fail | 7.33 | 0.1833 | 0.025 | reported 7.33 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -157,6 +162,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_liothyronine/Liothyronine_Gomaa2026_mnp_m_10_g_lt3/Liothyronine_Gomaa2026_mnp_m_10_g_lt3_sbml.zip" download>Liothyronine_Gomaa2026_mnp_m_10_g_lt3_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_liothyronine/Liothyronine_Gomaa2026_mnp_m_10_g_lt3/Liothyronine_Gomaa2026_mnp_m_10_g_lt3_cellml.zip" download>Liothyronine_Gomaa2026_mnp_m_10_g_lt3_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

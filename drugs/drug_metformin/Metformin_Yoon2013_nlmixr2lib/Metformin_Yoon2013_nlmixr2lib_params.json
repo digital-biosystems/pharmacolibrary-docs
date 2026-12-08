@@ -1,0 +1,80 @@
+{
+ "dose_source": "WHO ATC DDD 2000 mg oral (A10BA02)",
+ "model_id": "Metformin_Yoon2013_nlmixr2lib",
+ "molar_masses": {
+  "central.C": 0.1291636
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Yoon_2013:results_prose",
+    "value_si": 0.3632
+   },
+   {
+    "source": "Yoon_2013:results_prose",
+    "value_si": 1.5469000000000002
+   },
+   {
+    "source": "Yoon_2013:results_prose",
+    "value_si": 0.5898
+   },
+   {
+    "source": "Yoon_2013:results_prose",
+    "value_si": 0.9365
+   },
+   {
+    "source": "Yoon_2013:results_prose",
+    "value_si": 0.00084
+   },
+   {
+    "source": "Yoon_2013:results_prose",
+    "value_si": 0.0009699999999999999
+   },
+   {
+    "source": "Yoon_2013:results_prose",
+    "value_si": 0.00098
+   },
+   {
+    "source": "Yoon_2013:results_prose",
+    "value_si": 0.00063
+   },
+   {
+    "source": "Yoon_2013:results_prose",
+    "value_si": 0.00088
+   },
+   {
+    "source": "Yoon_2013:results_prose",
+    "value_si": 0.00091
+   },
+   {
+    "source": "Yoon_2013:results_prose",
+    "value_si": 0.00093
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 3.777777777777778e-05,
+  "F": 1.0,
+  "MM": 0.1291636,
+  "Tlag": 655.1999999999999,
+  "VdPerKg": 0.0015338285714285712,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.002,
+  "ka": 6.88888888888889e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 6786.170615659234
+ },
+ "reference_peaks": {
+  "central.C": 0.002451138024600327
+ },
+ "stop_time": 86400.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

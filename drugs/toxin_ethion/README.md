@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Ethion&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ethion_Mosha1990_reference&quot;,&quot;label&quot;:&quot;Mosha_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ethion/Ethion_Mosha1990_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ethion_Mosha1990_reference&quot;,&quot;label&quot;:&quot;Mosha_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_ethion/Ethion_Mosha1990_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Ethion
 
@@ -31,7 +31,7 @@ Ethion is an organophosphate pesticide. It does not occur naturally in the envir
 
 ## Start here
 
-> **Mosha_1990_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> goats. [Run it in the simulator](drugs/toxin_ethion/Ethion_Mosha1990_reference.md?tab=Simulation) · [record](drugs/toxin_ethion/Ethion_Mosha1990_reference.md)
+> **Mosha_1990_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> goats. [Run it in the simulator](drugs/toxin_ethion/Ethion_Mosha1990_reference.md?tab=Simulation) · [record](drugs/toxin_ethion/Ethion_Mosha1990_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -39,7 +39,7 @@ Ethion is an organophosphate pesticide. It does not occur naturally in the envir
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="goat" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (goat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">goat</span> | [Mosha_1990_reference](drugs/toxin_ethion/Ethion_Mosha1990_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 | Mosha RD et al., Fate of ethion in goats after intraveno…, Pharmacology & toxicology (1990) | [10.1111/j.1600-0773.1990.tb00822.x](https://doi.org/10.1111/j.1600-0773.1990.tb00822.x) |
+| <span class="pk-rf" hidden data-species="goat" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (goat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">goat</span> | [Mosha_1990_reference](drugs/toxin_ethion/Ethion_Mosha1990_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 | Mosha RD et al., Fate of ethion in goats after intraveno…, Pharmacology & toxicology (1990) | [10.1111/j.1600-0773.1990.tb00822.x](https://doi.org/10.1111/j.1600-0773.1990.tb00822.x) |
 | <span class="pk-rf" hidden data-species="goat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (goat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">goat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Mosha_1991_reference](drugs/toxin_ethion/Ethion_Mosha1991_reference.md) | — | 1-compartment (no model) | 0 | Mosha RD, Tissue distribution and urinary excreti…, Pharmacology & toxicology (1991) | [10.1111/j.1600-0773.1991.tb00405.x](https://doi.org/10.1111/j.1600-0773.1991.tb00405.x) |
 
 <details class="legend">

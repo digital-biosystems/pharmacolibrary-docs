@@ -77,6 +77,7 @@ It is administered orally in tablet or capsule forms. Carvedilol is a widely pre
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Allo_2026_PAGE_SBP](drugs/drug_carvedilol/pd_Allo_2026_PAGE_SBP.md) | systolic blood pressure (SBP) values ← carvedilol · direct sigmoid Emax (Hill) effect | — | Miguel Allo et al., PHARMACOKINETIC–PHARMACODYNAMIC MODELIN…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hwang_2021_PAGE_HR](drugs/drug_carvedilol/pd_Hwang_2021_PAGE_HR.md) | heart rate ← carvedilol · direct Emax (saturable) effect | — | Sejung Hwang et al., Effect of CYP2D6 genotype on pharmacoki…, PAGE (2021) | — |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Hwang_2023_HR](drugs/drug_carvedilol/pd_Hwang_2023_HR.md) | heart rate ← carvedilol · direct Emax (saturable) effect | ▶ model + simulator | Hwang S et al., Population Pharmacokinetic-Pharmacodyna…, Journal of Korean medical s… (2023) | [10.3346/jkms.2023.38.e173](https://doi.org/10.3346/jkms.2023.38.e173) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Liu_2009_MAP_2](drugs/drug_carvedilol/pd_Liu_2009_MAP_2.md) | mean arterial blood pressure ← carvedilol · delayed effect through an effect compartment | — | Liu XY et al., Comparison of different pharmacodynamic…, Yao xue xue bao = Acta phar… (2009) | — |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Yamamoto_2024_E](drugs/drug_carvedilol/pd_Yamamoto_2024_E.md) | exercise-induced heart rate ← (S)-carvedilol · direct Emax (saturable) effect | ▶ model + simulator | Yamamoto PA et al., Rerouting cardiovascular management fol…, British journal of clinical… (2024) | [10.1111/bcp.16129](https://doi.org/10.1111/bcp.16129) |
@@ -92,6 +93,7 @@ It is administered orally in tablet or capsule forms. Carvedilol is a widely pre
 | <span class="pk-badge pk-badge--neutral" title="Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.">Not simulated</span> <span class="pk-badge pk-badge--neutral" title="Adverse-reaction risk allele; no quantitative PK/PD parameter effect.">safety allele</span> | **UGT1A1** | `safety` — adverse-reaction risk (HLA / safety allele) — no parameter shift | safety_allele | [Parker_2018](drugs/drug_carvedilol/pgx_Parker_2018_UGT1A1_safety.md) | Parker BM et al., Clinical pharmacogenomics of carvedilol…, Pharmacogenomics (2018) | [10.2217/pgs-2018-0115](https://doi.org/10.2217/pgs-2018-0115) |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2D6** | `Q27` · CL/F | metabolism | [Honda_2005](drugs/drug_carvedilol/pgx_Honda_2005_CYP2D6_Q27.md) | Honda M et al., Effect of CYP2D6*10 on the pharmacokine…, Biological & pharmaceutical… (2005) | [10.1248/bpb.28.1476](https://doi.org/10.1248/bpb.28.1476) |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2D6** | `Q27` · CL/F | metabolism | [Honda_2006](drugs/drug_carvedilol/pgx_Honda_2006_CYP2D6_Q27.md) | Honda M et al., Multiple regression analysis of pharmac…, Biological & pharmaceutical… (2006) | [10.1248/bpb.29.772](https://doi.org/10.1248/bpb.29.772) |
+| <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2D6** | `Q22` · Clearance (CL) | metabolism | [Hwang_2021_PAGE](drugs/drug_carvedilol/pgx_Hwang_2021_PAGE_CYP2D6_Q22.md) | Sejung Hwang et al., Effect of CYP2D6 genotype on pharmacoki…, PAGE (2021) | — |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2D6** | `Q27` · CL/F | metabolism | [Hwang_2023](drugs/drug_carvedilol/pgx_Hwang_2023_CYP2D6_Q27.md) | Hwang S et al., Population Pharmacokinetic-Pharmacodyna…, Journal of Korean medical s… (2023) | [10.3346/jkms.2023.38.e173](https://doi.org/10.3346/jkms.2023.38.e173) |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2D6** | `Q27` · CL/F | metabolism | [Jung_2018](drugs/drug_carvedilol/pgx_Jung_2018_CYP2D6_Q27.md) | Jung E et al., Influence of, Journal of Korean medical s… (2018) | [10.3346/jkms.2018.33.e182](https://doi.org/10.3346/jkms.2018.33.e182) |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **CYP2D6** | `Q100` — no parameter target — an association/risk finding, not a parameter shift | metabolism | [Luzum_2017](drugs/drug_carvedilol/pgx_Luzum_2017_CYP2D6_Q100.md) | Luzum JA et al., CYP2D6 Genetic Variation and Beta-Block…, Pharmaceutical research (2017) | [10.1007/s11095-017-2104-8](https://doi.org/10.1007/s11095-017-2104-8) |
@@ -129,12 +131,12 @@ It is administered orally in tablet or capsule forms. Carvedilol is a widely pre
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 23:46 | 0:39 | 23/8/0 | 5/3/0 | 1/0/19 | 17,579/6,361 | einfracz / qwen3.8-27b | 45 | 36/11 | 17/28 | 0 |
+| 2026-12-07 11:42 | 2:22 | 23/8/0 | 6/3/0 | 1/0/20 | 31,665/38,580 | einfracz / qwen3.8-27b | 45 | 36/11 | 17/28 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 376 matched, 80 returned
-- **screened:** 45  ·  **relevant:** 13
+- **screened:** 46  ·  **relevant:** 14
 - **records:** 31  ·  extracted 1  ·  needs review 22  ·  rejected 8  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
@@ -144,9 +146,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Allo_2026_PAGE.pdf` | Miguel Allo et al., PHARMACOKINETIC–PHARMACODYNAMIC MODELIN…, PAGE (2026) | popPK | 10 |  |  | The paper reports quantitative population pharmacokinetic parameters (clearance, volumes, intercompartmental clearance) for carvedilol in rats, with all values explicitly listed in the results section. |
+| `Hwang_2021_PAGE.pdf` | Sejung Hwang et al., Effect of CYP2D6 genotype on pharmacoki…, PAGE (2021) | popPK | 10 |  |  | The paper reports a population PK model for carvedilol in humans with explicit numeric values for CL, V1, V2, Q, D1, and Tlag. |
 
-<sub>queue written 2026-12-06 23:45 UTC</sub>
+<sub>queue written 2026-12-07 11:39 UTC</sub>
 
 ## Screened and excluded
 

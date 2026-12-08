@@ -57,7 +57,7 @@ Neelands TR et al., GABA(A) receptors expressed in undiffer…, The Journal of n
 |---|---|---|
 | E0 | 0 | — |
 | Emax | -472 pA | -0.0149 s |
-| EC50 | 873 M | — |
+| EC50 | 873 M | 8.73e+05 mol/m3 |
 | gamma | 0.9 | — |
 
 Closed-form check points (response, SI): `at_0` = 0, `at_EC50` = -0.007448, `at_inf` = -0.0149
@@ -66,7 +66,6 @@ Deviations:
 
 - `defaulted_parameters` — E0
 - `pd_binding_imax_as_negative_emax` — Imax (Q323) enters SigmoidEmaxSweep as −Emax
-- `pd_binding_exposure_unit_unresolved` — 'M' — the x axis is in the paper's unit, not SI
 - `pd_binding_hill_slope_sign` — Hill coefficient -0.9 (a decreasing curve) bound as γ = 0.9; the decrease is already in −Emax
 
 ## Review
@@ -85,7 +84,6 @@ Verdict <span class="pk-badge pk-badge--orange">Needs review</span> · route to 
 Advisory:
 
 - defaulted: E0 — a row the paper has and the record lacks
-- exposure unit not resolved to SI — the x axis is in the paper's unit
 
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
@@ -120,10 +118,11 @@ Primary extraction: `ollama:qwen3.8:27b-mtp-q8_0`; retained regardless of cross-
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_furosemide/Furosemide_Neelands1999_PD_gabar/Furosemide_Neelands1999_PD_gabar_modelica.zip" download>Furosemide_Neelands1999_PD_gabar_modelica.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_furosemide/Furosemide_Neelands1999_PD_gabar/Furosemide_Neelands1999_PD_gabar_fmi.zip" download>Furosemide_Neelands1999_PD_gabar_fmi.zip</a> <span class="pk-size">(4.7 kB)</span><br><a href="models/fmu/PD_SigmoidEmaxSweep.fmu" download>PD_SigmoidEmaxSweep.fmu</a> <span class="pk-size">(1.2 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_furosemide/Furosemide_Neelands1999_PD_gabar/Furosemide_Neelands1999_PD_gabar_matlab.zip" download>Furosemide_Neelands1999_PD_gabar_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_furosemide/Furosemide_Neelands1999_PD_gabar/Furosemide_Neelands1999_PD_gabar_matlab.zip" download>Furosemide_Neelands1999_PD_gabar_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_furosemide/Furosemide_Neelands1999_PD_gabar/Furosemide_Neelands1999_PD_gabar_sbml.zip" download>Furosemide_Neelands1999_PD_gabar_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_furosemide/Furosemide_Neelands1999_PD_gabar/Furosemide_Neelands1999_PD_gabar_cellml.zip" download>Furosemide_Neelands1999_PD_gabar_cellml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_furosemide/Furosemide_Neelands1999_PD_gabar/Furosemide_Neelands1999_PD_gabar_cellml.zip" download>Furosemide_Neelands1999_PD_gabar_cellml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PD_SigmoidEmaxSweep.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -137,9 +136,9 @@ The parameters this record sets on the template, in the template's SI units, and
 | direction | role | name | value | unit (SI) |
 |---|---|---|---|---|
 | input | model | `E0` | 0 |  |
-| input | model | `EC50` | 873 |  |
+| input | model | `EC50` | 8.73e+05 |  |
 | input | model | `Emax` | -0.0149 |  |
-| input | model | `exposure_per_s` | 1 |  |
+| input | model | `exposure_per_s` | 1000 |  |
 | input | model | `gamma` | 0.9 |  |
 | output | concentration | `response` |  | kg/m3 |
 

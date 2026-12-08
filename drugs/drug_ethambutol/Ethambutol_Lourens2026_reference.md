@@ -5,11 +5,11 @@
 
 # ethambutol — `Ethambutol_Lourens2026_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
 > The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="ethambutol" model-id="Ethambutol_Lourens2026_reference" status="rejected" stale="false" population="adults with pulmonary RR/MDR-TB" measured-compound="ethambutol" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="ethambutol" model-id="Ethambutol_Lourens2026_reference" status="needs_review" stale="false" population="adults with pulmonary RR/MDR-TB" measured-compound="ethambutol" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Rentia Lourens, Carene Anne Alene Ndong Sima, Marlo Möller, Caitlin Uren, Geriant Davies, Paolo Denti et al. POPULATION PHARMACOKINETICS AND PHARMACOGENOMICS OF ETHAMBUTOL IN AN AFRICAN COHORT WITH DRUG RESISTANT PULMONARY TUBERCULOSIS. PAGE 34 (2026) (2026).
@@ -22,18 +22,17 @@ Rentia Lourens, Carene Anne Alene Ndong Sima, Marlo Möller, Caitlin Uren, Geria
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_ethambutol clr_ethambutol clnr_ethambutol v1_ethambutol v2_ethambutol"></div>
+<div class="pk-prov-rows" hidden data-keys="clr_ethambutol clnr_ethambutol v1_ethambutol v2_ethambutol"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| median creatinine clearance | CL | 96 | mL/min |
-| renal clearance | CLR | 6.29 | L/h |
+| median creatinine clearance | CLR | 96 | mL/min |
 | non-renal clearance | CLNR | 10.4 | L/h |
 | central volume of distribution | V1 | 103 | L |
 | peripheral volume of distribution | V2 | 122 | L |
@@ -42,7 +41,7 @@ Rentia Lourens, Carene Anne Alene Ndong Sima, Marlo Möller, Caitlin Uren, Geria
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.357). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.357). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,8 +59,7 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| median creatinine clearance | `Q22` · CL | 96 | mL/min | 1.6e-06 | m3/s | ml/min | llm_confirmed (0.6) | Lourens_2026_PAGE:abstract |
-| renal clearance | `Q26` · CLR | 6.29 | L/h | 1.747e-06 | m3/s | l/h | exact (1) | Lourens_2026_PAGE:abstract |
+| median creatinine clearance | `Q26` · CLR | 96 | mL/min | 1.6e-06 | m3/s | ml/min | llm_corrected (0.6) | Lourens_2026_PAGE:abstract |
 | non-renal clearance | `Q79` · CLNR | 10.4 | L/h | 2.889e-06 | m3/s | l/h | llm_corrected (0.6) | Lourens_2026_PAGE:abstract |
 | central volume of distribution | `Q63` · V1 | 103 | L | 0.103 | m3 | l | boundary_compartment (0.9) | Lourens_2026_PAGE:abstract |
 | peripheral volume of distribution | `Q64` · V2 | 122 | L | 0.122 | m3 | l | boundary_compartment (0.9) | Lourens_2026_PAGE:abstract |
@@ -77,6 +75,7 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 - dropped unlinked row (NIL): 'lower limit of quantification' — extend the ontology if this is a real PK parameter (source ['Lourens_2026_PAGE:abstract'])
 - dropped unlinked row (NIL): 'median body weight' — extend the ontology if this is a real PK parameter (source ['Lourens_2026_PAGE:abstract'])
 - dropped unlinked row (NIL): 'median age' — extend the ontology if this is a real PK parameter (source ['Lourens_2026_PAGE:abstract'])
+- dropped duplicate Q26 ('renal clearance', value 6.29) — already have one for this compound
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=ethambutol
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
@@ -118,17 +117,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |
+| C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Lourens_2026_PAGE:abstract'] |
+| C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q26 | pass | [length] ** 3 / [time] |  | ['Lourens_2026_PAGE:abstract'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Lourens_2026_PAGE:abstract'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Lourens_2026_PAGE:abstract'] |
 | C5_dimension_Q79 | pass | [length] ** 3 / [time] |  | ['Lourens_2026_PAGE:abstract'] |
-| C6_cl_magnitude | fail | &lt;= 90.0 L/h | 96 | ['Lourens_2026_PAGE:abstract'] |
 | C8_topology | fail |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 5.76 L/h | ['Lourens_2026_PAGE:abstract'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 103 L | ['Lourens_2026_PAGE:abstract'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 122 L | ['Lourens_2026_PAGE:abstract'] |
 
@@ -142,9 +138,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

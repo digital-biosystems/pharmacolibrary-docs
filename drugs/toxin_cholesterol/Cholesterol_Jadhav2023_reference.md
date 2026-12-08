@@ -27,11 +27,15 @@ Jadhav SB, Amore BM, Bockbrader H, Crass RL, Chapel S, Sasiela WJ et al. Populat
 <figure class="pk-models-diagram"><img src="drugs/toxin_cholesterol/Cholesterol_Jadhav2023_reference/Cholesterol_Jadhav2023_reference.svg" alt="Cholesterol_Jadhav2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_cholesterol v1_f_cholesterol kabs_cholesterol"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F, L/h | CL/F | 0.755 | L/h |
 | Vc/F, L | V1/F | 19.1 | L |
 | Ka, h−1 | kabs | 1.41 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_cholesterol/Cholesterol_Jadhav2023_reference/Cholesterol_Jadhav2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -121,6 +125,7 @@ Jadhav SB, Amore BM, Bockbrader H, Crass RL, Chapel S, Sasiela WJ et al. Populat
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_cholesterol/Cholesterol_Jadhav2023_reference/Cholesterol_Jadhav2023_reference_matlab_simbio.zip" download>Cholesterol_Jadhav2023_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_cholesterol/Cholesterol_Jadhav2023_reference/Cholesterol_Jadhav2023_reference_sbml.zip" download>Cholesterol_Jadhav2023_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_cholesterol/Cholesterol_Jadhav2023_reference/Cholesterol_Jadhav2023_reference_cellml.zip" download>Cholesterol_Jadhav2023_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -178,5 +183,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcholesterol%5D%20Cholesterol_Jadhav2023_reference&body=Drug%3A%20cholesterol%0ARecord%3A%20Cholesterol_Jadhav2023_reference%0APaper%3A%20Jadhav_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_cholesterol/Cholesterol_Jadhav2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcholesterol%5D%20Cholesterol_Jadhav2023_reference&amp;body=Drug%3A%20cholesterol%0ARecord%3A%20Cholesterol_Jadhav2023_reference%0APaper%3A%20Jadhav_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_cholesterol%2FCholesterol_Jadhav2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-10 03:14 UTC</sub>

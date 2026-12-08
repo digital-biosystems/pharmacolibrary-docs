@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper does not provide the specific mechanism, effect direction, or key potency and rate parameters (e.g., IC50, kout, gamma) for the disease progression model linking methotrexate exposure to tender-joint count. The relationship relies on pharmacokinetic data cited from Alsulimani_2016 as the driver, but the PD interaction details are not described in the provided excerpts.
+> The paper describes a disease progression model linking methotrexate concentrations to tender joint count, but no mechanism or specific potency and rate values are provided.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Li_2017_2`
 - **model family:** `disease_progression`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmethotrexate%5D%20pd_Li_2017_2_TJC&body=Drug%3A%20methotrexate%0ARecord%3A%20pd_Li_2017_2_TJC%0APaper%3A%20Li_2017_2%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_methotrexate/pd_Li_2017_2_TJC%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmethotrexate%5D%20pd_Li_2017_2_TJC&amp;body=Drug%3A%20methotrexate%0ARecord%3A%20pd_Li_2017_2_TJC%0APaper%3A%20Li_2017_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_methotrexate%2Fpd_Li_2017_2_TJC%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Methotrexate](drugs/toxin_methotrexate/)</sub>

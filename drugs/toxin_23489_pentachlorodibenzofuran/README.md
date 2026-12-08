@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;2,3,4,8,9-Pentachlorodibenzofuran&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_23489Pentachlorodibenzofuran_Ryan1993_reference&quot;,&quot;label&quot;:&quot;Ryan_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_23489_pentachlorodibenzofuran/D_23489Pentachlorodibenzofuran_Ryan1993_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_23489Pentachlorodibenzofuran_Ryan1993_reference&quot;,&quot;label&quot;:&quot;Ryan_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_23489_pentachlorodibenzofuran/D_23489Pentachlorodibenzofuran_Ryan1993_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # 2,3,4,8,9-Pentachlorodibenzofuran
 
@@ -29,17 +29,11 @@ Chlorinated dibenzofurans (CDFs) are a family of chemical that contain one to ei
 |---|---|---|---|---|---|---|
 | 23489_pentachlorodibenzofuran | metabolite | 340.4 | C12H3Cl5O | PubChem | [50544](https://pubchem.ncbi.nlm.nih.gov/compound/50544) | Ryan_1993 |
 
-## Start here
-
-> **Ryan_1993_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> yusho and yu-cheng patients, n = 19. [Run it in the simulator](drugs/toxin_23489_pentachlorodibenzofuran/D_23489Pentachlorodibenzofuran_Ryan1993_reference.md?tab=Simulation) · [record](drugs/toxin_23489_pentachlorodibenzofuran/D_23489Pentachlorodibenzofuran_Ryan1993_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ryan_1993_reference](drugs/toxin_23489_pentachlorodibenzofuran/D_23489Pentachlorodibenzofuran_Ryan1993_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Ryan JJ et al., Elimination of polychlorinated dibenzof…, Archives of environmental c… (1993) | [10.1007/BF01146170](https://doi.org/10.1007/BF01146170) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: paper_subject_is_other_drug</sub> | [Ryan_1993_reference](drugs/toxin_23489_pentachlorodibenzofuran/D_23489Pentachlorodibenzofuran_Ryan1993_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Ryan JJ et al., Elimination of polychlorinated dibenzof…, Archives of environmental c… (1993) | [10.1007/BF01146170](https://doi.org/10.1007/BF01146170) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,13 +47,13 @@ Chlorinated dibenzofurans (CDFs) are a family of chemical that contain one to ei
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 00:43 | 2:01 | 1/0/0 | 0/0/0 | 0/0/0 | 38,362/8,618 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-06 00:43 | 2:01 | 0/1/0 | 0/0/0 | 0/0/0 | 38,362/8,618 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 3 matched, 3 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

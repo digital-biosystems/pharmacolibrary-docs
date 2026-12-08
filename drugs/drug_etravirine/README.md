@@ -34,6 +34,7 @@ Etravirine is a non-nucleoside reverse transcriptase inhibitor used to treat HIV
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Lubomirov_2013_reference](drugs/drug_etravirine/Etravirine_Lubomirov2013_reference.md) | ▶ model + simulator | 1-compartment, IV | 4 | Lubomirov R et al., Pharmacogenetics-based population pharm…, Pharmacogenetics and genomi… (2013) | [10.1097/FPC.0b013e32835ade82](https://doi.org/10.1097/FPC.0b013e32835ade82) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Berton_2023_PAGE_reference](drugs/drug_etravirine/Etravirine_Berton2023_reference.md) | — | 1-compartment (no model) | 0 | Mattia Berton et al., Physiologically based pharmacokinetic m…, PAGE (2023) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Green_2017_reference](drugs/drug_etravirine/Etravirine_Green2017_reference.md) | — | 1-compartment (no model) | 5 | Green B et al., Evaluation of Concomitant Antiretrovira…, Clinical pharmacokinetics (2017) | [10.1007/s40262-016-0454-8](https://doi.org/10.1007/s40262-016-0454-8) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Kakuda_2010_reference](drugs/drug_etravirine/Etravirine_Kakuda2010_reference.md) | — | 1-compartment (no model) | 2 | Kakuda TN et al., Pharmacokinetics and pharmacodynamics o…, Clinical pharmacology and t… (2010) | [10.1038/clpt.2010.181](https://doi.org/10.1038/clpt.2010.181) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Kakuda_2012_reference](drugs/drug_etravirine/Etravirine_Kakuda2012_reference.md) | — | 1-compartment (no model) | 0 | Kakuda T et al., Pharmacokinetics and Pharmacodynamics o…, AIDS research and treatment (2012) | [10.1155/2012/186987](https://doi.org/10.1155/2012/186987) |
@@ -44,6 +45,7 @@ Etravirine is a non-nucleoside reverse transcriptase inhibitor used to treat HIV
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Duwal_2018_PAGE_C_E](drugs/drug_etravirine/pd_Duwal_2018_PAGE_C_E.md) | concentration-prophylactic efficacy ← etravirine · direct Emax (saturable) effect | — | Sulav Duwal et al., A multiscale systems pharmacology frame…, PAGE (2018) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Fang_2012_HIV_1_RNA](drugs/drug_etravirine/pd_Fang_2012_HIV_1_RNA.md) | HIV-1 ribonucleic acid (HIV-1 RNA) ← etravirine · disease-progression model | — | Fang J et al., From in vitro EC₅₀ to in vivo dose-resp…, Journal of pharmacokinetics… (2012) | [10.1007/s10928-012-9255-3](https://doi.org/10.1007/s10928-012-9255-3) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Hecht_2015_total_amount_of_dead_cells](drugs/drug_etravirine/pd_Hecht_2015_total_amount_of_dead_cells.md) | total amount of dead cells ← Etravirine · stimulation effect | — | Hecht M et al., Efavirenz Has the Highest Anti-Prolifer…, PloS one (2015) | [10.1371/journal.pone.0130277](https://doi.org/10.1371/journal.pone.0130277) |
 
@@ -72,24 +74,14 @@ Etravirine is a non-nucleoside reverse transcriptase inhibitor used to treat HIV
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:21 | 0:01 | 1/5/0 | 2/0/0 | 0/0/1 | 2,979/83 | einfracz / qwen3.8-27b | 47 | 9/33 | 46/1 | 0 |
+| 2026-12-07 16:14 | 0:12 | 1/6/0 | 3/0/0 | 0/0/1 | 9,717/1,438 | einfracz / qwen3.8-27b | 47 | 9/33 | 46/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 307 matched, 171 returned
-- **screened:** 10  ·  **relevant:** 8
-- **records:** 6  ·  extracted 1  ·  needs review 0  ·  rejected 5  ·  stale 0
+- **screened:** 12  ·  **relevant:** 10
+- **records:** 7  ·  extracted 1  ·  needs review 0  ·  rejected 6  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Pereira_2025_PAGE.pdf` | Mariana Pereira et al., PBPK Modeling of Repurposed HIV Drugs i…, PAGE (2025) | popPK | 5 |  |  | The paper reports PBPK simulation results (Cmax) for etravirine, but it is a modeling study based on literature/software parameters rather than an original population-PK analysis with fitted quantitative parameters (CL, V) for the subject drug. |
-
-<sub>queue written 2026-12-07 02:21 UTC</sub>
 
 ## Screened and excluded
 
@@ -123,6 +115,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Decha_2011 | not_relevant | 0 | 0 | The paper is a theoretical molecular dynamics study of protein-drug binding and does not report pharmacogenomic effects on PK or PD parameters. |
 | popPK | Di_2013 | relevant | 4 | 2 | The study reports population PK-derived exposure metrics (AUC and C0) for etravirine in humans, but does not provide specific disposition parameters (CL, V, Q, ka) or compartmental model parameters. |
 | PGx | Di_2013 | not_relevant | 0 | 0 | The paper reports population PK/PD but does not investigate or report the effect of any gene variant, genotype, or pharmacogenomic phenotype on these parameters. |
+| popPK | Duwal_2018_PAGE | irrelevant | 1 | 0 | The paper is a systems pharmacology modeling framework that mentions etravirine only as a benchmark candidate for prophylaxis, without reporting any original quantitative PK parameters for etravirine. |
 | popPK | Duwal_2019 | irrelevant | 0 | 0 | This is a quantitative population-PK study of efavirenz, not etravirine. |
 | popPK | Eugene_2021 | irrelevant | 0 | 0 | Etravirine is only mentioned as a CYP3A4 inducer; no etravirine pharmacokinetic parameters are reported. |
 | PGx | Evans_2018 | not_relevant | 0 | 0 | The paper reports clinical predictors and resistance testing, but no gene variant, genotype, or phenotype effect on an etravirine PK or PD parameter. |
@@ -306,4 +299,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Betravirine%5D&amp;body=Drug%3A%20etravirine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_etravirine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-23 22:09 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 08:45 UTC</sub>

@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> External thiacloprid concentration (Cext(t), μg/L) is converted to a scaled internal concentration (Ci*(t)), which acts on survival over time through GUTS stochastic-death or individual-tolerance models. The excerpts give no thiacloprid-specific potency or rate values and do not specify a production, elimination, or direct Emax mechanism.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Focks_2018`
 - **model family:** `tte`
 - **driver:** `cited_pk`
@@ -45,6 +49,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

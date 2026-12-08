@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The record identifies thiodicarb concentration (μg a.i. mL⁻¹) and binary mortality, but the paper excerpts do not specify the concentration–response mechanism or any potency or rate values.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Wang_2021`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

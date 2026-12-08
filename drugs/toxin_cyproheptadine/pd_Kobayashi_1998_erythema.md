@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> The provided text does not describe the pharmacodynamic mechanism linking cyproheptadine to erythema, nor does it specify any potency or rate parameters.
+> The paper does not provide the full text or mechanism linking cyproheptadine concentrations to the erythema response, so the pharmacodynamic model cannot be summarized.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Kobayashi_1998`
 - **model family:** `unknown`
@@ -51,5 +51,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcyproheptadine%5D%20pd_Kobayashi_1998_erythema&body=Drug%3A%20cyproheptadine%0ARecord%3A%20pd_Kobayashi_1998_erythema%0APaper%3A%20Kobayashi_1998%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_cyproheptadine/pd_Kobayashi_1998_erythema%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcyproheptadine%5D%20pd_Kobayashi_1998_erythema&amp;body=Drug%3A%20cyproheptadine%0ARecord%3A%20pd_Kobayashi_1998_erythema%0APaper%3A%20Kobayashi_1998%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_cyproheptadine%2Fpd_Kobayashi_1998_erythema%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Cyproheptadine](drugs/toxin_cyproheptadine/)</sub>

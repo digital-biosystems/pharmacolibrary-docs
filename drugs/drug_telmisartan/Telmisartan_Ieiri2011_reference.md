@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000836, model 0.00171); the model does not reproduce the paper's time of the peak (tmax) (paper 0.773, model 0.796) (+2 more).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000836, model 0.000712); the model does not reproduce the paper's time of the peak (tmax) (paper 0.773, model 1.11) (+2 more).
 
 <div class="pk-model-meta" hidden drug="telmisartan" model-id="Telmisartan_Ieiri2011_reference" status="needs_review" stale="false" population="healthy volunteers" measured-compound="telmisartan" parameterization="apparent" topology="1C"></div>
 
@@ -37,9 +37,9 @@ Ieiri I, Nishimura C, Maeda K, Sasaki T, Kimura M, Chiyoda T et al. Pharmacokine
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| K12 (h−1) | k12 | 99.8 | h−1 |
-| CL/F (l/h) | CL/F | 27.7 | l/h |
-| V/F (l) | V/F | 31.3 | l |
+| K12 (h−1) | k12 | 7.92 | h−1 |
+| CL/F (l/h) | CL/F | 15.9 | l/h |
+| V/F (l) | V/F | 99.4 | l |
 | K23 (h−1) | kcomp | 0.339 | h−1 |
 | Tg (h) | t1/2z | 3.83 | h |
 | TLAG (h) | tlag | 0.242 | h |
@@ -55,7 +55,7 @@ Ieiri I, Nishimura C, Maeda K, Sasaki T, Kimura M, Chiyoda T et al. Pharmacokine
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.467). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.562). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,11 +65,11 @@ Ieiri I, Nishimura C, Maeda K, Sasaki T, Kimura M, Chiyoda T et al. Pharmacokine
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000836, model 0.00171); the model does not reproduce the paper's time of the peak (tmax) (paper 0.773, model 0.796) (+2 more).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000836, model 0.000712); the model does not reproduce the paper's time of the peak (tmax) (paper 0.773, model 1.11) (+2 more).**
 
-Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — telmisartan: k12 99.8 h−1, CL/F 27.7 l/h, V/F 31.3 l, kcomp 0.339 h−1, t1/2z 3.83 h, tlag 0.242 h, kabs 4.53 /h.
+Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — telmisartan: k12 7.92 h−1, CL/F 15.9 l/h, V/F 99.4 l, kcomp 0.339 h−1, t1/2z 3.83 h, tlag 0.242 h, kabs 4.53 /h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl/f].value`: this record has 27.7, the second reading 15.9; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl/f].covariate_forms`: this record has ['additive_shift', 'additive_shift'], the second reading ['additive_shift']; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -77,9 +77,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| K12 (h−1) | `Q301` · k12 | 99.8 | h−1 | 0.02772 | 1/s | 1/h | exact (1) | Ieiri_2011_table_p10_1:row0:col1, Ieiri_2011_table_p10_1:row0:col2 |
-| CL/F (l/h) | `Q27` · CL/F | 27.7 | l/h | 7.694e-06 | m3/s | l/h | exact (1) | Ieiri_2011_table_p10_1:row1:col1, Ieiri_2011_table_p10_1:row1:col2 |
-| V/F (l) | `Q76` · V/F | 31.3 | l | 0.0313 | m3 | l | exact (1) | Ieiri_2011_table_p10_1:row2:col1, Ieiri_2011_table_p10_1:row2:col2 |
+| K12 (h−1) | `Q301` · k12 | 7.92 | h−1 | 0.0022 | 1/s | 1/h | exact (1) | Ieiri_2011_table_p10_1:row0:col1, Ieiri_2011_table_p10_1:row0:col2 |
+| CL/F (l/h) | `Q27` · CL/F | 15.9 | l/h | 4.417e-06 | m3/s | l/h | exact (1) | Ieiri_2011_table_p10_1:row1:col1, Ieiri_2011_table_p10_1:row1:col2 |
+| V/F (l) | `Q76` · V/F | 99.4 | l | 0.0994 | m3 | l | exact (1) | Ieiri_2011_table_p10_1:row2:col1, Ieiri_2011_table_p10_1:row2:col2 |
 | K23 (h−1) | `Q48` · kcomp | 0.339 | h−1 | 9.417e-05 | 1/s | 1/h | exact (1) | Ieiri_2011_table_p10_1:row3:col1 |
 | Tg (h) | `Q57` · t1/2z | 3.83 | h | 1.379e+04 | s | h | llm (0.6) | Ieiri_2011_table_p10_1:row5:col1 |
 | TLAG (h) | `Q83` · tlag | 0.242 | h | 871.2 | s | h | exact (1) | Ieiri_2011_table_p10_1:row6:col1 |
@@ -102,7 +102,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - covariate level 'EffectUGT1A3*2a for CL/F' → Q900:effectugt1a3_2a_for_cl_f = 2.19 (additive_shift on Q27)
 - covariate level 'EffectUGT1A3*4a for CL/F' → Q900:effectugt1a3_4a_for_cl_f = 0.550 (additive_shift on Q27)
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=telmisartan
-- structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
 - gap-filled Q49 (kabs) from Chae_2018's review values (primary lacked it)
@@ -117,20 +116,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.467 (7/15 fields) | 8 |
+| `gpt-oss-120b` | not confirmed | 0.562 (9/16 fields) | 7 |
 
-<details><summary>8 field discrepancies</summary>
+<details><summary>7 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[cl/f].covariate_forms` | ['additive_shift', 'additive_shift'] | ['additive_shift'] | mismatch |
-| `gpt-oss-120b` | `parameters[cl/f].value` | 27.7 | 15.9 | mismatch |
 | `gpt-oss-120b` | `parameters[effectugt1a3_2a_for_cl_f]` | 2.19 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[effectugt1a3_4a_for_cl_f]` | 0.550 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k12].value` | 99.8 | 7.92 | mismatch |
-| `gpt-oss-120b` | `parameters[tg].parameter_id` | Q57 | Q81 | mismatch |
+| `gpt-oss-120b` | `parameters[ka]` | 4.53 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[tg].parameter_id` | Q57 | Q83 | mismatch |
 | `gpt-oss-120b` | `parameters[theta_cl_f_category]` |  | 2.19 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v/f].value` | 31.3 | 99.4 | mismatch |
+| `gpt-oss-120b` | `parameters[tlag]` | 0.242 |  | only_one_extracted |
 
 </details>
 
@@ -157,8 +155,8 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q83 | pass | [time] |  | ['Ieiri_2011_table_p10_1:row6:col1'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 27.7 L/h | ['Ieiri_2011_table_p10_1:row1:col1', 'Ieiri_2011_table_p10_1:row1:col2'] |
-| C9_phys_window_Q76 | pass | volume within physiological range | 31.3 L | ['Ieiri_2011_table_p10_1:row2:col1', 'Ieiri_2011_table_p10_1:row2:col2'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 15.9 L/h | ['Ieiri_2011_table_p10_1:row1:col1', 'Ieiri_2011_table_p10_1:row1:col2'] |
+| C9_phys_window_Q76 | pass | volume within physiological range | 99.4 L | ['Ieiri_2011_table_p10_1:row2:col1', 'Ieiri_2011_table_p10_1:row2:col2'] |
 
 **Reviewer per-scenario checks:**
 
@@ -172,10 +170,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | skipped |  |  |  | no second reading of this record |
-| T1_cmax | reference | fail | 0.000836 | 0.001711 | 2.047 | reported 836.0 ng/ml→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 1.06e-07 | 0.001711 | 1.615e+04 | reported 106.0 pg/ml→SI vs simulated kg/m3 |
-| T1_tmax | reference | pass | 0.773 | 0.7963 | 1.03 | reported 0.773 h→SI vs simulated h |
-| T1_tmax | reference | fail | 9.06 | 0.7963 | 0.0879 | reported 9.06 h→SI vs simulated h |
+| T1_cmax | reference | pass | 0.000836 | 0.0007115 | 0.8511 | reported 836.0 ng/ml→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.06e-07 | 0.0007115 | 6712 | reported 106.0 pg/ml→SI vs simulated kg/m3 |
+| T1_tmax | reference | fail | 0.773 | 1.113 | 1.44 | reported 0.773 h→SI vs simulated h |
+| T1_tmax | reference | fail | 9.06 | 1.113 | 0.1229 | reported 9.06 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -191,16 +189,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_telmisartan/Telmisartan_Ieiri2011_reference/Telmisartan_Ieiri2011_reference_modelica.zip" download>Telmisartan_Ieiri2011_reference_modelica.zip</a> <span class="pk-size">(4.5 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_telmisartan/Telmisartan_Ieiri2011_reference/Telmisartan_Ieiri2011_reference_modelica.zip" download>Telmisartan_Ieiri2011_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_telmisartan/Telmisartan_Ieiri2011_reference/Telmisartan_Ieiri2011_reference_fmi.zip" download>Telmisartan_Ieiri2011_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_telmisartan/Telmisartan_Ieiri2011_reference/Telmisartan_Ieiri2011_reference_matlab.zip" download>Telmisartan_Ieiri2011_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_telmisartan/Telmisartan_Ieiri2011_reference/Telmisartan_Ieiri2011_reference_matlab_simbio.zip" download>Telmisartan_Ieiri2011_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_telmisartan/Telmisartan_Ieiri2011_reference/Telmisartan_Ieiri2011_reference_sbml.zip" download>Telmisartan_Ieiri2011_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_telmisartan/Telmisartan_Ieiri2011_reference/Telmisartan_Ieiri2011_reference_cellml.zip" download>Telmisartan_Ieiri2011_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_telmisartan/Telmisartan_Ieiri2011_reference/Telmisartan_Ieiri2011_reference_nlmixr2.zip" download>Telmisartan_Ieiri2011_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -215,8 +214,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 8e-05 | kg |
-| input | model | `Cl` | 7.694e-06 | m3/s |
-| input | model | `VdPerKg` | 0.0004471 | m3/kg |
+| input | model | `Cl` | 4.417e-06 | m3/s |
+| input | model | `VdPerKg` | 0.00142 | m3/kg |
 | input | model | `ka` | 0.001258 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |

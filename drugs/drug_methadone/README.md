@@ -21,7 +21,8 @@ Methadone is a synthetic opioid used to treat chronic pain and opioid dependence
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| methadone (racmethadone) | parent | 309.445 | C21H27NO | DrugBank | [4095](https://pubchem.ncbi.nlm.nih.gov/compound/4095) | Foster_2004, Gittel_2021, Shin_2024, Ward_2014 |
+| methadone (racmethadone) | parent | 309.445 | C21H27NO | DrugBank | [4095](https://pubchem.ncbi.nlm.nih.gov/compound/4095) | Foster_2004, Gittel_2021, Shin_2024, VanDonge_2019_PAGE, Ward_2014 |
+| (R)-methadone | metabolite | 309.453 | C21H27NO | PubChem | [22267](https://pubchem.ncbi.nlm.nih.gov/compound/22267) | VanDonge_2019_PAGE |
 | EDDP | metabolite | — (mass units only) | — | — | — | — |
 | EMDP | metabolite | — (mass units only) | — | — | — | — |
 
@@ -43,6 +44,7 @@ Methadone is a synthetic opioid used to treat chronic pain and opioid dependence
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span> | [Gittel_2021_reference](drugs/drug_methadone/Methadone_Gittel2021_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Gittel C et al., Pharmacokinetics and pharmacodynamics o…, Veterinary anaesthesia and… (2021) | [10.1016/j.vaa.2020.04.018](https://doi.org/10.1016/j.vaa.2020.04.018) |
 | <span class="pk-rf" hidden data-species="other animal" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span> | [Shin_2024_reference](drugs/drug_methadone/Methadone_Shin2024_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Shin CW et al., Pharmacokinetics of methadone after int…, Veterinary anaesthesia and… (2024) | [10.1016/j.vaa.2024.08.009](https://doi.org/10.1016/j.vaa.2024.08.009) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [VanDonge_2019_PAGE_reference](drugs/drug_methadone/Methadone_VanDonge2019_reference.md) | — | 1-compartment (no model) | 3 | Tamara van Donge et al., Methadone dosing strategies in preterm…, PAGE (2019) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_param_coverage</sub> | [Ward_2014_reference](drugs/drug_methadone/Methadone_Ward2014_reference.md) | model (no simulator) | 2-compartment general linear | 9 | Ward RM et al., The pharmacokinetics of methadone and i…, Paediatric anaesthesia (2014) | [10.1111/pan.12385](https://doi.org/10.1111/pan.12385) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Carlos_2002_reference](drugs/drug_methadone/Methadone_Carlos2002_reference.md) | — | 1-compartment (no model) | 0 | Carlos MA et al., Effect of omeprazole on oral and intrav…, Journal of pharmaceutical s… (2002) | [10.1002/jps.10031](https://doi.org/10.1002/jps.10031) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Foster_2004_r_methadone](drugs/drug_methadone/Methadone_Foster2004_r_methadone.md) | — | 2-compartment (no model) | 15 | Foster DJ et al., Population pharmacokinetics of (R)-, (S…, British journal of clinical… (2004) | [10.1111/j.1365-2125.2004.02079.x](https://doi.org/10.1111/j.1365-2125.2004.02079.x) |
@@ -85,13 +87,13 @@ Methadone is a synthetic opioid used to treat chronic pain and opioid dependence
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 03:50 | 1:40 | 3/5/0 | 17/1/0 | 0/0/0 | 22,246/12,777 | einfracz / qwen3.8-27b | 19 | 4/2 | 6/0 | 0 |
+| 2026-12-07 14:49 | 1:17 | 4/5/0 | 17/1/0 | 0/0/0 | 29,576/8,079 | einfracz / qwen3.8-27b | 19 | 4/2 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 114 matched, 20 returned
-- **screened:** 7  ·  **relevant:** 5
-- **records:** 8  ·  extracted 2  ·  needs review 1  ·  rejected 5  ·  stale 0
+- **screened:** 8  ·  **relevant:** 6
+- **records:** 9  ·  extracted 3  ·  needs review 1  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -100,9 +102,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Ward_2014.pdf` | Ward RM et al., The pharmacokinetics of methadone and i…, Paediatric anaesthesia (2014) | popPK | 10 | [10.1111/pan.12385](https://doi.org/10.1111/pan.12385) | [24666686](https://pubmed.ncbi.nlm.nih.gov/24666686) | The paper reports a full population pharmacokinetic model for methadone in neonates and children with specific numeric values for volume, clearance, and intercompartmental clearance provided in the abstract. |
+| `VanDonge_2019_PAGE.pdf` | Tamara van Donge et al., Methadone dosing strategies in preterm…, PAGE (2019) | popPK | 10 |  |  | The study reports quantitative population PK parameters for methadone, including specific clearance (0.244 and 0.167 L/h) and volume of distribution (26.9 and 18 L) values for enantiomers in preterm neonates. |
 
-<sub>queue written 2026-11-24 03:48 UTC</sub>
+<sub>queue written 2026-12-07 14:48 UTC</sub>
 
 ## Screened and excluded
 
@@ -142,4 +144,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmethadone%5D&amp;body=Drug%3A%20methadone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_methadone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-24 03:48 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 14:48 UTC</sub>

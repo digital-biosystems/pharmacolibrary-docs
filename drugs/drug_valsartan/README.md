@@ -60,7 +60,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 09:22 | 7:45 | 0/0/0 | 2/1/0 | 1/4/5 | 204,084/12,771 | ollama / qwen3.8:27b-mtp-q8_0 | 39 | 10/24 | 38/1 | 0 |
+| 2026-12-07 20:17 | 0:03 | 0/0/0 | 2/1/0 | 1/4/5 | 3,782/104 | einfracz / qwen3.8-27b | 39 | 10/24 | 38/1 | 0 |
 
 ## Coverage
 
@@ -71,19 +71,10 @@ _not available_
 
 ## Full-text requests
 
-_22 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_13 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Habtemariam_2009.pdf` | Habtemariam B et al., Population pharmacokinetics of valsarta…, Drug metabolism and pharmac… (2009) | popPK | 10 | [10.2133/dmpk.24.145](https://doi.org/10.2133/dmpk.24.145) | [19430170](https://pubmed.ncbi.nlm.nih.gov/19430170) | The paper describes a population PK model for valsartan in children, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-| `Jin_2026.pdf` | Jin Y et al., Population Pharmacokinetics of Sacubitr…, Clinical pharmacokinetics (2026) | popPK | 10 | [10.1007/s40262-026-01647-z](https://doi.org/10.1007/s40262-026-01647-z) | [42053769](https://pubmed.ncbi.nlm.nih.gov/42053769) | The study is a population PK analysis of valsartan in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text, only qualitative descriptions and covariate effects. |
-| `Ngo_2018.pdf` | Ngo L et al., Effects of hydrochlorothiazide and amlo…, European journal of pharmac… (2018) | popPK | 10 | [10.1016/j.ejps.2018.03.031](https://doi.org/10.1016/j.ejps.2018.03.031) | [29604332](https://pubmed.ncbi.nlm.nih.gov/29604332) | The study describes a population PK model for valsartan in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-| `Yang_2023.pdf` | Yang H et al., Population Pharmacokinetic Analysis of…, Clinical pharmacology in dr… (2023) | popPK | 10 | [10.1002/cpdd.1181](https://doi.org/10.1002/cpdd.1181) | [36285517](https://pubmed.ncbi.nlm.nih.gov/36285517) | The paper describes a population pharmacokinetic model for valsartan, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence text. |
-| `Baek_2013.pdf` | Baek IH et al., Pharmacokinetics of angiotensin II rece…, Drug research (2013) | popPK | 9 | [10.1055/s-0033-1341424](https://doi.org/10.1055/s-0033-1341424) | [23539423](https://pubmed.ncbi.nlm.nih.gov/23539423) | The study reports quantitative PK parameters for valsartan in dogs, but the specific numeric values are not present in the provided abstract text. |
-| `El-Say_2023.pdf` | El-Say KM et al., Incorporating valsartan in sesame oil e…, International journal of ph… (2023) | popPK | 8 | [10.1016/j.ijpharm.2023.122966](https://doi.org/10.1016/j.ijpharm.2023.122966) | [37084835](https://pubmed.ncbi.nlm.nih.gov/37084835) | The study reports in vivo PK parameters (Cmax, Tmax, bioavailability) for valsartan in rats, but specific disposition parameters like clearance (CL) or volume (V) are not explicitly listed in the provided text. |
-| `Lim_2007.pdf` | Lim HS et al., Angiotensin II type 1 receptor 1166A/C…, European journal of clinica… (2007) | popPK | 8 | [10.1007/s00228-006-0228-6](https://doi.org/10.1007/s00228-006-0228-6) | [17146658](https://pubmed.ncbi.nlm.nih.gov/17146658) | The study reports a two-compartment PK model for valsartan in humans, but specific numeric parameter values (CL, V, etc.) are not listed in the provided text. |
-| `Müller_1994.pdf` | Müller P et al., Angiotensin II receptor blockade with s…, European journal of clinica… (1994) | popPK | 8 | [10.1007/BF02570503](https://doi.org/10.1007/BF02570503) | [7867676](https://pubmed.ncbi.nlm.nih.gov/7867676) | The study is a PK/PD trial in humans that explicitly mentions pharmacokinetic-pharmacodynamic modeling, but the specific numeric PK parameter values (CL, V, etc.) are not present in the provided abstract text. |
-| `Poirier_2009.pdf` | Poirier A et al., Prediction of pharmacokinetic profile o…, Chemistry & biodiversity (2009) | popPK | 8 | [10.1002/cbdv.200900116](https://doi.org/10.1002/cbdv.200900116) | [19937834](https://pubmed.ncbi.nlm.nih.gov/19937834) | The study reports in vitro transport parameters (Vmax, Km, Pdif) and qualitative PBPK predictions for valsartan, but specific in vivo quantitative PK parameters (CL, V, t1/2) are not explicitly listed as numeric values in the provided text. |
 | `Ayalasomayajula_2016.pdf` | Ayalasomayajula S et al., In vitro and clinical evaluation of OAT…, Journal of clinical pharmac… (2016) | pd | 5 | [10.1111/jcpt.12408](https://doi.org/10.1111/jcpt.12408) | [27321165](https://www.ncbi.nlm.nih.gov/pubmed/27321165) | metadata signals extractable PD data (IC50) |
 | `Derobertmasure_2023.pdf` | Derobertmasure A et al., Dried Urine Spot Analysis for assessing…, Journal of chromatography.… (2023) | pd | 5 | [10.1016/j.jchromb.2022.123539](https://doi.org/10.1016/j.jchromb.2022.123539) | [36867996](https://www.ncbi.nlm.nih.gov/pubmed/36867996) | metadata signals extractable PD data (PK/PD) |
 | `Heo_2016.pdf` | Heo YA et al., Quantitative model for the blood pressu…, British journal of clinical… (2016) | pd | 5 | [10.1111/bcp.13082](https://doi.org/10.1111/bcp.13082) | [27504853](https://www.ncbi.nlm.nih.gov/pubmed/27504853) | metadata signals extractable PD data (PKPD) |
@@ -98,7 +89,7 @@ _22 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Yang_2016.pdf` | Yang R et al., Drug Interactions with Angiotensin Rece…, Current drug metabolism (2016) | pgx | 7 | [10.2174/1389200217666160524143843](https://doi.org/10.2174/1389200217666160524143843) | [27216792](https://www.ncbi.nlm.nih.gov/pubmed/27216792) | metadata signals extractable PGX data (CYP2C9, PK/PD-context) |
 | `Jarrar_2026.pdf` | Jarrar YB et al., Lack of association between the Cytochr…, Prostaglandins & other lipi… (2026) | pgx | 5 | [10.1016/j.prostaglandins.2026.107091](https://doi.org/10.1016/j.prostaglandins.2026.107091) | [42402272](https://www.ncbi.nlm.nih.gov/pubmed/42402272) | metadata signals extractable PGX data (CYP4F2) |
 
-<sub>queue written 2026-10-07 09:16 UTC</sub>
+<sub>queue written 2026-12-07 20:17 UTC</sub>
 
 ## Screened and excluded
 
@@ -114,6 +105,7 @@ _22 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Boettcher_2021 | not_relevant | 0 | 0 | Valsartan was given only as fixed-dose sacubitril/valsartan; reported blood-pressure differences assess vericiguat coadministration, not a valsartan dose- or exposure-response relationship. |
 | PGx | Cai_2011 | not_relevant | 2 | 5 | The study reports a pharmacogenomic effect (CYP3A5 genotype) on the pharmacodynamic response (BP reduction) of amlodipine, not valsartan. |
 | PGx | Challa_2013 | not_relevant | 0 | 0 | The study investigates a drug-drug interaction (quercetin) rather than a pharmacogenomic effect (gene variant/genotype). |
+| popPK | Chen_2014_ACoP_2 | relevant | 4 | 0 | The study reports a population PK/PD analysis for valsartan, but the specific quantitative PK parameter values (CL, V, etc.) are not listed in the abstract, which focuses on BP effects. |
 | popPK | Chen_2022 | irrelevant | 0 | 0 | The study focuses on methotrexate's efficacy against SARS-CoV-2, with valsartan mentioned only as a comparator drug in a repurposing screen, and no pharmacokinetic parameters for valsartan are reported. |
 | PD | Chen_2022 | not_relevant | 0 | 0 | Valsartan is only mentioned as a tested candidate; no valsartan-specific dose- or exposure-response data or numeric PD parameters are reported. |
 | popPK | Chrysant_2017 | irrelevant | 0 | 0 | The text is a mechanistic overview of the combination drug sacubitril/valsartan and does not report quantitative pharmacokinetic parameters for valsartan. |
@@ -156,6 +148,7 @@ _22 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Krittanawong_2017 | not_relevant | 2 | 0 | The paper is a narrative review discussing the theoretical link between NEP gene polymorphisms and long-term side effects (like Alzheimer's) of sacubitril/valsartan, but it does not report specific pharmacokinetic or pharmacodynamic parameter changes driven by genetic variants. |
 | PGx | Kwon_2020 | not_relevant | 0 | 0 | The paper describes the development of a drug cocktail for detecting drug-drug interactions in rats and does not report any pharmacogenomic effects (gene variants) on the pharmacokinetics of valsartan. |
 | PD | Leifert_2009 | not_relevant | 2 | 0 | Valsartan is mentioned as an example antagonist, but no valsartan concentration-effect results or numeric PD parameters are reported or derivable. |
+| popPK | Leimar_2024_PAGE | irrelevant | 1 | 0 | The study uses valsartan only as one of several probe substrates for OATP transporters in a rat PBPK validation study, and no specific quantitative PK parameters (CL, V, ka, etc.) for valsartan are reported in the text, only qualitative fold-changes and AUC ratios. |
 | popPK | Li_2000 | irrelevant | 0 | 0 | The study investigates the pharmacodynamic effects of irbesartan on vasoconstriction and platelet aggregation, with valsartan serving only as a negative control without any pharmacokinetic parameter reporting. |
 | PD | Li_2000 | not_relevant | 0 | 0 | Valsartan is only noted to have no effect in a comparator test; no valsartan exposure- or dose-response relationship or numeric PD parameters are reported. |
 | PGx | Li_2025 | not_relevant | 0 | 0 | The study investigates the effect of a dietary flavonoid (kaempferol) on valsartan metabolism, not the effect of a genetic variant or genotype. |
@@ -224,5 +217,5 @@ _22 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvalsartan%5D&body=Drug%3A%20valsartan%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_valsartan/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvalsartan%5D&amp;body=Drug%3A%20valsartan%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_valsartan%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

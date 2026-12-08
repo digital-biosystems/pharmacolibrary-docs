@@ -12,24 +12,24 @@
   700.0
  ],
  "parameters": {
-  "Cl": 4.444444444444445e-07,
+  "Cl": 4.2777777777777786e-09,
   "F": 1.0,
-  "VdPerKg": 1.1414285714285714e-05,
-  "VdpPerKg": 5.842857142857143e-05,
+  "VdPerKg": 4.628571428571429e-05,
+  "VdpPerKg": 2.857142857142857e-05,
   "adminCount": 1.0,
   "adminDuration": 600.0,
   "adminMass": 0.000175,
-  "k12": 1.175e-06,
-  "k21": 1.175e-06,
+  "k12": 1.9944444444444442e-09,
+  "k21": 1.9944444444444442e-09,
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662058
+  "central.C": 660.0000000662087
  },
  "reference_peaks": {
-  "central.C": 0.129735585115461
+  "central.C": 0.05398099153312093
  },
- "stop_time": 86400.0,
+ "stop_time": 3024000.0,
  "template": "PK_2C",
  "template_fmu": "PK_2C.fmu"
 }

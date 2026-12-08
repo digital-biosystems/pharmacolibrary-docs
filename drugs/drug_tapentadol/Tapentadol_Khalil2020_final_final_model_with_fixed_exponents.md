@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N02A&quot;,&quot;href&quot;:&quot;atc/N02A.md&quot;},{&quot;label&quot;:&quot;tapentadol&quot;,&quot;href&quot;:&quot;drugs/drug_tapentadol/&quot;},{&quot;label&quot;:&quot;Khalil_2020 \u00b7 final_final_model_with_fixed_exponents&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tapentadol_Khalil2020_final&quot;,&quot;label&quot;:&quot;Khalil_2020_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tapentadol/Tapentadol_Khalil2020_final.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tapentadol_Watson2019_reference&quot;,&quot;label&quot;:&quot;Watson_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tapentadol/Tapentadol_Watson2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tapentadol_Khalil2020_final&quot;,&quot;label&quot;:&quot;Khalil_2020_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tapentadol/Tapentadol_Khalil2020_final.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tapentadol_Watson2019_nlmixr2lib&quot;,&quot;label&quot;:&quot;Watson_2019_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tapentadol/Tapentadol_Watson2019_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tapentadol_Watson2019_reference&quot;,&quot;label&quot;:&quot;Watson_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tapentadol/Tapentadol_Watson2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Kel has no unit; the clearance plausibility check could not be computed.
+> The clearance plausibility check could not be computed.
 
 <div class="pk-model-meta" hidden drug="tapentadol" model-id="Tapentadol_Khalil2020_final_final_model_with_fixed_exponents" status="needs_review" stale="false" population="children from birth to &lt;18 years old with acute pain" measured-compound="tapentadol" parameterization="mechanistic" topology="1C"></div>
 
@@ -19,7 +19,7 @@ Khalil F, Choi SL, Watson E, Tzschentke TM, Lefeber C, Eerdekens M et al. Popula
 
 **Population:** children from birth to &lt;18 years old with acute pain · condition acute pain · age group mixed · n = 148.
 
-**Dosing:** 21, 35, 42, 52.5, 70, 87.5 mg, oral, single.
+**Dosing:** 21, 28, 35, 42, 52.5, 70, 87.5 mg, oral, iv, single.
 
 ## Model
 
@@ -33,17 +33,17 @@ Khalil F, Choi SL, Watson E, Tzschentke TM, Lefeber C, Eerdekens M et al. Popula
 
 <div class="pk-prov-rows" hidden data-keys="cl_tapentadol v_tapentadol kabs_tapentadol fab_tapentadol tlag_tapentadol kel_tapentadol theta_q325_weight_power_tapentadol theta_q319_wt_power_tapentadol theta_q319_wt_power_tapentadol_2"></div>
 
-| label | parameter | value | unit | IIV |
-|---|---|---|---|---|
-| CL (L/h) | CL | 94.6 | L/h | 0.0961 (None% RSE) |
-| V (L) | V | 414 | L | 0.13 (None% RSE) |
-| Ka (h−1) | kabs | 2.19 | h−1 | 2 (None% RSE) |
-| F | Fab | 0.349 |  |  |
-| TLAG (h) | tlag | 0.266 | h |  |
-| k (wks −1) | kel | 0.122 | wks −1 |  |
-| theta_q325_weight_power | theta_q325_weight_power | 1 |  |  |
-| theta_q319_wt_power | theta_q319_wt_power | 0.75 |  |  |
-| theta_q319_wt_power | theta_q319_wt_power | 1 |  |  |
+| label | parameter | value | unit |
+|---|---|---|---|
+| CL (L/h) | CL | 94.6 | L/h |
+| V (L) | V | 414 | L |
+| Ka (h−1) | kabs | 2.19 | h−1 |
+| F | Fab | 0.349 |  |
+| TLAG (h) | tlag | 0.266 | h |
+| k (wks −1) | kel | 0.122 | wks −1 |
+| theta_q325_weight_power | theta_q325_weight_power | 1 |  |
+| theta_q319_wt_power | theta_q319_wt_power | 0.75 |  |
+| theta_q319_wt_power | theta_q319_wt_power | 1 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tapentadol/Tapentadol_Khalil2020_final_final_model_with_fixed_exponents/Tapentadol_Khalil2020_final_final_model_with_fixed_exponents_provenance.json" list="off"></dbs-provenance></details>
 
@@ -59,9 +59,9 @@ Khalil F, Choi SL, Watson E, Tzschentke TM, Lefeber C, Eerdekens M et al. Popula
 
 ### Reviewer guidance
 
-**Kel has no unit; the clearance plausibility check could not be computed.**
+**The clearance plausibility check could not be computed.**
 
-Without a unit the value cannot be converted, so the model cannot use it. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — tapentadol: CL 94.6 L/h, V 414 L, kabs 2.19 h−1, Fab 0.349, tlag 0.266 h, kel 0.122 wks −1.
+The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — tapentadol: CL 94.6 L/h, V 414 L, kabs 2.19 h−1, Fab 0.349, tlag 0.266 h, kel 0.122 wks −1.
 
 Independently confirmed by `gpt-oss-120b`.
 
@@ -69,21 +69,21 @@ Independently confirmed by `gpt-oss-120b`.
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source | IIV |
-|---|---|---|---|---|---|---|---|---|---|
-| CL (L/h) | `Q22` · CL | 94.6 | L/h | 2.628e-05 | m3/s | l/h | exact (1) | t0003:row2:col1, t0003:row2:col2, t0003:row2:col3 | 0.0961 (None% RSE) |
-| V (L) | `Q61` · V | 414 | L | 0.414 | m3 | l | exact (1) | t0003:row3:col1, t0003:row3:col2, t0003:row3:col3 | 0.13 (None% RSE) |
-| Ka (h−1) | `Q49` · kabs | 2.19 | h−1 | 0.0006083 | 1/s | 1/h | exact (1) | t0003:row4:col1, t0003:row4:col2, t0003:row4:col3 | 2 (None% RSE) |
-| F | `Q40` · Fab | 0.349 |  |  |  |  | exact (1) | t0003:row5:col1, t0003:row5:col2, t0003:row5:col3 |  |
-| TLAG (h) | `Q83` · tlag | 0.266 | h | 957.6 | s | h | exact (1) | t0003:row6:col1, t0003:row6:col2, t0003:row6:col3 |  |
-| k (wks −1) | `Q47` · kel | 0.122 | wks −1 |  |  | 1/wks | exact (1) | t0003:row9:col1, t0003:row9:col2, t0003:row9:col3 |  |
-| theta_q325_weight_power | `Q900` · theta_q325_weight_power | 1 |  |  |  |  |  | t0003:row8:col1 |  |
-| theta_q319_wt_power | `Q900` · theta_q319_wt_power | 0.75 |  |  |  |  |  | t0003:row10:col1 |  |
-| theta_q319_wt_power | `Q900` · theta_q319_wt_power | 1 |  |  |  |  |  | t0003:row11:col1 |  |
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
+|---|---|---|---|---|---|---|---|---|
+| CL (L/h) | `Q22` · CL | 94.6 | L/h | 2.628e-05 | m3/s | l/h | exact (1) | t0003:row2:col1, t0003:row2:col2, t0003:row2:col3 |
+| V (L) | `Q61` · V | 414 | L | 0.414 | m3 | l | exact (1) | t0003:row3:col1, t0003:row3:col2, t0003:row3:col3 |
+| Ka (h−1) | `Q49` · kabs | 2.19 | h−1 | 0.0006083 | 1/s | 1/h | exact (1) | t0003:row4:col1, t0003:row4:col2, t0003:row4:col3 |
+| F | `Q40` · Fab | 0.349 |  |  |  |  | exact (1) | t0003:row5:col1, t0003:row5:col2, t0003:row5:col3 |
+| TLAG (h) | `Q83` · tlag | 0.266 | h | 957.6 | s | h | exact (1) | t0003:row6:col1, t0003:row6:col2, t0003:row6:col3 |
+| k (wks −1) | `Q47` · kel | 0.122 | wks −1 | 2.017e-07 | 1/s | 1/week | exact (1) | t0003:row9:col1, t0003:row9:col2, t0003:row9:col3 |
+| theta_q325_weight_power | `Q900` · theta_q325_weight_power | 1 |  |  |  |  |  | t0003:row8:col1 |
+| theta_q319_wt_power | `Q900` · theta_q319_wt_power | 0.75 |  |  |  |  |  | t0003:row10:col1 |
+| theta_q319_wt_power | `Q900` · theta_q319_wt_power | 1 |  |  |  |  |  | t0003:row11:col1 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><td><code>IIV</code></td><td>Reported interindividual variability.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ## Departures & gaps
@@ -91,15 +91,11 @@ Independently confirmed by `gpt-oss-120b`.
 **Interpretation flags:**
 - dropped unlinked row (NIL): 'Pop. Estimate' — extend the ontology if this is a real PK parameter (source ['t0003:row1:col2'])
 - dropped unlinked row (NIL): 'PMA50 (wks)' — extend the ontology if this is a real PK parameter (source ['t0003:row7:col1', 't0003:row7:col2', 't0003:row7:col3'])
-- unit_dimension_unknown: 'wks −1' (kel)
-- dropped duplicate Q22 ('Cov CL-V', value '0.0867') — already have one for this compound
+- routed 'Cov CL-V' → Q314 (omega_cov) to covariance — variability estimate, not a structural parameter
 - covariate effect for Q325 has no base parameter row (kept as unattached equation-variable)
 - covariate effect for Q319 has no base parameter row (kept as unattached equation-variable)
-- implicit units: 'k (wks −1)' — the LLM proposed 'wks-1', whose dimension does not fit Q47; left unset
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=tapentadol
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- structure disagreement: deterministic 1C vs LLM 2C — review compartment count
-- status held at "Needs review" — not promoted
+- structure disagreement: deterministic 1C vs LLM 3C — review compartment count
 - model-stage split: 'final model with fixed exponents' is the final model of Khalil_2020 (paper reports 2 stages: final model with estimated exponents, final model with fixed exponents); same population, different model-building step
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
@@ -138,10 +134,10 @@ _All readers agree on the compared fields of this record._
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['t0003:row2:col1', 't0003:row2:col2', 't0003:row2:col3'] |
+| C5_dimension_Q47 | pass | 1 / [time] |  | ['t0003:row9:col1', 't0003:row9:col2', 't0003:row9:col3'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['t0003:row4:col1', 't0003:row4:col2', 't0003:row4:col3'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['t0003:row3:col1', 't0003:row3:col2', 't0003:row3:col3'] |
 | C5_dimension_Q83 | pass | [time] |  | ['t0003:row6:col1', 't0003:row6:col2', 't0003:row6:col3'] |
-| C5_unit_missing_Q47 | fail | 1 / [time] | wks −1 | ['t0003:row9:col1', 't0003:row9:col2', 't0003:row9:col3'] |
 | C6_cl_magnitude | fail | &lt;= 90.0 L/h | 94.6 | ['t0003:row2:col1', 't0003:row2:col2', 't0003:row2:col3'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 94.6 L/h | ['t0003:row2:col1', 't0003:row2:col2', 't0003:row2:col3'] |
@@ -167,6 +163,7 @@ _All readers agree on the compared fields of this record._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

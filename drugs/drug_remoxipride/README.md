@@ -50,7 +50,7 @@ Remoxipride is a benzamide antipsychotic that was previously used to treat schiz
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 03:55 | 0:38 | 1/0/0 | 5/0/0 | 0/0/0 | 22,483/4,513 | einfracz / qwen3.8-27b | 2 | 1/1 | 2/0 | 0 |
+| 2026-12-07 19:40 | 0:00 | 1/0/0 | 5/0/0 | 0/0/0 | 1,486/74 | einfracz / qwen3.8-27b | 2 | 1/1 | 2/0 | 0 |
 
 ## Coverage
 
@@ -65,9 +65,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Widerlöv_1989.pdf` | Widerlöv E et al., Effect of urinary pH on the plasma and…, European journal of clinica… (1989) | popPK | 10 | [10.1007/BF00558500](https://doi.org/10.1007/BF00558500) | [2574673](https://pubmed.ncbi.nlm.nih.gov/2574673) | The abstract explicitly reports quantitative PK parameters including clearance, half-life, and urinary excretion data for remoxipride in humans. |
+| `Yamamoto_2016_PAGE.pdf` | Y Yamamoto et al., Development of a generic model for brai…, PAGE (2016) | popPK | 9 |  |  | The study presents a quantitative PK model for remoxipride in rats, but specific numeric parameter values (like CL or V) are not listed in the abstract, only model descriptions and general precision metrics. |
 
-<sub>queue written 2026-11-24 03:54 UTC</sub>
+<sub>queue written 2026-12-07 19:40 UTC</sub>
 
 ## Screened and excluded
 
@@ -86,6 +86,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Taneja_2016 | irrelevant | 1 | 0 | The study focuses on pharmacodynamics (prolactin release and receptor occupancy) rather than reporting quantitative disposition parameters (CL, V, etc.) for remoxipride. |
 | PGx | Taneja_2016 | not_relevant | 0 | 0 | The study compares pharmacokinetic-pharmacodynamic models in rats and does not investigate gene variants or pharmacogenomic effects. |
 | PGx | Widerlöv_1989 | not_relevant | 0 | 0 | The study investigates the effect of urinary pH (induced by ammonium chloride/sodium hydrogen carbonate) on PK parameters, not the effect of a genetic variant, genotype, or phenotype. |
+| popPK | Yamamoto_2016_PAGE | relevant | 9 | 2 | The study presents a quantitative PK model for remoxipride in rats, but specific numeric parameter values (like CL or V) are not listed in the abstract, only model descriptions and general precision metrics. |
+| popPK | Zhang_2024_PAGE_2 | irrelevant | 2 | 0 | The paper focuses on a mechanistic PBPK model of brain metabolism and Kp,uu,BBB, reporting only qualitative model performance metrics (RAdurg, AFE) rather than standard population PK disposition parameters (CL, V, Q, ka). |
 | popPK | van_2017 | irrelevant | 1 | 0 | The study focuses on pharmacodynamic metabolomics biomarkers and PKPD models for metabolites rather than quantitative pharmacokinetic disposition parameters (CL, V, ka) for remoxipride itself. |
 | PGx | van_2017 | not_relevant | 0 | 0 | The paper analyzes PKPD in rats using metabolomics but does not investigate the influence of genetic variants, genotypes, or pharmacogenomic phenotypes on these parameters. |
 

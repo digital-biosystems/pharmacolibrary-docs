@@ -15,14 +15,31 @@ Peginterferon beta-1a is an immunostimulant used to treat multiple sclerosis. It
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hu_2017_nlmixr2lib](drugs/drug_peginterferon_beta_1a/PeginterferonBeta1a_Hu2017_nlmixr2lib.md) | — | 1-compartment (no model) | 3 | Hu X et al., Population-Based Pharmacokinetic and Ex…, Journal of clinical pharmac… (2017) | [10.1002/jcph.883](https://doi.org/10.1002/jcph.883) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hang_2014_PAGE_Gd_Enhanced_lesion_count_high_activity_subpopulation](drugs/drug_peginterferon_beta_1a/pd_Hang_2014_PAGE_Gd_Enhanced_lesion_count_high_activity_subpop.md) | Gd-Enhanced lesion count ← PEGIFN · direct log-linear effect | — | Yaming Hang et al., Pharmacokinetic and Pharmacodynamic Ana…, PAGE (2014) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hang_2014_PAGE_Gd_Enhanced_lesion_count_low_activity_subpopulation](drugs/drug_peginterferon_beta_1a/pd_Hang_2014_PAGE_Gd_Enhanced_lesion_count_low_activity_subpopu.md) | Gd-Enhanced lesion count ← PEGIFN · direct log-linear effect | — | Yaming Hang et al., Pharmacokinetic and Pharmacodynamic Ana…, PAGE (2014) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hang_2016_Gd_lesion_count](drugs/drug_peginterferon_beta_1a/pd_Hang_2016_Gd_lesion_count.md) | Gd-enhanced lesion count ← peginterferon_beta_1a · direct linear effect | — | Hang Y et al., Analysis of peginterferon β-1a exposure…, Journal of pharmacokinetics… (2016) | [10.1007/s10928-016-9477-x](https://doi.org/10.1007/s10928-016-9477-x) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hang_2016_T2_lesion_count](drugs/drug_peginterferon_beta_1a/pd_Hang_2016_T2_lesion_count.md) | new or newly enlarged T2 hyperintense lesions ← peginterferon_beta_1a · direct linear effect | — | Hang Y et al., Analysis of peginterferon β-1a exposure…, Journal of pharmacokinetics… (2016) | [10.1007/s10928-016-9477-x](https://doi.org/10.1007/s10928-016-9477-x) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hu_2015_PAGE_ARR](drugs/drug_peginterferon_beta_1a/pd_Hu_2015_PAGE_ARR.md) | annualized relapse rate (ARR) ← peginterferon_beta_1a · direct linear effect | — | Xiao Hu et al., Exposure-Response Analysis of Peginterf…, PAGE (2015) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=peginterferon_beta_1a).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP1A2` downregulator | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: IFNAR1 (activator), IFNAR1 (downregulator).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -36,35 +53,29 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 23:15 | 0:27 | 0/0/0 | 2/0/0 | 0/0/0 | 48,334/2,098 | einfracz / qwen3.8-27b | 4 | 0/3 | 4/0 | 0 |
+| 2026-12-08 01:10 | 0:01 | 1/0/0 | 5/0/0 | 0/0/0 | 4,149/121 | einfracz / qwen3.8-27b | 4 | 0/3 | 4/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 12 matched, 12 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Hu_2011.pdf` | Hu X et al., In vivo pharmacology and toxicology eva…, The Journal of pharmacology… (2011) | popPK | 9 | [10.1124/jpet.111.180661](https://doi.org/10.1124/jpet.111.180661) | [21690216](https://pubmed.ncbi.nlm.nih.gov/21690216) | The paper is a PK/PD study of peginterferon_beta_1a in Rhesus monkeys, but the abstract only provides qualitative descriptions (e.g., "greater exposure", "longer half-life") without specific numeric parameter values. |
-
-<sub>queue written 2026-10-06 23:15 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Hang_2014_PAGE | irrelevant | 5 | 2 | The study describes the development of a PK model for peginterferon beta-1a but does not provide specific quantitative disposition parameter estimates (e.g., CL, V, t1/2) in the text, reporting only exposure (AUC) and PD parameters. |
 | popPK | Hang_2016 | irrelevant | 2 | 0 | The paper is an exposure-response analysis that references a population PK model developed elsewhere but does not report the specific quantitative PK parameters (CL, V, ka) for peginterferon beta-1a in the provided text. |
 | popPK | Hu_2011 | relevant | 9 | 0 | The paper is a PK/PD study of peginterferon_beta_1a in Rhesus monkeys, but the abstract only provides qualitative descriptions (e.g., "greater exposure", "longer half-life") without specific numeric parameter values. |
+| popPK | Hu_2014_PAGE | relevant | 5 | 3 | The paper describes a population PK model for peginterferon beta-1a in humans, but the specific quantitative parameter estimates (CL, V, ka) are not reported in the provided abstract, which only lists derived AUC medians and covariate effects. |
+| popPK | Hu_2015_PAGE | irrelevant | 5 | 0 | The paper discusses the use of PK parameters (monthly cumulative AUC) for exposure-response modeling, but the actual quantitative PK parameters (CL, V, etc.) are derived from a separate population PK model and are not reported in this evidence text. |
+| popPK | Hu_2016_ACoP_3 | irrelevant | 0 | 0 | This is an exposure-response (time-to-event) analysis abstract that references PK parameters derived from a separate population PK model (Reference 2), but does not report the specific quantitative PK parameters (CL, V, etc.) for peginterferon beta-1a in the text. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpeginterferon_beta_1a%5D&body=Drug%3A%20peginterferon_beta_1a%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_peginterferon_beta_1a/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpeginterferon_beta_1a%5D&amp;body=Drug%3A%20peginterferon_beta_1a%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_peginterferon_beta_1a%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-10-06 23:15 UTC</sub>

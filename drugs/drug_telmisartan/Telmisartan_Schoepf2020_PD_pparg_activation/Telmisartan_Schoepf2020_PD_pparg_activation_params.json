@@ -14,7 +14,7 @@
  "reference_peaks": {},
  "reference_points": {
   "0": 0.0,
-  "4.3": 0.3025
+  "4.299999999999999": 0.3025
  },
  "stop_time": 43.0,
  "subtitle": "PPARg activation against telmisartan concentration",
@@ -23,10 +23,10 @@
  "title": "Exposure–response simulated by the PD model",
  "units": {
   "EC50": {
-   "display_only": true,
+   "display_only": false,
    "display_unit": "mM",
-   "factor": 1.0,
-   "si_unit": "1"
+   "factor": 0.9999999999999999,
+   "si_unit": "mol/m3"
   },
   "Emax": {
    "display_only": false,
@@ -35,16 +35,16 @@
    "si_unit": "1"
   },
   "exposure": {
-   "display_only": true,
+   "display_only": false,
    "display_unit": "mM",
-   "factor": 1.0,
-   "si_unit": "1"
+   "factor": 0.9999999999999999,
+   "si_unit": "mol/m3"
   },
   "response_unit": "%"
  },
  "x_axis": {
   "display_unit": "mM",
-  "factor": 1.0,
+  "factor": 0.9999999999999999,
   "label": "telmisartan concentration",
   "per_s": 1.0,
   "variable": "exposure"

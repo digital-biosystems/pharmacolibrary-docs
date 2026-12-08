@@ -40,7 +40,7 @@ Ding PY, Hu OY, Pool PE, Liao W. Does Chinese ethnicity affect the pharmacokinet
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.0). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.154). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -79,11 +79,11 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.0 (0/11 fields) | 11 |
+| `gpt-oss-120b` | not confirmed | 0.154 (2/13 fields) | 11 |
 
 <details><summary>11 field discrepancies</summary>
 
@@ -93,13 +93,13 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | `gpt-oss-120b` | `values[Q189]` | 3113 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q18]` | 2956 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q1]` | 187 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q22]` | 270 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q32]` |  | 287 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q22]` | 270 | 187 | mismatch |
+| `gpt-oss-120b` | `values[Q32]` |  | 28.2 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q34]` | 4.0 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q56]` | 3.0 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q57]` | 2.0 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q56]` | 3.0 | 2.0 | mismatch |
+| `gpt-oss-120b` | `values[Q57]` | 2.0 | 1.9 | mismatch |
 | `gpt-oss-120b` | `values[Q75]` | 3.6 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q88]` | 241 | 3113 | mismatch |
+| `gpt-oss-120b` | `values[Q88]` | 241 | 181 | mismatch |
 
 </details>
 

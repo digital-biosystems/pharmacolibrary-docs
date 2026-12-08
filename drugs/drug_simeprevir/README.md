@@ -51,7 +51,7 @@ Simeprevir is a protease inhibitor antiviral medication used for hepatitis C and
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 04:36 | 0:05 | 0/1/0 | 6/0/0 | 0/0/0 | 3,692/200 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 0 |
+| 2026-12-07 19:43 | 0:01 | 0/1/0 | 6/0/0 | 0/0/0 | 2,609/31 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 0 |
 
 ## Coverage
 
@@ -59,6 +59,16 @@ Simeprevir is a protease inhibitor antiviral medication used for hepatitis C and
 - **screened:** 1  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Valade_2017_PAGE.pdf` | E. Valade et al., Population Pharmacokinetic Modeling of…, PAGE (2017) | popPK | 9 |  |  | The paper describes a population PK model for simeprevir and reports specific interaction parameters (Frel change, Km doubling, Imax, IC50) in the abstract, but the standard quantitative disposition parameters (CL, V, Q, ka) are not explicitly listed with numeric values in the provided text. |
+
+<sub>queue written 2026-12-07 18:19 UTC</sub>
 
 ## Screened and excluded
 
@@ -79,6 +89,7 @@ Simeprevir is a protease inhibitor antiviral medication used for hepatitis C and
 | popPK | Pathak_2020 | irrelevant | 0 | 0 | This is a Zika virus protease drug-discovery study; simeprevir appears only as an antiviral hit with EC50/IC50 values, with no PK disposition parameters. |
 | popPK | Pham_2019 | irrelevant | 0 | 0 | The study focuses on in-vitro viral fitness and resistance mechanisms (EC50, viral escape) rather than pharmacokinetic disposition parameters. |
 | PGx | Pham_2019 | not_relevant | 5 | 8 | The study reports a change in PD parameters (EC50/fold resistance) due to a viral protein mutation (HCV NS3P Q80K) and HCV genotype, rather than a human host pharmacogenomic variant affecting the PK/PD of the drug. |
+| popPK | Valade_2017_PAGE | relevant | 9 | 2 | The paper describes a population PK model for simeprevir and reports specific interaction parameters (Frel change, Km doubling, Imax, IC50) in the abstract, but the standard quantitative disposition parameters (CL, V, Q, ka) are not explicitly listed with numeric values in the provided text. |
 | popPK | Valade_2018 | relevant | 10 | 1 | The study is a relevant population PK analysis of simeprevir, but the specific numeric parameter values (CL, V, Q, etc.) are not explicitly listed in the provided text, which only highlights DDI-specific metrics (Ki, IC50) and effect magnitudes. |
 | PGx | Valade_2018 | not_relevant | 0 | 0 | The paper describes a pharmacokinetic drug-drug interaction (DDI) between simeprevir and odalasvir, not a pharmacogenomic effect based on gene variants or genotypes. |
 | popPK | Valade_2018_2 | irrelevant | 1 | 0 | The study focuses on the population PK of AL-335 and its metabolites, with simeprevir acting only as a co-administered interaction probe. |

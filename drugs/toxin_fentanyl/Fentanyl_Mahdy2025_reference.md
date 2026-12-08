@@ -33,6 +33,8 @@ Mahdy WYB, Yamamoto K, Joji R, Hashimoto M, Nakasone R, Fujioka K et al. Evaluat
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_fentanyl fu_fentanyl vss_fentanyl kp_fentanyl cl_fentanyl clint_fentanyl clr_fentanyl v_fentanyl"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Molecular weight (g/mol) | MW | 336.50 | g/mol |
@@ -43,6 +45,8 @@ Mahdy WYB, Yamamoto K, Joji R, Hashimoto M, Nakasone R, Fujioka K et al. Evaluat
 | Additional HLM CLint (µL/min/mg) | CLint | 73.75 | µL/min/mg |
 | CLr (L/h) | CLR | 4.04 | L/h |
 | VC,P | V | 2.45 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_fentanyl/Fentanyl_Mahdy2025_reference/Fentanyl_Mahdy2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -169,6 +173,7 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_fentanyl/Fentanyl_Mahdy2025_reference/Fentanyl_Mahdy2025_reference_matlab_simbio.zip" download>Fentanyl_Mahdy2025_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_fentanyl/Fentanyl_Mahdy2025_reference/Fentanyl_Mahdy2025_reference_sbml.zip" download>Fentanyl_Mahdy2025_reference_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_fentanyl/Fentanyl_Mahdy2025_reference/Fentanyl_Mahdy2025_reference_cellml.zip" download>Fentanyl_Mahdy2025_reference_cellml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -224,5 +229,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfentanyl%5D%20Fentanyl_Mahdy2025_reference&body=Drug%3A%20fentanyl%0ARecord%3A%20Fentanyl_Mahdy2025_reference%0APaper%3A%20Mahdy_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_fentanyl/Fentanyl_Mahdy2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfentanyl%5D%20Fentanyl_Mahdy2025_reference&amp;body=Drug%3A%20fentanyl%0ARecord%3A%20Fentanyl_Mahdy2025_reference%0APaper%3A%20Mahdy_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_fentanyl%2FFentanyl_Mahdy2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 18:39 UTC</sub>

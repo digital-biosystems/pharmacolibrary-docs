@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper reports that fluroxypyr concentrations (reported in ppm) stimulate caspases 3/7 activities in HepG2, HEK293, and JEG3 cells, indicating a toxic effect. The provided excerpt does not specify the underlying mechanism of action, the direction of effect relative to the record, or any specific potency values (e.g., IC50, EC50) or rate parameters.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Mesnage_2014`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

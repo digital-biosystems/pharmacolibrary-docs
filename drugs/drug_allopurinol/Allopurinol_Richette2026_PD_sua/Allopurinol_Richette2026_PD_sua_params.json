@@ -7,12 +7,12 @@
  "parameters": {
   "E0": 0.0,
   "exposure_per_s": 1e-06,
-  "slope": -7.237e-05
+  "slope": -0.07237
  },
  "reference_peaks": {},
  "reference_points": {
   "0": 0.0,
-  "1e-06": -7.236999999999999e-11
+  "1e-06": -7.236999999999999e-08
  },
  "stop_time": 1000.0,
  "subtitle": "serum urate (SUA) against dose",
@@ -30,8 +30,8 @@
   "slope": {
    "display_only": false,
    "display_unit": "μM",
-   "factor": 1e-06,
-   "si_unit": "meter"
+   "factor": 0.0009999999999999998,
+   "si_unit": "mole / meter ** 3"
   }
  },
  "x_axis": {

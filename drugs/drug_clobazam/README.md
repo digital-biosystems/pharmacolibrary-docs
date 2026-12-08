@@ -21,13 +21,20 @@ Clobazam is a long-acting benzodiazepine used to treat epilepsy and anxiety. It 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| clobazam | parent | 300.74 | C16H13ClN2O2 | DrugBank | [2789](https://pubchem.ncbi.nlm.nih.gov/compound/2789) | Tolbert_2019, Tuo_2025, van_2018 |
+| clobazam | parent | 300.74 | C16H13ClN2O2 | DrugBank | [2789](https://pubchem.ncbi.nlm.nih.gov/compound/2789) | Majid_2016, Tolbert_2019, Tuo_2025, van_2018 |
 | N-desmethylclobazam | metabolite | 286.715 | C15H11ClN2O2 | PubChem | [89657](https://pubchem.ncbi.nlm.nih.gov/compound/89657) | Tolbert_2019, Tuo_2025 |
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Tolbert_2019 · V</text><circle cx="366.5" cy="30.0" r="4" fill="#ef6c00"><title>Tolbert_2019 · V: 102 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Tuo_2025 · V/F</text><circle cx="359.5" cy="46.0" r="4" fill="#ef6c00"><title>Tuo_2025 · V/F: 93.08 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [Majid_2016_nlmixr2lib](drugs/drug_clobazam/Clobazam_Majid2016_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Majid (2016) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22, Q23 — no SI value to build from</sub> | [Tolbert_2019_reference](drugs/drug_clobazam/Clobazam_Tolbert2019_reference.md) | — | parent + metabolite (no model) | 3 | Tolbert D et al., A Comprehensive Overview of the Clinica…, Journal of clinical pharmac… (2019) | [10.1002/jcph.1313](https://doi.org/10.1002/jcph.1313) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T1_t_half_terminal</sub> | [↳ auc0_inf_mean_cv_ng_h_ml](drugs/drug_clobazam/Clobazam_Tolbert2019_auc0_inf_mean_cv_ng_h_ml.md) | ▶ model + simulator | 1-compartment, oral | 5 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T1_t_half_terminal</sub> | [↳ cl_f_mean_cv_l_hr](drugs/drug_clobazam/Clobazam_Tolbert2019_cl_f_mean_cv_l_hr.md) | ▶ model + simulator | 1-compartment, oral | 5 (+1 cov.) |  |  |
@@ -39,7 +46,8 @@ Clobazam is a long-acting benzodiazepine used to treat epilepsy and anxiety. It 
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T1_t_half_terminal</sub> | [↳ ov_1038c_multiple_dose_2](drugs/drug_clobazam/Clobazam_Tolbert2019_ov_1038c_multiple_dose_2.md) | ▶ model + simulator | 1-compartment, oral | 5 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T1_t_half_terminal</sub> | [↳ t_mean_cv_h](drugs/drug_clobazam/Clobazam_Tolbert2019_t_mean_cv_h.md) | ▶ model + simulator | 1-compartment, oral | 5 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T1_t_half_terminal</sub> | [↳ vd_f_mean_cv_l](drugs/drug_clobazam/Clobazam_Tolbert2019_vd_f_mean_cv_l.md) | ▶ model + simulator | 1-compartment, oral | 5 |  |  |
-| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Tuo_2025_reference](drugs/drug_clobazam/Clobazam_Tuo2025_reference.md) | — | parent + metabolite (no model) | 5 | Tuo Y et al., Population Pharmacokinetics and Model-I…, Pharmaceutics (2025) | [10.3390/pharmaceutics17070813](https://doi.org/10.3390/pharmaceutics17070813) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_ndmclb</sub> | [Tuo_2025_nlmixr2lib](drugs/drug_clobazam/Clobazam_Tuo2025_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Tuo Y et al., Population Pharmacokinetics and Model-I…, Pharmaceutics (2025) | [10.3390/pharmaceutics17070813](https://doi.org/10.3390/pharmaceutics17070813) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'CLCLB/F (L−1)' 5…</sub><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [↳ reference](drugs/drug_clobazam/Clobazam_Tuo2025_reference.md) | — | parent + metabolite (no model) | 3 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [van_2018_reference](drugs/drug_clobazam/Clobazam_van2018_reference.md) | — | 1-compartment (no model) | 0 | van Dijkman SC et al., Pharmacokinetic interactions and dosing…, British journal of clinical… (2018) | [10.1111/bcp.13400](https://doi.org/10.1111/bcp.13400) |
 
 ## Pharmacodynamics (PD)
@@ -65,6 +73,28 @@ Clobazam is a long-acting benzodiazepine used to treat epilepsy and anxiety. It 
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=clobazam).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate | DrugBank actor |
+| distribution | blood | `ALB` binder, `ORM1` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate | DrugBank actor |
+| metabolism | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | brain | `CYP2D6` inhibitor | DrugBank actor |
+| metabolism | kidney | `CYP3A5` metabolism/substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` substrate, `CYP2B6` substrate, `CYP2C19` metabolism/substrate, `CYP2C8` substrate, `CYP2C9` inhibitor, `CYP2D6` inhibitor, `CYP3A4` inducer/substrate, `CYP3A5` metabolism/substrate, `CYP3A7` substrate, `UGT1A1` upregulator, `UGT1A4` inhibitor, `UGT1A6` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inducer/substrate, `CYP3A5` metabolism/substrate, `UGT1A1` upregulator, `UGT1A6` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: CYP2C18 (substrate), GABRA1 (positive allosteric modulator), GABRA1 (target), GABRG3 (modulator), UGT2B4 (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -77,13 +107,13 @@ Clobazam is a long-acting benzodiazepine used to treat epilepsy and anxiety. It 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 20:18 | 0:05 | 1/12/0 | 4/0/0 | 0/0/2 | 5,703/170 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
+| 2026-11-23 20:18 | 0:05 | 4/11/0 | 4/0/0 | 0/0/2 | 5,703/170 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 33 matched, 20 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 13  ·  extracted 0  ·  needs review 1  ·  rejected 12  ·  stale 0
+- **records:** 15  ·  extracted 0  ·  needs review 4  ·  rejected 11  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

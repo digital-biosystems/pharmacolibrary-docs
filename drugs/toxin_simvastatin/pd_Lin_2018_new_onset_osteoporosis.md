@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The provided record describes a time-to-event analysis where cumulative defined daily doses of simvastatin are associated with a reduced hazard of new-onset osteoporosis, reporting adjusted hazard ratios of 0.84 (28–90 cDDD), 0.56 (91–365 cDDD), and 0.23 (&gt;365 cDDD). However, the paper excerpts do not describe the underlying pharmacodynamic mechanism (e.g., direct Emax or turnover inhibition) or provide potency and rate parameters such as IC50, EC50, kin, or kout.
+> No specific mechanism is stated for the effect of cumulative defined daily dose on new-onset osteoporosis. The model reports adjusted hazard ratios of 0.84, 0.56, and 0.23 for cumulative doses of 28-90, 91-365, and &gt;365, respectively.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Lin_2018`
 - **model family:** `tte`
@@ -57,6 +57,7 @@ Lin TK et al., Long-term effect of statins on the risk…, PloS one (2018)
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -68,5 +69,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsimvastatin%5D%20pd_Lin_2018_new_onset_osteoporosis&body=Drug%3A%20simvastatin%0ARecord%3A%20pd_Lin_2018_new_onset_osteoporosis%0APaper%3A%20Lin_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_simvastatin/pd_Lin_2018_new_onset_osteoporosis%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsimvastatin%5D%20pd_Lin_2018_new_onset_osteoporosis&amp;body=Drug%3A%20simvastatin%0ARecord%3A%20pd_Lin_2018_new_onset_osteoporosis%0APaper%3A%20Lin_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_simvastatin%2Fpd_Lin_2018_new_onset_osteoporosis%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Simvastatin](drugs/toxin_simvastatin/)</sub>

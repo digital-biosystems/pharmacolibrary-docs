@@ -21,7 +21,9 @@ Celecoxib is a nonsteroidal anti-inflammatory drug that blocks the COX-2 enzyme 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| celecoxib | parent | 381.372 | C17H14F3N3O2S | DrugBank | [2662](https://pubchem.ncbi.nlm.nih.gov/compound/2662) | Dhondt_2017, Hannam_2023, Vaddady_2011 |
+| celecoxib | parent | 381.372 | C17H14F3N3O2S | DrugBank | [2662](https://pubchem.ncbi.nlm.nih.gov/compound/2662) | Dhondt_2017, Hannam_2023, Jeong_2023_PAGE, Vaddady_2011 |
+| naproxen | metabolite | 230.263 | C14H14O3 | PubChem | [1302](https://pubchem.ncbi.nlm.nih.gov/compound/1302) | Jeong_2023_PAGE |
+| naproxen metabolite | metabolite | 406.387 | C20H22O9 | PubChem | [54484412](https://pubchem.ncbi.nlm.nih.gov/compound/54484412) | Jeong_2023_PAGE |
 
 ## Start here
 
@@ -29,10 +31,17 @@ Celecoxib is a nonsteroidal anti-inflammatory drug that blocks the COX-2 enzyme 
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.01</text><line x1="277.5" y1="18" x2="277.5" y2="58" stroke="#ddd"/><text x="277.5" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="452.5" y1="18" x2="452.5" y2="58" stroke="#ddd"/><text x="452.5" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Jeong_2023_PAGE · CL</text><circle cx="258.4" cy="30.0" r="4" fill="#ef6c00"><title>Jeong_2023_PAGE · CL: 0.0605 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Shi_2008 · CL/F</text><circle cx="490.2" cy="46.0" r="4" fill="#ef6c00"><title>Shi_2008 · CL/F: 27 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="277.5" y1="18" x2="277.5" y2="58" stroke="#ddd"/><text x="277.5" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="452.5" y1="18" x2="452.5" y2="58" stroke="#ddd"/><text x="452.5" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Shi_2008 · V/F</text><circle cx="511.1" cy="30.0" r="4" fill="#ef6c00"><title>Shi_2008 · V/F: 467.4 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Jeong_2023_PAGE · V1</text><circle cx="248.5" cy="46.0" r="4" fill="#ef6c00"><title>Jeong_2023_PAGE · V1: 0.466 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C9 clearance/volume outside the adult human window — check the species, the rou…</sub> | [Jeong_2023_PAGE_reference](drugs/drug_celecoxib/Celecoxib_Jeong2023_reference.md) | — | parent + metabolite (no model) | 4 | Seongmee Jeong et al., Human effective dose prediction of anal…, PAGE (2023) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Shi_2008_reference](drugs/drug_celecoxib/Celecoxib_Shi2008_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Shi S et al., Clinical use and pharmacological proper…, European journal of clinica… (2008) | [10.1007/s00228-007-0400-7](https://doi.org/10.1007/s00228-007-0400-7) |
 | <span class="pk-rf" hidden data-species="pig" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">pig</span><br><sub>blocking: T1_t_half_beta</sub> | [Vaddady_2011_normo_16](drugs/drug_celecoxib/Celecoxib_Vaddady2011_normo_16.md) | ▶ model + simulator | 1-compartment, IV | 3 | Vaddady PK et al., Pharmacokinetics of a combination of Δ9…, Biopharmaceutics & drug dis… (2011) | [10.1002/bdd.740](https://doi.org/10.1002/bdd.740) |
 | <span class="pk-rf" hidden data-species="pig" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">pig</span><br><sub>blocking: cross_check_disputed</sub> | [↳ shock_0_56](drugs/drug_celecoxib/Celecoxib_Vaddady2011_shock_0_56.md) | ▶ model + simulator | 1-compartment, IV | 3 |  |  |
@@ -108,13 +117,13 @@ Celecoxib is a nonsteroidal anti-inflammatory drug that blocks the COX-2 enzyme 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 23:46 | 0:00 | 5/2/0 | 15/0/0 | 8/0/15 | 1,417/81 | einfracz / qwen3.8-27b | 43 | 34/10 | 14/29 | 0 |
+| 2026-12-07 16:32 | 0:05 | 6/2/0 | 15/0/0 | 8/0/15 | 6,004/119 | einfracz / qwen3.8-27b | 43 | 34/10 | 14/29 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 800 matched, 70 returned
-- **screened:** 39  ·  **relevant:** 5
-- **records:** 7  ·  extracted 0  ·  needs review 5  ·  rejected 2  ·  stale 0
+- **screened:** 40  ·  **relevant:** 6
+- **records:** 8  ·  extracted 0  ·  needs review 6  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -162,6 +171,7 @@ Celecoxib is a nonsteroidal anti-inflammatory drug that blocks the COX-2 enzyme 
 | PGx | Shi_2008 | not_relevant | 0 | 0 | The paper is a general review of COX-2 inhibitors and does not report specific pharmacogenomic effects of gene variants on celecoxib PK/PD parameters. |
 | popPK | Slattery_2001 | irrelevant | 0 | 0 | The study is an in-vitro pharmacodynamic investigation of myometrial contractility, not a pharmacokinetic study, and reports no disposition parameters (CL, V, ka, etc.) for celecoxib. |
 | PD | Slattery_2001 | not_relevant | 1 | 2 | This is an in vitro pharmacology study measuring direct concentration-response (EC50) on isolated tissue, not a population pharmacokinetic/pharmacodynamic modeling study estimating exposure-response parameters in vivo. |
+| popPK | Stepensky_2013_ACoP_2 | irrelevant | 4 | 0 | The study is a pharmacodynamic modeling analysis of COX-1 inhibition, and while it uses celecoxib PK data, it does not report original quantitative PK parameters (CL, V, etc.) for celecoxib, relying instead on data from literature and focusing on enzyme binding kinetics. |
 | popPK | Tanaka_2016 | irrelevant | 2 | 0 | The study is a PK/PD modeling analysis of multiple NSAIDs including celecoxib, but it does not report original quantitative PK parameters for celecoxib, and no numeric values are present in the evidence. |
 | popPK | Toffoletto_2026_PAGE | irrelevant | 2 | 0 | Celecoxib is used as one of several test compounds in a general PBPK model for periocular ocular drug delivery, and specific systemic PK parameters (CL, V) for celecoxib are not reported in the evidence. |
 | popPK | Vera_2014 | irrelevant | 0 | 0 | The study focuses on the formulation and in vitro characterization of celecoxib nanoparticles/microparticles, reporting no in vivo pharmacokinetic parameters (CL, V, t1/2) for the drug. |
@@ -177,4 +187,4 @@ Celecoxib is a nonsteroidal anti-inflammatory drug that blocks the COX-2 enzyme 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcelecoxib%5D&amp;body=Drug%3A%20celecoxib%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_celecoxib%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 02:19 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 08:15 UTC</sub>

@@ -33,11 +33,15 @@ Stradling GN, Stather JW, Gray SA, Moody JC, Ellender M, Pearce MJ et al. Radiol
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_241am a1_241am cl_241am"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | TMIOlh | equation variable | 62 |  |
 | TM101' | A1 | 51 |  |
 | clearance rate | CL | 3e+18 | ml g À1 min À1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_americium_241/Americium241_Stradling1992_dust_tm100/Americium241_Stradling1992_dust_tm100_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -135,5 +139,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bamericium_241%5D%20Americium241_Stradling1992_dust_tm100&body=Drug%3A%20americium_241%0ARecord%3A%20Americium241_Stradling1992_dust_tm100%0APaper%3A%20Stradling_1992%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_americium_241/Americium241_Stradling1992_dust_tm100%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bamericium_241%5D%20Americium241_Stradling1992_dust_tm100&amp;body=Drug%3A%20americium_241%0ARecord%3A%20Americium241_Stradling1992_dust_tm100%0APaper%3A%20Stradling_1992%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_americium_241%2FAmericium241_Stradling1992_dust_tm100%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-09 04:25 UTC</sub>

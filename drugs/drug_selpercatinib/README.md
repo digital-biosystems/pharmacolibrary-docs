@@ -40,7 +40,7 @@ Selpercatinib is a protein kinase inhibitor used to treat non-small-cell lung ca
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 03:28 | 0:03 | 1/0/0 | 0/0/0 | 0/0/0 | 3,837/149 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
+| 2026-12-07 11:08 | 0:01 | 1/0/0 | 0/0/0 | 0/0/0 | 1,581/79 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
 
 ## Coverage
 
@@ -48,6 +48,16 @@ Selpercatinib is a protein kinase inhibitor used to treat non-small-cell lung ca
 - **screened:** 1  ·  **relevant:** 1
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Liu_2022_PAGE.pdf` | Dan Liu et al., Population pharmacokinetics of selperca…, PAGE (2022) | popPK | 10 |  |  | The paper describes a population PK study for selpercatinib, but the specific numeric parameter values (CL, V, etc.) are not present in the provided text, which only describes the model structure and qualitative findings. |
+
+<sub>queue written 2026-12-07 11:08 UTC</sub>
 
 ## Screened and excluded
 
@@ -61,6 +71,8 @@ Selpercatinib is a protein kinase inhibitor used to treat non-small-cell lung ca
 | PGx | De_2024 | not_relevant | 0 | 0 | The paper reports a clinical case of selpercatinib efficacy in a patient with a specific tumor driver mutation (ANK3-RET fusion), which is a biomarker for disease response (predictive pharmacogenomics), not a germline or somatic variant affecting the pharmacokinetics (absorption, distribution, metabolism, excretion) or pharmacodynamic mechanisms of the drug itself. |
 | popPK | Kollu_2026 | irrelevant | 0 | 0 | The paper describes a stability and forced degradation study of selpercatinib using LC-MS and NMR, reporting no pharmacokinetic parameters. |
 | PGx | Kollu_2026 | not_relevant | 0 | 0 | The paper reports on the chemical stability and degradation products of selpercatinib, not pharmacogenomic effects on PK or PD parameters. |
+| popPK | Liu_2022_PAGE | irrelevant | 10 | 0 | The paper describes a population PK study for selpercatinib, but the specific numeric parameter values (CL, V, etc.) are not present in the provided text, which only describes the model structure and qualitative findings. |
+| popPK | Liu_2024_PAGE_3 | relevant | 9 | 0 | The paper reports a population pharmacokinetic model for selpercatinib in humans, but the specific numeric parameter estimates (CL, V, etc.) are not provided in the abstract or text evidence, likely residing in the full poster or supplementary materials. |
 | popPK | Nanjo_2026 | irrelevant | 0 | 0 | This is a clinical case report focusing on QTc prolongation adverse events and treatment management, containing no original pharmacokinetic data, models, or quantitative disposition parameters for selpercatinib. |
 | PGx | Nanjo_2026 | not_relevant | 0 | 0 | The paper reports adverse effects (QTc prolongation) in two cases but does not investigate or report any pharmacogenomic effects (gene variants) on PK or PD parameters. |
 | popPK | Raez_2024 | irrelevant | 0 | 0 | The paper is a safety analysis of the LIBRETTO-001 trial focusing on adverse events and does not report quantitative pharmacokinetic parameters such as clearance, volume of distribution, or population PK model estimates. |

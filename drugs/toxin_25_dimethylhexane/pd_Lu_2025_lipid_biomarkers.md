@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> No model parameters or mechanism could be derived because the paper's full text is unavailable and the record indicates the model family is unknown.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Lu_2025`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

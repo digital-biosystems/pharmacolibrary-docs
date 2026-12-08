@@ -29,6 +29,8 @@ Savic RM, Novakovic AM, Ekblom M, Munafo A, Karlsson MO. Population Pharmacokine
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clr_cladribine clnr_cladribine v1_cladribine q3_cladribine q_cladribine v3_cladribine kabs_cladribine fab_cladribine mtt_cladribine n_transit_cladribine vmax_cladribine km_cladribine clh_cladribine v_cladribine theta_q83_category_cladribine"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CLR coefficientb (typical patient with CLCR = 6.31), L/hc | CLR | 3.52 | L/hc | 22.2 |  |
@@ -46,6 +48,8 @@ Savic RM, Novakovic AM, Ekblom M, Munafo A, Karlsson MO. Population Pharmacokine
 | Apparent hepatic CL, L/hf | CLH | 653 |  |  |  |
 | Apparent central volume V, Lf | V | 365 |  |  | 0.209 (None% RSE) |
 | theta_q83_category | theta_q83_category | 0.319 |  |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_cladribine/Cladribine_Savic2017_reference/Cladribine_Savic2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -218,5 +222,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcladribine%5D%20Cladribine_Savic2017_reference&body=Drug%3A%20cladribine%0ARecord%3A%20Cladribine_Savic2017_reference%0APaper%3A%20Savic_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_cladribine/Cladribine_Savic2017_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcladribine%5D%20Cladribine_Savic2017_reference&amp;body=Drug%3A%20cladribine%0ARecord%3A%20Cladribine_Savic2017_reference%0APaper%3A%20Savic_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_cladribine%2FCladribine_Savic2017_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 10:32 UTC</sub>

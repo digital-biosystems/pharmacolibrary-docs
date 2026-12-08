@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N07X&quot;,&quot;href&quot;:&quot;atc/N07X.md&quot;},{&quot;label&quot;:&quot;trofinetide&quot;,&quot;href&quot;:&quot;drugs/drug_trofinetide/&quot;},{&quot;label&quot;:&quot;Darwish_2025 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Trofinetide_Darwish2025_reference&quot;,&quot;label&quot;:&quot;Darwish_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trofinetide/Trofinetide_Darwish2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Trofinetide_Darwish2025v2_reference&quot;,&quot;label&quot;:&quot;Darwish_2025_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trofinetide/Trofinetide_Darwish2025v2_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Darwish_2024_CSBS_DP_IT&quot;,&quot;label&quot;:&quot;Darwish_2024 \u00b7 CSBS-DP-IT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_trofinetide/pd_Darwish_2024_CSBS_DP_IT.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Darwish_2024_RSBQ&quot;,&quot;label&quot;:&quot;Darwish_2024 \u00b7 RSBQ&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_trofinetide/pd_Darwish_2024_RSBQ.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Trofinetide_Darwish2025_nlmixr2lib_darwish_2025a&quot;,&quot;label&quot;:&quot;Darwish_2025_nlmixr2lib_darwish_2025a&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trofinetide/Trofinetide_Darwish2025_nlmixr2lib_darwish_2025a.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trofinetide_Darwish2025v2_nlmixr2lib_darwish_2025b&quot;,&quot;label&quot;:&quot;Darwish_2025_2_nlmixr2lib_darwish_2025b&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trofinetide/Trofinetide_Darwish2025v2_nlmixr2lib_darwish_2025b.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trofinetide_Darwish2025_reference&quot;,&quot;label&quot;:&quot;Darwish_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trofinetide/Trofinetide_Darwish2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Trofinetide_Darwish2025v2_reference&quot;,&quot;label&quot;:&quot;Darwish_2025_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_trofinetide/Trofinetide_Darwish2025v2_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Darwish_2024_CSBS_DP_IT&quot;,&quot;label&quot;:&quot;Darwish_2024 \u00b7 CSBS-DP-IT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_trofinetide/pd_Darwish_2024_CSBS_DP_IT.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Darwish_2024_RSBQ&quot;,&quot;label&quot;:&quot;Darwish_2024 \u00b7 RSBQ&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_trofinetide/pd_Darwish_2024_RSBQ.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> F use library defaults, not estimates from this paper; the covariate scenarios were not simulated (+2 more).
+> F use library defaults, not estimates from this paper; the covariate scenarios were not simulated (+1 more).
 
 <div class="pk-model-meta" hidden drug="trofinetide" model-id="Trofinetide_Darwish2025_reference" status="needs_review" stale="false" population="healthy volunteers and patients with Rett syndrome, fragile X syndrome, or traumatic brain injury (age 5-64 years)" measured-compound="trofinetide" parameterization="mechanistic" topology="2C"></div>
 
@@ -25,7 +25,7 @@ Darwish M, Passarell J, Maxwell K, Youakim JM, Bradley H, Bishop KM. Population 
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted, plus 9 covariate effects.  
+**Parameters:** 6 extracted, plus 11 covariate effects.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_trofinetide/Trofinetide_Darwish2025_reference/Trofinetide_Darwish2025_reference.svg" alt="Trofinetide_Darwish2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -33,24 +33,26 @@ Darwish M, Passarell J, Maxwell K, Youakim JM, Bradley H, Bishop KM. Population 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_trofinetide v1_trofinetide q_trofinetide v2_trofinetide kabs_trofinetide fab_trofinetide theta_q319_weight_power_trofinetide theta_cl_category_trofinetide theta_q319_gfr_power_trofinetide theta_q319_age_power_trofinetide theta_v1_category_trofinetide theta_v2_category_trofinetide theta_kabs_fed_trofinetide theta_fab_fed_trofinetide theta_fab_category_trofinetide"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_trofinetide v1_trofinetide q_trofinetide v2_trofinetide kabs_trofinetide fab_trofinetide theta_fab_category_trofinetide theta_fab_category_trofinetide_2 theta_q319_weight_power_trofinetide theta_cl_category_trofinetide theta_q319_gfr_power_trofinetide theta_q319_age_power_trofinetide theta_q290_category_trofinetide theta_v2_category_trofinetide theta_kabs_fed_trofinetide theta_q319_fed_trofinetide theta_fab_category_trofinetide_3"></div>
 
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
-| CL | CL | 2.02 | L/h | 17.4 (None% RSE) |
-| Vc | V1 | 3.89 | L | 12.8 (None% RSE) |
-| Q | Q | 6.17 | L/h | 18.5 (None% RSE) |
-| Vp | V2 | 5.46 | L | 14.6 (None% RSE) |
-| ka | kabs | 4.09 | 1/h |  |
-| F1 | Fab | 3.65 |  | 15.7 (None% RSE) |
+| CL | CL | 11.8 | L/h | 17.4 (None% RSE) |
+| Vc | V1 | 24.9 | L | 12.8 (None% RSE) |
+| Q | Q | 1.44 | L/h | 18.5 (None% RSE) |
+| Vp | V2 | 35.3 | L | 14.6 (None% RSE) |
+| ka | kabs | 0.391 | 1/h |  |
+| F1 | Fab | 0.828 |  | 15.7 (None% RSE) |
+| theta_fab_category | theta_fab_category | 5.66 |  |  |
+| theta_fab_category | theta_fab_category | 21.0 |  |  |
 | theta_q319_weight_power | theta_q319_weight_power | 8.97 |  |  |
 | theta_cl_category | theta_cl_category | 25.6 |  |  |
 | theta_q319_gfr_power | theta_q319_gfr_power | 20.2 |  |  |
 | theta_q319_age_power | theta_q319_age_power | 8.84 |  |  |
-| theta_v1_category | theta_v1_category | 19.9 |  |  |
+| theta_q290_category | theta_q290_category | 19.9 |  |  |
 | theta_v2_category | theta_v2_category | 35.8 |  |  |
 | theta_kabs_fed | theta_kabs_fed | 24.1 |  |  |
-| theta_fab_fed | theta_fab_fed | 7.28 |  |  |
+| theta_q319_fed | theta_q319_fed | 7.28 |  |  |
 | theta_fab_category | theta_fab_category | 19.9 |  |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trofinetide/Trofinetide_Darwish2025_reference/Trofinetide_Darwish2025_reference_provenance.json" list="off"></dbs-provenance></details>
@@ -71,9 +73,9 @@ Darwish M, Passarell J, Maxwell K, Youakim JM, Bradley H, Bishop KM. Population 
 
 ### Reviewer guidance
 
-**F use library defaults, not estimates from this paper; the covariate scenarios were not simulated (+2 more).**
+**F use library defaults, not estimates from this paper; the covariate scenarios were not simulated (+1 more).**
 
-These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. The base model was simulated, not the covariate effects the record defines. Extracted — trofinetide: CL 2.02 L/h, V1 3.89 L, Q 6.17 L/h, V2 5.46 L, kabs 4.09 1/h, Fab 3.65.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. The base model was simulated, not the covariate effects the record defines. Extracted — trofinetide: CL 11.8 L/h, V1 24.9 L, Q 1.44 L/h, V2 35.3 L, kabs 0.391 1/h, Fab 0.828.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has trofinetide, the second reading unknown; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -83,20 +85,22 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source | IIV |
 |---|---|---|---|---|---|---|---|---|---|
-| CL | `Q22` · CL | 2.02 | L/h | 5.611e-07 | m3/s | L/h | exact (1) | Tab2:row2:col2, Tab2:row2:col3 | 17.4 (None% RSE) |
-| Vc | `Q63` · V1 | 3.89 | L | 0.00389 | m3 | L | exact (1) | Tab2:row7:col2, Tab2:row7:col3 | 12.8 (None% RSE) |
-| Q | `Q30` · Q | 6.17 | L/h | 1.714e-06 | m3/s | L/h | exact (1) | Tab2:row10:col2, Tab2:row10:col3 | 18.5 (None% RSE) |
-| Vp | `Q64` · V2 | 5.46 | L | 0.00546 | m3 | L | exact (1) | Tab2:row11:col2, Tab2:row11:col3 | 14.6 (None% RSE) |
-| ka | `Q49` · kabs | 4.09 | 1/h | 0.001136 | 1/s | 1/h | exact (1) | Tab2:row14:col1, Tab2:row14:col2, Tab2:row14:col3 |  |
-| F1 | `Q40` · Fab | 3.65 |  |  |  |  | exact (1) | Tab2:row16:col2, Tab2:row16:col3 | 15.7 (None% RSE) |
+| CL | `Q22` · CL | 11.8 | L/h | 3.278e-06 | m3/s | L/h | exact (1) | Tab2:row2:col2, Tab2:row2:col3 | 17.4 (None% RSE) |
+| Vc | `Q63` · V1 | 24.9 | L | 0.0249 | m3 | L | exact (1) | Tab2:row7:col2, Tab2:row7:col3 | 12.8 (None% RSE) |
+| Q | `Q30` · Q | 1.44 | L/h | 4e-07 | m3/s | L/h | exact (1) | Tab2:row10:col2, Tab2:row10:col3 | 18.5 (None% RSE) |
+| Vp | `Q64` · V2 | 35.3 | L | 0.0353 | m3 | L | exact (1) | Tab2:row11:col2, Tab2:row11:col3 | 14.6 (None% RSE) |
+| ka | `Q49` · kabs | 0.391 | 1/h | 0.0001086 | 1/s | 1/h | exact (1) | Tab2:row14:col1, Tab2:row14:col2, Tab2:row14:col3 |  |
+| F1 | `Q40` · Fab | 0.828 |  | 0.828 |  |  | exact (1) | Tab2:row16:col2, Tab2:row16:col3 | 15.7 (None% RSE) |
+| theta_fab_category | `Q900` · theta_fab_category | 5.66 |  |  |  |  |  | Tab2:row19:col2 |  |
+| theta_fab_category | `Q900` · theta_fab_category | 21.0 |  |  |  |  |  | Tab2:row20:col2 |  |
 | theta_q319_weight_power | `Q900` · theta_q319_weight_power | 8.97 |  |  |  |  |  | Tab2:row3:col1, Tab2:row3:col2 |  |
 | theta_cl_category | `Q900` · theta_cl_category | 25.6 |  |  |  |  |  | Tab2:row4:col2 |  |
 | theta_q319_gfr_power | `Q900` · theta_q319_gfr_power | 20.2 |  |  |  |  |  | Tab2:row6:col1, Tab2:row6:col2 |  |
 | theta_q319_age_power | `Q900` · theta_q319_age_power | 8.84 |  |  |  |  |  | Tab2:row8:col1, Tab2:row8:col2 |  |
-| theta_v1_category | `Q900` · theta_v1_category | 19.9 |  |  |  |  |  | Tab2:row9:col1, Tab2:row9:col2 |  |
+| theta_q290_category | `Q900` · theta_q290_category | 19.9 |  |  |  |  |  | Tab2:row9:col1, Tab2:row9:col2 |  |
 | theta_v2_category | `Q900` · theta_v2_category | 35.8 |  |  |  |  |  | Tab2:row12:col1, Tab2:row12:col2 |  |
 | theta_kabs_fed | `Q900` · theta_kabs_fed | 24.1 |  |  |  |  |  | Tab2:row15:col2 |  |
-| theta_fab_fed | `Q900` · theta_fab_fed | 7.28 |  |  |  |  |  | Tab2:row17:col2 |  |
+| theta_q319_fed | `Q900` · theta_q319_fed | 7.28 |  |  |  |  |  | Tab2:row17:col2 |  |
 | theta_fab_category | `Q900` · theta_fab_category | 19.9 |  |  |  |  |  | Tab2:row18:col2 |  |
 
 <details class="legend">
@@ -117,19 +121,21 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - table section iiv: 'F1' routed out of structural estimates ('Magnitude of interindividual variability')
 - table section iiv: 'Minimum value of the objective function = 25,101.786' routed out of structural estimates ('Magnitude of interindividual variability')
 - column 'parameter' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- covariate level 'Shift in F1 for 24-g dose' → Q900:theta_fab_category = 5.66 (additive_shift on Q40)
+- covariate level 'Shift in F1 for Diarrhea' → Q900:theta_fab_category = 21.0 (additive_shift on Q40)
 - dropped unlinked row (NIL): 'Minimum value of the objective function = 25,101.786' — extend the ontology if this is a real PK parameter (source ['Tab2:row23:col1', 'Tab2:row23:col2', 'Tab2:row23:col3'])
 - NIL: refused to back-fill base 'NIL' from footnote/prose loose number 22.4 (source ['Tab2:footnote']); the table cell was unparseable — needs review
 - NIL: refused to back-fill base 'NIL' from footnote/prose loose number 124 (source ['Tab2:footnote']); the table cell was unparseable — needs review
 - NIL: refused to back-fill base 'NIL' from footnote/prose loose number 58 (source ['Tab2:footnote']); the table cell was unparseable — needs review
 - covariate effect for Q319 has no base parameter row (kept as unattached equation-variable)
 - dropped duplicate covariate effect 'category'/'' on Q22 — ambiguous identity (two shifts cannot share one category)
+- covariate effect for Q290 has no base parameter row (kept as unattached equation-variable)
 - dropped duplicate covariate effect 'category'/'' on Q64 — ambiguous identity (two shifts cannot share one category)
-- dropped duplicate covariate effect 'category'/'' on Q40 — ambiguous identity (two shifts cannot share one category)
-- implicit units: 'CL' → L/h (from the paper text: "Table 2 lists 'CL Central clearance (L/h)' with population mean 11.8 and %RSE 2.02; the value 2.02 is the %RSE for CL, w")
-- implicit units: 'Vc' → L (from the paper text: "Table 2 lists 'Vc Central volume of distribution (L)' with population mean 24.9 and %RSE 3.89; the value 3.89 is the %RS")
-- implicit units: 'Q' → L/h (from the popPK convention: 'Q is an intercompartmental clearance in a two-compartment model; the paper gives no unit for Q, so the conventional unit')
-- implicit units: 'Vp' → L (from the popPK convention: 'Vp is the peripheral volume of distribution; the paper states Vc in L (Table 2), and Vp conventionally shares the same v')
-- implicit units: 'ka' → 1/h (from the popPK convention: 'ka is a first-order absorption rate constant; no unit is stated in the paper, so the conventional unit 1/h is used.')
+- implicit units: 'CL' → L/h (from the paper text: "Table 2 lists 'CLCentral clearance (L/h)'")
+- implicit units: 'Vc' → L (from the paper text: "Table 2 lists 'VcCentral volume of distribution (L)'")
+- implicit units: 'Q' → L/h (from the popPK convention: 'Intercompartmental clearance is typically expressed in L/h, consistent with the central clearance unit.')
+- implicit units: 'Vp' → L (from the popPK convention: 'Peripheral volume of distribution is typically expressed in L, consistent with the central volume unit.')
+- implicit units: 'ka' → 1/h (from the popPK convention: 'Absorption rate constant is a first-order rate constant, typically expressed in 1/h.')
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=trofinetide
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
@@ -188,29 +194,29 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 6 |  |  |  |
 | C0b_disposition_core | pass |  |  |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |  |  |
-| C2_base_Q22 | fail | 2.02 | 2.51e+04 | 1.243e+04 | 0.05 | footnote reference category |
+| C2_base_Q22 | fail | 11.8 | 2.51e+04 | 2127 | 0.05 | footnote reference category |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  |  |  | ['Tab2:row2:col2', 'Tab2:row2:col3'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  |  |  | ['Tab2:row10:col2', 'Tab2:row10:col3'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  |  |  | ['Tab2:row14:col1', 'Tab2:row14:col2', 'Tab2:row14:col3'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  |  |  | ['Tab2:row7:col2', 'Tab2:row7:col3'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  |  |  | ['Tab2:row11:col2', 'Tab2:row11:col3'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 2.02 |  |  | ['Tab2:row2:col2', 'Tab2:row2:col3'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 11.8 |  |  | ['Tab2:row2:col2', 'Tab2:row2:col3'] |
 | C8_topology | pass |  |  |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 2.02 L/h |  |  | ['Tab2:row2:col2', 'Tab2:row2:col3'] |
-| C9_phys_window_Q63 | pass | volume within physiological range | 3.89 L |  |  | ['Tab2:row7:col2', 'Tab2:row7:col3'] |
-| C9_phys_window_Q64 | pass | volume within physiological range | 5.46 L |  |  | ['Tab2:row11:col2', 'Tab2:row11:col3'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 11.8 L/h |  |  | ['Tab2:row2:col2', 'Tab2:row2:col3'] |
+| C9_phys_window_Q63 | pass | volume within physiological range | 24.9 L |  |  | ['Tab2:row7:col2', 'Tab2:row7:col3'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 35.3 L |  |  | ['Tab2:row11:col2', 'Tab2:row11:col3'] |
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|---|
-| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_output_variable |  | pass | C_central (measured=trofinetide) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.667 (18 of 27 compared fields agree, 5 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.667 | cross-check contradicted by a second reader: verdict disputed; agreement 0.667 (18 of 27 compared fields agree, 5 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| check | scenario | status | expected | obtained | note |
+|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_output_variable |  | pass | C_central (measured=trofinetide) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered | all structural parameters accounted for |
+| T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -226,16 +232,17 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_trofinetide/Trofinetide_Darwish2025_reference/Trofinetide_Darwish2025_reference_modelica.zip" download>Trofinetide_Darwish2025_reference_modelica.zip</a> <span class="pk-size">(5.1 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_trofinetide/Trofinetide_Darwish2025_reference/Trofinetide_Darwish2025_reference_fmi.zip" download>Trofinetide_Darwish2025_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_trofinetide/Trofinetide_Darwish2025_reference/Trofinetide_Darwish2025_reference_modelica.zip" download>Trofinetide_Darwish2025_reference_modelica.zip</a> <span class="pk-size">(5.0 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_trofinetide/Trofinetide_Darwish2025_reference/Trofinetide_Darwish2025_reference_fmi.zip" download>Trofinetide_Darwish2025_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_trofinetide/Trofinetide_Darwish2025_reference/Trofinetide_Darwish2025_reference_matlab.zip" download>Trofinetide_Darwish2025_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_trofinetide/Trofinetide_Darwish2025_reference/Trofinetide_Darwish2025_reference_matlab_simbio.zip" download>Trofinetide_Darwish2025_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_trofinetide/Trofinetide_Darwish2025_reference/Trofinetide_Darwish2025_reference_sbml.zip" download>Trofinetide_Darwish2025_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_trofinetide/Trofinetide_Darwish2025_reference/Trofinetide_Darwish2025_reference_cellml.zip" download>Trofinetide_Darwish2025_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_trofinetide/Trofinetide_Darwish2025_reference/Trofinetide_Darwish2025_reference_nlmixr2.zip" download>Trofinetide_Darwish2025_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -250,12 +257,12 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 0.006 | kg |
-| input | model | `Cl` | 5.611e-07 | m3/s |
-| input | model | `VdPerKg` | 5.557e-05 | m3/kg |
-| input | model | `VdpPerKg` | 7.8e-05 | m3/kg |
-| input | model | `k12` | 1.714e-06 | m3/s |
-| input | model | `k21` | 1.714e-06 | m3/s |
-| input | model | `ka` | 0.001136 | 1/s |
+| input | model | `Cl` | 3.278e-06 | m3/s |
+| input | model | `VdPerKg` | 0.0003557 | m3/kg |
+| input | model | `VdpPerKg` | 0.0005043 | m3/kg |
+| input | model | `k12` | 4e-07 | m3/s |
+| input | model | `k21` | 4e-07 | m3/s |
+| input | model | `ka` | 0.0001086 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -284,7 +291,7 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 6000 mg, single dose, first-order absorption (ka 4.09 /h, F 0.9). Doses in the paper: 6000, 8000, 10000, 12000 mg.
+**Administration: oral** — 6000 mg, single dose, first-order absorption (ka 0.391 /h, F 0.9). Doses in the paper: 6000, 8000, 10000, 12000 mg.
 
 <dbs-fmusim paramsurl="drugs/drug_trofinetide/Trofinetide_Darwish2025_reference/Trofinetide_Darwish2025_reference_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_trofinetide/Trofinetide_Darwish2025_reference/Trofinetide_Darwish2025_reference_sim_controls.json"></dbs-fmusim>
 

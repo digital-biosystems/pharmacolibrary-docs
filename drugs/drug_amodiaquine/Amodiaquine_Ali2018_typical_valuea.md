@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;P01B&quot;,&quot;href&quot;:&quot;atc/P01B.md&quot;},{&quot;label&quot;:&quot;amodiaquine&quot;,&quot;href&quot;:&quot;drugs/drug_amodiaquine/&quot;},{&quot;label&quot;:&quot;Ali_2018 \u00b7 typical_valuea&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Amodiaquine_ObengAdjei2022_reference&quot;,&quot;label&quot;:&quot;ObengAdjei_2022_WCoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amodiaquine/Amodiaquine_ObengAdjei2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Amodiaquine_Ding2020_reference&quot;,&quot;label&quot;:&quot;Ding_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amodiaquine/Amodiaquine_Ding2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Bocci_2020_CPE&quot;,&quot;label&quot;:&quot;Bocci_2020 \u00b7 CPE&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_amodiaquine/pd_Bocci_2020_CPE.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Amodiaquine_ObengAdjei2022_reference&quot;,&quot;label&quot;:&quot;ObengAdjei_2022_WCoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amodiaquine/Amodiaquine_ObengAdjei2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Amodiaquine_Stepniewska2009_nlmixr2lib&quot;,&quot;label&quot;:&quot;Stepniewska_2009_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amodiaquine/Amodiaquine_Stepniewska2009_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Amodiaquine_Ding2020_reference&quot;,&quot;label&quot;:&quot;Ding_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amodiaquine/Amodiaquine_Ding2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Bocci_2020_CPE&quot;,&quot;label&quot;:&quot;Bocci_2020 \u00b7 CPE&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_amodiaquine/pd_Bocci_2020_CPE.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> MTT has no unit.
+> parameter(s) whose unit cannot belong to their code left out: 'VpAQc (liters)' 22700 liters ≠ Q66.
 
 <div class="pk-model-meta" hidden drug="amodiaquine" model-id="Amodiaquine_Ali2018_typical_valuea" status="needs_review" stale="false" population="pediatric and adult patients with uncomplicated malaria" measured-compound="desethylamodiaquine" parameterization="apparent" topology="parent_metabolite"></div>
 
@@ -19,21 +19,19 @@ Ali AM, Penny MA, Smith TA, Workman L, Sasi P, Adjei GO et al. Population Pharma
 
 **Population:** pediatric and adult patients with uncomplicated malaria · condition uncomplicated malaria · age group mixed.
 
-**Dosing:** 540 mg, oral, multiple, every 24 h.
-
 **Dosed compound ≠ measured compound:** dosed amodiaquine, measured desethylamodiaquine.
 
 ## Model
 
 **Structure:** parent + metabolite; no model was built for this record.  
-**Parameterization:** CLm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 15 extracted, plus 2 covariate effects.  
+**Parameterization:** CLm/F, Vm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 13 extracted, plus 2 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_desethylamodiaquine mtt_desethylamodiaquine n_transit_desethylamodiaquine fab_desethylamodiaquine clm_f_desethylamodiaquine v1_desethylamodiaquine q_desethylamodiaquine v2_desethylamodiaquine clm_f_desethylamodiaquine_2 v1_desethylamodiaquine_2 q_desethylamodiaquine_2 v2_desethylamodiaquine_2 q2_desethylamodiaquine v3_desethylamodiaquine frel_desethylamodiaquine theta_q325_category_desethylamodiaquine theta_q325_category_desethylamodiaquine_2"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_desethylamodiaquine mtt_desethylamodiaquine n_transit_desethylamodiaquine fab_desethylamodiaquine clm_f_desethylamodiaquine vm_f_desethylamodiaquine q_desethylamodiaquine clm_f_desethylamodiaquine_2 v1_desethylamodiaquine q_desethylamodiaquine_2 v2_desethylamodiaquine q2_desethylamodiaquine v3_desethylamodiaquine theta_q325_category_desethylamodiaquine theta_q325_category_desethylamodiaquine_2"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -42,16 +40,14 @@ Ali AM, Penny MA, Smith TA, Workman L, Sasi P, Adjei GO et al. Population Pharma
 | NN | n_transit | 2.00 |  |
 | F | Fab | 1 |  |
 | CLAQc (liters/h) | CLm/F | 2960 | liters/h |
-| VcAQc (liters) | V1 | 13500 | liters |
+| VcAQc (liters) | Vm/F | 13500 | liters |
 | QAQc (liters/h) | Q | 2310 | liters/h |
-| VpAQc (liters) | V2 | 22700 | liters |
 | CLDEAQc (liters/h) | CLm/F | 32.6 | liters/h |
 | VcDEAQc (liters) | V1 | 258 | liters |
 | Q1DEAQc (liters/h) | Q | 154 | liters/h |
 | Vp1DEAQc (liters) | V2 | 2460 | liters |
 | Q2DEAQc (liters/h) | Q2 | 31.3 | liters/h |
 | Vp2DEAQc (liters) | V3 | 5580 | liters |
-| Effect of first dose on F (%) | Frel | -22.4 |  |
 | theta_q325_category | theta_q325_category | 3.6 |  |
 | theta_q325_category | theta_q325_category | 3.22 |  |
 
@@ -69,33 +65,31 @@ Ali AM, Penny MA, Smith TA, Workman L, Sasi P, Adjei GO et al. Population Pharma
 
 ### Reviewer guidance
 
-**MTT has no unit.**
+**parameter(s) whose unit cannot belong to their code left out: 'VpAQc (liters)' 22700 liters ≠ Q66.**
 
-Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (MTT), so that value has no SI equivalent. Extracted — amodiaquine: kabs 0.589 1/h, MTT 0.236 h, n_transit 2, Fab 1, CLm/F 2.96e+03 liters/h, V1 1.35e+04 liters, Q 2.31e+03 liters/h, V2 2.27e+04 liters, … (+1); desethylamodiaquine: CLm/F 32.6 liters/h, V1 258 liters, Q 154 liters/h, V2 2.46e+03 liters, Q2 31.3 liters/h, V3 5.58e+03 liters.
+Extracted — amodiaquine: kabs 0.589 1/h, MTT 0.236 h, n_transit 2, Fab 1, CLm/F 2.96e+03 liters/h, Vm/F 1.35e+04 liters, Q 2.31e+03 liters/h; desethylamodiaquine: CLm/F 32.6 liters/h, V1 258 liters, Q 154 liters/h, V2 2.46e+03 liters, Q2 31.3 liters/h, V3 5.58e+03 liters.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of qaqc: this record has 2310, the second reading none. That field does not shape the model.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | Ka (1/h) | `Q49` · kabs | 0.589 | 1/h | 0.0001636 | 1/s | 1/h | exact (1) | T3:row4:col1 |
-| MTT (h) | `Q81` · MTT | 0.236 | h |  |  | h | exact (1) | T3:row5:col1 |
-| NN | `Q311` · n_transit | 2.00 |  |  |  |  | exact (1) | T3:row6:col1 |
+| MTT (h) | `Q81` · MTT | 0.236 | h | 849.6 | s | h | exact (1) | T3:row5:col1 |
+| NN | `Q311` · n_transit | 2.00 |  | 2 |  |  | exact (1) | T3:row6:col1 |
 | F | `Q40` · Fab | 1 |  |  |  |  | exact (1) | T3:row7:col1, F1:caption |
 | CLAQc (liters/h) | `Q351` · CLm/F | 2960 | liters/h | 0.0008222 | m3/s | l/h | llm (0.6) | T3:row8:col1 |
-| VcAQc (liters) | `Q63` · V1 | 13500 | liters | 13.5 | m3 | l | llm (0.6) | T3:row9:col1 |
+| VcAQc (liters) | `Q367` · Vm/F | 13500 | liters | 13.5 | m3 | l | llm (0.6) | T3:row9:col1 |
 | QAQc (liters/h) | `Q30` · Q | 2310 | liters/h | 0.0006417 | m3/s | l/h | llm (0.6) | T3:row10:col1 |
-| VpAQc (liters) | `Q64` · V2 | 22700 | liters | 22.7 | m3 | l | llm (0.6) | T3:row11:col1 |
 | CLDEAQc (liters/h) | `Q351` · CLm/F | 32.6 | liters/h | 9.056e-06 | m3/s | l/h | exact (1) | T3:row15:col1 |
 | VcDEAQc (liters) | `Q63` · V1 | 258 | liters | 0.258 | m3 | l | exact (1) | T3:row16:col1 |
 | Q1DEAQc (liters/h) | `Q30` · Q | 154 | liters/h | 4.278e-05 | m3/s | l/h | exact (1) | T3:row17:col1 |
 | Vp1DEAQc (liters) | `Q64` · V2 | 2460 | liters | 2.46 | m3 | l | exact (1) | T3:row18:col1 |
 | Q2DEAQc (liters/h) | `Q99` · Q2 | 31.3 | liters/h | 8.694e-06 | m3/s | l/h | exact (1) | T3:row19:col1 |
 | Vp2DEAQc (liters) | `Q77` · V3 | 5580 | liters | 5.58 | m3 | l | exact (1) | T3:row20:col1 |
-| Effect of first dose on F (%) | `Q87` · Frel | -22.4 |  |  |  |  | llm (0.6) | T3:row28:col1 |
 | theta_q325_category | `Q900` · theta_q325_category | 3.6 |  |  |  |  |  | T3:row25:col1 |
 | theta_q325_category | `Q900` · theta_q325_category | 3.22 |  |  |  |  |  | T3:row27:col1 |
 
@@ -107,13 +101,17 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 ## Departures & gaps
 
 **Interpretation flags:**
+- unit_dimension_mismatch: 'VpAQc (liters)' → Q66 (unit '[length] ** 3' vs ontology '[mass] / [time]') — route to review
+- 'VpAQc (liters)' left out of the parameters: its unit 'liters' cannot be Q66 (Vmax) — see dimension_conflicts
 - dropped unlinked row (NIL): 'PMA50 for AQe (time [mo] from conception)' — extend the ontology if this is a real PK parameter (source ['T3:row24:col1'])
 - dropped unlinked row (NIL): 'PMA50 for DEAQe (time [mo] from conception)' — extend the ontology if this is a real PK parameter (source ['T3:row26:col1'])
+- dropped unlinked row (NIL): 'Effect of first dose on F (%)' — extend the ontology if this is a real PK parameter (source ['T3:row28:col1'])
 - covariate effect for Q325 has no base parameter row (kept as unattached equation-variable)
-- implicit units: 'Ka (1/h)' → 1/h (from the popPK convention: 'No unit stated in text or footnotes; first-order absorption rate constants are conventionally expressed in 1/h in popula')
+- metabolite desethylamodiaquine: Q27→Q351 — only the metabolite is measured and fm is not identifiable, so its CL/V are apparent (fm-divided)
+- metabolite desethylamodiaquine: Q61→Q367 — only the metabolite is measured and fm is not identifiable, so its CL/V are apparent (fm-divided)
 - metabolite desethylamodiaquine: Q22→Q351 — only the metabolite is measured and fm is not identifiable, so its CL/V are apparent (fm-divided)
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=desethylamodiaquine
-- template fit: PK_3M_9C — formed from central; parent 2, metabolites [3]
+- template fit: PK_3M_9C — formed from central; parent 1, metabolites [3]
 - population split: 'typical valuea' subgroup of Ali_2018 (paper reports 2 populations: bsv or bova,b, typical valuea)
 - row roles (LLM): model_class=compartmental; 21/21 row label(s) assigned, 21 linked by role; re-tagged parent→desethylamodiaquine ×12, desethylamodiaquine→parent ×1
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
@@ -175,26 +173,23 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 15 |  |
+| C0_has_structural_params | pass |  | 13 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['T3:row10:col1'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['T3:row17:col1'] |
 | C5_dimension_Q351 | pass | [length] ** 3 / [time] |  | ['T3:row8:col1'] |
 | C5_dimension_Q351 | pass | [length] ** 3 / [time] |  | ['T3:row15:col1'] |
+| C5_dimension_Q367 | pass | [length] ** 3 |  | ['T3:row9:col1'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['T3:row4:col1'] |
-| C5_dimension_Q63 | pass | [length] ** 3 |  | ['T3:row9:col1'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['T3:row16:col1'] |
-| C5_dimension_Q64 | pass | [length] ** 3 |  | ['T3:row11:col1'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['T3:row18:col1'] |
 | C5_dimension_Q77 | pass | [length] ** 3 |  | ['T3:row20:col1'] |
+| C5_dimension_Q81 | pass | [time] |  | ['T3:row5:col1'] |
 | C5_dimension_Q99 | pass | [length] ** 3 / [time] |  | ['T3:row19:col1'] |
-| C5_unit_missing_Q81 | fail | [time] | h | ['T3:row5:col1'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q63 | pass | volume within physiological range | 1.35e+04 L | ['T3:row9:col1'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 258 L | ['T3:row16:col1'] |
-| C9_phys_window_Q64 | pass | volume within physiological range | 2.27e+04 L | ['T3:row11:col1'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 2.46e+03 L | ['T3:row18:col1'] |
 
 <details class="legend">
@@ -217,6 +212,7 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

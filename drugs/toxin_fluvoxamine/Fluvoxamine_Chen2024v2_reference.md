@@ -27,11 +27,15 @@ Chen X, Zhang Y, Yin D, Jin YW, He SM, Liu CX et al. Optimization of initial dos
 <figure class="pk-models-diagram"><img src="drugs/toxin_fluvoxamine/Fluvoxamine_Chen2024v2_reference/Fluvoxamine_Chen2024v2_reference.svg" alt="Fluvoxamine_Chen2024v2_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_fluvoxamine v_f_fluvoxamine kabs_fluvoxamine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 118.0 | L/h |
 | V/F | V/F | 2460.0 | L |
 | Ka | kabs | 1.46 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_fluvoxamine/Fluvoxamine_Chen2024v2_reference/Fluvoxamine_Chen2024v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -145,6 +149,7 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_fluvoxamine/Fluvoxamine_Chen2024v2_reference/Fluvoxamine_Chen2024v2_reference_matlab_simbio.zip" download>Fluvoxamine_Chen2024v2_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_fluvoxamine/Fluvoxamine_Chen2024v2_reference/Fluvoxamine_Chen2024v2_reference_sbml.zip" download>Fluvoxamine_Chen2024v2_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_fluvoxamine/Fluvoxamine_Chen2024v2_reference/Fluvoxamine_Chen2024v2_reference_cellml.zip" download>Fluvoxamine_Chen2024v2_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -202,5 +207,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfluvoxamine%5D%20Fluvoxamine_Chen2024v2_reference&body=Drug%3A%20fluvoxamine%0ARecord%3A%20Fluvoxamine_Chen2024v2_reference%0APaper%3A%20Chen_2024_2%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_fluvoxamine/Fluvoxamine_Chen2024v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluvoxamine%5D%20Fluvoxamine_Chen2024v2_reference&amp;body=Drug%3A%20fluvoxamine%0ARecord%3A%20Fluvoxamine_Chen2024v2_reference%0APaper%3A%20Chen_2024_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_fluvoxamine%2FFluvoxamine_Chen2024v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 13:11 UTC</sub>

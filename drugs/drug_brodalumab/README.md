@@ -26,6 +26,7 @@ Brodalumab is a monoclonal antibody used to treat psoriasis. It is administered 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Salinger_2014_PASI](drugs/drug_brodalumab/pd_Salinger_2014_PASI.md) | Psoriasis Area and Severity Index ← brodalumab · indirect response — drug inhibits the production of Psoriasis Area and Severity Index | — | Salinger DH et al., A semi-mechanistic model to characteriz…, Clinical pharmacology in dr… (2014) | [10.1002/cpdd.103](https://doi.org/10.1002/cpdd.103) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Salinger_2014_ACoP_PASI](drugs/drug_brodalumab/pd_Salinger_2014_ACoP_PASI.md) | PASI score ← brodalumab · indirect response — drug inhibits the production of PASI score | — | David H. Salinger et al., Exposure-Response Model of Brodalumab i… (2014) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -39,7 +40,7 @@ Brodalumab is a monoclonal antibody used to treat psoriasis. It is administered 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 23:36 | 0:31 | 0/3/0 | 1/0/0 | 0/0/0 | 51,104/3,086 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 19:23 | 0:11 | 0/3/0 | 2/0/0 | 0/0/0 | 6,289/1,432 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
@@ -48,23 +49,13 @@ Brodalumab is a monoclonal antibody used to treat psoriasis. It is administered 
 - **records:** 3  ·  extracted 0  ·  needs review 0  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Endres_2014.pdf` | Endres CJ et al., Population pharmacokinetics of brodalum…, Journal of clinical pharmac… (2014) | popPK | 10 | [10.1002/jcph.334](https://doi.org/10.1002/jcph.334) | [24846347](https://pubmed.ncbi.nlm.nih.gov/24846347) | The abstract provides specific numeric population PK parameter values (CL, V, Vmax, CV, covariate exponents) for brodalumab. |
-| `Salinger_2014.pdf` | Salinger DH et al., A semi-mechanistic model to characteriz…, Clinical pharmacology in dr… (2014) | popPK | 5 | [10.1002/cpdd.103](https://doi.org/10.1002/cpdd.103) | [27128833](https://pubmed.ncbi.nlm.nih.gov/27128833) | The paper reports a semi-mechanistic PK-PD model for brodalumab, but the abstract only provides pharmacodynamic parameters (IC50, plaque formation rate) and lacks specific numeric PK disposition values like clearance (CL) or volume (V) which are likely in the main text or supplementary material not provided. |
-
-<sub>queue written 2026-10-06 23:36 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Rodríguez-Fernández_2022 | irrelevant | 3 | 1 | The paper is a review of mAbs in psoriasis that mentions brodalumab, but it does not provide specific quantitative population PK parameters (CL, V, etc.) for brodalumab in the provided text; the detailed values are likely in Table 3 which is not included in the evidence. |
 | popPK | Salinger_2014 | relevant | 5 | 0 | The paper reports a semi-mechanistic PK-PD model for brodalumab, but the abstract only provides pharmacodynamic parameters (IC50, plaque formation rate) and lacks specific numeric PK disposition values like clearance (CL) or volume (V) which are likely in the main text or supplementary material not provided. |
+| popPK | Salinger_2014_ACoP | irrelevant | 4 | 1 | The abstract focuses on exposure-response (PD) parameters (IC50) and notes that PK modeling was reported previously, with no quantitative PK parameter values (CL, V, t1/2) present in the provided text. |
 | popPK | Schwagerle_2026 | irrelevant | 3 | 0 | This is a preclinical study in pigs using brodalumab to validate a model for predicting human bioavailability, rather than a report of quantitative population PK parameters (CL, V, t1/2) for brodalumab in a target species. |
 
 

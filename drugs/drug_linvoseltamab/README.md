@@ -21,7 +21,7 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Matzuka_2026_PAGE_sBCMA](drugs/drug_linvoseltamab/pd_Matzuka_2026_PAGE_sBCMA.md) | soluble BCMA ← linvoseltamab · target-mediated drug disposition | — | Brett Matzuka et al., Semi-Mechanistic Population PKPD model…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Matzuka_2026_PAGE_sBCMA](drugs/drug_linvoseltamab/pd_Matzuka_2026_PAGE_sBCMA.md) | soluble BCMA ← linvoseltamab · target-mediated drug disposition | — | Brett Matzuka et al., Semi-Mechanistic Population PKPD model…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -35,7 +35,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:23 | 0:20 | 0/0/0 | 0/1/0 | 0/0/0 | 11,027/2,636 | einfracz / qwen3.8-27b | 1 | 0/0 | 1/0 | 0 |
+| 2026-12-07 00:23 | 0:20 | 0/0/0 | 1/0/0 | 0/0/0 | 11,027/2,636 | einfracz / qwen3.8-27b | 1 | 0/0 | 1/0 | 0 |
 
 ## Coverage
 

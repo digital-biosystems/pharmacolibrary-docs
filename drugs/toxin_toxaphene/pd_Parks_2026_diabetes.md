@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> Toxaphene exposure, quantified as intensity-weighted lifetime days (IWLD), was associated with incident diabetes; the record reports a relative risk of 1.18 and T1RR of 1.40, while the paper states that ever-use associations showed no monotonic exposure–response trend. The paper does not describe a pharmacodynamic mechanism or provide potency or rate parameters.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Parks_2026`
 - **model family:** `categorical`
 - **driver:** `dose_only`
@@ -51,6 +55,7 @@ Parks CG et al., Pesticides associated with incident dia…, Environment interna
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

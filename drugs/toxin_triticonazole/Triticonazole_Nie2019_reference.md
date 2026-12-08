@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The triticonazole record was refused because R-(-)- AUC was 3.5 times higher, an exposure measure rather than a kinetic parameter.
 
 <div class="pk-model-meta" hidden drug="Triticonazole" model-id="Triticonazole_Nie2019_reference" status="rejected" stale="false" population="rats" measured-compound="R-(-)-" parameterization="mechanistic" topology="1C"></div>
 
@@ -51,7 +51,13 @@ Nie J, Yaro P, He K, Zeng S. Development of a novel LC-MS/MS method for quantita
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**The triticonazole record was refused because R-(-)- AUC was 3.5 times higher, an exposure measure rather than a kinetic parameter.**
+
+For R-(-)-, the abstract reports AUC as 3.5 times higher and Cmax as 3.6 times higher. The record was built from the abstract alone, so these summary statistics stood in for a fitted model; it reports no half-life, rate constant, volume, or clearance. Extracted — R-(-)-: AUC 3.5 times higher, Cmax 3.6 times higher.
+
+<sub>reviewed by gpt-6-luna</sub>
 
 ### All parameter columns
 

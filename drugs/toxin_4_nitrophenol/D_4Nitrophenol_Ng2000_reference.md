@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;4-Nitrophenol&quot;,&quot;href&quot;:&quot;drugs/toxin_4_nitrophenol/&quot;},{&quot;label&quot;:&quot;Ng_2000 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_4Nitrophenol_AbuQare2000_reference&quot;,&quot;label&quot;:&quot;Abu-Qare_2000_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_nitrophenol/D_4Nitrophenol_AbuQare2000_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Nitrophenol_TenBrook2003_reference&quot;,&quot;label&quot;:&quot;TenBrook_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_nitrophenol/D_4Nitrophenol_TenBrook2003_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Nitrophenol_TenBrook2006_reference&quot;,&quot;label&quot;:&quot;TenBrook_2006_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_nitrophenol/D_4Nitrophenol_TenBrook2006_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_4Nitrophenol_TenBrook2003_reference&quot;,&quot;label&quot;:&quot;TenBrook_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_nitrophenol/D_4Nitrophenol_TenBrook2003_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Nitrophenol_TenBrook2006_reference&quot;,&quot;label&quot;:&quot;TenBrook_2006_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_nitrophenol/D_4Nitrophenol_TenBrook2006_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_4Nitrophenol_AbuQare2000_reference&quot;,&quot;label&quot;:&quot;Abu-Qare_2000_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_4_nitrophenol/D_4Nitrophenol_AbuQare2000_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record for 4-nitrophenol lacks a complete kinetic parameter set, omitting hepatic clearance while reporting a formation clearance of 0.51 L/h.
 
 <div class="pk-model-meta" hidden drug="4-Nitrophenol" model-id="D_4Nitrophenol_Ng2000_reference" status="rejected" stale="false" population="rats with right ventricular failure" measured-compound="4-Nitrophenol" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -51,9 +51,13 @@ Ng CY, Ghabrial H, Morgan DJ, Ching MS, Smallwood RA, Angus PW. Right heart fail
 
 ### Reviewer guidance
 
+**The record for 4-nitrophenol lacks a complete kinetic parameter set, omitting hepatic clearance while reporting a formation clearance of 0.51 L/h.**
+
+Built from the abstract alone, the record provides no half-life, volume, or total clearance. The second reader identified hepatic clearance as 1.28 and disputed the 0.51 L/h formation clearance, preferring 1.03 L/h. Extracted — 4 nitrophenol: CLH 0.8 L/h; p-nitrophenyl-beta-D-glucuronide: CLfm 0.51 L/h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has 4-Nitrophenol, the second reading p-nitrophenol; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

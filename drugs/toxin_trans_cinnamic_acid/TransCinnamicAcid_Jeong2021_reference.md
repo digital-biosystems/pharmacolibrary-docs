@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;trans-Cinnamic acid&quot;,&quot;href&quot;:&quot;drugs/toxin_trans_cinnamic_acid/&quot;},{&quot;label&quot;:&quot;Jeong_2021 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;TransCinnamicAcid_Jeong2021_reference&quot;,&quot;label&quot;:&quot;Jeong_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trans_cinnamic_acid/TransCinnamicAcid_Jeong2021_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;TransCinnamicAcid_Ji2015_reference&quot;,&quot;label&quot;:&quot;Ji_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trans_cinnamic_acid/TransCinnamicAcid_Ji2015_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;TransCinnamicAcid_Luo2020_reference&quot;,&quot;label&quot;:&quot;Luo_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trans_cinnamic_acid/TransCinnamicAcid_Luo2020_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;TransCinnamicAcid_Zhang2010_reference&quot;,&quot;label&quot;:&quot;Zhang_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trans_cinnamic_acid/TransCinnamicAcid_Zhang2010_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;TransCinnamicAcid_Ji2015_reference&quot;,&quot;label&quot;:&quot;Ji_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trans_cinnamic_acid/TransCinnamicAcid_Ji2015_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;TransCinnamicAcid_Jeong2021_reference&quot;,&quot;label&quot;:&quot;Jeong_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trans_cinnamic_acid/TransCinnamicAcid_Jeong2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;TransCinnamicAcid_Luo2020_reference&quot;,&quot;label&quot;:&quot;Luo_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trans_cinnamic_acid/TransCinnamicAcid_Luo2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;TransCinnamicAcid_Zhang2010_reference&quot;,&quot;label&quot;:&quot;Zhang_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trans_cinnamic_acid/TransCinnamicAcid_Zhang2010_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # trans-Cinnamic acid — `TransCinnamicAcid_Jeong2021_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> The model does not reproduce the paper's time of the peak (tmax) (paper 1.5, model 4.1); the model does not reproduce the paper's terminal half-life (+3 more).
 
-<div class="pk-model-meta" hidden drug="trans-Cinnamic acid" model-id="TransCinnamicAcid_Jeong2021_reference" status="extracted" stale="false" population="rats" measured-compound="cinnamic acid" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="trans-Cinnamic acid" model-id="TransCinnamicAcid_Jeong2021_reference" status="needs_review" stale="false" population="rats" measured-compound="cinnamic acid" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Jeong SH, Jang JH, Jung DH, Lee GY, Lee YB. Pharmacokinetic Changes According to Single or Multiple Oral Administrations of Socheongryong-Tang to Rats: Presented as a Typical Example of Changes in the Pharmacokinetics Following Multiple Exposures to Herbal Medicines. Pharmaceutics 13(4) (2021).
@@ -33,6 +33,8 @@ Jeong SH, Jang JH, Jung DH, Lee GY, Lee YB. Pharmacokinetic Changes According to
 <figure class="pk-models-diagram"><img src="drugs/toxin_trans_cinnamic_acid/TransCinnamicAcid_Jeong2021_reference/TransCinnamicAcid_Jeong2021_reference.svg" alt="TransCinnamicAcid_Jeong2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="cl_f_cinnamic_acid v_f_cinnamic_acid t1_2z_cinnamic_acid"></div>
 
 | label | parameter | value | unit |
@@ -45,7 +47,7 @@ Jeong SH, Jang JH, Jung DH, Lee GY, Lee YB. Pharmacokinetic Changes According to
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.133). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.133). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,9 +57,13 @@ Jeong SH, Jang JH, Jung DH, Lee GY, Lee YB. Pharmacokinetic Changes According to
 
 ### Reviewer guidance
 
+**The model does not reproduce the paper's time of the peak (tmax) (paper 1.5, model 4.1); the model does not reproduce the paper's terminal half-life (+3 more).**
+
+Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. None of the extracted parameters is trans cinnamic acid's own; they describe cinnamic acid. Extracted — cinnamic acid: CL/F 0.05 L/h/kg, V/F 0.49 L/kg, t1/2z 1.27 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Socheongryong-tang (herbal extract containing trans-cinnamic acid), the second reading trans-Cinnamic acid; it also differs on 12 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -149,6 +155,28 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C9_phys_window_Q27 | pass | clearance within physiological range | 3.5 L/h | ['Jeong_2021:other_prose'] |
 | C9_phys_window_Q76 | pass | volume within physiological range | 34.3 L | ['Jeong_2021:other_prose'] |
 
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable |  | pass | C_central (measured=cinnamic acid) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.133 (2 of 15 compared fields agree, 11 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.133 | cross-check contradicted by a second reader: verdict disputed; agreement 0.133 (2 of 15 compared fields agree, 11 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_cmax | reference | skipped | 1.03 | 0.00194 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 9.96 | 0.00194 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 4.07 | 0.00194 |  | unresolved concentration unit (exp '', sim 'kg/m3') |
+| T1_t_half_terminal | reference | skipped |  | 6.806 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 1.27 | 6.806 | 5.359 | reported 1.27 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.39 | 6.806 | 2.008 | reported 3.39 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.5 | 4.098 | 2.732 | reported 1.5 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.35 | 4.098 | 11.71 | reported 0.35 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.49 | 4.098 | 8.363 | reported 0.49 h→SI vs simulated h |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -169,6 +197,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_trans_cinnamic_acid/TransCinnamicAcid_Jeong2021_reference/TransCinnamicAcid_Jeong2021_reference_matlab_simbio.zip" download>TransCinnamicAcid_Jeong2021_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_trans_cinnamic_acid/TransCinnamicAcid_Jeong2021_reference/TransCinnamicAcid_Jeong2021_reference_sbml.zip" download>TransCinnamicAcid_Jeong2021_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_trans_cinnamic_acid/TransCinnamicAcid_Jeong2021_reference/TransCinnamicAcid_Jeong2021_reference_cellml.zip" download>TransCinnamicAcid_Jeong2021_reference_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

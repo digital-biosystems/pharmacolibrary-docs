@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01D&quot;,&quot;href&quot;:&quot;atc/L01D.md&quot;},{&quot;label&quot;:&quot;doxorubicin&quot;,&quot;href&quot;:&quot;drugs/drug_doxorubicin/&quot;},{&quot;label&quot;:&quot;P\u00e9rez-Blanco_2016 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Doxorubicin_Baldwin1992_dexrazoxane&quot;,&quot;label&quot;:&quot;Baldwin_1992_dexrazoxane&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxorubicin/Doxorubicin_Baldwin1992_dexrazoxane.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Doxorubicin_Luo2019_reference&quot;,&quot;label&quot;:&quot;Luo_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxorubicin/Doxorubicin_Luo2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Doxorubicin_Mody2023_reference&quot;,&quot;label&quot;:&quot;Mody_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxorubicin/Doxorubicin_Mody2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Doxorubicin_Mohmaed2024_reference&quot;,&quot;label&quot;:&quot;Mohmaed_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxorubicin/Doxorubicin_Mohmaed2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Doxorubicin_PrezBlanco2016_reference&quot;,&quot;label&quot;:&quot;P\u00e9rez-Blanco_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxorubicin/Doxorubicin_PrezBlanco2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Doxorubicin_Sallustio2021_reference&quot;,&quot;label&quot;:&quot;Sallustio_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxorubicin/Doxorubicin_Sallustio2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Doxorubicin_Baldwin1992_dexrazoxane&quot;,&quot;label&quot;:&quot;Baldwin_1992_dexrazoxane&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxorubicin/Doxorubicin_Baldwin1992_dexrazoxane.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Doxorubicin_Luo2019_reference&quot;,&quot;label&quot;:&quot;Luo_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxorubicin/Doxorubicin_Luo2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Doxorubicin_Mody2023_reference&quot;,&quot;label&quot;:&quot;Mody_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxorubicin/Doxorubicin_Mody2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Doxorubicin_Mohmaed2024_reference&quot;,&quot;label&quot;:&quot;Mohmaed_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxorubicin/Doxorubicin_Mohmaed2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Doxorubicin_Sallustio2021_reference&quot;,&quot;label&quot;:&quot;Sallustio_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxorubicin/Doxorubicin_Sallustio2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Doxorubicin_Freyer2000_nlmixr2lib&quot;,&quot;label&quot;:&quot;Freyer_2000_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxorubicin/Doxorubicin_Freyer2000_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> cross_check_disputed; x1_cross_check.
+> Kfm has no unit.
 
 <div class="pk-model-meta" hidden drug="doxorubicin" model-id="Doxorubicin_PrezBlanco2016_reference" status="needs_review" stale="false" population="adults with non-Hodgkin&#39;s lymphoma" measured-compound="doxorubicin" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -23,31 +23,29 @@ Pérez-Blanco JS, Santos-Buelga D, Fernández de Gatta MD, Hernández-Rivas JM, 
 
 ## Model
 
-**Structure:** parent–metabolite model: parent with 3 compartment(s); metabolite doxorubicinol: 2 compartment(s); formed from the central compartment; oral dose — template `PK_3M_9C`.  
+**Structure:** parent + metabolite; no model was built for this record.  
 **Parameterization:** mechanistic.  
 **Parameters:** 11 extracted.  
-**Availability:** Model and browser simulation available in **Models** and **Simulation**.
-
-<figure class="pk-models-diagram"><img src="drugs/drug_doxorubicin/Doxorubicin_PrezBlanco2016_reference/Doxorubicin_PrezBlanco2016_reference.svg" alt="Doxorubicin_PrezBlanco2016_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
+**Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_doxorubicin v1_doxorubicin q_doxorubicin v2_doxorubicin q3_doxorubicin v3_doxorubicin v1_doxorubicinol cl_doxorubicinol clfm_doxorubicinol v2_doxorubicinol q_doxorubicinol"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_doxorubicin v1_doxorubicin q_doxorubicin v2_doxorubicin q3_doxorubicin v3_doxorubicin v1_doxorubicinol cl_doxorubicinol kfm_doxorubicinol v2_doxorubicinol q_doxorubicinol"></div>
 
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
-| CL (l h⁻¹) | CL | 63.4 | l h⁻¹ | 22.3 (None% RSE) |
+| CL (l h⁻¹) | CL | 62.4 | l h⁻¹ | 22.9 (None% RSE) |
 | V₁ (l) | V1 | 17.7 | l |  |
-| Q₂ (l h⁻¹) | Q | 52.4 | l h⁻¹ | 64.1 (None% RSE) |
+| Q₂ (l h⁻¹) | Q | 50.7 | l h⁻¹ | 64.1 (None% RSE) |
 | V₂ (l) | V2 | 1830 | l |  |
-| Q₃ (l h⁻¹) | Q3 | 29.9 | l h⁻¹ | 28.2 (None% RSE) |
-| V₃ (l) | V3 | 71.0 | l |  |
+| Q₃ (l h⁻¹) | Q3 | 28.4 | l h⁻¹ | 28.2 (None% RSE) |
+| V₃ (l) | V3 | 71 | l |  |
 | V₄ (l) | V1 | 79.8 | l |  |
-| CLm (l h⁻¹) | CL | 37.0 | l h⁻¹ |  |
-| Fr | CLfm | 0.232 | L/h |  |
+| CLm (l h⁻¹) | CL | 26.8 | l h⁻¹ |  |
+| Fr | kfm | 0.22 |  |  |
 | V₅ (l) | V2 | 653 | l |  |
-| Q₅ (l h⁻¹) | Q | 468.6 | l h⁻¹ |  |
+| Q₅ (l h⁻¹) | Q | 424 | l h⁻¹ |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxorubicin/Doxorubicin_PrezBlanco2016_reference/Doxorubicin_PrezBlanco2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -63,29 +61,29 @@ Pérez-Blanco JS, Santos-Buelga D, Fernández de Gatta MD, Hernández-Rivas JM, 
 
 ### Reviewer guidance
 
-**cross_check_disputed; x1_cross_check.**
+**Kfm has no unit.**
 
-Extracted — doxorubicin: CL 63.4 l h⁻¹, V1 17.7 l, Q 52.4 l h⁻¹, V2 1.83e+03 l, Q3 29.9 l h⁻¹, V3 71 l; doxorubicinol: V1 79.8 l, CL 37 l h⁻¹, CLfm 0.232 L/h, V2 653 l, Q 469 l h⁻¹.
+Without a unit the value cannot be converted, so the model cannot use it. Extracted — doxorubicin: CL 62.4 l h⁻¹, V1 17.7 l, Q 50.7 l h⁻¹, V2 1.83e+03 l, Q3 28.4 l h⁻¹, V3 71 l; doxorubicinol: V1 79.8 l, CL 26.8 l h⁻¹, kfm 0.22, V2 653 l, Q 424 l h⁻¹.
 
 A second, independent reading of the paper (`kimi-k3.1-pro`) disagrees on `parameters[fr].parameter_id`: this record has Q370, the second reading Q45. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source | IIV |
 |---|---|---|---|---|---|---|---|---|---|
-| CL (l h⁻¹) | `Q22` · CL | 63.4 | l h⁻¹ | 1.761e-05 | m3/s | l/h | exact (1) | Pérez-Blanco_2016_table_p5_1:row0:col1, Pérez-Blanco_2016_table_p5_1:row0:col4, Pérez-Blanco_2016_table_p5_1:row0:col5 | 22.3 (None% RSE) |
+| CL (l h⁻¹) | `Q22` · CL | 62.4 | l h⁻¹ | 1.733e-05 | m3/s | l/h | exact (1) | Pérez-Blanco_2016_table_p5_1:row0:col1, Pérez-Blanco_2016_table_p5_1:row0:col4, Pérez-Blanco_2016_table_p5_1:row0:col5 | 22.9 (None% RSE) |
 | V₁ (l) | `Q63` · V1 | 17.7 | l | 0.0177 | m3 | l | exact (1) | Pérez-Blanco_2016_table_p5_1:row1:col1, Pérez-Blanco_2016_table_p5_1:row1:col4 |  |
-| Q₂ (l h⁻¹) | `Q30` · Q | 52.4 | l h⁻¹ | 1.456e-05 | m3/s | l/h | special_case (0.95) | Pérez-Blanco_2016_table_p5_1:row2:col1, Pérez-Blanco_2016_table_p5_1:row2:col4, Pérez-Blanco_2016_table_p5_1:row2:col5 | 64.1 (None% RSE) |
+| Q₂ (l h⁻¹) | `Q30` · Q | 50.7 | l h⁻¹ | 1.408e-05 | m3/s | l/h | special_case (0.95) | Pérez-Blanco_2016_table_p5_1:row2:col1, Pérez-Blanco_2016_table_p5_1:row2:col4, Pérez-Blanco_2016_table_p5_1:row2:col5 | 64.1 (None% RSE) |
 | V₂ (l) | `Q64` · V2 | 1830 | l | 1.83 | m3 | l | exact (1) | Pérez-Blanco_2016_table_p5_1:row3:col1, Pérez-Blanco_2016_table_p5_1:row3:col4 |  |
-| Q₃ (l h⁻¹) | `Q308` · Q3 | 29.9 | l h⁻¹ | 8.306e-06 | m3/s | l/h | exact (1) | Pérez-Blanco_2016_table_p5_1:row4:col1, Pérez-Blanco_2016_table_p5_1:row4:col4, Pérez-Blanco_2016_table_p5_1:row4:col5 | 28.2 (None% RSE) |
-| V₃ (l) | `Q77` · V3 | 71.0 | l | 0.071 | m3 | l | exact (1) | Pérez-Blanco_2016_table_p5_1:row5:col1, Pérez-Blanco_2016_table_p5_1:row5:col4 |  |
+| Q₃ (l h⁻¹) | `Q308` · Q3 | 28.4 | l h⁻¹ | 7.889e-06 | m3/s | l/h | exact (1) | Pérez-Blanco_2016_table_p5_1:row4:col1, Pérez-Blanco_2016_table_p5_1:row4:col4, Pérez-Blanco_2016_table_p5_1:row4:col5 | 28.2 (None% RSE) |
+| V₃ (l) | `Q77` · V3 | 71 | l | 0.071 | m3 | l | exact (1) | Pérez-Blanco_2016_table_p5_1:row5:col1, Pérez-Blanco_2016_table_p5_1:row5:col4 |  |
 | V₄ (l) | `Q63` · V1 | 79.8 | l | 0.0798 | m3 | l | exact (1) | Pérez-Blanco_2016_table_p5_1:row6:col1, Pérez-Blanco_2016_table_p5_1:row6:col4 |  |
-| CLm (l h⁻¹) | `Q22` · CL | 37.0 | l h⁻¹ | 1.028e-05 | m3/s | l/h | exact (1) | Pérez-Blanco_2016_table_p5_1:row7:col1, Pérez-Blanco_2016_table_p5_1:row7:col4, Pérez-Blanco_2016_table_p5_1:row7:col5 |  |
-| Fr | `Q370` · CLfm | 0.232 | L/h | 6.444e-08 | m3/s | L/h | exact (1) | Pérez-Blanco_2016_table_p5_1:row8:col1, Pérez-Blanco_2016_table_p5_1:row8:col4, Pérez-Blanco_2016_table_p5_1:row8:col5 |  |
+| CLm (l h⁻¹) | `Q22` · CL | 26.8 | l h⁻¹ | 7.444e-06 | m3/s | l/h | exact (1) | Pérez-Blanco_2016_table_p5_1:row7:col1, Pérez-Blanco_2016_table_p5_1:row7:col4, Pérez-Blanco_2016_table_p5_1:row7:col5 |  |
+| Fr | `Q305` · kfm | 0.22 |  |  |  |  | exact (1) | Pérez-Blanco_2016_table_p5_1:row8:col1, Pérez-Blanco_2016_table_p5_1:row8:col4, Pérez-Blanco_2016_table_p5_1:row8:col5 |  |
 | V₅ (l) | `Q64` · V2 | 653 | l | 0.653 | m3 | l | exact (1) | Pérez-Blanco_2016_table_p5_1:row9:col1, Pérez-Blanco_2016_table_p5_1:row9:col4 |  |
-| Q₅ (l h⁻¹) | `Q30` · Q | 468.6 | l h⁻¹ | 0.0001302 | m3/s | l/h | exact (1) | Pérez-Blanco_2016_table_p5_1:row10:col1, Pérez-Blanco_2016_table_p5_1:row10:col4, Pérez-Blanco_2016_table_p5_1:row10:col5 |  |
+| Q₅ (l h⁻¹) | `Q30` · Q | 424 | l h⁻¹ | 0.0001178 | m3/s | l/h | exact (1) | Pérez-Blanco_2016_table_p5_1:row10:col1, Pérez-Blanco_2016_table_p5_1:row10:col4, Pérez-Blanco_2016_table_p5_1:row10:col5 |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -97,7 +95,6 @@ A second, independent reading of the paper (`kimi-k3.1-pro`) disagrees on `param
 **Interpretation flags:**
 - compound tags: 2 row(s) → doxorubicinol (m_suffix 2)
 - competing summary columns for 'CL (l h⁻¹)'; not population strata
-- column 'rep (%)' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - competing summary columns for 'V₁ (l)'; not population strata
 - competing summary columns for 'Q₂ (l h⁻¹)'; not population strata
 - competing summary columns for 'V₂ (l)'; not population strata
@@ -116,13 +113,18 @@ A second, independent reading of the paper (`kimi-k3.1-pro`) disagrees on `param
 - competing summary columns for 'IIVQ5 (%)'; not population strata
 - competing summary columns for 'IIVResidual (%)'; not population strata
 - competing summary columns for 'IIVResidualm (%)'; not population strata
-- implicit units: 'Fr' → L/h (from the popPK convention: "The table caption defines 'F m' as the 'conversion rate to DOXol' and 'CL m' as clearance. In population PK, formation c")
+- dropped unlinked row (NIL): 'Leukopenia' — extend the ontology if this is a real PK parameter (source ['Pérez-Blanco_2016_table_2:row1:col6', 'Pérez-Blanco_2016_table_2:row1:col9', 'Pérez-Blanco_2016_table_2:row1:col11'])
+- dropped unlinked row (NIL): 'Neutropenia' — extend the ontology if this is a real PK parameter (source ['Pérez-Blanco_2016_table_2:row2:col6', 'Pérez-Blanco_2016_table_2:row2:col9', 'Pérez-Blanco_2016_table_2:row2:col11'])
+- dropped unlinked row (NIL): 'Leucocyte count (10' — extend the ontology if this is a real PK parameter (source ['Pérez-Blanco_2016_table_2:row6:col9', 'Pérez-Blanco_2016_table_2:row6:col11', 'Pérez-Blanco_2016_table_2:row8:col9', 'Pérez-Blanco_2016_table_2:row8:col11'])
+- dropped unlinked row (NIL): 'Neutrophil count (10' — extend the ontology if this is a real PK parameter (source ['Pérez-Blanco_2016_table_2:row7:col9', 'Pérez-Blanco_2016_table_2:row7:col11', 'Pérez-Blanco_2016_table_2:row9:col9', 'Pérez-Blanco_2016_table_2:row9:col11'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=doxorubicin
-- edge doxorubicin → doxorubicinol: 'Kfm' (Q305) relinked to Q370, the formation parameter the metabolite carries
 - template fit: PK_3M_9C — formed from central; parent 3, metabolites [2]
 - status held at "Needs review" — not promoted
-- base model from table(s) without population columns (Pérez-Blanco_2016:results_prose, Pérez-Blanco_2016_table_p5_1); populations a u c m (mg h l, a u c total (ng ml kept as separate records
 - row roles (LLM): model_class=compartmental; 23/23 row label(s) assigned, 28 linked by role; re-tagged parent→doxorubicinol ×24
+- molar mass: PubChem entry choice failed (JSONDecodeError)
+- molar mass: none of 1 PubChem candidate(s) is 'doxorubicinol' (LLM) — left in mass units
+- molar mass: none found for 'doxorubicinol' — its concentrations stay mass-only
+- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - table Pérez-Blanco_2016_table_p5_1: competing_summary_estimates
@@ -170,36 +172,20 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Pérez-Blanco_2016_table_p5_1:row2:col1', 'Pérez-Blanco_2016_table_p5_1:row2:col4', 'Pérez-Blanco_2016_table_p5_1:row2:col5'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Pérez-Blanco_2016_table_p5_1:row10:col1', 'Pérez-Blanco_2016_table_p5_1:row10:col4', 'Pérez-Blanco_2016_table_p5_1:row10:col5'] |
 | C5_dimension_Q308 | pass | [length] ** 3 / [time] |  | ['Pérez-Blanco_2016_table_p5_1:row4:col1', 'Pérez-Blanco_2016_table_p5_1:row4:col4', 'Pérez-Blanco_2016_table_p5_1:row4:col5'] |
-| C5_dimension_Q370 | pass | [length] ** 3 / [time] |  | ['Pérez-Blanco_2016_table_p5_1:row8:col1', 'Pérez-Blanco_2016_table_p5_1:row8:col4', 'Pérez-Blanco_2016_table_p5_1:row8:col5'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Pérez-Blanco_2016_table_p5_1:row1:col1', 'Pérez-Blanco_2016_table_p5_1:row1:col4'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Pérez-Blanco_2016_table_p5_1:row6:col1', 'Pérez-Blanco_2016_table_p5_1:row6:col4'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Pérez-Blanco_2016_table_p5_1:row3:col1', 'Pérez-Blanco_2016_table_p5_1:row3:col4'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Pérez-Blanco_2016_table_p5_1:row9:col1', 'Pérez-Blanco_2016_table_p5_1:row9:col4'] |
 | C5_dimension_Q77 | pass | [length] ** 3 |  | ['Pérez-Blanco_2016_table_p5_1:row5:col1', 'Pérez-Blanco_2016_table_p5_1:row5:col4'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 63.4 | ['Pérez-Blanco_2016_table_p5_1:row0:col1', 'Pérez-Blanco_2016_table_p5_1:row0:col4', 'Pérez-Blanco_2016_table_p5_1:row0:col5'] |
+| C5_unit_missing_Q305 | fail | 1 / [time] |  | ['Pérez-Blanco_2016_table_p5_1:row8:col1', 'Pérez-Blanco_2016_table_p5_1:row8:col4', 'Pérez-Blanco_2016_table_p5_1:row8:col5'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 62.4 | ['Pérez-Blanco_2016_table_p5_1:row0:col1', 'Pérez-Blanco_2016_table_p5_1:row0:col4', 'Pérez-Blanco_2016_table_p5_1:row0:col5'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 63.4 L/h | ['Pérez-Blanco_2016_table_p5_1:row0:col1', 'Pérez-Blanco_2016_table_p5_1:row0:col4', 'Pérez-Blanco_2016_table_p5_1:row0:col5'] |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 37 L/h | ['Pérez-Blanco_2016_table_p5_1:row7:col1', 'Pérez-Blanco_2016_table_p5_1:row7:col4', 'Pérez-Blanco_2016_table_p5_1:row7:col5'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 62.4 L/h | ['Pérez-Blanco_2016_table_p5_1:row0:col1', 'Pérez-Blanco_2016_table_p5_1:row0:col4', 'Pérez-Blanco_2016_table_p5_1:row0:col5'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 26.8 L/h | ['Pérez-Blanco_2016_table_p5_1:row7:col1', 'Pérez-Blanco_2016_table_p5_1:row7:col4', 'Pérez-Blanco_2016_table_p5_1:row7:col5'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 17.7 L | ['Pérez-Blanco_2016_table_p5_1:row1:col1', 'Pérez-Blanco_2016_table_p5_1:row1:col4'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 79.8 L | ['Pérez-Blanco_2016_table_p5_1:row6:col1', 'Pérez-Blanco_2016_table_p5_1:row6:col4'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 1.83e+03 L | ['Pérez-Blanco_2016_table_p5_1:row3:col1', 'Pérez-Blanco_2016_table_p5_1:row3:col4'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 653 L | ['Pérez-Blanco_2016_table_p5_1:row9:col1', 'Pérez-Blanco_2016_table_p5_1:row9:col4'] |
-
-**Reviewer per-scenario checks:**
-
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_metabolite_built[doxorubicinol] | pass | own V, CL and formation clearance &gt; 0 | {'V': 0.0798, 'CL': 1.0277777777777777e-05, 'formation': 6.444444444444445e-08} |  | doxorubicinol = compartment M1 with its own numbers |
-| T3_metabolite_output[doxorubicinol] | pass |  | 8.04e-08 |  | C_M1 (doxorubicinol) must rise above 0 when the parent is dosed |
-| T3_molar_mass[doxorubicinol] | pass |  | {'MW': 0.5435193, 'MW_m1': 0.545541} |  | formation is molecule-for-molecule |
-| T3_output_variable | pass | C_central (measured=doxorubicin) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 8 scholar param(s) emitted or defaulted | 8 covered |  | all structural parameters accounted for |
-| T3_shared_parameters | skipped |  |  |  | parent–metabolite template: every compound has its own slot |
-| T3_topology_template | pass | parent_metabolite_central → PK_3M_9C* | PK_3M_9C |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.938 (30 of 32 compared fields agree); 0 of 2 reader(s) without a contradiction (gpt-oss-120b, kimi-k3.1-pro) | 0.938 | cross-check contradicted by a second reader: verdict disputed; agreement 0.938 (30 of 32 compared fields agree); 0 of 2 reader(s) without a contradiction (gpt-oss-120b, kimi-k3.1-pro) |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -215,78 +201,20 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_doxorubicin/Doxorubicin_PrezBlanco2016_reference/Doxorubicin_PrezBlanco2016_reference_modelica.zip" download>Doxorubicin_PrezBlanco2016_reference_modelica.zip</a> <span class="pk-size">(4.8 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_doxorubicin/Doxorubicin_PrezBlanco2016_reference/Doxorubicin_PrezBlanco2016_reference_fmi.zip" download>Doxorubicin_PrezBlanco2016_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_3M_9C.fmu" download>PK_3M_9C.fmu</a> <span class="pk-size">(1.4 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_doxorubicin/Doxorubicin_PrezBlanco2016_reference/Doxorubicin_PrezBlanco2016_reference_matlab.zip" download>Doxorubicin_PrezBlanco2016_reference_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-fail" title="Cmax and AUC against the .mo run in OpenModelica, tolerance 2 %; Octave: sampling: on this format&#x27;s 180 s output grid the .mo curve gives the same Cmax and AUC">FAIL</span> <span class="pk-check-why">AUC +30.3 % (coarse output grid)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_doxorubicin/Doxorubicin_PrezBlanco2016_reference/Doxorubicin_PrezBlanco2016_reference_sbml.zip" download>Doxorubicin_PrezBlanco2016_reference_sbml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-fail" title="Cmax and AUC against the .mo run in OpenModelica, tolerance 2 %; SBML: sampling: on this format&#x27;s 173 s output grid the .mo curve gives the same Cmax and AUC">FAIL</span> <span class="pk-check-why">AUC +28.1 % (coarse output grid)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_doxorubicin/Doxorubicin_PrezBlanco2016_reference/Doxorubicin_PrezBlanco2016_reference_cellml.zip" download>Doxorubicin_PrezBlanco2016_reference_cellml.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_3M_9C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-01).</p>
+<p>No model archives available.</p>
 </div></div>
-
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | dosing | `F` | 1 | 1 |
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminMass` | 0 | kg |
-| input | model | `CL1` | 1.755e-05 | m3/s |
-| input | model | `CLm1` | 1.028e-05 | m3/s |
-| input | model | `MW` | 0.5435 |  |
-| input | model | `MW_m1` | 0.5455 |  |
-| input | model | `Vd1` | 0.0177 |  |
-| input | model | `Vd1m1` | 0.0798 | m3 |
-| input | model | `Vd2` | 1.83 |  |
-| input | model | `Vd2m1` | 0.653 |  |
-| input | model | `Vd3` | 0.071 |  |
-| input | model | `infusionDuration` | 600 |  |
-| input | model | `infusionMass` | 1e-05 |  |
-| input | model | `q12` | 1.456e-05 |  |
-| input | model | `q13` | 8.306e-06 |  |
-| input | model | `q1_m11` | 6.444e-08 | m3/s |
-| input | model | `q21` | 1.456e-05 |  |
-| input | model | `q31` | 8.306e-06 |  |
-| input | model | `qm11_m12` | 0.0001302 |  |
-| input | model | `qm12_m11` | 0.0001302 |  |
-| output | concentration | `central.C` |  | kg/m3 |
-| output | concentration | `C_M1` |  | kg/m3 |
-
-## Tested with
-
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_3M_9C`, compiled by OpenModelica Compiler OpenModelica 1.26.7.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- Parent–metabolite exports (MATLAB, SBML, CellML) are checked against OpenModelica, Octave and roadrunner to 1e-5 in the generator's test suite (`test/test_three_m_formats.py`).
-
-## How to cite
-
-**Source paper** (the parameters are its): Pérez-Blanco JS, Santos-Buelga D, Fernández de Gatta MD, Hernández-Rivas JM, Martín A, García MJ. Population pharmacokinetics of doxorubicin and doxorubicinol in patients diagnosed with non-Hodgkin's lymphoma. British journal of clinical pharmacology 82(6):1517–1527 (2016). [doi:10.1111/bcp.13070](https://doi.org/10.1111/bcp.13070)
-
-**This record:** Pharmacolibrary, model `Doxorubicin_PrezBlanco2016_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_doxorubicin/Doxorubicin_PrezBlanco2016_reference>
-
-```bibtex
-@misc{pharmacolibrary_DoxorubicinPrezBlanco2016reference,
-  title  = {{Pharmacolibrary model Doxorubicin_PrezBlanco2016_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_doxorubicin/Doxorubicin_PrezBlanco2016_reference},
-  note   = {Parameters from doi:10.1111/bcp.13070},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: intravenous** — 10 mg infusion over 10 min into the parent central compartment, single dose. _The paper's dose was not captured; the simulator's default is used._
-
-<dbs-fmusim paramsurl="drugs/drug_doxorubicin/Doxorubicin_PrezBlanco2016_reference/Doxorubicin_PrezBlanco2016_reference_params.json" metaurl="assets/fmu/PK_3M_9C.vr.json" wasmurl="assets/fmu/PK_3M_9C.js" controlsurl="drugs/drug_doxorubicin/Doxorubicin_PrezBlanco2016_reference/Doxorubicin_PrezBlanco2016_reference_sim_controls.json"></dbs-fmusim>
-
-<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_3M_9C` · parameters `Doxorubicin_PrezBlanco2016_reference_params.json` · controls `Doxorubicin_PrezBlanco2016_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
+_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
 
 <div class="pk-tab-end"></div>
 

@@ -66,7 +66,7 @@ Dabigatran etexilate is a direct thrombin inhibitor used to treat conditions suc
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 12:38 | 18:18 | 3/6/0 | 5/0/0 | 0/0/0 | 429,894/107,647 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
+| 2026-12-07 11:53 | 0:01 | 3/6/0 | 5/0/0 | 0/0/0 | 1,492/87 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
 
 ## Coverage
 
@@ -77,18 +77,13 @@ Dabigatran etexilate is a direct thrombin inhibitor used to treat conditions suc
 
 ## Full-text requests
 
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Lehr_2012.pdf` | Lehr T et al., Dabigatran etexilate in atrial fibrilla…, Journal of clinical pharmac… (2012) | popPK | 10 | [10.1177/0091270011417716](https://doi.org/10.1177/0091270011417716) | [21956604](https://pubmed.ncbi.nlm.nih.gov/21956604) | The study uses a population PK model for dabigatran etexilate, but the specific numeric parameter values are not present in the provided text. |
-| `Liesenfeld_2011.pdf` | Liesenfeld KH et al., Population pharmacokinetic analysis of…, Journal of thrombosis and h… (2011) | popPK | 10 | [10.1111/j.1538-7836.2011.04498.x](https://doi.org/10.1111/j.1538-7836.2011.04498.x) | [21972820](https://pubmed.ncbi.nlm.nih.gov/21972820) | The paper describes a population PK model for dabigatran, but specific numeric parameter values are not present in the provided abstract text. |
-| `Trocóniz_2007.pdf` | Trocóniz IF et al., Population pharmacokinetic analysis of…, Journal of clinical pharmac… (2007) | popPK | 10 | [10.1177/0091270006297228](https://doi.org/10.1177/0091270006297228) | [17322149](https://pubmed.ncbi.nlm.nih.gov/17322149) | The paper is a population PK study of dabigatran etexilate's active metabolite, and typical parameter values for CL/F and covariate effects are explicitly reported in the abstract. |
-| `Dansirikul_2012.pdf` | Dansirikul C et al., A combined pharmacometric analysis of d…, Thrombosis and haemostasis (2012) | popPK | 9 | [10.1160/TH11-09-0656](https://doi.org/10.1160/TH11-09-0656) | [22398858](https://pubmed.ncbi.nlm.nih.gov/22398858) | The paper is a population PK study of dabigatran etexilate, but the specific quantitative parameter values (CL, V, etc.) are not present in the provided evidence text. |
-| `Ollier_2015.pdf` | Ollier E et al., In vitro and in vivo evaluation of drug…, Fundamental & clinical phar… (2015) | popPK | 9 | [10.1111/fcp.12154](https://doi.org/10.1111/fcp.12154) | [26392328](https://pubmed.ncbi.nlm.nih.gov/26392328) | The study reports a population PK model for dabigatran etexilate in humans, but the specific numeric parameter values are not present in the provided evidence text. |
-| `Kumar_2017.pdf` | Kumar P et al., Differential Influence of the Antiretro…, Antimicrobial agents and ch… (2017) | popPK | 5 | [10.1128/AAC.01201-17](https://doi.org/10.1128/AAC.01201-17) | [28848011](https://pubmed.ncbi.nlm.nih.gov/28848011) | The study reports relative changes in exposure (AUC, Cmax) and half-life due to drug interactions, but does not provide absolute quantitative disposition parameters (like specific CL or V values) for dabigatran etexilate in a standalone PK model context. |
+| `Lang_2021_PAGE.pdf` | Jennifer Lang et al., Reduced physiologically-based pharmacok…, PAGE (2021) | popPK | 9 |  |  | The paper describes a PBPK model for dabigatran etexilate and reports qualitative descriptions of fit and specific DDI fold-increase ratios, but does not explicitly list the primary PK parameter values (CL, V, ka, etc.) in the provided text. |
 
-<sub>queue written 2026-10-13 12:27 UTC</sub>
+<sub>queue written 2026-12-07 11:53 UTC</sub>
 
 ## Screened and excluded
 
@@ -97,6 +92,7 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Dansirikul_2012 | relevant | 9 | 0 | The paper is a population PK study of dabigatran etexilate, but the specific quantitative parameter values (CL, V, etc.) are not present in the provided evidence text. |
 | popPK | Halton_2016 | irrelevant | 2 | 0 | The study reports only a single dose-normalized trough concentration and validates an existing adult model, without providing original quantitative PK parameters (CL, V, ka) for the adolescent population. |
 | popPK | Kumar_2017 | irrelevant | 5 | 4 | The study reports relative changes in exposure (AUC, Cmax) and half-life due to drug interactions, but does not provide absolute quantitative disposition parameters (like specific CL or V values) for dabigatran etexilate in a standalone PK model context. |
+| popPK | Lang_2021_PAGE | relevant | 9 | 2 | The paper describes a PBPK model for dabigatran etexilate and reports qualitative descriptions of fit and specific DDI fold-increase ratios, but does not explicitly list the primary PK parameter values (CL, V, ka, etc.) in the provided text. |
 | popPK | Lehr_2012 | relevant | 10 | 0 | The study uses a population PK model for dabigatran etexilate, but the specific numeric parameter values are not present in the provided text. |
 | popPK | Liesenfeld_2006 | irrelevant | 3 | 0 | The study reports pharmacodynamic parameters (aPTT/ECT effects, EC50, slope) rather than pharmacokinetic disposition parameters (CL, V, ka) for dabigatran. |
 | popPK | Liesenfeld_2011 | relevant | 10 | 0 | The paper describes a population PK model for dabigatran, but specific numeric parameter values are not present in the provided abstract text. |

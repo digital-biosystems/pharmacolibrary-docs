@@ -26,6 +26,8 @@ Park YS, Kim SH, Kim YJ, Yang SC, Lee MH, Shaw LM et al. Determination of Azelas
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="auct_azelastine auc_azelastine auc_ext_azelastine cmax_azelastine t1_2z_azelastine kel_azelastine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0-t(ng·h/mL) | AUCt | 26.85 | ng·h/mL |
@@ -34,6 +36,8 @@ Park YS, Kim SH, Kim YJ, Yang SC, Lee MH, Shaw LM et al. Determination of Azelas
 | Cmax(ng/mL) | Cmax | 1.10 | ng/mL |
 | T1/2(h) | t1/2z | 21.4 | h |
 | Ke(h-1) | kel | 0.0324 | h-1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_azelastine/Azelastine_Park2010_test/Azelastine_Park2010_test_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -145,6 +149,7 @@ Park YS, Kim SH, Kim YJ, Yang SC, Lee MH, Shaw LM et al. Determination of Azelas
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_azelastine/Azelastine_Park2010_test/Azelastine_Park2010_test_sbml.zip" download>Azelastine_Park2010_test_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_azelastine/Azelastine_Park2010_test/Azelastine_Park2010_test_cellml.zip" download>Azelastine_Park2010_test_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -195,5 +200,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bazelastine%5D%20Azelastine_Park2010_test&body=Drug%3A%20azelastine%0ARecord%3A%20Azelastine_Park2010_test%0APaper%3A%20Park_2010%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_azelastine/Azelastine_Park2010_test%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bazelastine%5D%20Azelastine_Park2010_test&amp;body=Drug%3A%20azelastine%0ARecord%3A%20Azelastine_Park2010_test%0APaper%3A%20Park_2010%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_azelastine%2FAzelastine_Park2010_test%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 06:23 UTC</sub>

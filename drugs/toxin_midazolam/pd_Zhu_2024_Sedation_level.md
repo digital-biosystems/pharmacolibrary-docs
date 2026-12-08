@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper does not specify the mechanism by which midazolam concentrations in plasma (ng/mL) influence sedation level, nor does it provide any key potency or rate parameters such as EC50, Imax, or kinetic constants.
+> The record associates midazolam plasma concentrations (in ng/mL) with a categorical sedation level response, but no quantitative model parameters (such as IC50 or ke0) are provided. The paper does not state the specific mechanism of action (e.g., production vs. elimination inhibition) or any potency values because no full text is available.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Zhu_2024`
 - **model family:** `categorical`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmidazolam%5D%20pd_Zhu_2024_Sedation_level&body=Drug%3A%20midazolam%0ARecord%3A%20pd_Zhu_2024_Sedation_level%0APaper%3A%20Zhu_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_midazolam/pd_Zhu_2024_Sedation_level%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmidazolam%5D%20pd_Zhu_2024_Sedation_level&amp;body=Drug%3A%20midazolam%0ARecord%3A%20pd_Zhu_2024_Sedation_level%0APaper%3A%20Zhu_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_midazolam%2Fpd_Zhu_2024_Sedation_level%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Midazolam](drugs/toxin_midazolam/)</sub>

@@ -30,7 +30,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 01:21 | 8:50 | 0/0/0 | 0/0/0 | 0/0/0 | 107,961/3,221 | einfracz / qwen3.8-27b | 5 | 1/2 | 4/1 | 0 |
+| 2026-12-07 15:15 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 4,540/98 | einfracz / qwen3.8-27b | 5 | 1/2 | 4/1 | 0 |
 
 ## Coverage
 
@@ -41,11 +41,10 @@ _not available_
 
 ## Full-text requests
 
-_15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_14 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Huntjens_2008.pdf` | Huntjens DR et al., Population pharmacokinetic modelling of…, British journal of pharmaco… (2008) | popPK | 10 | [10.1038/sj.bjp.0707643](https://doi.org/10.1038/sj.bjp.0707643) | [18193075](https://pubmed.ncbi.nlm.nih.gov/18193075) | The paper reports a population PK model for rofecoxib in rats, but the abstract only provides qualitative outcomes (exposure increase %) and does not list specific numeric parameter values like CL, V, or Q. |
 | `Doret_2002.pdf` | Doret M et al., In vitro study of tocolytic effect of r…, BJOG : an international jou… (2002) | pd | 4 | [10.1111/j.1471-0528.2002.01518.x](https://doi.org/10.1111/j.1471-0528.2002.01518.x) | [12269693](https://www.ncbi.nlm.nih.gov/pubmed/12269693) | metadata signals extractable PD data (EC50) |
 | `Rodrigues_2005.pdf` | Rodrigues AD, Impact of CYP2C9 genotype on pharmacoki…, Drug metabolism and disposi… (2005) | pgx | 8 | [10.1124/dmd.105.006452](https://doi.org/10.1124/dmd.105.006452) | [16118328](https://www.ncbi.nlm.nih.gov/pubmed/16118328) | metadata signals extractable PGX data (CYP2C9, PK/PD-context) |
 | `Werner_2002.pdf` | Werner U et al., Investigation of the pharmacokinetics o…, Biomedical chromatography :… (2002) | pgx | 8 | [10.1002/bmc.115](https://doi.org/10.1002/bmc.115) | [11816012](https://www.ncbi.nlm.nih.gov/pubmed/11816012) | metadata signals extractable PGX data (CYP2C9, PK/PD-context) |
@@ -61,7 +60,7 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Jarrar_2020.pdf` | Jarrar YB et al., Inhibition of 20-hydroxyeicosatetraenoi…, Prostaglandins, leukotriene… (2020) | pgx | 5 | [10.1016/j.plefa.2020.102055](https://doi.org/10.1016/j.plefa.2020.102055) | [31999978](https://www.ncbi.nlm.nih.gov/pubmed/31999978) | metadata signals extractable PGX data (UGT2B7) |
 | `Zhou_2023.pdf` | Zhou W et al., Genetic polymorphisms of pharmacogenomi…, Functional & integrative ge… (2023) | pgx | 5 | [10.1007/s10142-023-01021-3](https://doi.org/10.1007/s10142-023-01021-3) | [36930384](https://www.ncbi.nlm.nih.gov/pubmed/36930384) | metadata signals extractable PGX data (NAT2) |
 
-<sub>queue written 2026-10-07 01:20 UTC</sub>
+<sub>queue written 2026-12-07 15:15 UTC</sub>
 
 ## Screened and excluded
 
@@ -83,6 +82,7 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Izzo_2009 | not_relevant | 0 | 0 | The paper is a review of herbal drug interactions and mentions rofecoxib in a case report but does not report pharmacogenomic effects (gene variants) on its PK/PD. |
 | PGx | Jarrar_2020 | not_relevant | 0 | 0 | The paper investigates the effect of rofecoxib as an inhibitor of 20-HETE glucuronidation, not the effect of genetic variants on the pharmacokinetics or pharmacodynamics of rofecoxib itself. |
 | PGx | Jogiraju_2021 | not_relevant | 0 | 0 | The paper focuses on tizanidine pharmacokinetics and CYP1A2 drug-drug interactions, not on rofecoxib's PK/PD. |
+| popPK | Kably_2019_PAGE | irrelevant | 1 | 0 | Rofecoxib is used only as a case study drug for validating drug-drug interaction prediction models (MBI), with no population pharmacokinetic parameters reported. |
 | PGx | Karjalainen_2006 | not_relevant | 0 | 0 | The paper investigates the metabolic mechanism of rofecoxib's inhibition of CYP1A2 in vitro, but does not report any genetic variants, genotypes, or phenotypes affecting its pharmacokinetic or pharmacodynamic parameters. |
 | PGx | Karjalainen_2008 | not_relevant | 0 | 0 | The study investigates drug-drug interactions (celecoxib effect on tizanidine) and does not report any pharmacogenomic effects (gene variants) on rofecoxib. |
 | PGx | Karjalainen_2008_2 | not_relevant | 0 | 0 | The paper investigates in vitro CYP1A2 inhibition of rofecoxib to predict drug-drug interactions with tizanidine, rather than a pharmacogenomic effect of a gene variant on rofecoxib's PK/PD parameters. |
@@ -104,5 +104,5 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brofecoxib%5D&body=Drug%3A%20rofecoxib%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_rofecoxib/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brofecoxib%5D&amp;body=Drug%3A%20rofecoxib%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rofecoxib%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

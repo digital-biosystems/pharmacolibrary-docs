@@ -16,7 +16,7 @@ _not available_
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Parkinson_2026_PAGE_QTcF](drugs/drug_opemalirsen/pd_Parkinson_2026_PAGE_QTcF.md) | ΔQTcF ← opemalirsen · direct linear effect | — | Joanna Parkinson et al., Opemalirsen antisense oligonucleotide t…, PAGE (2026) | — |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Åstrand_2026_PAGE_APOL1](drugs/drug_opemalirsen/pd_strand_2026_PAGE_APOL1.md) | APOL1 protein ← opemalirsen · indirect response — drug inhibits the production of APOL1 protein | — | Magnus Åstrand et al., Opemalirsen antisense oligonucleotide t…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Åstrand_2026_PAGE_APOL1](drugs/drug_opemalirsen/pd_strand_2026_PAGE_APOL1.md) | APOL1 protein ← opemalirsen · indirect response — drug inhibits the production of APOL1 protein | — | Magnus Åstrand et al., Opemalirsen antisense oligonucleotide t…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -30,7 +30,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:38 | 0:09 | 0/0/0 | 1/1/0 | 0/0/0 | 6,711/1,376 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 00:38 | 0:09 | 0/0/0 | 2/0/0 | 0/0/0 | 6,711/1,376 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 

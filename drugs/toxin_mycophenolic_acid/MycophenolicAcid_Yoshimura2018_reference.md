@@ -33,6 +33,8 @@ Yoshimura K, Yano I, Yamamoto T, Kawanishi M, Isomoto Y, Yonezawa A et al. Popul
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kabs_mycophenolic_acid fab_mycophenolic_acid cl_mycophenolic_acid v_mycophenolic_acid clm_f_acyl_glucuronide_mpag_acmpag v_acyl_glucuronide_mpag_acmpag k12_mycophenolic_acid cl_acyl_glucuronide_mpag_acmpag equation_variable_mycophenolic_acid"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Ka (h -1 ) | kabs | 1.18 | h -1 | 39.5 |  |
@@ -44,6 +46,8 @@ Yoshimura K, Yano I, Yamamoto T, Kawanishi M, Isomoto Y, Yonezawa A et al. Popul
 | θ K,EHC (h -1 ) | k12 | 0.0635 | h -1 | 23.8 |  |
 | θ CL,AcMPAG (L/h) | CL | 3.17 | L/h | 16.7 |  |
 | Diarrhea on K EHC | equation variable | 0.375 |  | 30.7 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_mycophenolic_acid/MycophenolicAcid_Yoshimura2018_reference/MycophenolicAcid_Yoshimura2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -219,5 +223,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmycophenolic_acid%5D%20MycophenolicAcid_Yoshimura2018_reference&body=Drug%3A%20mycophenolic_acid%0ARecord%3A%20MycophenolicAcid_Yoshimura2018_reference%0APaper%3A%20Yoshimura_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_mycophenolic_acid/MycophenolicAcid_Yoshimura2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmycophenolic_acid%5D%20MycophenolicAcid_Yoshimura2018_reference&amp;body=Drug%3A%20mycophenolic_acid%0ARecord%3A%20MycophenolicAcid_Yoshimura2018_reference%0APaper%3A%20Yoshimura_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_mycophenolic_acid%2FMycophenolicAcid_Yoshimura2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 04:52 UTC</sub>

@@ -42,7 +42,7 @@ Guay DR, Awni WM, Findlay JW, Halstenson CE, Abraham PA, Opsahl JA et al. Pharma
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.056). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--neutral" title="kimi-k3.1-pro, gpt-oss-120b re-read this paper but extracted nothing for this record — no evidence for or against it. Primary extraction retained.">cross-check: no answer</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,8 +55,6 @@ Guay DR, Awni WM, Findlay JW, Halstenson CE, Abraham PA, Opsahl JA et al. Pharma
 **Ka use library defaults, not estimates from this paper; t6_deviations.**
 
 These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — codeine: CLu 11 mL/min/kg, V 3.49 L/kg.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q17: this record has 3.49, the second reading none; it also differs on 16 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -86,36 +84,15 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--neutral">unchecked</span>  
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.056 (1/18 fields) | 17 |
+| `kimi-k3.1-pro` | no answer | – | – (extracted nothing for this record) |
+| `gpt-oss-120b` | no answer | – | – (extracted nothing for this record) |
 
-<details><summary>17 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `values[Q17]` | 3.49 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q19]` | 4.72 | 726 | mismatch |
-| `gpt-oss-120b` | `values[Q22]` | 15.0 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q24]` | 11.0 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q26]` | 1.71 | 1.71 | mismatch |
-| `gpt-oss-120b` | `values[Q32]` | 228 | 228 | mismatch |
-| `gpt-oss-120b` | `values[Q36]` | 2.65 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q40]` |  | 449 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q41]` | 800 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q53]` | 3.9 | 3.90 | mismatch |
-| `gpt-oss-120b` | `values[Q61]` | 3.49 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q74]` | 726 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q75]` | 97 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q79]` | 13.32 | 13.32 | mismatch |
-| `gpt-oss-120b` | `values[Q87]` |  | 97 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q88]` | 4.04 | 1355 | mismatch |
-| `gpt-oss-120b` | `values[Q900]` | 3.49 |  | only_one_extracted |
-
-</details>
+_No second reader extracted anything for this record; it is not cross-checked._
 
 <details class="legend">
 <summary>Cross-check definitions</summary>
@@ -169,11 +146,12 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_codeine/Codeine_Guay1988_reference/Codeine_Guay1988_reference_matlab.zip" download>Codeine_Guay1988_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_codeine/Codeine_Guay1988_reference/Codeine_Guay1988_reference_matlab_simbio.zip" download>Codeine_Guay1988_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_codeine/Codeine_Guay1988_reference/Codeine_Guay1988_reference_sbml.zip" download>Codeine_Guay1988_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_codeine/Codeine_Guay1988_reference/Codeine_Guay1988_reference_cellml.zip" download>Codeine_Guay1988_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_codeine/Codeine_Guay1988_reference/Codeine_Guay1988_reference_cellml.zip" download>Codeine_Guay1988_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-fail" title="Cmax and AUC against the .mo run in OpenModelica, tolerance 2 %; CellML: AttributeError: &#x27;Generator&#x27; object has no attribute &#x27;setProfile&#x27;">FAIL</span> <span class="pk-check-why">run failed</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_codeine/Codeine_Guay1988_reference/Codeine_Guay1988_reference_nlmixr2.zip" download>Codeine_Guay1988_reference_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface

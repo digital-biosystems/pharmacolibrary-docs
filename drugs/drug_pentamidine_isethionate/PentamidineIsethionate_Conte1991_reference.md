@@ -55,7 +55,7 @@ Conte JE. Pharmacokinetics of intravenous pentamidine in patients with normal re
 
 A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — pentamidine isethionate: Cmax 249 ng/ml, CL 268 l/h, t1/2z 29 h, CL_ratio 2.1.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has pentamidine, the second reading pentamidine isethionate; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has pentamidine, the second reading pentamidine_isethionate; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -105,8 +105,8 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | `gpt-oss-120b` | `parameters[plasma clearance]` |  | 268 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[renal clearance-to-plasma clearance ratio]` | 2.1 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[renal clearance-to-plasma clearance ratio]` |  | 2.1 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | pentamidine | pentamidine isethionate | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | pentamidine | pentamidine isethionate | mismatch |
+| `gpt-oss-120b` | `screen.dose_compound` | pentamidine | pentamidine_isethionate | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | pentamidine | pentamidine_isethionate | mismatch |
 
 </details>
 

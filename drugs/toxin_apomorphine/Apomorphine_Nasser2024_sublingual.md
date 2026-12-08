@@ -31,6 +31,8 @@ Nasser A, Gomeni R, Ceresoli-Borroni G, Xie L, Busse GD, Melyan Z et al. Model-b
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_apomorphine v_f_apomorphine kabs_apomorphine k12_apomorphine k21_apomorphine fab_apomorphine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (L/h) | CL/F | 80.7 | L/h |
@@ -39,6 +41,8 @@ Nasser A, Gomeni R, Ceresoli-Borroni G, Xie L, Busse GD, Melyan Z et al. Model-b
 | K12 (h−1) | k12 | 0.613 | h−1 |
 | K21 (h−1) | k21 | 0.0048 | h−1 |
 | F (%) | Fab | 0.206 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_apomorphine/Apomorphine_Nasser2024_sublingual/Apomorphine_Nasser2024_sublingual_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -168,5 +172,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bapomorphine%5D%20Apomorphine_Nasser2024_sublingual&body=Drug%3A%20apomorphine%0ARecord%3A%20Apomorphine_Nasser2024_sublingual%0APaper%3A%20Nasser_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_apomorphine/Apomorphine_Nasser2024_sublingual%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bapomorphine%5D%20Apomorphine_Nasser2024_sublingual&amp;body=Drug%3A%20apomorphine%0ARecord%3A%20Apomorphine_Nasser2024_sublingual%0APaper%3A%20Nasser_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_apomorphine%2FApomorphine_Nasser2024_sublingual%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-12 22:34 UTC</sub>

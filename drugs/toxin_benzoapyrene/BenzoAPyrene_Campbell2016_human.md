@@ -33,6 +33,8 @@ Campbell J, Franzen A, Van Landingham C, Lumpkin M, Crowell S, Meredith C et al.
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kp_benzo_a_pyrene ktr_benzo_a_pyrene clint_benzo_a_pyrene equation_variable_benzo_a_pyrene v_benzo_a_pyrene kuptake_benzo_a_pyrene fab_benzo_a_pyrene vmax_benzo_a_pyrene clm_f_benzo_a_pyrene fm_3_hydroxy_benzo_a_pyrene cl_3_hydroxy_benzo_a_pyrene km_benzo_a_pyrene"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | KDISS1 | Kp | 0.005 | min−1 |
@@ -47,6 +49,8 @@ Campbell J, Franzen A, Van Landingham C, Lumpkin M, Crowell S, Meredith C et al.
 | FRAC3 | fm | 0.185 | – |
 | CLURN3C | CL | 0.029 | L/h/kg |
 | KMLINGPA | Km | 0.725 | nmol/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_benzoapyrene/BenzoAPyrene_Campbell2016_human/BenzoAPyrene_Campbell2016_human_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -257,5 +261,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbenzoapyrene%5D%20BenzoAPyrene_Campbell2016_human&body=Drug%3A%20benzoapyrene%0ARecord%3A%20BenzoAPyrene_Campbell2016_human%0APaper%3A%20Campbell_2016%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_benzoapyrene/BenzoAPyrene_Campbell2016_human%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbenzoapyrene%5D%20BenzoAPyrene_Campbell2016_human&amp;body=Drug%3A%20benzoapyrene%0ARecord%3A%20BenzoAPyrene_Campbell2016_human%0APaper%3A%20Campbell_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_benzoapyrene%2FBenzoAPyrene_Campbell2016_human%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-12 18:34 UTC</sub>

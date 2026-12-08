@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Resiniferatoxin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Resiniferatoxin_Sharma2019_reference&quot;,&quot;label&quot;:&quot;Sharma_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_resiniferatoxin/Resiniferatoxin_Sharma2019_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Resiniferatoxin_Hong2018_reference&quot;,&quot;label&quot;:&quot;Hong_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_resiniferatoxin/Resiniferatoxin_Hong2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Resiniferatoxin_Sharma2019_reference&quot;,&quot;label&quot;:&quot;Sharma_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_resiniferatoxin/Resiniferatoxin_Sharma2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Resiniferatoxin_Hong2018_reference&quot;,&quot;label&quot;:&quot;Hong_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_resiniferatoxin/Resiniferatoxin_Hong2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Resiniferatoxin
 
@@ -31,7 +31,7 @@ Resiniferatoxin (RTX) is a plant toxin and ultrapotent capsaicin analog that occ
 
 ## Start here
 
-> **Sharma_2019_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> rats. [Run it in the simulator](drugs/toxin_resiniferatoxin/Resiniferatoxin_Sharma2019_reference.md?tab=Simulation) · [record](drugs/toxin_resiniferatoxin/Resiniferatoxin_Sharma2019_reference.md)
+> **Sharma_2019_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> rats. [Run it in the simulator](drugs/toxin_resiniferatoxin/Resiniferatoxin_Sharma2019_reference.md?tab=Simulation) · [record](drugs/toxin_resiniferatoxin/Resiniferatoxin_Sharma2019_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -45,7 +45,7 @@ Resiniferatoxin (RTX) is a plant toxin and ultrapotent capsaicin analog that occ
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Sharma_2019_reference](drugs/toxin_resiniferatoxin/Resiniferatoxin_Sharma2019_reference.md) | ▶ model + simulator | 1-compartment, IV | 4 | Sharma PK et al., A sensitive bioanalytical method for qu…, Journal of pharmaceutical a… (2019) | [10.1016/j.jpba.2018.12.024](https://doi.org/10.1016/j.jpba.2018.12.024) |
+| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Sharma_2019_reference](drugs/toxin_resiniferatoxin/Resiniferatoxin_Sharma2019_reference.md) | ▶ model + simulator | 1-compartment, IV | 4 | Sharma PK et al., A sensitive bioanalytical method for qu…, Journal of pharmaceutical a… (2019) | [10.1016/j.jpba.2018.12.024](https://doi.org/10.1016/j.jpba.2018.12.024) |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM popPK screen).">rat</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Hong_2018_reference](drugs/toxin_resiniferatoxin/Resiniferatoxin_Hong2018_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Hong B et al., Effect of Tetrodotoxin Pellets in a Rat…, Marine drugs (2018) | [10.3390/md16060195](https://doi.org/10.3390/md16060195) |
 
 ## Pharmacogenomics (PGx)
@@ -63,6 +63,15 @@ Resiniferatoxin (RTX) is a plant toxin and ultrapotent capsaicin analog that occ
 <summary>PGx field definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=resiniferatoxin).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: FCGR3A (target), IL6 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

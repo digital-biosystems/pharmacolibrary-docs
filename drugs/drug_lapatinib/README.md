@@ -20,13 +20,21 @@ Lapatinib is a dual tyrosine kinase inhibitor used to treat HER2-positive breast
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| lapatinib | parent | 581.058 | C29H26ClFN4O4S | DrugBank | [208908](https://pubchem.ncbi.nlm.nih.gov/compound/208908) | Qi_2023 |
+| lapatinib | parent | 581.058 | C29H26ClFN4O4S | DrugBank | [208908](https://pubchem.ncbi.nlm.nih.gov/compound/208908) | Qi_2023, Wan_2025, Zhang_2011_PAGE_2 |
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Qi_2023 · CL/F</text><circle cx="392.9" cy="30.0" r="4" fill="#ef6c00"><title>Qi_2023 · CL/F: 38 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Zhang_2011_PAGE_2 · CL/F</text><circle cx="401.5" cy="46.0" r="4" fill="#ef6c00"><title>Zhang_2011_PAGE_2 · CL/F: 40.2 L/h</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Qi_2023_reference](drugs/drug_lapatinib/Lapatinib_Qi2023_reference.md) | — | 1-compartment (no model) | 1 | Qi T et al., Dissecting sources of variability in pa…, European journal of pharmac… (2023) | [10.1016/j.ejps.2023.106467](https://doi.org/10.1016/j.ejps.2023.106467) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states fnor, finj1, finj2, finj3, mmp, atp, a…</sub> | [Wan_2025_nlmixr2lib_qsp](drugs/drug_lapatinib/Lapatinib_Wan2025_nlmixr2lib_qsp.md) | — | nonlinear / manual (no model) | 0 | Wan (2025) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q88 — no SI value to build from</sub> | [Zhang_2011_PAGE_2_reference](drugs/drug_lapatinib/Lapatinib_Zhang2011_reference.md) | — | 2-compartment (no model) | 6 | Jianping Zhang et al., Population Pharmacokinetics of Lapatini…, PAGE (2011) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Rezai_2011_reference](drugs/drug_lapatinib/Lapatinib_Rezai2011_reference.md) | — | 1-compartment (no model) | 0 | Rezai K et al., Pharmacokinetic evaluation of the vinor…, Cancer chemotherapy and pha… (2011) | [10.1007/s00280-011-1650-8](https://doi.org/10.1007/s00280-011-1650-8) |
 
 ## Pharmacodynamics (PD)
@@ -53,6 +61,27 @@ Lapatinib is a dual tyrosine kinase inhibitor used to treat HER2-positive breast
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=lapatinib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor, `ABCG2` transport | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor, `ABCG2` transport | DrugBank actor |
+| distribution | mammary gland | `ABCG2` transport | PGx paper |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor, `ABCG2` transport | DrugBank actor |
+| metabolism | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | kidney | `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `CYP2C19` substrate, `CYP2C8` inhibitor/substrate, `CYP3A4` inhibitor/substrate, `CYP3A5` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `CYP3A5` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor, `ABCG2` transport | DrugBank actor |
+
+<sub>Actors without a tissue in the table: EEF2K (inhibitor), EGFR (target), ERBB2 (target), TAP1 (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -65,13 +94,13 @@ Lapatinib is a dual tyrosine kinase inhibitor used to treat HER2-positive breast
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 02:02 | 0:05 | 1/1/0 | 5/0/0 | 0/0/2 | 4,165/180 | einfracz / qwen3.8-27b | 33 | 8/18 | 30/3 | 0 |
+| 2026-12-08 03:15 | 0:02 | 3/1/0 | 5/0/0 | 0/0/2 | 2,011/148 | einfracz / qwen3.8-27b | 33 | 8/18 | 30/3 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 408 matched, 108 returned
-- **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **screened:** 3  ·  **relevant:** 3
+- **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -182,6 +211,8 @@ Lapatinib is a dual tyrosine kinase inhibitor used to treat HER2-positive breast
 | popPK | Puvanenthiran_2016 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological investigation of cancer cell sensitivity (IC50 values) and does not report population pharmacokinetic parameters like clearance or volume for lapatinib. |
 | PGx | Puvanenthiran_2016 | not_relevant | 0 | 0 | The paper investigates the sensitivity of ovarian cancer cell lines to lapatinib based on protein expression (CD44, HER2) and does not report any pharmacogenomic effects of gene variants on PK or PD parameters. |
 | PGx | Radic-Sarikas_2017 | not_relevant | 0 | 0 | The study examines lapatinib inhibition of ABCB1 and its effect on intracellular YM155, not a genetic effect on a lapatinib PK or PD parameter. |
+| popPK | Reddy_2017_ACoP | irrelevant | 4 | 0 | Lapatinib is one of eight TKIs used in a PBPK modeling study focused on brain/CSF distribution, and no specific quantitative PK parameters (CL, V, etc.) for lapatinib are provided in the evidence. |
+| PGx | Reddy_2017_ACoP | not_relevant | 0 | 0 | The paper reports PK predictions using a PBPK model based on transporter expression (P-gp/BCRP) and passive permeability, but does not investigate specific gene variants or genotypes affecting these parameters. |
 | PGx | Rezai_2011 | not_relevant | 0 | 0 | The study evaluates pharmacokinetics and non-genetic covariates (body weight, platelets) or drug interactions, with no mention of gene variants or pharmacogenomics. |
 | popPK | Rocha-Lima_2007 | irrelevant | 0 | 0 | This is a clinical review of EGFR-targeted therapies that mentions lapatinib but provides no quantitative pharmacokinetic parameters or data for the drug. |
 | PGx | Rocha-Lima_2007 | not_relevant | 0 | 0 | The paper is a general review of EGFR-targeted therapies including lapatinib and does not report specific pharmacogenomic effects on PK or PD parameters. |
@@ -236,4 +267,4 @@ Lapatinib is a dual tyrosine kinase inhibitor used to treat HER2-positive breast
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blapatinib%5D&amp;body=Drug%3A%20lapatinib%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lapatinib%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-24 01:59 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-08 02:23 UTC</sub>

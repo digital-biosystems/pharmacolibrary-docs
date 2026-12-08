@@ -21,7 +21,7 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--red">Rejected</span> | [McLaughlin_2026_PAGE_SPD](drugs/drug_axicabtagene_ciloleucel/pd_McLaughlin_2026_PAGE_SPD.md) | sum of the product of diameters ← axicabtagene_ciloleucel · disease-progression model | — | Anna Mc Laughlin et al., A MECHANISM-BASED PARSIMONIOUS CAR-T CE…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [McLaughlin_2026_PAGE_SPD](drugs/drug_axicabtagene_ciloleucel/pd_McLaughlin_2026_PAGE_SPD.md) | sum of the product of diameters ← axicabtagene_ciloleucel · disease-progression model | — | Anna Mc Laughlin et al., A MECHANISM-BASED PARSIMONIOUS CAR-T CE…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -35,7 +35,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 23:36 | 0:07 | 0/0/0 | 0/1/0 | 0/0/0 | 8,066/1,402 | einfracz / qwen3.8-27b | 6 | 0/4 | 6/0 | 0 |
+| 2026-12-06 23:36 | 0:07 | 0/0/0 | 1/0/0 | 0/0/0 | 8,066/1,402 | einfracz / qwen3.8-27b | 6 | 0/4 | 6/0 | 0 |
 
 ## Coverage
 

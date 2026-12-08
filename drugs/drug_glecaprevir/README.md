@@ -26,7 +26,8 @@ Glecaprevir is a direct-acting antiviral drug used to treat chronic hepatitis C.
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: Cl, Vd, Tlag left at base-class defaults</sub> | [Thakre_2026_reference](drugs/drug_glecaprevir/Glecaprevir_Thakre2026_reference.md) | held back | 1-compartment, oral | 7 (+3 cov.) | Thakre N et al., Population Pharmacokinetic Analysis of…, Clinical pharmacokinetics (2026) | [10.1007/s40262-026-01637-1](https://doi.org/10.1007/s40262-026-01637-1) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Thakre_2026_nlmixr2lib](drugs/drug_glecaprevir/Glecaprevir_Thakre2026_nlmixr2lib.md) | — | 1-compartment (no model) | 3 | Thakre N et al., Population Pharmacokinetic Analysis of…, Clinical pharmacokinetics (2026) | [10.1007/s40262-026-01637-1](https://doi.org/10.1007/s40262-026-01637-1) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: Cl, Vd, Tlag left at base-class defaults</sub> | [↳ reference](drugs/drug_glecaprevir/Glecaprevir_Thakre2026_reference.md) | held back | 1-compartment, oral | 7 (+3 cov.) |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Jonas_2020_reference](drugs/drug_glecaprevir/Glecaprevir_Jonas2020_reference.md) | — | 1-compartment (no model) | 0 | Jonas MM et al., Pharmacokinetics, Safety, and Efficacy…, Hepatology (Baltimore, Md.) (2020) | [10.1002/hep.30840](https://doi.org/10.1002/hep.30840) |
 
 ## Pharmacodynamics (PD)
@@ -37,6 +38,23 @@ Glecaprevir is a direct-acting antiviral drug used to treat chronic hepatitis C.
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Ng_2018_NS3_4A](drugs/drug_glecaprevir/pd_Ng_2018_NS3_4A.md) | HCV NS3/4A protease activity ← glecaprevir · inhibition effect | — | Ng TI et al., In Vitro Antiviral Activity and Resista…, Antimicrobial agents and ch… (2018) | [10.1128/AAC.01620-17](https://doi.org/10.1128/AAC.01620-17) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Oberoi_2020_QTcF](drugs/drug_glecaprevir/pd_Oberoi_2020_QTcF.md) | QTcF ← glecaprevir · direct linear effect | — | Oberoi RK et al., A Thorough QT Study of the Combination…, Clinical therapeutics (2020) | [10.1016/j.clinthera.2020.05.009](https://doi.org/10.1016/j.clinthera.2020.05.009) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Schnell_2018_Antiviral_activity_of_GLE_against_HCV_replicons_containing_NS3_4A](drugs/drug_glecaprevir/pd_Schnell_2018_Antiviral_activity_of_GLE_against_HCV_replicons.md) | Antiviral activity of GLE against HCV replicons containing NS3/4A ← glecaprevir · direct sigmoid Emax (Hill) effect | — | Schnell G et al., Hepatitis C virus genetic diversity by…, PloS one (2018) | [10.1371/journal.pone.0205186](https://doi.org/10.1371/journal.pone.0205186) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=glecaprevir).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP3A4` inhibitor/substrate, `SLCO1B1` inhibitor/substrate, `SLCO1B3` inhibitor/substrate, `UGT1A1` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `UGT1A1` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,13 +68,13 @@ Glecaprevir is a direct-acting antiviral drug used to treat chronic hepatitis C.
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 00:38 | 0:08 | 1/1/0 | 4/0/0 | 0/0/0 | 1,678/134 | einfracz / qwen3.8-27b | 26 | 0/24 | 26/0 | 0 |
+| 2026-12-08 00:43 | 0:00 | 2/1/0 | 4/0/0 | 0/0/0 | 1,252/59 | einfracz / qwen3.8-27b | 26 | 0/24 | 26/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 200 matched, 65 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **records:** 3  ·  extracted 1  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -68,7 +86,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Kosloski_2019.pdf` | Kosloski MP et al., Translation of In Vitro Transport Inhib…, The Journal of pharmacology… (2019) | pd | 5 | [10.1124/jpet.119.256966](https://doi.org/10.1124/jpet.119.256966) | [31167814](https://www.ncbi.nlm.nih.gov/pubmed/31167814) | metadata signals extractable PD data (IC50) |
 | `Nnani_2021.pdf` | Nnani DU et al., Effect of glecaprevir/pibrentasvir on w…, Transplant infectious disea… (2021) | pgx | 7 | [10.1111/tid.13716](https://doi.org/10.1111/tid.13716) | [34407270](https://www.ncbi.nlm.nih.gov/pubmed/34407270) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-11-24 00:38 UTC</sub>
+<sub>queue written 2026-12-08 00:43 UTC</sub>
 
 ## Screened and excluded
 
@@ -99,6 +117,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Ing_2020 | not_relevant | 0 | 0 | The paper is a literature review discussing drug-drug interactions between DAAs and substances of abuse, and does not report any pharmacogenomic effects (gene variants) on the PK/PD of glecaprevir. |
 | PGx | Jonas_2020 | not_relevant | 0 | 0 | The paper evaluates the pharmacokinetics of glecaprevir in adolescents versus adults based on demographic factors (age, weight) and does not report any genetic variants or genotypes affecting drug exposure. |
 | PGx | Jonas_2021 | not_relevant | 0 | 0 | The paper reports pediatric glecaprevir exposure and HCV viral genotypes/polymorphisms, but no pharmacogenomic effect on a glecaprevir PK or PD parameter. |
+| popPK | Jones_2016_ACoP | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of ABT-493 (simeprevir), not glecaprevir. |
 | PGx | Kalluri_2023 | not_relevant | 0 | 0 | The study reports pharmacokinetics in a general population of healthy Chinese adults but does not analyze specific gene variants or genotypes associated with drug metabolism or response. |
 | popPK | Kosloski_2017 | irrelevant | 1 | 0 | The study focuses on drug-drug interactions regarding methadone and buprenorphine, providing no quantitative PK parameters (CL, V, etc.) for glecaprevir. |
 | PGx | Kosloski_2017 | not_relevant | 0 | 0 | The paper investigates drug-drug interactions between glecaprevir/pibrentasvir and opioids, not pharmacogenomic effects of gene variants on glecaprevir PK/PD. |
@@ -156,5 +175,5 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bglecaprevir%5D&body=Drug%3A%20glecaprevir%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_glecaprevir/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bglecaprevir%5D&amp;body=Drug%3A%20glecaprevir%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_glecaprevir%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-23 13:59 UTC</sub>

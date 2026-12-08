@@ -4,11 +4,11 @@
 
 # tebipenem — `Tebipenem_Neve2026_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
 > The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="tebipenem" model-id="Tebipenem_Neve2026_reference" status="rejected" stale="false" population="adults" measured-compound="tebipenem" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="tebipenem" model-id="Tebipenem_Neve2026_reference" status="needs_review" stale="false" population="adults" measured-compound="tebipenem" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Marta Neve, Hwa-ping Feng, Shekman Wong, Eva Hanze, Oskar Alskar, Italo Poggesi. Population Pharmacokinetic Model of Tebipenem (TBP) in Blood and Plasma after Oral Administration of Tebipenem Pivoxil (TBP-PI) in Adult Participants. PAGE 34 (2026) (2026).
@@ -27,7 +27,7 @@ Marta Neve, Hwa-ping Feng, Shekman Wong, Eva Hanze, Oskar Alskar, Italo Poggesi.
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="v1_tebipenem v2_tebipenem clr_tebipenem ktr_tebipenem"></div>
 
@@ -42,7 +42,7 @@ Marta Neve, Hwa-ping Feng, Shekman Wong, Eva Hanze, Oskar Alskar, Italo Poggesi.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.364). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.364). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -74,11 +74,13 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 
 **Interpretation flags:**
 - dropped duplicate Q306 ('transit rate constant in fed', value '32.8') — already have one for this compound
-- implicit units: 'CLR' → L/h (from the popPK convention: 'Clearance parameters (CLR) in population pharmacokinetics are conventionally reported in L/h (or mL/min). Given the magn')
-- implicit units: 'transit rate constant in fasted' → 1/h (from the popPK convention: 'First-order rate constants (ktr) in transit-compartment models describe the rate of movement between compartments per un')
+- implicit units: 'CLR' → L/h (from the popPK convention: 'No unit stated in text. Renal clearance (CLR) is a clearance parameter; population PK convention typically uses L/h for ')
+- implicit units: 'transit rate constant in fasted' → 1/h (from the popPK convention: "No unit stated in text. The parameter is explicitly described as a 'First-order transit rate constant'; by definition, f")
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=tebipenem
 - template fit: PK_3M_9C — formed from central; parent 2, metabolites [0]
-- row roles (LLM): model_class=compartmental; 5/5 row label(s) assigned, 7 linked by role; re-tagged tebipenem→parent ×7
+- row roles: 2 per-group rows of tebipenem pivoxil other but 0 reference group(s) — kept as printed
+- row roles (LLM): model_class=compartmental; 5/5 row label(s) assigned, 5 linked by role; re-tagged tebipenem→parent ×7
+- molar mass: none found for 'tebipenem pivoxil' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
 **Extraction notes:**
@@ -138,9 +140,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

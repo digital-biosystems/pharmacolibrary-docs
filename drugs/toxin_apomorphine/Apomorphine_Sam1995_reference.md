@@ -25,6 +25,8 @@ Sam E, Jeanjean AP, Maloteaux JM, Verbeke N. Apomorphine pharmacokinetics in par
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2ka_apomorphine tmax_apomorphine tlag_apomorphine t1_2z_apomorphine kabs_apomorphine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | absorption half life (intranasal) | t1/2ka | 8.6 | min |
@@ -32,6 +34,8 @@ Sam E, Jeanjean AP, Maloteaux JM, Verbeke N. Apomorphine pharmacokinetics in par
 | lag time (intranasal) | tlag | 2.8 | min |
 | elimination half life (intranasal) | t1/2z | 31 | min |
 | Ka (h−1) | kabs | 14.9 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_apomorphine/Apomorphine_Sam1995_reference/Apomorphine_Sam1995_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -165,6 +169,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_apomorphine/Apomorphine_Sam1995_reference/Apomorphine_Sam1995_reference_sbml.zip" download>Apomorphine_Sam1995_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_apomorphine/Apomorphine_Sam1995_reference/Apomorphine_Sam1995_reference_cellml.zip" download>Apomorphine_Sam1995_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -216,5 +221,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bapomorphine%5D%20Apomorphine_Sam1995_reference&body=Drug%3A%20apomorphine%0ARecord%3A%20Apomorphine_Sam1995_reference%0APaper%3A%20Sam_1995%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_apomorphine/Apomorphine_Sam1995_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bapomorphine%5D%20Apomorphine_Sam1995_reference&amp;body=Drug%3A%20apomorphine%0ARecord%3A%20Apomorphine_Sam1995_reference%0APaper%3A%20Sam_1995%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_apomorphine%2FApomorphine_Sam1995_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-12 22:34 UTC</sub>

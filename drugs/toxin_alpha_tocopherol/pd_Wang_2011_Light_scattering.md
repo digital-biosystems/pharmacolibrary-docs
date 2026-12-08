@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper does not provide details on the specific mechanism or kinetic parameters linking alpha-tocopherol dose to light scattering response. No potency or rate values (such as IC50, EC50, or rate constants) are stated in the available excerpts.
+> No full text was available to describe the mechanism by which alpha-tocopherol affects light scattering or to provide key potency and rate values.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Wang_2011`
 - **model family:** `emax`
@@ -50,6 +50,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -61,5 +62,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Balpha_tocopherol%5D%20pd_Wang_2011_Light_scattering&body=Drug%3A%20alpha_tocopherol%0ARecord%3A%20pd_Wang_2011_Light_scattering%0APaper%3A%20Wang_2011%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_alpha_tocopherol/pd_Wang_2011_Light_scattering%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Balpha_tocopherol%5D%20pd_Wang_2011_Light_scattering&amp;body=Drug%3A%20alpha_tocopherol%0ARecord%3A%20pd_Wang_2011_Light_scattering%0APaper%3A%20Wang_2011%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_alpha_tocopherol%2Fpd_Wang_2011_Light_scattering%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Alpha-Tocopherol](drugs/toxin_alpha_tocopherol/)</sub>

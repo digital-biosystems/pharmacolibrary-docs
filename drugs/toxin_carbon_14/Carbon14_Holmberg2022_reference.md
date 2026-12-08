@@ -100,6 +100,7 @@ The extracted clearance value of 70.7 l/h and volume of distribution of 2753.960
 |---|---|---|---|---|
 | T0_analyte_identity | fail | carbon_14 (or metabolite) | paper about another drug | paper subject is not carbon_14: the screen says the paper does not model this drug: The paper reports quantitative toxicokinetic parameters (half-life, clearance, volume of distribution, excretion fractions) for 14C-velsecor |
 | T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=carbon_14) | central.C | output must be the measured/analyte compartment |
 | T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
 | T6_deviations | pass |  |  | no engineer deviations to adjudicate |

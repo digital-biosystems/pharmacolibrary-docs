@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper models the inhibitory effect of bensulfuron-methyl dose (g ha−1) on plant survival (%) using a three-parameter sigmoidal-logistic model where survival decreases as dose increases, with an upper asymptote of 100 and a slope of 1.8 at the LD50 of 3.1 g ha−1. The mechanism is not described in the provided excerpts.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Lu_2023`
 - **model family:** `sigmoid_emax`
 - **driver:** `dose_only`
@@ -69,6 +73,7 @@ _No second reader extracted anything for this PD record; it is not cross-checked
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

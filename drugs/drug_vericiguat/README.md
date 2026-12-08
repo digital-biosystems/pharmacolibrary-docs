@@ -54,7 +54,7 @@ It is administered orally in tablet form. The medication is authorized for use i
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 10:40 | 8:28 | 2/0/0 | 0/0/0 | 0/0/0 | 156,139/24,829 | ollama / qwen3.8:27b-mtp-q8_0 | 5 | 0/4 | 5/0 | 0 |
+| 2026-12-07 07:33 | 0:01 | 2/0/0 | 0/0/0 | 0/0/0 | 1,764/88 | einfracz / qwen3.8-27b | 5 | 0/4 | 5/0 | 0 |
 
 ## Coverage
 
@@ -62,16 +62,6 @@ It is administered orally in tablet form. The medication is authorized for use i
 - **screened:** 2  ·  **relevant:** 2
 - **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Trujillo_2022.pdf` | Trujillo ME et al., Population Pharmacokinetics of Vericigu…, Clinical pharmacology and t… (2022) | popPK | 10 | [10.1002/cpt.2712](https://doi.org/10.1002/cpt.2712) | [35841202](https://pubmed.ncbi.nlm.nih.gov/35841202) | The paper describes a population PK model for vericiguat in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence text. |
-
-<sub>queue written 2026-10-06 10:32 UTC</sub>
 
 ## Screened and excluded
 
@@ -81,6 +71,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Ruehs_2023 | irrelevant | 0 | 0 | The study focuses on concentration-QTc (pharmacodynamic) modeling to assess cardiac safety, not on estimating pharmacokinetic disposition parameters like clearance or volume. |
 | popPK | Shi_2026 | irrelevant | 0 | 0 | The study is a clinical efficacy trial evaluating cardiovascular outcomes and quality of life, reporting no pharmacokinetic parameters (CL, V, ka, etc.) for vericiguat. |
 | popPK | Trujillo_2022 | relevant | 10 | 0 | The paper describes a population PK model for vericiguat in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence text. |
+| popPK | Vrenken_2024_PAGE | irrelevant | 4 | 2 | This is a PBBM/PBPK modeling framework development study that uses a pre-existing published PK model for vericiguat as a base, reporting simulation validation errors rather than deriving or reporting primary population PK parameter estimates (CL, V, etc.) for the drug itself. |
 
 
 </details>

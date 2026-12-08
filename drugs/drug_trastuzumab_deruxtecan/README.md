@@ -26,9 +26,37 @@ Trastuzumab deruxtecan is an antibody-drug conjugate used to treat breast cancer
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states media_adc, cell_bound_adc, cell_endo_a…</sub> | [Vasalou_2024_nlmixr2lib_invitro_qsp](drugs/drug_trastuzumab_deruxtecan/TrastuzumabDeruxtecan_Vasalou2024_nlmixr2lib_invitro_qsp.md) | — | nonlinear / manual (no model) | 0 | Vasalou (2024) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: Cl, Vd left at base-class defaults</sub> | [Yin_2021_final_final_released_drug_model](drugs/drug_trastuzumab_deruxtecan/TrastuzumabDeruxtecan_Yin2021_final_final_released_drug_mode.md) | held back | 1-compartment, IV | 3 (+5 cov.) | Yin O et al., Population Pharmacokinetics of Trastuzu…, Clinical pharmacology and t… (2021) | [10.1002/cpt.2096](https://doi.org/10.1002/cpt.2096) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T3_topology_template</sub> | [↳ final](drugs/drug_trastuzumab_deruxtecan/TrastuzumabDeruxtecan_Yin2021_final.md) | ▶ model + simulator | 2-compartment, IV | 4 (+7 cov.) |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Asiimwe_2025_reference](drugs/drug_trastuzumab_deruxtecan/TrastuzumabDeruxtecan_Asiimwe2025_reference.md) | — | 1-compartment (no model) | 0 | Asiimwe IG et al., Postmarketing Assessment of Antibody-Dr…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.70013](https://doi.org/10.1002/psp4.70013) |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Kobayashi_2021_PAGE_ILD](drugs/drug_trastuzumab_deruxtecan/pd_Kobayashi_2021_PAGE_ILD.md) | ILD (any grade) ← T-DXd · time-to-event model | — | Yoshimasa Kobayashi et al., Pharmacometric analysis to justify a hi…, PAGE (2021) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Kobayashi_2021_PAGE_ORR](drugs/drug_trastuzumab_deruxtecan/pd_Kobayashi_2021_PAGE_ORR.md) | confirmed ORR ← T-DXd · categorical (graded) response model | — | Yoshimasa Kobayashi et al., Pharmacometric analysis to justify a hi…, PAGE (2021) | — |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=trastuzumab_deruxtecan).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate, `ABCC1` substrate, `ABCG2` substrate | DrugBank actor |
+| distribution | lung | `ABCC1` substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+| metabolism | liver | `CYP3A4` substrate, `SLCO1B1` unknown, `SLCO1B3` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate, `SLC47A2` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate, `ABCG2` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: CTSB (substrate), CTSL (substrate), FCGR1A (antibody), GAA (substrate), TOP1 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -42,13 +70,13 @@ Trastuzumab deruxtecan is an antibody-drug conjugate used to treat breast cancer
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 01:00 | 0:00 | 1/2/0 | 0/0/0 | 0/0/0 | 2,080/74 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
+| 2026-12-08 01:20 | 0:02 | 2/2/0 | 2/0/0 | 0/0/0 | 3,784/289 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 9 matched, 9 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -57,6 +85,8 @@ Trastuzumab deruxtecan is an antibody-drug conjugate used to treat breast cancer
 |---|---|---|---|---|---|
 | popPK | Cherifi_2024 | irrelevant | 2 | 0 | The paper is a qualitative literature review describing general PK/PD profiles without reporting specific quantitative parameter values (CL, V, etc.) for trastuzumab deruxtecan. |
 | popPK | Dai_2025 | irrelevant | 0 | 0 | The paper is a diagnostic imaging study predicting HER2-low status using ultrasound and does not report any pharmacokinetic parameters for trastuzumab deruxtecan. |
+| popPK | Kobayashi_2021_PAGE | relevant | 10 | 4 | The paper reports a population PK model for trastuzumab deruxtecan, but specific quantitative parameter values (CL, V, etc.) are not listed in the provided abstract text, only derived exposure metrics (Cmin). |
+| popPK | Lu_2016_ACoP | irrelevant | 4 | 2 | The study reports mean trough concentrations rather than quantitative disposition parameters (CL, V, ka) from a population PK model, relying instead on historical models and exposure-response analysis. |
 | popPK | Lu_2023 | relevant | 8 | 2 | The paper describes a population PK model for trastuzumab deruxtecan but only reports exposure ratios and clinical outcomes, lacking specific numeric PK parameter values (CL, V, etc.) in the provided text. |
 | popPK | Tan_2026_PAGE | irrelevant | 1 | 1 | The paper uses population PK models from external sources for cost-optimization simulations and does not report original quantitative PK parameter values (CL, V, etc.) for trastuzumab deruxtecan. |
 | popPK | Ter_2023 | irrelevant | 2 | 0 | The paper is a modeling and simulation study for cost-saving dosing regimens that uses existing population PK models but does not report original quantitative PK parameter values (CL, V, etc.) for trastuzumab deruxtecan in the text. |

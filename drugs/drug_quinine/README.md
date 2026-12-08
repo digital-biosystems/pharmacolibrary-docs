@@ -65,9 +65,9 @@ Quinine is an antimalarial alkaloid prescribed for Plasmodium falciparum malaria
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Pukrittayakamee_2003_PMR](drugs/drug_quinine/pd_Pukrittayakamee_2003_PMR.md) | parasite multiplication rate (PMR) ← quinine · direct sigmoid Emax (Hill) effect | — | Pukrittayakamee S et al., Quinine pharmacokinetic-pharmacodynamic…, Antimicrobial agents and ch… (2003) | [10.1128/AAC.47.11.3458-3463.2003](https://doi.org/10.1128/AAC.47.11.3458-3463.2003) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Yang_2025_NS1](drugs/drug_quinine/pd_Yang_2025_NS1.md) | viral NS1 gene expression (inhibition rate of JEV replication) ← quinine · direct sigmoid Emax (Hill) effect | — | Yang Y et al., Development of a Noninfectious Japanese…, Viruses (2025) | [10.3390/v17060759](https://doi.org/10.3390/v17060759) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Garrido_2003_CL_M10](drugs/drug_quinine/pd_Garrido_2003_CL_M10.md) | CL(M10) ← Q · direct Emax (saturable) effect | ▶ model + simulator | Garrido MJ et al., Pharmacokinetic/pharmacodynamic modelin…, The Journal of pharmacology… (2003) | [10.1124/jpet.102.047779](https://doi.org/10.1124/jpet.102.047779) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Garrido_2003_antinociception](drugs/drug_quinine/pd_Garrido_2003_antinociception.md) | antinociception ← (+)-M1 · delayed effect through an effect compartment | — | Garrido MJ et al., Pharmacokinetic/pharmacodynamic modelin…, The Journal of pharmacology… (2003) | [10.1124/jpet.102.047779](https://doi.org/10.1124/jpet.102.047779) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Maciel_2024_parasitemia](drugs/drug_quinine/pd_Maciel_2024_parasitemia.md) | parasitemia (P. berghei-infected erythrocytes) ← quinine · direct Emax (saturable) effect | ▶ model + simulator | Maciel TR et al., Improved Malaria Therapy with Cationic…, Pharmaceutics (2024) | [10.3390/pharmaceutics16111369](https://doi.org/10.3390/pharmaceutics16111369) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Paintaud_1994_hearing_impairment_at_the_frequency_of_2000_Hz](drugs/drug_quinine/pd_Paintaud_1994_hearing_impairment_at_the_frequency_of_2000_Hz.md) | hearing impairment at the frequency of 2000 Hz ← quinine · delayed effect through an effect compartment | ▶ model + simulator | Paintaud G et al., The concentration-effect relationship o…, Clinical pharmacology and t… (1994) | [10.1038/clpt.1994.32](https://doi.org/10.1038/clpt.1994.32) |
-| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Garrido_2003_antinociception](drugs/drug_quinine/pd_Garrido_2003_antinociception.md) | antinociception ← (+)-M1 · delayed effect through an effect compartment | — | Garrido MJ et al., Pharmacokinetic/pharmacodynamic modelin…, The Journal of pharmacology… (2003) | [10.1124/jpet.102.047779](https://doi.org/10.1124/jpet.102.047779) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -81,7 +81,7 @@ Quinine is an antimalarial alkaloid prescribed for Plasmodium falciparum malaria
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 03:18 | 0:36 | 6/8/0 | 9/1/0 | 0/0/0 | 16,313/3,335 | einfracz / qwen3.8-27b | 26 | 7/6 | 13/0 | 0 |
+| 2026-12-07 16:55 | 0:02 | 6/8/0 | 10/0/0 | 0/0/0 | 3,073/32 | einfracz / qwen3.8-27b | 26 | 7/6 | 13/0 | 0 |
 
 ## Coverage
 
@@ -96,14 +96,15 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `White_1983.pdf` | White NJ et al., Quinine disposition kinetics, British journal of clinical… (1983) | popPK | 10 | [10.1111/j.1365-2125.1983.tb02184.x](https://doi.org/10.1111/j.1365-2125.1983.tb02184.x) | [6626434](https://pubmed.ncbi.nlm.nih.gov/6626434) | The study reports specific quantitative pharmacokinetic parameters (CL, V, half-lives) for quinine in human volunteers directly in the evidence provided. |
+| `Abla_2018_PAGE.pdf` | Nada Abla et al., Development of PBPK drug models to supp…, PAGE (2018) | popPK | 9 |  |  | The paper describes the development of PBPK models for quinine using in vitro and clinical data, but no specific quantitative parameter values (CL, V, ka, etc.) are provided in the text. |
 
-<sub>queue written 2026-11-24 03:17 UTC</sub>
+<sub>queue written 2026-12-07 16:55 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Abla_2018_PAGE | relevant | 9 | 0 | The paper describes the development of PBPK models for quinine using in vitro and clinical data, but no specific quantitative parameter values (CL, V, ka, etc.) are provided in the text. |
 | popPK | Alvan_2017 | relevant | 5 | 0 | The paper is a PK-PD review that reports pharmacodynamic parameters (Hill equation coefficients, k_eo) and discusses PK, but specific quantitative PK disposition parameters (CL, V, ka) are not present in the provided text or evidence. |
 | PGx | Alvan_2017 | not_relevant | 0 | 0 | The paper discusses concentration-response models for quinine-induced hearing loss but does not report any pharmacogenomic effects based on genetic variants or genotypes. |
 | popPK | Chotivanich_2006 | irrelevant | 0 | 0 | The paper is an in-vitro study assessing the gametocytocidal activity (transmission-blocking efficacy) of quinine, not a pharmacokinetic study reporting disposition parameters like clearance or volume. |
@@ -129,6 +130,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Pukrittayakamee_2003 | not_relevant | 0 | 0 | The study examines PK-PD relationships in malaria but does not investigate the impact of any gene variants or genotypes on the pharmacokinetic or pharmacodynamic parameters. |
 | popPK | Soto_2018 | irrelevant | 0 | 0 | The study focuses on taste aversion and sensory perception, not on the pharmacokinetic disposition parameters (clearance, volume, etc.) of quinine. |
 | PGx | Soto_2018 | not_relevant | 0 | 0 | The paper investigates the aversiveness (taste) of APIs in rats and humans, not the pharmacokinetics or pharmacodynamics influenced by genetic variants. |
+| popPK | VandeKreeke_2024_PAGE | irrelevant | 0 | 0 | Quinine is used only as a CYP probe in a simulation-based assessment of probe drug suitability, not as a subject drug in a PK parameter study with extracted values. |
 | PGx | White_1983 | not_relevant | 0 | 0 | The paper reports pharmacokinetic parameters for quinine in a cohort of healthy volunteers but contains no mention of genetic variants or pharmacogenomic influences. |
 | popPK | Yang_2025 | irrelevant | 0 | 0 | This is an in-vitro antiviral drug screening study; quinine is only a test compound with CC50/EC50 values, no PK disposition parameters. |
 

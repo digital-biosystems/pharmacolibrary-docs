@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01E&quot;,&quot;href&quot;:&quot;atc/L01E.md&quot;},{&quot;label&quot;:&quot;rivoceranib&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rivoceranib_Zuo2024_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zuo_2024_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rivoceranib/Rivoceranib_Zuo2024_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 # rivoceranib
 
@@ -21,14 +22,30 @@ Rivoceranib is a tyrosine kinase inhibitor under study for several cancers, incl
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
 | rivoceranib | parent | 397.482 | C24H23N5O | DrugBank | — | Yu_2017, Zuo_2024 |
+| apatinib (rivoceranib) | metabolite | 493.582 | C25H27N5O4S | PubChem | [45139106](https://pubchem.ncbi.nlm.nih.gov/compound/45139106) | Zuo_2024 |
+
+## Start here
+
+> **Zuo_2024_nlmixr2lib** — <span class="pk-badge pk-badge--green">Reproduces with caveats</span> Adult inpatients with solid tumours receiving oral apatinib as part of routine care; hepatic function spans normal to markedly abnormal (AST 10.5-187 U/L, ALT 5.1-124.3 U/L) and renal function spans normal to severely impaired (eGFR 14.08-144.48 mL/min/1.73 m^2, serum creatinine 35-207 umol/L)., n = 91. [Run it in the simulator](drugs/drug_rivoceranib/Rivoceranib_Zuo2024_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_rivoceranib/Rivoceranib_Zuo2024_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Reproduces with caveats" data-sim="yes"></span><span class="pk-badge pk-badge--green">Reproduces with caveats</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Zuo_2024_nlmixr2lib](drugs/drug_rivoceranib/Rivoceranib_Zuo2024_nlmixr2lib.md) | ▶ model + simulator | 1-compartment, oral | 3 | Zuo L et al., Establishment and validation of a popul…, BMC cancer (2024) | [10.1186/s12885-024-13118-4](https://doi.org/10.1186/s12885-024-13118-4) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [↳ reference](drugs/drug_rivoceranib/Rivoceranib_Zuo2024_reference.md) | — | 1-compartment (no model) | 1 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q321 — no SI value to build from</sub> | [Yu_2017_reference](drugs/drug_rivoceranib/Rivoceranib_Yu2017_reference.md) | — | 1-compartment (no model) | 3 | Yu M et al., Population Pharmacokinetic and Covariat…, Clinical pharmacokinetics (2017) | [10.1007/s40262-016-0427-y](https://doi.org/10.1007/s40262-016-0427-y) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q27 — no SI value to build from</sub> | [Zuo_2024_estimated_value](drugs/drug_rivoceranib/Rivoceranib_Zuo2024_estimated_value.md) | — | 1-compartment (no model) | 2 | Zuo L et al., Establishment and validation of a popul…, BMC cancer (2024) | [10.1186/s12885-024-13118-4](https://doi.org/10.1186/s12885-024-13118-4) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [↳ parametric](drugs/drug_rivoceranib/Rivoceranib_Zuo2024_parametric.md) | — | 1-compartment (no model) | 1 |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=rivoceranib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+
+<sub>Actors without a tissue in the table: KDR (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -48,7 +65,7 @@ Rivoceranib is a tyrosine kinase inhibitor under study for several cancers, incl
 
 - **PubMed hits:** 7 matched, 7 returned
 - **screened:** 2  ·  **relevant:** 0
-- **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
+- **records:** 3  ·  extracted 1  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

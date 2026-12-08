@@ -41,6 +41,7 @@ Fexinidazole is a nitroimidazole antiparasitic medication used to treat African 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Verrest_2024_parasite_load](drugs/drug_fexinidazole/pd_Verrest_2024_parasite_load.md) | blood Leishmania parasite load (kDNA qPCR) ← fexinidazole (sum of M1 and M2 metabolites) · direct linear effect | ▶ model + simulator | Verrest L et al., Leishmania blood parasite dynamics duri…, PLoS neglected tropical dis… (2024) | [10.1371/journal.pntd.0012078](https://doi.org/10.1371/journal.pntd.0012078) |
+| <span class="pk-badge pk-badge--red">Rejected</span> | [Verrest_2021_PAGE_kDNA](drugs/drug_fexinidazole/pd_Verrest_2021_PAGE_kDNA.md) | Leishmania kDNA ← fexinidazole and its active metabolites · direct linear effect | — | Luka Verrest et al., Pharmacokinetic-pharmacodynamic modelli…, PAGE (2021) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Watson_2019_ALT](drugs/drug_fexinidazole/pd_Watson_2019_ALT.md) | alanine aminotransferase (peak) ← fexinidazole sulfone metabolite (M2) · direct sigmoid Emax (Hill) effect | — | Watson JA et al., Pharmacokinetic-Pharmacodynamic Assessm…, Antimicrobial agents and ch… (2019) | [10.1128/AAC.02515-18](https://doi.org/10.1128/AAC.02515-18) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Watson_2019_AST](drugs/drug_fexinidazole/pd_Watson_2019_AST.md) | aspartate aminotransferase (peak) ← fexinidazole sulfone metabolite (M2) · direct sigmoid Emax (Hill) effect | — | Watson JA et al., Pharmacokinetic-Pharmacodynamic Assessm…, Antimicrobial agents and ch… (2019) | [10.1128/AAC.02515-18](https://doi.org/10.1128/AAC.02515-18) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Watson_2019_hemoglobin_concentration_nadir](drugs/drug_fexinidazole/pd_Watson_2019_hemoglobin_concentration_nadir.md) | hemoglobin concentration (nadir) ← fexinidazole sulfone metabolite (M2) · direct sigmoid Emax (Hill) effect | — | Watson JA et al., Pharmacokinetic-Pharmacodynamic Assessm…, Antimicrobial agents and ch… (2019) | [10.1128/AAC.02515-18](https://doi.org/10.1128/AAC.02515-18) |
@@ -60,7 +61,7 @@ Fexinidazole is a nitroimidazole antiparasitic medication used to treat African 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 22:01 | 0:05 | 1/0/0 | 1/6/0 | 0/0/0 | 4,535/180 | einfracz / qwen3.8-27b | 7 | 2/5 | 7/0 | 0 |
+| 2026-12-07 12:09 | 0:15 | 1/0/0 | 1/7/0 | 0/0/0 | 6,155/1,461 | einfracz / qwen3.8-27b | 7 | 2/5 | 7/0 | 0 |
 
 ## Coverage
 

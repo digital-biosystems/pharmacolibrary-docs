@@ -126,5 +126,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcalcitriol%5D%20Calcitriol_Kamimura1993_reference&body=Drug%3A%20calcitriol%0ARecord%3A%20Calcitriol_Kamimura1993_reference%0APaper%3A%20Kamimura_1993%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_calcitriol/Calcitriol_Kamimura1993_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcalcitriol%5D%20Calcitriol_Kamimura1993_reference&amp;body=Drug%3A%20calcitriol%0ARecord%3A%20Calcitriol_Kamimura1993_reference%0APaper%3A%20Kamimura_1993%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_calcitriol%2FCalcitriol_Kamimura1993_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 23:39 UTC</sub>

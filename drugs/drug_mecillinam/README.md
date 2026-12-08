@@ -54,7 +54,7 @@ Mecillinam is an extended-spectrum penicillin antibiotic used primarily for urin
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:04 | 0:17 | 2/0/0 | 0/0/0 | 0/0/0 | 35,009/2,832 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 10:40 | 0:00 | 2/0/0 | 0/0/0 | 0/0/0 | 1,690/80 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
@@ -65,14 +65,13 @@ Mecillinam is an extended-spectrum penicillin antibiotic used primarily for urin
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Moukhtar_1987.pdf` | Moukhtar I et al., Pharmacokinetics of mecillinam after a…, International journal of cl… (1987) | popPK | 10 |  | [3583488](https://pubmed.ncbi.nlm.nih.gov/3583488) | The study is a pharmacokinetic analysis of mecillinam in humans reporting quantitative parameters including clearance, half-life, and AUC. |
-| `Soback_1986.pdf` | Soback S et al., Clinical pharmacology of mecillinam in…, Journal of veterinary pharm… (1986) | popPK | 10 | [10.1111/j.1365-2885.1986.tb00059.x](https://doi.org/10.1111/j.1365-2885.1986.tb00059.x) | [3543397](https://pubmed.ncbi.nlm.nih.gov/3543397) | The abstract explicitly reports quantitative pharmacokinetic parameters including half-lives (11.7 min, 53.3 min, 65 min) and volumes of distribution (0.568 l/kg, 0.896 l/kg) for mecillinam. |
+| `Lagraauw_2022_PAGE.pdf` | H. Maxime Lagraauw et al., Population Pharmacokinetic Analysis and…, PAGE (2022) | popPK | 10 |  |  | The text describes a comprehensive population PK model for mecillinam/pivmecillinam in humans, but specific parameter estimates (e.g., CL, V1, V2 values) are not listed in the provided abstract text. |
 
-<sub>queue written 2026-10-07 10:04 UTC</sub>
+<sub>queue written 2026-12-07 10:40 UTC</sub>
 
 ## Screened and excluded
 
@@ -80,6 +79,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 |---|---|---|---|---|---|
 | popPK | Halling-Sørensen_2000 | irrelevant | 0 | 0 | The paper is an environmental risk assessment focusing on ecotoxicity and biodegradation, not pharmacokinetics. |
 | popPK | Halling-Sørensen_2000_2 | irrelevant | 0 | 0 | This is an environmental risk assessment study focusing on aquatic toxicity and biodegradability, not pharmacokinetic disposition parameters (CL, V, etc.). |
+| popPK | Lagraauw_2022_PAGE | relevant | 10 | 4 | The text describes a comprehensive population PK model for mecillinam/pivmecillinam in humans, but specific parameter estimates (e.g., CL, V1, V2 values) are not listed in the provided abstract text. |
 | popPK | Li_1994 | irrelevant | 0 | 0 | The paper focuses on pharmacodynamic modeling of bacterial kinetics for other antibiotics (amoxicillin, penicillin G, cephalexin) and does not report pharmacokinetic parameters for mecillinam. |
 | popPK | Neu_1983 | irrelevant | 0 | 0 | The study analyzes amdinocillin and pivamdinocillin, not mecillinam. |
 

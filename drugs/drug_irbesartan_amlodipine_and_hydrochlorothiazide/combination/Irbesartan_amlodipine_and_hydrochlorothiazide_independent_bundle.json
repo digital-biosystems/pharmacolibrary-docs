@@ -1,0 +1,99 @@
+{
+ "assumption": "independent_components",
+ "bundle_id": "Irbesartan_amlodipine_and_hydrochlorothiazide_independent",
+ "combination": "drug_irbesartan_amlodipine_and_hydrochlorothiazide",
+ "components": [
+  {
+   "adminCount": 1.0,
+   "candidates_considered": 1,
+   "dose_mg": 150.0,
+   "dose_note": "WHO ATC DDD 150 mg oral (C09CA04)",
+   "dose_source": "component_ddd",
+   "drug_dir": "drug_irbesartan",
+   "drugbank_id": "DB01029",
+   "metaurl": "assets/fmu/PK_2C_enteral.vr.json",
+   "model_id": "Irbesartan_Karatza2020_reference",
+   "molar_mass_kg_per_mol": 0.4285294,
+   "name": "irbesartan",
+   "observable": "central.C",
+   "pageurl": "#/drugs/drug_irbesartan/Irbesartan_Karatza2020_reference",
+   "paramsurl": "drugs/drug_irbesartan_amlodipine_and_hydrochlorothiazide/combination/Irbesartan_Karatza2020_reference_params.json",
+   "population": "population not stated",
+   "record_key": "Karatza_2020::reference",
+   "review_status": "simulated",
+   "route": "oral",
+   "runner_up": null,
+   "selection_reason": "ranked first: simulated, population not stated, oral",
+   "start_offset_s": 0,
+   "stop_time_s": 86400.0,
+   "template": "PK_2C_enteral",
+   "template_fmu": "PK_2C_enteral.fmu",
+   "wasmurl": "assets/fmu/PK_2C_enteral.js"
+  }
+ ],
+ "generic_name": "irbesartan, amlodipine and hydrochlorothiazide",
+ "interaction_screen": {
+  "composable": true,
+  "evidence": [
+   {
+    "actor": "CYP3A4",
+    "drug_a": "amlodipine",
+    "drug_b": "irbesartan",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor",
+     "substrate"
+    ],
+    "roles_b": [
+     "inhibitor"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "CYP2C9",
+    "drug_a": "amlodipine",
+    "drug_b": "irbesartan",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor"
+    ],
+    "roles_b": [
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   },
+   {
+    "actor": "CYP2C8",
+    "drug_a": "amlodipine",
+    "drug_b": "irbesartan",
+    "kind": "ddi_candidate",
+    "roles_a": [
+     "inhibitor"
+    ],
+    "roles_b": [
+     "inhibitor",
+     "substrate"
+    ],
+    "source": "drugbank_actor"
+   }
+  ],
+  "screen_version": 1,
+  "sources_checked": [
+   "booster_list",
+   "drugbank_interaction",
+   "drugbank_actor"
+  ],
+  "verdict": "shared_pathway"
+ },
+ "quality": "provisional",
+ "route": "oral",
+ "schema": 1,
+ "stop_time_s": 165600.0,
+ "warnings": [
+  "population differs: population not stated vs review reference vs virtual healthy adults",
+  "doses not from the product label: irbesartan component_ddd, amlodipine paper, hydrochlorothiazide component_ddd",
+  "shared metabolic or transport pathway (DrugBank roles, no magnitude): CYP2C8, CYP2C9, CYP3A4",
+  "needs review: hydrochlorothiazide"
+ ],
+ "weight_kg": 70.0
+}

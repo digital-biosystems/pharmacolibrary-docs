@@ -60,7 +60,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 18:57 | 7:08 | 0/0/0 | 1/3/0 | 0/0/9 | 238,719/6,136 | einfracz / qwen3.8-27b | 8 | 0/6 | 8/0 | 0 |
+| 2026-12-07 09:01 | 0:01 | 0/0/0 | 1/3/0 | 0/0/9 | 4,705/98 | einfracz / qwen3.8-27b | 8 | 0/6 | 8/0 | 0 |
 
 ## Coverage
 
@@ -71,10 +71,11 @@ _not available_
 
 ## Full-text requests
 
-_8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `LeMerdy_2023_PAGE.pdf` | Maxime Le Merdy et al., Ocular Exposure Extrapolation Across Mu…, PAGE (2023) | popPK | 7 |  |  | The paper describes a PBPK model for latanoprost including fitted parameters, but the specific numeric values are not present in the provided abstract or evidence text. |
 | `Durairaj_2014.pdf` | Durairaj C et al., Mechanism - based translational pharmac…, Pharmaceutical research (2014) | pd | 5 | [10.1007/s11095-014-1311-9](https://doi.org/10.1007/s11095-014-1311-9) | [24549827](https://www.ncbi.nlm.nih.gov/pubmed/24549827) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Ansari_2004.pdf` | Ansari HR et al., Effects of prostaglandin F2alpha, latan…, Experimental eye research (2004) | pd | 4 | [10.1016/j.exer.2003.10.015](https://doi.org/10.1016/j.exer.2003.10.015) | [14729360](https://www.ncbi.nlm.nih.gov/pubmed/14729360) | metadata signals extractable PD data (EC50) |
 | `Astin_1998.pdf` | Astin M, Effects of prostaglandin E2, F2alpha, a…, Journal of ocular pharmacol… (1998) | pd | 4 | [10.1089/jop.1998.14.119](https://doi.org/10.1089/jop.1998.14.119) | [9572537](https://www.ncbi.nlm.nih.gov/pubmed/9572537) | metadata signals extractable PD data (EC50) |
@@ -84,7 +85,7 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Yamane_2015.pdf` | Yamane S et al., IOP-Lowering Effect of ONO-9054, A Nove…, Investigative ophthalmology… (2015) | pd | 4 | [10.1167/iovs.14-16181](https://doi.org/10.1167/iovs.14-16181) | [25788650](https://www.ncbi.nlm.nih.gov/pubmed/25788650) | metadata signals extractable PD data (EC50) |
 | `Çalışkan_2022.pdf` | Çalışkan B et al., Ophthalmic drugs: in vitro paraoxonase…, Biotechnology and applied b… (2022) | pd | 4 | [10.1002/bab.2284](https://doi.org/10.1002/bab.2284) | [34786760](https://www.ncbi.nlm.nih.gov/pubmed/34786760) | metadata signals extractable PD data (IC50) |
 
-<sub>queue written 2026-10-07 18:55 UTC</sub>
+<sub>queue written 2026-12-07 09:01 UTC</sub>
 
 ## Screened and excluded
 
@@ -104,6 +105,7 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Husain_2005 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of cellular signaling pathways, reporting no pharmacokinetic disposition parameters for latanoprost. |
 | popPK | Impagnatiello_2011 | irrelevant | 0 | 0 | The study is a pharmacodynamic evaluation of a novel compound (NCX 139) and uses latanoprost only as a comparator in in vitro binding and in vivo IOP assays, without reporting any pharmacokinetic disposition parameters for latanoprost. |
 | popPK | Kolli_2021 | irrelevant | 0 | 0 | The study measures ocular perfusion pressure (a hemodynamic effect) rather than pharmacokinetic disposition parameters like clearance or volume. |
+| popPK | LeMerdy_2023_PAGE | relevant | 7 | 0 | The paper describes a PBPK model for latanoprost including fitted parameters, but the specific numeric values are not present in the provided abstract or evidence text. |
 | popPK | Lu_2026 | irrelevant | 0 | 0 | The paper focuses on in-vitro ocular toxicity prediction and machine learning modeling of PGF2α analogs, not pharmacokinetic disposition parameters for latanoprost. |
 | popPK | Martínez-Águila_2013 | irrelevant | 0 | 0 | The study investigates the pharmacodynamic effect (intraocular pressure reduction) of agomelatine, with latanoprost serving only as a comparator drug for efficacy, and no pharmacokinetic parameters are reported. |
 | popPK | Nakajima_2003 | irrelevant | 1 | 0 | The study evaluates the pharmacodynamic potency (iris constriction, IOP reduction) of new compounds relative to latanoprost, rather than reporting quantitative pharmacokinetic disposition parameters for latanoprost. |
@@ -130,5 +132,5 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blatanoprost%5D&body=Drug%3A%20latanoprost%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_latanoprost/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blatanoprost%5D&amp;body=Drug%3A%20latanoprost%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_latanoprost%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

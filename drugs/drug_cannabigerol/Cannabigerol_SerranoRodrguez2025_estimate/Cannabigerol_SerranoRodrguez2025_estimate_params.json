@@ -1,0 +1,53 @@
+{
+ "dose_source": "paper",
+ "model_id": "Cannabigerol_SerranoRodrguez2025_estimate",
+ "molar_masses": {
+  "central.C": 0.316485
+ },
+ "note": "Values for the shared PK_3M_3C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_M1": "cannabigerol-glucuronide",
+  "C_central": "cannabigerol"
+ },
+ "observables": [
+  "central.C",
+  "C_M1"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  70.0,
+  700.0
+ ],
+ "parameters": {
+  "CL1": 8.118055555555557e-06,
+  "CLm1": 3.1111111111111107e-07,
+  "F": 0.28,
+  "MW": 0.316485,
+  "MW_m1": 0.0,
+  "Tlag": 0.0,
+  "Vd1": 2.2504999999999997,
+  "Vd1m1": 0.000329,
+  "Vd2": 2.2504999999999997,
+  "Vd3": 2.5284,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 7e-05,
+  "ka": 0.000275,
+  "q12": 2.4999999999999998e-05,
+  "q1_m11": 2.4354166666666665e-05,
+  "q21": 2.4999999999999998e-05,
+  "q23": 0.0030041666666666667,
+  "q32": 0.0030041666666666667
+ },
+ "reference_peak_times": {
+  "C_M1": 11240.88275807386,
+  "central.C": 96096.19238476954
+ },
+ "reference_peaks": {
+  "C_M1": 0.0005327511317772828,
+  "central.C": 1.263590692901179e-06
+ },
+ "stop_time": 259200.0,
+ "template": "PK_3M_3C",
+ "template_fmu": "PK_3M_3C.fmu"
+}

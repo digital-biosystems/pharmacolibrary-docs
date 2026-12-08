@@ -81,7 +81,7 @@ Diltiazem is a nondihydropyridine calcium channel blocker prescribed for high bl
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:14 | 0:02 | 3/2/0 | 2/0/0 | 0/0/2 | 3,192/126 | einfracz / qwen3.8-27b | 17 | 6/11 | 15/2 | 0 |
+| 2026-12-07 16:36 | 0:00 | 3/2/0 | 2/0/0 | 0/0/2 | 1,545/76 | einfracz / qwen3.8-27b | 17 | 6/11 | 15/2 | 0 |
 
 ## Coverage
 
@@ -92,10 +92,11 @@ Diltiazem is a nondihydropyridine calcium channel blocker prescribed for high bl
 
 ## Full-text requests
 
-_20 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_21 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `McDougall_2013_ACoP.pdf` | Robin McDougall et al., In-Vitro In-Vivo Correlation (IVIVC) Us… (2013) | popPK | 5 |  |  | The paper describes a generic PBPK/IVIVC methodology using diltiazem as a test case, but does not report specific numeric PK parameter values (CL, V, etc.) in the provided text. |
 | `Yeung_1998.pdf` | Yeung PK et al., Pharmacokinetics and haemodynamic effec…, Biopharmaceutics & drug dis… (1998) | pd | 5 | [10.1002/(sici)1099-081x(199803)19:2&lt;109::aid-bdd84&gt;3.0.co;2-v](https://doi.org/10.1002/(sici)1099-081x(199803)19:2<109::aid-bdd84>3.0.co;2-v) | [9533111](https://www.ncbi.nlm.nih.gov/pubmed/9533111) | metadata signals extractable PD data (Emax) |
 | `Zimmerman_2004.pdf` | Zimmerman JJ, Exposure-response relationships and dru…, The AAPS journal (2004) | pd | 5 | [10.1208/aapsj060428](https://doi.org/10.1208/aapsj060428) | [15760093](https://www.ncbi.nlm.nih.gov/pubmed/15760093) | metadata signals extractable PD data (Exposure-response) |
 | `Burke_1999.pdf` | Burke TJ et al., Hemolysate-mediated renal vasoconstrict…, Renal failure (1999) | pd | 4 | [10.3109/08860229909066967](https://doi.org/10.3109/08860229909066967) | [10048115](https://www.ncbi.nlm.nih.gov/pubmed/10048115) | metadata signals extractable PD data (EC50) |
@@ -117,7 +118,7 @@ _20 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Suroowan_2019.pdf` | Suroowan S et al., Herbal Medicine of the 21st Century: A…, Current topics in medicinal… (2019) | pgx | 7 | [10.2174/1568026619666191112121330](https://doi.org/10.2174/1568026619666191112121330) | [31721714](https://www.ncbi.nlm.nih.gov/pubmed/31721714) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Terkeltaub_2011.pdf` | Terkeltaub RA et al., Novel evidence-based colchicine dose-re…, Arthritis and rheumatism (2011) | pgx | 7 | [10.1002/art.30389](https://doi.org/10.1002/art.30389) | [21480191](https://www.ncbi.nlm.nih.gov/pubmed/21480191) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-12-07 02:14 UTC</sub>
+<sub>queue written 2026-12-07 16:36 UTC</sub>
 
 ## Screened and excluded
 
@@ -165,6 +166,7 @@ _20 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Liu_2021 | not_relevant | 0 | 0 | The paper analyzes drug-drug interactions involving diltiazem as an inhibitor of ticagrelor, not the pharmacogenomics of diltiazem itself. |
 | popPK | Luckow_1997 | irrelevant | 2 | 0 | The study reports bioequivalence ratios and PK/PD hysteresis analysis rather than absolute quantitative disposition parameters (CL, V, ka) for diltiazem. |
 | PD | Luckow_1997 | not_relevant | 4 | 3 | The paper describes a PK/PD relationship (hysteresis) and reports bioequivalence ratios for PD parameters (AUEC, Emax, MRTE), but it does not provide the specific numeric values for the concentration-effect curve parameters (like absolute Emax, EC50, or slope) or the raw data needed to derive them, focusing instead on the qualitative shape of the hysteresis loop and bioinequivalence conclusions. |
+| popPK | McDougall_2013_ACoP | irrelevant | 5 | 0 | The paper describes a generic PBPK/IVIVC methodology using diltiazem as a test case, but does not report specific numeric PK parameter values (CL, V, etc.) in the provided text. |
 | PGx | Molden_2007 | not_relevant | 0 | 0 | The paper discusses drug-drug interactions (statins with diltiazem/warfarin) and does not report any pharmacogenomic effects (gene variants) on diltiazem PK/PD. |
 | popPK | Murata_1993 | relevant | 9 | 0 | The paper describes a population pharmacokinetic analysis of diltiazem, but the specific numeric parameter values are not present in the provided evidence text. |
 | PGx | Neuvonen_2006 | not_relevant | 0 | 0 | The paper discusses drug-drug interactions involving diltiazem as a CYP3A4 inhibitor affecting statins, but does not report pharmacogenomic effects on diltiazem's own PK or PD parameters. |
@@ -193,6 +195,8 @@ _20 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Yukawa_2001 | irrelevant | 0 | 0 | The study reports population pharmacokinetic parameters for digoxin, not diltiazem, which is only mentioned as a co-administered drug affecting digoxin clearance. |
 | popPK | Zhang_2025 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of tacrolimus, with diltiazem mentioned only as a co-administered drug affecting tacrolimus clearance. |
 | PGx | Zhang_2025 | not_relevant | 0 | 0 | The paper reports pharmacokinetics for tacrolimus, not diltiazem. |
+| popPK | Zheng_2024_PAGE | irrelevant | 1 | 0 | The study focuses on the pharmacoeconomics of tacrolimus, using diltiazem only as a CYP3A4 inhibitor for drug-drug interaction modeling, without reporting diltiazem-specific population PK parameters. |
+| PGx | Zheng_2024_PAGE | not_relevant | 0 | 0 | The paper analyzes the pharmacokinetic interaction between tacrolimus and diltiazem and its cost-effectiveness, but does not report any genetic variants or pharmacogenomic effects on the PK or PD parameters of diltiazem. |
 | popPK | Zimmerman_2004 | irrelevant | 0 | 0 | no_text gate: only 66 chars of text extracted (&lt; 400) |
 | PD | Zimmerman_2004 | not_relevant | 0 | 0 | The paper focuses on sirolimus, not diltiazem. |
 

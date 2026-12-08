@@ -14,10 +14,19 @@ Dutasteride is a testosterone-5-alpha reductase inhibitor that treats benign pro
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q424760](https://www.wikidata.org/wiki/Q424760), [Wikipedia](https://en.wikipedia.org/wiki/Dutasteride?oldid=1375820985) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| dutasteride | parent | 528.53 | C27H30F6N2O2 | DrugBank | [6918296](https://pubchem.ncbi.nlm.nih.gov/compound/6918296) | FerronBrady_2013_ACoP |
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q66 — no SI value to build from</sub> | [FerronBrady_2013_ACoP_reference](drugs/drug_dutasteride/Dutasteride_FerronBrady2013_reference.md) | — | 1-compartment (no model) | 2 | Ge´raldine Ferron-Brady et al., Population Pharmacokinetic and Pharmaco… (2013) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Gisleskog_1999_reference](drugs/drug_dutasteride/Dutasteride_Gisleskog1999_reference.md) | — | 1-compartment (no model) | 0 | Gisleskog PO et al., The pharmacokinetic modelling of GI1987…, British journal of clinical… (1999) | [10.1046/j.1365-2125.1999.00843.x](https://doi.org/10.1046/j.1365-2125.1999.00843.x) |
 
 ## Pharmacodynamics (PD)
@@ -25,6 +34,8 @@ Dutasteride is a testosterone-5-alpha reductase inhibitor that treats benign pro
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">in vitro</span> | [Samoto_2021_C4_2](drugs/drug_dutasteride/pd_Samoto_2021_C4_2.md) | C4-2 colony growth ← dutasteride · direct Emax (saturable) effect | — | Samoto M et al., Novel bone microenvironment model of ca…, Oncology letters (2021) | [10.3892/ol.2021.12950](https://doi.org/10.3892/ol.2021.12950) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [FerronBrady_2013_ACoP_DHT](drugs/drug_dutasteride/pd_FerronBrady_2013_ACoP_DHT.md) | dihydrotestosterone ← dutasteride · direct Emax (saturable) effect | — | Ge´raldine Ferron-Brady et al., Population Pharmacokinetic and Pharmaco… (2013) | — |
+| <span class="pk-badge pk-badge--red">Rejected</span> | [FerronBrady_2013_ACoP_hair_count](drugs/drug_dutasteride/pd_FerronBrady_2013_ACoP_hair_count.md) | change from baseline in 2.54-cm target area hair count ← dutasteride · direct Emax (saturable) effect | — | Ge´raldine Ferron-Brady et al., Population Pharmacokinetic and Pharmaco… (2013) | — |
 
 ## Pharmacogenomics (PGx)
 
@@ -55,27 +66,24 @@ Dutasteride is a testosterone-5-alpha reductase inhibitor that treats benign pro
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 09:09 | 6:16 | 0/1/0 | 1/0/0 | 0/0/5 | 116,473/5,404 | einfracz / qwen3.8-27b | 15 | 1/5 | 14/1 | 0 |
+| 2026-12-07 16:38 | 1:44 | 1/1/0 | 2/1/0 | 0/0/5 | 58,129/15,371 | einfracz / qwen3.8-27b | 15 | 1/5 | 14/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 75 matched, 63 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Gisleskog_1999.pdf` | Gisleskog PO et al., The pharmacokinetic modelling of GI1987…, British journal of clinical… (1999) | popPK | 10 | [10.1046/j.1365-2125.1999.00843.x](https://doi.org/10.1046/j.1365-2125.1999.00843.x) | [10073740](https://pubmed.ncbi.nlm.nih.gov/10073740) | The paper reports a population PK model for dutasteride in humans with specific numeric values for clearance, volume, and Km provided in the abstract text. |
-| `Gisleskog_1998.pdf` | Gisleskog PO et al., A model for the turnover of dihydrotest…, Clinical pharmacology and t… (1998) | popPK | 8 | [10.1016/S0009-9236(98)90054-6](https://doi.org/10.1016/S0009-9236(98)90054-6) | [9871428](https://pubmed.ncbi.nlm.nih.gov/9871428) | The study models the pharmacokinetics and pharmacodynamics of dutasteride (GI198745) in humans, but the specific numeric PK parameter values are not present in the provided text. |
-| `Giffen_2020.pdf` | Giffen PS et al., Controlled Delivery of Dutasteride Usin…, Journal of pharmaceutical s… (2020) | popPK | 6 | [10.1016/j.xphs.2019.11.012](https://doi.org/10.1016/j.xphs.2019.11.012) | [31751565](https://pubmed.ncbi.nlm.nih.gov/31751565) | The paper describes PK studies in animals (rats/pigs) and in-silico modeling but provides no explicit numeric disposition parameters (CL, V, ka) in the extracted evidence, only qualitative exposure durations. |
-| `Olsson_1999.pdf` | Olsson Gisleskog P et al., Validation of a population pharmacokine…, European journal of pharmac… (1999) | popPK | 5 | [10.1016/s0928-0987(99)00024-x](https://doi.org/10.1016/s0928-0987(99)00024-x) | [10425379](https://pubmed.ncbi.nlm.nih.gov/10425379) | The paper validates a population pharmacodynamic model for 5-alpha-reductase inhibition (DHT conversion) but does not provide numeric pharmacokinetic disposition parameters (CL, V) for dutasteride itself in the provided text. |
+| `FerronBrady_2013_ACoP.pdf` | Ge´raldine Ferron-Brady et al., Population Pharmacokinetic and Pharmaco… (2013) | popPK | 10 |  |  | The paper provides a complete population pharmacokinetic model for dutasteride in humans with explicit numeric values for clearance (H1), volume (H4), and nonlinear parameters (Km, Vmax) in Table 1. |
 
-<sub>queue written 2026-10-07 09:08 UTC</sub>
+<sub>queue written 2026-12-07 16:37 UTC</sub>
 
 ## Screened and excluded
 
@@ -85,6 +93,7 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Fossler_2015 | irrelevant | 3 | 2 | The study is a bioequivalence trial reporting only non-compartmental PK metrics (Cmax, AUC, Tmax) and lacks quantitative disposition parameters (CL, V, Q, ka) or a compartmental/population model required for relevance. |
 | popPK | Giffen_2020 | irrelevant | 6 | 0 | The paper describes PK studies in animals (rats/pigs) and in-silico modeling but provides no explicit numeric disposition parameters (CL, V, ka) in the extracted evidence, only qualitative exposure durations. |
 | popPK | Gisleskog_1998 | relevant | 8 | 2 | The study models the pharmacokinetics and pharmacodynamics of dutasteride (GI198745) in humans, but the specific numeric PK parameter values are not present in the provided text. |
+| popPK | HirnDerksen_2022_PAGE | relevant | 10 | 3 | The paper reports a pharmacokinetic model for dutasteride in zebrafish embryos, but the specific numeric parameter values (CL, V, ka, etc.) are not explicitly listed in the provided text, only model performance metrics (MPE/MAPE). |
 | PGx | Kader_2012 | not_relevant | 0 | 0 | The paper investigates genetic markers for predicting prostate cancer risk, not pharmacokinetic or pharmacodynamic effects of dutasteride. |
 | PGx | Li_2026 | not_relevant | 0 | 0 | The paper focuses on the metabolites and pharmacokinetics of epristeride, not dutasteride, and does not report pharmacogenomic effects. |
 | PGx | McKay_2017 | not_relevant | 0 | 0 | The study is a clinical trial evaluating a drug combination in prostate cancer and does not report on genetic variants or pharmacogenomic effects on dutasteride pharmacokinetics or pharmacodynamics. |
@@ -100,5 +109,5 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdutasteride%5D&body=Drug%3A%20dutasteride%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_dutasteride/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 09:08 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdutasteride%5D&amp;body=Drug%3A%20dutasteride%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dutasteride%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 16:37 UTC</sub>

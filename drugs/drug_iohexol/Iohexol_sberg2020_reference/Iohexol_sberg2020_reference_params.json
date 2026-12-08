@@ -10,26 +10,27 @@
  ],
  "paper_doses_kind": "discrete",
  "paper_doses_mg": [
+  600.0,
   3235.0
  ],
  "parameters": {
-  "Cl": 4.305555555555556e-07,
+  "Cl": 7.222222222222224e-07,
   "F": 1.0,
   "MM": 0.8211379,
-  "VdPerKg": 0.00014957142857142857,
-  "VdpPerKg": 0.00011457142857142856,
+  "VdPerKg": 0.00015657142857142858,
+  "VdpPerKg": 0.00013485714285714286,
   "adminCount": 1.0,
   "adminDuration": 600.0,
-  "adminMass": 0.003235,
-  "k12": 1.663888888888889e-06,
-  "k21": 1.663888888888889e-06,
+  "adminMass": 0.0006,
+  "k12": 2.6222222222222225e-06,
+  "k21": 2.6222222222222225e-06,
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.00000006621
+  "central.C": 660.0000000662008
  },
  "reference_peaks": {
-  "central.C": 0.2917140186176564
+  "central.C": 0.05021670543634581
  },
  "stop_time": 86400.0,
  "template": "PK_2C",

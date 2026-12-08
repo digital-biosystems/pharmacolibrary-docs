@@ -9,6 +9,18 @@
  "paper_doses_mg": [
   14000.0
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Chen_2021:other_prose",
+    "value_si": 50.0
+   },
+   {
+    "source": "Chen_2021:other_prose",
+    "value_si": 54.0
+   }
+  ]
+ },
  "parameters": {
   "Cl": 3.888888888888889e-07,
   "F": 1.0,

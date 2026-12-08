@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Picloram&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Picloram_Nolan1984_reference&quot;,&quot;label&quot;:&quot;Nolan_1984_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_picloram/Picloram_Nolan1984_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Picloram_Nolan1984_reference&quot;,&quot;label&quot;:&quot;Nolan_1984_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_picloram/Picloram_Nolan1984_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # Picloram
 
@@ -28,7 +28,7 @@ Picloram is a persistent systemic herbicide used for general woody plant control
 
 ## Start here
 
-> **Nolan_1984_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> male volunteers, n = 6. [Run it in the simulator](drugs/toxin_picloram/Picloram_Nolan1984_reference.md?tab=Simulation) · [record](drugs/toxin_picloram/Picloram_Nolan1984_reference.md)
+> **Nolan_1984_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> male volunteers, n = 6. [Run it in the simulator](drugs/toxin_picloram/Picloram_Nolan1984_reference.md?tab=Simulation) · [record](drugs/toxin_picloram/Picloram_Nolan1984_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -36,7 +36,7 @@ Picloram is a persistent systemic herbicide used for general woody plant control
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Nolan_1984_reference](drugs/toxin_picloram/Picloram_Nolan1984_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Nolan RJ et al., Pharmacokinetics of picloram in male vo…, Toxicology and applied phar… (1984) | [10.1016/0041-008x(84)90007-3](https://doi.org/10.1016/0041-008x(84)90007-3) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Nolan_1984_reference](drugs/toxin_picloram/Picloram_Nolan1984_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Nolan RJ et al., Pharmacokinetics of picloram in male vo…, Toxicology and applied phar… (1984) | [10.1016/0041-008x(84)90007-3](https://doi.org/10.1016/0041-008x(84)90007-3) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

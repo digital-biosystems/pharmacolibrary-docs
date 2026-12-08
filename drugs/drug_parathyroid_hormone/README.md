@@ -23,10 +23,10 @@ Parathyroid hormone is a systemic hormonal preparation used to treat hypoparathy
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Endlich_1995_GBF](drugs/drug_parathyroid_hormone/pd_Endlich_1995_GBF.md) | glomerular blood flow ← parathyroid hormone · direct Emax (saturable) effect | — | Endlich K et al., Vascular effects of parathyroid hormone…, The Journal of physiology 4… (1995) | [10.1113/jphysiol.1995.sp020599](https://doi.org/10.1113/jphysiol.1995.sp020599) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Endlich_1995_preglomerular_vasodilatation](drugs/drug_parathyroid_hormone/pd_Endlich_1995_preglomerular_vasodilatation.md) | preglomerular vasodilatation ← parathyroid hormone · direct Emax (saturable) effect | — | Endlich K et al., Vascular effects of parathyroid hormone…, The Journal of physiology 4… (1995) | [10.1113/jphysiol.1995.sp020599](https://doi.org/10.1113/jphysiol.1995.sp020599) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Visscher_2025_Ca_clearance](drugs/drug_parathyroid_hormone/pd_Visscher_2025_Ca_clearance.md) | calcium clearance biomarker turnover ← parathyroid hormone | — | Visscher M et al., Personalized parathyroid hormone therap…, British journal of clinical… (2025) | [10.1111/bcp.16342](https://doi.org/10.1111/bcp.16342) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Visscher_2025_P_clearance](drugs/drug_parathyroid_hormone/pd_Visscher_2025_P_clearance.md) | phosphate clearance biomarker turnover ← parathyroid hormone | — | Visscher M et al., Personalized parathyroid hormone therap…, British journal of clinical… (2025) | [10.1111/bcp.16342](https://doi.org/10.1111/bcp.16342) |
-| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Endlich_1995_GBF](drugs/drug_parathyroid_hormone/pd_Endlich_1995_GBF.md) | glomerular blood flow ← parathyroid hormone · direct Emax (saturable) effect | — | Endlich K et al., Vascular effects of parathyroid hormone…, The Journal of physiology 4… (1995) | [10.1113/jphysiol.1995.sp020599](https://doi.org/10.1113/jphysiol.1995.sp020599) |
-| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Endlich_1995_preglomerular_vasodilatation](drugs/drug_parathyroid_hormone/pd_Endlich_1995_preglomerular_vasodilatation.md) | preglomerular vasodilatation ← parathyroid hormone · direct Emax (saturable) effect | — | Endlich K et al., Vascular effects of parathyroid hormone…, The Journal of physiology 4… (1995) | [10.1113/jphysiol.1995.sp020599](https://doi.org/10.1113/jphysiol.1995.sp020599) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -40,7 +40,7 @@ Parathyroid hormone is a systemic hormonal preparation used to treat hypoparathy
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:02 | 4:27 | 0/1/0 | 2/2/0 | 0/0/0 | 275,400/23,438 | einfracz / qwen3.8-27b | 7 | 1/6 | 7/0 | 0 |
+| 2026-12-07 14:57 | 0:01 | 0/1/0 | 4/0/0 | 0/0/0 | 5,093/110 | einfracz / qwen3.8-27b | 7 | 1/6 | 7/0 | 0 |
 
 ## Coverage
 
@@ -48,6 +48,16 @@ Parathyroid hormone is a systemic hormonal preparation used to treat hypoparathy
 - **screened:** 1  ·  **relevant:** 1
 - **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Peyret_2019_PAGE.pdf` | Thomas Peyret et al., Development of a Quantitative Systems P…, PAGE (2019) | popPK | 8 |  |  | The paper describes a PK/PD QSP model for rhPTH(1-84) including absorption parameters, but specific numeric PK parameter values (CL, V, ka) are not present in the provided evidence text. |
+
+<sub>queue written 2026-12-07 14:57 UTC</sub>
 
 ## Screened and excluded
 
@@ -63,6 +73,7 @@ Parathyroid hormone is a systemic hormonal preparation used to treat hypoparathy
 | popPK | Heniková_2025 | irrelevant | 0 | 0 | The paper is a cross-sectional nutritional study comparing dietary groups, and while PTH is measured as a bone turnover biomarker, no pharmacokinetic parameters (clearance, volume, half-life, etc.) for parathyroid hormone are reported. |
 | popPK | Huber_2025 | irrelevant | 0 | 0 | The paper investigates the physiological mechanisms of anemia (Hb, EPO, FGF23 levels) in patients with primary hyperparathyroidism and does not report any pharmacokinetic parameters (CL, V, ka, etc.) for parathyroid hormone. |
 | popPK | Kelly_2022 | irrelevant | 0 | 0 | The study focuses on the viability and function of donor parathyroid glands for transplantation, not on the pharmacokinetic parameters of parathyroid hormone itself. |
+| popPK | Peyret_2019_PAGE | relevant | 8 | 2 | The paper describes a PK/PD QSP model for rhPTH(1-84) including absorption parameters, but specific numeric PK parameter values (CL, V, ka) are not present in the provided evidence text. |
 | popPK | Pounds_1991 | irrelevant | 0 | 0 | This is a review article on lead toxicity and bone biology that discusses parathyroid hormone only as a systemic regulator of bone cell function, not as a subject drug for pharmacokinetic analysis, and contains no PK parameters for it. |
 | popPK | Sahbani_2019 | irrelevant | 0 | 0 | The study investigates the bone anabolic effects and receptor signaling of parathyroid hormone analogs (abaloparatide/teriparatide) in mice and does not report any pharmacokinetic parameters (e.g., clearance, volume) for parathyroid hormone. |
 | popPK | Wang_2025 | irrelevant | 0 | 0 | The study models the pharmacodynamics of cinacalcet (a drug) on PTH levels, not the pharmacokinetics of parathyroid hormone itself. |

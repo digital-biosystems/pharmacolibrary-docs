@@ -33,6 +33,8 @@ Perlstein I, Cherniakov I, Elgart A, Gomeni R, Gutman D, Merenlender Wagner A et
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ktr_tv_44749 fab_tv_44749 cl_f_tv_44749 v_f_tv_44749 k12_tv_44749 k21_tv_44749 equation_variable_tv_44749 allometric_exponent_tv_44749 v2_tv_44749 kabs_tv_44749 tlag_tv_44749"></div>
+
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | TD (h) | ktr | 0.0038 | h | 95.0 |
@@ -46,6 +48,8 @@ Perlstein I, Cherniakov I, Elgart A, Gomeni R, Gutman D, Merenlender Wagner A et
 | V_P # | V2 | 0.364 | L | 110.7 |
 | ka (h-1) | kabs | 0.0444 | h-1 | 22.4 |
 | lag (h) | tlag | 0.937 | h | 1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_olanzapine/Olanzapine_Perlstein2026_reference/Olanzapine_Perlstein2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -188,5 +192,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bolanzapine%5D%20Olanzapine_Perlstein2026_reference&body=Drug%3A%20olanzapine%0ARecord%3A%20Olanzapine_Perlstein2026_reference%0APaper%3A%20Perlstein_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_olanzapine/Olanzapine_Perlstein2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bolanzapine%5D%20Olanzapine_Perlstein2026_reference&amp;body=Drug%3A%20olanzapine%0ARecord%3A%20Olanzapine_Perlstein2026_reference%0APaper%3A%20Perlstein_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_olanzapine%2FOlanzapine_Perlstein2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 02:45 UTC</sub>

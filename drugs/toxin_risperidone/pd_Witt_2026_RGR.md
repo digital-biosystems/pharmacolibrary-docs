@@ -20,9 +20,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> Risperidone concentrations (ng L⁻¹) inhibit the relative growth rate (RGR) of L. minor by up to 100%, with an EC50 of 138.5 ng L⁻¹ and a Hill slope of -0.6041. The paper describes this mechanism as a concentration-dependent decline modeled via a four-parameter logistic regression, without specifying a pharmacodynamic elimination or production kinetic mechanism.
+> Risperidone exposure inhibits the relative growth rate (RGR) of L. minor in a concentration-dependent manner, modeled with a four-parameter logistic curve where the maximum inhibition reaches 100% of control. The paper reports an EC50 of 138.5 ng L−1 and a Hill slope of -0.6041, though it does not specify the underlying physiological mechanism of this growth inhibition.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Witt_2026`
 - **model family:** `emax`
@@ -100,5 +100,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brisperidone%5D%20pd_Witt_2026_RGR&body=Drug%3A%20risperidone%0ARecord%3A%20pd_Witt_2026_RGR%0APaper%3A%20Witt_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_risperidone/pd_Witt_2026_RGR%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brisperidone%5D%20pd_Witt_2026_RGR&amp;body=Drug%3A%20risperidone%0ARecord%3A%20pd_Witt_2026_RGR%0APaper%3A%20Witt_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_risperidone%2Fpd_Witt_2026_RGR%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Risperidone](drugs/toxin_risperidone/)</sub>

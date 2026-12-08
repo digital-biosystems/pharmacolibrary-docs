@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Tetraconazole concentration (μg mL−1) was related to mortality at 4 days, with an LC50 of 258.7 μg mL−1 and slope of 3.64. The available paper excerpt does not state the mechanism.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Li_2023`
 - **model family:** `categorical`
 - **driver:** `not_resolved`
@@ -53,6 +57,7 @@ Li W et al., Mixture effects of thiamethoxam and sev…, Scientific reports (202
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

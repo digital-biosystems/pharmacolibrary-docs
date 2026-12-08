@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Thiram concentrations (µM) increase the zebrafish embryo M–PQ angle (°), modeled with the paper’s empirical E5–BMC dose–response equation; the paper does not specify a biological mechanism. The recorded maximum effect is +76% and the slope is 0.37.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Staal_2018`
 - **model family:** `unknown`
 - **driver:** `conc_no_pk`
@@ -53,6 +57,7 @@ Staal YCM et al., Head skeleton malformations in zebrafis…, Archives of toxico
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

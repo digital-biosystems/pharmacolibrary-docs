@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;P01B&quot;,&quot;href&quot;:&quot;atc/P01B.md&quot;},{&quot;label&quot;:&quot;mefloquine&quot;,&quot;href&quot;:&quot;drugs/drug_mefloquine/&quot;},{&quot;label&quot;:&quot;Saeheng_2023 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mefloquine_Rattanapunya2015_reference&quot;,&quot;label&quot;:&quot;Rattanapunya_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mefloquine/Mefloquine_Rattanapunya2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mefloquine_Rufener2018_reference&quot;,&quot;label&quot;:&quot;Rufener_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mefloquine/Mefloquine_Rufener2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mefloquine_Guidi2019_nlmixr2lib&quot;,&quot;label&quot;:&quot;Guidi_2019_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mefloquine/Mefloquine_Guidi2019_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mefloquine_Jullien2014_nlmixr2lib&quot;,&quot;label&quot;:&quot;Jullien_2014_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mefloquine/Mefloquine_Jullien2014_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mefloquine_Rattanapunya2015_reference&quot;,&quot;label&quot;:&quot;Rattanapunya_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mefloquine/Mefloquine_Rattanapunya2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mefloquine_Rufener2018_reference&quot;,&quot;label&quot;:&quot;Rufener_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mefloquine/Mefloquine_Rufener2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Romano_2019_PAGE_parasite_count_arm_1&quot;,&quot;label&quot;:&quot;Romano_2019_PAGE \u00b7 parasite count&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_mefloquine/pd_Romano_2019_PAGE_parasite_count_arm_1.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Romano_2019_PAGE_parasite_count_arm_2&quot;,&quot;label&quot;:&quot;Romano_2019_PAGE \u00b7 parasite count&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_mefloquine/pd_Romano_2019_PAGE_parasite_count_arm_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # mefloquine — `Mefloquine_Saeheng2023_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
+> Kabs, V and kel have no unit.
 
-<div class="pk-model-meta" hidden drug="mefloquine" model-id="Mefloquine_Saeheng2023_reference" status="rejected" stale="false" population="adults with uncomplicated P. falciparum malaria" measured-compound="mefloquine" parameterization="mechanistic" topology="parent_metabolite"></div>
+<div class="pk-model-meta" hidden drug="mefloquine" model-id="Mefloquine_Saeheng2023_reference" status="needs_review" stale="false" population="adults with uncomplicated P. falciparum malaria" measured-compound="mefloquine" parameterization="mechanistic" topology="parent_metabolite"></div>
 
 ## Citation
 Saeheng T, Na-Bangchang K. Prediction of improved antimalarial chemotherapy of artesunate-mefloquine in combination with mefloquine sensitive and resistant Plasmodium falciparum malaria. PloS one 18(2):e0282099 (2023).
@@ -19,34 +19,32 @@ Saeheng T, Na-Bangchang K. Prediction of improved antimalarial chemotherapy of a
 
 **Population:** adults with uncomplicated P. falciparum malaria · condition uncomplicated falciparum malaria · age group adult · n = 124.
 
-**Dosing:** 500, 750 mg, oral, multiple, every 24 h.
+**Dosing:** 200, 500, 750 mg, oral, multiple, every 24 h.
 
 ## Model
 
 **Structure:** parent + metabolite; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="ktr_mefloquine v_mefloquine kel_mefloquine frel_mefloquine equation_variable_mefloquine kabs_mefloquine"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_mefloquine v_mefloquine kel_mefloquine equation_variable_mefloquine"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
-| Tk_pop | ktr | 9.83 | 1/h | 18.8 |
-| V_pop | V | 162500 | L | 12.9 |
-| K_pop | kel | 0.0029 | 1/h | 17.8 |
-| Ro_pop | Frel | 10600000 |  | 19.4 |
-| A | equation variable | 161 |  | 45.4 |
-| absorption rate constant | kabs | 0.28 | h⁻¹ |  |
+| Tk_pop | kabs | 6.05 |  | 18.8 |
+| V_pop | V | 155915.5 |  | 12.9 |
+| K_pop | kel | 0.0028 |  | 17.8 |
+| A | equation variable | 46.21 |  | 45.4 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mefloquine/Mefloquine_Saeheng2023_reference/Mefloquine_Saeheng2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.667). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.667). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,41 +54,40 @@ Saeheng T, Na-Bangchang K. Prediction of improved antimalarial chemotherapy of a
 
 ### Reviewer guidance
 
-**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
+**Kabs, V and kel have no unit.**
 
-Extracted — mefloquine: ktr 9.83 1/h, V 1.62e+05 L, kel 0.0029 1/h, Frel 1.06e+07, kabs 0.28 h⁻¹.
+Without a unit the value cannot be converted, so the model cannot use it. Extracted — mefloquine: kabs 6.05, V 1.56e+05, kel 0.0028.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of aparasite: this record has none, the second reading 192000; it also differs on 4 more fields. That field does not shape the model.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source |
-|---|---|---|---|---|---|---|---|---|---|
-| Tk_pop | `Q306` · ktr | 9.83 | 1/h | 0.002731 | 1/s | 1/h | 18.8 | llm (0.6) | Saeheng_2023_table_p6_1:row1:col1, Saeheng_2023_table_p6_1:row1:col2, Saeheng_2023_table_p6_1:row1:col3, Saeheng_2023_table_p6_1:row1:col4, Saeheng_2023_table_p6_1:row1:col5, Saeheng_2023_table_p6_1:row1:col6 |
-| V_pop | `Q61` · V | 162500 | L | 162.5 | m3 | L | 12.9 | llm (0.6) | Saeheng_2023_table_p6_1:row2:col1, Saeheng_2023_table_p6_1:row2:col2, Saeheng_2023_table_p6_1:row2:col3, Saeheng_2023_table_p6_1:row2:col4, Saeheng_2023_table_p6_1:row2:col5, Saeheng_2023_table_p6_1:row2:col6 |
-| K_pop | `Q47` · kel | 0.0029 | 1/h | 8.056e-07 | 1/s | 1/h | 17.8 | llm (0.6) | Saeheng_2023_table_p6_1:row3:col1, Saeheng_2023_table_p6_1:row3:col2, Saeheng_2023_table_p6_1:row3:col3, Saeheng_2023_table_p6_1:row3:col4, Saeheng_2023_table_p6_1:row3:col5, Saeheng_2023_table_p6_1:row3:col6 |
-| Ro_pop | `Q87` · Frel | 10600000 |  |  |  |  | 19.4 | llm (0.6) | Saeheng_2023_table_p6_1:row4:col1, Saeheng_2023_table_p6_1:row4:col2, Saeheng_2023_table_p6_1:row4:col3, Saeheng_2023_table_p6_1:row4:col4, Saeheng_2023_table_p6_1:row4:col5, Saeheng_2023_table_p6_1:row4:col6 |
-| A | `Q900` · equation variable | 161 |  |  |  |  | 45.4 | llm (0.6) | Saeheng_2023_table_p6_1:row8:col1, Saeheng_2023_table_p6_1:row8:col2, Saeheng_2023_table_p6_1:row8:col3, Saeheng_2023_table_p6_1:row8:col4, Saeheng_2023_table_p6_1:row8:col5, Saeheng_2023_table_p6_1:row8:col6 |
-| absorption rate constant | `Q49` · kabs | 0.28 | h⁻¹ | 7.778e-05 | 1/s | 1/h |  | review_gapfill (0.7) | Mim_2026:review |
+| label (paper) | Q-code · name | value | unit | value_si | RSE% | link | source |
+|---|---|---|---|---|---|---|---|
+| Tk_pop | `Q49` · kabs | 6.05 |  |  | 18.8 | exact (1) | Saeheng_2023_table_p6_1:row1:col1, Saeheng_2023_table_p6_1:row1:col2, Saeheng_2023_table_p6_1:row1:col3, Saeheng_2023_table_p6_1:row1:col4, Saeheng_2023_table_p6_1:row1:col5, Saeheng_2023_table_p6_1:row1:col6 |
+| V_pop | `Q61` · V | 155915.5 |  |  | 12.9 | llm (0.6) | Saeheng_2023_table_p6_1:row2:col1, Saeheng_2023_table_p6_1:row2:col2, Saeheng_2023_table_p6_1:row2:col3, Saeheng_2023_table_p6_1:row2:col4, Saeheng_2023_table_p6_1:row2:col5, Saeheng_2023_table_p6_1:row2:col6 |
+| K_pop | `Q47` · kel | 0.0028 |  |  | 17.8 | exact (1) | Saeheng_2023_table_p6_1:row3:col1, Saeheng_2023_table_p6_1:row3:col2, Saeheng_2023_table_p6_1:row3:col3, Saeheng_2023_table_p6_1:row3:col4, Saeheng_2023_table_p6_1:row3:col5, Saeheng_2023_table_p6_1:row3:col6 |
+| A | `Q900` · equation variable | 46.21 |  | 46.21 | 45.4 | llm (0.6) | Saeheng_2023_table_p6_1:row8:col1, Saeheng_2023_table_p6_1:row8:col2, Saeheng_2023_table_p6_1:row8:col3, Saeheng_2023_table_p6_1:row8:col4, Saeheng_2023_table_p6_1:row8:col5, Saeheng_2023_table_p6_1:row8:col6 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>RSE%</code></td><td>Reported relative standard error (%).</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>RSE%</code></td><td>Reported relative standard error (%).</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ## Departures & gaps
 
 **Interpretation flags:**
+- linked 'Tk_pop' as 'ka' → Q49 (kabs) for  — compound marker removed
+- linked 'K_pop' as 'kel' → Q47 (kel) for  — compound marker removed
+- dropped unlinked row (NIL): 'Ro_pop' — extend the ontology if this is a real PK parameter (source ['Saeheng_2023_table_p6_1:row4:col1', 'Saeheng_2023_table_p6_1:row4:col2', 'Saeheng_2023_table_p6_1:row4:col3', 'Saeheng_2023_table_p6_1:row4:col4', 'Saeheng_2023_table_p6_1:row4:col5', 'Saeheng_2023_table_p6_1:row4:col6'])
 - dropped PD-category row 'Kout_pop' → Q328 (kout, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Saeheng_2023_table_p6_1:row5:col1', 'Saeheng_2023_table_p6_1:row5:col2', 'Saeheng_2023_table_p6_1:row5:col3', 'Saeheng_2023_table_p6_1:row5:col4', 'Saeheng_2023_table_p6_1:row5:col5', 'Saeheng_2023_table_p6_1:row5:col6'])
 - dropped PD-category row 'IC50_pop' → Q322 (IC50, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Saeheng_2023_table_p6_1:row6:col1', 'Saeheng_2023_table_p6_1:row6:col2', 'Saeheng_2023_table_p6_1:row6:col3', 'Saeheng_2023_table_p6_1:row6:col4', 'Saeheng_2023_table_p6_1:row6:col5', 'Saeheng_2023_table_p6_1:row6:col6'])
-- dropped duplicate Q900 ('B', value '0.162') — already have one for this compound
-- dropped PD-category row 'aParasite' → Q328 (kout, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Saeheng_2023_table_p6_1:row10:col1', 'Saeheng_2023_table_p6_1:row10:col2', 'Saeheng_2023_table_p6_1:row10:col3', 'Saeheng_2023_table_p6_1:row10:col4', 'Saeheng_2023_table_p6_1:row10:col5', 'Saeheng_2023_table_p6_1:row10:col6'])
-- dropped duplicate Q900 ('bParasite', value '0.295') — already have one for this compound
-- implicit units: 'Tk_pop' → 1/h (from the popPK convention: 'No unit stated in text or table footnotes; Tk is a first-order transit rate constant, conventionally in 1/h; value 9.83 ')
-- implicit units: 'V_pop' → L (from the popPK convention: "No unit stated; V is volume of distribution, conventionally in L; value 162500 L consistent with mefloquine's large appa")
-- implicit units: 'K_pop' → 1/h (from the popPK convention: "No unit stated; K is an elimination rate constant, conventionally in 1/h; value 0.0029 1/h consistent with mefloquine's ")
+- dropped duplicate Q900 ('B', value '0.13') — already have one for this compound
+- dropped duplicate Q900 ('aParasite', value '102394.71') — already have one for this compound
+- dropped duplicate Q900 ('bParasite', value '0.39') — already have one for this compound
+- apparent-by-design (ADVISORY, codes unchanged): extravascular dosing with no identifiable F, so these reported disposition parameters are likely apparent unless the model puts first-pass in its structure — Q61 (V_pop)
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=mefloquine
 - topology: transfer parameter unlinked (Q100) — add Kfm/formation-rate/rate-constant to the ontology; routing to review
 - template fit: none — turnover model — not a compartmental parent–metabolite model
@@ -99,7 +96,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - skipped review gap-fill of CL: primary's parameterization (rate-constant / ka-only) does not use it
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
-- gap-filled Q49 (kabs) from Mim_2026's review values (primary lacked it)
+- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - no TEI final-model table id; trying text-pointer table recovery
@@ -135,15 +132,13 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 4 |  |
+| C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q306 | pass | 1 / [time] |  | ['Saeheng_2023_table_p6_1:row1:col1', 'Saeheng_2023_table_p6_1:row1:col2', 'Saeheng_2023_table_p6_1:row1:col3', 'Saeheng_2023_table_p6_1:row1:col4', 'Saeheng_2023_table_p6_1:row1:col5', 'Saeheng_2023_table_p6_1:row1:col6'] |
-| C5_dimension_Q47 | pass | 1 / [time] |  | ['Saeheng_2023_table_p6_1:row3:col1', 'Saeheng_2023_table_p6_1:row3:col2', 'Saeheng_2023_table_p6_1:row3:col3', 'Saeheng_2023_table_p6_1:row3:col4', 'Saeheng_2023_table_p6_1:row3:col5', 'Saeheng_2023_table_p6_1:row3:col6'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Mim_2026:review'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Saeheng_2023_table_p6_1:row2:col1', 'Saeheng_2023_table_p6_1:row2:col2', 'Saeheng_2023_table_p6_1:row2:col3', 'Saeheng_2023_table_p6_1:row2:col4', 'Saeheng_2023_table_p6_1:row2:col5', 'Saeheng_2023_table_p6_1:row2:col6'] |
+| C5_unit_missing_Q47 | fail | 1 / [time] |  | ['Saeheng_2023_table_p6_1:row3:col1', 'Saeheng_2023_table_p6_1:row3:col2', 'Saeheng_2023_table_p6_1:row3:col3', 'Saeheng_2023_table_p6_1:row3:col4', 'Saeheng_2023_table_p6_1:row3:col5', 'Saeheng_2023_table_p6_1:row3:col6'] |
+| C5_unit_missing_Q49 | fail | 1 / [time] |  | ['Saeheng_2023_table_p6_1:row1:col1', 'Saeheng_2023_table_p6_1:row1:col2', 'Saeheng_2023_table_p6_1:row1:col3', 'Saeheng_2023_table_p6_1:row1:col4', 'Saeheng_2023_table_p6_1:row1:col5', 'Saeheng_2023_table_p6_1:row1:col6'] |
+| C5_unit_missing_Q61 | fail | [length] ** 3 |  | ['Saeheng_2023_table_p6_1:row2:col1', 'Saeheng_2023_table_p6_1:row2:col2', 'Saeheng_2023_table_p6_1:row2:col3', 'Saeheng_2023_table_p6_1:row2:col4', 'Saeheng_2023_table_p6_1:row2:col5', 'Saeheng_2023_table_p6_1:row2:col6'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | fail | volume within physiological range | 1.62e+05 L | ['Saeheng_2023_table_p6_1:row2:col1', 'Saeheng_2023_table_p6_1:row2:col2', 'Saeheng_2023_table_p6_1:row2:col3', 'Saeheng_2023_table_p6_1:row2:col4', 'Saeheng_2023_table_p6_1:row2:col5', 'Saeheng_2023_table_p6_1:row2:col6'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -155,9 +150,20 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

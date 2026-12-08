@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 20 mg oral (C10AA05)",
+ "model_id": "Atorvastatin_Courlet2019_reference",
+ "molar_masses": {
+  "C_central": 0.5586398
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 6.444444444444444e-05,
+  "F": 1.0,
+  "MM": 0.5586398,
+  "Tlag": 0.0,
+  "VdPerKg": 0.047142857142857146,
+  "VdpPerKg": 0.011857142857142858,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 2e-05,
+  "k12": 3.222222222222222e-05,
+  "k21": 3.222222222222222e-05,
+  "ka": 0.0008500000000000001,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 4674.949899799599
+ },
+ "reference_peaks": {
+  "C_central": 5.381473697551039e-06
+ },
+ "stop_time": 259200.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

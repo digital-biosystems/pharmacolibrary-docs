@@ -15,7 +15,7 @@ Sarilumab is an interleukin inhibitor monoclonal antibody used to treat rheumato
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Xu_2019 · V1/F</text><circle cx="301.3" cy="30.0" r="4" fill="#ef6c00"><title>Xu_2019 · V1/F: 2.08 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Xu_2019 · V1/F</text><circle cx="301.3" cy="46.0" r="4" fill="#ef6c00"><title>Xu_2019 · V1/F: 2.08 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Xu_2019 · V1/F</text><circle cx="301.3" cy="30.0" r="4" fill="#ef6c00"><title>Xu_2019 · V1/F: 2.08 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Xu_2019 · V1/F</text><circle cx="301.3" cy="46.0" r="4" fill="#ef6c00"><title>Xu_2019 · V1/F: 2.08 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Xu_2019 · V1/F</text><circle cx="301.3" cy="62.0" r="4" fill="#ef6c00"><title>Xu_2019 · V1/F: 2.08 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -23,18 +23,38 @@ Sarilumab is an interleukin inhibitor monoclonal antibody used to treat rheumato
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q49 — no SI value to build from</sub> | [Xu_2019_sarilumab150_mg_q2w](drugs/drug_sarilumab/Sarilumab_Xu2019_sarilumab150_mg_q2w.md) | — | 2-compartment (no model) | 7 | Xu C et al., Population Pharmacokinetics of Sariluma…, Clinical pharmacokinetics (2019) | [10.1007/s40262-019-00765-1](https://doi.org/10.1007/s40262-019-00765-1) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states circ, marginated, moderator1, moderato…</sub> | [Kovalenko_2020_nlmixr2lib_tocilizumab_anc](drugs/drug_sarilumab/Sarilumab_Kovalenko2020_nlmixr2lib_tocilizumab_anc.md) | — | nonlinear / manual (no model) | 0 | Kovalenko P et al., Population Pharmacodynamic Model of Neu…, CPT: pharmacometrics & syst… (2020) | [10.1002/psp4.12534](https://doi.org/10.1002/psp4.12534) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states effect</sub> | [Ma_2020_nlmixr2lib_anc](drugs/drug_sarilumab/Sarilumab_Ma2020_nlmixr2lib_anc.md) | — | nonlinear / manual (no model) | 0 | Ma L et al., Population Pharmacokinetic-Pharmacodyna…, Clinical pharmacokinetics (2020) | [10.1007/s40262-020-00899-7](https://doi.org/10.1007/s40262-020-00899-7) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states das28</sub> | [↳ nlmixr2lib_das28crp](drugs/drug_sarilumab/Sarilumab_Ma2020_nlmixr2lib_das28crp.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'Ka (day)' 0.136…</sub> | [Xu_2019_estimate](drugs/drug_sarilumab/Sarilumab_Xu2019_estimate.md) | — | 2-compartment (no model) | 6 (+5 cov.) | Xu C et al., Population Pharmacokinetics of Sariluma…, Clinical pharmacokinetics (2019) | [10.1007/s40262-019-00765-1](https://doi.org/10.1007/s40262-019-00765-1) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: Michaelis-Menten elimination</sub> | [↳ nlmixr2lib](drugs/drug_sarilumab/Sarilumab_Xu2019_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q49 — no SI value to build from</sub> | [↳ sarilumab150_mg_q2w](drugs/drug_sarilumab/Sarilumab_Xu2019_sarilumab150_mg_q2w.md) | — | 2-compartment (no model) | 7 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q49 — no SI value to build from</sub> | [↳ sarilumab200_mg_q2w](drugs/drug_sarilumab/Sarilumab_Xu2019_sarilumab200_mg_q2w.md) | — | 2-compartment (no model) | 7 |  |  |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ estimate](drugs/drug_sarilumab/Sarilumab_Xu2019_estimate.md) | — | 2-compartment (no model) | 8 (+5 cov.) |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Xu_2026_reference](drugs/drug_sarilumab/Sarilumab_Xu2026_reference.md) | — | 2-compartment (no model) | 6 (+2 cov.) | Xu C et al., Modeling, Simulation, and Extrapolation…, Journal of pharmacokinetics… (2026) | [10.1007/s10928-026-10024-z](https://doi.org/10.1007/s10928-026-10024-z) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kovalenko_2020_ANC](drugs/drug_sarilumab/pd_Kovalenko_2020_ANC.md) | absolute neutrophil count ← sarlumab · inhibition effect | — | Kovalenko P et al., Population Pharmacodynamic Model of Neu…, CPT: pharmacometrics & syst… (2020) | [10.1002/psp4.12534](https://doi.org/10.1002/psp4.12534) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ma_2020_ANC](drugs/drug_sarilumab/pd_Ma_2020_ANC.md) | Absolute Neutrophil Count ← sarilumab · indirect response — drug stimulates the loss of Absolute Neutrophil Count | — | Ma L et al., Population Pharmacokinetic-Pharmacodyna…, Clinical pharmacokinetics (2020) | [10.1007/s40262-020-00899-7](https://doi.org/10.1007/s40262-020-00899-7) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ma_2020_DAS28_CRP](drugs/drug_sarilumab/pd_Ma_2020_DAS28_CRP.md) | 28-joint disease activity score by C-reactive protein ← sarilumab · indirect response — drug inhibits the production of 28-joint disease activity score by C-reactive protein | — | Ma L et al., Population Pharmacokinetic-Pharmacodyna…, Clinical pharmacokinetics (2020) | [10.1007/s40262-020-00899-7](https://doi.org/10.1007/s40262-020-00899-7) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Kovalenko_2017_PAGE_ANC](drugs/drug_sarilumab/pd_Kovalenko_2017_PAGE_ANC.md) | absolute neutrophil count (ANC) ← sarilumab · inhibition effect | — | Pavel Kovalenko et al., Pharmacodynamic (PD) model of neutrophi…, PAGE (2017) | — |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Ma_2016_ACoP_DAS28_CRP](drugs/drug_sarilumab/pd_Ma_2016_ACoP_DAS28_CRP.md) | DAS28-CRP biomarker turnover ← sarilumab | — | Lei Ma et al., Population Pharmacokinetics and Pharmac… (2016) | — |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Ma_2020_ANC](drugs/drug_sarilumab/pd_Ma_2020_ANC.md) | Absolute Neutrophil Count ← sarilumab · indirect response — drug stimulates the loss of Absolute Neutrophil Count | — | Ma L et al., Population Pharmacokinetic-Pharmacodyna…, Clinical pharmacokinetics (2020) | [10.1007/s40262-020-00899-7](https://doi.org/10.1007/s40262-020-00899-7) |
+| <span class="pk-badge pk-badge--blue">Simulated</span> | [Ma_2020_DAS28_CRP](drugs/drug_sarilumab/pd_Ma_2020_DAS28_CRP.md) | 28-joint disease activity score by C-reactive protein ← sarilumab · indirect response — drug inhibits the production of 28-joint disease activity score by C-reactive protein | — | Ma L et al., Population Pharmacokinetic-Pharmacodyna…, Clinical pharmacokinetics (2020) | [10.1007/s40262-020-00899-7](https://doi.org/10.1007/s40262-020-00899-7) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Ma_2016_ACoP_2_ANC](drugs/drug_sarilumab/pd_Ma_2016_ACoP_2_ANC.md) | absolute neutrophil count ← sarilumab · indirect response — drug stimulates the loss of absolute neutrophil count | — | Lei Ma et al., Population Pharmacokinetics and Pharmac… (2016) | — |
+| <span class="pk-badge pk-badge--red">Rejected</span> | [Kovalenko_2020_ANC](drugs/drug_sarilumab/pd_Kovalenko_2020_ANC.md) | absolute neutrophil count ← sarlumab · inhibition effect | — | Kovalenko P et al., Population Pharmacodynamic Model of Neu…, CPT: pharmacometrics & syst… (2020) | [10.1002/psp4.12534](https://doi.org/10.1002/psp4.12534) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=sarilumab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | liver | `CYP3A4` inducer/inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inducer/inhibitor | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: FCGR1A (unknown), FCGR2A (unknown), FCGR2B (unknown), FCGR3A (unknown), FCGR3B (unknown), IL6R (antibody), IL6R (target), IL6ST (modulator).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -48,13 +68,13 @@ Sarilumab is an interleukin inhibitor monoclonal antibody used to treat rheumato
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 00:29 | 3:58 | 2/2/0 | 3/0/0 | 0/0/0 | 179,471/40,231 | einfracz / qwen3.8-27b | 4 | 0/4 | 4/0 | 0 |
+| 2026-12-08 01:13 | 0:11 | 7/1/0 | 5/1/0 | 0/0/0 | 6,291/1,575 | einfracz / qwen3.8-27b | 4 | 0/4 | 4/0 | 1 |
 
 ## Coverage
 
 - **PubMed hits:** 8 matched, 8 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
+- **records:** 8  ·  extracted 0  ·  needs review 7  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -63,17 +83,20 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Xu_2025.pdf` | Xu C et al., Population Pharmacokinetics and Exposur…, Journal of clinical pharmac… (2025) | popPK | 10 | [10.1002/jcph.70019](https://doi.org/10.1002/jcph.70019) | [40105153](https://pubmed.ncbi.nlm.nih.gov/40105153) | The paper describes a population PK analysis of sarilumab in humans, but the abstract only provides qualitative descriptions of factors and relative comparisons without specific numeric parameter values (CL, V, etc.). |
+| `Ma_2016_ACoP_2.pdf` | Lei Ma et al., Population Pharmacokinetics and Pharmac… (2016) | popPK | 5 |  |  | The abstract describes a PopPK/PD analysis for sarilumab but only reports pharmacodynamic parameters (ANC reduction, EC50) without explicit numeric values for PK parameters (CL, V) which are likely in the full text or supplementary material not provided. |
 
-<sub>queue written 2026-10-07 00:26 UTC</sub>
+<sub>queue written 2026-12-08 01:13 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Kovalenko_2020 | irrelevant | 1 | 0 | The paper reports a population pharmacodynamic (PD) model for neutrophil counts, not sarilumab pharmacokinetic (PK) parameters, and the PK values are in a cited reference. |
+| popPK | Ma_2016_ACoP | irrelevant | 5 | 0 | The study is a population PK/PD model but the evidence text only reports pharmacodynamic (DAS28-CRP/IC50) outcomes, lacking specific quantitative disposition parameters (CL, V, half-life) for sarilumab. |
+| popPK | Ma_2016_ACoP_2 | relevant | 5 | 2 | The abstract describes a PopPK/PD analysis for sarilumab but only reports pharmacodynamic parameters (ANC reduction, EC50) without explicit numeric values for PK parameters (CL, V) which are likely in the full text or supplementary material not provided. |
 | popPK | Ma_2020 | relevant | 8 | 2 | The study develops a PopPK/PD model for sarilumab, but the specific PK disposition parameters (CL, V, etc.) are from a previous study [14], and only one fragmentary covariate estimate is present in the text. |
 | popPK | Tanaka_2023 | irrelevant | 0 | 0 | The study is a clinical efficacy analysis of haemoglobin levels and disease activity, not a pharmacokinetic study, and contains no PK parameters. |
+| popPK | Xu_2017_PAGE | relevant | 10 | 2 | The paper describes a population PK model for sarilumab in humans but lacks specific numeric parameter values (CL, V, ka) in the provided text, which are likely in the full abstract or supplementary data. |
 | popPK | Xu_2025 | relevant | 10 | 2 | The paper describes a population PK analysis of sarilumab in humans, but the abstract only provides qualitative descriptions of factors and relative comparisons without specific numeric parameter values (CL, V, etc.). |
 
 

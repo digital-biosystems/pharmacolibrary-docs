@@ -20,9 +20,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> Meloxicam stimulates stride length with an EC50 of 130 ng/mL and an Emax of 11.15% increase from control values. The mechanism is described as a sigmoid Emax model, though the specific biological mechanism is not detailed in the available record.
+> The record models meloxicam dose effects on stride length using a sigmoid Emax model, with an ED50 of 0.120 mg/kg and an Emax of 11.15%, although the paper does not describe the mechanism. An EC50 of 130 ng/mL is also listed, but its role in the mechanism is not specified.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Toutain_2004`
 - **model family:** `sigmoid_emax`
@@ -87,15 +87,17 @@ Advisory:
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_meloxicam/Meloxicam_Toutain2004_PD_stride_length/Meloxicam_Toutain2004_PD_stride_length_modelica.zip" download>Meloxicam_Toutain2004_PD_stride_length_modelica.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_meloxicam/Meloxicam_Toutain2004_PD_stride_length/Meloxicam_Toutain2004_PD_stride_length_matlab.zip" download>Meloxicam_Toutain2004_PD_stride_length_matlab.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_meloxicam/Meloxicam_Toutain2004_PD_stride_length/Meloxicam_Toutain2004_PD_stride_length_sbml.zip" download>Meloxicam_Toutain2004_PD_stride_length_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_meloxicam/Meloxicam_Toutain2004_PD_stride_length/Meloxicam_Toutain2004_PD_stride_length_cellml.zip" download>Meloxicam_Toutain2004_PD_stride_length_cellml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_meloxicam/Meloxicam_Toutain2004_PD_stride_length/Meloxicam_Toutain2004_PD_stride_length_modelica.zip" download>Meloxicam_Toutain2004_PD_stride_length_modelica.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_meloxicam/Meloxicam_Toutain2004_PD_stride_length/Meloxicam_Toutain2004_PD_stride_length_matlab.zip" download>Meloxicam_Toutain2004_PD_stride_length_matlab.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_meloxicam/Meloxicam_Toutain2004_PD_stride_length/Meloxicam_Toutain2004_PD_stride_length_sbml.zip" download>Meloxicam_Toutain2004_PD_stride_length_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_meloxicam/Meloxicam_Toutain2004_PD_stride_length/Meloxicam_Toutain2004_PD_stride_length_cellml.zip" download>Meloxicam_Toutain2004_PD_stride_length_cellml.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
 </div></div>
 
 ## How to cite
@@ -119,5 +121,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmeloxicam%5D%20pd_Toutain_2004_stride_length&body=Drug%3A%20meloxicam%0ARecord%3A%20pd_Toutain_2004_stride_length%0APaper%3A%20Toutain_2004%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_meloxicam/pd_Toutain_2004_stride_length%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmeloxicam%5D%20pd_Toutain_2004_stride_length&amp;body=Drug%3A%20meloxicam%0ARecord%3A%20pd_Toutain_2004_stride_length%0APaper%3A%20Toutain_2004%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_meloxicam%2Fpd_Toutain_2004_stride_length%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Meloxicam](drugs/toxin_meloxicam/)</sub>

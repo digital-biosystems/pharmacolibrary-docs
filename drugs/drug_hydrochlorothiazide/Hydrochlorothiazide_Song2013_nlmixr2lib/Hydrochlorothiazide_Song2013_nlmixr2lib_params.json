@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 25 mg oral (C03AA03)",
+ "model_id": "Hydrochlorothiazide_Song2013_nlmixr2lib",
+ "molar_masses": {
+  "central.C": 0.297739
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 5.445638888888889e-06,
+  "F": 1.0,
+  "MM": 0.297739,
+  "Tlag": 0.0,
+  "VdPerKg": 0.00024063857142857145,
+  "VdpPerKg": 0.0019965,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 2.5e-05,
+  "k12": 5.0833333333333335e-06,
+  "k21": 5.0833333333333335e-06,
+  "ka": 0.0001011111111111111,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 4089.612438814579
+ },
+ "reference_peaks": {
+  "central.C": 0.0001728499455894652
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

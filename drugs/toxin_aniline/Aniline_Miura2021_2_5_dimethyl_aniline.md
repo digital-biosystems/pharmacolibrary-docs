@@ -32,6 +32,8 @@ Miura T, Kamiya Y, Murayama N, Shimizu M, Yamazaki H. Differences in Pharmacokin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="fab_aniline clh_aniline clr_aniline cmax_aniline auc_aniline mw_aniline fu_aniline kp_aniline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Fraction absorbed × intestinal avail- | Fab | 0.260 |  |
@@ -42,6 +44,8 @@ Miura T, Kamiya Y, Murayama N, Shimizu M, Yamazaki H. Differences in Pharmacokin
 | Molecular weight | MW | 121 | g/mol |
 | Plasma unbound frac- | fu | 0.306 |  |
 | Blood-plasma concen- | Kp | 0.918 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_aniline/Aniline_Miura2021_2_5_dimethyl_aniline/Aniline_Miura2021_2_5_dimethyl_aniline_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -156,5 +160,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Baniline%5D%20Aniline_Miura2021_2_5_dimethyl_aniline&body=Drug%3A%20aniline%0ARecord%3A%20Aniline_Miura2021_2_5_dimethyl_aniline%0APaper%3A%20Miura_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_aniline/Aniline_Miura2021_2_5_dimethyl_aniline%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baniline%5D%20Aniline_Miura2021_2_5_dimethyl_aniline&amp;body=Drug%3A%20aniline%0ARecord%3A%20Aniline_Miura2021_2_5_dimethyl_aniline%0APaper%3A%20Miura_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_aniline%2FAniline_Miura2021_2_5_dimethyl_aniline%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-19 19:29 UTC</sub>

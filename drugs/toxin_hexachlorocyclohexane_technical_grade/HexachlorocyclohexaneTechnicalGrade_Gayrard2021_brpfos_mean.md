@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The model for hexachlorocyclohexane contains parameters for BDE-47 and an unrelated DEHP-to-MEHP metabolite link, rendering it invalid.
 
 <div class="pk-model-meta" hidden drug="Hexachlorocyclohexane, technical Grade" model-id="HexachlorocyclohexaneTechnicalGrade_Gayrard2021_brpfos_mean" status="rejected" stale="false" population="rabbits" measured-compound="β-Hexachlorocyclohexane" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -57,9 +57,13 @@ Gayrard V, Moreau J, Picard-Hagen N, Helies V, Marchand P, Antignac JP et al. Us
 
 ### Reviewer guidance
 
+**The model for hexachlorocyclohexane contains parameters for BDE-47 and an unrelated DEHP-to-MEHP metabolite link, rendering it invalid.**
+
+All extracted parameters, such as the clearance of 0.00019 L/kg/h, are assigned to 2,2′,4,4′-tetrabromodiphenyl ether (BDE-47) rather than the measured compound β-hexachlorocyclohexane. Additionally, the record specifies a metabolite link from Di(2-ethylhexyl)phthalate (DEHP) to Mono-2-ethylhexyl phthalate (MEHP), which has no pharmacokinetic path from the administered dose. The second reader disagreed with the presence of the DEHP metabolite link and the extraction of a peripheral distribution clearance value of 0.027 L/kg/h. Extracted — 2,2′,4,4′-tetrabromodiphenyl ether (BDE-47): Fab 1, CL 0.00019 L/kg/h, CLnorm 0.027 L/kg/h, V2 0.049 L/kg, AUC 385 μmol×h/L, Vss 0.19 L/kg, t1/2z 685 h, MRT 988 h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has β-Hexachlorocyclohexane, the second reading β-HCH; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

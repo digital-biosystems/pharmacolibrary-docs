@@ -46,7 +46,7 @@ Gadodiamide is a paramagnetic contrast medium used for magnetic resonance imagin
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 22:25 | 0:07 | 1/0/0 | 1/0/0 | 0/0/0 | 4,026/172 | einfracz / qwen3.8-27b | 7 | 0/3 | 7/0 | 0 |
+| 2026-12-07 16:16 | 0:00 | 1/0/0 | 1/0/0 | 0/0/0 | 1,296/88 | einfracz / qwen3.8-27b | 7 | 0/3 | 7/0 | 0 |
 
 ## Coverage
 
@@ -54,6 +54,16 @@ Gadodiamide is a paramagnetic contrast medium used for magnetic resonance imagin
 - **screened:** 1  ·  **relevant:** 0
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Schmulenson_2018_PAGE.pdf` | Eduard Schmulenson et al., A physiologically-based pharmacokinetic…, PAGE (2018) | popPK | 8 |  |  | The paper reports a PBPK model for gadodiamide and includes a table with fitted physiological parameters (e.g., kidney blood flow, hematocrit) specific to the gadodiamide simulations, though standard PK metrics (CL, V) are not explicitly listed. |
+
+<sub>queue written 2026-12-07 16:16 UTC</sub>
 
 ## Screened and excluded
 
@@ -121,6 +131,7 @@ Gadodiamide is a paramagnetic contrast medium used for magnetic resonance imagin
 | PGx | Santibáñez_2019 | not_relevant | 0 | 0 | The paper focuses on physical dosimetry of gadolinium in phantoms and does not report pharmacogenomic effects on PK/PD in a biological or clinical context. |
 | popPK | Scala_2018 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of gadoterate meglumine, not gadodiamide. |
 | PGx | Scala_2018 | not_relevant | 0 | 0 | The study evaluates the pharmacokinetics of gadoterate meglumine in pediatric subjects but does not investigate the effect of genetic variants or genotypes on drug clearance or other PK/PD parameters. |
+| popPK | Schmulenson_2018_PAGE | relevant | 8 | 3 | The paper reports a PBPK model for gadodiamide and includes a table with fitted physiological parameters (e.g., kidney blood flow, hematocrit) specific to the gadodiamide simulations, though standard PK metrics (CL, V) are not explicitly listed. |
 | popPK | Sze_1991 | irrelevant | 1 | 0 | This is a clinical diagnostic study evaluating safety and imaging efficacy; it reports no quantitative pharmacokinetic parameters for gadodiamide. |
 | PGx | Sze_1991 | not_relevant | 0 | 0 | The paper is a phase II-III safety and efficacy trial that does not report any pharmacogenomic data or genotype-stratified PK/PD analysis. |
 | popPK | Thomsen_1997 | irrelevant | 0 | 0 | The study investigates the frequency of acute adverse events and the effect of verbal interviews, reporting no pharmacokinetic parameters such as clearance or volume of distribution. |

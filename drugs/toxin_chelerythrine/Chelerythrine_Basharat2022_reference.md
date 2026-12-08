@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Chelerythrine&quot;,&quot;href&quot;:&quot;drugs/toxin_chelerythrine/&quot;},{&quot;label&quot;:&quot;Basharat_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chelerythrine_Basharat2022_predicted_value_for_chelerythrine&quot;,&quot;label&quot;:&quot;Basharat_2022_predicted_value_for_chelerythrine&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chelerythrine/Chelerythrine_Basharat2022_predicted_value_for_chelerythrine.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chelerythrine_Basharat2022_predicted_value_for_control&quot;,&quot;label&quot;:&quot;Basharat_2022_predicted_value_for_control&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chelerythrine/Chelerythrine_Basharat2022_predicted_value_for_control.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chelerythrine_Wang2021_che&quot;,&quot;label&quot;:&quot;Wang_2021_che&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chelerythrine/Chelerythrine_Wang2021_che.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chelerythrine_Wang2021_chelp&quot;,&quot;label&quot;:&quot;Wang_2021_chelp&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chelerythrine/Chelerythrine_Wang2021_chelp.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chelerythrine_Zhao2021_reference&quot;,&quot;label&quot;:&quot;Zhao_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chelerythrine/Chelerythrine_Zhao2021_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chelerythrine_Basharat2022_predicted_value_for_chelerythrine&quot;,&quot;label&quot;:&quot;Basharat_2022_predicted_value_for_chelerythrine&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chelerythrine/Chelerythrine_Basharat2022_predicted_value_for_chelerythrine.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chelerythrine_Basharat2022_predicted_value_for_control&quot;,&quot;label&quot;:&quot;Basharat_2022_predicted_value_for_control&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chelerythrine/Chelerythrine_Basharat2022_predicted_value_for_control.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chelerythrine_Zhao2021_reference&quot;,&quot;label&quot;:&quot;Zhao_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chelerythrine/Chelerythrine_Zhao2021_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chelerythrine_Wang2021_che&quot;,&quot;label&quot;:&quot;Wang_2021_che&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chelerythrine/Chelerythrine_Wang2021_che.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chelerythrine_Wang2021_chelp&quot;,&quot;label&quot;:&quot;Wang_2021_chelp&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chelerythrine/Chelerythrine_Wang2021_chelp.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The chelerythrine record was rejected for an unreachable peripheral compartment, while V2 is recorded as 356 L for (2E)-1-(4-nitrophenyl)-2-[(4-nitrophenyl)methylidene]hydrazine.
 
 <div class="pk-model-meta" hidden drug="Chelerythrine" model-id="Chelerythrine_Basharat2022_reference" status="rejected" stale="false" population="unknown" measured-compound="Chelerythrine" parameterization="mechanistic" topology="1C"></div>
 
@@ -51,7 +51,13 @@ Basharat Z, Khan K, Jalal K, Alnasser SM, Majeed S, Zehra M. Inferring Therapeut
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**The chelerythrine record was rejected for an unreachable peripheral compartment, while V2 is recorded as 356 L for (2E)-1-(4-nitrophenyl)-2-[(4-nitrophenyl)methylidene]hydrazine.**
+
+The record identifies chelerythrine as the measured compound, but lists V2, the peripheral-compartment volume, under a different compound. A reported unit could not be converted to SI, so a parameter reached the model builder without an SI value; the record does not identify which parameter had that unit. Extracted — (2E)-1-(4-nitrophenyl)-2-[(4-nitrophenyl)methylidene]hydrazine: V2 356 L, MW 461 g/mol, fe 430.
+
+<sub>reviewed by gpt-6-luna</sub>
 
 ### All parameter columns
 

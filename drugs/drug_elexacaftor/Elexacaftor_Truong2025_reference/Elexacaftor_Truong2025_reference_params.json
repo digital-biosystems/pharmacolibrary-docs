@@ -2,7 +2,7 @@
  "dose_source": "paper",
  "model_id": "Elexacaftor_Truong2025_reference",
  "molar_masses": {
-  "central.C": 0.597657
+  "central.C": 0.59766
  },
  "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
@@ -10,29 +10,29 @@
  ],
  "paper_doses_kind": "discrete",
  "paper_doses_mg": [
-  75.0,
-  150.0,
-  231.5
+  80.0,
+  100.0,
+  200.0
  ],
  "parameters": {
-  "Cl": 3.722222222222223e-06,
+  "Cl": 4.361111111111111e-07,
   "F": 1.0,
-  "MM": 0.597657,
-  "Tlag": 2520.0,
-  "VdPerKg": 0.0026142857142857144,
+  "MM": 0.59766,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0008014285714285715,
   "adminCount": 1.0,
   "adminDuration": 600.0,
-  "adminMass": 7.5e-05,
-  "ka": 0.00011666666666666667,
+  "adminMass": 8e-05,
+  "ka": 0.00016388888888888887,
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 21165.60772405873
+  "central.C": 19953.88372543218
  },
  "reference_peaks": {
-  "central.C": 0.0002834010568033978
+  "central.C": 0.001225158941832758
  },
- "stop_time": 259200.0,
+ "stop_time": 518400.0,
  "template": "PK_1C_enteral",
  "template_fmu": "PK_1C_enteral.fmu"
 }

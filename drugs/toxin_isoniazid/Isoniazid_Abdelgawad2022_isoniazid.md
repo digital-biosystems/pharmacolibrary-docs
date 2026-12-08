@@ -29,6 +29,8 @@ Abdelgawad N, Chirehwa M, Schutz C, Barr D, Ward A, Janssen S et al. Pharmacokin
 ## Parameters
 > ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_isoniazid v_isoniazid q_isoniazid v2_isoniazid kabs_isoniazid mtt_isoniazid n_transit_isoniazid fab_isoniazid cmax_isoniazid auc_isoniazid"></div>
+
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Clearance of fast metabolizers (L/h) | CL | 25.5 | L/h | None (None% RSE) |
@@ -41,6 +43,8 @@ Abdelgawad N, Chirehwa M, Schutz C, Barr D, Ward A, Janssen S et al. Pharmacokin
 | Bioavailability, F (%) | Fab | 100 | % |  |
 | Median (1 st - 3 rd Quartile) / C max (mg/L) / Outpatients | Cmax | 3.62 | mg/L |  |
 | Median (1 st - 3 rd Quartile) / AUC 0-24h (mg.h/L) / Outpatients | AUC | 13.4 | mg.h/L |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_isoniazid/Isoniazid_Abdelgawad2022_isoniazid/Isoniazid_Abdelgawad2022_isoniazid_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 
@@ -172,6 +176,7 @@ The record defines covariate effects for isoniazid clearance distinguishing fast
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_isoniazid/Isoniazid_Abdelgawad2022_isoniazid/Isoniazid_Abdelgawad2022_isoniazid_matlab_simbio.zip" download>Isoniazid_Abdelgawad2022_isoniazid_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_isoniazid/Isoniazid_Abdelgawad2022_isoniazid/Isoniazid_Abdelgawad2022_isoniazid_sbml.zip" download>Isoniazid_Abdelgawad2022_isoniazid_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_isoniazid/Isoniazid_Abdelgawad2022_isoniazid/Isoniazid_Abdelgawad2022_isoniazid_cellml.zip" download>Isoniazid_Abdelgawad2022_isoniazid_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -200,5 +205,5 @@ _Browser simulation unavailable: no shared WebAssembly template. The **Models** 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bisoniazid%5D%20Isoniazid_Abdelgawad2022_isoniazid&body=Drug%3A%20isoniazid%0ARecord%3A%20Isoniazid_Abdelgawad2022_isoniazid%0APaper%3A%20Abdelgawad_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_isoniazid/Isoniazid_Abdelgawad2022_isoniazid%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bisoniazid%5D%20Isoniazid_Abdelgawad2022_isoniazid&amp;body=Drug%3A%20isoniazid%0ARecord%3A%20Isoniazid_Abdelgawad2022_isoniazid%0APaper%3A%20Abdelgawad_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_isoniazid%2FIsoniazid_Abdelgawad2022_isoniazid%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-19 01:03 UTC</sub>

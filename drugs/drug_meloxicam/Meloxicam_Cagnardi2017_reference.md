@@ -43,7 +43,7 @@ Cagnardi P, Guccione J, Villa R, D'Andrea L, Di Loria A, Ferrante MC et al. Clin
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.45). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (cattle), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cattle</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.762). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (cattle), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cattle</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,7 +57,7 @@ Cagnardi P, Guccione J, Villa R, D'Andrea L, Di Loria A, Ferrante MC et al. Clin
 
 Extracted — meloxicam: CLb 6 mL/kg/h, V1 94.9 mL/kg, V2 102 mL/kg.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of CLb: this record has 6, the second reading 4.38; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q47: this record has 6.93, the second reading 0.13; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -83,27 +83,21 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.45 (9/20 fields) | 11 |
+| `gpt-oss-120b` | not confirmed | 0.762 (16/21 fields) | 5 |
 
-<details><summary>11 field discrepancies</summary>
+<details><summary>5 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `values[Q23]` | 6 | 4.38 | mismatch |
-| `gpt-oss-120b` | `values[Q321]` | 0.2 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q32]` | 3.1 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q47]` | 6.93 | 0.13 | mismatch |
-| `gpt-oss-120b` | `values[Q53]` | 28.19 | 32.89 | mismatch |
-| `gpt-oss-120b` | `values[Q57]` | 27.54 | 6.93 | mismatch |
-| `gpt-oss-120b` | `values[Q59]` | 0.09 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q60]` | 21.51 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q63]` | 94.88 | 40.51 | mismatch |
-| `gpt-oss-120b` | `values[Q65]` | 171 | 142.31 | mismatch |
-| `gpt-oss-120b` | `values[Q75]` | 0.18 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q53]` | 28.19 | 28.19 | mismatch |
+| `gpt-oss-120b` | `values[Q56]` |  | 11.64 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q60]` | 21.51 | 20.35 | mismatch |
+| `gpt-oss-120b` | `values[Q64]` | 101.8 | 40.51 | mismatch |
 
 </details>
 

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The terminal elimination half-life of 2,3,7,8-tetrabromodibenzofuran is recorded as a midpoint derived from a printed range.
 
 <div class="pk-model-meta" hidden drug="2,3,7,8-Tetrabromodibenzofuran" model-id="D_2378Tetrabromodibenzofuran_Zober1992_reference" status="needs_review" stale="false" population="male employees" measured-compound="2" parameterization="mechanistic" topology="retention"></div>
 
@@ -51,9 +51,13 @@ Zober MA, Ott MG, Päpke O, Senft K, Germann C. Morbidity study of extruder pers
 
 ### Reviewer guidance
 
+**The terminal elimination half-life of 2,3,7,8-tetrabromodibenzofuran is recorded as a midpoint derived from a printed range.**
+
+The abstract-only source reported a range for the biological half-life, and the record carries the midpoint value of 1.5 year. A second reader identified a conflict regarding the dose compound, with the record listing polybrominated dibenzofurans and dibenzo-p-dioxins while the paper specifies 2,3,7,8-Tetrabromodibenzofuran. Extracted — 2: t1/2z 1.5 year.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has polybrominated dibenzofurans (PBDFs) and dibenzo-p-dioxins (PBDDs), the second reading 2,3,7,8-Tetrabromodibenzofuran. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 
@@ -137,6 +141,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_2378_tetrabromodibenzofuran/D_2378Tetrabromodibenzofuran_Zober1992_reference/D_2378Tetrabromodibenzofuran_Zober1992_reference_sbml.zip" download>D_2378Tetrabromodibenzofuran_Zober1992_reference_sbml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_2378_tetrabromodibenzofuran/D_2378Tetrabromodibenzofuran_Zober1992_reference/D_2378Tetrabromodibenzofuran_Zober1992_reference_cellml.zip" download>D_2378Tetrabromodibenzofuran_Zober1992_reference_cellml.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

@@ -21,7 +21,7 @@ Alfentanil is an opioid analgesic used for anesthesia in surgery. It is given by
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| alfentanil (alfentanyl) | parent | 416.517 | C21H32N6O3 | DrugBank | [51263](https://pubchem.ncbi.nlm.nih.gov/compound/51263) | Bouillon_1999, Davis_1989, Frenkel_1995, Helmers_1984, Lemmens_1994, Medina-Aymerich_2025, Meistelman_1987, Schüttler_1982, Vozeh_1990 |
+| alfentanil (alfentanyl) | parent | 416.517 | C21H32N6O3 | DrugBank | [51263](https://pubchem.ncbi.nlm.nih.gov/compound/51263) | Bouillon_1999, Davis_1989, Frenkel_1995, Han_2025, Helmers_1984, Lemmens_1994, Medina-Aymerich_2025, Meistelman_1987, Schüttler_1982, Vozeh_1990 |
 
 ## Start here
 
@@ -40,10 +40,11 @@ Alfentanil is an opioid analgesic used for anesthesia in surgery. It is given by
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Beers_2004_reference](drugs/drug_alfentanil/Alfentanil_Beers2004_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Beers R et al., Remifentanil update: clinical science a…, CNS drugs (2004) | [10.2165/00023210-200418150-00004](https://doi.org/10.2165/00023210-200418150-00004) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: peripheral parameter(s) of a multi-compartment model left to…</sub> | [Bouillon_1999_reference](drugs/drug_alfentanil/Alfentanil_Bouillon1999_reference.md) | model (no simulator) | 1-compartment, IV | 3 | Bouillon T et al., Pharmacokinetic-pharmacodynamic modelin…, Anesthesiology (1999) | [10.1097/00000542-199907000-00023](https://doi.org/10.1097/00000542-199907000-00023) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: peripheral parameter(s) of a multi-compartment model left to…</sub> | [Bouillon_1999_reference](drugs/drug_alfentanil/Alfentanil_Bouillon1999_reference.md) | held back | 2-compartment, IV | 3 | Bouillon T et al., Pharmacokinetic-pharmacodynamic modelin…, Anesthesiology (1999) | [10.1097/00000542-199907000-00023](https://doi.org/10.1097/00000542-199907000-00023) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q76 — no SI value to build from</sub> | [Davis_1986_reference](drugs/drug_alfentanil/Alfentanil_Davis1986_reference.md) | — | 2-compartment (no model) | 3 | Davis PJ et al., Clinical pharmacokinetics of the newer…, Clinical pharmacokinetics (1986) | [10.2165/00003088-198611010-00002](https://doi.org/10.2165/00003088-198611010-00002) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Davis_1989_reference](drugs/drug_alfentanil/Alfentanil_Davis1989_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Davis PJ et al., Pharmacokinetics of alfentanil in newbo…, Developmental pharmacology… (1989) | [10.1159/000457577](https://doi.org/10.1159/000457577) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Frenkel_1995_reference](drugs/drug_alfentanil/Alfentanil_Frenkel1995_reference.md) | — | 1-compartment (no model) | 5 | Frenkel C et al., Pharmacokinetics and pharmacodynamics o…, Intensive care medicine (1995) | [10.1007/BF01700659](https://doi.org/10.1007/BF01700659) |
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states lung, kidney, heart, liver, muscle, sk…</sub> | [Han_2025_nlmixr2lib_pbpk](drugs/drug_alfentanil/Alfentanil_Han2025_nlmixr2lib_pbpk.md) | — | nonlinear / manual (no model) | 0 | Han (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Helmers_1984_reference](drugs/drug_alfentanil/Alfentanil_Helmers1984_reference.md) | ▶ model + simulator | 2-compartment, IV | 7 | Helmers H et al., Alfentanil kinetics in the elderly, Clinical pharmacology and t… (1984) | [10.1038/clpt.1984.169](https://doi.org/10.1038/clpt.1984.169) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Meistelman_1987_reference](drugs/drug_alfentanil/Alfentanil_Meistelman1987_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Meistelman C et al., A comparison of alfentanil pharmacokine…, Anesthesiology (1987) | [10.1097/00000542-198701000-00003](https://doi.org/10.1097/00000542-198701000-00003) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — no disposition parameter from this paper; review-gap-f…</sub> | [Vozeh_1990_reference](drugs/drug_alfentanil/Alfentanil_Vozeh1990_reference.md) | — | 1-compartment (no model) | 4 | Vozeh S et al., Evaluation of population (NONMEM) pharm…, Journal of pharmacokinetics… (1990) | [10.1007/BF01063558](https://doi.org/10.1007/BF01063558) |
@@ -78,6 +79,26 @@ Alfentanil is an opioid analgesic used for anesthesia in surgery. It is given by
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=alfentanil).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor | DrugBank actor |
+| distribution | blood | `ALB` unknown, `ORM1` unknown | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor | DrugBank actor |
+| metabolism | brain | `CYP2D6` formation | PGx paper |
+| metabolism | kidney | `CYP3A5` metabolism/substrate | DrugBank actor |
+| metabolism | liver | `CYP2D6` formation, `CYP3A4` substrate, `CYP3A5` metabolism/substrate, `CYP3A7` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` metabolism/substrate | DrugBank actor |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: MDR1 (transport), OPRM1 (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -90,14 +111,24 @@ Alfentanil is an opioid analgesic used for anesthesia in surgery. It is given by
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 01:49 | 0:01 | 8/3/0 | 2/0/0 | 0/0/8 | 2,886/71 | einfracz / qwen3.8-27b | 46 | 34/8 | 19/27 | 0 |
+| 2026-12-07 17:34 | 0:01 | 9/3/0 | 2/0/0 | 0/0/8 | 1,229/80 | einfracz / qwen3.8-27b | 46 | 34/8 | 19/27 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 466 matched, 87 returned
 - **screened:** 17  ·  **relevant:** 17
-- **records:** 11  ·  extracted 0  ·  needs review 8  ·  rejected 3  ·  stale 0
+- **records:** 12  ·  extracted 0  ·  needs review 9  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Hanke_2017_PAGE.pdf` | Nina Hanke et al., Physiologically-based pharmacokinetic (…, PAGE (2017) | popPK | 8 |  |  | The paper describes a PBPK model for alfentanil based on human clinical data, but no specific numeric PK parameter values (CL, V, etc.) are reported in the provided text, only qualitative descriptions and DDI fold changes. |
+
+<sub>queue written 2026-12-07 17:34 UTC</sub>
 
 ## Screened and excluded
 
@@ -109,13 +140,16 @@ Alfentanil is an opioid analgesic used for anesthesia in surgery. It is given by
 | PGx | Bodenham_1988 | not_relevant | 0 | 0 | The paper is a review of pharmacokinetic variations in pathophysiological states (age, liver disease, obesity) and does not report specific gene variant/genotype effects on alfentanil PK/PD. |
 | popPK | Cavallaro_2026 | irrelevant | 0 | 0 | The paper is a review of neonatal analgosedation that discusses morphine, fentanyl, and sufentanil, but does not report any pharmacokinetic data for alfentanil. |
 | popPK | Chou_2025 | irrelevant | 0 | 0 | The paper is a review on PBPK modeling applications for various drugs and phytochemicals and does not report pharmacokinetic parameters for alfentanil. |
+| popPK | Codaccioni_2023_PAGE | irrelevant | 2 | 0 | The study uses alfentanil only as a CYP3A4 substrate probe to validate a PBPK model's ontogeny profiles, reporting only predictive performance metrics (GMFE) rather than extracting quantitative disposition parameters (CL, V, Q) for alfentanil itself. |
 | popPK | Collins_2025 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of midazolam as a CYP3A probe in the presence of efavirenz, and alfentanil is not the subject drug. |
 | PGx | Cottrill_2021 | not_relevant | 0 | 0 | The paper catalogs genotypes and qualitative metabolizer phenotypes (e.g., poor/intermediate) for drug-metabolizing enzymes but does not report quantitative changes in pharmacokinetic or pharmacodynamic parameters for alfentanil. |
 | PD | Cox_1997 | not_relevant | 2 | 8 | The study reports individual PK/PD modeling (n=7) rather than population pharmacodynamic modeling, although it provides estimated PD parameters. |
 | popPK | Demeester_2025_PAGE | irrelevant | 2 | 0 | Alfentanil is used only as a probe compound to derive CYP3A4 ontogeny functions for PBPK model validation, not as the subject of a PK parameter estimation study. |
 | popPK | Egan_1995 | relevant | 3 | 5 | The paper is a review of remifentanil, but it provides quantitative PK parameters for alfentanil (clearance, Vd, half-life) from comparative studies cited within the text. |
 | PD | Egan_1995 | not_relevant | 2 | 1 | The paper is a review of remifentanil (not alfentanil) and focuses on pharmacokinetics; it mentions PD parameters like EC50 and t1/2ke0 as descriptive values rather than reporting a fitted population exposure-response model. |
+| popPK | Fuhr_2022_PAGE | irrelevant | 0 | 0 | The study focuses on grapefruit juice CYP3A4 inhibition using PBPK modeling, where alfentanil is merely one of several victim drugs for interaction prediction rather than the subject of a dedicated pharmacokinetic parameter estimation study. |
 | popPK | Glass_1993 | relevant | 5 | 2 | The study reports PK parameters for remifentanil as the primary subject, with alfentanil serving as a comparator where only volume and half-life values are provided, lacking full disposition parameters like clearance or intercompartmental clearance. |
+| popPK | Hanke_2017_PAGE | relevant | 8 | 0 | The paper describes a PBPK model for alfentanil based on human clinical data, but no specific numeric PK parameter values (CL, V, etc.) are reported in the provided text, only qualitative descriptions and DDI fold changes. |
 | PGx | Henthorn_1989 | not_relevant | 0 | 0 | The study reports that alfentanil clearance is independent of the debrisoquin hydroxylase phenotype (null result). |
 | PGx | Hohmann_2016 | not_relevant | 1 | 1 | The paper discusses alfentanil only as a general probe substrate for CYP3A phenotyping in the context of dosing other drugs (e.g., midazolam, docetaxel) and does not report a gene variant changing a PK parameter of alfentanil itself. |
 | popPK | Ing_2012 | irrelevant | 1 | 0 | This is a narrative review of PK/PD modeling in analgesia; while it mentions alfentanil as an example of rapid effect onset, it does not report specific quantitative PK parameters (CL, V, etc.) for alfentanil. |
@@ -146,6 +180,7 @@ Alfentanil is an opioid analgesic used for anesthesia in surgery. It is given by
 | popPK | Minto_2000 | irrelevant | 0 | 0 | The paper focuses on pharmacodynamic modeling of drug interactions and explicitly states that pharmacokinetic interactions are not considered; it cites PK parameters from other studies rather than reporting original PK data for alfentanil. |
 | PD | Minto_2000 | not_relevant | 2 | 1 | The paper proposes a response-surface methodology for drug interactions using previously published data and simulations, rather than reporting a new population pharmacodynamic model with estimated parameters from primary data. |
 | PGx | Neidhardt_1992 | not_relevant | 0 | 0 | The paper reports pharmacokinetic data for alfentanil in a general patient population but does not report any pharmacogenomic effects (gene variant/genotype/phenotype) on PK or PD parameters. |
+| popPK | Schneider_2018_PAGE | irrelevant | 3 | 0 | Alfentanil is used as a 'paradigm compound' to validate a PBPK methodology for disease states, rather than being the subject of a dedicated PK parameter estimation study, and no specific PK parameters (CL, V, etc.) for alfentanil are reported in the text. |
 | PD | Scholz_1996 | not_relevant | 2 | 1 | The text is a review article summarizing pharmacokinetic properties and clinical effects of opioids, but it does not report a new population pharmacodynamic model or estimated PD parameters for alfentanil. |
 | popPK | Scott_1987 | irrelevant | 5 | 0 | The study analyzes alfentanil PK but explicitly states no numeric parameter values were found to change with age and provides no quantitative PK data in the evidence. |
 | popPK | Shi_2025 | irrelevant | 0 | 0 | The study is a mass spectrometry screening platform validation identifying fentanyl metabolites, not a pharmacokinetic parameter study. |

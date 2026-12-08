@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> Quetiapine concentration drives an Emax effect on the change in MADRS scores, with a baseline-adjusted Emax parameter of 11.0 points and a baseline correction coefficient of 3.49. The paper describes this as a correction for baseline influence rather than defining a specific PK-PD potency (IC50/EC50) or rate constant.
+> Quetiapine concentration drives a reduction in MADRS scores (points) via a direct effect model parameterized by an Emax of 11.0 points and a baseline correction coefficient of 3.49. The paper does not specify the kinetic mechanism (e.g., effect compartment or turnover) or potency values like IC50/EC50.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Feng_2025`
 - **model family:** `unknown`
@@ -57,6 +57,7 @@ Feng Y et al., Quantitative evaluation of multiple tre…, The international jou
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -68,5 +69,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bquetiapine%5D%20pd_Feng_2025_MADRS&body=Drug%3A%20quetiapine%0ARecord%3A%20pd_Feng_2025_MADRS%0APaper%3A%20Feng_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_quetiapine/pd_Feng_2025_MADRS%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bquetiapine%5D%20pd_Feng_2025_MADRS&amp;body=Drug%3A%20quetiapine%0ARecord%3A%20pd_Feng_2025_MADRS%0APaper%3A%20Feng_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_quetiapine%2Fpd_Feng_2025_MADRS%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Quetiapine](drugs/toxin_quetiapine/)</sub>

@@ -21,7 +21,7 @@ Lisinopril is an angiotensin-converting enzyme inhibitor prescribed for high blo
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| lisinopril | parent | 405.488 | C21H31N3O5 | DrugBank | [5362119](https://pubchem.ncbi.nlm.nih.gov/compound/5362119) | Medhora_2021, Sandra_2024, Thomson_1989 |
+| lisinopril | parent | 405.488 | C21H31N3O5 | DrugBank | [5362119](https://pubchem.ncbi.nlm.nih.gov/compound/5362119) | Degraeuwe_2021_PAGE, Medhora_2021, Sandra_2024, Thomson_1989 |
 
 ## Start here
 
@@ -31,7 +31,7 @@ Lisinopril is an angiotensin-converting enzyme inhibitor prescribed for high blo
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="260.0" y1="18" x2="260.0" y2="58" stroke="#ddd"/><text x="260.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="330.0" y1="18" x2="330.0" y2="58" stroke="#ddd"/><text x="330.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="400.0" y1="18" x2="400.0" y2="58" stroke="#ddd"/><text x="400.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="470.0" y1="18" x2="470.0" y2="58" stroke="#ddd"/><text x="470.0" y="72" font-size="10" text-anchor="middle">1000</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Sandra_2024 · CL ·/kg</text><circle cx="486.0" cy="30.0" r="4" fill="#ef6c00"><title>Sandra_2024 · CL ·/kg: 1694 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Thomson_1989 · CL/F</text><circle cx="217.9" cy="46.0" r="4" fill="#ef6c00"><title>Thomson_1989 · CL/F: 0.25 L/h</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">0.1</text><line x1="260.0" y1="18" x2="260.0" y2="74" stroke="#ddd"/><text x="260.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="330.0" y1="18" x2="330.0" y2="74" stroke="#ddd"/><text x="330.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="400.0" y1="18" x2="400.0" y2="74" stroke="#ddd"/><text x="400.0" y="88" font-size="10" text-anchor="middle">100</text><line x1="470.0" y1="18" x2="470.0" y2="74" stroke="#ddd"/><text x="470.0" y="88" font-size="10" text-anchor="middle">1000</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Degraeuwe_2021_PAGE · CL</text><circle cx="354.0" cy="30.0" r="4" fill="#78909c"><title>Degraeuwe_2021_PAGE · CL: 22 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sandra_2024 · CL ·/kg</text><circle cx="486.0" cy="46.0" r="4" fill="#ef6c00"><title>Sandra_2024 · CL ·/kg: 1694 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Thomson_1989 · CL/F</text><circle cx="217.9" cy="62.0" r="4" fill="#ef6c00"><title>Thomson_1989 · CL/F: 0.25 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="306.7" y1="18" x2="306.7" y2="58" stroke="#ddd"/><text x="306.7" y="72" font-size="10" text-anchor="middle">100</text><line x1="423.3" y1="18" x2="423.3" y2="58" stroke="#ddd"/><text x="423.3" y="72" font-size="10" text-anchor="middle">1000</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Degraeuwe_2021_PAGE · V ·/kg</text><circle cx="250.3" cy="30.0" r="4" fill="#78909c"><title>Degraeuwe_2021_PAGE · V ·/kg: 32.9 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sandra_2024 · V ·/kg</text><circle cx="463.2" cy="46.0" r="4" fill="#ef6c00"><title>Sandra_2024 · V ·/kg: 2197 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -39,6 +39,7 @@ Lisinopril is an angiotensin-converting enzyme inhibitor prescribed for high blo
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Degraeuwe_2021_PAGE_reference](drugs/drug_lisinopril/Lisinopril_Degraeuwe2021_reference.md) | — | 1-compartment (no model) | 3 | Eva Degraeuwe et al., Population pharmacokinetic modeling of…, PAGE (2021) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: unreported model parameter default(s): F</sub> | [Sandra_2024_reference](drugs/drug_lisinopril/Lisinopril_Sandra2024_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Sandra L et al., Population pharmacokinetics of lisinopr…, British journal of clinical… (2024) | [10.1111/bcp.15936](https://doi.org/10.1111/bcp.15936) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Thomson_1989_reference](drugs/drug_lisinopril/Lisinopril_Thomson1989_reference.md) | — | 1-compartment (no model) | 1 | Thomson AH et al., Lisinopril population pharmacokinetics…, British journal of clinical… (1989) | [10.1111/j.1365-2125.1989.tb05335.x](https://doi.org/10.1111/j.1365-2125.1989.tb05335.x) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by glm-5.3-flash, p(non-human) 1.00).">rat</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Medhora_2021_reference](drugs/drug_lisinopril/Lisinopril_Medhora2021_reference.md) | — | 2-compartment (no model) | 6 | Medhora M et al., Radiation Increases Bioavailability of…, Frontiers in pharmacology (2021) | [10.3389/fphar.2021.646076](https://doi.org/10.3389/fphar.2021.646076) |
@@ -63,14 +64,24 @@ Lisinopril is an angiotensin-converting enzyme inhibitor prescribed for high blo
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:45 | 0:00 | 2/1/0 | 3/0/0 | 0/0/0 | 1,785/80 | einfracz / qwen3.8-27b | 11 | 9/2 | 2/9 | 0 |
+| 2026-12-07 14:45 | 0:00 | 3/1/0 | 3/0/0 | 0/0/0 | 1,749/89 | einfracz / qwen3.8-27b | 11 | 9/2 | 2/9 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 20 matched, 17 returned
-- **screened:** 12  ·  **relevant:** 3
-- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
+- **screened:** 13  ·  **relevant:** 4
+- **records:** 4  ·  extracted 1  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Stader_2019_PAGE.pdf` | Felix Stader et al., Physiologically based pharmacokinetic m…, PAGE (2019) | popPK | 6 |  |  | The paper uses a PBPK model for lisinopril but only reports comparative ratios (e.g., AUC elderly:young = 1.18) and qualitative trends, without providing the absolute quantitative parameter values (CL, Vd, etc.) in the text. |
+
+<sub>queue written 2026-12-07 14:45 UTC</sub>
 
 ## Screened and excluded
 
@@ -93,6 +104,7 @@ Lisinopril is an angiotensin-converting enzyme inhibitor prescribed for high blo
 | popPK | Li_2000 | irrelevant | 0 | 0 | The study investigates the pharmacodynamic effects of irbesartan on vasoconstriction and platelet aggregation, with lisinopril serving only as a negative control without any pharmacokinetic parameter reporting. |
 | PD | Li_2000 | not_relevant | 0 | 0 | Lisinopril appears only as a negative control (no effect on U46619-induced vasoconstriction); all PD/dose-response data (EC50 shifts, concentration-dependent inhibition) pertain to irbesartan, not lisinopril. |
 | popPK | Marchetti_2003 | irrelevant | 0 | 0 | The study is an in vitro mechanistic investigation of angiotensin I effects on rat glomerular arterioles, using lisinopril only as a tool compound to inhibit ACE, with no pharmacokinetic parameters reported. |
+| popPK | Stader_2019_PAGE | relevant | 6 | 3 | The paper uses a PBPK model for lisinopril but only reports comparative ratios (e.g., AUC elderly:young = 1.18) and qualitative trends, without providing the absolute quantitative parameter values (CL, Vd, etc.) in the text. |
 | popPK | Sundström_2023 | irrelevant | 0 | 0 | The study is a clinical trial assessing blood pressure response to antihypertensive drugs, not a pharmacokinetic study, and reports no PK parameters for lisinopril. |
 | popPK | Thomson_1987 | irrelevant | 0 | 0 | The provided evidence contains only software metadata and no scientific content regarding lisinopril pharmacokinetics. |
 | popPK | Vandenburgh_2009 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological screening of muscle function in mdx myoblasts, not a pharmacokinetic study, and reports no disposition parameters for lisinopril. |
@@ -104,4 +116,4 @@ Lisinopril is an angiotensin-converting enzyme inhibitor prescribed for high blo
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blisinopril%5D&amp;body=Drug%3A%20lisinopril%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lisinopril%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 06:36 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 12:23 UTC</sub>

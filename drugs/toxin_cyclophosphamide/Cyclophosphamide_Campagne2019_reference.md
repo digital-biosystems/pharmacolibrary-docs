@@ -35,6 +35,8 @@ Campagne O, Davis A, Zhong B, Nair S, Haberman V, T Patel Y et al. CNS Penetrati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_cyclophosphamide v1_cyclophosphamide q_cyclophosphamide v2_cyclophosphamide kabs_cyclophosphamide"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | Central clearance CL (L/h/kg) | CL | 4.4 | L/h/kg | 3.7 | 0.11 (17% RSE) |
@@ -42,6 +44,8 @@ Campagne O, Davis A, Zhong B, Nair S, Haberman V, T Patel Y et al. CNS Penetrati
 | Peripheral clearance Q (L/h/kg) | Q | 0.18 | L/h/kg | 4.3 |  |
 | Peripheral volume Vp (L/kg) | V2 | 0.062 | L/kg | 2.6 |  |
 | K a | kabs | 0.773 | day -1 |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_cyclophosphamide/Cyclophosphamide_Campagne2019_reference/Cyclophosphamide_Campagne2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -160,6 +164,7 @@ Bioavailability and the intercompartmental transfer rate were not estimated from
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_cyclophosphamide/Cyclophosphamide_Campagne2019_reference/Cyclophosphamide_Campagne2019_reference_matlab_simbio.zip" download>Cyclophosphamide_Campagne2019_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_cyclophosphamide/Cyclophosphamide_Campagne2019_reference/Cyclophosphamide_Campagne2019_reference_sbml.zip" download>Cyclophosphamide_Campagne2019_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_cyclophosphamide/Cyclophosphamide_Campagne2019_reference/Cyclophosphamide_Campagne2019_reference_cellml.zip" download>Cyclophosphamide_Campagne2019_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -179,7 +184,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 0.0091 | kg |
 | input | model | `Cl` | 8.556e-05 | m3/s |
 | input | model | `VdPerKg` | 0.00065 | m3/kg |
-| input | model | `k21` | 0.0008065 | 1/s |
+| input | model | `k21` | 0.0008065 | m3/s |
 | input | model | `ka` | 8.947e-06 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
@@ -218,5 +223,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcyclophosphamide%5D%20Cyclophosphamide_Campagne2019_reference&body=Drug%3A%20cyclophosphamide%0ARecord%3A%20Cyclophosphamide_Campagne2019_reference%0APaper%3A%20Campagne_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_cyclophosphamide/Cyclophosphamide_Campagne2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcyclophosphamide%5D%20Cyclophosphamide_Campagne2019_reference&amp;body=Drug%3A%20cyclophosphamide%0ARecord%3A%20Cyclophosphamide_Campagne2019_reference%0APaper%3A%20Campagne_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_cyclophosphamide%2FCyclophosphamide_Campagne2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 05:24 UTC</sub>

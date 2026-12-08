@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01E&quot;,&quot;href&quot;:&quot;atc/L01E.md&quot;},{&quot;label&quot;:&quot;abemaciclib&quot;,&quot;href&quot;:&quot;drugs/drug_abemaciclib/&quot;},{&quot;label&quot;:&quot;Lusoli_2026_PAGE \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Abemaciclib_Tate2015_reference&quot;,&quot;label&quot;:&quot;Tate_2015_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abemaciclib/Abemaciclib_Tate2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Chigutsa_2026_TSL&quot;,&quot;label&quot;:&quot;Chigutsa_2026 \u00b7 TSL&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_abemaciclib/pd_Chigutsa_2026_TSL.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -6,9 +7,9 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> No volume or clearance — not a compartmental population PK model.
 
-<div class="pk-model-meta" hidden drug="abemaciclib" model-id="Abemaciclib_Lusoli2026_reference" status="rejected" stale="false" population="healthy adults" measured-compound="abemaciclib" parameterization="mechanistic" topology="general_linear"></div>
+<div class="pk-model-meta" hidden drug="abemaciclib" model-id="Abemaciclib_Lusoli2026_reference" status="rejected" stale="false" population="healthy adults" measured-compound="abemaciclib" parameterization="apparent" topology="general_linear"></div>
 
 ## Citation
 Frederic Lusoli, Celine Pitou, Leon Aarons, Kayode Ogungbenro. Using deconvolution to support the development of an abemaciclib parent-metabolite joint pharmacokinetic model. PAGE 34 (2026) (2026).
@@ -20,18 +21,20 @@ Frederic Lusoli, Celine Pitou, Leon Aarons, Kayode Ogungbenro. Using deconvoluti
 ## Model
 
 **Structure:** general linear; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 1 extracted.  
+**Parameterization:** V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="fab_abemaciclib"></div>
+<div class="pk-prov-rows" hidden data-keys="tlag_abemaciclib fab_abemaciclib equation_variable_abemaciclib"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
+| a finite absorption time [6] of | tlag | 50 | hours |
 | The absorbed percentage of bioavailable-dose matched the bioavailability obtained by non-compartmental analysis with a median of | Fab | 41.02 |  |
+| a 3-compartment distribution model | equation variable | 3 | compartment |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abemaciclib/Abemaciclib_Lusoli2026_reference/Abemaciclib_Lusoli2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -47,43 +50,48 @@ Frederic Lusoli, Celine Pitou, Leon Aarons, Kayode Ogungbenro. Using deconvoluti
 
 ### Reviewer guidance
 
+**No volume or clearance — not a compartmental population PK model.**
+
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. Only the abstract was available, so reported summary statistics stand in for a fitted model.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has abemaciclib → m2 (metabolism); abemaciclib → m20 (metabolism), the second reading none; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | link | source |
-|---|---|---|---|---|---|
-| The absorbed percentage of bioavailable-dose matched the bioavailability obtained by non-compartmental analysis with a median of | `Q40` · Fab | 41.02 |  | llm_confirmed (0.6) | Lusoli_2026_PAGE:abstract |
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
+|---|---|---|---|---|---|---|---|---|
+| a finite absorption time [6] of | `Q83` · tlag | 50 | hours | 1.8e+05 | s | h | exact (1) | Lusoli_2026_PAGE:abstract |
+| The absorbed percentage of bioavailable-dose matched the bioavailability obtained by non-compartmental analysis with a median of | `Q40` · Fab | 41.02 |  |  |  |  | llm_confirmed (0.6) | Lusoli_2026_PAGE:abstract |
+| a 3-compartment distribution model | `Q900` · equation variable | 3 | compartment |  |  | compartment | llm (0.6) | Lusoli_2026_PAGE:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ### Unresolved rows _(no Q-code or no value — not parameters)_
 
 | label (paper) | Q-code | link |
 |---|---|---|
-| the metabolites’ parameters are apparent, assuming the parent central volume of distribution (Vcentral) equals the metabolite central volume of distribution (Vcentral, metabolite) | Q63 | boundary_compartment |
+| the metabolites’ parameters are apparent, assuming the parent central volume of distribution (Vcentral) equals the metabolite central volume of distribution (Vcentral, metabolite) | Q290 | exact |
 
 ## Departures & gaps
 
 **Interpretation flags:**
-- dropped unlinked row (NIL): 'M2 and M20, that account for over' — extend the ontology if this is a real PK parameter (source ['Lusoli_2026_PAGE:abstract'])
+- covariate category for equation variable from footnote/prose kept as documentation only (['Lusoli_2026_PAGE:abstract'])
 - dropped unlinked row (NIL): 'The dataset contained' — extend the ontology if this is a real PK parameter (source ['Lusoli_2026_PAGE:abstract'])
-- dropped unlinked row (NIL): 'a finite absorption time [6] of' — extend the ontology if this is a real PK parameter (source ['Lusoli_2026_PAGE:abstract'])
-- unit_dimension_unknown: 'Vcentral, metabolite' (V1)
-- dropped unlinked row (NIL): 'a 3-compartment distribution model' — extend the ontology if this is a real PK parameter (source ['Lusoli_2026_PAGE:abstract'])
+- unit_dimension_unknown: 'Vcentral, metabolite' (V1/F)
+- unit_dimension_unknown: 'compartment' (equation variable)
 - dropped unlinked row (NIL): 'a 2-compartment disposition model' — extend the ontology if this is a real PK parameter (source ['Lusoli_2026_PAGE:abstract'])
 - dropped unlinked row (NIL): 'after a single oral' — extend the ontology if this is a real PK parameter (source ['Lusoli_2026_PAGE:abstract'])
-- apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=abemaciclib
+- apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=abemaciclib
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - topology: 2 first-order transfer(s) across 3 compounds → general_linear
 - template fit: none — only the metabolite is modelled — no parent compartment
 - status held at "Needs review" — not promoted
-- row roles (LLM): model_class=compartmental; 8/8 row label(s) assigned, 0 linked by role; re-tagged abemaciclib→parent ×2
+- row roles (LLM): model_class=compartmental; 8/8 row label(s) assigned, 2 linked by role; re-tagged abemaciclib→parent ×2, abemaciclib→M2 ×1
 - molar mass: none found for 'M2' — its concentrations stay mass-only
 - molar mass: none found for 'M20' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
@@ -121,11 +129,13 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Scholar closed-form checks:**
 
-| check | status | obtained |
-|---|---|---|
-| C0_has_structural_params | pass | 1 |
-| C0b_disposition_core | fail |  |
-| C8_topology | pass |  |
+| check | status | expected | obtained | source |
+|---|---|---|---|---|
+| C0_has_structural_params | pass |  | 2 |  |
+| C0b_disposition_core | fail |  |  |  |
+| C5_dimension_Q83 | pass | [time] |  | ['Lusoli_2026_PAGE:abstract'] |
+| C7_apparent_coherence | pass |  |  |  |
+| C8_topology | pass |  |  |  |
 
 <details class="legend">
 <summary>Validation definitions</summary>

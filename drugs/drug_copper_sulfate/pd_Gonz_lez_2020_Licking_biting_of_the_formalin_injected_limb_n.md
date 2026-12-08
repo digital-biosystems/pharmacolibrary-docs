@@ -1,7 +1,7 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;V03A&quot;,&quot;href&quot;:&quot;atc/V03A.md&quot;},{&quot;label&quot;:&quot;copper sulfate&quot;,&quot;href&quot;:&quot;drugs/drug_copper_sulfate/&quot;},{&quot;label&quot;:&quot;Gonz\u00e1lez_2020 \u00b7 PD Licking/biting of the formalin-injected limb (nociceptive behavior)&quot;}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
-# Licking/biting of the formalin-injected limb (nociceptive behavior) — PD  <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--neutral" title="qwen3.8-27b, gpt-oss-120b re-read this paper but extracted nothing for this record — no evidence for or against it. Primary extraction retained.">cross-check: no answer</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from an LLM reading of the title and abstract by glm-5.3-flash, p(non-human) 1.00).">mouse</span>
+# Licking/biting of the formalin-injected limb (nociceptive behavior) — PD  <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by kimi-k3.1-pro (not confirmed, agreement 0.5), gpt-oss-120b (?, agreement 0.0), qwen3.8-27b (?, agreement 0.0). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from an LLM reading of the title and abstract by glm-5.3-flash, p(non-human) 1.00).">mouse</span>
 
 <details class="pk-legend"><summary>PGx evidence and model availability</summary><table><tbody><tr><td><span class="pk-badge pk-badge--green">quantitative</span></td><td>Phenotype/genotype-specific effect on a named model parameter (θ).</td></tr><tr><td><span class="pk-badge pk-badge--neutral">qualitative</span></td><td>Gene–drug association without a quantitative parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">guideline estimate</span></td><td>CPIC/DPWG-derived estimate, not a primary-paper estimate.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">safety allele</span></td><td>Adverse-reaction risk allele; no quantitative PK/PD parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--orange">needs review</span></td><td>the extraction is incomplete or inconsistent.</td></tr><tr><td><span class="pk-badge pk-badge--red">rejected</span></td><td>not accepted.</td></tr><tr><td><span class="pk-badge pk-badge--green">▶ simulatable</span></td><td>Phenotype-specific browser simulation and downloadable PGx model available.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">model only</span></td><td>PGx model available; browser simulation unavailable.</td></tr></tbody></table></details>
 
@@ -44,15 +44,24 @@ González V et al., Magnesium Salt, a Simple Strategy to Im…, Frontiers in pha
 </details>
 
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--neutral">unchecked</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
 Primary extraction: `ollama:glm-5.3-flash`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `qwen3.8-27b` | no answer | – | – (extracted nothing for this PD record) |
+| `kimi-k3.1-pro` | not confirmed | 0.5 (3/6 fields) | 3 |
 | `gpt-oss-120b` | no answer | – | – (extracted nothing for this PD record) |
+| `qwen3.8-27b` | no answer | – | – (extracted nothing for this PD record) |
 
-_No second reader extracted anything for this PD record; it is not cross-checked._
+<details><summary>3 field discrepancies</summary>
+
+| second reader | field | first reading | second reading | agreement |
+|---|---|---|---|---|
+| `kimi-k3.1-pro` | `model_family` | unknown | sigmoid_emax | mismatch |
+| `kimi-k3.1-pro` | `parameters[Q100]` |  | 1.18 | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[Q321]` | 1.18 |  | only_one_extracted |
+
+</details>
 
 <details class="legend">
 <summary>Cross-check definitions</summary>
@@ -83,5 +92,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcopper_sulfate%5D%20pd_Gonz_lez_2020_Licking_biting_of_the_formalin_injected_limb_n&body=Drug%3A%20copper_sulfate%0ARecord%3A%20pd_Gonz_lez_2020_Licking_biting_of_the_formalin_injected_limb_n%0APaper%3A%20Gonz%C3%A1lez_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_copper_sulfate/pd_Gonz_lez_2020_Licking_biting_of_the_formalin_injected_limb_n%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcopper_sulfate%5D%20pd_Gonz_lez_2020_Licking_biting_of_the_formalin_injected_limb_n&amp;body=Drug%3A%20copper_sulfate%0ARecord%3A%20pd_Gonz_lez_2020_Licking_biting_of_the_formalin_injected_limb_n%0APaper%3A%20Gonz%C3%A1lez_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_copper_sulfate%2Fpd_Gonz_lez_2020_Licking_biting_of_the_formalin_injected_limb_n%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [copper sulfate](drugs/drug_copper_sulfate/)</sub>

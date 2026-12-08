@@ -25,15 +25,18 @@ Arginine is an amino acid that acts as an intravenous solution additive and a de
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 50.3%,…</sub> | [Brussee_2016_nlmixr2lib](drugs/drug_arginine/Arginine_Brussee2016_nlmixr2lib.md) | — | nonlinear / manual (no model) | 4 | Brussee (2016) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Wang_2018_reference](drugs/drug_arginine/Arginine_Wang2018_reference.md) | — | general linear (no model) | 1 | Wang J et al., Population pharmacokinetics of arginine…, Xenobiotica; the fate of fo… (2018) | [10.1080/00498254.2017.1370745](https://doi.org/10.1080/00498254.2017.1370745) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">monkey</span> | [Pereira_2024_ARGS](drugs/drug_arginine/pd_Pereira_2024_ARGS.md) | ARGS ← M6495 · indirect response — drug inhibits the production of ARGS | — | Pereira JNS et al., Translational pharmacokinetic and pharm…, Journal of pharmacokinetics… (2024) | [10.1007/s10928-024-09958-z](https://doi.org/10.1007/s10928-024-09958-z) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Brussee_2014_PAGE_NO](drugs/drug_arginine/pd_Brussee_2014_PAGE_NO.md) | nitric oxide (NO) concentrations ← arginine · stimulation effect | — | Janneke M. Brussee et al., Modelling and simulation of the effect…, PAGE (2014) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Brussee_2014_PAGE_RH_PAT](drugs/drug_arginine/pd_Brussee_2014_PAGE_RH_PAT.md) | reactive hyperaemia-peripheral arterial tonometry (RH-PAT) index values ← arginine · stimulation effect | — | Janneke M. Brussee et al., Modelling and simulation of the effect…, PAGE (2014) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [van_1989_C_peptide](drugs/drug_arginine/pd_van_1989_C_peptide.md) | plasma C-peptide secretion ← arginine · direct Emax (saturable) effect | — | van Haeften TW et al., Dose-response characteristics for argin…, The Journal of clinical end… (1989) | [10.1210/jcem-69-5-1059](https://doi.org/10.1210/jcem-69-5-1059) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [van_1989_insulin](drugs/drug_arginine/pd_van_1989_insulin.md) | insulin secretion ← arginine · direct Emax (saturable) effect | — | van Haeften TW et al., Dose-response characteristics for argin…, The Journal of clinical end… (1989) | [10.1210/jcem-69-5-1059](https://doi.org/10.1210/jcem-69-5-1059) |
+| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">monkey</span> | [Pereira_2024_ARGS](drugs/drug_arginine/pd_Pereira_2024_ARGS.md) | ARGS ← M6495 · indirect response — drug inhibits the production of ARGS | — | Pereira JNS et al., Translational pharmacokinetic and pharm…, Journal of pharmacokinetics… (2024) | [10.1007/s10928-024-09958-z](https://doi.org/10.1007/s10928-024-09958-z) |
 
 ## Pharmacogenomics (PGx)
 
@@ -49,6 +52,20 @@ Arginine is an amino acid that acts as an intravenous solution additive and a de
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=arginine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `SLC22A4` inhibitor, `SLC22A5` inhibitor | DrugBank actor |
+| distribution | skeletal muscle | `SLC22A5` inhibitor | DrugBank actor |
+| metabolism | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | small intestine | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `SLC22A4` inhibitor, `SLC22A5` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ARG2 (unknown), ASL (unknown), ASS1 (target), ASS1 (unknown), AZIN2 (unknown), NOS2 (unknown), NOS3 (unknown), SLC16A10 (inhibitor), SLC7A1 (unknown), SLC7A3 (unknown), SLC7A4 (unknown), TK1 (modulator), WWOX (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -61,23 +78,22 @@ Arginine is an amino acid that acts as an intravenous solution additive and a de
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 00:11 | 21:44 | 0/1/0 | 3/0/0 | 0/0/2 | 549,081/43,939 | ollama / qwen3.8:27b-mtp-q8_0 | 41 | 9/33 | 41/0 | 0 |
+| 2026-12-07 21:59 | 0:08 | 1/1/0 | 4/1/0 | 0/0/2 | 6,575/967 | einfracz / qwen3.8-27b | 41 | 9/33 | 41/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 5210 matched, 122 returned
 - **screened:** 25  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_13 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Wang_2018.pdf` | Wang J et al., Population pharmacokinetics of arginine…, Xenobiotica; the fate of fo… (2018) | popPK | 10 | [10.1080/00498254.2017.1370745](https://doi.org/10.1080/00498254.2017.1370745) | [28925806](https://pubmed.ncbi.nlm.nih.gov/28925806) | The study reports quantitative population PK parameters (CL, Q, V1, V2) for arginine in healthy Chinese volunteers. |
-| `Avogaro_2003.pdf` | Avogaro A et al., L-arginine-nitric oxide kinetics in nor…, Diabetes (2003) | popPK | 9 | [10.2337/diabetes.52.3.795](https://doi.org/10.2337/diabetes.52.3.795) | [12606522](https://pubmed.ncbi.nlm.nih.gov/12606522) | The study reports compartmental and noncompartmental PK analysis of L-arginine in humans, but specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
+| `Brussee_2014_PAGE.pdf` | Janneke M. Brussee et al., Modelling and simulation of the effect…, PAGE (2014) | popPK | 7 |  |  | The paper describes a two-compartment PK model for arginine in humans but the specific quantitative parameter values (CL, V, etc.) are not present in the provided abstract text. |
 | `Iida_2021.pdf` | Iida H et al., Novel Platform for Predicting Drug Effe…, The Journal of pharmacology… (2021) | pd | 5 | [10.1124/jpet.121.000769](https://doi.org/10.1124/jpet.121.000769) | [34599040](https://www.ncbi.nlm.nih.gov/pubmed/34599040) | metadata signals extractable PD data (Exposure-Response) |
 | `Berggren_1993.pdf` | Berggren T et al., Effect and content of arginine vasopres…, The Journal of urology (1993) | pd | 4 | [10.1016/s0022-5347(17)35837-8](https://doi.org/10.1016/s0022-5347(17)35837-8) | [8411449](https://www.ncbi.nlm.nih.gov/pubmed/8411449) | metadata signals extractable PD data (EC50) |
 | `Boucher_1994.pdf` | Boucher JL et al., N omega-hydroxyl-L-arginine, an interme…, Biochemical and biophysical… (1994) | pd | 4 | [10.1006/bbrc.1994.2371](https://doi.org/10.1006/bbrc.1994.2371) | [7945311](https://www.ncbi.nlm.nih.gov/pubmed/7945311) | metadata signals extractable PD data (IC50) |
@@ -90,7 +106,7 @@ _13 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Zelenkov_1993.pdf` | Zelenkov P et al., Endotoxin enhances hypoxic constriction…, The American journal of phy… (1993) | pd | 4 | [10.1152/ajplung.1993.265.4.L346](https://doi.org/10.1152/ajplung.1993.265.4.L346) | [7694479](https://www.ncbi.nlm.nih.gov/pubmed/7694479) | metadata signals extractable PD data (EC50) |
 | `Chen_2020.pdf` | Chen H et al., An identification and functional evalua…, Chemico-biological interact… (2020) | pgx | 5 | [10.1016/j.cbi.2020.109168](https://doi.org/10.1016/j.cbi.2020.109168) | [32531309](https://www.ncbi.nlm.nih.gov/pubmed/32531309) | metadata signals extractable PGX data (CYP2C9) |
 
-<sub>queue written 2026-10-05 23:54 UTC</sub>
+<sub>queue written 2026-12-07 21:59 UTC</sub>
 
 ## Screened and excluded
 
@@ -111,6 +127,7 @@ _13 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Berggren_1993 | irrelevant | 0 | 0 | The study investigates the pharmacological effects of arginine vasopressin (AVP) on rat bladder function, not the pharmacokinetics of the amino acid arginine. |
 | PGx | Bian_2024 | not_relevant | 0 | 0 | The paper reports a genetic association with IgG antibody response to a vaccine, not a pharmacokinetic or pharmacodynamic effect of the drug arginine. |
 | PGx | Bohlinger_1995 | not_relevant | 0 | 0 | The paper investigates the protective effects of IL-1 and NO on TNF-induced liver injury in mice and does not report pharmacogenomic effects on the PK or PD of arginine. |
+| popPK | Brussee_2014_PAGE | relevant | 7 | 0 | The paper describes a two-compartment PK model for arginine in humans but the specific quantitative parameter values (CL, V, etc.) are not present in the provided abstract text. |
 | popPK | Camargo_2025 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of linalool (a monoterpene), not arginine. |
 | PD | Camargo_2025 | not_relevant | 4 | 3 | The paper focuses on Linalool, not Arginine, and while it reports PK and qualitative PD effects (BP, vascular reactivity), it does not provide a quantitative exposure-response model or numeric PD parameters for the specific drug in question. |
 | popPK | Chai_2021 | irrelevant | 0 | 0 | The paper investigates antioxidant peptides from jackfruit seeds and contains no pharmacokinetic data for arginine. |

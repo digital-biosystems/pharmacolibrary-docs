@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Veratramine&quot;,&quot;href&quot;:&quot;drugs/toxin_veratramine/&quot;},{&quot;label&quot;:&quot;Lyu_2016 \u00b7 7_hydroxyl_veratramine_male&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Veratramine_Lyu2016_7_hydroxyl_veratramine_female&quot;,&quot;label&quot;:&quot;Lyu_2016_7_hydroxyl_veratramine_female&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_veratramine/Veratramine_Lyu2016_7_hydroxyl_veratramine_female.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Veratramine_Lyu2016_7_hydroxyl_veratramine_male&quot;,&quot;label&quot;:&quot;Lyu_2016_7_hydroxyl_veratramine_male&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_veratramine/Veratramine_Lyu2016_7_hydroxyl_veratramine_male.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Veratramine_Lyu2016_veratramine_3_o_sulfate_female&quot;,&quot;label&quot;:&quot;Lyu_2016_veratramine_3_o_sulfate_female&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_veratramine/Veratramine_Lyu2016_veratramine_3_o_sulfate_female.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Veratramine_Lyu2016_veratramine_3_o_sulfate_male&quot;,&quot;label&quot;:&quot;Lyu_2016_veratramine_3_o_sulfate_male&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_veratramine/Veratramine_Lyu2016_veratramine_3_o_sulfate_male.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Veratramine_Lyu2016_7_hydroxyl_veratramine_female&quot;,&quot;label&quot;:&quot;Lyu_2016_7_hydroxyl_veratramine_female&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_veratramine/Veratramine_Lyu2016_7_hydroxyl_veratramine_female.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Veratramine_Lyu2016_7_hydroxyl_veratramine_male&quot;,&quot;label&quot;:&quot;Lyu_2016_7_hydroxyl_veratramine_male&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_veratramine/Veratramine_Lyu2016_7_hydroxyl_veratramine_male.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Veratramine_Lyu2016_veratramine_3_o_sulfate_female&quot;,&quot;label&quot;:&quot;Lyu_2016_veratramine_3_o_sulfate_female&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_veratramine/Veratramine_Lyu2016_veratramine_3_o_sulfate_female.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Veratramine_Lyu2016_veratramine_3_o_sulfate_male&quot;,&quot;label&quot;:&quot;Lyu_2016_veratramine_3_o_sulfate_male&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_veratramine/Veratramine_Lyu2016_veratramine_3_o_sulfate_male.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Veratramine — `Veratramine_Lyu2016_7_hydroxyl_veratramine_male`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> Extracted and checked against closed-form rules; no simulation has been compared with the paper yet.
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 5.11e-05, model 0.997); the model does not reproduce the paper's terminal half-life (paper 8.22, model 6.85) (+1 more).
 
-<div class="pk-model-meta" hidden drug="Veratramine" model-id="Veratramine_Lyu2016_7_hydroxyl_veratramine_male" status="extracted" stale="false" population="male and female Sprague-Dawley rats" measured-compound="Veratramine" parameterization="mechanistic" topology="retention"></div>
+<div class="pk-model-meta" hidden drug="Veratramine" model-id="Veratramine_Lyu2016_7_hydroxyl_veratramine_male" status="needs_review" stale="false" population="male and female Sprague-Dawley rats" measured-compound="Veratramine" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Lyu C, Zhang Y, Zhou W, Zhang S, Kou F, Wei H et al. Gender-Dependent Pharmacokinetics of Veratramine in Rats: In Vivo and In Vitro Evidence. The AAPS journal 18(2):432–444 (2016).
@@ -29,6 +29,8 @@ Lyu C, Zhang Y, Zhou W, Zhang S, Kou F, Wei H et al. Gender-Dependent Pharmacoki
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="cmax_veratramine auc_veratramine t1_2z_veratramine mrt_veratramine"></div>
 
 | label | parameter | value | unit |
@@ -42,7 +44,7 @@ Lyu C, Zhang Y, Zhou W, Zhang S, Kou F, Wei H et al. Gender-Dependent Pharmacoki
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.4). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.4). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,9 +54,13 @@ Lyu C, Zhang Y, Zhou W, Zhang S, Kou F, Wei H et al. Gender-Dependent Pharmacoki
 
 ### Reviewer guidance
 
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 5.11e-05, model 0.997); the model does not reproduce the paper's terminal half-life (paper 8.22, model 6.85) (+1 more).**
+
+Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — veratramine: Cmax 38.8 mg/mL, AUC∞ 39.5 min μg/mL, t1/2z 411 min, MRT 865 min.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of auc0-t: this record has none, the second reading 0.594; it also differs on 5 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -134,6 +140,36 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q57 | pass | [time] |  | ['Lyu_2016_table_2:row3:col1'] |
 | C8_topology | pass |  |  |  |
 
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | retainedFraction (measured=Veratramine) | retainedFraction |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
+| T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.4 (4 of 10 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.4 | cross-check contradicted by a second reader: verdict disputed; agreement 0.4 (4 of 10 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_cmax | reference | fail | 5.11e-05 | 0.9973 | 1.952e+04 | reported 51.1 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 4.33e-06 | 0.9973 | 2.303e+05 | reported 4.33 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 5.11e-05 | 0.9973 | 1.952e+04 | reported 51.1 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 4.33e-06 | 0.9973 | 2.303e+05 | reported 4.33 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 8.81e-06 | 0.9973 | 1.132e+05 | reported 8.81 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 1.37e-05 | 0.9973 | 7.28e+04 | reported 13.7 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.88e-05 | 0.9973 | 2.57e+04 | reported 38.8 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 4.21e-06 | 0.9973 | 2.369e+05 | reported 4.21 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 9.88e-05 | 0.9973 | 1.009e+04 | reported 98.8 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.000148 | 0.9973 | 6739 | reported 148.0 ng/mL→SI vs simulated kg/m3 |
+| T1_t_half_terminal | reference | pass | 8.217 | 6.85 | 0.8337 | reported 493.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 3.65 | 6.85 | 1.877 | reported 219.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.143 | 6.85 | 5.991 | reported 68.6 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 0.8867 | 6.85 | 7.726 | reported 53.2 min→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 6.85 | 6.85 | 1 | reported 411.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 10.95 | 6.85 | 0.6256 | reported 657.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 8.733 | 6.85 | 0.7844 | reported 524.0 min→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 7.55 | 6.85 | 0.9073 | reported 453.0 min→SI vs simulated h |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -154,6 +190,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_veratramine/Veratramine_Lyu2016_7_hydroxyl_veratramine_male/Veratramine_Lyu2016_7_hydroxyl_veratramine_male_sbml.zip" download>Veratramine_Lyu2016_7_hydroxyl_veratramine_male_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_veratramine/Veratramine_Lyu2016_7_hydroxyl_veratramine_male/Veratramine_Lyu2016_7_hydroxyl_veratramine_male_cellml.zip" download>Veratramine_Lyu2016_7_hydroxyl_veratramine_male_cellml.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

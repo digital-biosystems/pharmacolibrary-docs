@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The record indicates that lorazepam concentrations (ng/mL) are modeled against a categorical sleepiness score using a logistic regression with a slope of 0.21 logits x mL/ng and a baseline of -2.81 logits. No paper excerpts are available to describe the underlying pharmacodynamic mechanism or kinetic rate values.
+> The available record and excerpts do not provide a description of the pharmacodynamic mechanism for lorazepam's effect on sleepiness. The model utilizes a cited PK driver for lorazepam concentration (ng/mL) to predict categorical sleepiness scores, but no specific mechanism (e.g., Emax, production/elimination) is detailed.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Kamal_2010`
 - **model family:** `categorical`
@@ -56,6 +56,7 @@ Kamal MA et al., Pharmacodynamic differentiation of lora…, Journal of pharmace
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -67,5 +68,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blorazepam%5D%20pd_Kamal_2010_sleepiness&body=Drug%3A%20lorazepam%0ARecord%3A%20pd_Kamal_2010_sleepiness%0APaper%3A%20Kamal_2010%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_lorazepam/pd_Kamal_2010_sleepiness%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blorazepam%5D%20pd_Kamal_2010_sleepiness&amp;body=Drug%3A%20lorazepam%0ARecord%3A%20pd_Kamal_2010_sleepiness%0APaper%3A%20Kamal_2010%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_lorazepam%2Fpd_Kamal_2010_sleepiness%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Lorazepam](drugs/toxin_lorazepam/)</sub>

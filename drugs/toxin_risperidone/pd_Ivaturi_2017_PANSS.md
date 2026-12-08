@@ -18,9 +18,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> A proportional inhibition Emax model links plasma concentrations of total active moiety (risperidone and 9-hydroxy-risperidone) to the placebo-corrected maximum relative decrease in PANSS scores, with a maximum relative decrease of 5.4% and a half-maximal effective concentration (IC50) of 4.6 ng/mL.
+> The total active moiety of risperidone (ng/mL) inhibits the PANSS score via an Emax model, with a placebo-corrected maximum relative decrease of 5.4% and an IC50 of 4.6 ng/mL.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Ivaturi_2017`
 - **model family:** `emax`
@@ -85,15 +85,17 @@ Advisory:
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_risperidone/Risperidone_Ivaturi2017_PD_panss/Risperidone_Ivaturi2017_PD_panss_modelica.zip" download>Risperidone_Ivaturi2017_PD_panss_modelica.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_risperidone/Risperidone_Ivaturi2017_PD_panss/Risperidone_Ivaturi2017_PD_panss_matlab.zip" download>Risperidone_Ivaturi2017_PD_panss_matlab.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_risperidone/Risperidone_Ivaturi2017_PD_panss/Risperidone_Ivaturi2017_PD_panss_sbml.zip" download>Risperidone_Ivaturi2017_PD_panss_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_risperidone/Risperidone_Ivaturi2017_PD_panss/Risperidone_Ivaturi2017_PD_panss_cellml.zip" download>Risperidone_Ivaturi2017_PD_panss_cellml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/toxin_risperidone/Risperidone_Ivaturi2017_PD_panss/Risperidone_Ivaturi2017_PD_panss_modelica.zip" download>Risperidone_Ivaturi2017_PD_panss_modelica.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/toxin_risperidone/Risperidone_Ivaturi2017_PD_panss/Risperidone_Ivaturi2017_PD_panss_matlab.zip" download>Risperidone_Ivaturi2017_PD_panss_matlab.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_risperidone/Risperidone_Ivaturi2017_PD_panss/Risperidone_Ivaturi2017_PD_panss_sbml.zip" download>Risperidone_Ivaturi2017_PD_panss_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_risperidone/Risperidone_Ivaturi2017_PD_panss/Risperidone_Ivaturi2017_PD_panss_cellml.zip" download>Risperidone_Ivaturi2017_PD_panss_cellml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
 </div></div>
 
 ## How to cite
@@ -117,5 +119,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brisperidone%5D%20pd_Ivaturi_2017_PANSS&body=Drug%3A%20risperidone%0ARecord%3A%20pd_Ivaturi_2017_PANSS%0APaper%3A%20Ivaturi_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_risperidone/pd_Ivaturi_2017_PANSS%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brisperidone%5D%20pd_Ivaturi_2017_PANSS&amp;body=Drug%3A%20risperidone%0ARecord%3A%20pd_Ivaturi_2017_PANSS%0APaper%3A%20Ivaturi_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_risperidone%2Fpd_Ivaturi_2017_PANSS%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Risperidone](drugs/toxin_risperidone/)</sub>

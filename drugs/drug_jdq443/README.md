@@ -23,7 +23,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:35 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 4,756/102 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 10:32 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 4,080/120 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -32,10 +32,21 @@ _not available_
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Dharmarajan_2022_PAGE.pdf` | Lekshmi Dharmarajan et al., Preclinical pharmacokinetics and target…, PAGE (2022) | popPK | 8 |  |  | The paper describes a population pharmacokinetic (pop-PK) modeling study for JDQ443 in mice, but it is a conference abstract that describes the modeling approach and qualitative findings without reporting the specific numeric parameter values (CL, V, Q, etc.). |
+
+<sub>queue written 2026-12-07 10:32 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Dharmarajan_2022_PAGE | relevant | 8 | 2 | The paper describes a population pharmacokinetic (pop-PK) modeling study for JDQ443 in mice, but it is a conference abstract that describes the modeling approach and qualitative findings without reporting the specific numeric parameter values (CL, V, Q, etc.). |
 | popPK | Dharmarajan_2025_PAGE | irrelevant | 4 | 0 | The study focuses on tumor kinetic and dose regimen optimization rather than reporting quantitative PK disposition parameters, and no numeric PK values for JDQ443 are provided in the text. |
 
 

@@ -32,6 +32,8 @@ Vismodegib is a Hedgehog pathway inhibitor used to treat basal-cell carcinoma of
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lu_2014_ACoP_3_dysgeusia_ageusia](drugs/drug_vismodegib/pd_Lu_2014_ACoP_3_dysgeusia_ageusia.md) | dysgeusia/ageusia ← vismodegib · delayed effect through an effect compartment | — | Tong Lu et al., Longitudinal Safety Modeling and Simula… (2014) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lu_2014_ACoP_3_muscle_spasm](drugs/drug_vismodegib/pd_Lu_2014_ACoP_3_muscle_spasm.md) | muscle spasm ← vismodegib · delayed effect through an effect compartment | — | Tong Lu et al., Longitudinal Safety Modeling and Simula… (2014) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Wong_2011_Gli1](drugs/drug_vismodegib/pd_Wong_2011_Gli1.md) | Gli1 ← vismodegib · direct Emax (saturable) effect | — | Wong H et al., Pharmacokinetic-pharmacodynamic analysi…, Clinical cancer research :… (2011) | [10.1158/1078-0432.CCR-11-0975](https://doi.org/10.1158/1078-0432.CCR-11-0975) |
 
 <details class="legend">
@@ -46,7 +48,7 @@ Vismodegib is a Hedgehog pathway inhibitor used to treat basal-cell carcinoma of
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 21:55 | 1:12 | 0/1/0 | 1/0/0 | 0/0/0 | 177,094/11,865 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 20:19 | 0:12 | 0/1/0 | 3/0/0 | 0/0/0 | 5,205/1,442 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
@@ -59,6 +61,7 @@ Vismodegib is a Hedgehog pathway inhibitor used to treat basal-cell carcinoma of
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Spilker_2014_ACoP | irrelevant | 0 | 0 | The paper is a review of a methodology (Clinically Relevant Dose) and does not report original quantitative pharmacokinetic parameters for vismodegib, which is only used as a subject for simulation comparison. |
 | popPK | Wong_2011 | irrelevant | 3 | 0 | The paper describes a preclinical PK/PD study in mice but the provided evidence contains no quantitative disposition parameters (CL, V, etc.) for vismodegib. |
 | popPK | Yang_2020 | irrelevant | 0 | 0 | The paper is an in-vitro antiviral screening study reporting EC50 values for vismodegib, not a pharmacokinetic study. |
 

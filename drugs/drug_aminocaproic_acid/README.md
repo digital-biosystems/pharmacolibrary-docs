@@ -21,6 +21,7 @@ Aminocaproic acid is an antifibrinolytic agent that inhibits plasmin to treat ce
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
+| aminocaproic acid | parent | 131.173 | C6H13NO2 | DrugBank | [564](https://pubchem.ncbi.nlm.nih.gov/compound/564) | Stricker_2015 |
 | aminocaproic_acid (epsilon-aminocaproic acid) | metabolite | 131.173 | C6H13NO2 | DrugBank | [564](https://pubchem.ncbi.nlm.nih.gov/compound/564) | Eaton_2015, Stricker_2013, Stricker_2015 |
 
 ## Start here
@@ -42,7 +43,20 @@ Aminocaproic acid is an antifibrinolytic agent that inhibits plasmin to treat ce
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Stricker_2013_reference](drugs/drug_aminocaproic_acid/AminocaproicAcid_Stricker2013_reference.md) | ▶ model + simulator | 2-compartment, IV | 4 | Stricker PA et al., Population pharmacokinetics of epsilon-…, British journal of anaesthe… (2013) | [10.1093/bja/aes507](https://doi.org/10.1093/bja/aes507) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Eaton_2015_reference](drugs/drug_aminocaproic_acid/AminocaproicAcid_Eaton2015_reference.md) | — | 1-compartment (no model) | 1 | Eaton MP et al., Pharmacokinetics of ε-Aminocaproic Acid…, Anesthesiology (2015) | [10.1097/ALN.0000000000000616](https://doi.org/10.1097/ALN.0000000000000616) |
 | <span class="pk-rf" hidden data-species="horse" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">horse</span><br><sub>blocking: param_derived: model built from a non-compartmental / descriptive PK analysis,…</sub> | [Ross_2007_reference](drugs/drug_aminocaproic_acid/AminocaproicAcid_Ross2007_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Ross J et al., Pharmacokinetics and pharmacodynamics o…, American journal of veterin… (2007) | [10.2460/ajvr.68.9.1016](https://doi.org/10.2460/ajvr.68.9.1016) |
-| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Stricker_2015_reference](drugs/drug_aminocaproic_acid/AminocaproicAcid_Stricker2015_reference.md) | — | 2-compartment (no model) | 4 | Stricker PA et al., Population pharmacokinetics of ϵ-aminoc…, British journal of anaesthe… (2015) | [10.1093/bja/aeu459](https://doi.org/10.1093/bja/aeu459) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no reference value for covariates PNA</sub> | [Stricker_2015_nlmixr2lib](drugs/drug_aminocaproic_acid/AminocaproicAcid_Stricker2015_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Stricker PA et al., Population pharmacokinetics of ϵ-aminoc…, British journal of anaesthe… (2015) | [10.1093/bja/aeu459](https://doi.org/10.1093/bja/aeu459) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [↳ reference](drugs/drug_aminocaproic_acid/AminocaproicAcid_Stricker2015_reference.md) | — | 2-compartment (no model) | 4 |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=aminocaproic_acid).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `AOX1` substrate | DrugBank actor |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: LPA (other), PLAT (target), PLG (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,13 +70,13 @@ Aminocaproic acid is an antifibrinolytic agent that inhibits plasmin to treat ce
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 16:34 | 5:51 | 4/0/0 | 0/0/0 | 0/0/0 | 62,176/22,139 | ollama / qwen3.8:27b-mtp-q8_0 | 1 | 1/0 | 1/0 | 0 |
+| 2026-10-05 16:34 | 5:51 | 5/0/0 | 0/0/0 | 0/0/0 | 62,176/22,139 | ollama / qwen3.8:27b-mtp-q8_0 | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 15 matched, 15 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 4  ·  extracted 1  ·  needs review 3  ·  rejected 0  ·  stale 0
+- **records:** 5  ·  extracted 1  ·  needs review 4  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

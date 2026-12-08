@@ -35,6 +35,8 @@ Kim S, Sayem SAJ, Chae H, Park SW, Gui L, Park SC et al. Comparative pharmacokin
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ct_22_23_dihydroavermectin_b1b_quantified_as_ivermectin_total kabs_22_23_dihydroavermectin_b1b_quantified_as_ivermectin_total kel_22_23_dihydroavermectin_b1b_quantified_as_ivermectin_total t1_2ka_22_23_dihydroavermectin_b1b_quantified_as_ivermectin_total t1_2z_22_23_dihydroavermectin_b1b_quantified_as_ivermectin_total v_22_23_dihydroavermectin_b1b_quantified_as_ivermectin_total cl_f_22_23_dihydroavermectin_b1b_quantified_as_ivermectin_total tmax_22_23_dihydroavermectin_b1b_quantified_as_ivermectin_total cmax_22_23_dihydroavermectin_b1b_quantified_as_ivermectin_total auct_22_23_dihydroavermectin_b1b_quantified_as_ivermectin_total auc_22_23_dihydroavermectin_b1b_quantified_as_ivermectin_total aumc_22_23_dihydroavermectin_b1b_quantified_as_ivermectin_total mrt_22_23_dihydroavermectin_b1b_quantified_as_ivermectin_total"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A | Ct | 293.76 | ng/mL |
@@ -50,6 +52,8 @@ Kim S, Sayem SAJ, Chae H, Park SW, Gui L, Park SC et al. Comparative pharmacokin
 | AUC0-inf | AUC∞ | 196.17 | ng·h/mL |
 | AUMC | AUMC | 4296.87 | ng·h2/mL |
 | MRT | MRT | 21.90 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Kim2025_formulations_g/D_2223DihydroavermectinB1b_Kim2025_formulations_g_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -201,6 +205,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Kim2025_formulations_g/D_2223DihydroavermectinB1b_Kim2025_formulations_g_matlab_simbio.zip" download>D_2223DihydroavermectinB1b_Kim2025_formulations_g_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Kim2025_formulations_g/D_2223DihydroavermectinB1b_Kim2025_formulations_g_sbml.zip" download>D_2223DihydroavermectinB1b_Kim2025_formulations_g_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Kim2025_formulations_g/D_2223DihydroavermectinB1b_Kim2025_formulations_g_cellml.zip" download>D_2223DihydroavermectinB1b_Kim2025_formulations_g_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -259,5 +264,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5B2223_dihydroavermectin_b1b%5D%20D_2223DihydroavermectinB1b_Kim2025_formulations_g&body=Drug%3A%202223_dihydroavermectin_b1b%0ARecord%3A%20D_2223DihydroavermectinB1b_Kim2025_formulations_g%0APaper%3A%20Kim_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_2223_dihydroavermectin_b1b/D_2223DihydroavermectinB1b_Kim2025_formulations_g%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5B2223_dihydroavermectin_b1b%5D%20D_2223DihydroavermectinB1b_Kim2025_formulations_g&amp;body=Drug%3A%202223_dihydroavermectin_b1b%0ARecord%3A%20D_2223DihydroavermectinB1b_Kim2025_formulations_g%0APaper%3A%20Kim_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_2223_dihydroavermectin_b1b%2FD_2223DihydroavermectinB1b_Kim2025_formulations_g%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-11 17:11 UTC</sub>

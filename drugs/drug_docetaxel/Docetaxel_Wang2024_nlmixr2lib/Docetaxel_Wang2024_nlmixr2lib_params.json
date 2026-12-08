@@ -1,0 +1,38 @@
+{
+ "dose_source": "library default",
+ "model_id": "Docetaxel_Wang2024_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.8078792
+ },
+ "note": "Values for the shared PK_3C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.4281666666666668e-05,
+  "F": 0.25,
+  "MM": 0.8078792,
+  "Tlag": 871.1999999999999,
+  "VdPerKg": 0.00051,
+  "Vdp2PerKg": 0.009019714285714287,
+  "VdpPerKg": 0.001377,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 3.541666666666667e-06,
+  "k13": 7.961666666666667e-06,
+  "k21": 3.541666666666667e-06,
+  "k31": 7.961666666666667e-06,
+  "ka": 6.194444444444445e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 4328.657314629259
+ },
+ "reference_peaks": {
+  "C_central": 3.631873242591238e-05
+ },
+ "stop_time": 86400.0,
+ "template": "PK_3C_enteral",
+ "template_fmu": "PK_3C_enteral.fmu"
+}

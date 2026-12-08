@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Plant toxins&quot;,&quot;href&quot;:&quot;toxins/PLANT.md&quot;},{&quot;label&quot;:&quot;Benzoic acid&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoic_acid/&quot;},{&quot;label&quot;:&quot;Kristensen_2009 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;BenzoicAcid_Yu2019_intravenous_2_mg_kg_1&quot;,&quot;label&quot;:&quot;Yu_2019_intravenous_2_mg_kg_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoic_acid/BenzoicAcid_Yu2019_intravenous_2_mg_kg_1.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BenzoicAcid_Yu2019_normal_group_benzoic_acid&quot;,&quot;label&quot;:&quot;Yu_2019_normal_group_benzoic_acid&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoic_acid/BenzoicAcid_Yu2019_normal_group_benzoic_acid.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BenzoicAcid_Yu2019_oral_20_mg_kg_1&quot;,&quot;label&quot;:&quot;Yu_2019_oral_20_mg_kg_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoic_acid/BenzoicAcid_Yu2019_oral_20_mg_kg_1.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BenzoicAcid_Yu2019_pgf_group_benzoic_acid&quot;,&quot;label&quot;:&quot;Yu_2019_pgf_group_benzoic_acid&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoic_acid/BenzoicAcid_Yu2019_pgf_group_benzoic_acid.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;BenzoicAcid_Yu2019_intravenous_2_mg_kg_1&quot;,&quot;label&quot;:&quot;Yu_2019_intravenous_2_mg_kg_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoic_acid/BenzoicAcid_Yu2019_intravenous_2_mg_kg_1.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BenzoicAcid_Yu2019_normal_group_benzoic_acid&quot;,&quot;label&quot;:&quot;Yu_2019_normal_group_benzoic_acid&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoic_acid/BenzoicAcid_Yu2019_normal_group_benzoic_acid.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BenzoicAcid_Yu2019_oral_20_mg_kg_1&quot;,&quot;label&quot;:&quot;Yu_2019_oral_20_mg_kg_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoic_acid/BenzoicAcid_Yu2019_oral_20_mg_kg_1.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;BenzoicAcid_Yu2019_pgf_group_benzoic_acid&quot;,&quot;label&quot;:&quot;Yu_2019_pgf_group_benzoic_acid&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_benzoic_acid/BenzoicAcid_Yu2019_pgf_group_benzoic_acid.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Hippuric acid’s unchanged-excretion fraction is recorded as 85, but it has no modeled compartment, leaving the metabolite unlinked and the record rejected.
 
 <div class="pk-model-meta" hidden drug="Benzoic acid" model-id="BenzoicAcid_Kristensen2009_reference" status="rejected" stale="false" population="growing pigs" measured-compound="Benzoic acid" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -51,7 +51,13 @@ Kristensen NB, Nørgaard JV, Wamberg S, Engbaek M, Fernández JA, Zacho HD et al
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**Hippuric acid’s unchanged-excretion fraction is recorded as 85, but it has no modeled compartment, leaving the metabolite unlinked and the record rejected.**
+
+The record reports 85 ± 7% urinary recovery of dietary benzoic acid as hippuric acid, but hippuric acid has no modeled compartment. The record was built from the abstract alone, so reported summary statistics stood in for a fitted model. Extracted — benzoic acid: fe 0.08, V 0.31 L/kg; Hippuric acid: fe 85.
+
+<sub>reviewed by gpt-6-luna</sub>
 
 ### All parameter columns
 

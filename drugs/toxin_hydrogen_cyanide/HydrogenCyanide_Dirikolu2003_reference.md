@@ -33,6 +33,8 @@ Dirikolu L, Hughes C, Harkins D, Boyles J, Bosken J, Lehner F et al. The toxicok
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_cyanide t1_2_cyanide_2 mrt_cyanide vss_cyanide cl_cyanide fab_cyanide t1_2z_cyanide v_cyanide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | distribution (alpha) phase half-life | t1/2α | 0.74 | h |
@@ -43,6 +45,8 @@ Dirikolu L, Hughes C, Harkins D, Boyles J, Bosken J, Lehner F et al. The toxicok
 | mean oral bioavailability of cyanide from mandelonitrile | Fab | 57 |  |
 | apparent terminal half-life | t1/2z | 13 | h |
 | Volume of distribution | V | 12.0 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_hydrogen_cyanide/HydrogenCyanide_Dirikolu2003_reference/HydrogenCyanide_Dirikolu2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -146,5 +150,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bhydrogen_cyanide%5D%20HydrogenCyanide_Dirikolu2003_reference&body=Drug%3A%20hydrogen_cyanide%0ARecord%3A%20HydrogenCyanide_Dirikolu2003_reference%0APaper%3A%20Dirikolu_2003%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_hydrogen_cyanide/HydrogenCyanide_Dirikolu2003_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bhydrogen_cyanide%5D%20HydrogenCyanide_Dirikolu2003_reference&amp;body=Drug%3A%20hydrogen_cyanide%0ARecord%3A%20HydrogenCyanide_Dirikolu2003_reference%0APaper%3A%20Dirikolu_2003%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_hydrogen_cyanide%2FHydrogenCyanide_Dirikolu2003_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-18 12:11 UTC</sub>

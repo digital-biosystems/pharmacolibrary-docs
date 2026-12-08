@@ -33,6 +33,8 @@ Qu H, Wei Y, Liu S, Dong B, Feng Y, Huang S et al. Pharmacokinetics of neomycin 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="ae_neomycin fe_neomycin kel_neomycin t1_2z_neomycin tmax_neomycin cmax_neomycin auc_neomycin mrt_neomycin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Recovered amount (mg) | Ae | 3087.96 | mg |
@@ -43,6 +45,8 @@ Qu H, Wei Y, Liu S, Dong B, Feng Y, Huang S et al. Pharmacokinetics of neomycin 
 | Cmax (μg·mL−1) | Cmax | 4.05 | μg·mL−1 |
 | AUC0-∞ (μg·mL−1·h−1) | AUC∞ | 42.04 | μg·mL−1·h−1 |
 | MRT (h) | MRT | 48.38 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_neomycin/Neomycin_Qu2026_neomycin/Neomycin_Qu2026_neomycin_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -169,5 +173,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bneomycin%5D%20Neomycin_Qu2026_neomycin&body=Drug%3A%20neomycin%0ARecord%3A%20Neomycin_Qu2026_neomycin%0APaper%3A%20Qu_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_neomycin/Neomycin_Qu2026_neomycin%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bneomycin%5D%20Neomycin_Qu2026_neomycin&amp;body=Drug%3A%20neomycin%0ARecord%3A%20Neomycin_Qu2026_neomycin%0APaper%3A%20Qu_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_neomycin%2FNeomycin_Qu2026_neomycin%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 07:48 UTC</sub>

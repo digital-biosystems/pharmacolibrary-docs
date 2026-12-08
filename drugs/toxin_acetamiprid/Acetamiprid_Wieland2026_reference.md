@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Acetamiprid&quot;,&quot;href&quot;:&quot;drugs/toxin_acetamiprid/&quot;},{&quot;label&quot;:&quot;Wieland_2026 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Acetamiprid_Wrobel2023_reference&quot;,&quot;label&quot;:&quot;Wrobel_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_acetamiprid/Acetamiprid_Wrobel2023_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Acetamiprid_Wrobel2023_reference&quot;,&quot;label&quot;:&quot;Wrobel_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_acetamiprid/Acetamiprid_Wrobel2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The acetamiprid-N-desmethyl metabolite compartment is orphaned because the metabolic formation link from the parent drug was not extracted.
 
 <div class="pk-model-meta" hidden drug="Acetamiprid" model-id="Acetamiprid_Wieland2026_reference" status="rejected" stale="false" population="volunteers" measured-compound="Acetamiprid" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -60,9 +60,13 @@ Wieland NC, Noorlander A, Zwartsen A, Greupink R, Graumans MHF, Mol H et al. Int
 
 ### Reviewer guidance
 
+**The acetamiprid-N-desmethyl metabolite compartment is orphaned because the metabolic formation link from the parent drug was not extracted.**
+
+The structure defines a parent-metabolite relationship, but the record lacks a link connecting the acetamiprid compartment to the acetamiprid-N-desmethyl compartment. Consequently, the metabolite is considered unreachable from the dose. The second reader disagreed with the presence of the metabolic link, supporting the orphaned status. Extracted — acetamiprid: V1 4.95 L, V2 2.82 L, V3 6.44 L, kabs 25 1/h, tmax 0.8 h, Cmax 16 µg/L, t1/2z 2.2 h; Acetamiprid-N-desmethyl: t1/2z 8.7 h, tmax 8 h, Cmax 32 µg/L.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has acetamiprid → acetamiprid-n-desmethyl (metabolism), the second reading none; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

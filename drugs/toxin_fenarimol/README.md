@@ -34,7 +34,7 @@ Fenarimol, sold under the tradenames Bloc, Rimidin and Rubigan, is a fungicide w
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--orange">Needs review</span> | [Ramoutar_2010_MOR](drugs/toxin_fenarimol/pd_Ramoutar_2010_MOR.md) | mortality biomarker turnover ← fenarimol | — | Ramoutar D et al., Synergism between demethylation inhibit…, Journal of economic entomol… (2010) | [10.1603/ec09374](https://doi.org/10.1603/ec09374) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">other animal</span> | [Ramoutar_2010_MOR](drugs/toxin_fenarimol/pd_Ramoutar_2010_MOR.md) | mortality biomarker turnover ← fenarimol | — | Ramoutar D et al., Synergism between demethylation inhibit…, Journal of economic entomol… (2010) | [10.1603/ec09374](https://doi.org/10.1603/ec09374) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

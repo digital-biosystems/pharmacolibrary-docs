@@ -18,9 +18,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> Alpha-tocopherol concentration (mg/dL) exerts a linear proportional inhibitory effect on the log relative risk of bladder cancer. The model is defined by a slope of -0.0016 log(RR)/(mg/dL).
+> The model describes a linear inverse relationship between α-tocopherol concentration (mg/dL) and the log-risk of bladder cancer (RR). The slope parameter is reported as -0.0016 log(RR)/(mg/dL), though the paper does not specify a mechanistic form such as Emax or effect compartment.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Chen_2015`
 - **model family:** `linear`
@@ -89,6 +89,7 @@ Advisory:
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_alpha_tocopherol/AlphaTocopherol_Chen2015_PD_rr/AlphaTocopherol_Chen2015_PD_rr_sbml.zip" download>AlphaTocopherol_Chen2015_PD_rr_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_alpha_tocopherol/AlphaTocopherol_Chen2015_PD_rr/AlphaTocopherol_Chen2015_PD_rr_cellml.zip" download>AlphaTocopherol_Chen2015_PD_rr_cellml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -114,5 +115,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Balpha_tocopherol%5D%20pd_Chen_2015_RR&body=Drug%3A%20alpha_tocopherol%0ARecord%3A%20pd_Chen_2015_RR%0APaper%3A%20Chen_2015%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_alpha_tocopherol/pd_Chen_2015_RR%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Balpha_tocopherol%5D%20pd_Chen_2015_RR&amp;body=Drug%3A%20alpha_tocopherol%0ARecord%3A%20pd_Chen_2015_RR%0APaper%3A%20Chen_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_alpha_tocopherol%2Fpd_Chen_2015_RR%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Alpha-Tocopherol](drugs/toxin_alpha_tocopherol/)</sub>

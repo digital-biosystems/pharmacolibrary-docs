@@ -33,6 +33,8 @@ Qin X, Shen C, Li Z, Yang Y. Optimization of gabapentin dosage in pediatric pati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auc_gabapentin cmax_gabapentin tmax_gabapentin cl_gabapentin v_gabapentin kabs_gabapentin tlag_gabapentin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0- ∞ (µg·h/mL) | AUC∞ | 37.46 | µg·h/mL |
@@ -42,6 +44,8 @@ Qin X, Shen C, Li Z, Yang Y. Optimization of gabapentin dosage in pediatric pati
 | Vd | V | 44.61 | L |
 | ka | kabs | 0.778 | h−1 |
 | Tlag | tlag | 0.31 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_gabapentin/Gabapentin_Qin2025_po_singe_400_mg_severe_ri/Gabapentin_Qin2025_po_singe_400_mg_severe_ri_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -178,6 +182,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_gabapentin/Gabapentin_Qin2025_po_singe_400_mg_severe_ri/Gabapentin_Qin2025_po_singe_400_mg_severe_ri_matlab_simbio.zip" download>Gabapentin_Qin2025_po_singe_400_mg_severe_ri_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_gabapentin/Gabapentin_Qin2025_po_singe_400_mg_severe_ri/Gabapentin_Qin2025_po_singe_400_mg_severe_ri_sbml.zip" download>Gabapentin_Qin2025_po_singe_400_mg_severe_ri_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_gabapentin/Gabapentin_Qin2025_po_singe_400_mg_severe_ri/Gabapentin_Qin2025_po_singe_400_mg_severe_ri_cellml.zip" download>Gabapentin_Qin2025_po_singe_400_mg_severe_ri_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -237,5 +242,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bgabapentin%5D%20Gabapentin_Qin2025_po_singe_400_mg_severe_ri&body=Drug%3A%20gabapentin%0ARecord%3A%20Gabapentin_Qin2025_po_singe_400_mg_severe_ri%0APaper%3A%20Qin_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_gabapentin/Gabapentin_Qin2025_po_singe_400_mg_severe_ri%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgabapentin%5D%20Gabapentin_Qin2025_po_singe_400_mg_severe_ri&amp;body=Drug%3A%20gabapentin%0ARecord%3A%20Gabapentin_Qin2025_po_singe_400_mg_severe_ri%0APaper%3A%20Qin_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_gabapentin%2FGabapentin_Qin2025_po_singe_400_mg_severe_ri%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 11:59 UTC</sub>

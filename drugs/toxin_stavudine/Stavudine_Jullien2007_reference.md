@@ -29,6 +29,8 @@ Jullien V, Raïs A, Urien S, Dimet J, Delaugerre C, Bouillon-Pichault M et al. A
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_f_stavudine cl_f_stavudine d1_stavudine equation_variable_stavudine kabs_stavudine tlag_stavudine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent distribution volume (V/F) | V/F | 40.9 | l |
@@ -37,6 +39,8 @@ Jullien V, Raïs A, Urien S, Dimet J, Delaugerre C, Bouillon-Pichault M et al. A
 | Mean calculated doses (bodyweight between 30 and 60 kg) | equation variable | 31.5 | mg |
 | typical value of ka for stavudine triphosphate (prior) | kabs | 2.38 | 1/h |
 | absorption lag time | tlag | 0.41 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_stavudine/Stavudine_Jullien2007_reference/Stavudine_Jullien2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -169,5 +173,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bstavudine%5D%20Stavudine_Jullien2007_reference&body=Drug%3A%20stavudine%0ARecord%3A%20Stavudine_Jullien2007_reference%0APaper%3A%20Jullien_2007%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_stavudine/Stavudine_Jullien2007_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bstavudine%5D%20Stavudine_Jullien2007_reference&amp;body=Drug%3A%20stavudine%0ARecord%3A%20Stavudine_Jullien2007_reference%0APaper%3A%20Jullien_2007%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_stavudine%2FStavudine_Jullien2007_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-12 19:58 UTC</sub>

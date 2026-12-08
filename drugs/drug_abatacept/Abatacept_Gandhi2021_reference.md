@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L04A&quot;,&quot;href&quot;:&quot;atc/L04A.md&quot;},{&quot;label&quot;:&quot;abatacept&quot;,&quot;href&quot;:&quot;drugs/drug_abatacept/&quot;},{&quot;label&quot;:&quot;Gandhi_2021 \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Abatacept_Takahashi2023_nlmixr2lib&quot;,&quot;label&quot;:&quot;Takahashi_2023_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abatacept/Abatacept_Takahashi2023_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Abatacept_Zhong2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhong_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_abatacept/Abatacept_Zhong2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Li_2019_DAS28&quot;,&quot;label&quot;:&quot;Li_2019 \u00b7 DAS28&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_abatacept/pd_Li_2019_DAS28.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -6,9 +7,9 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q49 unit L/h ([length] ** 3 / [time]) vs 1 / [time]; Q63 unit Units ([luminosity] / [length] ** 2) vs [length] ** 3; Q22 unit Units ([luminosity] / [length] ** 2) vs [length] ** 3 / [time].
+> No volume or clearance — not a compartmental population PK model; parameter(s) whose unit cannot belong to their code left out: 'KA (L/h)' 0.00521 L/h ≠ Q49; 'VC (L) a' 3.29 Units ≠ Q63; 'CL (L/h) a' 0.0179 Units ≠ Q22.
 
-<div class="pk-model-meta" hidden drug="abatacept" model-id="Abatacept_Gandhi2021_reference" status="rejected" stale="false" population="adults with rheumatoid arthritis and children with polyarticular juvenile idiopathic arthritis" measured-compound="abatacept" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="abatacept" model-id="Abatacept_Gandhi2021_reference" status="rejected" stale="false" population="adults with rheumatoid arthritis and children with polyarticular juvenile idiopathic arthritis" measured-compound="abatacept" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Gandhi Y, Passarell JA, Roy A, Murthy B. Model-Based Selection and Recommendation for Subcutaneous Abatacept Dose in Patients With Polyarticular Juvenile Idiopathic Arthritis. Journal of clinical pharmacology 61(5):688–699 (2021).
@@ -18,38 +19,30 @@ Gandhi Y, Passarell JA, Roy A, Murthy B. Model-Based Selection and Recommendatio
 
 **Population:** adults with rheumatoid arthritis and children with polyarticular juvenile idiopathic arthritis · condition rheumatoid arthritis and polyarticular juvenile idiopathic arthritis · age group mixed.
 
-**Dosing:** 10, 50, 87.5, 125 mg, sc, iv, multiple, every 168 h.
+**Dosing:** 50, 87.5, 125 mg, subcutaneous, multiple, every 168 h.
 
 ## Model
 
-**Structure:** 2-compartment; no model was built for this record.  
+**Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 8 extracted, plus 8 covariate effects.  
+**Parameters:** 3 extracted, plus 5 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_abatacept v1_abatacept cl_abatacept v2_abatacept q_abatacept fe_abatacept allometric_exponent_abatacept slope_abatacept theta_allometric_exponent_body_weight_power_abatacept theta_allometric_exponent_body_weight_power_abatacept_2 theta_q900_gfr_power_abatacept theta_q314_albumin_power_abatacept theta_q900_weight_power_abatacept theta_allometric_exponent_weight_power_abatacept theta_cl_sex_power_abatacept theta_allometric_exponent_body_weight_power_abatacept_3"></div>
+<div class="pk-prov-rows" hidden data-keys="q_abatacept fab_abatacept allometric_exponent_abatacept theta_allometric_exponent_body_weight_power_abatacept theta_allometric_exponent_albumin_power_abatacept theta_q23_weight_power_abatacept theta_allometric_exponent_weight_power_abatacept theta_q22_sex_power_abatacept"></div>
 
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
-| KA (L/h) | kabs | 11.0 | L/h | 1.11 (None% RSE) |
-| VC (L) a | V1 | 1.57 | Units | 0.0464 (None% RSE) |
-| CL (L/h) a | CL | 1.36 | Units | 0.0637 (None% RSE) |
-| VP (L) a | V2 | 3.71 | Units | 0.154 (None% RSE) |
-| Intercompartmental CL (L/h) | Q | 7.25 | L/h |  |
-| Bioavailability of SC formulation a | fe | 6.09 | Units |  |
-| Power of body weight on bioavailability | allometric_exponent | 27.3 | Units |  |
-| Power of age on bioavailability | slope | 27.1 | Units |  |
-| theta_allometric_exponent_body_weight_power | theta_allometric_exponent_body_weight_power | 6.99 |  |  |
-| theta_allometric_exponent_body_weight_power | theta_allometric_exponent_body_weight_power | 2.93 |  |  |
-| theta_q900_gfr_power | theta_q900_gfr_power | 7.19 |  |  |
-| theta_q314_albumin_power | theta_q314_albumin_power | 9.69 |  |  |
-| theta_q900_weight_power | theta_q900_weight_power | 12.8 |  |  |
-| theta_allometric_exponent_weight_power | theta_allometric_exponent_weight_power | 12.5 |  |  |
-| theta_cl_sex_power | theta_cl_sex_power | 21.4 |  |  |
-| theta_allometric_exponent_body_weight_power | theta_allometric_exponent_body_weight_power | 7.20 |  |  |
+| Intercompartmental CL (L/h) | Q | 0.0231 | L/h |  |
+| Bioavailability of SC formulation a | Fab | 0.770 | Units | 0.516 (None% RSE) |
+| Power of body weight on bioavailability | allometric_exponent | -0.506 | Units |  |
+| theta_allometric_exponent_body_weight_power | theta_allometric_exponent_body_weight_power | 0.706 |  |  |
+| theta_allometric_exponent_albumin_power | theta_allometric_exponent_albumin_power | -0.722 |  |  |
+| theta_q23_weight_power | theta_q23_weight_power | 0.0742 |  |  |
+| theta_allometric_exponent_weight_power | theta_allometric_exponent_weight_power | 0.102 |  |  |
+| theta_q22_sex_power | theta_q22_sex_power | 0.0674 |  |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abatacept/Abatacept_Gandhi2021_reference/Abatacept_Gandhi2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -65,9 +58,9 @@ Gandhi Y, Passarell JA, Roy A, Murthy B. Model-Based Selection and Recommendatio
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q49 unit L/h ([length] ** 3 / [time]) vs 1 / [time]; Q63 unit Units ([luminosity] / [length] ** 2) vs [length] ** 3; Q22 unit Units ([luminosity] / [length] ** 2) vs [length] ** 3 / [time].**
+**No volume or clearance — not a compartmental population PK model; parameter(s) whose unit cannot belong to their code left out: 'KA (L/h)' 0.00521 L/h ≠ Q49; 'VC (L) a' 3.29 Units ≠ Q63; 'CL (L/h) a' 0.0179 Units ≠ Q22.**
 
-A reported unit could not be converted (kabs, V1, CL and V2), so that value has no SI equivalent. Extracted — abatacept: kabs 11 L/h, V1 1.57 Units, CL 1.36 Units, V2 3.71 Units, Q 7.25 L/h, fe 6.09 Units, allometric_exponent 27.3 Units, slope 27.1 Units.
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. A reported unit could not be converted (Fab and allometric_exponent), so that value has no SI equivalent. Extracted — abatacept: Q 0.0231 L/h, Fab 0.77 Units, allometric_exponent -0.506 Units.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[bioavailability of sc formulation a].parameter_id`: this record has Q44, the second reading Q40; it also differs on 20 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -77,22 +70,14 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source | IIV |
 |---|---|---|---|---|---|---|---|---|---|
-| KA (L/h) | `Q49` · kabs | 11.0 | L/h |  |  | l/h | exact (1) | jcph1797-tbl-0002:row2:col1, jcph1797-tbl-0002:row2:col2 | 1.11 (None% RSE) |
-| VC (L) a | `Q63` · V1 | 1.57 | Units |  |  | units | llm_confirmed (0.6) | jcph1797-tbl-0002:row4:col1, jcph1797-tbl-0002:row4:col2 | 0.0464 (None% RSE) |
-| CL (L/h) a | `Q22` · CL | 1.36 | Units |  |  | units | llm_confirmed (0.6) | jcph1797-tbl-0002:row8:col1, jcph1797-tbl-0002:row8:col2 | 0.0637 (None% RSE) |
-| VP (L) a | `Q64` · V2 | 3.71 | Units |  |  | units | llm_confirmed (0.6) | jcph1797-tbl-0002:row16:col1, jcph1797-tbl-0002:row16:col2 | 0.154 (None% RSE) |
-| Intercompartmental CL (L/h) | `Q30` · Q | 7.25 | L/h | 2.014e-06 | m3/s | l/h | llm_corrected (0.6) | jcph1797-tbl-0002:row19:col1, jcph1797-tbl-0002:row19:col2 |  |
-| Bioavailability of SC formulation a | `Q44` · fe | 6.09 | Units |  |  |  | llm_corrected (0.6) | jcph1797-tbl-0002:row20:col1, jcph1797-tbl-0002:row20:col2 |  |
-| Power of body weight on bioavailability | `Q319` · allometric_exponent | 27.3 | Units |  |  |  | llm_corrected (0.6) | jcph1797-tbl-0002:row22:col1, jcph1797-tbl-0002:row22:col2 |  |
-| Power of age on bioavailability | `Q335` · slope | 27.1 | Units |  |  |  | llm_corrected (0.6) | jcph1797-tbl-0002:row23:col1, jcph1797-tbl-0002:row23:col2 |  |
-| theta_allometric_exponent_body_weight_power | `Q900` · theta_allometric_exponent_body_weight_power | 6.99 |  |  |  |  |  | jcph1797-tbl-0002:row5:col1, jcph1797-tbl-0002:row5:col2 |  |
-| theta_allometric_exponent_body_weight_power | `Q900` · theta_allometric_exponent_body_weight_power | 2.93 |  |  |  |  |  | jcph1797-tbl-0002:row9:col1, jcph1797-tbl-0002:row9:col2 |  |
-| theta_q900_gfr_power | `Q900` · theta_q900_gfr_power | 7.19 |  |  |  |  |  | jcph1797-tbl-0002:row10:col1, jcph1797-tbl-0002:row10:col2 |  |
-| theta_q314_albumin_power | `Q900` · theta_q314_albumin_power | 9.69 |  |  |  |  |  | jcph1797-tbl-0002:row11:col1, jcph1797-tbl-0002:row11:col2 |  |
-| theta_q900_weight_power | `Q900` · theta_q900_weight_power | 12.8 |  |  |  |  |  | jcph1797-tbl-0002:row12:col1, jcph1797-tbl-0002:row12:col2 |  |
-| theta_allometric_exponent_weight_power | `Q900` · theta_allometric_exponent_weight_power | 12.5 |  |  |  |  |  | jcph1797-tbl-0002:row13:col1, jcph1797-tbl-0002:row13:col2 |  |
-| theta_cl_sex_power | `Q900` · theta_cl_sex_power | 21.4 |  |  |  |  |  | jcph1797-tbl-0002:row14:col1, jcph1797-tbl-0002:row14:col2 |  |
-| theta_allometric_exponent_body_weight_power | `Q900` · theta_allometric_exponent_body_weight_power | 7.20 |  |  |  |  |  | jcph1797-tbl-0002:row17:col1, jcph1797-tbl-0002:row17:col2 |  |
+| Intercompartmental CL (L/h) | `Q30` · Q | 0.0231 | L/h | 6.417e-09 | m3/s | l/h | llm_corrected (0.6) | jcph1797-tbl-0002:row19:col1, jcph1797-tbl-0002:row19:col2 |  |
+| Bioavailability of SC formulation a | `Q40` · Fab | 0.770 | Units |  |  |  | llm_confirmed (0.6) | jcph1797-tbl-0002:row20:col1, jcph1797-tbl-0002:row20:col2 | 0.516 (None% RSE) |
+| Power of body weight on bioavailability | `Q319` · allometric_exponent | -0.506 | Units |  |  |  | llm_corrected (0.6) | jcph1797-tbl-0002:row22:col1, jcph1797-tbl-0002:row22:col2 |  |
+| theta_allometric_exponent_body_weight_power | `Q900` · theta_allometric_exponent_body_weight_power | 0.706 |  |  |  |  |  | jcph1797-tbl-0002:row9:col1, jcph1797-tbl-0002:row9:col2 |  |
+| theta_allometric_exponent_albumin_power | `Q900` · theta_allometric_exponent_albumin_power | -0.722 |  |  |  |  |  | jcph1797-tbl-0002:row11:col1, jcph1797-tbl-0002:row11:col2 |  |
+| theta_q23_weight_power | `Q900` · theta_q23_weight_power | 0.0742 |  |  |  |  |  | jcph1797-tbl-0002:row12:col1, jcph1797-tbl-0002:row12:col2 |  |
+| theta_allometric_exponent_weight_power | `Q900` · theta_allometric_exponent_weight_power | 0.102 |  |  |  |  |  | jcph1797-tbl-0002:row13:col1, jcph1797-tbl-0002:row13:col2 |  |
+| theta_q22_sex_power | `Q900` · theta_q22_sex_power | 0.0674 |  |  |  |  |  | jcph1797-tbl-0002:row14:col1, jcph1797-tbl-0002:row14:col2 |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -111,18 +96,26 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - table section iiv: 'Additive residual error' routed out of structural estimates ('Interindividual Variability/Residual Variability')
 - table section iiv: 'Minimum value of the objective function = 65 061.705' routed out of structural estimates ('Interindividual Variability/Residual Variability')
 - unit_dimension_mismatch: 'KA (L/h)' → Q49 (unit '[length] ** 3 / [time]' vs ontology '1 / [time]') — route to review
+- 'KA (L/h)' left out of the parameters: its unit 'L/h' cannot be Q49 (kabs) — see dimension_conflicts
 - unit_dimension_mismatch: 'VC (L) a' → Q63 (unit '[luminosity] / [length] ** 2' vs ontology '[length] ** 3') — route to review
+- 'VC (L) a' left out of the parameters: its unit 'Units' cannot be Q63 (V1) — see dimension_conflicts
+- dropped unlinked row (NIL): 'Power of body weight on VC' — extend the ontology if this is a real PK parameter (source ['jcph1797-tbl-0002:row5:col1', 'jcph1797-tbl-0002:row5:col2'])
 - dropped unlinked row (NIL): 'Power of age on VC' — extend the ontology if this is a real PK parameter (source ['jcph1797-tbl-0002:row6:col1', 'jcph1797-tbl-0002:row6:col2'])
 - unit_dimension_mismatch: 'CL (L/h) a' → Q22 (unit '[luminosity] / [length] ** 2' vs ontology '[length] ** 3 / [time]') — route to review
+- 'CL (L/h) a' left out of the parameters: its unit 'Units' cannot be Q22 (CL) — see dimension_conflicts
+- dropped unlinked row (NIL): 'Power of GFR on CL b' — extend the ontology if this is a real PK parameter (source ['jcph1797-tbl-0002:row10:col1', 'jcph1797-tbl-0002:row10:col2'])
 - unit_dimension_mismatch: 'VP (L) a' → Q64 (unit '[luminosity] / [length] ** 2' vs ontology '[length] ** 3') — route to review
+- 'VP (L) a' left out of the parameters: its unit 'Units' cannot be Q64 (V2) — see dimension_conflicts
+- dropped unlinked row (NIL): 'Power of body weight on VP' — extend the ontology if this is a real PK parameter (source ['jcph1797-tbl-0002:row17:col1', 'jcph1797-tbl-0002:row17:col2'])
 - dropped unlinked row (NIL): 'Minimum value of the objective function = 65 061.705' — extend the ontology if this is a real PK parameter (source ['jcph1797-tbl-0002:row27:col1', 'jcph1797-tbl-0002:row27:col2'])
-- covariate effect for Q900 has no base parameter row (kept as unattached equation-variable)
-- covariate effect for Q314 has no base parameter row (kept as unattached equation-variable)
+- covariate effect for Q23 has no base parameter row (kept as unattached equation-variable)
+- covariate effect for Q22 has no base parameter row (kept as unattached equation-variable)
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=abatacept
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
+- structure disagreement: deterministic 1C vs LLM 3C — review compartment count
 - status held at "Needs review" — not promoted
 - molar mass: none found for 'abatacept' — its concentrations stay mass-only
-- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 
 **Extraction notes:**
 - unparsed cell jcph1797-tbl-0002:row2:col5 = '74.9%'
@@ -181,16 +174,10 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 8 |  |
-| C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | pass |  |  |  |
-| C2_reference | pass |  |  |  |
-| C5_dimension_Q22 | fail | [length] ** 3 / [time] | Units ([luminosity] / [length] ** 2) | ['jcph1797-tbl-0002:row8:col1', 'jcph1797-tbl-0002:row8:col2'] |
+| C0_has_structural_params | pass |  | 3 |  |
+| C0b_disposition_core | fail |  |  |  |
+| C2_reference | fail |  |  |  |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['jcph1797-tbl-0002:row19:col1', 'jcph1797-tbl-0002:row19:col2'] |
-| C5_dimension_Q49 | fail | 1 / [time] | L/h ([length] ** 3 / [time]) | ['jcph1797-tbl-0002:row2:col1', 'jcph1797-tbl-0002:row2:col2'] |
-| C5_dimension_Q63 | fail | [length] ** 3 | Units ([luminosity] / [length] ** 2) | ['jcph1797-tbl-0002:row4:col1', 'jcph1797-tbl-0002:row4:col2'] |
-| C5_dimension_Q64 | fail | [length] ** 3 | Units ([luminosity] / [length] ** 2) | ['jcph1797-tbl-0002:row16:col1', 'jcph1797-tbl-0002:row16:col2'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 1.36 | ['jcph1797-tbl-0002:row8:col1', 'jcph1797-tbl-0002:row8:col2'] |
 | C8_topology | pass |  |  |  |
 
 <details class="legend">
@@ -214,5 +201,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Babatacept%5D%20Abatacept_Gandhi2021_reference&body=Drug%3A%20abatacept%0ARecord%3A%20Abatacept_Gandhi2021_reference%0APaper%3A%20Gandhi_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_abatacept/Abatacept_Gandhi2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Babatacept%5D%20Abatacept_Gandhi2021_reference&amp;body=Drug%3A%20abatacept%0ARecord%3A%20Abatacept_Gandhi2021_reference%0APaper%3A%20Gandhi_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_abatacept%2FAbatacept_Gandhi2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 23:32 UTC</sub>

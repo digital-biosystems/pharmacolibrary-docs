@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> Melphalan concentrations (μg/mL) inhibit the proliferation of neutrophil precursors in a semi-mechanistic model where the inhibition is proportional to concentration with a slope of 7.46 mL/μg and a mean transit time of 97 hours. The baseline absolute neutrophil count is 5.61 K/μL with a baseline input rate of 114 K/μL, while the initial transit time is estimated at 14.6 hours.
+> Melphalan concentrations inhibit the proliferation of neutrophils via an indirect response model, with effects mediated through a transit compartment system (mean transit time of 97 hours) and a gamma value of 0.218. The model parameters include a slope of 7.46 mL/μg, but the paper does not explicitly state a maximum effect (Imax) or half-maximum inhibitory concentration (IC50).
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Cho_2018`
 - **model family:** `indirect_response_ii`
@@ -60,6 +60,7 @@ Cho YK et al., Pharmacokinetic-Pharmacodynamic Model o…, CPT: pharmacometrics 
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -71,5 +72,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmelphalan%5D%20pd_Cho_2018_ANC&body=Drug%3A%20melphalan%0ARecord%3A%20pd_Cho_2018_ANC%0APaper%3A%20Cho_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_melphalan/pd_Cho_2018_ANC%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmelphalan%5D%20pd_Cho_2018_ANC&amp;body=Drug%3A%20melphalan%0ARecord%3A%20pd_Cho_2018_ANC%0APaper%3A%20Cho_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_melphalan%2Fpd_Cho_2018_ANC%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Melphalan](drugs/toxin_melphalan/)</sub>

@@ -68,7 +68,7 @@ Moxidectin is an anthelmintic used to prevent or control parasitic worms in anim
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 04:06 | 0:05 | 4/2/0 | 5/0/0 | 0/0/0 | 3,844/175 | einfracz / qwen3.8-27b | 9 | 0/9 | 9/0 | 0 |
+| 2026-12-07 06:43 | 0:02 | 4/2/0 | 5/0/0 | 0/0/0 | 4,381/113 | einfracz / qwen3.8-27b | 9 | 0/9 | 9/0 | 0 |
 
 ## Coverage
 
@@ -76,6 +76,16 @@ Moxidectin is an anthelmintic used to prevent or control parasitic worms in anim
 - **screened:** 6  ·  **relevant:** 6
 - **records:** 6  ·  extracted 0  ·  needs review 4  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Steffens_2024_PAGE.pdf` | Britta Steffens et al., Pharmacometric analysis to explore moxi…, PAGE (2024) | popPK | 10 |  |  | The study describes a population PK model for moxidectin in humans, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided text, likely residing in figures or tables not included. |
+
+<sub>queue written 2026-12-07 06:43 UTC</sub>
 
 ## Screened and excluded
 
@@ -100,6 +110,7 @@ Moxidectin is an anthelmintic used to prevent or control parasitic worms in anim
 | popPK | Ménez_2012 | irrelevant | 1 | 1 | Neurotoxicity/GABA receptor study in mice; no PK disposition parameters (CL, V, ka, half-life) for moxidectin, only brain/plasma concentration ratios. |
 | popPK | Opoku_2018 | irrelevant | 0 | 0 | This is a phase 3 efficacy/safety trial of moxidectin for onchocerciasis with no pharmacokinetic parameters reported. |
 | popPK | Raw_2024 | irrelevant | 0 | 0 | Efficacy trial of antiparasitic treatments in dogs; no PK parameters for moxidectin are reported, only a passing mention of clearance variability. |
+| popPK | Steffens_2024_PAGE | relevant | 10 | 2 | The study describes a population PK model for moxidectin in humans, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided text, likely residing in figures or tables not included. |
 | PGx | Vanapalli_2002 | not_relevant | 0 | 10 | The study focuses on conventional pharmacokinetic parameters (weight, sex) in dogs and does not involve genetic variants or genotypes. |
 | popPK | Yilmaz_2019 | irrelevant | 0 | 0 | The study investigates the mechanism of macrocyclic lactone resistance in C. elegans using concentration-response assays, not pharmacokinetic disposition parameters. |
 | PGx | Yilmaz_2019 | not_relevant | 3 | 5 | While the study examines genotype effects on moxidectin sensitivity (PD), it explicitly reports that these effects were "not detected" or "not significant," failing to establish a definitive pharmacogenomic effect. |

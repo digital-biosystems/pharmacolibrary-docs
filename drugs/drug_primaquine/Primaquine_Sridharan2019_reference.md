@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;P01B&quot;,&quot;href&quot;:&quot;atc/P01B.md&quot;},{&quot;label&quot;:&quot;primaquine&quot;,&quot;href&quot;:&quot;drugs/drug_primaquine/&quot;},{&quot;label&quot;:&quot;Sridharan_2019 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Primaquine_Sridharan2019_reference&quot;,&quot;label&quot;:&quot;Sridharan_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_primaquine/Primaquine_Sridharan2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Primaquine_Sridharan2019_nlmixr2lib&quot;,&quot;label&quot;:&quot;Sridharan_2019_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_primaquine/Primaquine_Sridharan2019_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> F use library defaults, not estimates from this paper; t6_deviations (+1 more).
+> Km has no unit.
 
 <div class="pk-model-meta" hidden drug="primaquine" model-id="Primaquine_Sridharan2019_reference" status="needs_review" stale="false" population="healthy volunteers and patients with hepatic or renal dysfunction" measured-compound="primaquine" parameterization="mechanistic" topology="1C"></div>
 
@@ -23,24 +23,22 @@ Sridharan K, Sannala CKR, Mallayasamy S, Chaturvedula A, Kadam P, Hase N et al. 
 
 ## Model
 
-**Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
+**Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
 **Parameters:** 4 extracted.  
-**Availability:** Model and browser simulation available in **Models** and **Simulation**.
-
-<figure class="pk-models-diagram"><img src="drugs/drug_primaquine/Primaquine_Sridharan2019_reference/Primaquine_Sridharan2019_reference.svg" alt="Primaquine_Sridharan2019_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
+**Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_primaquine v_primaquine kabs_primaquine e_hd_primaquine"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_primaquine v_primaquine kabs_primaquine km_primaquine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| CL θ | CL | 10.34 | L/h |
-| V θ | V | 11.9 | L |
-| Ka θ | kabs | 18.08 | 1/h |
-| Moderate HD on V θ | E_HD | 30.17 |  |
+| CL θ | CL | 39.14 | L/h |
+| V θ | V | 438 | L |
+| Ka θ | kabs | 0.9462 | 1/h |
+| Moderate HD on V θ | Km | 2.859 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_primaquine/Primaquine_Sridharan2019_reference/Primaquine_Sridharan2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -56,22 +54,22 @@ Sridharan K, Sannala CKR, Mallayasamy S, Chaturvedula A, Kadam P, Hase N et al. 
 
 ### Reviewer guidance
 
-**F use library defaults, not estimates from this paper; t6_deviations (+1 more).**
+**Km has no unit.**
 
-These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — primaquine: CL 10.3 L/h, V 11.9 L, kabs 18.1 1/h, E_HD 30.2.
+Without a unit the value cannot be converted, so the model cannot use it. Extracted — primaquine: CL 39.1 L/h, V 438 L, kabs 0.946 1/h, Km 2.86.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl θ].value`: this record has 10.34, the second reading 31.36; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| CL θ | `Q22` · CL | 10.34 | L/h | 2.872e-06 | m3/s | L/h | llm_confirmed (0.6) | T2:row4:col1, T2:row4:col2, T2:row4:col3, T2:row4:col4 |
-| V θ | `Q61` · V | 11.9 | L | 0.0119 | m3 | L | llm (0.6) | T2:row5:col1, T2:row5:col2, T2:row5:col3, T2:row5:col4 |
-| Ka θ | `Q49` · kabs | 18.08 | 1/h | 0.005022 | 1/s | 1/h | llm_confirmed (0.6) | T2:row6:col1, T2:row6:col2, T2:row6:col3, T2:row6:col4 |
-| Moderate HD on V θ | `Q359` · E_HD | 30.17 |  |  |  |  | llm (0.6) | T2:row7:col1, T2:row7:col2, T2:row7:col3, T2:row7:col4 |
+| CL θ | `Q22` · CL | 39.14 | L/h | 1.087e-05 | m3/s | L/h | llm_confirmed (0.6) | T2:row4:col1, T2:row4:col2, T2:row4:col3, T2:row4:col4 |
+| V θ | `Q61` · V | 438 | L | 0.438 | m3 | L | llm (0.6) | T2:row5:col1, T2:row5:col2, T2:row5:col3, T2:row5:col4 |
+| Ka θ | `Q49` · kabs | 0.9462 | 1/h | 0.0002628 | 1/s | 1/h | llm_confirmed (0.6) | T2:row6:col1, T2:row6:col2, T2:row6:col3, T2:row6:col4 |
+| Moderate HD on V θ | `Q1` · Km | 2.859 |  |  |  |  | llm (0.6) | T2:row7:col1, T2:row7:col2, T2:row7:col3, T2:row7:col4 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -79,9 +77,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 </details>
 
 ## Departures & gaps
-
-**Deviations:**
-- `defaulted_parameters`: ['F', 'Tlag']
 
 **Interpretation flags:**
 - table section iiv: 'BSV on CL (% CV)' routed out of structural estimates ('Between subject variability')
@@ -97,9 +92,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - dropped value-less row: '% RSE=Relative standard error percentage'
 - dropped value-less row: 'OFV=Objective function value'
 - dropped value-less row: 'HD=Hepatic dysfunction'
-- implicit units: 'CL θ' → L/h (from the paper text: "Text states 'the estimated CL was 39.1 L/h' for the final model.")
-- implicit units: 'V θ' → L (from the paper text: "Text states 'volume of distribution (Vd) was 438 L' for the final model.")
-- implicit units: 'Ka θ' → 1/h (from the paper text: "Text states 'Ka was 0.95/h' for the final model.")
+- implicit units: 'CL θ' → L/h (from the paper text: "The abstract states: 'Fixed effects parameter estimates of the final model ... were 0.95/h, 498 L, and 39 L/h' correspon")
+- implicit units: 'V θ' → L (from the paper text: "The abstract states: 'Fixed effects parameter estimates of the final model ... were 0.95/h, 498 L, and 39 L/h' correspon")
+- implicit units: 'Ka θ' → 1/h (from the paper text: "The abstract states: 'Fixed effects parameter estimates of the final model – absorption rate constant (Ka), volume of di")
 - apparent-by-design (ADVISORY, codes unchanged): extravascular dosing with no identifiable F, so these reported disposition parameters are likely apparent unless the model puts first-pass in its structure — Q22 (CL θ); Q61 (V θ)
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=primaquine
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
@@ -145,22 +140,11 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['T2:row4:col1', 'T2:row4:col2', 'T2:row4:col3', 'T2:row4:col4'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['T2:row6:col1', 'T2:row6:col2', 'T2:row6:col3', 'T2:row6:col4'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['T2:row5:col1', 'T2:row5:col2', 'T2:row5:col3', 'T2:row5:col4'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 10.34 | ['T2:row4:col1', 'T2:row4:col2', 'T2:row4:col3', 'T2:row4:col4'] |
+| C5_unit_missing_Q1 | fail | [mass] / [length] ** 3 |  | ['T2:row7:col1', 'T2:row7:col2', 'T2:row7:col3', 'T2:row7:col4'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 39.14 | ['T2:row4:col1', 'T2:row4:col2', 'T2:row4:col3', 'T2:row4:col4'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 10.3 L/h | ['T2:row4:col1', 'T2:row4:col2', 'T2:row4:col3', 'T2:row4:col4'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 11.9 L | ['T2:row5:col1', 'T2:row5:col2', 'T2:row5:col3', 'T2:row5:col4'] |
-
-**Reviewer per-scenario checks:**
-
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=primaquine) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.5 (4 of 8 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.5 | cross-check contradicted by a second reader: verdict disputed; agreement 0.5 (4 of 8 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 39.1 L/h | ['T2:row4:col1', 'T2:row4:col2', 'T2:row4:col3', 'T2:row4:col4'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 438 L | ['T2:row5:col1', 'T2:row5:col2', 'T2:row5:col3', 'T2:row5:col4'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -176,66 +160,20 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_primaquine/Primaquine_Sridharan2019_reference/Primaquine_Sridharan2019_reference_modelica.zip" download>Primaquine_Sridharan2019_reference_modelica.zip</a> <span class="pk-size">(4.6 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_primaquine/Primaquine_Sridharan2019_reference/Primaquine_Sridharan2019_reference_fmi.zip" download>Primaquine_Sridharan2019_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_primaquine/Primaquine_Sridharan2019_reference/Primaquine_Sridharan2019_reference_matlab.zip" download>Primaquine_Sridharan2019_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_primaquine/Primaquine_Sridharan2019_reference/Primaquine_Sridharan2019_reference_matlab_simbio.zip" download>Primaquine_Sridharan2019_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_primaquine/Primaquine_Sridharan2019_reference/Primaquine_Sridharan2019_reference_sbml.zip" download>Primaquine_Sridharan2019_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_primaquine/Primaquine_Sridharan2019_reference/Primaquine_Sridharan2019_reference_cellml.zip" download>Primaquine_Sridharan2019_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p>No model archives available.</p>
 </div></div>
-
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | compound | `MM` | 0.2593 | kg/mol |
-| input | dosing | `F` | 0.9 | 1 |
-| input | dosing | `Tlag` | 0 | s |
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 1.5e-05 | kg |
-| input | model | `Cl` | 2.872e-06 | m3/s |
-| input | model | `VdPerKg` | 0.00017 | m3/kg |
-| input | model | `ka` | 0.005022 | 1/s |
-| input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
-
-## Tested with
-
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_1C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
-
-## How to cite
-
-**Source paper** (the parameters are its): Sridharan K, Sannala CKR, Mallayasamy S, Chaturvedula A, Kadam P, Hase N et al. Population pharmacokinetics of primaquine and the effect of hepatic and renal dysfunction: An exploratory approach. Indian journal of pharmacology 51(1):17–24 (2019). [doi:10.4103/ijp.IJP_230_16](https://doi.org/10.4103/ijp.IJP_230_16)
-
-**This record:** Pharmacolibrary, model `Primaquine_Sridharan2019_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_primaquine/Primaquine_Sridharan2019_reference>
-
-```bibtex
-@misc{pharmacolibrary_PrimaquineSridharan2019reference,
-  title  = {{Pharmacolibrary model Primaquine_Sridharan2019_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_primaquine/Primaquine_Sridharan2019_reference},
-  note   = {Parameters from doi:10.4103/ijp.IJP_230_16},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 15 mg, single dose, first-order absorption (ka 18.1 /h, F 0.9). Dose in the paper: 15 mg.
-
-<dbs-fmusim paramsurl="drugs/drug_primaquine/Primaquine_Sridharan2019_reference/Primaquine_Sridharan2019_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_primaquine/Primaquine_Sridharan2019_reference/Primaquine_Sridharan2019_reference_sim_controls.json"></dbs-fmusim>
-
-<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_1C_enteral` · parameters `Primaquine_Sridharan2019_reference_params.json` · controls `Primaquine_Sridharan2019_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
+_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
 
 <div class="pk-tab-end"></div>
 

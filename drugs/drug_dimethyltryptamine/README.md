@@ -22,7 +22,7 @@
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| dimethyltryptamine | parent | 188.269 | C12H16N2 | DrugBank | [6089](https://pubchem.ncbi.nlm.nih.gov/compound/6089) | Eckernäs_2022, Good_2023 |
+| dimethyltryptamine | parent | 188.269 | C12H16N2 | DrugBank | [6089](https://pubchem.ncbi.nlm.nih.gov/compound/6089) | Eckernäs_2022, Good_2023, VanLeuken_2024_PAGE |
 | indole 3-acetic acid | metabolite | — (mass units only) | — | — | — | — |
 
 ## Parameters across studies
@@ -41,12 +41,14 @@
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — clearance/elimination from this paper; review-gap-fill…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22 — no SI value to build from</sub> | [↳ cohort_4](drugs/drug_dimethyltryptamine/Dimethyltryptamine_Good2023_cohort_4.md) | — | 1-compartment (no model) | 3 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ mean_of_individual_parameters](drugs/drug_dimethyltryptamine/Dimethyltryptamine_Good2023_mean_of_individual_parameters.md) | — | 1-compartment (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ parameters_derived_from_mean](drugs/drug_dimethyltryptamine/Dimethyltryptamine_Good2023_parameters_derived_from_mean.md) | — | 1-compartment (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [VanLeuken_2024_PAGE_reference](drugs/drug_dimethyltryptamine/Dimethyltryptamine_VanLeuken2024_reference.md) | — | 1-compartment (no model) | 2 | Marloes B. van Leuken et al., A population pharmacokinetic model of N…, PAGE (2024) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Eckernäs_2022_reference](drugs/drug_dimethyltryptamine/Dimethyltryptamine_Eckerns2022_reference.md) | — | parent + metabolite (no model) | 7 | Eckernäs E et al., Population pharmacokinetic/pharmacodyna…, Clinical and translational… (2022) | [10.1111/cts.13410](https://doi.org/10.1111/cts.13410) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Eckernäs_2021_PAGE_subjective_psychedelic_intensity](drugs/drug_dimethyltryptamine/pd_Eckern_s_2021_PAGE_subjective_psychedelic_intensity.md) | subjective psychedelic intensity ← DMT · direct sigmoid Emax (Hill) effect | — | Emma Eckernäs et al., Population pharmacokinetic/pharmacodyna…, PAGE (2021) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Äbelö_2025_subjective_intensity](drugs/drug_dimethyltryptamine/pd_bel_2025_subjective_intensity.md) | subjective intensity ratings of psychedelic effects ← dimethyltryptamine · direct sigmoid Emax (Hill) effect | — | Äbelö A et al., Population pharmacokinetic-pharmacodyna…, Biomedicine & pharmacothera… (2025) | [10.1016/j.biopha.2025.118329](https://doi.org/10.1016/j.biopha.2025.118329) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Eckernäs_2022_WCoP_alpha_power](drugs/drug_dimethyltryptamine/pd_Eckern_s_2022_WCoP_alpha_power.md) | alpha power ← dimethyltryptamine · direct sigmoid Emax (Hill) effect | — | Emma Eckernäs et al., A Pharmacokinetic/pharmacodynamic analy…, CPT: Pharmacometrics & Syst… (2022) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Eckernäs_2022_WCoP_beta_power](drugs/drug_dimethyltryptamine/pd_Eckern_s_2022_WCoP_beta_power.md) | beta power ← dimethyltryptamine · direct sigmoid Emax (Hill) effect | — | Emma Eckernäs et al., A Pharmacokinetic/pharmacodynamic analy…, CPT: Pharmacometrics & Syst… (2022) | — |
@@ -55,12 +57,15 @@
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Eckernäs_2023_LZc](drugs/drug_dimethyltryptamine/pd_Eckern_s_2023_LZc.md) | Lempel‐Ziv complexity score ← DMT · direct sigmoid Emax (Hill) effect | — | Eckernäs E et al., N,N-dimethyltryptamine affects electroe…, CPT: pharmacometrics & syst… (2023) | [10.1002/psp4.12933](https://doi.org/10.1002/psp4.12933) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Eckernäs_2023_alpha_power](drugs/drug_dimethyltryptamine/pd_Eckern_s_2023_alpha_power.md) | alpha power ← DMT · direct sigmoid Emax (Hill) effect | — | Eckernäs E et al., N,N-dimethyltryptamine affects electroe…, CPT: pharmacometrics & syst… (2023) | [10.1002/psp4.12933](https://doi.org/10.1002/psp4.12933) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Eckernäs_2023_beta_power](drugs/drug_dimethyltryptamine/pd_Eckern_s_2023_beta_power.md) | beta power ← DMT · direct sigmoid Emax (Hill) effect | — | Eckernäs E et al., N,N-dimethyltryptamine affects electroe…, CPT: pharmacometrics & syst… (2023) | [10.1002/psp4.12933](https://doi.org/10.1002/psp4.12933) |
+| <span class="pk-badge pk-badge--red">Rejected</span> | [Eckernäs_2023_PAGE_BI](drugs/drug_dimethyltryptamine/pd_Eckern_s_2023_PAGE_BI.md) | psychedelic intensity ← DMT · direct linear effect | — | Emma Eckernäs et al., Optimizing infusion rates for N,N-dimet…, PAGE (2023) | — |
+| <span class="pk-badge pk-badge--red">Rejected</span> | [Eckernäs_2023_PAGE_CV](drugs/drug_dimethyltryptamine/pd_Eckern_s_2023_PAGE_CV.md) | psychedelic intensity ← DMT · direct sigmoid Emax (Hill) effect | — | Emma Eckernäs et al., Optimizing infusion rates for N,N-dimet…, PAGE (2023) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Jiang_2016_CBT](drugs/drug_dimethyltryptamine/pd_Jiang_2016_CBT.md) | Core body temperature ← 5-MeO-DMT · indirect response — drug stimulates the production of Core body temperature | — | Jiang XL et al., Development of a mechanism-based pharma…, Acta pharmaceutica Sinica. B (2016) | [10.1016/j.apsb.2016.07.007](https://doi.org/10.1016/j.apsb.2016.07.007) |
 
 ## Pharmacogenomics (PGx)
 
 | status | gene | affects | mechanism | detail | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange" title="the extraction is incomplete or inconsistent.">needs review</span> | **CYP2D6** | `Q32` · Cmax (Cmax)<br>`Q22` · clearance (from AUC) (clearance (from AUC)) | metabolism | [Ribeiro_2026_PAGE](drugs/drug_dimethyltryptamine/pgx_Ribeiro_2026_PAGE_CYP2D6_Q32.md) | Gabriella Ribeiro et al., PREDICTION OF DRUG-DRUG INTERACTIONS BE…, PAGE (2026) | — |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM popPK screen).">in vitro</span> | **HTR2A** | `Q100` — no parameter target — an association/risk finding, not a parameter shift | target | [Eliasen_2025](drugs/drug_dimethyltryptamine/pgx_Eliasen_2025_HTR2A_Q100.md) | Eliasen JN et al., Dimethyltryptamine (DMT) and ibogaine e…, Brain research (2025) | [10.1016/j.brainres.2024.149425](https://doi.org/10.1016/j.brainres.2024.149425) |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM popPK screen).">in vitro</span> | **SLC22A1** | `Q23` · CLb | transport | [Jensen_2020](drugs/drug_dimethyltryptamine/pgx_Jensen_2020_SLC22A1_Q23.md) | Jensen O et al., Cellular Uptake of Psychostimulants - A…, Frontiers in pharmacology (2020) | [10.3389/fphar.2020.609811](https://doi.org/10.3389/fphar.2020.609811) |
 | <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM popPK screen).">in vitro</span> | **SLC22A2** | `Q23` · CLb | transport | [Jensen_2020](drugs/drug_dimethyltryptamine/pgx_Jensen_2020_SLC22A2_Q23.md) | Jensen O et al., Cellular Uptake of Psychostimulants - A…, Frontiers in pharmacology (2020) | [10.3389/fphar.2020.609811](https://doi.org/10.3389/fphar.2020.609811) |
@@ -84,13 +89,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 23:56 | 0:01 | 4/3/0 | 4/5/0 | 0/0/3 | 3,026/146 | einfracz / qwen3.8-27b | 15 | 5/8 | 15/0 | 0 |
+| 2026-12-07 11:57 | 0:09 | 5/3/0 | 5/7/0 | 1/0/3 | 7,283/1,182 | einfracz / qwen3.8-27b | 15 | 5/8 | 15/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 157 matched, 81 returned
-- **screened:** 11  ·  **relevant:** 1
-- **records:** 7  ·  extracted 0  ·  needs review 4  ·  rejected 3  ·  stale 0
+- **screened:** 12  ·  **relevant:** 2
+- **records:** 8  ·  extracted 0  ·  needs review 5  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -99,7 +104,7 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Ribeiro_2026_PAGE.pdf` | Gabriella Ribeiro et al., PREDICTION OF DRUG-DRUG INTERACTIONS BE…, PAGE (2026) | popPK | 5 |  |  | While the study develops a PBPK model for DMT, the extracted evidence only contains simulation outcomes (percent changes in exposure) and lacks the specific quantitative disposition parameters (CL, V, Q, ka) required for extraction. |
+| `Eckernäs_2021_PAGE.pdf` | Emma Eckernäs et al., Population pharmacokinetic/pharmacodyna…, PAGE (2021) | popPK | 10 |  |  | The paper is a population PK study of DMT in humans, but only Clearance (32 L/min) and EC50 are reported in the text; Volume of Distribution and other specific compartmental parameters are not explicitly listed as numeric values in the provided evidence. |
 | `Cardenas_1997.pdf` | Cardenas CG et al., 5HT4 receptors couple positively to tet…, The Journal of neuroscience… (1997) | pd | 5 | [10.1523/JNEUROSCI.17-19-07181.1997](https://doi.org/10.1523/JNEUROSCI.17-19-07181.1997) | [9295364](https://www.ncbi.nlm.nih.gov/pubmed/9295364) | metadata signals extractable PD data (EC50) |
 | `Drummond_1985.pdf` | Drummond GI et al., Stimulation of adenylate cyclase in the…, Comparative biochemistry an… (1985) | pd | 4 | [10.1016/0742-8413(85)90143-4](https://doi.org/10.1016/0742-8413(85)90143-4) | [2858332](https://www.ncbi.nlm.nih.gov/pubmed/2858332) | metadata signals extractable PD data (EC50) |
 | `Katchborian-Neto_2022.pdf` | Katchborian-Neto A et al., Immunological Modulation and Control of…, Chemistry & biodiversity (2022) | pd | 4 | [10.1002/cbdv.202200409](https://doi.org/10.1002/cbdv.202200409) | [36163588](https://www.ncbi.nlm.nih.gov/pubmed/36163588) | metadata signals extractable PD data (IC50) |
@@ -108,7 +113,7 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Jiang_2013.pdf` | Jiang XL et al., Pharmacokinetic interactions between mo…, Drug metabolism and disposi… (2013) | pgx | 7 | [10.1124/dmd.112.050724](https://doi.org/10.1124/dmd.112.050724) | [23393220](https://www.ncbi.nlm.nih.gov/pubmed/23393220) | metadata signals extractable PGX data (CYP2D6, PK/PD-context) |
 | `Shen_2011.pdf` | Shen HW et al., Nonlinear pharmacokinetics of 5-methoxy…, Drug metabolism and disposi… (2011) | pgx | 7 | [10.1124/dmd.111.039107](https://doi.org/10.1124/dmd.111.039107) | [21464174](https://www.ncbi.nlm.nih.gov/pubmed/21464174) | metadata signals extractable PGX data (CYP2D6, PK/PD-context) |
 
-<sub>queue written 2026-12-06 23:56 UTC</sub>
+<sub>queue written 2026-12-07 11:57 UTC</sub>
 
 ## Screened and excluded
 
@@ -121,6 +126,7 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Drummond_1985 | irrelevant | 0 | 0 | no_text gate: only 87 chars of text extracted (&lt; 400) |
 | popPK | Dumuis_1988 | irrelevant | 0 | 0 | The paper is a pharmacological study characterizing 5-HT receptors in cell cultures and does not report any pharmacokinetic parameters for dimethyltryptamine. |
 | popPK | Dumuis_1988_2 | irrelevant | 0 | 0 | This is an in-vitro receptor pharmacology study characterizing 5-HT1A agonist/antagonist potencies, not a pharmacokinetic study reporting disposition parameters for dimethyltryptamine. |
+| popPK | Eckernäs_2021_PAGE | relevant | 10 | 4 | The paper is a population PK study of DMT in humans, but only Clearance (32 L/min) and EC50 are reported in the text; Volume of Distribution and other specific compartmental parameters are not explicitly listed as numeric values in the provided evidence. |
 | popPK | Eckernäs_2022_WCoP | relevant | 9 | 0 | The paper describes a population PK model for DMT but the specific numeric parameter values (CL, V, etc.) are not present in the provided text. |
 | popPK | Eckernäs_2023 | relevant | 5 | 0 | The study is a PK/PD analysis of DMT, but the specific PK disposition parameters (CL, V, etc.) are in Table S1 (supplementary material) which is not provided in the evidence; only PK/PD effect compartment parameters are shown. |
 | PGx | Eckernäs_2023_2 | not_relevant | 2 | 1 | The paper investigates in vitro CYP2D6 metabolism but does not report a quantitative pharmacokinetic or pharmacodynamic effect of specific genotypes/phenotypes in vivo. |
@@ -154,4 +160,4 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdimethyltryptamine%5D&amp;body=Drug%3A%20dimethyltryptamine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dimethyltryptamine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-22 09:04 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 06:02 UTC</sub>

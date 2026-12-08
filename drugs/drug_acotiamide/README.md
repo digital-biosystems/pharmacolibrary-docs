@@ -14,15 +14,25 @@ Acotiamide is an acetylcholinesterase inhibitor used to treat symptoms like post
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q4674598](https://www.wikidata.org/wiki/Q4674598), [Wikipedia](https://en.wikipedia.org/wiki/Acotiamide?oldid=1354487138) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| acotiamide | parent | 450.55 | C21H30N4O5S | DrugBank | [5282338](https://pubchem.ncbi.nlm.nih.gov/compound/5282338) | Yoshii_2016 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states stomach_vascular, stomach_precursor, s…</sub> | [Yoshii_2016_nlmixr2lib_rat_pbpk](drugs/drug_acotiamide/Acotiamide_Yoshii2016_nlmixr2lib_rat_pbpk.md) | — | nonlinear / manual (no model) | 0 | Yoshii K et al., Physiologically-Based Pharmacokinetic a…, Pharmaceutical research (2016) | [10.1007/s11095-015-1787-y](https://doi.org/10.1007/s11095-015-1787-y) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span> | [Yoshii_2016_ACh](drugs/drug_acotiamide/pd_Yoshii_2016_ACh.md) | acetylcholine ← acotiamide · indirect response — drug inhibits the loss of acetylcholine | — | Yoshii K et al., Physiologically-Based Pharmacokinetic a…, Pharmaceutical research (2016) | [10.1007/s11095-015-1787-y](https://doi.org/10.1007/s11095-015-1787-y) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span> | [Yoshii_2016_ACh](drugs/drug_acotiamide/pd_Yoshii_2016_ACh.md) | acetylcholine ← acotiamide · indirect response — drug inhibits the loss of acetylcholine | — | Yoshii K et al., Physiologically-Based Pharmacokinetic a…, Pharmaceutical research (2016) | [10.1007/s11095-015-1787-y](https://doi.org/10.1007/s11095-015-1787-y) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -36,13 +46,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 13:34 | 2:42 | 0/0/0 | 1/0/0 | 0/0/0 | 98,782/3,068 | ollama / qwen3.8:27b-mtp-q8_0 | 10 | 1/9 | 10/0 | 0 |
+| 2026-10-04 13:34 | 2:42 | 1/0/0 | 1/0/0 | 0/0/0 | 98,782/3,068 | ollama / qwen3.8:27b-mtp-q8_0 | 10 | 1/9 | 10/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 24 matched, 46 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -110,5 +120,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bacotiamide%5D&body=Drug%3A%20acotiamide%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_acotiamide/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bacotiamide%5D&amp;body=Drug%3A%20acotiamide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_acotiamide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-10-04 13:33 UTC</sub>

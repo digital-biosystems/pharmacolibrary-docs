@@ -33,18 +33,18 @@ Okusanya O, Forrest A, DiFrancesco R, Bilic S, Rosenkranz S, Para MF et al. Comp
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| Vc/F (liters/kg) | V1/F | 0.987 | liters/kg |
-| Vp/F (liters/kg) | V2/F | 5.61 | liters/kg |
-| CLd (liters/h/kg) | Q | 0.320 | liters/h/kg |
-| CLt/F (liters/h/kg) | CL/F | 0.917 | liters/h/kg |
-| CLb/F (liters/h/kg) | CLb | 0.090 | liters/h/kg |
-| TLag (h) | tlag | 0.013 | h |
-| ka (h Ϫ1 ) | kabs | 0.995 | h Ϫ1 |
-| kel (h Ϫ1 ) | kel | 0.963 | h Ϫ1 |
-| kcp (h Ϫ1 ) | k12 | 0.363 | h Ϫ1 |
-| kpc (h Ϫ1 ) | k21 | 0.059 | h Ϫ1 |
-| ␣ t 1/2 (h) | t1/2z | 0.520 | h |
-| ␤ t 1/2 (h) | t1/2β | 21.0 | h |
+| Vc/F (liters/kg) | V1/F | 1.07 | liters/kg |
+| Vp/F (liters/kg) | V2/F | 7.65 | liters/kg |
+| CLd (liters/h/kg) | Q | 0.426 | liters/h/kg |
+| CLt/F (liters/h/kg) | CL/F | 1.17 | liters/h/kg |
+| CLb/F (liters/h/kg) | CLb | 0.106 | liters/h/kg |
+| TLag (h) | tlag | 0.354 | h |
+| ka (h Ϫ1 ) | kabs | 0.986 | h Ϫ1 |
+| kel (h Ϫ1 ) | kel | 1.209 | h Ϫ1 |
+| kcp (h Ϫ1 ) | k12 | 0.496 | h Ϫ1 |
+| kpc (h Ϫ1 ) | k21 | 0.124 | h Ϫ1 |
+| ␣ t 1/2 (h) | t1/2z | 0.547 | h |
+| ␤ t 1/2 (h) | t1/2β | 15.8 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amprenavir/Amprenavir_Okusanya2007_reference/Amprenavir_Okusanya2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,7 +54,7 @@ Okusanya O, Forrest A, DiFrancesco R, Bilic S, Rosenkranz S, Para MF et al. Comp
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
-<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated (param-derived)</span></td><td>A model built from values the paper reported (a non-compartmental analysis, a review's typical values), not one it fitted: it runs and no check contradicts it, but it is not the paper's model. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
@@ -70,18 +70,18 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| Vc/F (liters/kg) | `Q290` · V1/F | 0.987 | liters/kg | 0.06909 | m3 | l/kg | exact (1) | tab_1:row1:col1, tab_1:row1:col2 |
-| Vp/F (liters/kg) | `Q82` · V2/F | 5.61 | liters/kg | 0.3927 | m3 | l/kg | exact (1) | tab_1:row2:col1, tab_1:row2:col2 |
-| CLd (liters/h/kg) | `Q30` · Q | 0.320 | liters/h/kg | 6.222e-06 | m3/s | l/(h·kg) | exact (1) | tab_1:row3:col1, tab_1:row3:col2 |
-| CLt/F (liters/h/kg) | `Q27` · CL/F | 0.917 | liters/h/kg | 1.783e-05 | m3/s | l/(h·kg) | llm (0.6) | tab_1:row4:col1, tab_1:row4:col2 |
-| CLb/F (liters/h/kg) | `Q23` · CLb | 0.090 | liters/h/kg | 1.75e-06 | m3/s | l/(h·kg) | llm (0.6) | tab_1:row5:col1, tab_1:row5:col2 |
-| TLag (h) | `Q83` · tlag | 0.013 | h | 46.8 | s | h | exact (1) | tab_1:row8:col1, tab_1:row8:col2 |
-| ka (h Ϫ1 ) | `Q49` · kabs | 0.995 | h Ϫ1 | 0.0002764 | 1/s | 1/h | exact (1) | tab_1:row9:col1, tab_1:row9:col2 |
-| kel (h Ϫ1 ) | `Q47` · kel | 0.963 | h Ϫ1 | 0.0002675 | 1/s | 1/h | exact (1) | tab_1:row10:col1, tab_1:row10:col2 |
-| kcp (h Ϫ1 ) | `Q301` · k12 | 0.363 | h Ϫ1 | 0.0001008 | 1/s | 1/h | exact (1) | tab_1:row11:col1, tab_1:row11:col2 |
-| kpc (h Ϫ1 ) | `Q302` · k21 | 0.059 | h Ϫ1 | 1.639e-05 | 1/s | 1/h | exact (1) | tab_1:row12:col1, tab_1:row12:col2 |
-| ␣ t 1/2 (h) | `Q57` · t1/2z | 0.520 | h | 1872 | s | h | llm (0.6) | tab_1:row13:col1, tab_1:row13:col2 |
-| ␤ t 1/2 (h) | `Q60` · t1/2β | 21.0 | h | 7.56e+04 | s | h | llm (0.6) | tab_1:row14:col1, tab_1:row14:col2 |
+| Vc/F (liters/kg) | `Q290` · V1/F | 1.07 | liters/kg | 0.0749 | m3 | l/kg | exact (1) | tab_1:row1:col1, tab_1:row1:col2 |
+| Vp/F (liters/kg) | `Q82` · V2/F | 7.65 | liters/kg | 0.5355 | m3 | l/kg | exact (1) | tab_1:row2:col1, tab_1:row2:col2 |
+| CLd (liters/h/kg) | `Q30` · Q | 0.426 | liters/h/kg | 8.283e-06 | m3/s | l/(h·kg) | exact (1) | tab_1:row3:col1, tab_1:row3:col2 |
+| CLt/F (liters/h/kg) | `Q27` · CL/F | 1.17 | liters/h/kg | 2.275e-05 | m3/s | l/(h·kg) | llm (0.6) | tab_1:row4:col1, tab_1:row4:col2 |
+| CLb/F (liters/h/kg) | `Q23` · CLb | 0.106 | liters/h/kg | 2.061e-06 | m3/s | l/(h·kg) | llm (0.6) | tab_1:row5:col1, tab_1:row5:col2 |
+| TLag (h) | `Q83` · tlag | 0.354 | h | 1274 | s | h | exact (1) | tab_1:row8:col1, tab_1:row8:col2 |
+| ka (h Ϫ1 ) | `Q49` · kabs | 0.986 | h Ϫ1 | 0.0002739 | 1/s | 1/h | exact (1) | tab_1:row9:col1, tab_1:row9:col2 |
+| kel (h Ϫ1 ) | `Q47` · kel | 1.209 | h Ϫ1 | 0.0003358 | 1/s | 1/h | exact (1) | tab_1:row10:col1, tab_1:row10:col2 |
+| kcp (h Ϫ1 ) | `Q301` · k12 | 0.496 | h Ϫ1 | 0.0001378 | 1/s | 1/h | exact (1) | tab_1:row11:col1, tab_1:row11:col2 |
+| kpc (h Ϫ1 ) | `Q302` · k21 | 0.124 | h Ϫ1 | 3.444e-05 | 1/s | 1/h | exact (1) | tab_1:row12:col1, tab_1:row12:col2 |
+| ␣ t 1/2 (h) | `Q57` · t1/2z | 0.547 | h | 1969 | s | h | llm (0.6) | tab_1:row13:col1, tab_1:row13:col2 |
+| ␤ t 1/2 (h) | `Q60` · t1/2β | 15.8 | h | 5.688e+04 | s | h | llm (0.6) | tab_1:row14:col1, tab_1:row14:col2 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -165,23 +165,23 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q83 | pass | [time] |  | ['tab_1:row8:col1', 'tab_1:row8:col2'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q23 | pass | clearance within physiological range | 6.3 L/h | ['tab_1:row5:col1', 'tab_1:row5:col2'] |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 64.2 L/h | ['tab_1:row4:col1', 'tab_1:row4:col2'] |
-| C9_phys_window_Q290 | pass | volume within physiological range | 69.1 L | ['tab_1:row1:col1', 'tab_1:row1:col2'] |
-| C9_phys_window_Q82 | pass | volume within physiological range | 393 L | ['tab_1:row2:col1', 'tab_1:row2:col2'] |
+| C9_phys_window_Q23 | pass | clearance within physiological range | 7.42 L/h | ['tab_1:row5:col1', 'tab_1:row5:col2'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 81.9 L/h | ['tab_1:row4:col1', 'tab_1:row4:col2'] |
+| C9_phys_window_Q290 | pass | volume within physiological range | 74.9 L | ['tab_1:row1:col1', 'tab_1:row1:col2'] |
+| C9_phys_window_Q82 | pass | volume within physiological range | 536 L | ['tab_1:row2:col1', 'tab_1:row2:col2'] |
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_output_variable | pass | C_central (measured=amprenavir) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 10 scholar param(s) emitted or defaulted | 10 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check | pass |  | verdict partial; agreement 0.778 (14 of 18 compared fields agree, 4 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.778 | a second reader did not contradict the extraction |
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
+| T3_output_variable | pass | C_central (measured=amprenavir) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 10 scholar param(s) emitted or defaulted | 10 covered | all structural parameters accounted for |
+| T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral | engineer template must match the scholar topology |
+| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -197,16 +197,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_amprenavir/Amprenavir_Okusanya2007_reference/Amprenavir_Okusanya2007_reference_modelica.zip" download>Amprenavir_Okusanya2007_reference_modelica.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_amprenavir/Amprenavir_Okusanya2007_reference/Amprenavir_Okusanya2007_reference_modelica.zip" download>Amprenavir_Okusanya2007_reference_modelica.zip</a> <span class="pk-size">(4.3 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_amprenavir/Amprenavir_Okusanya2007_reference/Amprenavir_Okusanya2007_reference_fmi.zip" download>Amprenavir_Okusanya2007_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_amprenavir/Amprenavir_Okusanya2007_reference/Amprenavir_Okusanya2007_reference_matlab.zip" download>Amprenavir_Okusanya2007_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_amprenavir/Amprenavir_Okusanya2007_reference/Amprenavir_Okusanya2007_reference_matlab_simbio.zip" download>Amprenavir_Okusanya2007_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_amprenavir/Amprenavir_Okusanya2007_reference/Amprenavir_Okusanya2007_reference_sbml.zip" download>Amprenavir_Okusanya2007_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_amprenavir/Amprenavir_Okusanya2007_reference/Amprenavir_Okusanya2007_reference_cellml.zip" download>Amprenavir_Okusanya2007_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_amprenavir/Amprenavir_Okusanya2007_reference/Amprenavir_Okusanya2007_reference_nlmixr2.zip" download>Amprenavir_Okusanya2007_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -217,16 +218,16 @@ The parameters this record sets on the template, in the template's SI units, and
 |---|---|---|---|---|
 | input | compound | `MM` | 0.5056 | kg/mol |
 | input | dosing | `F` | 1 | 1 |
-| input | dosing | `Tlag` | 46.8 | s |
+| input | dosing | `Tlag` | 1274 | s |
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 0.0006 | kg |
-| input | model | `Cl` | 1.783e-05 | m3/s |
-| input | model | `VdPerKg` | 0.000987 | m3/kg |
-| input | model | `VdpPerKg` | 0.00561 | m3/kg |
-| input | model | `k12` | 6.222e-06 | m3/s |
-| input | model | `k21` | 6.222e-06 | m3/s |
-| input | model | `ka` | 0.0002764 | 1/s |
+| input | model | `Cl` | 2.275e-05 | m3/s |
+| input | model | `VdPerKg` | 0.00107 | m3/kg |
+| input | model | `VdpPerKg` | 0.00765 | m3/kg |
+| input | model | `k12` | 8.283e-06 | m3/s |
+| input | model | `k21` | 8.283e-06 | m3/s |
+| input | model | `ka` | 0.0002739 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -255,7 +256,7 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 600 mg, single dose, first-order absorption (ka 0.995 /h, lag 0.78 min, F 1). Dose in the paper: 600 mg.
+**Administration: oral** — 600 mg, single dose, first-order absorption (ka 0.986 /h, lag 21.2 min, F 1). Dose in the paper: 600 mg.
 
 <dbs-fmusim paramsurl="drugs/drug_amprenavir/Amprenavir_Okusanya2007_reference/Amprenavir_Okusanya2007_reference_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_amprenavir/Amprenavir_Okusanya2007_reference/Amprenavir_Okusanya2007_reference_sim_controls.json"></dbs-fmusim>
 

@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> The provided records indicate that dextromethorphan dose (mg/kg) acts to inhibit silver-stained axonal fiber degeneration, but the specific pharmacodynamic mechanism and associated potency or rate parameters are not stated.
+> The paper excerpts do not provide the full text, so the specific mechanism (e.g., Emax or indirect response) and key potency/rate values (such as IC50 or Emax) are not stated. Only the driver dose unit (mg/kg) and the effect direction (inhibition) are available in the record.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Shear_2009`
 - **model family:** `unknown`
@@ -50,6 +50,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -61,5 +62,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdextromethorphan%5D%20pd_Shear_2009_Silver_stained_axonal_fiber_degeneration&body=Drug%3A%20dextromethorphan%0ARecord%3A%20pd_Shear_2009_Silver_stained_axonal_fiber_degeneration%0APaper%3A%20Shear_2009%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_dextromethorphan/pd_Shear_2009_Silver_stained_axonal_fiber_degeneration%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdextromethorphan%5D%20pd_Shear_2009_Silver_stained_axonal_fiber_degeneration&amp;body=Drug%3A%20dextromethorphan%0ARecord%3A%20pd_Shear_2009_Silver_stained_axonal_fiber_degeneration%0APaper%3A%20Shear_2009%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_dextromethorphan%2Fpd_Shear_2009_Silver_stained_axonal_fiber_degeneration%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Dextromethorphan](drugs/toxin_dextromethorphan/)</sub>

@@ -31,11 +31,15 @@ Giorgi M, Yun H. Pharmacokinetics of mirtazapine and its main metabolites in Bea
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_mirtazapine cl_mirtazapine kabs_mirtazapine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean half-life of MRT | t1/2z | 6.17 | h |
 | clearance | CL | 1193 | mL/h/kg |
 | Ka | kabs | 1.2 | h−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_mirtazapine/Mirtazapine_Giorgi2012_reference/Mirtazapine_Giorgi2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -120,6 +124,7 @@ A model needs both clearance and volume; without the volume it could only be bui
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -131,5 +136,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmirtazapine%5D%20Mirtazapine_Giorgi2012_reference&body=Drug%3A%20mirtazapine%0ARecord%3A%20Mirtazapine_Giorgi2012_reference%0APaper%3A%20Giorgi_2012%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_mirtazapine/Mirtazapine_Giorgi2012_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmirtazapine%5D%20Mirtazapine_Giorgi2012_reference&amp;body=Drug%3A%20mirtazapine%0ARecord%3A%20Mirtazapine_Giorgi2012_reference%0APaper%3A%20Giorgi_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_mirtazapine%2FMirtazapine_Giorgi2012_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 18:09 UTC</sub>

@@ -29,6 +29,8 @@ Cooper JM, Duffull SB, Saiao AS, Isbister GK. The pharmacokinetics of sertraline
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_sertraline cl_sertraline v_sertraline kabs_sertraline tlag_sertraline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | half-life | t1/2z | 25 | h |
@@ -36,6 +38,8 @@ Cooper JM, Duffull SB, Saiao AS, Isbister GK. The pharmacokinetics of sertraline
 | V, L | V | 6470.0 | L |
 | Ka (h-1) | kabs | 0.5 | h-1 |
 | Tlag | tlag | 0.3 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_sertraline/Sertraline_Cooper2015_reference/Sertraline_Cooper2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -142,6 +146,7 @@ The model relies on summary statistics from the paper's abstract rather than a f
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_sertraline/Sertraline_Cooper2015_reference/Sertraline_Cooper2015_reference_sbml.zip" download>Sertraline_Cooper2015_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_sertraline/Sertraline_Cooper2015_reference/Sertraline_Cooper2015_reference_cellml.zip" download>Sertraline_Cooper2015_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -195,5 +200,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsertraline%5D%20Sertraline_Cooper2015_reference&body=Drug%3A%20sertraline%0ARecord%3A%20Sertraline_Cooper2015_reference%0APaper%3A%20Cooper_2015%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_sertraline/Sertraline_Cooper2015_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsertraline%5D%20Sertraline_Cooper2015_reference&amp;body=Drug%3A%20sertraline%0ARecord%3A%20Sertraline_Cooper2015_reference%0APaper%3A%20Cooper_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_sertraline%2FSertraline_Cooper2015_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 03:23 UTC</sub>

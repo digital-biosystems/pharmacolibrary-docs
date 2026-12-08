@@ -4,11 +4,11 @@
 
 # gsk3858279 — `Gsk3858279_Panoilia2025_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
 > The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="gsk3858279" model-id="Gsk3858279_Panoilia2025_reference" status="rejected" stale="false" population="healthy volunteers and osteoarthritis patients" measured-compound="GSK3858279" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="gsk3858279" model-id="Gsk3858279_Panoilia2025_reference" status="needs_review" stale="false" population="healthy volunteers and osteoarthritis patients" measured-compound="GSK3858279" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Eirini Panoilia, Marylore Chenel, Sarah Siederer. Pharmacokinetic-target engagement modelling of an anti-CCL17 monoclonal antibody in healthy volunteers and osteoarthritis patients. PAGE 33 (2025) (2025).
@@ -21,17 +21,26 @@ Eirini Panoilia, Marylore Chenel, Sarah Siederer. Pharmacokinetic-target engagem
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+<div class="pk-prov-rows" hidden data-keys="cl_gsk3858279 v_gsk3858279 ktr_gsk3858279 kint_gsk3858279"></div>
+
+| label | parameter | value | unit |
+|---|---|---|---|
+| CL | CL | 2.47 | L/day |
+| Vc | V | 4.61 | L |
+| Krd | ktr | 0.11 | 1/day |
+| Kint | kint | 0.0531 | 1/day |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gsk3858279/Gsk3858279_Panoilia2025_reference/Gsk3858279_Panoilia2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -45,16 +54,31 @@ Independently confirmed by `gpt-oss-120b`.
 
 _No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
 
+### All parameter columns
+
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
+|---|---|---|---|---|---|---|---|---|
+| CL | `Q22` · CL | 2.47 | L/day | 2.859e-08 | m3/s | l/d | exact (1) | Panoilia_2025_PAGE:abstract |
+| Vc | `Q61` · V | 4.61 | L | 0.00461 | m3 | l | exact (1) | Panoilia_2025_PAGE:abstract |
+| Krd | `Q306` · ktr | 0.11 | 1/day | 1.273e-06 | 1/s | 1/d | pd_twin_relink (0.6) | Panoilia_2025_PAGE:abstract |
+| Kint | `Q334` · kint | 0.0531 | 1/day | 6.146e-07 | 1/s | 1/d | exact (1) | Panoilia_2025_PAGE:abstract |
+
+<details class="legend">
+<summary>Parameter definitions</summary>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+</details>
+
 ## Departures & gaps
 
 **Interpretation flags:**
-- table section iiv: 'CL' routed out of structural estimates ('An exponential distribution characterised the inter-individual variability on CL (9.91%), Vc (7.97%), Krd (28.1%), BASE (7.96%), Kint (64.5%), and Vmax (18.7%).')
-- table section iiv: 'Vc' routed out of structural estimates ('An exponential distribution characterised the inter-individual variability on CL (9.91%), Vc (7.97%), Krd (28.1%), BASE (7.96%), Kint (64.5%), and Vmax (18.7%).')
-- table section iiv: 'Krd' routed out of structural estimates ('An exponential distribution characterised the inter-individual variability on CL (9.91%), Vc (7.97%), Krd (28.1%), BASE (7.96%), Kint (64.5%), and Vmax (18.7%).')
-- table section iiv: 'BASE' routed out of structural estimates ('An exponential distribution characterised the inter-individual variability on CL (9.91%), Vc (7.97%), Krd (28.1%), BASE (7.96%), Kint (64.5%), and Vmax (18.7%).')
-- table section iiv: 'Kint' routed out of structural estimates ('An exponential distribution characterised the inter-individual variability on CL (9.91%), Vc (7.97%), Krd (28.1%), BASE (7.96%), Kint (64.5%), and Vmax (18.7%).')
-- table section iiv: 'Vmax' routed out of structural estimates ('An exponential distribution characterised the inter-individual variability on CL (9.91%), Vc (7.97%), Krd (28.1%), BASE (7.96%), Kint (64.5%), and Vmax (18.7%).')
+- relinked 'Krd' Q338 → Q306 — same-named PK parameter preferred over the PD code in a popPK record
+- dropped unlinked row (NIL): 'BASE' — extend the ontology if this is a real PK parameter (source ['Panoilia_2025_PAGE:abstract'])
+- unit_dimension_mismatch: 'Vmax' → Q66 (unit '[substance] / [time]' vs ontology '[mass] / [time]') — route to review
+- 'Vmax' left out of the parameters: its unit 'nmol/day' cannot be Q66 (Vmax) — see dimension_conflicts
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=GSK3858279
+- structure disagreement: deterministic 1C vs LLM 2C — review compartment count
+- 1C volume normalization: Q63→Q61 (single-compartment model has no central/peripheral split; 'Vc' is the general volume)
+- molar mass: none found for 'gsk3858279' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
 **Extraction notes:**
@@ -79,11 +103,19 @@ _All readers agree on the compared fields of this record._
 
 **Scholar closed-form checks:**
 
-| check | status | obtained |
-|---|---|---|
-| C0_has_structural_params | fail | 0 |
-| C0b_disposition_core | fail |  |
-| C8_topology | pass |  |
+| check | status | expected | obtained | source |
+|---|---|---|---|---|
+| C0_has_structural_params | pass |  | 4 |  |
+| C0b_disposition_core | pass |  |  |  |
+| C0c_disposition_complete | pass |  |  |  |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Panoilia_2025_PAGE:abstract'] |
+| C5_dimension_Q306 | pass | 1 / [time] |  | ['Panoilia_2025_PAGE:abstract'] |
+| C5_dimension_Q334 | pass | 1 / [time] |  | ['Panoilia_2025_PAGE:abstract'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Panoilia_2025_PAGE:abstract'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 2.47 | ['Panoilia_2025_PAGE:abstract'] |
+| C8_topology | pass |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.103 L/h | ['Panoilia_2025_PAGE:abstract'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 4.61 L | ['Panoilia_2025_PAGE:abstract'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -95,9 +127,19 @@ _All readers agree on the compared fields of this record._
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

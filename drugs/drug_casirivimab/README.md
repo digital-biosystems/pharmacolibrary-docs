@@ -13,11 +13,18 @@ Casirivimab is an antiviral monoclonal antibody. It is given by intravenous or s
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q99329744](https://www.wikidata.org/wiki/Q99329744), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.001</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">0.01</text><text x="184" y="34.0" font-size="11" text-anchor="end">Lin_2024 · CL</text><circle cx="506.6" cy="30.0" r="4" fill="#78909c"><title>Lin_2024 · CL: 0.008025 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Lin_2024 · CL</text><circle cx="506.6" cy="46.0" r="4" fill="#ef6c00"><title>Lin_2024 · CL: 0.008025 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Lin_2024 · V1</text><circle cx="397.5" cy="30.0" r="4" fill="#ef6c00"><title>Lin_2024 · V1: 3.917 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Lin_2024 · V1</text><circle cx="397.5" cy="46.0" r="4" fill="#78909c"><title>Lin_2024 · V1: 3.917 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Lin_2024_reference](drugs/drug_casirivimab/Casirivimab_Lin2024_reference.md) | — | 2-compartment (no model) | 6 (+5 cov.) | Lin KJ et al., Population Pharmacokinetics of Casirivi…, Pharmaceutical research (2024) | [10.1007/s11095-024-03764-5](https://doi.org/10.1007/s11095-024-03764-5) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: parameter(s) whose unit cannot belong to their code left out: 'KA: Absorption r…</sub> | [Lin_2024_reference](drugs/drug_casirivimab/Casirivimab_Lin2024_reference.md) | — | 2-compartment (no model) | 5 | Lin KJ et al., Population Pharmacokinetics of Casirivi…, Pharmaceutical research (2024) | [10.1007/s11095-024-03764-5](https://doi.org/10.1007/s11095-024-03764-5) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [↳ nlmixr2lib](drugs/drug_casirivimab/Casirivimab_Lin2024_nlmixr2lib.md) | — | 2-compartment (no model) | 6 |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -42,13 +49,13 @@ Casirivimab is an antiviral monoclonal antibody. It is given by intravenous or s
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 20:25 | 0:04 | 0/1/0 | 2/4/0 | 0/0/0 | 3,800/149 | einfracz / qwen3.8-27b | 32 | 4/20 | 32/0 | 0 |
+| 2026-11-23 20:25 | 0:04 | 2/0/0 | 2/4/0 | 0/0/0 | 3,800/149 | einfracz / qwen3.8-27b | 32 | 4/20 | 32/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 96 matched, 43 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded

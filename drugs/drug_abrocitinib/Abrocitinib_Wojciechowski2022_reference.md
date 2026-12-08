@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> Absolute bioavailability and lag time defaulted to library placeholders, and the simulated peak concentration ratio was 1.4763, exceeding the paper's reported Cmax.
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00112, model 0.00172); f use library defaults, not estimates from this paper (+2 more).
 
 <div class="pk-model-meta" hidden drug="abrocitinib" model-id="Abrocitinib_Wojciechowski2022_reference" status="needs_review" stale="false" population="healthy individuals and patients with psoriasis or atopic dermatitis" measured-compound="abrocitinib" parameterization="mechanistic" topology="2C"></div>
 
@@ -25,7 +25,7 @@ Wojciechowski J, Malhotra BK, Wang X, Fostvedt L, Valdez H, Nicholas T. Populati
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted, plus 5 covariate effects.  
+**Parameters:** 8 extracted, plus 5 covariate effects.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_abrocitinib/Abrocitinib_Wojciechowski2022_reference/Abrocitinib_Wojciechowski2022_reference.svg" alt="Abrocitinib_Wojciechowski2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -33,7 +33,7 @@ Wojciechowski J, Malhotra BK, Wang X, Fostvedt L, Valdez H, Nicholas T. Populati
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_abrocitinib v1_abrocitinib q_abrocitinib v2_abrocitinib r1_abrocitinib kabs_abrocitinib fab_abrocitinib combined_effect_of_mild_and_moderate_hepatic_impairment_on_f_abrocitinib effect_of_female_sex_on_f_abrocitinib theta_q43_race_abrocitinib theta_q1_weight_abrocitinib theta_q61_weight_abrocitinib"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_abrocitinib v1_abrocitinib q_abrocitinib v2_abrocitinib r1_abrocitinib a1_abrocitinib kabs_abrocitinib equation_variable_abrocitinib t1_2z_abrocitinib effect_of_asian_other_race_on_f_abrocitinib effect_of_female_sex_on_f_abrocitinib theta_q42_hepatic_abrocitinib theta_q319_weight_abrocitinib theta_q61_weight_abrocitinib"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -42,12 +42,14 @@ Wojciechowski J, Malhotra BK, Wang X, Fostvedt L, Valdez H, Nicholas T. Populati
 | Q, L/h | Q | 1.13 | L/h |
 | Vp, L | V2 | 8.11 | L |
 | k0, mg/h | R1 | 73.1 | mg/h |
+| AK1, mg | A1 | 122 | mg |
 | ka, h−1 | kabs | 3.99 | h−1 |
-| Effect of fluconazole or fluvoxamine on F | Fab | 1.3 |  |
-| combined_effect_of_mild_and_moderate_hepatic_impairment_on_f | combined_effect_of_mild_and_moderate_hepatic_impairment_on_f | 1.36 |  |
+| Effect of suspension on Ak1 | equation variable | 1.23 |  |
+| Rate of change in CL with respect to time (half-life), h | t1/2z | 23.1 | h |
+| effect_of_asian_other_race_on_f | effect_of_asian_other_race_on_f | 0.737 |  |
 | effect_of_female_sex_on_f | effect_of_female_sex_on_f | 0.348 |  |
-| theta_q43_race | theta_q43_race | 0.737 |  |
-| theta_q1_weight | theta_q1_weight | 0.472 |  |
+| theta_q42_hepatic | theta_q42_hepatic | 1.36 |  |
+| theta_q319_weight | theta_q319_weight | 0.472 |  |
 | theta_q61_weight | theta_q61_weight | 0.524 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abrocitinib/Abrocitinib_Wojciechowski2022_reference/Abrocitinib_Wojciechowski2022_reference_provenance.json" list="off"></dbs-provenance></details>
@@ -68,13 +70,13 @@ Wojciechowski J, Malhotra BK, Wang X, Fostvedt L, Valdez H, Nicholas T. Populati
 
 ### Reviewer guidance
 
-**Absolute bioavailability and lag time defaulted to library placeholders, and the simulated peak concentration ratio was 1.4763, exceeding the paper's reported Cmax.**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00112, model 0.00172); f use library defaults, not estimates from this paper (+2 more).**
 
-The record relies on library defaults for absolute bioavailability and lag time, which are not supported by the paper's estimates. Simulating the model with the paper's dosing profile produced a peak concentration of 0.001657846988037878, while the paper reports 0.0011229999999999999, yielding a ratio of 1.4763. Additionally, the model structure includes covariate effects, such as female sex reducing bioavailability by 0.348, that were not exercised in the simulation. Extracted — abrocitinib: CL 21.7 L/h, V1 86.3 L, Q 1.13 L/h, V2 8.11 L, R1 73.1 mg/h, kabs 3.99 h−1, Fab 1.3.
+Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. The base model was simulated, not the covariate effects the record defines. A reported unit could not be converted (A1), so that value has no SI equivalent. Extracted — abrocitinib: CL 21.7 L/h, V1 86.3 L, Q 1.13 L/h, V2 8.11 L, R1 73.1 mg/h, A1 122 mg, kabs 3.99 h−1, t1/2z 23.1 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl].covariate_forms`: this record has ['linear_fractional', 'linear_fractional'], the second reading ['linear_fractional']; it also differs on 16 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by qwen3.8-27b</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -84,13 +86,15 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 | Vc, L | `Q63` · V1 | 86.3 | L | 0.0863 | m3 | l | exact (1) | Tab2:row5:col1, Tab2:row5:col3 |
 | Q, L/h | `Q30` · Q | 1.13 | L/h | 3.139e-07 | m3/s | l/h | exact (1) | Tab2:row6:col1, Tab2:row6:col3 |
 | Vp, L | `Q64` · V2 | 8.11 | L | 0.00811 | m3 | l | exact (1) | Tab2:row7:col1, Tab2:row7:col3 |
-| k0, mg/h | `Q307` · R1 | 73.1 | mg/h |  |  | mg/h | exact (1) | Tab2:row8:col1, Tab2:row8:col3 |
+| k0, mg/h | `Q307` · R1 | 73.1 | mg/h | 2.031e-08 | kg/s | mg/h | exact (1) | Tab2:row8:col1, Tab2:row8:col3 |
+| AK1, mg | `Q415` · A1 | 122 | mg |  |  | mg | llm (0.6) | Tab2:row9:col1, Tab2:row9:col3 |
 | ka, h−1 | `Q49` · kabs | 3.99 | h−1 | 0.001108 | 1/s | 1/h | exact (1) | Tab2:row10:col1, Tab2:row10:col3 |
-| Effect of fluconazole or fluvoxamine on F | `Q40` · Fab | 1.3 |  |  |  |  | llm (0.6) | Tab2:row20:col1, Tab2:row20:col3 |
-| combined_effect_of_mild_and_moderate_hepatic_impairment_on_f | `Q900` · combined_effect_of_mild_and_moderate_hepatic_impairment_on_f | 1.36 |  |  |  |  |  | Tab2:row32:col1, Tab2:row32:col3 |
+| Effect of suspension on Ak1 | `Q900` · equation variable | 1.23 |  | 1.23 |  |  | llm (0.6) | Tab2:row24:col1, Tab2:row24:col3 |
+| Rate of change in CL with respect to time (half-life), h | `Q57` · t1/2z | 23.1 | h | 8.316e+04 | s | h | llm_corrected (0.6) | Tab2:row28:col1, Tab2:row28:col3 |
+| effect_of_asian_other_race_on_f | `Q900` · effect_of_asian_other_race_on_f | 0.737 |  |  |  |  |  | Tab2:row30:col1, Tab2:row30:col3 |
 | effect_of_female_sex_on_f | `Q900` · effect_of_female_sex_on_f | 0.348 |  |  |  |  |  | Tab2:row37:col1, Tab2:row37:col3 |
-| theta_q43_race | `Q900` · theta_q43_race | 0.737 |  |  |  |  |  | Tab2:row30:col1, Tab2:row30:col3 |
-| theta_q1_weight | `Q900` · theta_q1_weight | 0.472 |  |  |  |  |  | Tab2:row33:col1, Tab2:row33:col3 |
+| theta_q42_hepatic | `Q900` · theta_q42_hepatic | 1.36 |  |  |  |  |  | Tab2:row32:col1, Tab2:row32:col3 |
+| theta_q319_weight | `Q900` · theta_q319_weight | 0.472 |  |  |  |  |  | Tab2:row33:col1, Tab2:row33:col3 |
 | theta_q61_weight | `Q900` · theta_q61_weight | 0.524 |  |  |  |  |  | Tab2:row34:col1, Tab2:row34:col3 |
 
 <details class="legend">
@@ -109,19 +113,18 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - table section covariance: 'ρCL-Vc' routed out of structural estimates ('Correlation')
 - dropped unlinked row (NIL): 'Objective function value' — extend the ontology if this is a real PK parameter (source ['Tab2:row1:col1'])
 - dropped unlinked row (NIL): 'Condition numbera' — extend the ontology if this is a real PK parameter (source ['Tab2:row2:col1'])
-- dropped unlinked row (NIL): 'AK1, mg' — extend the ontology if this is a real PK parameter (source ['Tab2:row9:col1', 'Tab2:row9:col3'])
 - dropped unlinked row (NIL): 'Effect of tablet formulations on ALAG1' — extend the ontology if this is a real PK parameter (source ['Tab2:row15:col1', 'Tab2:row15:col3'])
-- dropped duplicate Q22 ('Effect of rifampin on CL', value '0.24') — already have one for this compound
-- dropped unlinked row (NIL): 'Effect of suspension on Ak1' — extend the ontology if this is a real PK parameter (source ['Tab2:row24:col1', 'Tab2:row24:col3'])
+- dropped unlinked row (NIL): 'Effect of rifampin on CL' — extend the ontology if this is a real PK parameter (source ['Tab2:row16:col1', 'Tab2:row16:col3'])
+- dropped unlinked row (NIL): 'Effect of fluconazole or fluvoxamine on F' — extend the ontology if this is a real PK parameter (source ['Tab2:row20:col1', 'Tab2:row20:col3'])
 - dropped unlinked row (NIL): 'Effect of multiple dosing on F' — extend the ontology if this is a real PK parameter (source ['Tab2:row26:col1', 'Tab2:row26:col3'])
-- dropped unlinked row (NIL): 'Rate of change in CL with respect to time (half-life), h' — extend the ontology if this is a real PK parameter (source ['Tab2:row28:col1', 'Tab2:row28:col3'])
-- dropped duplicate Q40 ('Combined effect of psoriasis and AD on F', value '0.512') — already have one for this compound
-- covariate level 'Combined effect of mild and moderate hepatic impairment on F' → Q900:combined_effect_of_mild_and_moderate_hepatic_impairment_on_f = 1.36 (linear_fractional on Q22)
+- covariate level 'Effect of Asian/other race on F' → Q900:effect_of_asian_other_race_on_f = 0.737 (linear_fractional on Q22)
+- dropped unlinked row (NIL): 'Combined effect of psoriasis and AD on F' — extend the ontology if this is a real PK parameter (source ['Tab2:row31:col1', 'Tab2:row31:col3'])
 - covariate level 'Effect of female sex on F' → Q900:effect_of_female_sex_on_f = 0.348 (linear_fractional on Q22)
 - dropped unlinked row (NIL): 'εres' — extend the ontology if this is a real PK parameter (source ['Tab2:row44:col1', 'Tab2:row44:col3'])
-- covariate effect for Q43 has no base parameter row (kept as unattached equation-variable)
-- covariate effect for Q1 has no base parameter row (kept as unattached equation-variable)
+- covariate effect for Q42 has no base parameter row (kept as unattached equation-variable)
+- covariate effect for Q319 has no base parameter row (kept as unattached equation-variable)
 - covariate effect for Q61 has no base parameter row (kept as unattached equation-variable)
+- apparent-by-design (ADVISORY, codes unchanged): extravascular dosing with no identifiable F, so these reported disposition parameters are likely apparent unless the model puts first-pass in its structure — Q22 (CL, L/h); Q63 (Vc, L); Q30 (Q, L/h); Q64 (Vp, L)
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=abrocitinib
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
@@ -223,7 +226,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | ratio | tol | source |
 |---|---|---|---|---|---|---|
-| C0_has_structural_params | pass |  | 7 |  |  |  |
+| C0_has_structural_params | pass |  | 8 |  |  |  |
 | C0b_disposition_core | pass |  |  |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |  |  |
 | C2_base_Q22 | fail | 21.7 | 0.453 | 0.0209 | 0.05 | footnote reference category |
@@ -234,6 +237,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  |  |  | ['Tab2:row6:col1', 'Tab2:row6:col3'] |
 | C5_dimension_Q307 | pass | [mass] / [time] |  |  |  | ['Tab2:row8:col1', 'Tab2:row8:col3'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  |  |  | ['Tab2:row10:col1', 'Tab2:row10:col3'] |
+| C5_dimension_Q57 | pass | [time] |  |  |  | ['Tab2:row28:col1', 'Tab2:row28:col3'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  |  |  | ['Tab2:row5:col1', 'Tab2:row5:col3'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  |  |  | ['Tab2:row7:col1', 'Tab2:row7:col3'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 21.7 |  |  | ['Tab2:row4:col1', 'Tab2:row4:col3'] |
@@ -252,9 +256,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | second reader agrees | verdict disputed, agreement 0.393, 0 of 1 reader(s) agree | 0.393 | cross-check disputed by a second reader: verdict disputed, agreement 0.393, 0 of 1 reader(s) agree |
-| T1_cmax | reference | fail | 0.001123 | 0.001658 | 1.476 | ng/mL→SI vs simulated kg/m3 |
-| T1_t_half_terminal | reference | skipped | 21.6 | 2.967 |  | unresolved time unit '14.5, 28.7' |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | fail | 0.001123 | 0.001719 | 1.53 | reported 1123.0 ng/mL→SI vs simulated kg/m3 |
+| T1_t_half_terminal | reference | skipped | 21.6 | 5.307 |  | unresolved time unit '14.5, 28.7' |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -276,10 +280,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_abrocitinib/Abrocitinib_Wojciechowski2022_reference/Abrocitinib_Wojciechowski2022_reference_matlab_simbio.zip" download>Abrocitinib_Wojciechowski2022_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_abrocitinib/Abrocitinib_Wojciechowski2022_reference/Abrocitinib_Wojciechowski2022_reference_sbml.zip" download>Abrocitinib_Wojciechowski2022_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_abrocitinib/Abrocitinib_Wojciechowski2022_reference/Abrocitinib_Wojciechowski2022_reference_cellml.zip" download>Abrocitinib_Wojciechowski2022_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_abrocitinib/Abrocitinib_Wojciechowski2022_reference/Abrocitinib_Wojciechowski2022_reference_nlmixr2.zip" download>Abrocitinib_Wojciechowski2022_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface

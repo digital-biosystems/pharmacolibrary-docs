@@ -34,6 +34,7 @@ Emicizumab is a bispecific monoclonal antibody used to treat hemophilia A. It is
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Donners_2021_ABR](drugs/drug_emicizumab/pd_Donners_2021_ABR.md) | annualized bleeding rate of treated [joint] bleeds ← emicizumab · direct Emax (saturable) effect | — | Donners AAMT et al., Pharmacokinetics and Associated Efficac…, Clinical pharmacokinetics (2021) | [10.1007/s40262-021-01042-w](https://doi.org/10.1007/s40262-021-01042-w) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Jonsson_2018_PAGE_daily_bleed_frequency](drugs/drug_emicizumab/pd_Jonsson_2018_PAGE_daily_bleed_frequency.md) | daily bleed frequency ← emicizumab · direct Emax (saturable) effect | — | F. Jonsson et al., Exposure-Response Modeling of Emicizuma…, PAGE (2018) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Jonsson_2021_ABR](drugs/drug_emicizumab/pd_Jonsson_2021_ABR.md) | bleeding frequency ← emicizumab · direct Emax (saturable) effect | — | Jonsson F et al., Exposure-Bleeding Count Modeling of Emi…, Clinical pharmacokinetics (2021) | [10.1007/s40262-021-01006-0](https://doi.org/10.1007/s40262-021-01006-0) |
 
 <details class="legend">
@@ -48,7 +49,7 @@ Emicizumab is a bispecific monoclonal antibody used to treat hemophilia A. It is
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 18:52 | 8:38 | 4/0/0 | 2/0/0 | 0/0/0 | 135,696/27,673 | ollama / qwen3.8:27b-mtp-q8_0 | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 16:10 | 0:18 | 4/0/0 | 3/0/0 | 0/0/0 | 7,664/2,786 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
@@ -57,23 +58,15 @@ Emicizumab is a bispecific monoclonal antibody used to treat hemophilia A. It is
 - **records:** 4  ·  extracted 0  ·  needs review 4  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Yoneyama_2022.pdf` | Yoneyama K et al., A Model-Based Framework to Inform the D…, Journal of clinical pharmac… (2022) | popPK | 9 | [10.1002/jcph.1968](https://doi.org/10.1002/jcph.1968) | [34545950](https://pubmed.ncbi.nlm.nih.gov/34545950) | The paper describes a population PK model for emicizumab in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-| `Yoneyama_2018.pdf` | Yoneyama K et al., A Pharmacometric Approach to Substitute…, Clinical pharmacokinetics (2018) | popPK | 8 | [10.1007/s40262-017-0616-3](https://doi.org/10.1007/s40262-017-0616-3) | [29214439](https://pubmed.ncbi.nlm.nih.gov/29214439) | The paper describes a population PK model for emicizumab, but the specific quantitative parameter values (CL, V, etc.) are not present in the provided abstract text. |
-
-<sub>queue written 2026-10-05 18:44 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Donners_2021 | irrelevant | 2 | 0 | This is a systematic review that synthesizes data from other studies and does not report original quantitative PK parameter values (such as CL, V, or ka) in the provided evidence. |
+| popPK | Jonsson_2018_PAGE | irrelevant | 2 | 0 | This is a pharmacodynamic exposure-response analysis using a pre-existing PK model, and it does not report quantitative PK disposition parameters (CL, V, t1/2) for emicizumab itself. |
 | popPK | Jonsson_2021 | irrelevant | 2 | 0 | The study is an exposure-response analysis that uses predicted concentrations from a previously developed PK model rather than reporting new quantitative PK parameters (CL, V, etc.) for emicizumab. |
+| popPK | Philipp_2023_PAGE | irrelevant | 2 | 0 | This is a methodology simulation study using a real PK model structure as a basis, but it does not report the original quantitative disposition parameter values for emicizumab. |
+| popPK | Retout_2019_PAGE | relevant | 8 | 3 | The paper reports a population PK model for emicizumab with specific covariate exponents for CL/F and V, but lacks direct numeric values for CL, V, or half-life in the text provided. |
 | popPK | Schmitt_2021 | irrelevant | 2 | 0 | The paper describes a clinical study with PK/PD biomarkers but does not report quantitative compartmental PK parameters (CL, V, Q, ka) or a population PK model in the provided text. |
 | popPK | Yoneyama_2018 | relevant | 8 | 2 | The paper describes a population PK model for emicizumab, but the specific quantitative parameter values (CL, V, etc.) are not present in the provided abstract text. |
 | popPK | Yoneyama_2022 | relevant | 9 | 2 | The paper describes a population PK model for emicizumab in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
@@ -83,5 +76,5 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bemicizumab%5D&body=Drug%3A%20emicizumab%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_emicizumab/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bemicizumab%5D&amp;body=Drug%3A%20emicizumab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_emicizumab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-05 18:44 UTC</sub>

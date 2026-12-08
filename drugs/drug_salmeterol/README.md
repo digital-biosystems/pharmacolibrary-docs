@@ -20,8 +20,8 @@ Salmeterol is a long-acting beta-2-adrenoreceptor agonist used to manage asthma 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| salmeterol | parent | 415.574 | C25H37NO4 | PubChem | [5152](https://pubchem.ncbi.nlm.nih.gov/compound/5152) | Himstedt_2020, Rosenborg_2025, Thoueille_2026 |
-| α-hydroxysalmeterol | metabolite | 431.573 | C25H37NO5 | PubChem | [197627](https://pubchem.ncbi.nlm.nih.gov/compound/197627) | Thoueille_2026 |
+| salmeterol | parent | 415.574 | C25H37NO4 | PubChem | [5152](https://pubchem.ncbi.nlm.nih.gov/compound/5152) | Himstedt_2020, Rosenborg_2025, Soulele_2016_PAGE, Thoueille_2024_PAGE, Thoueille_2026 |
+| α-hydroxysalmeterol | metabolite | 431.573 | C25H37NO5 | PubChem | [197627](https://pubchem.ncbi.nlm.nih.gov/compound/197627) | Thoueille_2024_PAGE, Thoueille_2026 |
 
 ## Start here
 
@@ -31,7 +31,7 @@ Salmeterol is a long-acting beta-2-adrenoreceptor agonist used to manage asthma 
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Himstedt_2020 · CL ·/kg</text><circle cx="341.1" cy="30.0" r="4" fill="#78909c"><title>Himstedt_2020 · CL ·/kg: 270.2 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Rosenborg_2025 · CL</text><circle cx="434.6" cy="46.0" r="4" fill="#ef6c00"><title>Rosenborg_2025 · CL: 500 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Rosenborg_2025 · CL</text><circle cx="434.6" cy="62.0" r="4" fill="#ef6c00"><title>Rosenborg_2025 · CL: 500 L/h</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="128" viewBox="0 0 560 128" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="106" stroke="#ddd"/><text x="190.0" y="120" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="106" stroke="#ddd"/><text x="540.0" y="120" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Thoueille_2024_PAGE · CL</text><circle cx="286.0" cy="30.0" r="4" fill="#ef6c00"><title>Thoueille_2024_PAGE · CL: 188 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Himstedt_2020 · CL ·/kg</text><circle cx="341.1" cy="46.0" r="4" fill="#78909c"><title>Himstedt_2020 · CL ·/kg: 270.2 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Rosenborg_2025 · CL</text><circle cx="434.6" cy="62.0" r="4" fill="#ef6c00"><title>Rosenborg_2025 · CL: 500 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Rosenborg_2025 · CL</text><circle cx="434.6" cy="78.0" r="4" fill="#ef6c00"><title>Rosenborg_2025 · CL: 500 L/h</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">Soulele_2016_PAGE · CL/F</text><circle cx="403.7" cy="94.0" r="4" fill="#ef6c00"><title>Soulele_2016_PAGE · CL/F: 408 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="306.7" y1="18" x2="306.7" y2="74" stroke="#ddd"/><text x="306.7" y="88" font-size="10" text-anchor="middle">10</text><line x1="423.3" y1="18" x2="423.3" y2="74" stroke="#ddd"/><text x="423.3" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Himstedt_2020 · V1 ·/kg</text><circle cx="299.1" cy="30.0" r="4" fill="#78909c"><title>Himstedt_2020 · V1 ·/kg: 8.61 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Thoueille_2024_PAGE · V1</text><circle cx="491.5" cy="46.0" r="4" fill="#ef6c00"><title>Thoueille_2024_PAGE · V1: 384 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Soulele_2016_PAGE · V1/F</text><circle cx="462.8" cy="62.0" r="4" fill="#ef6c00"><title>Soulele_2016_PAGE · V1/F: 218 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -45,6 +45,8 @@ Salmeterol is a long-acting beta-2-adrenoreceptor agonist used to manage asthma 
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q61 — no SI value to build from</sub> | [↳ t_rat](drugs/drug_salmeterol/Salmeterol_Himstedt2020_t_rat.md) | — | 1-compartment (no model) | 1 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Rosenborg_2025_mean](drugs/drug_salmeterol/Salmeterol_Rosenborg2025_mean.md) | — | 1-compartment (no model) | 1 | Rosenborg J et al., Relative Bioavailability of Inhaled Flu…, Drug design, development an… (2025) | [10.2147/DDDT.S480189](https://doi.org/10.2147/DDDT.S480189) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [↳ study](drugs/drug_salmeterol/Salmeterol_Rosenborg2025_study.md) | — | 1-compartment (no model) | 1 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q354 — no SI value to build from</sub> | [Soulele_2016_PAGE_reference](drugs/drug_salmeterol/Salmeterol_Soulele2016_reference.md) | — | 2-compartment (no model) | 6 | Konstantina Soulele et al., A population pharmacokinetic study of s…, PAGE (2016) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Thoueille_2024_PAGE_reference](drugs/drug_salmeterol/Salmeterol_Thoueille2024_reference.md) | — | parent + metabolite (no model) | 8 | Paul Thoueille et al., Pharmacometrics-based analysis of salme…, PAGE (2024) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T1_t_half_terminal</sub> | [Thoueille_2026_reference](drugs/drug_salmeterol/Salmeterol_Thoueille2026_reference.md) | ▶ model + simulator | 2-compartment, oral | 8 | Thoueille P et al., Pharmacometric-Based Evaluation of Salm…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70187](https://doi.org/10.1002/psp4.70187) |
 
 ## Pharmacodynamics (PD)
@@ -91,19 +93,30 @@ Salmeterol is a long-acting beta-2-adrenoreceptor agonist used to manage asthma 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 04:22 | 0:07 | 6/1/0 | 10/0/0 | 0/0/5 | 3,402/181 | einfracz / qwen3.8-27b | 40 | 2/38 | 39/1 | 0 |
+| 2026-12-07 19:42 | 0:39 | 8/1/0 | 10/0/0 | 0/0/5 | 10,495/4,303 | einfracz / qwen3.8-27b | 40 | 2/38 | 39/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 353 matched, 156 returned
-- **screened:** 4  ·  **relevant:** 4
-- **records:** 7  ·  extracted 1  ·  needs review 5  ·  rejected 1  ·  stale 0
+- **screened:** 6  ·  **relevant:** 6
+- **records:** 9  ·  extracted 1  ·  needs review 7  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Soulele_2016_PAGE.pdf` | Konstantina Soulele et al., A population pharmacokinetic study of s…, PAGE (2016) | popPK | 10 |  |  | The paper presents a population pharmacokinetic model for salmeterol in humans with all key quantitative parameters (Ka, Vc/F, Vp/F, Q/F, CL/F) explicitly listed in the results section. |
+
+<sub>queue written 2026-12-07 19:42 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Alimpertis_2023_PAGE | irrelevant | 1 | 0 | This is a methodological paper proposing a new concept for absorption time; salmeterol is listed only as an example drug, and no quantitative PK parameter values are provided in the evidence. |
 | popPK | Allen_1995 | irrelevant | 0 | 0 | The study is an in vitro mechanistic investigation of beta-2 adrenoceptor effects on endothelial permeability, reporting EC50 values for drug effect rather than pharmacokinetic disposition parameters. |
 | PGx | Allen_1995 | not_relevant | 0 | 0 | The study describes general pharmacodynamics of salmeterol on endothelial permeability in an in vitro model, but it does not report any variation based on genetic variants, genotypes, or phenotypes. |
 | popPK | Ambery_2015 | irrelevant | 0 | 0 | The population PK model and parameters (CL/F, V, Q, KA) are for GSK961081 (batefenterol), a different drug; salmeterol is only a comparator and its PK samples were not analyzed. |
@@ -191,6 +204,7 @@ Salmeterol is a long-acting beta-2-adrenoreceptor agonist used to manage asthma 
 | PGx | Jing_2025 | not_relevant | 0 | 0 | The paper analyzes adverse event reports (myopathy) for azoles and nonstatins in the FAERS database and contains no mention of salmeterol or pharmacogenomic effects on PK/PD. |
 | popPK | Jones_2017 | irrelevant | 0 | 0 | The study is a real-world comparative effectiveness analysis of inhaler devices and does not report any pharmacokinetic parameters for salmeterol. |
 | PGx | Jones_2017 | not_relevant | 0 | 0 | The study compares the clinical effectiveness of fluticasone/salmeterol delivered via pMDI versus DPI in COPD patients and does not assess any gene variants or pharmacogenomic effects on pharmacokinetics or pharmacodynamics. |
+| popPK | Kanacher_2018_PAGE | relevant | 9 | 2 | The paper describes a PBPK model for salmeterol but the specific numeric parameter values (CL, V, ka) are not listed in the provided abstract text, only qualitative ranges and model assumptions. |
 | popPK | Keam_2004 | irrelevant | 0 | 0 | The paper is a review of tiotropium bromide, and salmeterol is mentioned only as a clinical comparator in efficacy trials, with no pharmacokinetic parameters reported for salmeterol. |
 | PGx | Keam_2004 | not_relevant | 0 | 0 | The paper reviews the efficacy, safety, and pharmacokinetics of tiotropium in COPD and mentions salmeterol as a comparator but does not report any pharmacogenomic effects (gene variants) on the pharmacokinetic or pharmacodynamic parameters of salmeterol. |
 | popPK | Kedem_2010 | irrelevant | 0 | 0 | This is a case report on iatrogenic Cushing's syndrome caused by drug interactions (ritonavir and corticosteroids), with no quantitative pharmacokinetic parameters reported for salmeterol. |
@@ -330,4 +344,4 @@ Salmeterol is a long-acting beta-2-adrenoreceptor agonist used to manage asthma 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsalmeterol%5D&amp;body=Drug%3A%20salmeterol%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_salmeterol%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 14:51 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 19:42 UTC</sub>

@@ -1,14 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N07B&quot;,&quot;href&quot;:&quot;atc/N07B.md&quot;},{&quot;label&quot;:&quot;nicotine&quot;,&quot;href&quot;:&quot;drugs/drug_nicotine/&quot;},{&quot;label&quot;:&quot;Olsson_2021 \u00b7 mouth_spray&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nicotine_Olsson2021_nlmixr2lib_iv&quot;,&quot;label&quot;:&quot;Olsson_2021_nlmixr2lib_iv&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nicotine/Nicotine_Olsson2021_nlmixr2lib_iv.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Germovsek_2018_PAGE_momentary_craving_reduction&quot;,&quot;label&quot;:&quot;Germovsek_2018_PAGE \u00b7 momentary craving (reduction)&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_nicotine/pd_Germovsek_2018_PAGE_momentary_craving_reduction.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # nicotine — `Nicotine_Olsson2021_mouth_spray`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q310 unit mg ([mass]) vs [time].
+> This paper's disposition core is incomplete; cLint has no unit.
 
-<div class="pk-model-meta" hidden drug="nicotine" model-id="Nicotine_Olsson2021_mouth_spray" status="rejected" stale="false" population="healthy smokers" measured-compound="nicotine" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="nicotine" model-id="Nicotine_Olsson2021_mouth_spray" status="needs_review" stale="false" population="healthy smokers" measured-compound="nicotine" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Olsson Gisleskog PO, Perez Ruixo JJ, Westin Å, Hansson AC, Soons PA. Nicotine Population Pharmacokinetics in Healthy Smokers After Intravenous, Oral, Buccal and Transdermal Administration. Clinical pharmacokinetics 60(4):541–561 (2021).
@@ -18,34 +19,32 @@ Olsson Gisleskog PO, Perez Ruixo JJ, Westin Å, Hansson AC, Soons PA. Nicotine P
 
 **Population:** healthy smokers · condition healthy (smokers) · age group adult · n = 930.
 
-**Dosing:** 1.96 mg, iv, single.
+**Dosing:** 0.028, 1, 2, 3, 4, 5, 6, 10, 15, 25, 37 mg, mixed, multiple.
 
 ## Model
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="tlag_nicotine fr_nicotine ktr_nicotine allometric_exponent_nicotine d1_nicotine v_nicotine"></div>
+<div class="pk-prov-rows" hidden data-keys="tlag_nicotine ktr_nicotine clint_nicotine v_nicotine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Lag time (h) | tlag | 0.0230 | h |
-| Frsw (%) | FR | 1.2 |  |
 | Ktrg (h−1) | ktr | 3.70 | h−1 |
-| pow | allometric_exponent | 4.82 |  |
-| Pre-washout nicotine dose (mg) | D1 | 4.84 | mg |
+| pow | CLint | 4.82 |  |
 | VTotal | V | 2.6 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nicotine/Nicotine_Olsson2021_mouth_spray/Nicotine_Olsson2021_mouth_spray_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.6). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.6). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,23 +54,21 @@ Olsson Gisleskog PO, Perez Ruixo JJ, Westin Å, Hansson AC, Soons PA. Nicotine P
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q310 unit mg ([mass]) vs [time].**
+**This paper's disposition core is incomplete; cLint has no unit.**
 
-A reported unit could not be converted (D1), so that value has no SI equivalent. Extracted — nicotine: tlag 0.023 h, FR 1.2, ktr 3.7 h−1, allometric_exponent 4.82, D1 4.84 mg, V 2.6 L.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Moore_2024) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. Extracted — nicotine: tlag 0.023 h, ktr 3.7 h−1, CLint 4.82, V 2.6 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on bioavailability: this record has none, the second reading 100; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | Lag time (h) | `Q83` · tlag | 0.0230 | h | 82.8 | s | h | exact (1) | Tab5:row4:col1, Tab5:row4:col2 |
-| Frsw (%) | `Q43` · FR | 1.2 |  |  |  |  | llm (0.6) | Tab5:row6:col1, Tab5:row6:col2 |
-| Ktrg (h−1) | `Q306` · ktr | 3.70 | h−1 | 0.001028 | 1/s | 1/h | llm (0.6) | Tab5:row7:col1, Tab5:row7:col2 |
-| pow | `Q319` · allometric_exponent | 4.82 |  |  |  |  | llm (0.6) | Tab5:row11:col1, Tab5:row11:col2 |
-| Pre-washout nicotine dose (mg) | `Q310` · D1 | 4.84 | mg |  |  | mg | llm (0.6) | Tab5:row15:col1, Tab5:row15:col2 |
+| Ktrg (h−1) | `Q306` · ktr | 3.70 | h−1 | 0.001028 | 1/s | 1/h | pd_twin_relink (0.6) | Tab5:row7:col1, Tab5:row7:col2 |
+| pow | `Q3` · CLint | 4.82 |  |  |  |  | llm (0.6) | Tab5:row11:col1, Tab5:row11:col2 |
 | VTotal | `Q61` · V | 2.6 | L | 0.0026 | m3 | L | review_gapfill (0.7) | Moore_2024:review |
 
 <details class="legend">
@@ -91,11 +88,13 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on bioavai
 **Interpretation flags:**
 - table section residual_error: 'Proportional residual error (%)' routed out of structural estimates ('Residual variability')
 - table section residual_error: 'Additive residual error (ng/mL)' routed out of structural estimates ('Residual variability')
+- dropped unlinked row (NIL): 'Frsw (%)' — extend the ontology if this is a real PK parameter (source ['Tab5:row6:col1', 'Tab5:row6:col2'])
+- relinked 'Ktrg (h−1)' Q338 → Q306 — same-named PK parameter preferred over the PD code in a popPK record
 - dropped PD-category row 'Emax (%)' → Q320 (Emax, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Tab5:row8:col1', 'Tab5:row8:col2'])
 - dropped unlinked row (NIL): 'Start (h)' — extend the ontology if this is a real PK parameter (source ['Tab5:row9:col1', 'Tab5:row9:col2'])
 - dropped unlinked row (NIL): 'Duration (h)' — extend the ontology if this is a real PK parameter (source ['Tab5:row10:col1', 'Tab5:row10:col2'])
-- unit_dimension_mismatch: 'Pre-washout nicotine dose (mg)' → Q310 (unit '[mass]' vs ontology '[time]') — route to review
-- NIL: refused to back-fill base 'prop_error' from footnote/prose loose number None (source ['Tab5:footnote']); the table cell was unparseable — needs review
+- dropped unlinked row (NIL): 'Pre-washout nicotine dose (mg)' — extend the ontology if this is a real PK parameter (source ['Tab5:row15:col1', 'Tab5:row15:col2'])
+- NIL: refused to back-fill base 'NIL' from footnote/prose loose number None (source ['Tab5:footnote']); the table cell was unparseable — needs review
 - dropped value-less row: 'IV'
 - dropped value-less row: 'Ka'
 - dropped value-less row: 'Krel'
@@ -105,12 +104,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on bioavai
 - dropped value-less row: 'cKa after buccal and sublingual administration, respectively'
 - dropped value-less row: 'dKa after 3 mg of Nicorette classic and 2 mg of Freshmint, respectively'
 - dropped value-less row: 'eFrsw after 2 and 4 mg, respectively'
-- NIL: refused to back-fill base 'kabs' from footnote/prose loose number None (source ['Tab5:footnote']); the table cell was unparseable — needs review
+- NIL: refused to back-fill base 't1/2ka ' from footnote/prose loose number None (source ['Tab5:footnote']); the table cell was unparseable — needs review
 - dropped value-less row: 'gAdditive on logit scale'
-- documentation only: 'Frdur1 × 16 h' → Q900 (equation variable) comes from ['Fig1:caption'], not from a located parameter table — not emitted as a model parameter
+- dropped unlinked row (NIL): 'Frdur1 × 16 h' — extend the ontology if this is a real PK parameter (source ['Fig1:caption'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=nicotine
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- status held at "Needs review" — not promoted
 - population split: 'mouth spray' subgroup of Olsson_2021 (paper reports 5 populations: chewing gum, estimate, inhaler, lozenge, mouth spray)
 - gap-filled Q61 (V) from Moore_2024's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
@@ -189,13 +186,13 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |
+| C0_has_structural_params | pass |  | 3 |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q306 | pass | 1 / [time] |  | ['Tab5:row7:col1', 'Tab5:row7:col2'] |
-| C5_dimension_Q310 | fail | [time] | mg ([mass]) | ['Tab5:row15:col1', 'Tab5:row15:col2'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Tab5:row5:col1'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Moore_2024:review'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Tab5:row4:col1', 'Tab5:row4:col2'] |
+| C5_unit_missing_Q3 | fail | [length] ** 3 / [time] / [mass] |  | ['Tab5:row11:col1', 'Tab5:row11:col2'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q61 | pass | volume within physiological range | 2.6 L | ['Moore_2024:review'] |
 
@@ -209,9 +206,20 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

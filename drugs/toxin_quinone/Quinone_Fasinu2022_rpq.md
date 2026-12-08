@@ -33,6 +33,8 @@ Fasinu PS, Chaurasiya ND, Dhammika Nanayakkara NP, Wang YH, Bandara Herath HMT, 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tlag_primaquine cmax_primaquine tmax_primaquine ct_primaquine auclast_primaquine t1_2z_primaquine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Lag time (h) | tlag | 0 | h |
@@ -41,6 +43,8 @@ Fasinu PS, Chaurasiya ND, Dhammika Nanayakkara NP, Wang YH, Bandara Herath HMT, 
 | Tlast (h) | Ct | 2 | h |
 | AUC0-last (µg h/mL) | AUClast | 0.64 | µg h/mL |
 | T1/2 (h) | t1/2z | 0.45 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_quinone/Quinone_Fasinu2022_rpq/Quinone_Fasinu2022_rpq_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -131,5 +135,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bquinone%5D%20Quinone_Fasinu2022_rpq&body=Drug%3A%20quinone%0ARecord%3A%20Quinone_Fasinu2022_rpq%0APaper%3A%20Fasinu_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_quinone/Quinone_Fasinu2022_rpq%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bquinone%5D%20Quinone_Fasinu2022_rpq&amp;body=Drug%3A%20quinone%0ARecord%3A%20Quinone_Fasinu2022_rpq%0APaper%3A%20Fasinu_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_quinone%2FQuinone_Fasinu2022_rpq%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 00:37 UTC</sub>

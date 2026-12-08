@@ -31,6 +31,8 @@ He L, Ke M, Wu W, Chen J, Guo G, Lin R et al. Application of Physiologically Bas
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kfm_10_11_dihydro_10_hydroxy_carbazepine_mhd mw_10_11_dihydro_10_hydroxy_carbazepine_mhd fu_10_11_dihydro_10_hydroxy_carbazepine_mhd clint_10_11_dihydro_10_hydroxy_carbazepine_mhd theta_q66_ugt1a9_10_11_dihydro_10_hydroxy_carbazepine_mhd theta_q1_ugt1a9_10_11_dihydro_10_hydroxy_carbazepine_mhd theta_clint_ugt1a9_10_11_dihydro_10_hydroxy_carbazepine_mhd theta_q66_ugt2b7_10_11_dihydro_10_hydroxy_carbazepine_mhd theta_q1_ugt2b7_10_11_dihydro_10_hydroxy_carbazepine_mhd theta_clint_ugt2b7_10_11_dihydro_10_hydroxy_carbazepine_mhd"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Kf,m | kfm | 0.75 | m |
@@ -43,6 +45,8 @@ He L, Ke M, Wu W, Chen J, Guo G, Lin R et al. Application of Physiologically Bas
 | theta_q66_ugt2b7 | theta_q66_ugt2b7 | 35.32 |  |
 | theta_q1_ugt2b7 | theta_q1_ugt2b7 | 3314 |  |
 | theta_clint_ugt2b7 | theta_clint_ugt2b7 | 5.66 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_oxcarbazepine/Oxcarbazepine_He2022_ex_vivo_cotyledon_perfusion/Oxcarbazepine_He2022_ex_vivo_cotyledon_perfusion_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -155,5 +159,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Boxcarbazepine%5D%20Oxcarbazepine_He2022_ex_vivo_cotyledon_perfusion&body=Drug%3A%20oxcarbazepine%0ARecord%3A%20Oxcarbazepine_He2022_ex_vivo_cotyledon_perfusion%0APaper%3A%20He_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_oxcarbazepine/Oxcarbazepine_He2022_ex_vivo_cotyledon_perfusion%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Boxcarbazepine%5D%20Oxcarbazepine_He2022_ex_vivo_cotyledon_perfusion&amp;body=Drug%3A%20oxcarbazepine%0ARecord%3A%20Oxcarbazepine_He2022_ex_vivo_cotyledon_perfusion%0APaper%3A%20He_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_oxcarbazepine%2FOxcarbazepine_He2022_ex_vivo_cotyledon_perfusion%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 12:12 UTC</sub>

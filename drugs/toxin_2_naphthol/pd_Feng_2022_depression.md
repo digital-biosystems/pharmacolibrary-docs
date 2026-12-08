@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> The record indicates a linear, proportional model where ln-transformed 2-hydroxynaphthalene concentrations are associated with a binary depression response, though the paper does not provide the full text or explicit mechanism details. No key potency or rate parameters (Imax, IC50, EC50, Emax, kin, kout, ke0, gamma) are stated in the available information.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Feng_2022`
 - **model family:** `linear`
 - **driver:** `not_resolved`

@@ -21,13 +21,21 @@ Fludarabine is a purine analogue antineoplastic agent used to treat certain bloo
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| fludarabine | parent | 285.235 | C10H12FN5O4 | DrugBank | [657237](https://pubchem.ncbi.nlm.nih.gov/compound/657237) | Ivaturi_2017, Varela-González-Aller_2025 |
+| fludarabine | parent | 285.235 | C10H12FN5O4 | DrugBank | [657237](https://pubchem.ncbi.nlm.nih.gov/compound/657237) | Chung_2016_PAGE, Ivaturi_2017, Varela-González-Aller_2025 |
+| F-ara-A | metabolite | — (mass units only) | — | — | — | — |
 | f-ara-ATP | metabolite | 525.172 | C10H15FN5O13P3 | PubChem | [22842095](https://pubchem.ncbi.nlm.nih.gov/compound/22842095) | Ivaturi_2017 |
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Chung_2016_PAGE · V1</text><circle cx="289.0" cy="30.0" r="4" fill="#ef6c00"><title>Chung_2016_PAGE · V1: 36.8 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Ivaturi_2017 · V1 ·/kg</text><circle cx="535.1" cy="46.0" r="4" fill="#ef6c00"><title>Ivaturi_2017 · V1 ·/kg: 938 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints pa…</sub> | [Chung_2016_PAGE_reference](drugs/drug_fludarabine/Fludarabine_Chung2016_reference.md) | — | 2-compartment (no model) | 3 | Hyewon Chung et al., Population pharmacokinetics of F-ara-A…, PAGE (2016) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T3_param_coverage</sub> | [Ivaturi_2017_reference](drugs/drug_fludarabine/Fludarabine_Ivaturi2017_reference.md) | model (no simulator) | 2-compartment general linear | 6 (+1 cov.) | Ivaturi V et al., Pharmacokinetics and Model-Based Dosing…, Biology of blood and marrow… (2017) | [10.1016/j.bbmt.2017.06.021](https://doi.org/10.1016/j.bbmt.2017.06.021) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Varela-González-Aller_2025_reference](drugs/drug_fludarabine/Fludarabine_VarelaGonzlezAller2025_reference.md) | — | 1-compartment (no model) | 1 | Varela-González-Aller J et al., Towards Personalized Lymphodepletion: A…, Pharmaceutics (2025) | [10.3390/pharmaceutics17121592](https://doi.org/10.3390/pharmaceutics17121592) |
 
@@ -35,6 +43,10 @@ Fludarabine is a purine analogue antineoplastic agent used to treat certain bloo
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Langenhorst_2017_PAGE_IR](drugs/drug_fludarabine/pd_Langenhorst_2017_PAGE_IR.md) | CD4+ T-cell reconstitution ← fludarabine AUC · time-to-event model | — | J.B. Langenhorst et al., High exposure to fludarabine in conditi…, PAGE (2017) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Langenhorst_2017_PAGE_OS](drugs/drug_fludarabine/pd_Langenhorst_2017_PAGE_OS.md) | overall survival ← fludarabine AUC · time-to-event model | — | J.B. Langenhorst et al., High exposure to fludarabine in conditi…, PAGE (2017) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Langenhorst_2018_PAGE_GF](drugs/drug_fludarabine/pd_Langenhorst_2018_PAGE_GF.md) | graft failure ← fludarabine · time-to-event model | — | J.B. Langenhorst et al., Cause-specific hazard models with marko…, PAGE (2018) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Langenhorst_2018_PAGE_NRM](drugs/drug_fludarabine/pd_Langenhorst_2018_PAGE_NRM.md) | non-relapse mortality ← fludarabine · time-to-event model | — | J.B. Langenhorst et al., Cause-specific hazard models with marko…, PAGE (2018) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Yang_2021_HBV_DNA](drugs/drug_fludarabine/pd_Yang_2021_HBV_DNA.md) | HBV progeny DNA ← fludarabine · direct Emax (saturable) effect | ▶ model + simulator | Yang J et al., A new high-content screening assay of t…, JHEP reports : innovation i… (2021) | [10.1016/j.jhepr.2021.100296](https://doi.org/10.1016/j.jhepr.2021.100296) |
 
 ## Pharmacogenomics (PGx)
@@ -62,28 +74,27 @@ Fludarabine is a purine analogue antineoplastic agent used to treat certain bloo
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 16:54 | 4:13 | 1/1/0 | 1/0/0 | 0/0/1 | 236,506/13,364 | einfracz / qwen3.8-27b | 23 | 9/15 | 20/3 | 0 |
+| 2026-12-07 18:59 | 0:58 | 2/1/0 | 5/0/0 | 0/0/1 | 11,877/7,375 | einfracz / qwen3.8-27b | 23 | 9/15 | 20/3 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 108 matched, 54 returned
-- **screened:** 3  ·  **relevant:** 3
-- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **screened:** 4  ·  **relevant:** 4
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Knebel_1998.pdf` | Knebel W et al., The pharmacokinetics and pharmacodynami…, Pharmacotherapy (1998) | popPK | 10 |  | [9855320](https://pubmed.ncbi.nlm.nih.gov/9855320) | The study reports quantitative pharmacokinetic parameters (clearance, volume of distribution, half-life) for fludarabine in humans directly in the text. |
-| `McCune_2015.pdf` | McCune JS et al., Population pharmacokinetic/dynamic mode…, Cancer chemotherapy and pha… (2015) | popPK | 9 | [10.1007/s00280-014-2618-2](https://doi.org/10.1007/s00280-014-2618-2) | [25374408](https://pubmed.ncbi.nlm.nih.gov/25374408) | The paper describes a population PK/PD model for fludarabine, but the specific numeric PK parameter values (CL, V, etc.) are not listed in the provided evidence, only PK parameters for the PD model are mentioned. |
+| `Chung_2016_PAGE.pdf` | Hyewon Chung et al., Population pharmacokinetics of F-ara-A…, PAGE (2016) | popPK | 10 |  |  | The study reports a population PK model for F-ara-A (the active metabolite of fludarabine) with explicit numeric values for CL, V1, V2, and Q provided in the text. |
 | `Takahashi_2022.pdf` | Takahashi T et al., Effects of cyclophosphamide related gen…, Cancer chemotherapy and pha… (2022) | pgx | 8 | [10.1007/s00280-021-04389-w](https://doi.org/10.1007/s00280-021-04389-w) | [35083501](https://www.ncbi.nlm.nih.gov/pubmed/35083501) | metadata signals extractable PGX data (ABCC4, PK/PD-context) |
 | `Vukovic_2020.pdf` | Vukovic V et al., Association of SLC28A3 Gene Expression…, Pathology oncology research… (2020) | pgx | 8 | [10.1007/s12253-019-00613-4](https://doi.org/10.1007/s12253-019-00613-4) | [30778771](https://www.ncbi.nlm.nih.gov/pubmed/30778771) | metadata signals extractable PGX data (SLC28A3, PK/PD-context) |
 | `Johnson_2013.pdf` | Johnson GG et al., CYP2B6*6 is an independent determinant…, Blood (2013) | pgx | 5 | [10.1182/blood-2013-07-516666](https://doi.org/10.1182/blood-2013-07-516666) | [24128861](https://www.ncbi.nlm.nih.gov/pubmed/24128861) | metadata signals extractable PGX data (CYP2B6*6) |
 
-<sub>queue written 2026-10-07 16:51 UTC</sub>
+<sub>queue written 2026-12-07 18:58 UTC</sub>
 
 ## Screened and excluded
 
@@ -108,6 +119,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Hao_2021 | not_relevant | 0 | 0 | The paper predicts busulfan drug-drug interactions and does not analyze a pharmacogenomic effect (gene variant) on a pharmacokinetic or pharmacodynamic parameter of fludarabine. |
 | PGx | Iacobucci_2013 | not_relevant | 1 | 0 | The study reports genetic associations with overall clinical response and toxicity outcomes, not changes in specific pharmacokinetic or pharmacodynamic parameters of fludarabine. |
 | PGx | Koike_2026 | not_relevant | 0 | 0 | The paper describes a conditioning regimen including fludarabine but reports pharmacokinetic data only for Treosulfan (comparing children vs. adults), not for fludarabine, and does not report pharmacogenomic effects. |
+| popPK | Langenhorst_2017_PAGE | irrelevant | 4 | 0 | The study describes a population PK model but only reports exposure metrics (AUC) and clinical outcomes, without providing the actual quantitative PK parameter estimates (CL, V, ka) in the text. |
 | popPK | Larráyoz_2006 | irrelevant | 0 | 0 | The study characterizes a transporter in vitro (Xenopus oocytes) and reports transport kinetics (affinity/current), not in vivo pharmacokinetic parameters (CL, V, T1/2) for fludarabine. |
 | PD | Larráyoz_2006 | not_relevant | 0 | 0 | The paper reports transporter kinetics (K0.5, Imax) for fludarabine in oocytes, which is a pharmacokinetic/transport mechanism study, not a pharmacodynamic exposure-response or dose-response relationship for a biological effect. |
 | PGx | Law_2012 | not_relevant | 0 | 0 | The study evaluates the safety and efficacy of a transplant conditioning regimen and does not investigate the effect of gene variants on fludarabine pharmacokinetics or pharmacodynamics. |
@@ -139,4 +151,4 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfludarabine%5D&amp;body=Drug%3A%20fludarabine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fludarabine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 16:51 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 18:58 UTC</sub>

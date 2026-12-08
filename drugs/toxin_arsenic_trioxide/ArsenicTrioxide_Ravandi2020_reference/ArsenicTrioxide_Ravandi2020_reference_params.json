@@ -11,6 +11,14 @@
   10.0,
   15.0
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Ravandi_2020:other_prose",
+    "value_si": 2.4999999999999998e-05
+   }
+  ]
+ },
  "parameters": {
   "A[1]": 1.0,
   "Tb[1]": 259200.0,

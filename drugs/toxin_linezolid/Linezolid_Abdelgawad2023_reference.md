@@ -29,6 +29,8 @@ Abdelgawad N, Wasserman S, Abdelwahab MT, Davis A, Stek C, Wiesner L et al. Line
 <figure class="pk-models-diagram"><img src="drugs/toxin_linezolid/Linezolid_Abdelgawad2023_reference/Linezolid_Abdelgawad2023_reference.svg" alt="Linezolid_Abdelgawad2023_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_linezolid km_linezolid v_linezolid fab_linezolid mtt_linezolid n_transit_linezolid kabs_linezolid kp_linezolid"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Maximal clearance, CLmax (L/h) b | CL | 7.25 | L/h |
@@ -39,6 +41,8 @@ Abdelgawad N, Wasserman S, Abdelwahab MT, Davis A, Stek C, Wiesner L et al. Line
 | No. of absorption transit compartments, NN (.) | n_transit | 5.68 |  |
 | Absorption rate constant, ka (h-1) | kabs | 1.21 | h-1 |
 | Maximal pseudo-partition coefficient to CSF, PPCmax (.) | Kp | 0.365 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_linezolid/Linezolid_Abdelgawad2023_reference/Linezolid_Abdelgawad2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -146,6 +150,7 @@ Abdelgawad N, Wasserman S, Abdelwahab MT, Davis A, Stek C, Wiesner L et al. Line
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_linezolid/Linezolid_Abdelgawad2023_reference/Linezolid_Abdelgawad2023_reference_matlab_simbio.zip" download>Linezolid_Abdelgawad2023_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_linezolid/Linezolid_Abdelgawad2023_reference/Linezolid_Abdelgawad2023_reference_sbml.zip" download>Linezolid_Abdelgawad2023_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_linezolid/Linezolid_Abdelgawad2023_reference/Linezolid_Abdelgawad2023_reference_cellml.zip" download>Linezolid_Abdelgawad2023_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -203,5 +208,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blinezolid%5D%20Linezolid_Abdelgawad2023_reference&body=Drug%3A%20linezolid%0ARecord%3A%20Linezolid_Abdelgawad2023_reference%0APaper%3A%20Abdelgawad_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_linezolid/Linezolid_Abdelgawad2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blinezolid%5D%20Linezolid_Abdelgawad2023_reference&amp;body=Drug%3A%20linezolid%0ARecord%3A%20Linezolid_Abdelgawad2023_reference%0APaper%3A%20Abdelgawad_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_linezolid%2FLinezolid_Abdelgawad2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 09:45 UTC</sub>

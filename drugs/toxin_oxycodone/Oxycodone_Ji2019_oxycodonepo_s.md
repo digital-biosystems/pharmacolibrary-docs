@@ -29,6 +29,8 @@ Ji B, Liu S, Xue Y, He X, Man VH, Xie XQ et al. Prediction of Drug-Drug Interact
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_oxycodone k12_oxycodone fu_oxycodone kabs_oxycodone fab_oxycodone clint_oxycodone clr_oxycodone v_oxycodone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Molecular weight (g/mol) | MW | 315.36 | g/mol |
@@ -39,6 +41,8 @@ Ji B, Liu S, Xue Y, He X, Man VH, Xie XQ et al. Prediction of Drug-Drug Interact
 | rhCYP3A4 Clint(µL/min/pmol) | CLint | 0.055 | µL/min/pmol |
 | CLR (L/h) | CLR | 8.1 | L/h |
 | volume of distribution of oxycodone | V | 2.0 | L/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_oxycodone/Oxycodone_Ji2019_oxycodonepo_s/Oxycodone_Ji2019_oxycodonepo_s_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -176,5 +180,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Boxycodone%5D%20Oxycodone_Ji2019_oxycodonepo_s&body=Drug%3A%20oxycodone%0ARecord%3A%20Oxycodone_Ji2019_oxycodonepo_s%0APaper%3A%20Ji_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_oxycodone/Oxycodone_Ji2019_oxycodonepo_s%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Boxycodone%5D%20Oxycodone_Ji2019_oxycodonepo_s&amp;body=Drug%3A%20oxycodone%0ARecord%3A%20Oxycodone_Ji2019_oxycodonepo_s%0APaper%3A%20Ji_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_oxycodone%2FOxycodone_Ji2019_oxycodonepo_s%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 12:58 UTC</sub>

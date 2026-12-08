@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> Epinephrine stimulates the zero-order production rate of plasma lactate (LAC) via a direct Emax-like mechanism linked to glycolysis, with the baseline lactate level (LAC0) estimated at 1.23 mmol⋅L-1 and an elimination rate constant (kLAC) reported without a specific numeric value in the provided excerpts.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Oualha_2014`
 - **model family:** `disease_progression`
 - **driver:** `not_resolved`

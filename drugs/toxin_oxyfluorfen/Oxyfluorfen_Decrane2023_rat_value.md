@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The oxyfluorfen model was rejected because the intercompartmental clearance parameter between central and second peripheral compartments has a mass concentration unit (mg/L) incompatible with clearance dimensions.
 
 <div class="pk-model-meta" hidden drug="Oxyfluorfen" model-id="Oxyfluorfen_Decrane2023_rat_value" status="rejected" stale="false" population="rat and human (computational model)" measured-compound="Oxyfluorfen" parameterization="mechanistic" topology="retention"></div>
 
@@ -58,9 +58,13 @@ Decrane R, Stoker T, Murr A, Ford J, El-Masri H. Cross species extrapolation of 
 
 ### Reviewer guidance
 
+**The oxyfluorfen model was rejected because the intercompartmental clearance parameter between central and second peripheral compartments has a mass concentration unit (mg/L) incompatible with clearance dimensions.**
+
+The record lists this structural parameter with a value of 1.95 in unitless terms, but a related parameter is flagged as having units of mg/L. This concentration unit dimensionally conflicts with the required clearance dimension of volume per time. Consequently, the model structure cannot be resolved for simulation. Extracted — oxyfluorfen: kabs 0.00376 1/hr, FR 0.228 Unitless, kmet 0.0651 1/hr, Q 0.00126 mg/L, Q3 1.95 Unitless, kel 0.0851 1/hr.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of fr: this record has 0.228, the second reading none; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;emtricitabine&quot;,&quot;href&quot;:&quot;drugs/drug_emtricitabine/&quot;},{&quot;label&quot;:&quot;Chen_2016 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Emtricitabine_Valade2014_reference&quot;,&quot;label&quot;:&quot;Valade_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Emtricitabine_Valade2014_reference&quot;,&quot;label&quot;:&quot;Valade_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Emtricitabine_Valade2014_reference&quot;,&quot;label&quot;:&quot;Valade_2014_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Kfm has no unit; the model does not reproduce the paper's terminal half-life (model/paper ratio 0.0185).
+> The model does not reproduce the paper's terminal half-life (model/paper ratio 0.0026); parameter(s) whose unit cannot belong to their code left out: 'R (%)' 16.0 % ≠ Q307.
 
 <div class="pk-model-meta" hidden drug="emtricitabine" model-id="Emtricitabine_Chen2016_reference" status="needs_review" stale="false" population="HIV-positive and HIV-negative subjects" measured-compound="emtricitabine" parameterization="apparent" topology="general_linear"></div>
 
@@ -19,7 +19,7 @@ Chen X, Seifert SM, Castillo-Mancilla JR, Bushman LR, Zheng JH, Kiser JJ et al. 
 
 **Population:** HIV-positive and HIV-negative subjects · condition HIV infection/PrEP · age group adult · n = 40.
 
-**Dosing:** 200, 300, 600 mg, oral, multiple, every 24 h.
+**Dosing:** 200, 300 mg, oral, multiple, every 24 h.
 
 **Dosed compound ≠ measured compound:** dosed TDF/FTC, measured emtricitabine.
 
@@ -27,25 +27,24 @@ Chen X, Seifert SM, Castillo-Mancilla JR, Bushman LR, Zheng JH, Kiser JJ et al. 
 
 **Structure:** general linear; no model was built for this record.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 8 extracted, plus 1 covariate effect.  
+**Parameters:** 8 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_emtricitabine v1_f_emtricitabine cl_f_emtricitabine v2_f_emtricitabine q_f_emtricitabine kfm_emtricitabine kel_emtricitabine kfm_ftc_triphosphate theta_v1_f_sex_emtricitabine"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_emtricitabine v1_f_emtricitabine cl_f_emtricitabine v2_f_emtricitabine q_f_emtricitabine kfm_tfv_diphosphate kel_tfv_diphosphate kfm_ftc_triphosphate"></div>
 
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
-| Ka (day-1) | kabs | 13.8 | day-1 |  |
-| Vc/F (L) | V1/F | 5.91 | L | 0.288 (None% RSE) |
-| CL/F (L/day) | CL/F | 3.98 | L/day | 0.117 (None% RSE) |
-| Vp/F (L) | V2/F | 13.5 | L | 0.0335 (None% RSE) |
-| Q/F (L/day) | Q/F | 8.94 | L/day | 0.0693 (None% RSE) |
-| Kf (day-1) | kfm | 9.52 | day-1 | 0.238 (None% RSE) |
-| Kel (day-1) | kel | 4.89 | day-1 | 0.316 (None% RSE) |
-| HIV on Kf (Linear) | kfm | 26.9 | Linear |  |
-| theta_v1_f_sex | theta_v1_f_sex | 35.9 |  |  |
+| Ka (day-1) | kabs | 55.7 | day-1 |  |
+| Vc/F (L) | V1/F | 99.4 | L | 0.288 (None% RSE) |
+| CL/F (L/day) | CL/F | 482 | L/day | 0.117 (None% RSE) |
+| Vp/F (L) | V2/F | 166 | L | 0.0335 (None% RSE) |
+| Q/F (L/day) | Q/F | 141 | L/day | 0.0693 (None% RSE) |
+| Kf (day-1) | kfm | 41.6 | day-1 | 0.238 (None% RSE) |
+| Kel (day-1) | kel | 1.6 | day-1 | 0.316 (None% RSE) |
+| HIV on Kf (Linear) | kfm | 31.3 | 1/h |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_emtricitabine/Emtricitabine_Chen2016_reference/Emtricitabine_Chen2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -61,27 +60,26 @@ Chen X, Seifert SM, Castillo-Mancilla JR, Bushman LR, Zheng JH, Kiser JJ et al. 
 
 ### Reviewer guidance
 
-**Kfm has no unit; the model does not reproduce the paper's terminal half-life (model/paper ratio 0.0185).**
+**The model does not reproduce the paper's terminal half-life (model/paper ratio 0.0026); parameter(s) whose unit cannot belong to their code left out: 'R (%)' 16.0 % ≠ Q307.**
 
-Without a unit the value cannot be converted, so the model cannot use it. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (kfm), so that value has no SI equivalent. Extracted — emtricitabine: kabs 13.8 day-1, V1/F 5.91 L, CL/F 3.98 L/day, V2/F 13.5 L, Q/F 8.94 L/day, kfm 9.52 day-1, kel 4.89 day-1; FTC-triphosphate: kfm 26.9 Linear.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — emtricitabine: kabs 55.7 day-1, V1/F 99.4 L, CL/F 482 L/day, V2/F 166 L, Q/F 141 L/day; TFV-diphosphate: kfm 41.6 day-1, kel 1.6 day-1; FTC-triphosphate: kfm 31.3 1/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has TDF/FTC, the second reading emtricitabine; it also differs on 20 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source | IIV |
 |---|---|---|---|---|---|---|---|---|---|
-| Ka (day-1) | `Q49` · kabs | 13.8 | day-1 | 0.0001597 | 1/s | 1/d | exact (1) | pone.0165505.t001:row4:col1, pone.0165505.t001:row4:col2, pone.0165505.t001:row27:col1, pone.0165505.t001:row27:col2 |  |
-| Vc/F (L) | `Q290` · V1/F | 5.91 | L | 0.00591 | m3 | l | exact (1) | pone.0165505.t001:row5:col1, pone.0165505.t001:row5:col2, pone.0165505.t001:row28:col1, pone.0165505.t001:row28:col2 | 0.288 (None% RSE) |
-| CL/F (L/day) | `Q27` · CL/F | 3.98 | L/day | 4.606e-08 | m3/s | l/d | exact (1) | pone.0165505.t001:row6:col1, pone.0165505.t001:row6:col2, pone.0165505.t001:row29:col1, pone.0165505.t001:row29:col2 | 0.117 (None% RSE) |
-| Vp/F (L) | `Q82` · V2/F | 13.5 | L | 0.0135 | m3 | l | exact (1) | pone.0165505.t001:row7:col1, pone.0165505.t001:row7:col2, pone.0165505.t001:row30:col1, pone.0165505.t001:row30:col2 | 0.0335 (None% RSE) |
-| Q/F (L/day) | `Q69` · Q/F | 8.94 | L/day | 1.035e-07 | m3/s | l/d | exact (1) | pone.0165505.t001:row8:col1, pone.0165505.t001:row8:col2, pone.0165505.t001:row31:col1, pone.0165505.t001:row31:col2 | 0.0693 (None% RSE) |
-| Kf (day-1) | `Q305` · kfm | 9.52 | day-1 | 0.0001102 | 1/s | 1/d | exact (1) | pone.0165505.t001:row11:col1, pone.0165505.t001:row11:col2, pone.0165505.t001:row35:col1, pone.0165505.t001:row35:col2 | 0.238 (None% RSE) |
-| Kel (day-1) | `Q47` · kel | 4.89 | day-1 | 5.66e-05 | 1/s | 1/d | exact (1) | pone.0165505.t001:row13:col1, pone.0165505.t001:row13:col2, pone.0165505.t001:row37:col1, pone.0165505.t001:row37:col2 | 0.316 (None% RSE) |
-| HIV on Kf (Linear) | `Q305` · kfm | 26.9 | Linear |  |  | l·inear | llm_confirmed (0.6) | pone.0165505.t001:row39:col1, pone.0165505.t001:row39:col2 |  |
-| theta_v1_f_sex | `Q900` · theta_v1_f_sex | 35.9 |  |  |  |  |  | pone.0165505.t001:row32:col1, pone.0165505.t001:row32:col2 |  |
+| Ka (day-1) | `Q49` · kabs | 55.7 | day-1 | 0.0006447 | 1/s | 1/d | exact (1) | pone.0165505.t001:row4:col1, pone.0165505.t001:row4:col2, pone.0165505.t001:row27:col1, pone.0165505.t001:row27:col2 |  |
+| Vc/F (L) | `Q290` · V1/F | 99.4 | L | 0.0994 | m3 | l | exact (1) | pone.0165505.t001:row5:col1, pone.0165505.t001:row5:col2, pone.0165505.t001:row28:col1, pone.0165505.t001:row28:col2 | 0.288 (None% RSE) |
+| CL/F (L/day) | `Q27` · CL/F | 482 | L/day | 5.579e-06 | m3/s | l/d | exact (1) | pone.0165505.t001:row6:col1, pone.0165505.t001:row6:col2, pone.0165505.t001:row29:col1, pone.0165505.t001:row29:col2 | 0.117 (None% RSE) |
+| Vp/F (L) | `Q82` · V2/F | 166 | L | 0.166 | m3 | l | exact (1) | pone.0165505.t001:row7:col1, pone.0165505.t001:row7:col2, pone.0165505.t001:row30:col1, pone.0165505.t001:row30:col2 | 0.0335 (None% RSE) |
+| Q/F (L/day) | `Q69` · Q/F | 141 | L/day | 1.632e-06 | m3/s | l/d | exact (1) | pone.0165505.t001:row8:col1, pone.0165505.t001:row8:col2, pone.0165505.t001:row31:col1, pone.0165505.t001:row31:col2 | 0.0693 (None% RSE) |
+| Kf (day-1) | `Q305` · kfm | 41.6 | day-1 | 0.0004815 | 1/s | 1/d | exact (1) | pone.0165505.t001:row11:col1, pone.0165505.t001:row11:col2, pone.0165505.t001:row35:col1, pone.0165505.t001:row35:col2 | 0.238 (None% RSE) |
+| Kel (day-1) | `Q47` · kel | 1.6 | day-1 | 1.852e-05 | 1/s | 1/d | exact (1) | pone.0165505.t001:row13:col1, pone.0165505.t001:row13:col2, pone.0165505.t001:row37:col1, pone.0165505.t001:row37:col2 | 0.316 (None% RSE) |
+| HIV on Kf (Linear) | `Q305` · kfm | 31.3 | 1/h | 0.008694 | 1/s | 1/h | llm_confirmed (0.6) | pone.0165505.t001:row39:col1, pone.0165505.t001:row39:col2 |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -103,20 +101,22 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - table section iiv: 'Vp/F (L)' routed out of structural estimates ('Interindividual Variability')
 - table section iiv: 'EC50_FTC-TP (fmol/106cells)' routed out of structural estimates ('Interindividual Variability')
 - dropped unlinked row (NIL): 'SC50_TFV' — extend the ontology if this is a real PK parameter (source ['pone.0165505.t001:row12:col1', 'pone.0165505.t001:row12:col2'])
-- dropped PD-category row 'R (%)' → Q336 (R0, category G13) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['pone.0165505.t001:row14:col1', 'pone.0165505.t001:row14:col2', 'pone.0165505.t001:row38:col1', 'pone.0165505.t001:row38:col2'])
+- unit_dimension_mismatch: 'R (%)' → Q307 (unit 'dimensionless' vs ontology '[mass] / [time]') — route to review
+- 'R (%)' left out of the parameters: its unit '%' cannot be Q307 (R1) — see dimension_conflicts
 - dropped PD-category row 'R0 (fmol/106cells)' → Q336 (R0, category G13) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['pone.0165505.t001:row17:col1', 'pone.0165505.t001:row17:col2', 'pone.0165505.t001:row21:col1', 'pone.0165505.t001:row21:col2', 'pone.0165505.t001:row42:col1', 'pone.0165505.t001:row42:col2', 'pone.0165505.t001:row46:col1', 'pone.0165505.t001:row46:col2'])
 - dropped PD-category row 'EC50,TFV-DP (fmol/106cells)' → Q321 (EC50, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['pone.0165505.t001:row18:col1', 'pone.0165505.t001:row18:col2', 'pone.0165505.t001:row22:col1', 'pone.0165505.t001:row22:col2'])
 - dropped PD-category row 'gamma' → Q325 (Hill, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['pone.0165505.t001:row23:col1', 'pone.0165505.t001:row23:col2'])
+- dropped unlinked row (NIL): 'Sex on Vc/F (linear)' — extend the ontology if this is a real PK parameter (source ['pone.0165505.t001:row32:col1', 'pone.0165505.t001:row32:col2'])
 - dropped unlinked row (NIL): 'SC50_FTC' — extend the ontology if this is a real PK parameter (source ['pone.0165505.t001:row36:col1', 'pone.0165505.t001:row36:col2'])
 - unit_dimension_unknown: 'Linear' (kfm)
 - dropped PD-category row 'EC50_FTC-TP (fmol/106cells)' → Q321 (EC50, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['pone.0165505.t001:row43:col1', 'pone.0165505.t001:row43:col2', 'pone.0165505.t001:row47:col1', 'pone.0165505.t001:row47:col2'])
+- implicit units: 'HIV on Kf (Linear)' → 1/h (from the popPK convention: 'The parameter Kf is identified as a first-order rate constant governing formation (kfm). In population pharmacokinetic m')
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=emtricitabine
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - topology: 2 first-order transfer(s) across 8 compounds → general_linear
 - template fit: PK_3M_9C — formed from central; parent 2, metabolites [0, 0]
-- status held at "Needs review" — not promoted
-- row roles (LLM): model_class=compartmental; 18/18 row label(s) assigned, 48 linked by role; re-tagged parent→TFV-diphosphate ×7, parent→FTC-triphosphate ×12
-- molar mass: LLM call failed (RateLimitError) — metabolites left in mass units
+- row roles (LLM): model_class=compartmental; 18/18 row label(s) assigned, 58 linked by role; re-tagged parent→TFV-diphosphate ×51, parent→FTC-triphosphate ×14
+- molar mass: no plausible PubChem entry for 'FTC-triphosphate' ('FTC-triphosphate') — left in mass units
+- molar mass: no plausible PubChem entry for 'TFV-diphosphate' ('TFV-diphosphate') — left in mass units
 - molar mass: none found for 'FTC-triphosphate' — its concentrations stay mass-only
 - molar mass: none found for 'TFV-diphosphate' — its concentrations stay mass-only
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
@@ -284,21 +284,20 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 8 |  |  |  |
 | C0b_disposition_core | pass |  |  |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |  |  |
-| C1_half_life_beta | fail | 55.6 | 1.029 | 0.0185 | 0.25 | reported t½β |
-| C2_reference | pass |  |  |  |  |  |
+| C1_half_life_beta | fail | 55.6 | 0.143 | 0.0026 | 0.25 | reported t½β |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  |  |  | ['pone.0165505.t001:row6:col1', 'pone.0165505.t001:row6:col2', 'pone.0165505.t001:row29:col1', 'pone.0165505.t001:row29:col2'] |
 | C5_dimension_Q290 | pass | [length] ** 3 |  |  |  | ['pone.0165505.t001:row5:col1', 'pone.0165505.t001:row5:col2', 'pone.0165505.t001:row28:col1', 'pone.0165505.t001:row28:col2'] |
 | C5_dimension_Q305 | pass | 1 / [time] |  |  |  | ['pone.0165505.t001:row11:col1', 'pone.0165505.t001:row11:col2', 'pone.0165505.t001:row35:col1', 'pone.0165505.t001:row35:col2'] |
+| C5_dimension_Q305 | pass | 1 / [time] |  |  |  | ['pone.0165505.t001:row39:col1', 'pone.0165505.t001:row39:col2'] |
 | C5_dimension_Q47 | pass | 1 / [time] |  |  |  | ['pone.0165505.t001:row13:col1', 'pone.0165505.t001:row13:col2', 'pone.0165505.t001:row37:col1', 'pone.0165505.t001:row37:col2'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  |  |  | ['pone.0165505.t001:row4:col1', 'pone.0165505.t001:row4:col2', 'pone.0165505.t001:row27:col1', 'pone.0165505.t001:row27:col2'] |
 | C5_dimension_Q69 | pass | [length] ** 3 / [time] |  |  |  | ['pone.0165505.t001:row8:col1', 'pone.0165505.t001:row8:col2', 'pone.0165505.t001:row31:col1', 'pone.0165505.t001:row31:col2'] |
 | C5_dimension_Q82 | pass | [length] ** 3 |  |  |  | ['pone.0165505.t001:row7:col1', 'pone.0165505.t001:row7:col2', 'pone.0165505.t001:row30:col1', 'pone.0165505.t001:row30:col2'] |
-| C5_unit_missing_Q305 | fail | 1 / [time] | Linear |  |  | ['pone.0165505.t001:row39:col1', 'pone.0165505.t001:row39:col2'] |
 | C7_apparent_coherence | pass |  |  |  |  |  |
 | C8_topology | pass |  |  |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 0.166 L/h |  |  | ['pone.0165505.t001:row6:col1', 'pone.0165505.t001:row6:col2', 'pone.0165505.t001:row29:col1', 'pone.0165505.t001:row29:col2'] |
-| C9_phys_window_Q290 | pass | volume within physiological range | 5.91 L |  |  | ['pone.0165505.t001:row5:col1', 'pone.0165505.t001:row5:col2', 'pone.0165505.t001:row28:col1', 'pone.0165505.t001:row28:col2'] |
-| C9_phys_window_Q82 | pass | volume within physiological range | 13.5 L |  |  | ['pone.0165505.t001:row7:col1', 'pone.0165505.t001:row7:col2', 'pone.0165505.t001:row30:col1', 'pone.0165505.t001:row30:col2'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 20.1 L/h |  |  | ['pone.0165505.t001:row6:col1', 'pone.0165505.t001:row6:col2', 'pone.0165505.t001:row29:col1', 'pone.0165505.t001:row29:col2'] |
+| C9_phys_window_Q290 | pass | volume within physiological range | 99.4 L |  |  | ['pone.0165505.t001:row5:col1', 'pone.0165505.t001:row5:col2', 'pone.0165505.t001:row28:col1', 'pone.0165505.t001:row28:col2'] |
+| C9_phys_window_Q82 | pass | volume within physiological range | 166 L |  |  | ['pone.0165505.t001:row7:col1', 'pone.0165505.t001:row7:col2', 'pone.0165505.t001:row30:col1', 'pone.0165505.t001:row30:col2'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -320,6 +319,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

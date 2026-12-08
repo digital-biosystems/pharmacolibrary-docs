@@ -29,12 +29,16 @@ Strum WB, Hanstein WG. Pharmacokinetics of 5-methyltetrahydrofolate. Research co
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2_5_methyltetrahydrofolate t1_2_5_methyltetrahydrofolate_2 cl_5_methyltetrahydrofolate v_5_methyltetrahydrofolate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 alpha | t1/2α | 23.5 | min |
 | t1/2 beta | t1/2β | 8.5 | hr |
 | CL | CL | 19.71 | (mL/h) |
 | Vd | V | 26.73 | (mL) |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_folic_acid/FolicAcid_Strum1978_reference/FolicAcid_Strum1978_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -124,5 +128,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfolic_acid%5D%20FolicAcid_Strum1978_reference&body=Drug%3A%20folic_acid%0ARecord%3A%20FolicAcid_Strum1978_reference%0APaper%3A%20Strum_1978%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_folic_acid/FolicAcid_Strum1978_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfolic_acid%5D%20FolicAcid_Strum1978_reference&amp;body=Drug%3A%20folic_acid%0ARecord%3A%20FolicAcid_Strum1978_reference%0APaper%3A%20Strum_1978%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_folic_acid%2FFolicAcid_Strum1978_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-19 02:51 UTC</sub>

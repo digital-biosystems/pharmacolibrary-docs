@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N06A&quot;,&quot;href&quot;:&quot;atc/N06A.md&quot;},{&quot;label&quot;:&quot;levomilnacipran&quot;,&quot;href&quot;:&quot;drugs/drug_levomilnacipran/&quot;},{&quot;label&quot;:&quot;Chun_2025 \u00b7 PD pain&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Levomilnacipran_Carrothers2013_reference&quot;,&quot;label&quot;:&quot;Carrothers_2013_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_levomilnacipran/Levomilnacipran_Carrothers2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # pain — PD  <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--neutral" title="gpt-oss-120b re-read this paper but extracted nothing for this record — no evidence for or against it. Primary extraction retained.">cross-check: no answer</span>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevomilnacipran%5D%20pd_Chun_2025_pain&body=Drug%3A%20levomilnacipran%0ARecord%3A%20pd_Chun_2025_pain%0APaper%3A%20Chun_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_levomilnacipran/pd_Chun_2025_pain%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevomilnacipran%5D%20pd_Chun_2025_pain&amp;body=Drug%3A%20levomilnacipran%0ARecord%3A%20pd_Chun_2025_pain%0APaper%3A%20Chun_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levomilnacipran%2Fpd_Chun_2025_pain%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [levomilnacipran](drugs/drug_levomilnacipran/)</sub>

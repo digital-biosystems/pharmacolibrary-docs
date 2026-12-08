@@ -20,12 +20,13 @@ Grazoprevir is a protease inhibitor used to treat hepatitis C. It is taken orall
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| grazoprevir | parent | 766.903 | C38H50N6O9S | DrugBank | [44603531](https://pubchem.ncbi.nlm.nih.gov/compound/44603531) | Caro_2019 |
+| grazoprevir | parent | 766.903 | C38H50N6O9S | DrugBank | [44603531](https://pubchem.ncbi.nlm.nih.gov/compound/44603531) | Caro_2019, Yoshikado_2025 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states is_liver1, is_liver2, is_liver3, is_li…</sub> | [Yoshikado_2025_nlmixr2lib_pbpk](drugs/drug_grazoprevir/Grazoprevir_Yoshikado2025_nlmixr2lib_pbpk.md) | — | nonlinear / manual (no model) | 0 | Yoshikado (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="not_reviewed" data-sim="no"></span><span class="pk-badge pk-badge--neutral">not_reviewed</span> | [Gonzalez-Peralta_2023_age_cohort_1_12_to_18_y_mini_expanded](drugs/drug_grazoprevir/Grazoprevir_GonzalezPeralta2023_age_cohort_1_12_to_18_y_mini.md) | — | 1-compartment (no model) | 0 | Gonzalez-Peralta RP et al., Elbasvir/grazoprevir in children aged 3…, Hepatology communications (2023) | [10.1097/HC9.0000000000000031](https://doi.org/10.1097/HC9.0000000000000031) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="not_reviewed" data-sim="no"></span><span class="pk-badge pk-badge--neutral">not_reviewed</span> | [↳ age_cohort_2_7_to_12_y_mini_expanded](drugs/drug_grazoprevir/Grazoprevir_GonzalezPeralta2023_age_cohort_2_7_to_12_y_mini.md) | — | 1-compartment (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ age_cohort_3_3_to_7_y_mini_expanded](drugs/drug_grazoprevir/Grazoprevir_GonzalezPeralta2023_age_cohort_3_3_to_7_y_mini_e.md) | — | 1-compartment (no model) | 0 |  |  |
@@ -36,6 +37,23 @@ Grazoprevir is a protease inhibitor used to treat hepatitis C. It is taken orall
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Gammeltoft_2021_SARS_CoV_2_spike_protein_positive_cells](drugs/drug_grazoprevir/pd_Gammeltoft_2021_SARS_CoV_2_spike_protein_positive_cells.md) | SARS-CoV-2 spike protein-positive cells biomarker turnover ← grazoprevir | — | Gammeltoft KA et al., Hepatitis C Virus Protease Inhibitors S…, Antimicrobial agents and ch… (2021) | [10.1128/AAC.02680-20](https://doi.org/10.1128/AAC.02680-20) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=grazoprevir).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate | DrugBank actor |
+| distribution | blood | `ALB` substrate, `ORM1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate | DrugBank actor |
+| metabolism | liver | `CYP3A4` inhibitor/substrate, `SLCO1B1` substrate, `SLCO1B3` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate | DrugBank actor |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,14 +67,24 @@ Grazoprevir is a protease inhibitor used to treat hepatitis C. It is taken orall
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 22:35 | 0:05 | 0/2/2 | 1/0/0 | 0/0/0 | 1,678/158 | einfracz / qwen3.8-27b | 25 | 2/21 | 25/0 | 0 |
+| 2026-12-08 00:43 | 0:00 | 1/2/2 | 1/0/0 | 0/0/0 | 2,517/34 | einfracz / qwen3.8-27b | 25 | 2/21 | 25/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 195 matched, 87 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 4  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 5  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Caro_2016_PAGE.pdf` | Luzelena Caro et al., Population Pharmacokinetics Modeling Ch…, PAGE (2016) | popPK | 10 |  |  | The paper describes a population PK model for grazoprevir, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract/text evidence. |
+
+<sub>queue written 2026-12-07 19:00 UTC</sub>
 
 ## Screened and excluded
 
@@ -74,6 +102,7 @@ Grazoprevir is a protease inhibitor used to treat hepatitis C. It is taken orall
 | PGx | Asante-Appiah_2019 | not_relevant | 1 | 1 | The paper reports pharmacodynamic resistance to elbasvir and mentions grazoprevir only as a suppressive agent in vitro, without reporting pharmacogenomic effects on the PK or PD parameters of grazoprevir itself. |
 | popPK | Asselah_2020 | irrelevant | 0 | 0 | The paper reports clinical efficacy (SVR rates) and safety, not pharmacokinetic parameters. |
 | PGx | Asselah_2020 | not_relevant | 0 | 0 | The paper reports the efficacy of the drug regimen based on HCV genotype, not the effect of a human host pharmacogenomic variant on the drug's PK or PD parameters. |
+| popPK | Caro_2016_PAGE | relevant | 10 | 0 | The paper describes a population PK model for grazoprevir, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract/text evidence. |
 | popPK | Caro_2017 | relevant | 8 | 2 | Study reports PK of grazoprevir in humans with hepatic impairment but only provides relative AUC fold-changes, not absolute CL, V, ka, or half-life values. |
 | PGx | Caro_2017 | not_relevant | 0 | 0 | The study investigates the effect of hepatic impairment (a clinical phenotype) on pharmacokinetics, not the effect of a specific gene variant or genotype (pharmacogenomics). |
 | PGx | Caro_2019 | not_relevant | 0 | 0 | The paper investigates pharmacokinetics in renal impairment (a physiological condition) rather than the effect of a specific gene variant or genotype. |
@@ -102,6 +131,7 @@ Grazoprevir is a protease inhibitor used to treat hepatitis C. It is taken orall
 | popPK | Gane_2017 | irrelevant | 0 | 0 | The study reports virologic efficacy and resistance profiles for an HCV treatment regimen, not pharmacokinetic parameters. |
 | PGx | Gane_2017 | not_relevant | 0 | 0 | The paper reports clinical efficacy and resistance profiles for HCV genotype 3 patients but does not analyze how host gene variants affect the pharmacokinetics or pharmacodynamics of grazoprevir. |
 | popPK | Gane_2019 | irrelevant | 0 | 0 | This human study reports pharmacokinetics for glecaprevir and pibrentasvir, not grazoprevir. |
+| popPK | Gao_2018_PAGE_2 | irrelevant | 0 | 0 | The study focuses on viral dynamics and efficacy modeling, not the pharmacokinetic disposition parameters (CL, V, ka) of grazoprevir. |
 | popPK | Gentile_2016 | irrelevant | 0 | 0 | This is a narrative review of direct-acting antivirals without original quantitative pharmacokinetic data for grazoprevir. |
 | PGx | Gentile_2016 | not_relevant | 0 | 0 | The paper is a general review of direct-acting antivirals in development and does not report specific pharmacogenomic effects on the pharmacokinetics or pharmacodynamics of grazoprevir. |
 | PGx | Gonzalez-Peralta_2023 | not_relevant | 0 | 0 | The study focuses on age-based pharmacokinetic modeling in children and does not report on genetic variants or genotypes. |
@@ -179,5 +209,5 @@ Grazoprevir is a protease inhibitor used to treat hepatitis C. It is taken orall
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bgrazoprevir%5D&body=Drug%3A%20grazoprevir%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_grazoprevir/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgrazoprevir%5D&amp;body=Drug%3A%20grazoprevir%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_grazoprevir%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-23 22:29 UTC</sub>

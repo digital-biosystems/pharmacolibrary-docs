@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> A 2.76-point decrease in MMSE score was associated with an interquartile-range increase in tin (Sn); the excerpts do not specify a pharmacodynamic mechanism or potency or rate parameters.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Ling_2025`
 - **model family:** `linear`
 - **driver:** `not_resolved`

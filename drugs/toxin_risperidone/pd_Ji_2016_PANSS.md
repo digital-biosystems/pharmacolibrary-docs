@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The provided record indicates a transduction model where total AUC of risperidone and 9-hydroxy-risperidone inhibits PANSS scores, but the paper excerpts are unavailable to confirm the mechanism or provide kinetic parameters. Consequently, no potency (e.g., IC50) or rate constants (e.g., kin, kout) can be reported as they are not present in the available data.
+> The record links the total AUC of risperidone and 9-hydroxy-risperidone to a continuous inhibition of the PANSS score using an additive transduction model, but no full text is available to specify the mechanistic basis (e.g., effect compartment or elimination inhibition). Consequently, no potency (IC50) or rate (ke0, kout) parameters are provided in the available excerpts.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Ji_2016`
 - **model family:** `transduction`
@@ -49,5 +49,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brisperidone%5D%20pd_Ji_2016_PANSS&body=Drug%3A%20risperidone%0ARecord%3A%20pd_Ji_2016_PANSS%0APaper%3A%20Ji_2016%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_risperidone/pd_Ji_2016_PANSS%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brisperidone%5D%20pd_Ji_2016_PANSS&amp;body=Drug%3A%20risperidone%0ARecord%3A%20pd_Ji_2016_PANSS%0APaper%3A%20Ji_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_risperidone%2Fpd_Ji_2016_PANSS%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Risperidone](drugs/toxin_risperidone/)</sub>

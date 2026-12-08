@@ -49,7 +49,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:25 | 0:01 | 0/0/0 | 0/2/0 | 0/0/1 | 4,726/109 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 07:29 | 0:00 | 0/0/0 | 0/2/0 | 0/0/1 | 1,689/71 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
@@ -64,9 +64,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Paparsenos_2025_PAGE.pdf` | Caterina Paparsenos et al., Population Pharmacokinetic and Exposure…, PAGE (2025) | popPK | 8 |  |  | The study describes a population PK model for tezepelumab in humans, but the specific numeric parameter values (e.g., CL, V) are not listed in the text, only qualitative descriptions and exposure-response outcomes are provided. |
+| `Richardson_2024_PAGE.pdf` | Sam Richardson et al., Automating Population Pharmacokinetic M…, PAGE (2024) | popPK | 8 |  |  | The paper is a methodology study using tezepelumab as a test case for a machine learning algorithm, and no specific numeric PK parameters for tezepelumab are provided in the evidence. |
 
-<sub>queue written 2026-12-07 03:25 UTC</sub>
+<sub>queue written 2026-12-07 07:29 UTC</sub>
 
 ## Screened and excluded
 
@@ -76,6 +76,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Fukahori_2026 | not_relevant | 5 | 0 | The paper is a study protocol for a pharmacogenetic trial that proposes testing the influence of the PAI-1 polymorphism on the efficacy of tezepelumab (primary and secondary endpoints like AAER, FEV1), but it does not report the results, data, or fitted effect sizes from the study. |
 | popPK | Ly_2021 | relevant | 10 | 3 | The paper describes a population PK model for tezepelumab in humans, but the specific numeric parameter estimates (CL, V, Q, ka) are not present in the provided evidence text. |
 | popPK | Paparsenos_2025_PAGE | relevant | 8 | 2 | The study describes a population PK model for tezepelumab in humans, but the specific numeric parameter values (e.g., CL, V) are not listed in the text, only qualitative descriptions and exposure-response outcomes are provided. |
+| popPK | Richardson_2024_PAGE | irrelevant | 8 | 0 | The paper is a methodology study using tezepelumab as a test case for a machine learning algorithm, and no specific numeric PK parameters for tezepelumab are provided in the evidence. |
 | popPK | Zheng_2024 | relevant | 10 | 0 | The study reports a population PK model for tezepelumab, but the specific numeric parameter values (CL, V, etc.) are not present in the provided text. |
 
 

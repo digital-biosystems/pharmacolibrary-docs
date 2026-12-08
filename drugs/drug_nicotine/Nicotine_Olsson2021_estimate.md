@@ -1,14 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N07B&quot;,&quot;href&quot;:&quot;atc/N07B.md&quot;},{&quot;label&quot;:&quot;nicotine&quot;,&quot;href&quot;:&quot;drugs/drug_nicotine/&quot;},{&quot;label&quot;:&quot;Olsson_2021 \u00b7 estimate&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nicotine_Olsson2021_nlmixr2lib_iv&quot;,&quot;label&quot;:&quot;Olsson_2021_nlmixr2lib_iv&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nicotine/Nicotine_Olsson2021_nlmixr2lib_iv.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Germovsek_2018_PAGE_momentary_craving_reduction&quot;,&quot;label&quot;:&quot;Germovsek_2018_PAGE \u00b7 momentary craving (reduction)&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_nicotine/pd_Germovsek_2018_PAGE_momentary_craving_reduction.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # nicotine — `Nicotine_Olsson2021_estimate`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q310 unit mg ([mass]) vs [time].
+> CLint has no unit.
 
-<div class="pk-model-meta" hidden drug="nicotine" model-id="Nicotine_Olsson2021_estimate" status="rejected" stale="false" population="healthy smokers" measured-compound="nicotine" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="nicotine" model-id="Nicotine_Olsson2021_estimate" status="needs_review" stale="false" population="healthy smokers" measured-compound="nicotine" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Olsson Gisleskog PO, Perez Ruixo JJ, Westin Å, Hansson AC, Soons PA. Nicotine Population Pharmacokinetics in Healthy Smokers After Intravenous, Oral, Buccal and Transdermal Administration. Clinical pharmacokinetics 60(4):541–561 (2021).
@@ -18,7 +19,7 @@ Olsson Gisleskog PO, Perez Ruixo JJ, Westin Å, Hansson AC, Soons PA. Nicotine P
 
 **Population:** healthy smokers · condition healthy (smokers) · age group adult · n = 930.
 
-**Dosing:** 1.96 mg, iv, single.
+**Dosing:** 0.028, 1, 2, 3, 4, 5, 6, 10, 15, 25, 37 mg, mixed, multiple.
 
 ## Model
 
@@ -28,9 +29,9 @@ Olsson Gisleskog PO, Perez Ruixo JJ, Westin Å, Hansson AC, Soons PA. Nicotine P
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_nicotine v1_nicotine q_nicotine v2_nicotine q3_nicotine v3_nicotine d1_nicotine kabs_nicotine frel_nicotine ktr_nicotine tlag_nicotine equation_variable_nicotine fab_nicotine kel_nicotine"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_nicotine v1_nicotine q_nicotine v2_nicotine q3_nicotine v3_nicotine kabs_nicotine ktr_nicotine clint_nicotine fab_nicotine fr_nicotine tlag_nicotine kel_nicotine"></div>
 
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
@@ -40,20 +41,19 @@ Olsson Gisleskog PO, Perez Ruixo JJ, Westin Å, Hansson AC, Soons PA. Nicotine P
 | V2 (L) | V2 | 130 | L | 230 (None% RSE) |
 | Q3 (L/h) | Q3 | 216 | L/h |  |
 | V3 (L) | V3 | 53.4 | L | 75.4 (None% RSE) |
-| Pre-washout nicotine dose (mg) | D1 | 3.82 | mg |  |
 | Ka (h−1) | kabs | 1.55 | h−1 |  |
-| F study 92NNBT005 (%) | Frel | 39.5 |  |  |
 | Ktr study 93NNBT007 (h−1) | ktr | 3.60 | h−1 | 45.2 (None% RSE) |
-| Start (h) | tlag | 5.29 | h |  |
-| pow | equation variable | 12.3 |  |  |
-| F (%) | Fab | 75.8 |  |  |
+| pow | CLint | 12.3 |  |  |
+| F (%) | Fab | 75.8 | % |  |
+| Fr1 Nicorette (%) | FR | 40.0 | % |  |
+| Lag time1 (h) | tlag | 0.53 | h |  |
 | Krel (h−1) | kel | 0.146 | h−1 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nicotine/Nicotine_Olsson2021_estimate/Nicotine_Olsson2021_estimate_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.682). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.682). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,13 +63,13 @@ Olsson Gisleskog PO, Perez Ruixo JJ, Westin Å, Hansson AC, Soons PA. Nicotine P
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q310 unit mg ([mass]) vs [time].**
+**CLint has no unit.**
 
-A reported unit could not be converted (D1), so that value has no SI equivalent. Extracted — nicotine: CL 67.4 L/h, V1 117 L, Q 38.6 L/h, V2 130 L, Q3 216 L/h, V3 53.4 L, D1 3.82 mg, kabs 1.55 h−1, … (+5).
+Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (Fab), so that value has no SI equivalent. Extracted — nicotine: CL 67.4 L/h, V1 117 L, Q 38.6 L/h, V2 130 L, Q3 216 L/h, V3 53.4 L, kabs 1.55 h−1, ktr 3.6 h−1, … (+5).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of clch24: this record has none, the second reading 11.6; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -81,13 +81,12 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | V2 (L) | `Q64` · V2 | 130 | L | 0.13 | m3 | l | exact (1) | Olsson_2021_table_3:row4:col1 | 230 (None% RSE) |
 | Q3 (L/h) | `Q308` · Q3 | 216 | L/h | 6e-05 | m3/s | l/h | exact (1) | Olsson_2021_table_3:row5:col1 |  |
 | V3 (L) | `Q77` · V3 | 53.4 | L | 0.0534 | m3 | l | exact (1) | Olsson_2021_table_3:row6:col1 | 75.4 (None% RSE) |
-| Pre-washout nicotine dose (mg) | `Q310` · D1 | 3.82 | mg |  |  | mg | llm (0.6) | Olsson_2021_table_3:row7:col1, Olsson_2021_table_4:row9:col1, Olsson_2021_table_6:row11:col1 |  |
 | Ka (h−1) | `Q49` · kabs | 1.55 | h−1 | 0.0004306 | 1/s | 1/h | exact (1) | Olsson_2021_table_4:row1:col1 |  |
-| F study 92NNBT005 (%) | `Q87` · Frel | 39.5 |  |  |  |  | llm (0.6) | Olsson_2021_table_4:row2:col1 |  |
 | Ktr study 93NNBT007 (h−1) | `Q306` · ktr | 3.60 | h−1 | 0.001 | 1/s | 1/h | llm_confirmed (0.6) | Olsson_2021_table_4:row4:col1 | 45.2 (None% RSE) |
-| Start (h) | `Q83` · tlag | 5.29 | h | 1.904e+04 | s | h | llm (0.6) | Olsson_2021_table_4:row5:col1 |  |
-| pow | `Q900` · equation variable | 12.3 |  |  |  |  | llm (0.6) | Olsson_2021_table_4:row8:col1 |  |
-| F (%) | `Q40` · Fab | 75.8 |  |  |  |  | exact (1) | Olsson_2021_table_6:row1:col1 |  |
+| pow | `Q3` · CLint | 12.3 |  |  |  |  | llm (0.6) | Olsson_2021_table_4:row8:col1 |  |
+| F (%) | `Q40` · Fab | 75.8 | % |  |  |  | exact (1) | Olsson_2021_table_6:row1:col1 |  |
+| Fr1 Nicorette (%) | `Q43` · FR | 40.0 | % | 0.4 |  | % | llm (0.6) | Olsson_2021_table_6:row3:col1 |  |
+| Lag time1 (h) | `Q83` · tlag | 0.53 | h | 1908 | s | h | llm_confirmed (0.6) | Olsson_2021_table_6:row5:col1 |  |
 | Krel (h−1) | `Q47` · kel | 0.146 | h−1 | 4.056e-05 | 1/s | 1/h | llm (0.6) | Olsson_2021_table_6:row7:col1 |  |
 
 <details class="legend">
@@ -101,20 +100,19 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - table section residual_error: 'Proportional residual error' routed out of structural estimates ('Residual variability')
 - table section residual_error: 'Additive residual error (ng/mL)' routed out of structural estimates ('Residual variability')
 - table section residual_error: 'Proportional residual error (%)' routed out of structural estimates ('Residual variability')
-- unit_dimension_mismatch: 'Pre-washout nicotine dose (mg)' → Q310 (unit '[mass]' vs ontology '[time]') — route to review
-- dropped duplicate Q87 ('F study 93NNBT007 (%)', value '22.3') — already have one for this compound
+- dropped unlinked row (NIL): 'Pre-washout nicotine dose (mg)' — extend the ontology if this is a real PK parameter (source ['Olsson_2021_table_3:row7:col1', 'Olsson_2021_table_4:row9:col1', 'Olsson_2021_table_6:row11:col1'])
+- dropped unlinked row (NIL): 'F study 92NNBT005 (%)' — extend the ontology if this is a real PK parameter (source ['Olsson_2021_table_4:row2:col1'])
+- dropped unlinked row (NIL): 'F study 93NNBT007 (%)' — extend the ontology if this is a real PK parameter (source ['Olsson_2021_table_4:row3:col1'])
+- dropped unlinked row (NIL): 'Start (h)' — extend the ontology if this is a real PK parameter (source ['Olsson_2021_table_4:row5:col1'])
 - dropped unlinked row (NIL): 'Duration (h)' — extend the ontology if this is a real PK parameter (source ['Olsson_2021_table_4:row6:col1'])
 - dropped PD-category row 'Emax (%)' → Q320 (Emax, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Olsson_2021_table_4:row7:col1'])
-- dropped duplicate Q22 ('CLch24 (%)', value '11.6') — already have one for this compound
-- dropped duplicate Q87 ('Fr1 Nicorette (%)', value '40.0') — already have one for this compound
-- dropped duplicate Q87 ('Fr1 Invisipatch (%)', value '71.9') — already have one for this compound
-- dropped duplicate Q83 ('Lag time1 (h)', value '0.53') — already have one for this compound
+- dropped 'CLch24 (%)' → Q22: unit '%' is a statistic (%, CV, RSE, shrinkage or fold), not a clearance — the row is a variability or a ratio, not the estimate
+- dropped unlinked row (NIL): 'Fr1 Invisipatch (%)' — extend the ontology if this is a real PK parameter (source ['Olsson_2021_table_6:row4:col1'])
 - dropped duplicate Q83 ('Lag time2 (h)', value '4.06') — already have one for this compound
-- dropped duplicate Q40 ('Frdur1 Nicorette (%)', value '44.5') — already have one for this compound
-- dropped duplicate Q40 ('Frdur1 Invisipatch (%)', value '96.2') — already have one for this compound
+- dropped unlinked row (NIL): 'Frdur1 Nicorette (%)' — extend the ontology if this is a real PK parameter (source ['Olsson_2021_table_6:row8:col1'])
+- dropped unlinked row (NIL): 'Frdur1 Invisipatch (%)' — extend the ontology if this is a real PK parameter (source ['Olsson_2021_table_6:row9:col1'])
 - dropped duplicate Q306 ('Ktrs (h−1)', value '3.62') — already have one for this compound
-- NIL: refused to back-fill base 'omega_cov' from footnote/prose loose number None (source ['Tab5:footnote']); the table cell was unparseable — needs review
-- NIL: refused to back-fill base 'prop_error' from footnote/prose loose number None (source ['Tab5:footnote']); the table cell was unparseable — needs review
+- NIL: refused to back-fill base 'NIL' from footnote/prose loose number None (source ['Tab5:footnote']); the table cell was unparseable — needs review
 - dropped value-less row: 'IV'
 - dropped value-less row: 'Ka'
 - dropped value-less row: 'Krel'
@@ -124,9 +122,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - dropped value-less row: 'cKa after buccal and sublingual administration, respectively'
 - dropped value-less row: 'dKa after 3 mg of Nicorette classic and 2 mg of Freshmint, respectively'
 - dropped value-less row: 'eFrsw after 2 and 4 mg, respectively'
-- NIL: refused to back-fill base 'equation variable' from footnote/prose loose number None (source ['Tab5:footnote']); the table cell was unparseable — needs review
+- NIL: refused to back-fill base 't1/2ka ' from footnote/prose loose number None (source ['Tab5:footnote']); the table cell was unparseable — needs review
 - dropped value-less row: 'gAdditive on logit scale'
-- documentation only: 'Frdur1 × 16 h' → Q43 (FR) comes from ['Fig1:caption'], not from a located parameter table — not emitted as a model parameter
+- dropped unlinked row (NIL): 'Frdur1 × 16 h' — extend the ontology if this is a real PK parameter (source ['Fig1:caption'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=nicotine
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - structure disagreement: deterministic 2C vs LLM 3C — review compartment count
@@ -215,13 +213,13 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  |  |  | ['Olsson_2021_table_3:row3:col1'] |
 | C5_dimension_Q306 | pass | 1 / [time] |  |  |  | ['Olsson_2021_table_4:row4:col1'] |
 | C5_dimension_Q308 | pass | [length] ** 3 / [time] |  |  |  | ['Olsson_2021_table_3:row5:col1'] |
-| C5_dimension_Q310 | fail | [time] | mg ([mass]) |  |  | ['Olsson_2021_table_3:row7:col1', 'Olsson_2021_table_4:row9:col1', 'Olsson_2021_table_6:row11:col1'] |
 | C5_dimension_Q47 | pass | 1 / [time] |  |  |  | ['Olsson_2021_table_6:row7:col1'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  |  |  | ['Olsson_2021_table_4:row1:col1'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  |  |  | ['Olsson_2021_table_3:row2:col1'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  |  |  | ['Olsson_2021_table_3:row4:col1'] |
 | C5_dimension_Q77 | pass | [length] ** 3 |  |  |  | ['Olsson_2021_table_3:row6:col1'] |
-| C5_dimension_Q83 | pass | [time] |  |  |  | ['Olsson_2021_table_4:row5:col1'] |
+| C5_dimension_Q83 | pass | [time] |  |  |  | ['Olsson_2021_table_6:row5:col1'] |
+| C5_unit_missing_Q3 | fail | [length] ** 3 / [time] / [mass] |  |  |  | ['Olsson_2021_table_4:row8:col1'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 67.4 |  |  | ['Olsson_2021_table_3:row1:col1'] |
 | C8_topology | pass |  |  |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 67.4 L/h |  |  | ['Olsson_2021_table_3:row1:col1'] |
@@ -238,9 +236,20 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

@@ -18,6 +18,8 @@ Daratumumab is a monoclonal antibody used to treat multiple myeloma. It is given
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22 — no SI value to build from</sub> | [Xu_2018_reference](drugs/drug_daratumumab/Daratumumab_Xu2018_reference.md) | — | 1-compartment (no model) | 2 | Xu XS et al., Pharmacokinetics and Exposure-Response…, Advances in therapy (2018) | [10.1007/s12325-018-0815-9](https://doi.org/10.1007/s12325-018-0815-9) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Dosne_2022_PAGE_reference](drugs/drug_daratumumab/Daratumumab_Dosne2022_reference.md) | — | 2-compartment (no model) | 9 | Anne-Gaelle Dosne et al., Population Pharmacokinetics and Exposur…, PAGE (2022) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Li_2021_PAGE_2_reference](drugs/drug_daratumumab/Daratumumab_Li2021_reference.md) | — | general linear (no model) | 5 | Xia Li et al., Population-based Target-Mediated Drug D…, PAGE (2021) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Luo_2021_columba](drugs/drug_daratumumab/Daratumumab_Luo2021_columba.md) | — | 1-compartment (no model) | 0 | Luo MM et al., Exposure-Response and Population Pharma…, Journal of clinical pharmac… (2021) | [10.1002/jcph.1771](https://doi.org/10.1002/jcph.1771) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ mmy1008](drugs/drug_daratumumab/Daratumumab_Luo2021_mmy1008.md) | — | 1-compartment (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ pavo_part_2](drugs/drug_daratumumab/Daratumumab_Luo2021_pavo_part_2.md) | — | 1-compartment (no model) | 0 |  |  |
@@ -46,25 +48,24 @@ Daratumumab is a monoclonal antibody used to treat multiple myeloma. It is given
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:12 | 0:01 | 1/7/0 | 3/0/0 | 0/0/0 | 3,782/32 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
+| 2026-12-07 11:55 | 0:02 | 1/9/0 | 3/0/0 | 0/0/0 | 3,307/28 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 20 matched, 16 returned
-- **screened:** 6  ·  **relevant:** 2
-- **records:** 8  ·  extracted 0  ·  needs review 1  ·  rejected 7  ·  stale 0
+- **screened:** 8  ·  **relevant:** 4
+- **records:** 10  ·  extracted 0  ·  needs review 1  ·  rejected 9  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Li_2023.pdf` | Li X et al., Pharmacodynamic-Mediated Drug Dispositi…, Clinical pharmacokinetics (2023) | popPK | 10 | [10.1007/s40262-023-01232-8](https://doi.org/10.1007/s40262-023-01232-8) | [37022569](https://pubmed.ncbi.nlm.nih.gov/37022569) | The paper describes a population PK model for daratumumab in human multiple myeloma patients, but the provided evidence (abstract) does not contain any specific numeric parameter values. |
-| `Dosne_2023.pdf` | Dosne AG et al., Population pharmacokinetics and exposur…, British journal of clinical… (2023) | popPK | 9 | [10.1111/bcp.15628](https://doi.org/10.1111/bcp.15628) | [36484341](https://pubmed.ncbi.nlm.nih.gov/36484341) | The paper describes a population PK model for daratumumab in humans, but specific numeric parameter values (CL, V, etc.) are not present in the provided evidence, likely residing in tables or figures not included. |
+| `Li_2021_PAGE_2.pdf` | Xia Li et al., Population-based Target-Mediated Drug D…, PAGE (2021) | popPK | 10 |  |  | The paper reports quantitative population pharmacokinetic parameters (CL, V1, Q, V2, Ksyn, Kdeg, Kint) for daratumumab in humans with values explicitly listed in the text. |
 
-<sub>queue written 2026-10-13 13:13 UTC</sub>
+<sub>queue written 2026-12-07 11:54 UTC</sub>
 
 ## Screened and excluded
 
@@ -86,4 +87,4 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdaratumumab%5D&amp;body=Drug%3A%20daratumumab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_daratumumab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-13 13:13 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 11:54 UTC</sub>

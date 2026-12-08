@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 1.00).">human + animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record was rejected over hepatic clearance for (R)-1, reported as 21.4 mL/min/kg BW, whose unit dimension conflicted with clearance per mass.
 
 <div class="pk-model-meta" hidden drug="1,3-Butanediol" model-id="D_13Butanediol_Panse2025_rats_male" status="rejected" stale="false" population="pooled human and rat liver fractions" measured-compound="(R)-1" parameterization="mechanistic" topology="1C"></div>
 
@@ -57,7 +57,13 @@ Panse N, Gerk PM. Characterizing the Hepatic Metabolic Pathway of Ketone Ester a
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**The record was rejected over hepatic clearance for (R)-1, reported as 21.4 mL/min/kg BW, whose unit dimension conflicted with clearance per mass.**
+
+The record gives hepatic clearance (CLH) for (R)-1 as 21.4 mL/min/kg BW; the reported unit was treated as volume per time rather than volume per time per mass. That unit was unavailable for SI conversion, so no SI value was obtained. Extracted — 13 butanediol: E 0.891 R, CLint 700 mL/min/kg BW, CLH 80 mL/min/kg BW; (R)-1: Vmax 113 R, E 0.28 R, CLint 35.1 R, CLH 21.4 mL/min/kg BW, CL 5.86 µL/min/mg of protein.
+
+<sub>reviewed by gpt-6-luna</sub>
 
 ### All parameter columns
 

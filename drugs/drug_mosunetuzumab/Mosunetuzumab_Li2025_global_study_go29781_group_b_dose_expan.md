@@ -1,4 +1,4 @@
-<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01F&quot;,&quot;href&quot;:&quot;atc/L01F.md&quot;},{&quot;label&quot;:&quot;mosunetuzumab&quot;,&quot;href&quot;:&quot;drugs/drug_mosunetuzumab/&quot;},{&quot;label&quot;:&quot;Li_2025 \u00b7 global_study_go29781_group_b_dose_expansion_cohort_patients_with_r_r_fl&quot;}]"></div>
+<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01F&quot;,&quot;href&quot;:&quot;atc/L01F.md&quot;},{&quot;label&quot;:&quot;mosunetuzumab&quot;,&quot;href&quot;:&quot;drugs/drug_mosunetuzumab/&quot;},{&quot;label&quot;:&quot;Li_2025 \u00b7 global_study_go29781_group_b_dose_expansion_cohort_patients&quot;}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -43,7 +43,7 @@ Li J, Liao MZ, Wilkins J, Penuel E, Wang B, Vadhavkar S et al. Ethnic Sensitivit
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.889). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,9 +55,7 @@ Li J, Liao MZ, Wilkins J, Penuel E, Wang B, Vadhavkar S et al. Ethnic Sensitivit
 
 **Only clearance was extracted — no volume.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. A reported unit could not be converted (Cmax and AUCt), so that value has no SI equivalent. Extracted — mosunetuzumab: t1/2z 81 day, tmax 86 day, Cmax 86 μg/mL, AUCt 81 day·μg/mL.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of linear cl estimate: this record has 0.725, the second reading none. That field does not shape the model.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — mosunetuzumab: t1/2z 81 day, tmax 86 day, Cmax 86 μg/mL, AUCt 81 day·μg/mL.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -67,8 +65,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 |---|---|---|---|---|---|---|---|---|
 | Half‐life (day) | `Q57` · t1/2z | 81 | day | 6.998e+06 | s | d | llm (0.6) | Li_2025_table_2:row1:col5 |
 | Tmax (day) | `Q56` · tmax | 86 | day | 7.43e+06 | s | d | exact (1) | Li_2025_table_2:row2:col5 |
-| Cmax (μg/mL) | `Q32` · Cmax | 86 | μg/mL |  |  | µg/ml | exact (1) | Li_2025_table_2:row3:col5 |
-| AUC0–42 (day·μg/mL) | `Q19` · AUCt | 81 | day·μg/mL |  |  | (d·µg)/ml | llm (0.6) | Li_2025_table_2:row4:col5 |
+| Cmax (μg/mL) | `Q32` · Cmax | 86 | μg/mL | 0.086 | kg/m3 | µg/ml | exact (1) | Li_2025_table_2:row3:col5 |
+| AUC0–42 (day·μg/mL) | `Q19` · AUCt | 81 | day·μg/mL | 6998 | kg*s/m3 | (d·µg)/ml | llm (0.6) | Li_2025_table_2:row4:col5 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -106,27 +104,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.889 (8/9 fields) | 1 |
-
-<details><summary>1 field discrepancy</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[linear cl estimate]` | 0.725 |  | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
 **Scholar closed-form checks:**
 
 | check | status | expected | obtained | source |
@@ -134,7 +111,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q19 | pass | [time] * [mass] / [length] ** 3 |  | ['Li_2025_table_2:row4:col5'] |
+| C5_dimension_Q19 | pass | [mass] * [time] / [length] ** 3 |  | ['Li_2025_table_2:row4:col5'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Li_2025_table_2:row3:col5'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Li_2025_table_2:row2:col5'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Li_2025_table_2:row1:col5'] |
@@ -160,6 +137,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

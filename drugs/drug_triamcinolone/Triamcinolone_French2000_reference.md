@@ -43,7 +43,7 @@ French K, Pollitt CC, Pass MA. Pharmacokinetics and metabolic effects of triamci
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">horse</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">horse</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,7 +57,7 @@ French K, Pollitt CC, Pass MA. Pharmacokinetics and metabolic effects of triamci
 
 Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — triamcinolone: t1/2α 83.5 min, t1/2z 12 h, CL 0.0001 mL/h/kg, V 0.0497 mL/kg.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has triamcinolone acetonide, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of gm clearance: this record has 0.0001, the second reading none; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -97,18 +97,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.25 (2/8 fields) | 6 |
+| `gpt-oss-120b` | not confirmed | 0.5 (5/10 fields) | 5 |
 
-<details><summary>6 field discrepancies</summary>
+<details><summary>5 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[gm clearance]` | 0.0001 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[half-life of the rapid elimination phase]` | 83.5 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[half-life of the rapid elimination phase]` |  | 83.5 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[half-life of the slower phase]` | 12 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[half-life of the slower phase]` |  | 12 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | triamcinolone acetonide | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | triamcinolone acetonide | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[half-life of the slower phase].parameter_id` | Q57 | Q60 | mismatch |
+| `gpt-oss-120b` | `parameters[the half-life of the rapid elimination phase]` |  | 83.5 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[v (ss) (observed)]` | 0.0497 |  | only_one_extracted |
 
 </details>
 

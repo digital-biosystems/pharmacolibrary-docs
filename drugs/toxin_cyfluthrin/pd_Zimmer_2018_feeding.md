@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Cyfluthrin&quot;,&quot;href&quot;:&quot;drugs/toxin_cyfluthrin/&quot;},{&quot;label&quot;:&quot;Zimmer_2018 \u00b7 PD feeding&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cyfluthrin_Rodrguez2018_reference&quot;,&quot;label&quot;:&quot;Rodr\u00edguez_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyfluthrin/Cyfluthrin_Rodrguez2018_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cyfluthrin_Williams2003_reference&quot;,&quot;label&quot;:&quot;Williams_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyfluthrin/Cyfluthrin_Williams2003_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cyfluthrin_Rodrguez2018_reference&quot;,&quot;label&quot;:&quot;Rodr\u00edguez_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyfluthrin/Cyfluthrin_Rodrguez2018_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cyfluthrin_Williams2003_reference&quot;,&quot;label&quot;:&quot;Williams_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cyfluthrin/Cyfluthrin_Williams2003_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # feeding — PD  <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
@@ -19,6 +19,10 @@
 **As extracted:** Scaled internal concentration of cyfluthrin (measured concentrations) drives feeding (inhibition; the model form was not identified).
 
 **Model:** No model was generated from this record.
+
+> The paper describes a TKTD module where the scaled internal concentration of beta-cyfluthrin inhibits feeding behavior in rainbow trout fry, which subsequently affects growth, but it does not specify the exact mathematical mechanism (e.g., direct Emax, induction, or elimination) for the feeding response itself. The data indicate that the lowest nominal peak concentration causing a statistically significant impairment in feeding was 48 ng/L, while the no-observed effect concentration was 32 ng/L.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Zimmer_2018`
 - **model family:** `unknown`
@@ -70,6 +74,7 @@ Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

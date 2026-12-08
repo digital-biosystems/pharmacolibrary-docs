@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Tributyltin chloride concentrations act on Artemia salina nauplii mortality, which the paper describes as concentration- and time-dependent; it does not give a specific pharmacodynamic mechanism. The reported LC50 values were &gt;1.2 µg/mL at 4 h, 0.63±0.03 µg/mL at 24 h, and 0.55±0.01 µg/mL at 48 h.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Aleksić_2026`
 - **model family:** `linear`
 - **driver:** `conc_no_pk`
@@ -54,6 +58,7 @@ Aleksić JĐ et al., Acute toxicity and genotoxicity assessm…, Arhiv za higije
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

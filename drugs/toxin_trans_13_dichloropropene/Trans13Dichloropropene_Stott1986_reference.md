@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;trans-1,3-Dichloropropene&quot;,&quot;href&quot;:&quot;drugs/toxin_trans_13_dichloropropene/&quot;},{&quot;label&quot;:&quot;Stott_1986 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Trans13Dichloropropene_Fisher1989_reference&quot;,&quot;label&quot;:&quot;Fisher_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trans_13_dichloropropene/Trans13Dichloropropene_Fisher1989_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trans13Dichloropropene_Stott1986_reference&quot;,&quot;label&quot;:&quot;Stott_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trans_13_dichloropropene/Trans13Dichloropropene_Stott1986_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Trans13Dichloropropene_Fisher1989_reference&quot;,&quot;label&quot;:&quot;Fisher_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trans_13_dichloropropene/Trans13Dichloropropene_Fisher1989_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Trans13Dichloropropene_Stott1986_reference&quot;,&quot;label&quot;:&quot;Stott_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_trans_13_dichloropropene/Trans13Dichloropropene_Stott1986_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The trans-1 terminal elimination half-life of 20.5 min is only a range midpoint, and abstract-only reporting left summary statistics standing in for a fitted model.
 
 <div class="pk-model-meta" hidden drug="trans-1,3-Dichloropropene" model-id="Trans13Dichloropropene_Stott1986_reference" status="needs_review" stale="false" population="rats" measured-compound="trans-1" parameterization="mechanistic" topology="retention"></div>
 
@@ -51,7 +51,13 @@ Stott WT, Kastl PE. Inhalation pharmacokinetics of technical grade 1,3-dichlorop
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**The trans-1 terminal elimination half-life of 20.5 min is only a range midpoint, and abstract-only reporting left summary statistics standing in for a fitted model.**
+
+The record gives 20.5 min for the terminal elimination half-life, although the value was reported only as a range; the record carries its midpoint. Only the abstract was read, so reported summary statistics stood in for a fitted model. Extracted — trans-1: t1/2z 20.5 min.
+
+<sub>reviewed by gpt-6-luna</sub>
 
 ### All parameter columns
 
@@ -121,6 +127,7 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_trans_13_dichloropropene/Trans13Dichloropropene_Stott1986_reference/Trans13Dichloropropene_Stott1986_reference_sbml.zip" download>Trans13Dichloropropene_Stott1986_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_trans_13_dichloropropene/Trans13Dichloropropene_Stott1986_reference/Trans13Dichloropropene_Stott1986_reference_cellml.zip" download>Trans13Dichloropropene_Stott1986_reference_cellml.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

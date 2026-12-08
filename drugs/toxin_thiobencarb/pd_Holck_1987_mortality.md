@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Thiobencarb concentrations (ppm) act on binary mortality; the paper excerpt does not specify the mechanism or any potency or rate values.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Holck_1987`
 - **model family:** `unknown`
 - **driver:** `not_resolved`

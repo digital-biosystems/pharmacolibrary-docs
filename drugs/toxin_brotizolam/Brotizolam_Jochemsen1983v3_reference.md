@@ -29,6 +29,8 @@ Jochemsen R, Wesselman JG, Hermans J, van Boxtel CJ, Breimer DD. Pharmacokinetic
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="v_brotizolam cl_brotizolam t1_2_brotizolam t1_2z_brotizolam tlag_brotizolam t1_2ka_brotizolam fab_brotizolam"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution | V | 0.66 | 1/kg |
@@ -38,6 +40,8 @@ Jochemsen R, Wesselman JG, Hermans J, van Boxtel CJ, Breimer DD. Pharmacokinetic
 | absorption lag-time | tlag | 8 | min |
 | absorption half-life | t1/2ka | 10 | min |
 | Bioavailability | Fab | 70 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_brotizolam/Brotizolam_Jochemsen1983v3_reference/Brotizolam_Jochemsen1983v3_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -138,5 +142,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbrotizolam%5D%20Brotizolam_Jochemsen1983v3_reference&body=Drug%3A%20brotizolam%0ARecord%3A%20Brotizolam_Jochemsen1983v3_reference%0APaper%3A%20Jochemsen_1983_3%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_brotizolam/Brotizolam_Jochemsen1983v3_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbrotizolam%5D%20Brotizolam_Jochemsen1983v3_reference&amp;body=Drug%3A%20brotizolam%0ARecord%3A%20Brotizolam_Jochemsen1983v3_reference%0APaper%3A%20Jochemsen_1983_3%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_brotizolam%2FBrotizolam_Jochemsen1983v3_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 10:14 UTC</sub>

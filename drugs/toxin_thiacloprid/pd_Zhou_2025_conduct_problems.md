@@ -17,6 +17,10 @@
 
 **Model:** No model was generated from this record.
 
+> Urinary thiacloprid (THD) concentration (μg/g Cr) was assessed in relation to the SDQ conduct-problems score; the paper reports no significant association for conduct problems in the total sample. It does not specify a pharmacodynamic mechanism or potency or rate parameters.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Zhou_2025`
 - **model family:** `linear`
 - **driver:** `not_resolved`

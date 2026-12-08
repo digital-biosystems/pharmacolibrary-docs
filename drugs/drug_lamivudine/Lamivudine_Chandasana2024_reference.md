@@ -56,7 +56,7 @@ Chandasana H, van Dijkman SC, Mehta R, Bush M, Rabie H, Flynn P et al. Populatio
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.677). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.697). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -70,7 +70,7 @@ Chandasana H, van Dijkman SC, Mehta R, Bush M, Rabie H, Flynn P et al. Populatio
 
 Extracted — lamivudine: kabs 0.85 1/h, tlag 0.297 h, V1/F 13.6 l, CL/F 1.03 l/h, Fab 0.496, V2/F 10.1 l, Q/F 1.69 l/h, V3/F 23 l, … (+2).
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has abacavir/dolutegravir/lamivudine fixed-dose combination, the second reading unknown; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has abacavir/dolutegravir/lamivudine fixed-dose combination, the second reading abacavir/dolutegravir/lamivudine; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -134,26 +134,26 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.677 (21/31 fields) | 10 |
+| `gpt-oss-120b` | not confirmed | 0.697 (23/33 fields) | 10 |
 
 <details><summary>10 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['none', 'none', 'none']] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[apparent clearance, cl/f [l/h]].covariate_forms` | ['power', 'power'] | ['power', 'power', 'power'] | mismatch |
-| `gpt-oss-120b` | `parameters[f, tablet arrow pk substudy part 2]` |  | 1.62 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[maturation half time, tm50 [pma weeks]].parameter_id` | Q57 | Q73 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_q319_wt_power]` | 0.794 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q61_wt_power]` |  | 0.698 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[absorption rate constant, ka [h-1]].rse_percent` | 9.76 | 2.31 | mismatch |
+| `gpt-oss-120b` | `parameters[apparent central volume of distribution, v/f [l]].rse_percent` | 4.68 | 2.42 | mismatch |
+| `gpt-oss-120b` | `parameters[apparent clearance, cl/f [l/h]].rse_percent` | 4.49 | 2.31 | mismatch |
+| `gpt-oss-120b` | `parameters[f, fasted dt/granules]` | 1.53 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[f, tablet arrow pk substudy part 2].parameter_id` | Q44 | Q87 | mismatch |
+| `gpt-oss-120b` | `parameters[theta_q354_wt_power]` | 0.677 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[theta_q76_wt_power].rse_percent` | 3.87 | 8.98 | mismatch |
 | `gpt-oss-120b` | `parameters[theta_q76_wt_power].value` | 0.556 | 0.677 | mismatch |
-| `gpt-oss-120b` | `screen.dose_compound` | abacavir/dolutegravir/lamivudine fixed-dose combination | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | lamivudine | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[≥ 14 to &lt; 20 kg]` |  | 0.0114 | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | abacavir/dolutegravir/lamivudine fixed-dose combination | abacavir/dolutegravir/lamivudine | mismatch |
 
 </details>
 

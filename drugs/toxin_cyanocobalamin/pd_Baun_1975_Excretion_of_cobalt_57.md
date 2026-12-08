@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The provided record identifies cyanocobalamin as the drug and the excretion of cobalt-57 as the response, but lists the model family, effect direction, and effect form as unknown. The paper excerpts are unavailable, so no mechanism or quantitative potency and rate values (e.g., Imax, IC50, EC50, kin, kout, ke0) are specified.
+> The provided excerpts do not contain a full text or mechanism description for the model linking cyanocobalamin to the excretion of cobalt-57. Consequently, the specific pharmacodynamic mechanism and key potency or rate values (such as Emax, EC50, kin, kout, or ke0) are not available to report.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Baun_1975`
 - **model family:** `unknown`
@@ -47,6 +47,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -58,5 +59,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcyanocobalamin%5D%20pd_Baun_1975_Excretion_of_cobalt_57&body=Drug%3A%20cyanocobalamin%0ARecord%3A%20pd_Baun_1975_Excretion_of_cobalt_57%0APaper%3A%20Baun_1975%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_cyanocobalamin/pd_Baun_1975_Excretion_of_cobalt_57%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcyanocobalamin%5D%20pd_Baun_1975_Excretion_of_cobalt_57&amp;body=Drug%3A%20cyanocobalamin%0ARecord%3A%20pd_Baun_1975_Excretion_of_cobalt_57%0APaper%3A%20Baun_1975%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_cyanocobalamin%2Fpd_Baun_1975_Excretion_of_cobalt_57%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Cyanocobalamin](drugs/toxin_cyanocobalamin/)</sub>

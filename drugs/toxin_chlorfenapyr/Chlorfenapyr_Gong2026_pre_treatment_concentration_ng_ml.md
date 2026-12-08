@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Rejected because the record lacks kinetic parameters, containing only a single concentration value for tralopyril.
 
 <div class="pk-model-meta" hidden drug="Chlorfenapyr" model-id="Chlorfenapyr_Gong2026_pre_treatment_concentration_ng_ml" status="rejected" stale="false" population="acute poisoning patients" measured-compound="chlorfenapyr" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -48,9 +48,13 @@ Gong Y, Dong Y, An Y, Zhang H, Sun Y, Men Y et al. Clearance effects of blood pu
 
 ### Reviewer guidance
 
+**Rejected because the record lacks kinetic parameters, containing only a single concentration value for tralopyril.**
+
+The model defines a parent-metabolite structure but lists no half-life, clearance, or volume of distribution. The only extracted parameter is a tralopyril concentration of 1544.44 ng/mL, which is not a rate constant. Consequently, the record cannot support pharmacokinetic modeling despite the presence of a metabolism link. Extracted — tralopyril: Ct 1.54e+03 ng/mL.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has chlorfenapyr → tralopyril (metabolism), the second reading chlorfenapyr → tralopyril (metabolite); it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

@@ -20,7 +20,7 @@ Lutetium vipivotide tetraxetan is a radiopharmaceutical medication used to treat
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| lutetium_177lu_vipivotide_tetraxetan | metabolite | 1214.1 | C49H68LuN9O16 | PubChem | [122706785](https://pubchem.ncbi.nlm.nih.gov/compound/122706785) | Siebinga_2023 |
+| lutetium_177lu_vipivotide_tetraxetan (177Lu-PSMA-617) | metabolite | 1214.1 | C49H68LuN9O16 | PubChem | [122706785](https://pubchem.ncbi.nlm.nih.gov/compound/122706785) | Siebinga_2021_PAGE, Siebinga_2023 |
 
 ## Start here
 
@@ -28,11 +28,19 @@ Lutetium vipivotide tetraxetan is a radiopharmaceutical medication used to treat
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Siebinga_2023 · V</text><circle cx="194.5" cy="30.0" r="4" fill="#ef6c00"><title>Siebinga_2023 · V: 10.3 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Siebinga_2021_PAGE · V1</text><circle cx="203.1" cy="46.0" r="4" fill="#78909c"><title>Siebinga_2021_PAGE · V1: 10.9 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Siebinga_2021_PAGE_reference](drugs/drug_lutetium_177lu_vipivotide_tetraxetan/Lutetium177luVipivotideTetraxetan_Siebinga2021_reference.md) | — | 2-compartment (no model) | 6 | H. Siebinga et al., A Population Pharmacokinetic Model to A…, PAGE (2021) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_param_coverage</sub> | [Siebinga_2023_reference](drugs/drug_lutetium_177lu_vipivotide_tetraxetan/Lutetium177luVipivotideTetraxetan_Siebinga2023_reference.md) | ▶ model + simulator | 1-compartment, IV | 9 | Siebinga H et al., Population pharmacokinetic dosimetry mo…, CPT: pharmacometrics & syst… (2023) | [10.1002/psp4.12914](https://doi.org/10.1002/psp4.12914) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Siebinga_2022_PAGE_reference](drugs/drug_lutetium_177lu_vipivotide_tetraxetan/Lutetium177luVipivotideTetraxetan_Siebinga2022_reference.md) | — | 1-compartment (no model) | 0 | H. Siebinga et al., A Population Pharmacokinetic Model Usin…, PAGE (2022) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Siebinga_2024_reference](drugs/drug_lutetium_177lu_vipivotide_tetraxetan/Lutetium177luVipivotideTetraxetan_Siebinga2024_reference.md) | — | 1-compartment (no model) | 0 | Siebinga H et al., Quantification of biochemical PSA dynam…, EJNMMI physics (2024) | [10.1186/s40658-024-00642-2](https://doi.org/10.1186/s40658-024-00642-2) |
 
 ## Pharmacodynamics (PD)
@@ -53,24 +61,25 @@ Lutetium vipivotide tetraxetan is a radiopharmaceutical medication used to treat
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 17:36 | 15:07 | 1/1/0 | 0/1/0 | 0/0/0 | 323,530/35,392 | ollama / qwen3.8:27b-mtp-q8_0 | 11 | 1/11 | 10/1 | 0 |
+| 2026-12-07 12:25 | 0:44 | 2/2/0 | 0/1/0 | 0/0/0 | 14,304/4,904 | einfracz / qwen3.8-27b | 11 | 1/11 | 10/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 41 matched, 35 returned
-- **screened:** 3  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **screened:** 5  ·  **relevant:** 4
+- **records:** 4  ·  extracted 1  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Siebinga_2021_PAGE.pdf` | H. Siebinga et al., A Population Pharmacokinetic Model to A…, PAGE (2021) | popPK | 10 |  |  | The paper presents a population PK model for 177Lu-PSMA-617 (the subject drug) with specific numeric values for clearance, volume of distribution, and intercompartmental clearance provided in the results section. |
 | `Zha_2022.pdf` | Zha Z et al., New PSMA-Targeting Ligands: Transformat…, Journal of medicinal chemis… (2022) | pd | 5 | [10.1021/acs.jmedchem.2c00852](https://doi.org/10.1021/acs.jmedchem.2c00852) | [36103652](https://www.ncbi.nlm.nih.gov/pubmed/36103652) | metadata signals extractable PD data (IC50) |
 
-<sub>queue written 2026-10-07 17:24 UTC</sub>
+<sub>queue written 2026-12-07 12:24 UTC</sub>
 
 ## Screened and excluded
 
@@ -122,4 +131,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blutetium_177lu_vipivotide_tetraxetan%5D&amp;body=Drug%3A%20lutetium_177lu_vipivotide_tetraxetan%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lutetium_177lu_vipivotide_tetraxetan%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 17:24 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 12:24 UTC</sub>

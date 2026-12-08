@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> Quetiapine plasma concentrations act on Brief Psychiatric Rating Scale (BPRS) scores via an inhibitory additive Emax model, where the drug reduces the baseline score. The key potency parameter is an EC50 of 83 µg/L, which corresponds to 50% of the maximum drug effect on the BPRS scores.
+> The model assumes quetiapine plasma concentration (in µg/L) directly inhibits Brief Psychiatric Rating Scale (BPRS) scores via an additive Emax mechanism without an effect compartment. The reported EC50 for this concentration-dependent reduction in BPRS is 83 µg/L.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Elkomy_2020`
 - **model family:** `emax`
@@ -55,6 +55,7 @@ Elkomy MH, Changing the Drug Delivery System: Does…, Pharmaceutics (2020)
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -66,5 +67,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bquetiapine%5D%20pd_Elkomy_2020_BPRS&body=Drug%3A%20quetiapine%0ARecord%3A%20pd_Elkomy_2020_BPRS%0APaper%3A%20Elkomy_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_quetiapine/pd_Elkomy_2020_BPRS%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bquetiapine%5D%20pd_Elkomy_2020_BPRS&amp;body=Drug%3A%20quetiapine%0ARecord%3A%20pd_Elkomy_2020_BPRS%0APaper%3A%20Elkomy_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_quetiapine%2Fpd_Elkomy_2020_BPRS%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Quetiapine](drugs/toxin_quetiapine/)</sub>

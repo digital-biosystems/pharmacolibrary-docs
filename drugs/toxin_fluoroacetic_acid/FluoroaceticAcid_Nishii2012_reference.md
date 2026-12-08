@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">monkey</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Fluoroacetic acid's 127 min half-life is a midpoint, and the record abstractly substitutes for a fitted model.
 
 <div class="pk-model-meta" hidden drug="Fluoroacetic acid" model-id="FluoroaceticAcid_Nishii2012_reference" status="needs_review" stale="false" population="non-human primates" measured-compound="Fluoroacetic acid" parameterization="mechanistic" topology="retention"></div>
 
@@ -51,9 +51,13 @@ Nishii R, Tong W, Wendt R, Soghomonyan S, Mukhopadhyay U, Balatoni J et al. Phar
 
 ### Reviewer guidance
 
+**Fluoroacetic acid's 127 min half-life is a midpoint, and the record abstractly substitutes for a fitted model.**
+
+The record reports a terminal half-life of 127 min for fluoroacetic acid, but this value is the midpoint of a range. Because the record was built from the abstract alone, summary statistics stand in for a fitted model. A second reader also disagrees on the dose compound and primary analyte, and on the half-time parameter. Extracted — fluoroacetic acid: t1/2z 127 min.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Fluoroacetic acid, the second reading (18)F-fluoroacetate; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 
@@ -143,6 +147,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_fluoroacetic_acid/FluoroaceticAcid_Nishii2012_reference/FluoroaceticAcid_Nishii2012_reference_sbml.zip" download>FluoroaceticAcid_Nishii2012_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_fluoroacetic_acid/FluoroaceticAcid_Nishii2012_reference/FluoroaceticAcid_Nishii2012_reference_cellml.zip" download>FluoroaceticAcid_Nishii2012_reference_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

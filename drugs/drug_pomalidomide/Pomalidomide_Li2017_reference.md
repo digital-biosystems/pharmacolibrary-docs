@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L04A&quot;,&quot;href&quot;:&quot;atc/L04A.md&quot;},{&quot;label&quot;:&quot;pomalidomide&quot;,&quot;href&quot;:&quot;drugs/drug_pomalidomide/&quot;},{&quot;label&quot;:&quot;Li_2017 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pomalidomide_Li2015_reference&quot;,&quot;label&quot;:&quot;Li_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pomalidomide/Pomalidomide_Li2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pomalidomide_Ogasawara2021_reference&quot;,&quot;label&quot;:&quot;Ogasawara_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pomalidomide/Pomalidomide_Ogasawara2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Koiwai_2021_M_protein&quot;,&quot;label&quot;:&quot;Koiwai_2021 \u00b7 M-protein&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_pomalidomide/pd_Koiwai_2021_M_protein.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pomalidomide_Li2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Li_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pomalidomide/Pomalidomide_Li2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pomalidomide_Li2017_nlmixr2lib_crcl&quot;,&quot;label&quot;:&quot;Li_2017_nlmixr2lib_crcl&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pomalidomide/Pomalidomide_Li2017_nlmixr2lib_crcl.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pomalidomide_Li2017_nlmixr2lib_egfr&quot;,&quot;label&quot;:&quot;Li_2017_nlmixr2lib_egfr&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pomalidomide/Pomalidomide_Li2017_nlmixr2lib_egfr.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pomalidomide_Li2017_nlmixr2lib_hemodialysis&quot;,&quot;label&quot;:&quot;Li_2017_nlmixr2lib_hemodialysis&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pomalidomide/Pomalidomide_Li2017_nlmixr2lib_hemodialysis.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pomalidomide_Li2017_nlmixr2lib_renalcat&quot;,&quot;label&quot;:&quot;Li_2017_nlmixr2lib_renalcat&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pomalidomide/Pomalidomide_Li2017_nlmixr2lib_renalcat.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pomalidomide_Li2017_reference&quot;,&quot;label&quot;:&quot;Li_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pomalidomide/Pomalidomide_Li2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Pomalidomide_Li2015_reference&quot;,&quot;label&quot;:&quot;Li_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pomalidomide/Pomalidomide_Li2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pomalidomide_Ogasawara2021_reference&quot;,&quot;label&quot;:&quot;Ogasawara_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pomalidomide/Pomalidomide_Ogasawara2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Koiwai_2021_M_protein&quot;,&quot;label&quot;:&quot;Koiwai_2021 \u00b7 M-protein&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_pomalidomide/pd_Koiwai_2021_M_protein.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # pomalidomide — `Pomalidomide_Li2017_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--blue">Simulated</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q3 unit L/h ([length] ** 3 / [time]) vs [length] ** 3 / [mass] / [time].
-
-<div class="pk-model-meta" hidden drug="pomalidomide" model-id="Pomalidomide_Li2017_reference" status="rejected" stale="false" population="adults with relapsed or refractory multiple myeloma" measured-compound="pomalidomide" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="pomalidomide" model-id="Pomalidomide_Li2017_reference" status="simulated" stale="false" population="adults with relapsed or refractory multiple myeloma" measured-compound="pomalidomide" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Li Y, Wang X, O'Mara E, Dimopoulos MA, Sonneveld P, Weisel KC et al. Population pharmacokinetics of pomalidomide in patients with relapsed or refractory multiple myeloma with various degrees of impaired renal function. Clinical pharmacology : advances and applications 9:133–145 (2017).
@@ -19,36 +17,35 @@ Li Y, Wang X, O'Mara E, Dimopoulos MA, Sonneveld P, Weisel KC et al. Population 
 
 **Population:** adults with relapsed or refractory multiple myeloma · condition relapsed or refractory multiple myeloma · age group adult.
 
-**Dosing:** 2, 4 mg, oral, multiple, every 24 h.
+**Dosing:** 2, 4 mg, oral, multiple.
 
 ## Model
 
-**Structure:** 1-compartment; no model was built for this record.  
-**Parameterization:** CL/F, CLnorm/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 8 extracted.  
-**Availability:** No model was generated from this record.
+**Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
+**Parameterization:** CLnorm/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 7 extracted.  
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_pomalidomide/Pomalidomide_Li2017_reference/Pomalidomide_Li2017_reference.svg" alt="Pomalidomide_Li2017_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
-
-<div class="pk-prov-rows" hidden data-keys="kabs_pomalidomide v_f_pomalidomide clnorm_f_pomalidomide cl_ratio_pomalidomide cl_f_pomalidomide tlag_pomalidomide q2_pomalidomide clint_pomalidomide"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_pomalidomide v_f_pomalidomide clnorm_f_pomalidomide cl_ratio_pomalidomide tlag_pomalidomide a2_pomalidomide cl_pomalidomide"></div>
 
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
-| Ka (1/h) | kabs | 0.526 |  |  |
-| V/F (L) | V/F | 54.502 | L | 0.156 (None% RSE) |
+| Ka (1/h) | kabs | 0.774 | 1/h |  |
+| V/F (L) | V/F | 58.521 | L | 0.156 (None% RSE) |
 | CL/Fnormal (L/h) | CLnorm/F | 5.159 | L/h |  |
 | CL/F ratio (group 2 vs group 1) | CL_ratio | 1.019 | group 2 vs group 1 |  |
-| CL/F ratio (group 3 vs group 1) | CL/F | 1.018 | group 3 vs group 1 |  |
 | Tlag (h) | tlag | 0.183 | h |  |
-| δ2 | Q2 | 0.221 |  |  |
-| Intercept (L/h) | CLint | 2.577 | L/h |  |
+| δ2 | A2 | 0.321 |  |  |
+| CrCl0 (mL/min) or eGFR0 (mL/min/1.73 m2) | CL | 37.7 | mL/min/1.73 m2 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pomalidomide/Pomalidomide_Li2017_reference/Pomalidomide_Li2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,26 +55,25 @@ Li Y, Wang X, O'Mara E, Dimopoulos MA, Sonneveld P, Weisel KC et al. Population 
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q3 unit L/h ([length] ** 3 / [time]) vs [length] ** 3 / [mass] / [time].**
+**Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
 
-A reported unit could not be converted (CL_ratio, CL/F and CLint), so that value has no SI equivalent. Extracted — pomalidomide: kabs 0.526, V/F 54.5 L, CLnorm/F 5.16 L/h, CL_ratio 1.02 group 2 vs group 1, CL/F 1.02 group 3 vs group 1, tlag 0.183 h, Q2 0.221, CLint 2.58 L/h.
+A reported unit could not be converted (CL_ratio), so that value has no SI equivalent.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl/fnormal].parameter_id`: this record has Q355, the second reading Q27; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source | IIV |
 |---|---|---|---|---|---|---|---|---|---|
-| Ka (1/h) | `Q49` · kabs | 0.526 |  |  |  |  | exact (1) | t3-cpaa-9-133:row1:col1, t3-cpaa-9-133:row1:col2, t3-cpaa-9-133:row1:col3, Li_2017_table_6:row1:col1, Li_2017_table_6:row1:col2, Li_2017_table_6:row1:col3, Li_2017_table_6:row1:col4 |  |
-| V/F (L) | `Q76` · V/F | 54.502 | L | 0.0545 | m3 | l | exact (1) | t3-cpaa-9-133:row2:col1, t3-cpaa-9-133:row2:col2, t3-cpaa-9-133:row2:col3, Li_2017_table_6:row2:col1, Li_2017_table_6:row2:col2, Li_2017_table_6:row2:col3, Li_2017_table_6:row2:col4 | 0.156 (None% RSE) |
+| Ka (1/h) | `Q49` · kabs | 0.774 | 1/h | 0.000215 | 1/s | 1/h | exact (1) | t3-cpaa-9-133:row1:col1, t3-cpaa-9-133:row1:col2, t3-cpaa-9-133:row1:col3, Li_2017_table_6:row1:col1, Li_2017_table_6:row1:col2, Li_2017_table_6:row1:col3, Li_2017_table_6:row1:col4 |  |
+| V/F (L) | `Q76` · V/F | 58.521 | L | 0.05852 | m3 | l | exact (1) | t3-cpaa-9-133:row2:col1, t3-cpaa-9-133:row2:col2, t3-cpaa-9-133:row2:col3, Li_2017_table_6:row2:col1, Li_2017_table_6:row2:col2, Li_2017_table_6:row2:col3, Li_2017_table_6:row2:col4 | 0.156 (None% RSE) |
 | CL/Fnormal (L/h) | `Q355` · CLnorm/F | 5.159 | L/h | 1.433e-06 | m3/s | l/h | llm (0.6) | t3-cpaa-9-133:row3:col1, t3-cpaa-9-133:row3:col2, t3-cpaa-9-133:row3:col3 |  |
-| CL/F ratio (group 2 vs group 1) | `Q31` · CL_ratio | 1.019 | group 2 vs group 1 |  |  | g·roup2·vsgroup1 | llm_corrected (0.6) | t3-cpaa-9-133:row4:col1, t3-cpaa-9-133:row4:col2, t3-cpaa-9-133:row4:col3 |  |
-| CL/F ratio (group 3 vs group 1) | `Q27` · CL/F | 1.018 | group 3 vs group 1 |  |  | g·roup3·vsgroup1 | llm_confirmed (0.6) | t3-cpaa-9-133:row5:col1, t3-cpaa-9-133:row5:col2, t3-cpaa-9-133:row5:col3 |  |
+| CL/F ratio (group 2 vs group 1) | `Q31` · CL_ratio | 1.019 | group 2 vs group 1 |  |  | g^2·roup1·roup2·vs | llm_corrected (0.6) | t3-cpaa-9-133:row4:col1, t3-cpaa-9-133:row4:col2, t3-cpaa-9-133:row4:col3 |  |
 | Tlag (h) | `Q83` · tlag | 0.183 | h | 658.8 | s | h | exact (1) | t3-cpaa-9-133:row7:col1, t3-cpaa-9-133:row7:col2, t3-cpaa-9-133:row7:col3 |  |
-| δ2 | `Q99` · Q2 | 0.221 |  |  |  |  | llm (0.6) | t3-cpaa-9-133:row12:col1, t3-cpaa-9-133:row12:col2, t3-cpaa-9-133:row12:col3, Li_2017_table_6:row10:col1, Li_2017_table_6:row10:col2, Li_2017_table_6:row10:col3, Li_2017_table_6:row10:col4 |  |
-| Intercept (L/h) | `Q3` · CLint | 2.577 | L/h |  |  | l/h | llm (0.6) | Li_2017_table_6:row3:col1, Li_2017_table_6:row3:col2, Li_2017_table_6:row3:col3, Li_2017_table_6:row3:col4 |  |
+| δ2 | `Q416` · A2 | 0.321 |  | 0.321 |  |  | llm (0.6) | t3-cpaa-9-133:row12:col1, t3-cpaa-9-133:row12:col2, t3-cpaa-9-133:row12:col3, Li_2017_table_6:row10:col1, Li_2017_table_6:row10:col2, Li_2017_table_6:row10:col3, Li_2017_table_6:row10:col4 |  |
+| CrCl0 (mL/min) or eGFR0 (mL/min/1.73 m2) | `Q22` · CL | 37.7 | mL/min/1.73 m2 | 1.087e-06 | m3/s | ml/(min·1.73m2) | llm (0.6) | Li_2017_table_6:row5:col1, Li_2017_table_6:row5:col2, Li_2017_table_6:row5:col3, Li_2017_table_6:row5:col4 |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -86,17 +82,21 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 ## Departures & gaps
 
+**Deviations:**
+- `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
+
 **Interpretation flags:**
+- column 'crcl as renal function marker' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- column 'egfr as renal function marker' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - unit_dimension_unknown: 'group 2 vs group 1' (CL_ratio)
-- unit_dimension_unknown: 'group 3 vs group 1' (CL/F)
+- unit_dimension_unknown: 'group 3 vs group 1' (CL_ratio)
+- dropped duplicate Q31 ('CL/F ratio (group 3 vs group 1)', value '1.018') — already have one for this compound
 - unit_dimension_unknown: 'group 4 vs group 1' (CL_ratio)
 - dropped duplicate Q31 ('CL/F ratio (group 4 vs group 1)', value '0.729') — already have one for this compound
-- unit_dimension_mismatch: 'Intercept (L/h)' → Q3 (unit '[length] ** 3 / [time]' vs ontology '[length] ** 3 / [time] / [mass]') — route to review
+- dropped PD-category row 'Intercept (L/h)' → Q344 (logit_intercept, category G14) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Li_2017_table_6:row3:col1', 'Li_2017_table_6:row3:col2', 'Li_2017_table_6:row3:col3', 'Li_2017_table_6:row3:col4'])
 - dropped PD-category row 'Slope' → Q335 (slope, category G13) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Li_2017_table_6:row4:col1', 'Li_2017_table_6:row4:col2', 'Li_2017_table_6:row4:col3', 'Li_2017_table_6:row4:col4'])
-- dropped unlinked row (NIL): 'CrCl0 (mL/min) or eGFR0 (mL/min/1.73 m2)' — extend the ontology if this is a real PK parameter (source ['Li_2017_table_6:row5:col1', 'Li_2017_table_6:row5:col2', 'Li_2017_table_6:row5:col3', 'Li_2017_table_6:row5:col4'])
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=pomalidomide
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - status held at "Needs review" — not promoted
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
@@ -137,19 +137,31 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 8 |  |
+| C0_has_structural_params | pass |  | 7 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q3 | fail | [length] ** 3 / [mass] / [time] | L/h ([length] ** 3 / [time]) | ['Li_2017_table_6:row3:col1', 'Li_2017_table_6:row3:col2', 'Li_2017_table_6:row3:col3', 'Li_2017_table_6:row3:col4'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Li_2017_table_6:row5:col1', 'Li_2017_table_6:row5:col2', 'Li_2017_table_6:row5:col3', 'Li_2017_table_6:row5:col4'] |
 | C5_dimension_Q355 | pass | [length] ** 3 / [time] |  | ['t3-cpaa-9-133:row3:col1', 't3-cpaa-9-133:row3:col2', 't3-cpaa-9-133:row3:col3'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['t3-cpaa-9-133:row1:col1', 't3-cpaa-9-133:row1:col2', 't3-cpaa-9-133:row1:col3', 'Li_2017_table_6:row1:col1', 'Li_2017_table_6:row1:col2', 'Li_2017_table_6:row1:col3', 'Li_2017_table_6:row1:col4'] |
 | C5_dimension_Q76 | pass | [length] ** 3 |  | ['t3-cpaa-9-133:row2:col1', 't3-cpaa-9-133:row2:col2', 't3-cpaa-9-133:row2:col3', 'Li_2017_table_6:row2:col1', 'Li_2017_table_6:row2:col2', 'Li_2017_table_6:row2:col3', 'Li_2017_table_6:row2:col4'] |
 | C5_dimension_Q83 | pass | [time] |  | ['t3-cpaa-9-133:row7:col1', 't3-cpaa-9-133:row7:col2', 't3-cpaa-9-133:row7:col3'] |
-| C5_unit_missing_Q27 | fail | [length] ** 3 / [time] | group 3 vs group 1 | ['t3-cpaa-9-133:row5:col1', 't3-cpaa-9-133:row5:col2', 't3-cpaa-9-133:row5:col3'] |
-| C5_unit_missing_Q49 | fail | 1 / [time] |  | ['t3-cpaa-9-133:row1:col1', 't3-cpaa-9-133:row1:col2', 't3-cpaa-9-133:row1:col3', 'Li_2017_table_6:row1:col1', 'Li_2017_table_6:row1:col2', 'Li_2017_table_6:row1:col3', 'Li_2017_table_6:row1:col4'] |
-| C5_unit_missing_Q99 | fail | [length] ** 3 / [time] |  | ['t3-cpaa-9-133:row12:col1', 't3-cpaa-9-133:row12:col2', 't3-cpaa-9-133:row12:col3', 'Li_2017_table_6:row10:col1', 'Li_2017_table_6:row10:col2', 'Li_2017_table_6:row10:col3', 'Li_2017_table_6:row10:col4'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q76 | pass | volume within physiological range | 54.5 L | ['t3-cpaa-9-133:row2:col1', 't3-cpaa-9-133:row2:col2', 't3-cpaa-9-133:row2:col3', 'Li_2017_table_6:row2:col1', 'Li_2017_table_6:row2:col2', 'Li_2017_table_6:row2:col3', 'Li_2017_table_6:row2:col4'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 3.91 L/h | ['Li_2017_table_6:row5:col1', 'Li_2017_table_6:row5:col2', 'Li_2017_table_6:row5:col3', 'Li_2017_table_6:row5:col4'] |
+| C9_phys_window_Q76 | pass | volume within physiological range | 58.5 L | ['t3-cpaa-9-133:row2:col1', 't3-cpaa-9-133:row2:col2', 't3-cpaa-9-133:row2:col3', 'Li_2017_table_6:row2:col1', 'Li_2017_table_6:row2:col2', 'Li_2017_table_6:row2:col3', 'Li_2017_table_6:row2:col4'] |
+
+**Reviewer per-scenario checks:**
+
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
+| T3_output_variable | pass | C_central (measured=pomalidomide) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
+| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -161,13 +173,71 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_pomalidomide/Pomalidomide_Li2017_reference/Pomalidomide_Li2017_reference_modelica.zip" download>Pomalidomide_Li2017_reference_modelica.zip</a> <span class="pk-size">(4.5 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_pomalidomide/Pomalidomide_Li2017_reference/Pomalidomide_Li2017_reference_fmi.zip" download>Pomalidomide_Li2017_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_pomalidomide/Pomalidomide_Li2017_reference/Pomalidomide_Li2017_reference_matlab.zip" download>Pomalidomide_Li2017_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_pomalidomide/Pomalidomide_Li2017_reference/Pomalidomide_Li2017_reference_matlab_simbio.zip" download>Pomalidomide_Li2017_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_pomalidomide/Pomalidomide_Li2017_reference/Pomalidomide_Li2017_reference_sbml.zip" download>Pomalidomide_Li2017_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_pomalidomide/Pomalidomide_Li2017_reference/Pomalidomide_Li2017_reference_cellml.zip" download>Pomalidomide_Li2017_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_pomalidomide/Pomalidomide_Li2017_reference/Pomalidomide_Li2017_reference_nlmixr2.zip" download>Pomalidomide_Li2017_reference_nlmixr2.zip</a> <span class="pk-size">(2.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+</tbody></table>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
+</div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | compound | `MM` | 0.2732 | kg/mol |
+| input | dosing | `F` | 1 | 1 |
+| input | dosing | `Tlag` | 658.8 | s |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 2e-06 | kg |
+| input | model | `Cl` | 1.087e-06 | m3/s |
+| input | model | `VdPerKg` | 0.000836 | m3/kg |
+| input | model | `ka` | 0.000215 | 1/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `central.C` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_1C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Li Y, Wang X, O'Mara E, Dimopoulos MA, Sonneveld P, Weisel KC et al. Population pharmacokinetics of pomalidomide in patients with relapsed or refractory multiple myeloma with various degrees of impaired renal function. Clinical pharmacology : advances and applications 9:133–145 (2017). [doi:10.2147/CPAA.S144606](https://doi.org/10.2147/CPAA.S144606)
+
+**This record:** Pharmacolibrary, model `Pomalidomide_Li2017_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_pomalidomide/Pomalidomide_Li2017_reference>
+
+```bibtex
+@misc{pharmacolibrary_PomalidomideLi2017reference,
+  title  = {{Pharmacolibrary model Pomalidomide_Li2017_reference}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_pomalidomide/Pomalidomide_Li2017_reference},
+  note   = {Parameters from doi:10.2147/CPAA.S144606},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 2 mg, single dose, first-order absorption (ka 0.774 /h, lag 11 min, F 1). Doses in the paper: 2–4 mg.
+
+<dbs-fmusim paramsurl="drugs/drug_pomalidomide/Pomalidomide_Li2017_reference/Pomalidomide_Li2017_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_pomalidomide/Pomalidomide_Li2017_reference/Pomalidomide_Li2017_reference_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_1C_enteral` · parameters `Pomalidomide_Li2017_reference_params.json` · controls `Pomalidomide_Li2017_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

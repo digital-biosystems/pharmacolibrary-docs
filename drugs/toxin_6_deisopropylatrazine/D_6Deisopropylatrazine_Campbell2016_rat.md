@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Rejected because the model has an unreachable metabolite compartment and a dimension mismatch in the substrate concentration parameter for 6-deisopropylatrazine.
 
 <div class="pk-model-meta" hidden drug="6-Deisopropylatrazine" model-id="D_6Deisopropylatrazine_Campbell2016_rat" status="rejected" stale="false" population="female Sprague-Dawley rats and humans" measured-compound="6-Deisopropylatrazine" parameterization="apparent" topology="general_linear"></div>
 
@@ -72,9 +72,13 @@ Campbell JL, Andersen ME, Hinderliter PM, Yi KD, Pastoor TP, Breckenridge CB et 
 
 ### Reviewer guidance
 
+**Rejected because the model has an unreachable metabolite compartment and a dimension mismatch in the substrate concentration parameter for 6-deisopropylatrazine.**
+
+The model structure defines 6-deisopropylatrazine and deethylatrazine as metabolites formed in a hepatic compartment, but the review identified them as unreachable or orphaned entities lacking a valid path from the dose. Additionally, a dimensionality check failed for a parameter with units of micromoles per liter, finding a conflict with expected mass per volume dimensions. The record was also held back because a reported unit could not be converted to the International System of Units, preventing a standard value from being calculated for a specific parameter. Extracted — 6 deisopropylatrazine: FG 0.09 /h*BW0.25, CLm/F 0.917 /h*BW0.25, kel 0.8 1/h, kel 41 1/h, Vmax 202 µmol/h/BW0.75, Km 30 µmol/L, QH 48.4 L/h-kg Liver, Vmax 13.5 µmol/h/BW0.75, … (+2); Deethylatrazine: kel 0.6 1/h, QH 7.07 L/h-kg Liver, Vmax 25.3 µmol/h/BW0.75, Km 13 µmol/L, CL 0.0053 L/h; Diaminochlorotriazine: kel 0.6 1/h, QH 1.19 L/h-kg Liver, CL 0.0521 L/h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has 6-Deisopropylatrazine, the second reading Atrazine; it also differs on 24 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 3000 mg parenteral (J01CA04)",
+ "model_id": "Amoxicillin_Fournier2018_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.365404
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.7777777777777777e-06,
+  "F": 1.0,
+  "MM": 0.365404,
+  "VdPerKg": 0.00013900000000000002,
+  "VdpPerKg": 0.00025142857142857145,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.003,
+  "k12": 5.583333333333335e-06,
+  "k21": 5.583333333333335e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662086
+ },
+ "reference_peaks": {
+  "C_central": 0.2366753808908145
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

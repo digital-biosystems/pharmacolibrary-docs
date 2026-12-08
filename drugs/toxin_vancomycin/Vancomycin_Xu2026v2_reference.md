@@ -29,6 +29,8 @@ Xu H, Yang W, Lai T, McMullan B, Yeoh D, Wilkins A et al. Model-informed precisi
 <figure class="pk-models-diagram"><img src="drugs/toxin_vancomycin/Vancomycin_Xu2026v2_reference/Vancomycin_Xu2026v2_reference.svg" alt="Vancomycin_Xu2026v2_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="clb_vancomycin v1_vancomycin qd_vancomycin v2_vancomycin theta_q22_creatinine_vancomycin q_vancomycin"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CLb (L/h/70 kg) | CLb | 7.56 | L/h/70 kg | 2.8 |  |
@@ -37,6 +39,8 @@ Xu H, Yang W, Lai T, McMullan B, Yeoh D, Wilkins A et al. Model-informed precisi
 | V2e (L/70 kg) | V2 | 286 | L/70 kg | 31.2 |  |
 | theta_q22_creatinine | theta_q22_creatinine | 0.0188 |  | 3.9 |  |
 | Q (typical values) | Q | 7.46 | L/h |  |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_vancomycin/Vancomycin_Xu2026v2_reference/Vancomycin_Xu2026v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 
@@ -165,6 +169,7 @@ The base model was simulated, not the covariate effects the record defines.
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_vancomycin/Vancomycin_Xu2026v2_reference/Vancomycin_Xu2026v2_reference_matlab_simbio.zip" download>Vancomycin_Xu2026v2_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_vancomycin/Vancomycin_Xu2026v2_reference/Vancomycin_Xu2026v2_reference_sbml.zip" download>Vancomycin_Xu2026v2_reference_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_vancomycin/Vancomycin_Xu2026v2_reference/Vancomycin_Xu2026v2_reference_cellml.zip" download>Vancomycin_Xu2026v2_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -183,8 +188,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 0.00105 | kg |
 | input | model | `Cl` | 2.1e-06 | m3/s |
 | input | model | `VdPerKg` | 0.001223 | m3/kg |
-| input | model | `k12` | 2.421e-05 | 1/s |
-| input | model | `k21` | 7.246e-06 | 1/s |
+| input | model | `k12` | 2.421e-05 | m3/s |
+| input | model | `k21` | 7.246e-06 | m3/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -222,5 +227,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvancomycin%5D%20Vancomycin_Xu2026v2_reference&body=Drug%3A%20vancomycin%0ARecord%3A%20Vancomycin_Xu2026v2_reference%0APaper%3A%20Xu_2026_2%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_vancomycin/Vancomycin_Xu2026v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvancomycin%5D%20Vancomycin_Xu2026v2_reference&amp;body=Drug%3A%20vancomycin%0ARecord%3A%20Vancomycin_Xu2026v2_reference%0APaper%3A%20Xu_2026_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_vancomycin%2FVancomycin_Xu2026v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 09:39 UTC</sub>

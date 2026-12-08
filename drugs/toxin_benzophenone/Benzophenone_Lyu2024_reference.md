@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Benzophenone’s brain tissue-to-plasma partition coefficient, Kp = 370, is not a kinetic quantity, so the record was rejected.
 
 <div class="pk-model-meta" hidden drug="Benzophenone" model-id="Benzophenone_Lyu2024_reference" status="rejected" stale="false" population="free-range chickens and domestic pigeons from Guangzhou, China" measured-compound="Benzophenone" parameterization="mechanistic" topology="1C"></div>
 
@@ -50,7 +50,13 @@ Lyu Y, He Y, Li Y, Tang Z. Tissue-specific distributions of organic ultraviolet 
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**Benzophenone’s brain tissue-to-plasma partition coefficient, Kp = 370, is not a kinetic quantity, so the record was rejected.**
+
+The record reports Kp = 370 for benzophenone in the brain, a tissue-to-plasma partition coefficient rather than a half-life, rate constant, volume, or clearance. Only the paper’s abstract was read, so its summary statistics stood in for a fitted model. Extracted — benzophenone: Kp 370.
+
+<sub>reviewed by gpt-6-luna</sub>
 
 ### All parameter columns
 

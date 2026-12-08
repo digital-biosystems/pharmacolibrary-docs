@@ -31,6 +31,8 @@ Clemente-Bautista S, Trocóniz IF, Segarra-Cantón Ó, Salvador-Marín S, Parram
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_infliximab q_infliximab v1_infliximab v2_infliximab kabs_infliximab"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL1 (genotype 1-AA) | CL | 0.0066 | L/h/46.4 kg |
@@ -38,6 +40,8 @@ Clemente-Bautista S, Trocóniz IF, Segarra-Cantón Ó, Salvador-Marín S, Parram
 | V&lt;sub&gt;c&lt;/sub&gt; | V1 | 0.675 | L/46.4 kg |
 | V&lt;sub&gt;p&lt;/sub&gt; | V2 | 1.19 | L/46.4 kg |
 | absorption rate | kabs | 0.273 | day−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_infliximab/Infliximab_ClementeBautista2024_reference/Infliximab_ClementeBautista2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -147,6 +151,7 @@ These values affect the simulated profile but are not supported by this paper; t
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_infliximab/Infliximab_ClementeBautista2024_reference/Infliximab_ClementeBautista2024_reference_matlab_simbio.zip" download>Infliximab_ClementeBautista2024_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_infliximab/Infliximab_ClementeBautista2024_reference/Infliximab_ClementeBautista2024_reference_sbml.zip" download>Infliximab_ClementeBautista2024_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_infliximab/Infliximab_ClementeBautista2024_reference/Infliximab_ClementeBautista2024_reference_cellml.zip" download>Infliximab_ClementeBautista2024_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -165,8 +170,8 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 0.0001 | kg |
 | input | model | `Cl` | 2.766e-09 | m3/s |
 | input | model | `VdPerKg` | 1.455e-05 | m3/kg |
-| input | model | `k12` | 2.263e-06 | 1/s |
-| input | model | `k21` | 1.284e-06 | 1/s |
+| input | model | `k12` | 2.263e-06 | m3/s |
+| input | model | `k21` | 1.284e-06 | m3/s |
 | input | model | `ka` | 3.16e-06 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
@@ -205,5 +210,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Binfliximab%5D%20Infliximab_ClementeBautista2024_reference&body=Drug%3A%20infliximab%0ARecord%3A%20Infliximab_ClementeBautista2024_reference%0APaper%3A%20Clemente-Bautista_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_infliximab/Infliximab_ClementeBautista2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Binfliximab%5D%20Infliximab_ClementeBautista2024_reference&amp;body=Drug%3A%20infliximab%0ARecord%3A%20Infliximab_ClementeBautista2024_reference%0APaper%3A%20Clemente-Bautista_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_infliximab%2FInfliximab_ClementeBautista2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-10 02:56 UTC</sub>

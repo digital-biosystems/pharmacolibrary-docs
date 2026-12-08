@@ -14,13 +14,12 @@
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
 | tebipenem | parent | 383.481 | C16H21N3O4S2 | PubChem | [9800194](https://pubchem.ncbi.nlm.nih.gov/compound/9800194) | Neve_2026_PAGE |
-| tebipenem pivoxil | metabolite | 497.625 | C22H31N3O6S2 | PubChem | [9892071](https://pubchem.ncbi.nlm.nih.gov/compound/9892071) | Neve_2026_PAGE |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Neve_2026_PAGE_reference](drugs/drug_tebipenem/Tebipenem_Neve2026_reference.md) | — | 2-compartment (no model) | 4 | Marta Neve et al., Population Pharmacokinetic Model of Teb…, PAGE (2026) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite (an abstract prints pa…</sub><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Neve_2026_PAGE_reference](drugs/drug_tebipenem/Tebipenem_Neve2026_reference.md) | — | 2-compartment (no model) | 4 | Marta Neve et al., Population Pharmacokinetic Model of Teb…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -34,13 +33,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 00:56 | 0:42 | 0/1/0 | 0/0/0 | 0/0/0 | 16,514/7,697 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 00:56 | 0:42 | 1/0/0 | 0/0/0 | 0/0/0 | 16,514/7,697 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 0 matched, 0 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

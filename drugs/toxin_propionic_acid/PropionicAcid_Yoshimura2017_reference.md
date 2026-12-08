@@ -31,11 +31,15 @@ Yoshimura Y, Araki A, Maruta H, Takahashi Y, Yamashita H. Molecular cloning of r
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="km_propionic_acid_propionate cl_propionic_acid_propionate kabs_propionic_acid_propionate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | KM | Km | 0.19 | mM |
 | Hepatic intrinsic clearance, L/h (Loxoprofen) | CL | 76.3 | L/h |
 | Absorption rate constant, 1/h (Loxoprofen) | kabs | 6.17 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_propionic_acid/PropionicAcid_Yoshimura2017_reference/PropionicAcid_Yoshimura2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -149,5 +153,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpropionic_acid%5D%20PropionicAcid_Yoshimura2017_reference&body=Drug%3A%20propionic_acid%0ARecord%3A%20PropionicAcid_Yoshimura2017_reference%0APaper%3A%20Yoshimura_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_propionic_acid/PropionicAcid_Yoshimura2017_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpropionic_acid%5D%20PropionicAcid_Yoshimura2017_reference&amp;body=Drug%3A%20propionic_acid%0ARecord%3A%20PropionicAcid_Yoshimura2017_reference%0APaper%3A%20Yoshimura_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_propionic_acid%2FPropionicAcid_Yoshimura2017_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-11 08:44 UTC</sub>

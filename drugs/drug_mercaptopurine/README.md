@@ -20,7 +20,7 @@ Mercaptopurine is an antimetabolite used to treat cancers such as leukemia and l
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| mercaptopurine (6-mercaptopurine) | parent | 152.177 | C5H4N4S | DrugBank | [667490](https://pubchem.ncbi.nlm.nih.gov/compound/667490) | Ding_1979, Hawwa_2008 |
+| mercaptopurine (6-mercaptopurine) | parent | 152.177 | C5H4N4S | DrugBank | [667490](https://pubchem.ncbi.nlm.nih.gov/compound/667490) | Ding_1979, Gebhard_2023, Hawwa_2008 |
 | 6-methylmercaptopurine nucleotides | metabolite | 166.202 | C6H6N4S | PubChem | [5778](https://pubchem.ncbi.nlm.nih.gov/compound/5778) | Hawwa_2008 |
 | 6-thioguanine nucleotides | metabolite | — (mass units only) | — | — | — | — |
 | 8-hydroxymercaptopurine | metabolite | 168.174 | C5H4N4OS | PubChem | [3763117](https://pubchem.ncbi.nlm.nih.gov/compound/3763117) | Ding_1979 |
@@ -29,8 +29,11 @@ Mercaptopurine is an antimetabolite used to treat cancers such as leukemia and l
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states rbc_tgn</sub> | [Gebhard_2023_nlmixr2lib](drugs/drug_mercaptopurine/Mercaptopurine_Gebhard2023_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Gebhard A et al., Pharmacokinetic-pharmacodynamic modelin…, Scientific reports (2023) | [10.1038/s41598-023-38414-0](https://doi.org/10.1038/s41598-023-38414-0) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states rbc_tgn, precursor1, precursor2, precu…</sub> | [↳ nlmixr2lib_anc](drugs/drug_mercaptopurine/Mercaptopurine_Gebhard2023_nlmixr2lib_anc.md) | — | nonlinear / manual (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_tgn, central_mmpn</sub> | [Hawwa_2008_nlmixr2lib](drugs/drug_mercaptopurine/Mercaptopurine_Hawwa2008_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Hawwa AF et al., Population pharmacokinetic and pharmaco…, British journal of clinical… (2008) | [10.1111/j.1365-2125.2008.03281.x](https://doi.org/10.1111/j.1365-2125.2008.03281.x) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ reference](drugs/drug_mercaptopurine/Mercaptopurine_Hawwa2008_reference.md) | — | general linear (no model) | 0 (+1 cov.) |  |  |
 | <span class="pk-rf" hidden data-species="monkey" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">monkey</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Ding_1979_reference](drugs/drug_mercaptopurine/Mercaptopurine_Ding1979_reference.md) | — | general linear (no model) | 3 | Ding TL et al., Comparative bioavailability and pharmac…, Drug metabolism and disposi… (1979) | — |
-| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Hawwa_2008_reference](drugs/drug_mercaptopurine/Mercaptopurine_Hawwa2008_reference.md) | — | general linear (no model) | 0 (+1 cov.) | Hawwa AF et al., Population pharmacokinetic and pharmaco…, British journal of clinical… (2008) | [10.1111/j.1365-2125.2008.03281.x](https://doi.org/10.1111/j.1365-2125.2008.03281.x) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Jost_2020_reference](drugs/drug_mercaptopurine/Mercaptopurine_Jost2020_reference.md) | — | general linear (no model) | 4 | Jost F et al., Model-Based Simulation of Maintenance T…, Frontiers in physiology (2020) | [10.3389/fphys.2020.00217](https://doi.org/10.3389/fphys.2020.00217) |
 
 ## Pharmacodynamics (PD)
@@ -38,6 +41,37 @@ Mercaptopurine is an antimetabolite used to treat cancers such as leukemia and l
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Tsukamoto_2017_Cell_viability](drugs/drug_mercaptopurine/pd_Tsukamoto_2017_Cell_viability.md) | Cell viability biomarker turnover ← 6-mercaptopurine | — | Tsukamoto M et al., Quantitative Evaluation of Drug Resista…, International journal of mo… (2017) | [10.3390/ijms18071435](https://doi.org/10.3390/ijms18071435) |
+
+## Pharmacogenomics (PGx)
+
+| status | gene | affects | mechanism | detail | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> | **TPMT** | `Q100` — no parameter target — an association/risk finding, not a parameter shift | metabolism | [Ogungbenro_2014_PAGE](drugs/drug_mercaptopurine/pgx_Ogungbenro_2014_PAGE_TPMT_Q100.md) | Kayode Ogungbenro et al., A physiologically based pharmacokinetic…, PAGE (2014) | — |
+
+<details class="pk-legend"><summary>PGx evidence and model availability</summary><table><tbody><tr><td><span class="pk-badge pk-badge--green">quantitative</span></td><td>Phenotype/genotype-specific effect on a named model parameter (θ).</td></tr><tr><td><span class="pk-badge pk-badge--neutral">qualitative</span></td><td>Gene–drug association without a quantitative parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">guideline estimate</span></td><td>CPIC/DPWG-derived estimate, not a primary-paper estimate.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">safety allele</span></td><td>Adverse-reaction risk allele; no quantitative PK/PD parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--orange">needs review</span></td><td>the extraction is incomplete or inconsistent.</td></tr><tr><td><span class="pk-badge pk-badge--red">rejected</span></td><td>not accepted.</td></tr><tr><td><span class="pk-badge pk-badge--green">▶ simulatable</span></td><td>Phenotype-specific browser simulation and downloadable PGx model available.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">model only</span></td><td>PGx model available; browser simulation unavailable.</td></tr></tbody></table></details>
+
+<details class="legend">
+<summary>PGx field definitions</summary>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+</details>
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=mercaptopurine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `SLC28A2` substrate | DrugBank actor |
+| distribution | blood | `SLC29A1` substrate | DrugBank actor |
+| distribution | liver | `SLC29A1` substrate | DrugBank actor |
+| metabolism | blood | `TPMT` metabolism/substrate | DrugBank actor |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `AOX1` substrate, `TPMT` metabolism/substrate, `XDH` substrate | DrugBank actor |
+| metabolism | small intestine | `XDH` substrate | DrugBank actor |
+| excretion | kidney | `ABCC4` substrate, `SLC22A8` inhibitor/substrate, `SLC28A2` substrate | DrugBank actor |
+| excretion | liver | `ABCC4` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ABCC5 (substrate), HPRT1 (inhibitor), IMPDH1 (inhibitor), PPAT (inhibitor), SLC28A3 (substrate), SLC29A2 (substrate).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,29 +85,24 @@ Mercaptopurine is an antimetabolite used to treat cancers such as leukemia and l
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 16:55 | 3:43 | 0/3/0 | 1/0/0 | 0/0/0 | 244,094/15,353 | einfracz / qwen3.8-27b | 19 | 2/5 | 7/0 | 0 |
+| 2026-12-08 03:18 | 0:01 | 3/3/0 | 1/0/0 | 0/0/1 | 2,607/30 | einfracz / qwen3.8-27b | 19 | 2/5 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 25 matched, 20 returned
 - **screened:** 3  ·  **relevant:** 2
-- **records:** 3  ·  extracted 0  ·  needs review 0  ·  rejected 3  ·  stale 0
+- **records:** 6  ·  extracted 0  ·  needs review 3  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Arun_2024.pdf` | Arun B et al., Bioequivalence study followed by model-…, Pediatric blood & cancer (2024) | popPK | 10 | [10.1002/pbc.30813](https://doi.org/10.1002/pbc.30813) | [38110844](https://pubmed.ncbi.nlm.nih.gov/38110844) | The paper describes a population pharmacokinetic (PopPK) model study for mercaptopurine, but no specific numeric parameter values (CL, V, etc.) are provided in the extracted evidence, only qualitative findings (47% higher bioavailability) and simulation results. |
-| `Ding_1979.pdf` | Ding TL et al., Comparative bioavailability and pharmac…, Drug metabolism and disposi… (1979) | popPK | 10 |  | [43222](https://pubmed.ncbi.nlm.nih.gov/43222) | The abstract explicitly reports quantitative pharmacokinetic parameters (CLp, Vdss, half-life) for 6-mercaptopurine. |
-| `Covell_1985.pdf` | Covell DG et al., Kinetic model for disposition of 6-merc…, The American journal of phy… (1985) | popPK | 9 | [10.1152/ajpregu.1985.248.2.R147](https://doi.org/10.1152/ajpregu.1985.248.2.R147) | [4038588](https://pubmed.ncbi.nlm.nih.gov/4038588) | The paper describes a compartmental pharmacokinetic model for 6-mercaptopurine in monkeys, but no specific numeric parameter values are provided in the evidence text. |
-| `Wierzba_1983.pdf` | Wierzba K et al., The effect of glutathione on 6-mercapto…, Polish journal of pharmacol… (1983) | popPK | 8 |  | [6687157](https://pubmed.ncbi.nlm.nih.gov/6687157) | The study reports a compartmental model for mercaptopurine in rabbits, but no specific numeric PK parameter values (CL, V, t1/2, etc.) are provided in the extracted evidence. |
-| `Hermann_1985.pdf` | Hermann T et al., Pharmacokinetics of elimination of 6-me…, Polish journal of pharmacol… (1985) | popPK | 6 |  | [3863097](https://pubmed.ncbi.nlm.nih.gov/3863097) | The paper reports pharmacokinetic parameters (elimination rate K, half-life) for 6-mercaptopurine, but no numeric values are present in the provided evidence. |
-| `Klés_2003.pdf` | Klés V et al., Application of pharmacokinetic/pharmaco…, Journal of applied toxicolo… (2003) | popPK | 5 | [10.1002/jat.888](https://doi.org/10.1002/jat.888) | [12518338](https://pubmed.ncbi.nlm.nih.gov/12518338) | The study involves PK/PD modeling of mercaptopurine in mice but no specific numeric pharmacokinetic parameters (CL, V, etc.) are present in the provided evidence. |
+| `Ogungbenro_2014_PAGE.pdf` | Kayode Ogungbenro et al., A physiologically based pharmacokinetic…, PAGE (2014) | popPK | 8 |  |  | The paper describes a PBPK model for mercaptopurine in humans, but the specific numeric parameter values (clearance, volumes, etc.) are not listed in the evidence provided, only qualitative model performance and relative concentration changes are described. |
 
-<sub>queue written 2026-10-07 16:52 UTC</sub>
+<sub>queue written 2026-12-07 22:18 UTC</sub>
 
 ## Screened and excluded
 
@@ -83,6 +112,7 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Canal_1998 | irrelevant | 1 | 0 | The paper is a general review on dose individualization strategies that only briefly mentions mercaptopurine pharmacogenetics without providing any specific quantitative PK parameter values for the drug. |
 | popPK | Covell_1985 | relevant | 9 | 0 | The paper describes a compartmental pharmacokinetic model for 6-mercaptopurine in monkeys, but no specific numeric parameter values are provided in the evidence text. |
 | popPK | Gebhard_2023 | relevant | 8 | 4 | The study models 6-mercaptopurine PK/PD in humans and reports specific numeric values for ka, ke, and bioavailability in the text, though full volume/parameter tables are in supplementary material. |
+| popPK | Gebhard_2024_PAGE | relevant | 5 | 1 | The study involves PKPD modeling of mercaptopurine, but the specific numeric parameter values are not listed in the abstract; they are derived from a referenced full text or fixed to literature values, and the primary focus is on the pharmacodynamic effect on ANC. |
 | popPK | Hermann_1985 | relevant | 6 | 0 | The paper reports pharmacokinetic parameters (elimination rate K, half-life) for 6-mercaptopurine, but no numeric values are present in the provided evidence. |
 | popPK | Iseki_1996 | irrelevant | 0 | 0 | The study investigates in-vitro membrane transport mechanisms of 6-mercaptopurine riboside, not the pharmacokinetic disposition parameters (CL, V, etc.) of mercaptopurine itself. |
 | PD | Iseki_1996 | not_relevant | 0 | 0 | The paper investigates intestinal transport mechanisms (Km, Hill equation) of 6-mercaptopurine riboside in membrane vesicles, not systemic pharmacodynamics or exposure-response relationships. |
@@ -92,6 +122,8 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Lin_2025 | irrelevant | 0 | 0 | The paper is a medicinal chemistry study on synthesizing 6-mercaptopurine conjugates for antiviral activity, not a pharmacokinetic study, and reports no disposition parameters. |
 | PD | Lin_2025 | not_relevant | 0 | 0 | The paper reports in vitro antiviral activity (EC50) for novel 6-chlorocoumarin conjugates, not pharmacodynamic or exposure-response data for mercaptopurine. |
 | popPK | Meyer_1979 | irrelevant | 0 | 0 | This is an in vitro cytotoxicity study of prodrugs of thioinosinic acid, with mercaptopurine mentioned only as a comparator for time-course of cell kill, reporting no pharmacokinetic parameters. |
+| popPK | Ogungbenro_2014_PAGE | relevant | 8 | 1 | The paper describes a PBPK model for mercaptopurine in humans, but the specific numeric parameter values (clearance, volumes, etc.) are not listed in the evidence provided, only qualitative model performance and relative concentration changes are described. |
+| popPK | PradoVelasco_2016_PAGE | relevant | 8 | 2 | The paper describes a PBPK model for 6-mercaptopurine in humans, but the text only states that profiles agree with cited literature without listing specific numeric PK parameter values (CL, V, etc.) in the provided evidence. |
 | popPK | Rosario_2017_2 | irrelevant | 0 | 0 | The paper is a pharmacokinetic study of vedolizumab, not mercaptopurine, which is only mentioned as a concomitant therapy. |
 | popPK | Ruel_2022 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of transporter-mediated uptake and cytotoxicity, not a pharmacokinetic study reporting disposition parameters like clearance or volume of distribution. |
 | popPK | Tanaka_1989 | irrelevant | 0 | 0 | The paper reports in vitro electrophysiological data (K0.5, Hill coefficient) for a mercaptopurine derivative on photoreceptor channels, not pharmacokinetic disposition parameters. |

@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Bicuculline concentration produces a decreasing sigmoidal inhibitory effect on mean firing rate in the cortical sub-population (Cx configuration); the paper does not specify a production, elimination, or other biological mechanism. The reported IC50 is 13.70 ± 22.95 μM.
+>
+> <sub>Source-based summary by gpt-6-luna from the paper's text; not human-verified</sub>
+
 - **paper:** `Brofiga_2023`
 - **model family:** `sigmoid_emax`
 - **driver:** `conc_no_pk`
@@ -52,6 +56,7 @@ Brofiga M et al., Modularity and neuronal heterogeneity:…, Frontiers in cellul
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

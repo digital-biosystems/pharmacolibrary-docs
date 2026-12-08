@@ -29,12 +29,16 @@ Linssen P, Brons P, Knops G, Wessels H, de Witte T. Plasma and cellular pharmaco
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_amsacrine_m_amsa t1_2_amsacrine_m_amsa t1_2_amsacrine_m_amsa_2 cl_amsacrine_m_amsa"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Median plasma peak concentration | Cmax | 1.25 | micrograms/ml |
 | median T1/2 alpha alpha (plasma) | t1/2α | 1.6 | h |
 | median T1/2 beta (plasma) | t1/2β | 5.0 | h |
 | Cl (L/h/kg) | CL | 20.3287 | L/h/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_amsacrine/Amsacrine_Linssen1993_reference/Amsacrine_Linssen1993_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -158,6 +162,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -169,5 +174,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bamsacrine%5D%20Amsacrine_Linssen1993_reference&body=Drug%3A%20amsacrine%0ARecord%3A%20Amsacrine_Linssen1993_reference%0APaper%3A%20Linssen_1993%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_amsacrine/Amsacrine_Linssen1993_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bamsacrine%5D%20Amsacrine_Linssen1993_reference&amp;body=Drug%3A%20amsacrine%0ARecord%3A%20Amsacrine_Linssen1993_reference%0APaper%3A%20Linssen_1993%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_amsacrine%2FAmsacrine_Linssen1993_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-12 21:51 UTC</sub>

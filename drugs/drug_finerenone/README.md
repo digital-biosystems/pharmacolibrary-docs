@@ -35,9 +35,12 @@ It is administered orally in tablet form. The drug is authorised in the European
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Goulooze_2022_UACR](drugs/drug_finerenone/pd_Goulooze_2022_UACR.md) | urine albumin-to-creatinine ratio ← finerenone · delayed effect through an effect compartment | — | Goulooze SC et al., Dose-Exposure-Response Analysis of the…, Clinical pharmacokinetics (2022) | [10.1007/s40262-022-01124-3](https://doi.org/10.1007/s40262-022-01124-3) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Goulooze_2022_eGFR](drugs/drug_finerenone/pd_Goulooze_2022_eGFR.md) | estimated glomerular filtration rate ← finerenone · delayed effect through an effect compartment | — | Goulooze SC et al., Dose-Exposure-Response Analysis of the…, Clinical pharmacokinetics (2022) | [10.1007/s40262-022-01124-3](https://doi.org/10.1007/s40262-022-01124-3) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lagraauw_2024_PAGE_GFR](drugs/drug_finerenone/pd_Lagraauw_2024_PAGE_GFR.md) | glomerular filtration rate ← finerenone · disease-progression model | — | Hendrik Maxime Lagraauw et al., Leveraging Model-Based Meta-Analysis to…, PAGE (2024) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lagraauw_2024_PAGE_UACR](drugs/drug_finerenone/pd_Lagraauw_2024_PAGE_UACR.md) | urine albumin-to-creatinine ratio ← finerenone · direct Emax (saturable) effect | — | Hendrik Maxime Lagraauw et al., Leveraging Model-Based Meta-Analysis to…, PAGE (2024) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Snelder_2020_K](drugs/drug_finerenone/pd_Snelder_2020_K.md) | serum potassium concentration ← finerenone · indirect response — drug inhibits the loss of serum potassium concentration | — | Snelder N et al., Population Pharmacokinetic and Exposure…, Clinical pharmacokinetics (2020) | [10.1007/s40262-019-00820-x](https://doi.org/10.1007/s40262-019-00820-x) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Snelder_2020_UACR](drugs/drug_finerenone/pd_Snelder_2020_UACR.md) | urinary albumin:creatinine ratio ← finerenone · indirect response — drug inhibits the production of urinary albumin:creatinine ratio | — | Snelder N et al., Population Pharmacokinetic and Exposure…, Clinical pharmacokinetics (2020) | [10.1007/s40262-019-00820-x](https://doi.org/10.1007/s40262-019-00820-x) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Snelder_2020_eGFR_EPI](drugs/drug_finerenone/pd_Snelder_2020_eGFR_EPI.md) | estimated glomerular filtration rate ← finerenone · delayed effect through an effect compartment | — | Snelder N et al., Population Pharmacokinetic and Exposure…, Clinical pharmacokinetics (2020) | [10.1007/s40262-019-00820-x](https://doi.org/10.1007/s40262-019-00820-x) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [VandenBerg_2022_PAGE_primary_kidney_endpoint](drugs/drug_finerenone/pd_VandenBerg_2022_PAGE_primary_kidney_endpoint.md) | time to the first occurrence of kidney failure, sustained decrease of eGFR ≥ 40% from baseline over at least 4 weeks, or renal death ← finerenone · direct Emax (saturable) effect | — | Paul van den Berg et al., Finerenone Dose-Exposure-Response for t…, PAGE (2022) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Goulooze_2022_2_K](drugs/drug_finerenone/pd_Goulooze_2022_2_K.md) | serum potassium ← finerenone · indirect response — drug inhibits the loss of serum potassium | model (no simulator) | Goulooze SC et al., Finerenone Dose-Exposure-Serum Potassiu…, Clinical pharmacokinetics (2022) | [10.1007/s40262-021-01083-1](https://doi.org/10.1007/s40262-021-01083-1) |
 
 <details class="legend">
@@ -52,7 +55,7 @@ It is administered orally in tablet form. The drug is authorised in the European
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 18:30 | 3:04 | 1/1/0 | 5/1/0 | 0/0/0 | 102,079/3,511 | ollama / qwen3.8:27b-mtp-q8_0 | 10 | 4/6 | 8/2 | 0 |
+| 2026-12-07 10:27 | 0:10 | 1/1/0 | 8/1/0 | 0/0/0 | 7,686/1,834 | einfracz / qwen3.8-27b | 10 | 4/6 | 8/2 | 0 |
 
 ## Coverage
 
@@ -63,14 +66,13 @@ It is administered orally in tablet form. The drug is authorised in the European
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Bui_2024.pdf` | Bui TT et al., Pharmacokinetic and Pharmacodynamic Int…, European journal of drug me… (2024) | popPK | 10 | [10.1007/s13318-024-00917-0](https://doi.org/10.1007/s13318-024-00917-0) | [39307908](https://pubmed.ncbi.nlm.nih.gov/39307908) | The study reports quantitative PK parameters (clearance, absorption rates) for finerenone in rats, but specific numeric values for the control group are not explicitly listed in the text, only relative changes. |
-| `Eissing_2024.pdf` | Eissing T et al., Pharmacokinetics and pharmacodynamics o…, Diabetes, obesity & metabol… (2024) | popPK | 10 | [10.1111/dom.15387](https://doi.org/10.1111/dom.15387) | [38037539](https://pubmed.ncbi.nlm.nih.gov/38037539) | The paper describes a population PK/PD model for finerenone, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract or evidence text. |
+| `VandenBerg_2022_PAGE.pdf` | Paul van den Berg et al., Finerenone Dose-Exposure-Response for t…, PAGE (2022) | popPK | 10 |  |  | The paper describes a population PK model for finerenone in humans, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided evidence text, only qualitative results and effect concentration estimates are shown. |
 
-<sub>queue written 2026-10-06 18:29 UTC</sub>
+<sub>queue written 2026-12-07 10:27 UTC</sub>
 
 ## Screened and excluded
 
@@ -91,6 +93,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Li_2026 | irrelevant | 0 | 0 | The study is a clinical efficacy and safety trial reporting proteinuria and eGFR changes, not a pharmacokinetic study with disposition parameters. |
 | popPK | Mottl_2026 | irrelevant | 0 | 0 | The paper is a clinical efficacy and safety analysis of finerenone on albuminuria and kidney outcomes, containing no pharmacokinetic parameters (CL, V, ka, etc.). |
 | popPK | Snelder_2020 | relevant | 10 | 2 | The paper is a population PK study of finerenone, but the specific numeric parameter estimates (CL, V, etc.) are explicitly stated to be in ESM Table S1, which is not included in the provided evidence. |
+| popPK | VandenBerg_2022_PAGE | relevant | 10 | 2 | The paper describes a population PK model for finerenone in humans, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided evidence text, only qualitative results and effect concentration estimates are shown. |
 | PGx | Wang_2026 | not_relevant | 0 | 0 | The paper reports a drug-drug interaction (finerenone inhibiting acalabrutinib metabolism) and does not investigate the effect of any gene variant or genotype on the pharmacokinetics or pharmacodynamics of finerenone. |
 | PGx | Wendl_2022 | not_relevant | 0 | 0 | The paper reports a PBPK model for CYP3A4-mediated drug-drug interactions, not pharmacogenomic effects of gene variants on finerenone PK/PD. |
 | PGx | Yu_2022 | not_relevant | 0 | 0 | The paper reports pharmacokinetic drug-drug interactions (CYP3A inhibition/induction) for finerenone, not pharmacogenomic effects based on gene variants. |

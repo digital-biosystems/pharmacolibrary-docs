@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;ribavirin&quot;,&quot;href&quot;:&quot;drugs/drug_ribavirin/&quot;},{&quot;label&quot;:&quot;Wade_2006 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ribavirin_Mulder2025_reference&quot;,&quot;label&quot;:&quot;Mulder_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ribavirin/Ribavirin_Mulder2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ribavirin_Mensing2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Mensing_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ribavirin/Ribavirin_Mensing2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ribavirin_Mulder2025_reference&quot;,&quot;label&quot;:&quot;Mulder_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ribavirin/Ribavirin_Mulder2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ribavirin_Wade2006_reference&quot;,&quot;label&quot;:&quot;Wade_2006_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ribavirin/Ribavirin_Wade2006_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> CLnorm has no unit.
+> The model does not reproduce the paper's terminal half-life (paper 303, model 64.7); f use library defaults, not estimates from this paper (+2 more).
 
 <div class="pk-model-meta" hidden drug="ribavirin" model-id="Ribavirin_Wade2006_reference" status="needs_review" stale="false" population="patients with hepatitis C virus" measured-compound="ribavirin" parameterization="mechanistic" topology="2C"></div>
 
@@ -23,20 +23,21 @@ Wade JR, Snoeck E, Duff F, Lamb M, Jorga K. Pharmacokinetics of ribavirin in pat
 
 ## Model
 
-**Structure:** 2-compartment; no model was built for this record.  
+**Structure:** 3-compartment, oral mammillary model — template `PK_3C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 10 extracted.  
-**Availability:** No model was generated from this record.
+**Parameters:** 9 extracted.  
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference.svg" alt="Ribavirin_Wade2006_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_ribavirin clnorm_ribavirin v1_ribavirin q_ribavirin v2_ribavirin q3_ribavirin v3_ribavirin fab_ribavirin d1_ribavirin kabs_ribavirin"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_ribavirin v1_ribavirin q_ribavirin v2_ribavirin q3_ribavirin v3_ribavirin fab_ribavirin d1_ribavirin kabs_ribavirin"></div>
 
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL* (l h-1) | CL | 19.8 | l h-1 | 1.8 | 16 (None% RSE) |
-| LBW on CL | CLnorm | 0.00869 |  | 20 |  |
 | V1 (l) | V1 | 472 | l | 8.2 | 42 (None% RSE) |
 | Q2 (l h-1) | Q | 34.4 | l h-1 | 3.5 | 19 (None% RSE) |
 | V2* (l) | V2 | 4910 | l | 5.6 | 37 (None% RSE) |
@@ -60,20 +61,19 @@ Wade JR, Snoeck E, Duff F, Lamb M, Jorga K. Pharmacokinetics of ribavirin in pat
 
 ### Reviewer guidance
 
-**CLnorm has no unit.**
+**The model does not reproduce the paper's terminal half-life (paper 303, model 64.7); f use library defaults, not estimates from this paper (+2 more).**
 
-Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (Fab), so that value has no SI equivalent. Extracted — ribavirin: CL 19.8 l h-1, CLnorm 0.00869, V1 472 l, Q 34.4 l h-1, V2 4.91e+03 l, Q3 97.7 l h-1, V3 871 l, Fab 1 fasting and standard meal, … (+2).
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. A reported unit could not be converted (Fab), so that value has no SI equivalent. Extracted — ribavirin: CL 19.8 l h-1, V1 472 l, Q 34.4 l h-1, V2 4.91e+03 l, Q3 97.7 l h-1, V3 871 l, Fab 1 fasting and standard meal, D1 0.498 h, … (+1).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of lbw on cl: this record has 0.00869, the second reading none. That field does not shape the model.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source | IIV |
 |---|---|---|---|---|---|---|---|---|---|---|
 | CL* (l h-1) | `Q22` · CL | 19.8 | l h-1 | 5.5e-06 | m3/s | l/h | 1.8 | llm_confirmed (0.6) | Wade_2006_table_p3_1:row0:col1 | 16 (None% RSE) |
-| LBW on CL | `Q354` · CLnorm | 0.00869 |  |  |  |  | 20 | llm_corrected (0.6) | Wade_2006_table_p3_1:row1:col1 |  |
 | V1 (l) | `Q63` · V1 | 472 | l | 0.472 | m3 | l | 8.2 | exact (1) | Wade_2006_table_p3_1:row2:col1 | 42 (None% RSE) |
 | Q2 (l h-1) | `Q30` · Q | 34.4 | l h-1 | 9.556e-06 | m3/s | l/h | 3.5 | special_case (0.95) | Wade_2006_table_p3_1:row3:col1 | 19 (None% RSE) |
 | V2* (l) | `Q64` · V2 | 4910 | l | 4.91 | m3 | l | 5.6 | llm_confirmed (0.6) | Wade_2006_table_p3_1:row4:col1 | 37 (None% RSE) |
@@ -90,6 +90,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Departures & gaps
 
+**Deviations:**
+- `defaulted_parameters`: ['F', 'Tlag']
+- `topology_from_parameters`: topology 2C but the record's peripheral parameters describe 3 compartment(s) — built as 3C
+
 **Interpretation flags:**
 - table section iiv: 'CL* (l h-1)' routed out of structural estimates ('Interindividual variability (%)')
 - table section iiv: 'V1 (l)' routed out of structural estimates ('Interindividual variability (%)')
@@ -103,6 +107,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - table section iov: 'D1 (fasting and standard meal) (h)' routed out of structural estimates ('Interoccasion variability (%)')
 - table section iiv: 'Ka (standard meal) (h-1)' routed out of structural estimates ('Interindividual variability (%)')
 - table section iov: 'Ka (standard meal) (h-1)' routed out of structural estimates ('Interoccasion variability (%)')
+- dropped unlinked row (NIL): 'LBW on CL' — extend the ontology if this is a real PK parameter (source ['Wade_2006_table_p3_1:row1:col1'])
 - dropped unlinked row (NIL): 'LBW on V2' — extend the ontology if this is a real PK parameter (source ['Wade_2006_table_p3_1:row5:col1'])
 - unit_dimension_unknown: 'fasting and standard meal' (Fab)
 - unit_dimension_unknown: 'high-fat meal' (Fab)
@@ -112,7 +117,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - dropped duplicate Q49 ('Ka (high-fat meal) (h-1)', value '0.99') — already have one for this compound
 - NIL: refused to back-fill base 'CL' from footnote/prose loose number None (source ['tab_0:footnote']); the table cell was unparseable — needs review
 - NIL: refused to back-fill base 'V2' from footnote/prose loose number None (source ['tab_0:footnote']); the table cell was unparseable — needs review
-- implicit units: 'LBW on CL' — the LLM proposed '1/kg', whose dimension does not fit Q354; left unset
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=ribavirin
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - structure disagreement: deterministic 2C vs LLM 3C — review compartment count
@@ -149,7 +153,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | ratio | tol | source |
 |---|---|---|---|---|---|---|
-| C0_has_structural_params | pass |  | 10 |  |  |  |
+| C0_has_structural_params | pass |  | 9 |  |  |  |
 | C0b_disposition_core | pass |  |  |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |  |  |
 | C1_half_life_beta | pass | 303 | 281.5 | 0.9292 | 0.25 | reported t½β |
@@ -161,12 +165,24 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q63 | pass | [length] ** 3 |  |  |  | ['Wade_2006_table_p3_1:row2:col1'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  |  |  | ['Wade_2006_table_p3_1:row4:col1'] |
 | C5_dimension_Q77 | pass | [length] ** 3 |  |  |  | ['Wade_2006_table_p3_1:row7:col1'] |
-| C5_unit_missing_Q354 | fail | [length] ** 3 / [time] |  |  |  | ['Wade_2006_table_p3_1:row1:col1'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 19.8 |  |  | ['Wade_2006_table_p3_1:row0:col1'] |
 | C8_topology | pass |  |  |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 19.8 L/h |  |  | ['Wade_2006_table_p3_1:row0:col1'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 472 L |  |  | ['Wade_2006_table_p3_1:row2:col1'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 4.91e+03 L |  |  | ['Wade_2006_table_p3_1:row4:col1'] |
+
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | C_central (measured=ribavirin) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | fail | 2C → PK_2C* | PK_3C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_t_half_terminal | reference | fail | 303 | 64.68 | 0.2135 | reported 303.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -182,19 +198,72 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_modelica.zip" download>Ribavirin_Wade2006_reference_modelica.zip</a> <span class="pk-size">(5.0 kB)</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_fmi.zip" download>Ribavirin_Wade2006_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_3C_enteral.fmu" download>PK_3C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_matlab.zip" download>Ribavirin_Wade2006_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_matlab_simbio.zip" download>Ribavirin_Wade2006_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_sbml.zip" download>Ribavirin_Wade2006_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_cellml.zip" download>Ribavirin_Wade2006_reference_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_nlmixr2.zip" download>Ribavirin_Wade2006_reference_nlmixr2.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
 </tbody></table>
-<p>No model archives available.</p>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_3C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | compound | `MM` | 0.2442 | kg/mol |
+| input | dosing | `F` | 0.9 | 1 |
+| input | dosing | `Tlag` | 0 | s |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 0.0006 | kg |
+| input | model | `Cl` | 5.5e-06 | m3/s |
+| input | model | `VdPerKg` | 0.006743 | m3/kg |
+| input | model | `Vdp2PerKg` | 0.01244 | m3/kg |
+| input | model | `VdpPerKg` | 0.07014 | m3/kg |
+| input | model | `k12` | 9.556e-06 | m3/s |
+| input | model | `k13` | 2.714e-05 | m3/s |
+| input | model | `k21` | 9.556e-06 | m3/s |
+| input | model | `k31` | 2.714e-05 | m3/s |
+| input | model | `ka` | 0.0004028 | 1/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `C_central` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_3C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Wade JR, Snoeck E, Duff F, Lamb M, Jorga K. Pharmacokinetics of ribavirin in patients with hepatitis C virus. British journal of clinical pharmacology 62(6):710–714 (2006). [doi:10.1111/j.1365-2125.2006.02704.x](https://doi.org/10.1111/j.1365-2125.2006.02704.x)
+
+**This record:** Pharmacolibrary, model `Ribavirin_Wade2006_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_ribavirin/Ribavirin_Wade2006_reference>
+
+```bibtex
+@misc{pharmacolibrary_RibavirinWade2006reference,
+  title  = {{Pharmacolibrary model Ribavirin_Wade2006_reference}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_ribavirin/Ribavirin_Wade2006_reference},
+  note   = {Parameters from doi:10.1111/j.1365-2125.2006.02704.x},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 600 mg, single dose, first-order absorption (ka 1.45 /h, F 0.9). Doses in the paper: 600, 800, 1000, 1200 mg.
+
+<dbs-fmusim paramsurl="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_params.json" metaurl="assets/fmu/PK_3C_enteral.vr.json" wasmurl="assets/fmu/PK_3C_enteral.js" controlsurl="drugs/drug_ribavirin/Ribavirin_Wade2006_reference/Ribavirin_Wade2006_reference_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_3C_enteral` · parameters `Ribavirin_Wade2006_reference_params.json` · controls `Ribavirin_Wade2006_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

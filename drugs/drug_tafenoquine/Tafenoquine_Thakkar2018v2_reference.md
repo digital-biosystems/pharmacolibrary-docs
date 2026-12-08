@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;P01B&quot;,&quot;href&quot;:&quot;atc/P01B.md&quot;},{&quot;label&quot;:&quot;tafenoquine&quot;,&quot;href&quot;:&quot;drugs/drug_tafenoquine/&quot;},{&quot;label&quot;:&quot;Thakkar_2018_2 \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tafenoquine_Charles2007_nlmixr2lib&quot;,&quot;label&quot;:&quot;Charles_2007_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tafenoquine/Tafenoquine_Charles2007_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tafenoquine_Thakkar2018v2_nlmixr2lib&quot;,&quot;label&quot;:&quot;Thakkar_2018_2_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tafenoquine/Tafenoquine_Thakkar2018v2_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tafenoquine_Edstein2001_nlmixr2lib&quot;,&quot;label&quot;:&quot;Edstein_2001_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tafenoquine/Tafenoquine_Edstein2001_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -34,13 +35,13 @@ Thakkar N, Green JA, Koh GCKW, Duparc S, Tenero D, Goyal N. Population Pharmacok
 
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
-| CL/F (liters/h) | CL/F | 2.87 | liters/h | 30.0 (None% RSE) |
-| V2/F (liters) | V2/F | 879 | liters | 31.8 (None% RSE) |
-| Q/F (liters/h) | Q/F | 4.76 | liters/h |  |
-| V3/F (liters) | V3/F | 634 | liters |  |
-| Absorption lag time (h) | tlag | 0.904 | h |  |
-| Ka (h−1) | kabs | 0.226 | h−1 | 31.7 (None% RSE) |
-| Relative bioavailability (capsule) | Frel | 0.833 | capsule |  |
+| CL/F (liters/h) | CL/F | 2.96 | liters/h | 32.1 (None% RSE) |
+| V2/F (liters) | V2/F | 915 | liters | 34.4 (None% RSE) |
+| Q/F (liters/h) | Q/F | 5.09 | liters/h |  |
+| V3/F (liters) | V3/F | 664 | liters |  |
+| Absorption lag time (h) | tlag | 0.908 | h |  |
+| Ka (h−1) | kabs | 0.252 | h−1 | 40.4 (None% RSE) |
+| Relative bioavailability (capsule) | Frel | 0.863 | capsule |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tafenoquine/Tafenoquine_Thakkar2018v2_reference/Tafenoquine_Thakkar2018v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,7 +59,7 @@ Thakkar N, Green JA, Koh GCKW, Duparc S, Tenero D, Goyal N. Population Pharmacok
 
 **C7 apparent-parameter coherence violated (double correction).**
 
-A reported unit could not be converted (Frel), so that value has no SI equivalent. Extracted — tafenoquine: CL/F 2.87 liters/h, V2/F 879 liters, Q/F 4.76 liters/h, V3/F 634 liters, tlag 0.904 h, kabs 0.226 h−1, Frel 0.833 capsule.
+A reported unit could not be converted (Frel), so that value has no SI equivalent. Extracted — tafenoquine: CL/F 2.96 liters/h, V2/F 915 liters, Q/F 5.09 liters/h, V3/F 664 liters, tlag 0.908 h, kabs 0.252 h−1, Frel 0.863 capsule.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has tafenoquine, the second reading unknown; it also differs on 15 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -68,13 +69,13 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source | IIV |
 |---|---|---|---|---|---|---|---|---|---|
-| CL/F (liters/h) | `Q27` · CL/F | 2.87 | liters/h | 7.972e-07 | m3/s | l/h | exact (1) | T3:row3:col1, T3:row3:col2, T3:row3:col3 | 30.0 (None% RSE) |
-| V2/F (liters) | `Q82` · V2/F | 879 | liters | 0.879 | m3 | l | exact (1) | T3:row4:col1, T3:row4:col2, T3:row4:col3 | 31.8 (None% RSE) |
-| Q/F (liters/h) | `Q69` · Q/F | 4.76 | liters/h | 1.322e-06 | m3/s | l/h | exact (1) | T3:row5:col1, T3:row5:col2, T3:row5:col3 |  |
-| V3/F (liters) | `Q78` · V3/F | 634 | liters | 0.634 | m3 | l | exact (1) | T3:row6:col1, T3:row6:col2, T3:row6:col3 |  |
-| Absorption lag time (h) | `Q83` · tlag | 0.904 | h | 3254 | s | h | exact (1) | T3:row7:col1, T3:row7:col2, T3:row7:col3 |  |
-| Ka (h−1) | `Q49` · kabs | 0.226 | h−1 | 6.278e-05 | 1/s | 1/h | exact (1) | T3:row8:col1, T3:row8:col2, T3:row8:col3 | 31.7 (None% RSE) |
-| Relative bioavailability (capsule) | `Q87` · Frel | 0.833 | capsule |  |  |  | exact (1) | T3:row10:col1, T3:row10:col2, T3:row10:col3 |  |
+| CL/F (liters/h) | `Q27` · CL/F | 2.96 | liters/h | 8.222e-07 | m3/s | l/h | exact (1) | T3:row3:col1, T3:row3:col2, T3:row3:col3 | 32.1 (None% RSE) |
+| V2/F (liters) | `Q82` · V2/F | 915 | liters | 0.915 | m3 | l | exact (1) | T3:row4:col1, T3:row4:col2, T3:row4:col3 | 34.4 (None% RSE) |
+| Q/F (liters/h) | `Q69` · Q/F | 5.09 | liters/h | 1.414e-06 | m3/s | l/h | exact (1) | T3:row5:col1, T3:row5:col2, T3:row5:col3 |  |
+| V3/F (liters) | `Q78` · V3/F | 664 | liters | 0.664 | m3 | l | exact (1) | T3:row6:col1, T3:row6:col2, T3:row6:col3 |  |
+| Absorption lag time (h) | `Q83` · tlag | 0.908 | h | 3269 | s | h | exact (1) | T3:row7:col1, T3:row7:col2, T3:row7:col3 |  |
+| Ka (h−1) | `Q49` · kabs | 0.252 | h−1 | 7e-05 | 1/s | 1/h | exact (1) | T3:row8:col1, T3:row8:col2, T3:row8:col3 | 40.4 (None% RSE) |
+| Relative bioavailability (capsule) | `Q87` · Frel | 0.863 | capsule |  |  |  | exact (1) | T3:row10:col1, T3:row10:col2, T3:row10:col3 |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -85,15 +86,15 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 **Interpretation flags:**
 - dropped unlinked row (NIL): 'Final run' — extend the ontology if this is a real PK parameter (source ['T3:row1:col1', 'T3:row1:col2'])
-- dropped duplicate Q49 ('Capsule effect on Ka', value '0.805') — already have one for this compound
+- dropped unlinked row (NIL): 'Capsule effect on Ka' — extend the ontology if this is a real PK parameter (source ['T3:row9:col1', 'T3:row9:col2', 'T3:row9:col3'])
 - unit_dimension_unknown: 'healthy volunteers/patients' (V2/F)
-- dropped duplicate Q82 ('V2/F ratio (healthy volunteers/patients)', value '1.30') — already have one for this compound
+- dropped duplicate Q82 ('V2/F ratio (healthy volunteers/patients)', value '1.35') — already have one for this compound
 - unit_dimension_unknown: 'healthy volunteers/patients' (V3/F)
-- dropped duplicate Q78 ('V3/F ratio (healthy volunteers/patients)', value '0.295') — already have one for this compound
-- NIL: refused to back-fill base 'Fab' from footnote/prose loose number 1 (source ['T3:footnote']); the table cell was unparseable — needs review
+- dropped duplicate Q78 ('V3/F ratio (healthy volunteers/patients)', value '0.347') — already have one for this compound
+- NIL: refused to back-fill base 'NIL' from footnote/prose loose number 1 (source ['T3:footnote']); the table cell was unparseable — needs review
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=tafenoquine
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- structure disagreement: deterministic 1C vs LLM 2C — review compartment count
+- structure disagreement: deterministic 1C vs LLM 3C — review compartment count
 - status held at "Needs review" — not promoted
 
 **Extraction notes:**
@@ -150,10 +151,10 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C5_dimension_Q78 | pass | [length] ** 3 |  | ['T3:row6:col1', 'T3:row6:col2', 'T3:row6:col3'] |
 | C5_dimension_Q82 | pass | [length] ** 3 |  | ['T3:row4:col1', 'T3:row4:col2', 'T3:row4:col3'] |
 | C5_dimension_Q83 | pass | [time] |  | ['T3:row7:col1', 'T3:row7:col2', 'T3:row7:col3'] |
-| C7_apparent_coherence | fail | F==1, Fm==1, no molar corr. | absolute F=0.833 with apparent parameterization |  |
+| C7_apparent_coherence | fail | F==1, Fm==1, no molar corr. | absolute F=0.863 with apparent parameterization |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 2.87 L/h | ['T3:row3:col1', 'T3:row3:col2', 'T3:row3:col3'] |
-| C9_phys_window_Q82 | pass | volume within physiological range | 879 L | ['T3:row4:col1', 'T3:row4:col2', 'T3:row4:col3'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 2.96 L/h | ['T3:row3:col1', 'T3:row3:col2', 'T3:row3:col3'] |
+| C9_phys_window_Q82 | pass | volume within physiological range | 915 L | ['T3:row4:col1', 'T3:row4:col2', 'T3:row4:col3'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>

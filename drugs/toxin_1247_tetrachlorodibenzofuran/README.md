@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;1,2,4,7-Tetrachlorodibenzofuran&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_1247Tetrachlorodibenzofuran_Zwiernik2008_reference&quot;,&quot;label&quot;:&quot;Zwiernik_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_1247_tetrachlorodibenzofuran/D_1247Tetrachlorodibenzofuran_Zwiernik2008_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_1247Tetrachlorodibenzofuran_Zwiernik2008_reference&quot;,&quot;label&quot;:&quot;Zwiernik_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_1247_tetrachlorodibenzofuran/D_1247Tetrachlorodibenzofuran_Zwiernik2008_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # 1,2,4,7-Tetrachlorodibenzofuran
 
@@ -29,17 +29,11 @@ Chlorinated dibenzofurans (CDFs) are a family of chemical that contain one to ei
 |---|---|---|---|---|---|---|
 | 1247_tetrachlorodibenzofuran | metabolite | 306 | C12H4Cl4O | PubChem | [55137](https://pubchem.ncbi.nlm.nih.gov/compound/55137) | Zwiernik_2008 |
 
-## Start here
-
-> **Zwiernik_2008_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> mink. [Run it in the simulator](drugs/toxin_1247_tetrachlorodibenzofuran/D_1247Tetrachlorodibenzofuran_Zwiernik2008_reference.md?tab=Simulation) · [record](drugs/toxin_1247_tetrachlorodibenzofuran/D_1247Tetrachlorodibenzofuran_Zwiernik2008_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="other animal" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span> | [Zwiernik_2008_reference](drugs/toxin_1247_tetrachlorodibenzofuran/D_1247Tetrachlorodibenzofuran_Zwiernik2008_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Zwiernik MJ et al., Toxicokinetics of 2,3,7,8-TCDF and 2,3,…, Toxicological sciences : an… (2008) | [10.1093/toxsci/kfn118](https://doi.org/10.1093/toxsci/kfn118) |
+| <span class="pk-rf" hidden data-species="other animal" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: paper_subject_is_other_drug</sub> | [Zwiernik_2008_reference](drugs/toxin_1247_tetrachlorodibenzofuran/D_1247Tetrachlorodibenzofuran_Zwiernik2008_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Zwiernik MJ et al., Toxicokinetics of 2,3,7,8-TCDF and 2,3,…, Toxicological sciences : an… (2008) | [10.1093/toxsci/kfn118](https://doi.org/10.1093/toxsci/kfn118) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,13 +47,13 @@ Chlorinated dibenzofurans (CDFs) are a family of chemical that contain one to ei
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 00:18 | 2:01 | 1/0/0 | 0/0/0 | 0/0/0 | 44,270/7,558 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-06 00:18 | 2:01 | 0/1/0 | 0/0/0 | 0/0/0 | 44,270/7,558 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 8 matched, 8 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

@@ -39,6 +39,8 @@ Olaratumab is a monoclonal antibody used to treat soft-tissue sarcoma. It is giv
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Jones_2019_OS](drugs/drug_olaratumab/pd_Jones_2019_OS.md) | overall survival ← olaratumab · time-to-event model | — | Jones RL et al., Exposure-response relationship of olara…, Cancer chemotherapy and pha… (2019) | [10.1007/s00280-018-3723-4](https://doi.org/10.1007/s00280-018-3723-4) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Jones_2019_PFS](drugs/drug_olaratumab/pd_Jones_2019_PFS.md) | progression-free survival ← olaratumab · time-to-event model | — | Jones RL et al., Exposure-response relationship of olara…, Cancer chemotherapy and pha… (2019) | [10.1007/s00280-018-3723-4](https://doi.org/10.1007/s00280-018-3723-4) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Mo_2016_PAGE_OS](drugs/drug_olaratumab/pd_Mo_2016_PAGE_OS.md) | overall survival ← olaratumab · time-to-event model | — | Gary Mo et al., PK/PD Modeling of Overall and Progressi…, PAGE (2016) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Mo_2016_PAGE_PFS](drugs/drug_olaratumab/pd_Mo_2016_PAGE_PFS.md) | progression free survival ← olaratumab · time-to-event model | — | Gary Mo et al., PK/PD Modeling of Overall and Progressi…, PAGE (2016) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,7 +54,7 @@ Olaratumab is a monoclonal antibody used to treat soft-tissue sarcoma. It is giv
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 19:06 | 10:18 | 2/0/0 | 2/0/0 | 0/0/0 | 76,580/38,283 | ollama / qwen3.8:27b-mtp-q8_0 | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 19:26 | 0:22 | 2/0/0 | 4/0/0 | 0/0/0 | 5,339/3,355 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 

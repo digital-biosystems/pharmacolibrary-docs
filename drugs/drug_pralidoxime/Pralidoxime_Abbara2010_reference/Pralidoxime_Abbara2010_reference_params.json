@@ -14,11 +14,11 @@
   700.0
  ],
  "parameters": {
-  "Cl": 3.89625e-05,
+  "Cl": 3.7522777777777775e-05,
   "F": 0.9,
   "MM": 0.1371592,
   "Tlag": 0.0,
-  "VdPerKg": 0.004452857142857143,
+  "VdPerKg": 0.002817142857142857,
   "adminCount": 1.0,
   "adminDuration": 600.0,
   "adminMass": 0.00035,
@@ -26,10 +26,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 1566.193708196054
+  "central.C": 1435.004607271059
  },
  "reference_peaks": {
-  "central.C": 0.0008693866784892817
+  "central.C": 0.001302616810597209
  },
  "stop_time": 86400.0,
  "template": "PK_1C_enteral",

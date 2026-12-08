@@ -1,0 +1,32 @@
+{
+ "dose_source": "WHO ATC DDD 80 mg oral (L01EB04)",
+ "model_id": "Osimertinib_Rodier2021_reference",
+ "molar_masses": {
+  "central.C": 0.49961900000000004
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 2.8888888888888894e-06,
+  "F": 1.0,
+  "MM": 0.49961900000000004,
+  "Tlag": 0.0,
+  "VdPerKg": 0.009300000000000001,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 8e-05,
+  "ka": 6.666666666666667e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 43286.57314629258
+ },
+ "reference_peaks": {
+  "central.C": 0.0001012898349192783
+ },
+ "stop_time": 864000.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

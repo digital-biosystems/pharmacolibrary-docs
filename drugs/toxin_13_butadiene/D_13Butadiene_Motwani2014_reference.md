@@ -93,5 +93,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5B13_butadiene%5D%20D_13Butadiene_Motwani2014_reference&body=Drug%3A%2013_butadiene%0ARecord%3A%20D_13Butadiene_Motwani2014_reference%0APaper%3A%20Motwani_2014%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_13_butadiene/D_13Butadiene_Motwani2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5B13_butadiene%5D%20D_13Butadiene_Motwani2014_reference&amp;body=Drug%3A%2013_butadiene%0ARecord%3A%20D_13Butadiene_Motwani2014_reference%0APaper%3A%20Motwani_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_13_butadiene%2FD_13Butadiene_Motwani2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-11 01:07 UTC</sub>

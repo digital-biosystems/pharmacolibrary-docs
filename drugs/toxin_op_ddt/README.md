@@ -42,7 +42,7 @@ LD50: 1500 mg/kg (Subcutaneous, Rat)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from keyword rules on the title and abstract — no LLM answer yet).">human + animal</span> | [Charles_2007_ER_transcriptional_activation_uterotrophic_assay](drugs/toxin_op_ddt/pd_Charles_2007_ER_transcriptional_activation_uterotrophic_assa.md) | Estrogenic activity ← o,p-DDT · stimulation effect | — | Charles GD et al., Analysis of the interaction of phytoest…, Toxicology and applied phar… (2007) | [10.1016/j.taap.2006.11.029](https://doi.org/10.1016/j.taap.2006.11.029) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 0.30).">human + animal</span> | [Charles_2007_ER_transcriptional_activation_uterotrophic_assay](drugs/toxin_op_ddt/pd_Charles_2007_ER_transcriptional_activation_uterotrophic_assa.md) | Estrogenic activity ← o,p-DDT · stimulation effect | — | Charles GD et al., Analysis of the interaction of phytoest…, Toxicology and applied phar… (2007) | [10.1016/j.taap.2006.11.029](https://doi.org/10.1016/j.taap.2006.11.029) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>

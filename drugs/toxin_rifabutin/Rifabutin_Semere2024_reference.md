@@ -29,6 +29,8 @@ Semere Gebreyesus M, Wasmann RE, McIlleron H, Oladokun R, Okonkwo P, Wiesner L e
 ## Parameters
 > ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clfm_25_o_desacetyl_rifabutin_des_rifabutin v1_rifabutin v2_rifabutin q_rifabutin fab_rifabutin kabs_rifabutin tlag_rifabutin clm_f_rifabutin cl_ratio_25_o_desacetyl_rifabutin_des_rifabutin theta_q22_cyp3a4_rifabutin theta_q22_cyp3a4_rifabutin_2 theta_kabs_age_rifabutin cl_f_rifabutin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance conversion (AADAC pathway) (L/h)c | CLfm | 16.2 | L/h |
@@ -44,6 +46,8 @@ Semere Gebreyesus M, Wasmann RE, McIlleron H, Oladokun R, Okonkwo P, Wiesner L e
 | theta_q22_cyp3a4 | theta_q22_cyp3a4 | -100 |  |
 | theta_kabs_age | theta_kabs_age | -72.3 |  |
 | CL/F (L/h)b | CL/F | 1.03 | L/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_rifabutin/Rifabutin_Semere2024_reference/Rifabutin_Semere2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 ## Caveats
 
@@ -176,6 +180,7 @@ Volume of distribution, absorption, and clearance parameters were neither extrac
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_rifabutin/Rifabutin_Semere2024_reference/Rifabutin_Semere2024_reference_matlab_simbio.zip" download>Rifabutin_Semere2024_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_rifabutin/Rifabutin_Semere2024_reference/Rifabutin_Semere2024_reference_sbml.zip" download>Rifabutin_Semere2024_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_rifabutin/Rifabutin_Semere2024_reference/Rifabutin_Semere2024_reference_cellml.zip" download>Rifabutin_Semere2024_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -204,5 +209,5 @@ _Browser simulation unavailable: no shared WebAssembly template. The **Models** 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brifabutin%5D%20Rifabutin_Semere2024_reference&body=Drug%3A%20rifabutin%0ARecord%3A%20Rifabutin_Semere2024_reference%0APaper%3A%20Semere_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_rifabutin/Rifabutin_Semere2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brifabutin%5D%20Rifabutin_Semere2024_reference&amp;body=Drug%3A%20rifabutin%0ARecord%3A%20Rifabutin_Semere2024_reference%0APaper%3A%20Semere_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_rifabutin%2FRifabutin_Semere2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 08:31 UTC</sub>

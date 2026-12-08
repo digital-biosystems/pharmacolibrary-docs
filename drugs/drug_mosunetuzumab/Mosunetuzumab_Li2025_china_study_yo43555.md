@@ -55,7 +55,7 @@ Li J, Liao MZ, Wilkins J, Penuel E, Wang B, Vadhavkar S et al. Ethnic Sensitivit
 
 **Only clearance was extracted — no volume.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. A reported unit could not be converted (Cmax and AUCt), so that value has no SI equivalent. Extracted — mosunetuzumab: t1/2z 10 day, tmax 13 day, Cmax 13 μg/mL, AUCt 10 day·μg/mL.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — mosunetuzumab: t1/2z 10 day, tmax 13 day, Cmax 13 μg/mL, AUCt 10 day·μg/mL.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of linear cl estimate: this record has 0.725, the second reading none. That field does not shape the model.
 
@@ -67,8 +67,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 |---|---|---|---|---|---|---|---|---|
 | Half‐life (day) | `Q57` · t1/2z | 10 | day | 8.64e+05 | s | d | llm (0.6) | Li_2025_table_2:row1:col1 |
 | Tmax (day) | `Q56` · tmax | 13 | day | 1.123e+06 | s | d | exact (1) | Li_2025_table_2:row2:col1 |
-| Cmax (μg/mL) | `Q32` · Cmax | 13 | μg/mL |  |  | µg/ml | exact (1) | Li_2025_table_2:row3:col1 |
-| AUC0–42 (day·μg/mL) | `Q19` · AUCt | 10 | day·μg/mL |  |  | (d·µg)/ml | llm (0.6) | Li_2025_table_2:row4:col1 |
+| Cmax (μg/mL) | `Q32` · Cmax | 13 | μg/mL | 0.013 | kg/m3 | µg/ml | exact (1) | Li_2025_table_2:row3:col1 |
+| AUC0–42 (day·μg/mL) | `Q19` · AUCt | 10 | day·μg/mL | 864 | kg*s/m3 | (d·µg)/ml | llm (0.6) | Li_2025_table_2:row4:col1 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -134,7 +134,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q19 | pass | [time] * [mass] / [length] ** 3 |  | ['Li_2025_table_2:row4:col1'] |
+| C5_dimension_Q19 | pass | [mass] * [time] / [length] ** 3 |  | ['Li_2025_table_2:row4:col1'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Li_2025_table_2:row3:col1'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Li_2025_table_2:row2:col1'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Li_2025_table_2:row1:col1'] |
@@ -160,6 +160,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper describes the pharmacokinetic disposition of oral midazolam and its metabolite 1'-hydroxymidazolam but does not define a pharmacodynamic model linking drug concentration to a measured response. Instead, efavirenz exposure modulates midazolam clearance via CYP3A induction, with chronic efavirenz dosing increasing midazolam clearance by 1.92-fold compared to a single efavirenz dose.
+> Midazolam concentrations were described by a two-compartment pharmacokinetic model with first-order absorption and elimination, but the provided excerpts do not define a specific pharmacodynamic model relating driver concentrations to a measured response. The paper quantifies that chronic efavirenz dosing (600 mg/day for 17 days) increased midazolam clearance by 1.92-fold compared to a single efavirenz dose, attributing this to CYP3A activity modulation, but does not specify Emax, IC50, or rate constants for a direct effect compartment model.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Collins_2025`
 - **model family:** `unknown`
@@ -49,5 +49,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmidazolam%5D%20pd_Collins_2025_midazolam&body=Drug%3A%20midazolam%0ARecord%3A%20pd_Collins_2025_midazolam%0APaper%3A%20Collins_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_midazolam/pd_Collins_2025_midazolam%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmidazolam%5D%20pd_Collins_2025_midazolam&amp;body=Drug%3A%20midazolam%0ARecord%3A%20pd_Collins_2025_midazolam%0APaper%3A%20Collins_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_midazolam%2Fpd_Collins_2025_midazolam%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Midazolam](drugs/toxin_midazolam/)</sub>

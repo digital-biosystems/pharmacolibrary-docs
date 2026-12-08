@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> A dimension mismatch exists for the AUC∞ unit ng/h/ml, which conflicts with the expected mass-time dimension.
 
 <div class="pk-model-meta" hidden drug="Cyphenothrin" model-id="Cyphenothrin_zen2022_reference" status="rejected" stale="false" population="female New Zealand rabbits" measured-compound="Cyphenothrin" parameterization="mechanistic" topology="retention"></div>
 
@@ -55,9 +55,13 @@
 
 ### Reviewer guidance
 
+**A dimension mismatch exists for the AUC∞ unit ng/h/ml, which conflicts with the expected mass-time dimension.**
+
+The AUC∞ value of 2220.07 is reported in ng/h/ml, a unit representing concentration per time. This conflicts with the standard dimension for area under the curve, which is concentration multiplied by time. Additionally, the record was built from the abstract alone, so these summary statistics stand in for a fitted model. Extracted — cyphenothrin: Cmax 172 ng/ml, tmax 1.07 h, t1/2β 12.9 h, MRT 17.8 h, AUC∞ 2.22e+03 ng/h/ml, Fab 29.5.
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

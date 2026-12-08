@@ -14,9 +14,19 @@ Camizestrant is an oral anti-estrogen drug used to treat breast cancer. It is ad
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q124721211](https://www.wikidata.org/wiki/Q124721211), [Wikipedia](https://en.wikipedia.org/wiki/Camizestrant?oldid=1383698527) (CC BY-SA 4.0), the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| camizestrant | parent | 476.524 | C24H28F4N6 | DrugBank | — | IrurzunArana_2023_PAGE |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [IrurzunArana_2023_PAGE_reference](drugs/drug_camizestrant/Camizestrant_IrurzunArana2023_reference.md) | — | 2-compartment (no model) | 5 | Itziar Irurzun-Arana et al., Population PK modelling of camizestrant…, PAGE (2023) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -30,19 +40,30 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:04 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 5,005/114 | einfracz / qwen3.8-27b | 6 | 0/0 | 6/0 | 0 |
+| 2026-12-07 08:12 | 0:21 | 1/0/0 | 0/0/0 | 0/0/0 | 8,355/3,807 | einfracz / qwen3.8-27b | 6 | 0/0 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 8 matched, 8 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 1  ·  **relevant:** 1
+- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `IrurzunArana_2023_PAGE.pdf` | Itziar Irurzun-Arana et al., Population PK modelling of camizestrant…, PAGE (2023) | popPK | 10 |  |  | The evidence provides explicit numeric values for population PK parameters (CL, Vc, Vp, Q, KA) for camizestrant. |
+
+<sub>queue written 2026-12-07 08:12 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Richardson_2024_PAGE | irrelevant | 2 | 0 | The paper is a methodological study demonstrating an automated modeling tool, using camizestrant as one of several test datasets, but it does not report specific quantitative PK parameter values (e.g., CL, V) for camizestrant in the text provided. |
 | popPK | Voulgarelis_2025_PAGE | irrelevant | 2 | 0 | The paper describes a translational PK/PD model using preclinical mouse data and referencing a separate human popPK model, but it does not report quantitative disposition parameters (CL, V, ka) for camizestrant in the provided evidence. |
 
 
@@ -50,4 +71,4 @@ _not available_
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcamizestrant%5D&amp;body=Drug%3A%20camizestrant%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_camizestrant%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 08:12 UTC</sub>

@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper does not describe the specific pharmacodynamic mechanism or model for labetalol's effect on umbilical arterial tone. No potency or rate parameters are reported in the provided text.
+> Labetalol concentrations inhibit the relaxant effect on umbilical arterial tone via an Emax model with a proportional effect form. The reported PD2 (log potency) range is 3.10 to 3.52, corresponding to nanomolar to millimolar concentrations, but no specific mechanism of action (e.g., production vs. elimination inhibition) or rate parameters are stated in the available excerpts.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Houlihan_2004`
 - **model family:** `emax`
@@ -57,6 +57,7 @@ Houlihan DD et al., Anti-hypertensive therapy and the feto-…, Journal of perin
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -68,5 +69,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blabetalol%5D%20pd_Houlihan_2004_relaxant_effect_on_umbilical_arterial_tone&body=Drug%3A%20labetalol%0ARecord%3A%20pd_Houlihan_2004_relaxant_effect_on_umbilical_arterial_tone%0APaper%3A%20Houlihan_2004%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_labetalol/pd_Houlihan_2004_relaxant_effect_on_umbilical_arterial_tone%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blabetalol%5D%20pd_Houlihan_2004_relaxant_effect_on_umbilical_arterial_tone&amp;body=Drug%3A%20labetalol%0ARecord%3A%20pd_Houlihan_2004_relaxant_effect_on_umbilical_arterial_tone%0APaper%3A%20Houlihan_2004%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_labetalol%2Fpd_Houlihan_2004_relaxant_effect_on_umbilical_arterial_tone%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Labetalol](drugs/toxin_labetalol/)</sub>

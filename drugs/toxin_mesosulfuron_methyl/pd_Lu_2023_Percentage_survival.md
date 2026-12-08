@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper models the dose-dependent inhibition of percentage survival in shepherd's-purse by mesosulfuron-methyl using a sigmoid Emax function, attributing the effect to ALS inhibition which causes plant death via depletion of branched-chain amino acids. The reported parameters for the resistant population include an LD50 of 640 g ha-1, a curve steepness (b) of 2.3, and a baseline survival (a) of 101.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Lu_2023`
 - **model family:** `sigmoid_emax`
 - **driver:** `dose_only`
@@ -83,6 +87,7 @@ Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

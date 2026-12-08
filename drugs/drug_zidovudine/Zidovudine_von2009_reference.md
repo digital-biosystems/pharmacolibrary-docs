@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;zidovudine&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/&quot;},{&quot;label&quot;:&quot;von_2009 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Zidovudine_Fauchet2013_reference&quot;,&quot;label&quot;:&quot;Fauchet_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/Zidovudine_Fauchet2013_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Tang_2026_AZT&quot;,&quot;label&quot;:&quot;Tang_2026 \u00b7 AZT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/pd_Tang_2026_AZT.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Tang_2026_AZT_DP&quot;,&quot;label&quot;:&quot;Tang_2026 \u00b7 AZT-DP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/pd_Tang_2026_AZT_DP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Tang_2026_AZT_MP&quot;,&quot;label&quot;:&quot;Tang_2026 \u00b7 AZT-MP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/pd_Tang_2026_AZT_MP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Tang_2026_AZT_TP&quot;,&quot;label&quot;:&quot;Tang_2026 \u00b7 AZT-TP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/pd_Tang_2026_AZT_TP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Zidovudine_Fauchet2013_reference&quot;,&quot;label&quot;:&quot;Fauchet_2013_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/Zidovudine_Fauchet2013_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zidovudine_Fauchet2013_reference&quot;,&quot;label&quot;:&quot;Fauchet_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/Zidovudine_Fauchet2013_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Tang_2026_AZT&quot;,&quot;label&quot;:&quot;Tang_2026 \u00b7 AZT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/pd_Tang_2026_AZT.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Tang_2026_AZT_DP&quot;,&quot;label&quot;:&quot;Tang_2026 \u00b7 AZT-DP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/pd_Tang_2026_AZT_DP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Tang_2026_AZT_MP&quot;,&quot;label&quot;:&quot;Tang_2026 \u00b7 AZT-MP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/pd_Tang_2026_AZT_MP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Tang_2026_AZT_TP&quot;,&quot;label&quot;:&quot;Tang_2026 \u00b7 AZT-TP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_zidovudine/pd_Tang_2026_AZT_TP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> C8 unreachable/orphan compartment or unlinked metabolite.
+> C8 unreachable/orphan compartment or unlinked metabolite; parameter(s) whose unit cannot belong to their code left out: 'Vb [L]' 5.4 L ≠ Q54.
 
 <div class="pk-model-meta" hidden drug="zidovudine" model-id="Zidovudine_von2009_reference" status="rejected" stale="false" population="HIV infected patients" measured-compound="zidovudine" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -19,29 +19,29 @@ von Kleist M, Huisinga W. Pharmacokinetic-pharmacodynamic relationship of NRTIs 
 
 **Population:** HIV infected patients · condition HIV infection · age group adult.
 
-**Dosing:** 100, 300, 600 mg, oral, multiple, every 12 h.
+**Dosing:** 100, 300, 600 mg, oral, multiple, every 4 h.
 
 ## Model
 
 **Structure:** general linear; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted, plus 2 covariate effects.  
+**Parameters:** 4 extracted, plus 3 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v_zidovudine cl_zidovudine equation_variable_zidovudine fab_zidovudine kabs_zidovudine theta_q1_um_zidovudine_monophosphate theta_q1_um_dtmp"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_zidovudine fab_zidovudine fu_zidovudine kabs_zidovudine theta_q331_um_zidovudine_monophosphate theta_q321_um_dtmp theta_q1_um_dtmp"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| Vb [L] | V | 800 | L |
-| CL [L/min] | CL | 6 | L/min |
-| B:P | equation variable | 0.071 |  |
+| CL [L/min] | CL | 1.56 | L/min |
 | F | Fab | 0.64 |  |
-| k_A [min⁻¹] | kabs | 1 | min⁻¹ |
-| theta_q1_um | theta_q1_um | 2.42 |  |
-| theta_q1_um | theta_q1_um | 4.1 |  |
+| fu^P | fu | 0.75 |  |
+| k_A [min⁻¹] | kabs | 0.022 | min⁻¹ |
+| theta_q331_um | theta_q331_um | 30 |  |
+| theta_q321_um | theta_q321_um | 9 |  |
+| theta_q1_um | theta_q1_um | 0.32 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zidovudine/Zidovudine_von2009_reference/Zidovudine_von2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -57,9 +57,9 @@ von Kleist M, Huisinga W. Pharmacokinetic-pharmacodynamic relationship of NRTIs 
 
 ### Reviewer guidance
 
-**C8 unreachable/orphan compartment or unlinked metabolite.**
+**C8 unreachable/orphan compartment or unlinked metabolite; parameter(s) whose unit cannot belong to their code left out: 'Vb [L]' 5.4 L ≠ Q54.**
 
-Extracted — zidovudine: V 800 L, CL 6 L/min, Fab 0.64, kabs 1 min⁻¹.
+Extracted — zidovudine: CL 1.56 L/min, Fab 0.64, fu 0.75, kabs 0.022 min⁻¹.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has zidovudine, the second reading AZT; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -69,13 +69,13 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| Vb [L] | `Q61` · V | 800 | L | 0.8 | m3 | l | llm (0.6) | von_2009_table_p4_1:row1:col1, von_2009_table_p4_1:row1:col3, von_2009_table_p4_1:row1:col4 |
-| CL [L/min] | `Q22` · CL | 6 | L/min | 0.0001 | m3/s | l/min | llm_confirmed (0.6) | von_2009_table_p4_1:row4:col1, von_2009_table_p4_1:row4:col4 |
-| B:P | `Q900` · equation variable | 0.071 |  | 0.071 |  |  | llm (0.6) | von_2009_table_p4_1:row5:col1, von_2009_table_p4_1:row5:col4 |
+| CL [L/min] | `Q22` · CL | 1.56 | L/min | 2.6e-05 | m3/s | l/min | llm_confirmed (0.6) | von_2009_table_p4_1:row4:col1, von_2009_table_p4_1:row4:col4 |
 | F | `Q40` · Fab | 0.64 |  |  |  |  | exact (1) | von_2009_table_p4_1:row6:col1 |
-| k_A [min⁻¹] | `Q49` · kabs | 1 | min⁻¹ | 0.01667 | 1/s | 1/min | boundary_llm_dim_refused (0.8) | von_2009_table_p4_1:row9:col1, von_2009_table_p4_1:row9:col4 |
-| theta_q1_um | `Q900` · theta_q1_um | 2.42 |  |  |  |  |  | von_2009_table_p4_1:row11:col1, von_2009_table_p4_1:row11:col4 |
-| theta_q1_um | `Q900` · theta_q1_um | 4.1 |  |  |  |  |  | von_2009_table_p4_1:row12:col1, von_2009_table_p4_1:row12:col4 |
+| fu^P | `Q46` · fu | 0.75 |  | 0.75 |  |  | llm_confirmed (0.6) | von_2009_table_p4_1:row7:col1, von_2009_table_p4_1:row7:col4 |
+| k_A [min⁻¹] | `Q49` · kabs | 0.022 | min⁻¹ | 0.0003667 | 1/s | 1/min | llm_confirmed (0.6) | von_2009_table_p4_1:row9:col1, von_2009_table_p4_1:row9:col4 |
+| theta_q331_um | `Q900` · theta_q331_um | 30 |  |  |  |  |  | von_2009_table_p4_1:row8:col1, von_2009_table_p4_1:row8:col4 |
+| theta_q321_um | `Q900` · theta_q321_um | 9 |  |  |  |  |  | von_2009_table_p4_1:row11:col1, von_2009_table_p4_1:row11:col4 |
+| theta_q1_um | `Q900` · theta_q1_um | 0.32 |  |  |  |  |  | von_2009_table_p4_1:row12:col1, von_2009_table_p4_1:row12:col4 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -86,19 +86,24 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 **Interpretation flags:**
 - column 'param.' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- unit_dimension_mismatch: 'Vb [L]' → Q54 (unit '[length] ** 3' vs ontology '[length] ** 3 / [time]') — route to review
+- 'Vb [L]' left out of the parameters: its unit 'L' cannot be Q54 (Qb) — see dimension_conflicts
 - dropped unlinked row (NIL): 'VT-cell [fL/cell]' — extend the ontology if this is a real PK parameter (source ['von_2009_table_p4_1:row2:col1'])
-- dropped unlinked row (NIL): 'fu^P' — extend the ontology if this is a real PK parameter (source ['von_2009_table_p4_1:row7:col1', 'von_2009_table_p4_1:row7:col4'])
-- dropped unlinked row (NIL): 'K_i^MP [uM]' — extend the ontology if this is a real PK parameter (source ['von_2009_table_p4_1:row8:col1', 'von_2009_table_p4_1:row8:col4'])
-- NIL: refused to back-fill base 'V1' from footnote/prose loose number 5.4 (source ['tab_0:footnote']); the table cell was unparseable — needs review
+- dropped unlinked row (NIL): 'B:P' — extend the ontology if this is a real PK parameter (source ['von_2009_table_p4_1:row5:col1', 'von_2009_table_p4_1:row5:col4'])
+- NIL: refused to back-fill base 'CLb' from footnote/prose loose number 5.4 (source ['tab_0:footnote']); the table cell was unparseable — needs review
 - NIL: refused to back-fill base 'NIL' from footnote/prose loose number 800 (source ['tab_0:footnote']); the table cell was unparseable — needs review
-- NIL: refused to back-fill base 'Vnorm' from footnote/prose loose number 140 (source ['tab_0:footnote']); the table cell was unparseable — needs review
+- NIL: refused to back-fill base 'NIL' from footnote/prose loose number 140 (source ['tab_0:footnote']); the table cell was unparseable — needs review
+- covariate effect for Q331 has no base parameter row (kept as unattached equation-variable)
+- covariate effect for Q321 has no base parameter row (kept as unattached equation-variable)
 - covariate effect for Q1 has no base parameter row (kept as unattached equation-variable)
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=zidovudine
 - topology: transfer parameter unlinked (Q100) — add Kfm/formation-rate/rate-constant to the ontology; routing to review
 - template fit: none — pbpk model — not a compartmental parent–metabolite model
+- pharmacogenetic covariate 'theta_q331_um' (um) — PGx domain
+- pharmacogenetic covariate 'theta_q321_um' (um) — PGx domain
 - pharmacogenetic covariate 'theta_q1_um' (um) — PGx domain
 - status held at "Needs review" — not promoted
-- row roles (LLM): model_class=pbpk; 13/13 row label(s) assigned, 8 linked by role; re-tagged parent→zidovudine monophosphate ×4, parent→dTMP ×2
+- row roles (LLM): model_class=pbpk; 13/13 row label(s) assigned, 8 linked by role; re-tagged parent→zidovudine monophosphate ×2, parent→dTMP ×4
 - skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
@@ -164,14 +169,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | pass |  |  |  |
+| C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['von_2009_table_p4_1:row4:col1', 'von_2009_table_p4_1:row4:col4'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['von_2009_table_p4_1:row9:col1', 'von_2009_table_p4_1:row9:col4'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['von_2009_table_p4_1:row1:col1', 'von_2009_table_p4_1:row1:col3', 'von_2009_table_p4_1:row1:col4'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 6 | ['von_2009_table_p4_1:row4:col1', 'von_2009_table_p4_1:row4:col4'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 1.56 | ['von_2009_table_p4_1:row4:col1', 'von_2009_table_p4_1:row4:col4'] |
 | C8_topology | fail | ontology-linked transfer parameter on every edge | ['none', 'none', 'none'] |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 360 L/h | ['von_2009_table_p4_1:row4:col1', 'von_2009_table_p4_1:row4:col4'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 800 L | ['von_2009_table_p4_1:row1:col1', 'von_2009_table_p4_1:row1:col3', 'von_2009_table_p4_1:row1:col4'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 93.6 L/h | ['von_2009_table_p4_1:row4:col1', 'von_2009_table_p4_1:row4:col4'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>

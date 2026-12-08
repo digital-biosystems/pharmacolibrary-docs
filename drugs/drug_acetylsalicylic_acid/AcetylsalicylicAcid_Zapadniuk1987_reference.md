@@ -40,7 +40,7 @@ Zapadniuk VI, Korkushko OV, Bezverkhaia IS, Belyĭ AA. [Age-related characterist
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.556). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,7 +54,7 @@ Zapadniuk VI, Korkushko OV, Bezverkhaia IS, Belyĭ AA. [Age-related characterist
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Koh_2025) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — acetylsalicylic acid: t1/2z 6.19 hrs, CL 2.76 L/h, tlag 2.81 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl m /f: this record has 2.76, the second reading none; it also differs on 3 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has acetylsalicylic acid, the second reading acetylsalicylic_acid; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -88,21 +88,23 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.556 (5/9 fields) | 4 |
+| `gpt-oss-120b` | not confirmed | 0.25 (2/8 fields) | 6 |
 
-<details><summary>4 field discrepancies</summary>
+<details><summary>6 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[cl m /f]` | 2.76 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` | 0.33 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[half-life in elderly patients]` |  | 6.19 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[lag 0]` | 2.81 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vtfv]` | 2660.0 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[the half-life in elderly patients]` | 6.19 |  | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | acetylsalicylic acid | acetylsalicylic_acid | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | acetylsalicylic acid | acetylsalicylic_acid | mismatch |
 
 </details>
 
@@ -146,6 +148,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

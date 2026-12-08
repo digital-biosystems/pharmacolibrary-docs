@@ -55,7 +55,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 07:35 | 0:59 | 0/0/0 | 4/0/0 | 0/0/4 | 108,055/3,189 | einfracz / qwen3.8-27b | 14 | 3/17 | 13/1 | 0 |
+| 2026-12-07 05:52 | 0:01 | 0/0/0 | 4/0/0 | 0/0/4 | 4,457/110 | einfracz / qwen3.8-27b | 14 | 3/17 | 13/1 | 0 |
 
 ## Coverage
 
@@ -70,12 +70,12 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Vashi_2023.pdf` | Vashi V et al., Pharmacokinetics of cenobamate as monot…, Epilepsy research (2023) | popPK | 7 | [10.1016/j.eplepsyres.2023.107185](https://doi.org/10.1016/j.eplepsyres.2023.107185) | [37429218](https://pubmed.ncbi.nlm.nih.gov/37429218) | This is a population PK analysis for cenobamate in humans, but the specific numeric values for clearance (CL), volume, or half-life are not provided in the evidence, only relative effects of co-medications and AUC ratios are reported. |
+| `Khan_2024_PAGE.pdf` | Anisa Khan et al., Population pharmacokinetics of cenobama…, PAGE (2024) | popPK | 5 |  |  | The paper uses a pre-existing FDA model to simulate exposure metrics (AUC, Css) for pediatric dosing, rather than reporting original quantitative PK parameters (CL, V, Q, ka) derived from this specific study's data. |
 | `Falcicchio_2026.pdf` | Falcicchio G et al., Early sedation-related adverse events w…, Neurological sciences : off… (2026) | pgx | 8 | [10.1007/s10072-026-09048-7](https://doi.org/10.1007/s10072-026-09048-7) | [42014614](https://www.ncbi.nlm.nih.gov/pubmed/42014614) | metadata signals extractable PGX data (CYP2C19, PK/PD-context) |
 | `Barbieri_2023.pdf` | Barbieri MA et al., Cenobamate: A Review of its Pharmacolog…, CNS & neurological disorder… (2023) | pgx | 7 | [10.2174/1871527321666220113110044](https://doi.org/10.2174/1871527321666220113110044) | [35049441](https://www.ncbi.nlm.nih.gov/pubmed/35049441) | metadata signals extractable PGX data (CYP2C19, PK/PD-context) |
 | `Roberti_2021.pdf` | Roberti R et al., Pharmacology of Cenobamate: Mechanism o…, CNS drugs (2021) | pgx | 7 | [10.1007/s40263-021-00819-8](https://doi.org/10.1007/s40263-021-00819-8) | [33993416](https://www.ncbi.nlm.nih.gov/pubmed/33993416) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-07 07:35 UTC</sub>
+<sub>queue written 2026-12-07 05:52 UTC</sub>
 
 ## Screened and excluded
 
@@ -101,6 +101,7 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Karaźniewicz-Łada_2021 | irrelevant | 2 | 0 | This is a review article without original quantitative PK parameter values for cenobamate in the provided evidence. |
 | PD | Karaźniewicz-Łada_2021 | not_relevant | 1 | 0 | The paper is a review of pharmacokinetic drug-drug interactions and does not report any pharmacodynamic or exposure-response models for cenobamate. |
 | popPK | Kawai_2026 | irrelevant | 0 | 0 | The paper is a clinical efficacy study reporting seizure frequency reductions and responder rates, containing no pharmacokinetic parameters (CL, V, ka, etc.) for cenobamate. |
+| popPK | Khan_2024_PAGE | relevant | 5 | 2 | The paper uses a pre-existing FDA model to simulate exposure metrics (AUC, Css) for pediatric dosing, rather than reporting original quantitative PK parameters (CL, V, Q, ka) derived from this specific study's data. |
 | popPK | Krauss_2020 | irrelevant | 0 | 0 | The paper is a clinical efficacy and safety trial for focal seizures and does not report pharmacokinetic parameters such as clearance, volume, or half-life. |
 | popPK | Krauss_2025 | irrelevant | 0 | 0 | The paper is a clinical review focusing on tolerability and dosing strategies, containing no quantitative pharmacokinetic parameters or models for cenobamate. |
 | PD | Krauss_2025 | not_relevant | 1 | 0 | The text is a qualitative review of tolerability and dosing strategies for cenobamate and other ASMs, containing no numeric PD parameters, exposure-response data, or dose-effect curves. |
@@ -144,5 +145,5 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcenobamate%5D&body=Drug%3A%20cenobamate%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cenobamate/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcenobamate%5D&amp;body=Drug%3A%20cenobamate%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cenobamate%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

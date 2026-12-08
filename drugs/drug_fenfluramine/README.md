@@ -39,6 +39,23 @@ _not available_
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">mouse</span> | [Erenburg_2024_Antiseizure_activity_brain_5](drugs/drug_fenfluramine/pd_Erenburg_2024_Antiseizure_activity_brain_5.md) | Antiseizure activity (brain) ← d,l-norfenfluramine (as metabolite of d,l-fenfluramine) · direct sigmoid Emax (Hill) effect | — | Erenburg N et al., Stereoselective Analysis of the Antisei…, International journal of mo… (2024) | [10.3390/ijms25052522](https://doi.org/10.3390/ijms25052522) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">mouse</span> | [Erenburg_2024_Antiseizure_activity_brain_6](drugs/drug_fenfluramine/pd_Erenburg_2024_Antiseizure_activity_brain_6.md) | Antiseizure activity (brain) ← l-norfenfluramine (as metabolite of l-fenfluramine) · direct sigmoid Emax (Hill) effect | — | Erenburg N et al., Stereoselective Analysis of the Antisei…, International journal of mo… (2024) | [10.3390/ijms25052522](https://doi.org/10.3390/ijms25052522) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=fenfluramine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | brain | `CYP2D6` inhibitor/substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` substrate, `CYP2B6` substrate, `CYP2C19` substrate, `CYP2C9` substrate, `CYP2D6` inhibitor/substrate, `CYP3A4` substrate, `CYP3A5` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `CYP3A5` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| — | brain | `SLC6A4` inhibitor/substrate | DrugBank actor |
+| — | platelet | `SLC6A4` inhibitor/substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: HTR1A (target), HTR1D (target), HTR2A (target), HTR2B (target), HTR2C (target), SIGMAR1 (target).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -51,7 +68,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 20:44 | 6:13 | 0/0/0 | 10/6/0 | 0/0/0 | 202,345/10,573 | ollama / qwen3.8:27b-mtp-q8_0 | 10 | 2/39 | 8/2 | 0 |
+| 2026-12-08 00:37 | 0:01 | 0/0/0 | 10/6/0 | 0/0/0 | 1,324/98 | einfracz / qwen3.8-27b | 10 | 2/39 | 8/2 | 0 |
 
 ## Coverage
 
@@ -62,10 +79,11 @@ _not available_
 
 ## Full-text requests
 
-_11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Zhang_2016_ACoP_6.pdf` | Li Zhang et al., A Physiological-based Pharmacokinetic (… (2016) | popPK | 10 |  |  | The paper describes a PBPK model for fenfluramine, but specific numeric parameter values (CL, V, etc.) are not listed in the text, only qualitative model performance metrics (e.g., within 1.25-fold of observed data) and a reference to Figure 1 which is not provided. |
 | `Mittur_2024.pdf` | Mittur A et al., Effect of Hepatic Impairment on the Pha…, Journal of clinical pharmac… (2024) | pd | 5 | [10.1002/jcph.2431](https://doi.org/10.1002/jcph.2431) | [38523492](https://www.ncbi.nlm.nih.gov/pubmed/38523492) | metadata signals extractable PD data (exposure-response) |
 | `Berger_1992.pdf` | Berger UV et al., The substituted amphetamines 3,4-methyl…, European journal of pharmac… (1992) | pd | 4 | [10.1016/0014-2999(92)90023-w](https://doi.org/10.1016/0014-2999(92)90023-w) | [1356787](https://www.ncbi.nlm.nih.gov/pubmed/1356787) | metadata signals extractable PD data (EC50) |
 | `Gobbi_1989.pdf` | Gobbi M et al., In-vivo (+)-[3H]fenfluramine binding to…, The Journal of pharmacy and… (1989) | pd | 4 | [10.1111/j.2042-7158.1989.tb06445.x](https://doi.org/10.1111/j.2042-7158.1989.tb06445.x) | [2568465](https://www.ncbi.nlm.nih.gov/pubmed/2568465) | metadata signals extractable PD data (IC50) |
@@ -78,7 +96,7 @@ _11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Samanin_1980.pdf` | Samanin R et al., Further studies on the mechanism of ser…, Psychopharmacology (1980) | pd | 4 | [10.1007/BF00426657](https://doi.org/10.1007/BF00426657) | [6771803](https://www.ncbi.nlm.nih.gov/pubmed/6771803) | metadata signals extractable PD data (IC50) |
 | `Wee_2006.pdf` | Wee S et al., Self-administration of mixtures of fenf…, Pharmacology, biochemistry,… (2006) | pd | 4 | [10.1016/j.pbb.2006.05.022](https://doi.org/10.1016/j.pbb.2006.05.022) | [16828855](https://www.ncbi.nlm.nih.gov/pubmed/16828855) | metadata signals extractable PD data (sigmoid) |
 
-<sub>queue written 2026-10-04 20:40 UTC</sub>
+<sub>queue written 2026-12-08 00:37 UTC</sub>
 
 ## Screened and excluded
 
@@ -247,6 +265,7 @@ _11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Yang_2026 | not_relevant | 0 | 0 | The paper reports in vitro binding and enzymatic inhibition data (IC50) for a YTHDC2 inhibitor, not pharmacodynamic exposure-response or dose-response data for fenfluramine. |
 | popPK | Young_2006 | irrelevant | 0 | 0 | The study is a behavioral pharmacology experiment comparing appetite suppression in mice, not a pharmacokinetic study, and fenfluramine is used only as a reference comparator. |
 | popPK | Zaczek_1990 | irrelevant | 2 | 0 | The study focuses on neurochemical effects and qualitative PK observations in rats without reporting quantitative disposition parameters (CL, V, ka) for fenfluramine. |
+| popPK | Zhang_2016_ACoP_6 | relevant | 10 | 2 | The paper describes a PBPK model for fenfluramine, but specific numeric parameter values (CL, V, etc.) are not listed in the text, only qualitative model performance metrics (e.g., within 1.25-fold of observed data) and a reference to Figure 1 which is not provided. |
 | popPK | van_2026 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics and pharmacodynamics of polymyxin B in mice, not fenfluramine. |
 | PD | van_2026 | not_relevant | 0 | 0 | The paper reports pharmacodynamic data for polymyxin B, not fenfluramine. |
 
@@ -254,5 +273,5 @@ _11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfenfluramine%5D&body=Drug%3A%20fenfluramine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_fenfluramine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfenfluramine%5D&amp;body=Drug%3A%20fenfluramine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fenfluramine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

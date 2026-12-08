@@ -18,9 +18,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> The paper describes a linear exposure-response model where N-desmethylsertraline plasma concentrations act directly on QTcF interval via an additive stimulatory mechanism. The key potency parameter is a regression slope of 0.036 ms/ng/mL (90% CI, 0.029–0.042; P &lt; .0001), with no turnover rate constants (kin, kout) or maximal effect parameters (Imax, Emax) reported.
+> Sertraline and N-desmethylsertraline plasma concentrations directly stimulate the change in QTcF (ΔQTcF) via a linear additive effect, characterized by an estimated slope of 0.036 ms/ng/mL for both compounds. The paper does not provide details on specific mechanistic rate constants such as kin, kout, or ke0 for the PD effect, nor does it describe the effect as mediated by an effect compartment in this linear analysis.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Abbas_2020`
 - **model family:** `linear`
@@ -88,6 +88,7 @@ Advisory:
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_sertraline/Sertraline_Abbas2020_PD_qtcf_2/Sertraline_Abbas2020_PD_qtcf_2_sbml.zip" download>Sertraline_Abbas2020_PD_qtcf_2_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_sertraline/Sertraline_Abbas2020_PD_qtcf_2/Sertraline_Abbas2020_PD_qtcf_2_cellml.zip" download>Sertraline_Abbas2020_PD_qtcf_2_cellml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -113,5 +114,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsertraline%5D%20pd_Abbas_2020_QTcF_2&body=Drug%3A%20sertraline%0ARecord%3A%20pd_Abbas_2020_QTcF_2%0APaper%3A%20Abbas_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_sertraline/pd_Abbas_2020_QTcF_2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsertraline%5D%20pd_Abbas_2020_QTcF_2&amp;body=Drug%3A%20sertraline%0ARecord%3A%20pd_Abbas_2020_QTcF_2%0APaper%3A%20Abbas_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_sertraline%2Fpd_Abbas_2020_QTcF_2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Sertraline](drugs/toxin_sertraline/)</sub>

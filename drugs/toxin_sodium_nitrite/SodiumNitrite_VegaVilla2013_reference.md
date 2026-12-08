@@ -33,6 +33,8 @@ Vega-Villa K, Pluta R, Lonser R, Woo S. Quantitative Systems Pharmacology Model 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="q_nitrite q_nitrate kel_nitrite kmet_nitrite cl_nitrite v1_nitrite cl_nitrate v1_nitrate kcomp_nitrate kel_methemoglobin v2_nitrite v2_nitrate v2_methemoglobin kon_nitric_oxide_no"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | k_{PT_NO2} (min⁻¹) | Q | 0.108 | min⁻¹ |
@@ -49,6 +51,8 @@ Vega-Villa K, Pluta R, Lonser R, Woo S. Quantitative Systems Pharmacology Model 
 | V_{R_NO3} (l) | V2 | 4.391 | l |
 | V_{R_MetHb} (l) | V2 | 3.284 | l |
 | K_{HbNO1} (min⁻¹⋅μmol⁻¹) | kon | 2.86E-05 | min⁻¹⋅μmol⁻¹ |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_sodium_nitrite/SodiumNitrite_VegaVilla2013_reference/SodiumNitrite_VegaVilla2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -194,5 +198,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsodium_nitrite%5D%20SodiumNitrite_VegaVilla2013_reference&body=Drug%3A%20sodium_nitrite%0ARecord%3A%20SodiumNitrite_VegaVilla2013_reference%0APaper%3A%20Vega-Villa_2013%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_sodium_nitrite/SodiumNitrite_VegaVilla2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsodium_nitrite%5D%20SodiumNitrite_VegaVilla2013_reference&amp;body=Drug%3A%20sodium_nitrite%0ARecord%3A%20SodiumNitrite_VegaVilla2013_reference%0APaper%3A%20Vega-Villa_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_sodium_nitrite%2FSodiumNitrite_VegaVilla2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 07:25 UTC</sub>

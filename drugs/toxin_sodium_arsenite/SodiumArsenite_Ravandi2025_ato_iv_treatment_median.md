@@ -31,6 +31,8 @@ Ravandi F, Rangaraju S, Kantarjian H, Garcia-Manero G, Yilmaz M, Baker K et al. 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_arsenic_trioxide v_arsenic_trioxide t1_2z_arsenic_trioxide cmax_arsenic_trioxide tmax_arsenic_trioxide ct_arsenic_trioxide auclast_arsenic_trioxide auc_arsenic_trioxide"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL, L/h | CL | 40.10 | L/h |
@@ -41,6 +43,8 @@ Ravandi F, Rangaraju S, Kantarjian H, Garcia-Manero G, Yilmaz M, Baker K et al. 
 | Clast, ng/mL | Ct | 0.90 | ng/mL |
 | AUC0-last, ng/mL•h | AUClast | 297.71 |  |
 | AUC0-inf, ng/mL•h | AUC∞ | 324.20 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_sodium_arsenite/SodiumArsenite_Ravandi2025_ato_iv_treatment_median/SodiumArsenite_Ravandi2025_ato_iv_treatment_median_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -133,6 +137,7 @@ Without a unit the value cannot be converted, so the model cannot use it. None o
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -144,5 +149,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsodium_arsenite%5D%20SodiumArsenite_Ravandi2025_ato_iv_treatment_median&body=Drug%3A%20sodium_arsenite%0ARecord%3A%20SodiumArsenite_Ravandi2025_ato_iv_treatment_median%0APaper%3A%20Ravandi_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_sodium_arsenite/SodiumArsenite_Ravandi2025_ato_iv_treatment_median%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsodium_arsenite%5D%20SodiumArsenite_Ravandi2025_ato_iv_treatment_median&amp;body=Drug%3A%20sodium_arsenite%0ARecord%3A%20SodiumArsenite_Ravandi2025_ato_iv_treatment_median%0APaper%3A%20Ravandi_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_sodium_arsenite%2FSodiumArsenite_Ravandi2025_ato_iv_treatment_median%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-08 23:37 UTC</sub>

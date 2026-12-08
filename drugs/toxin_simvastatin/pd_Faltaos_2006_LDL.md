@@ -18,9 +18,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> Simvastatin dose acts indirectly on LDL cholesterol by inhibiting its input rate, with a baseline input rate of 0.14 g/L/day. The model specifies a dose of 1.3 mg as producing a 50% increase in LDL removal, though no potency parameter (e.g., IC50) or direct rate constant (e.g., kout, ke0) values are explicitly stated in the provided record.
+> The model describes simvastatin dose inhibiting the input rate of LDL cholesterol (0.14 g/L/day) via a proportional indirect response mechanism. The parameters are an inhibition fraction of 0.21 and a dose producing 50% effect of 1.3 mg.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Faltaos_2006`
 - **model family:** `indirect_response_i`
@@ -92,6 +92,7 @@ Advisory:
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_simvastatin/Simvastatin_Faltaos2006_PD_ldl/Simvastatin_Faltaos2006_PD_ldl_sbml.zip" download>Simvastatin_Faltaos2006_PD_ldl_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_simvastatin/Simvastatin_Faltaos2006_PD_ldl/Simvastatin_Faltaos2006_PD_ldl_cellml.zip" download>Simvastatin_Faltaos2006_PD_ldl_cellml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -117,5 +118,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsimvastatin%5D%20pd_Faltaos_2006_LDL&body=Drug%3A%20simvastatin%0ARecord%3A%20pd_Faltaos_2006_LDL%0APaper%3A%20Faltaos_2006%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_simvastatin/pd_Faltaos_2006_LDL%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsimvastatin%5D%20pd_Faltaos_2006_LDL&amp;body=Drug%3A%20simvastatin%0ARecord%3A%20pd_Faltaos_2006_LDL%0APaper%3A%20Faltaos_2006%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_simvastatin%2Fpd_Faltaos_2006_LDL%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Simvastatin](drugs/toxin_simvastatin/)</sub>

@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> The paper excerpt is unavailable to describe the mechanism by which acrolein concentration drives the γH2AX response. No potency or rate parameters are provided in the available record.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Zhang_2017`
 - **model family:** `sigmoid_emax`
 - **driver:** `not_resolved`

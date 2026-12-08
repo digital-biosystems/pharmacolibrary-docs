@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N07B&quot;,&quot;href&quot;:&quot;atc/N07B.md&quot;},{&quot;label&quot;:&quot;nicotine&quot;,&quot;href&quot;:&quot;drugs/drug_nicotine/&quot;},{&quot;label&quot;:&quot;Marchand_2017 \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nicotine_Olsson2021_nlmixr2lib_iv&quot;,&quot;label&quot;:&quot;Olsson_2021_nlmixr2lib_iv&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nicotine/Nicotine_Olsson2021_nlmixr2lib_iv.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Germovsek_2018_PAGE_momentary_craving_reduction&quot;,&quot;label&quot;:&quot;Germovsek_2018_PAGE \u00b7 momentary craving (reduction)&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_nicotine/pd_Germovsek_2018_PAGE_momentary_craving_reduction.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -6,9 +7,9 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> C7 apparent-parameter coherence violated (double correction); c5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q86 unit ng/mL ([mass] / [length] ** 3) vs [mass] * [time] / [length] ** 3.
+> C7 apparent-parameter coherence violated (double correction); parameter(s) whose unit cannot belong to their code left out: 'C0 (ng/mL)' 0.358 ng/mL ≠ Q86.
 
-<div class="pk-model-meta" hidden drug="nicotine" model-id="Nicotine_Marchand2017_reference" status="rejected" stale="false" population="healthy adult smokers" measured-compound="nicotine" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="nicotine" model-id="Nicotine_Marchand2017_reference" status="rejected" stale="false" population="healthy adult smokers" measured-compound="nicotine" parameterization="apparent" topology="3C"></div>
 
 ## Citation
 Marchand M, Brossard P, Merdjan H, Lama N, Weitkunat R, Lüdicke F. Nicotine Population Pharmacokinetics in Healthy Adult Smokers: A Retrospective Analysis. European journal of drug metabolism and pharmacokinetics 42(6):943–954 (2017).
@@ -18,32 +19,31 @@ Marchand M, Brossard P, Merdjan H, Lama N, Weitkunat R, Lüdicke F. Nicotine Pop
 
 **Population:** healthy adult smokers · condition healthy smokers · age group adult · n = 702.
 
-**Dosing:** 0.1, 0.5, 1, 1.5, 2 mg, other.
+**Dosing:** 0.1, 0.5, 1, 1.5, 2 mg, inhale, single.
 
 ## Model
 
-**Structure:** 2-compartment; no model was built for this record.  
+**Structure:** 3-compartment; no model was built for this record.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 12 extracted.  
+**Parameters:** 11 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v1_f_nicotine cl_f_nicotine v2_f_nicotine q_f_nicotine d1_nicotine frel_nicotine c0_nicotine clfm_nicotine equation_variable_nicotine 1_nicotine t1_2_nicotine kel_nicotine t1_2z_nicotine"></div>
+<div class="pk-prov-rows" hidden data-keys="v1_f_nicotine cl_f_nicotine v2_f_nicotine q_f_nicotine frel_nicotine equation_variable_nicotine c0_nicotine v1_nicotine 1_nicotine t1_2_nicotine kel_nicotine t1_2z_nicotine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| V1/F (L) | V1/F | 1.9 | L |
-| Cl/F (L/min) | CL/F | 2.5 | L/min |
-| V2/F (L) | V2/F | 29.4 | L |
-| Cl2/F (L/min) | Q/F | 14.3 | L/min |
-| Tdur (min) | D1 | 12.4 | min |
+| V1/F (L) | V1/F | 70.0 | L |
+| Cl/F (L/min) | CL/F | 0.407 | L/min |
+| V2/F (L) | V2/F | 171 | L |
+| Cl2/F (L/min) | Q/F | 0.171 | L/min |
 | Frel–THS | Frel | 1 |  |
-| C0 (ng/mL) | C0 | 22.6 | ng/mL |
-| dCldCYP2A6 | CLfm | 1.6 |  |
-| dC0dCYP2A6 | equation variable | 1.6 |  |
-| Alpha (1/min) | λ1 | 0.00858 |  |
+| dFreldDOSE | equation variable | -0.573 |  |
+| dC0dCYP2A6 | C0 | -0.401 |  |
+| dVdMENTH | V1 | 0.0912 |  |
+| Alpha (1/min) | λ1 | 0.00858 | 1/min |
 | Initial half-life (h) | t1/2α | 1.35 | h |
 | Beta (1/min) | kel | 0.000678 | 1/min |
 | Terminal half-life (h) | t1/2z | 17.0 | h |
@@ -62,9 +62,9 @@ Marchand M, Brossard P, Merdjan H, Lama N, Weitkunat R, Lüdicke F. Nicotine Pop
 
 ### Reviewer guidance
 
-**C7 apparent-parameter coherence violated (double correction); c5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q86 unit ng/mL ([mass] / [length] ** 3) vs [mass] * [time] / [length] ** 3.**
+**C7 apparent-parameter coherence violated (double correction); parameter(s) whose unit cannot belong to their code left out: 'C0 (ng/mL)' 0.358 ng/mL ≠ Q86.**
 
-A reported unit could not be converted (C0), so that value has no SI equivalent. Extracted — nicotine: V1/F 1.9 L, CL/F 2.5 L/min, V2/F 29.4 L, Q/F 14.3 L/min, D1 12.4 min, Frel 1, C0 22.6 ng/mL, CLfm 1.6, … (+4).
+Extracted — nicotine: V1/F 70 L, CL/F 0.407 L/min, V2/F 171 L, Q/F 0.171 L/min, Frel 1, C0 -0.401, V1 0.0912, λ1 0.00858 1/min, … (+3).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[c0].value`: this record has 22.6, the second reading 0.358; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -74,19 +74,18 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| V1/F (L) | `Q290` · V1/F | 1.9 | L | 0.0019 | m3 | l | exact (1) | Tab3:row2:col1, Tab3:row2:col2, Tab3:row2:col3, Tab3:row2:col4, Tab3:row2:col5, Tab3:row2:col6, Marchand_2017_table_4:row3:col2, Marchand_2017_table_4:row3:col3 |
-| Cl/F (L/min) | `Q27` · CL/F | 2.5 | L/min | 4.167e-05 | m3/s | l/min | exact (1) | Tab3:row3:col1, Tab3:row3:col2, Tab3:row3:col3, Tab3:row3:col4, Tab3:row3:col5, Tab3:row3:col6, Marchand_2017_table_4:row2:col2, Marchand_2017_table_4:row2:col3 |
-| V2/F (L) | `Q82` · V2/F | 29.4 | L | 0.0294 | m3 | l | exact (1) | Tab3:row4:col1, Tab3:row4:col2, Tab3:row4:col3, Tab3:row4:col4, Tab3:row4:col5, Tab3:row4:col6 |
-| Cl2/F (L/min) | `Q69` · Q/F | 14.3 | L/min | 0.0002383 | m3/s | l/min | special_case (0.95) | Tab3:row5:col1, Tab3:row5:col2, Tab3:row5:col3, Tab3:row5:col4, Tab3:row5:col5, Tab3:row5:col6 |
-| Tdur (min) | `Q310` · D1 | 12.4 | min | 744 | s | min | llm (0.6) | Tab3:row6:col1, Tab3:row6:col2, Tab3:row6:col3, Tab3:row6:col4, Tab3:row6:col5, Tab3:row6:col6, Marchand_2017_table_4:row5:col2, Marchand_2017_table_4:row5:col3 |
-| Frel–THS | `Q87` · Frel | 1 |  |  |  |  | llm_confirmed (0.6) | Tab3:row7:col1 |
-| C0 (ng/mL) | `Q86` · C0 | 22.6 | ng/mL |  |  | ng/ml | exact (1) | Tab3:row8:col1, Tab3:row8:col2, Tab3:row8:col3, Tab3:row8:col4, Tab3:row8:col5, Tab3:row8:col6, Marchand_2017_table_4:row4:col2, Marchand_2017_table_4:row4:col3 |
-| dCldCYP2A6 | `Q370` · CLfm | 1.6 |  |  |  |  | llm (0.6) | Tab3:row13:col1, Tab3:row13:col2 |
-| dC0dCYP2A6 | `Q900` · equation variable | 1.6 |  |  |  |  | llm (0.6) | Tab3:row16:col1, Tab3:row16:col2 |
-| Alpha (1/min) | `Q67` · λ1 | 0.00858 |  |  |  |  | exact (1) | Tab3:row23:col1 |
+| V1/F (L) | `Q290` · V1/F | 70.0 | L | 0.07 | m3 | l | exact (1) | Tab3:row2:col1, Tab3:row2:col2, Tab3:row2:col3, Tab3:row2:col4, Tab3:row2:col5, Tab3:row2:col6, Marchand_2017_table_4:row3:col2, Marchand_2017_table_4:row3:col3 |
+| Cl/F (L/min) | `Q27` · CL/F | 0.407 | L/min | 6.783e-06 | m3/s | l/min | exact (1) | Tab3:row3:col1, Tab3:row3:col2, Tab3:row3:col3, Tab3:row3:col4, Tab3:row3:col5, Tab3:row3:col6, Marchand_2017_table_4:row2:col2, Marchand_2017_table_4:row2:col3 |
+| V2/F (L) | `Q82` · V2/F | 171 | L | 0.171 | m3 | l | exact (1) | Tab3:row4:col1, Tab3:row4:col2, Tab3:row4:col3, Tab3:row4:col4, Tab3:row4:col5, Tab3:row4:col6 |
+| Cl2/F (L/min) | `Q69` · Q/F | 0.171 | L/min | 2.85e-06 | m3/s | l/min | special_case (0.95) | Tab3:row5:col1, Tab3:row5:col2, Tab3:row5:col3, Tab3:row5:col4, Tab3:row5:col5, Tab3:row5:col6 |
+| Frel–THS | `Q87` · Frel | 1 |  | 1 |  |  | llm_confirmed (0.6) | Tab3:row7:col1 |
+| dFreldDOSE | `Q900` · equation variable | -0.573 |  | -0.573 |  |  | llm (0.6) | Tab3:row15:col1, Tab3:row15:col2 |
+| dC0dCYP2A6 | `Q86` · C0 | -0.401 |  |  |  |  | llm (0.6) | Tab3:row16:col1, Tab3:row16:col2 |
+| dVdMENTH | `Q63` · V1 | 0.0912 |  |  |  |  | llm (0.6) | Tab3:row18:col1, Tab3:row18:col2 |
+| Alpha (1/min) | `Q67` · λ1 | 0.00858 | 1/min | 0.000143 | 1/s | 1/min | exact (1) | Tab3:row23:col1 |
 | Initial half-life (h) | `Q59` · t1/2α | 1.35 | h | 4860 | s | h | llm (0.6) | Tab3:row24:col1 |
-| Beta (1/min) | `Q47` · kel | 0.000678 | 1/min | 1.13e-05 | 1/s | 1/h | exact (1) | Tab3:row25:col1 |
-| Terminal half-life (h) | `Q57` · t1/2z | 17.0 | h | 6.12e+04 | s | h | llm (0.6) | Tab3:row26:col1 |
+| Beta (1/min) | `Q47` · kel | 0.000678 | 1/min | 1.13e-05 | 1/s | 1/min | exact (1) | Tab3:row25:col1 |
+| Terminal half-life (h) | `Q57` · t1/2z | 17.0 | h | 6.12e+04 | s | h | half_life_rule (0.95) | Tab3:row26:col1 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -96,25 +95,24 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 ## Departures & gaps
 
 **Interpretation flags:**
+- column 'fixed effect' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- column 'random effects' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - column 'equations for the covariate effects on typical parameter values' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - column 'description' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
+- dropped unlinked row (NIL): 'Tdur (min)' — extend the ontology if this is a real PK parameter (source ['Tab3:row6:col1', 'Tab3:row6:col2', 'Tab3:row6:col3', 'Tab3:row6:col4', 'Tab3:row6:col5', 'Tab3:row6:col6', 'Marchand_2017_table_4:row5:col2', 'Marchand_2017_table_4:row5:col3'])
 - unit_dimension_mismatch: 'C0 (ng/mL)' → Q86 (unit '[mass] / [length] ** 3' vs ontology '[mass] * [time] / [length] ** 3') — route to review
+- 'C0 (ng/mL)' left out of the parameters: its unit 'ng/mL' cannot be Q86 (C0) — see dimension_conflicts
 - dropped unlinked row (NIL): 'dTdurd–GUM' — extend the ontology if this is a real PK parameter (source ['Tab3:row9:col1', 'Tab3:row9:col2'])
-- dropped duplicate Q87 ('dFreld–CC', value '5.2') — already have one for this compound
-- dropped duplicate Q87 ('dFreld–NNS', value '5.2') — already have one for this compound
-- dropped duplicate Q87 ('dFreld–GUM', value '5.2') — already have one for this compound
+- dropped unlinked row (NIL): 'dFreld–CC' — extend the ontology if this is a real PK parameter (source ['Tab3:row10:col1', 'Tab3:row10:col2', 'Tab3:row10:col3', 'Tab3:row10:col4', 'Tab3:row10:col5', 'Tab3:row10:col6'])
+- dropped unlinked row (NIL): 'dFreld–NNS' — extend the ontology if this is a real PK parameter (source ['Tab3:row11:col1', 'Tab3:row11:col2', 'Tab3:row11:col3', 'Tab3:row11:col4', 'Tab3:row11:col5', 'Tab3:row11:col6'])
+- dropped duplicate Q87 ('dFreld–GUM', value '-0.489') — already have one for this compound
+- dropped unlinked row (NIL): 'dCldCYP2A6' — extend the ontology if this is a real PK parameter (source ['Tab3:row13:col1', 'Tab3:row13:col2'])
 - dropped unlinked row (NIL): 'dCldSEX (female)' — extend the ontology if this is a real PK parameter (source ['Tab3:row14:col1', 'Tab3:row14:col2'])
-- dropped duplicate Q87 ('dFreldDOSE', value '1.6') — already have one for this compound
-- dropped duplicate Q87 ('dFreldWT', value '1.6') — already have one for this compound
-- dropped duplicate Q900 ('dVdMENTH', value '1.6') — already have one for this compound
-- dropped duplicate Q900 ('dC0dBLACK', value '1.6') — already have one for this compound
+- dropped duplicate Q87 ('dFreldWT', value '-0.715') — already have one for this compound
+- dropped unlinked row (NIL): 'dC0dBLACK' — extend the ontology if this is a real PK parameter (source ['Tab3:row19:col1', 'Tab3:row19:col2'])
 - dropped unlinked row (NIL): 'dTdurdMENTH' — extend the ontology if this is a real PK parameter (source ['Tab3:row20:col1', 'Tab3:row20:col2'])
-- implicit units: 'dCldCYP2A6' — the LLM proposed '1/%', whose dimension does not fit Q370; left unset
-- implicit units: 'Alpha (1/min)' — the LLM proposed '1/min', whose dimension does not fit Q67; left unset
-- implicit units: 'Beta (1/min)' → 1/min (from the paper text: "The parameter is listed as 'Beta (1/min)' in the parameter table; the text describes beta as the rate constant of the mo")
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=nicotine
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- status held at "Needs review" — not promoted
+- structure disagreement: deterministic 3C vs LLM 2C — review compartment count
 
 **Extraction notes:**
 - unparsed cell Marchand_2017_table_4:row1:col3 = 'The bioavailability of CC, NNS and nicotine gum relative to THS was 102, 24, and 61%, respectively (i.e., e 0.0189, e −1.42, and e −0.489, respectively)'
@@ -159,25 +157,24 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 12 |  |
+| C0_has_structural_params | pass |  | 11 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Tab3:row3:col1', 'Tab3:row3:col2', 'Tab3:row3:col3', 'Tab3:row3:col4', 'Tab3:row3:col5', 'Tab3:row3:col6', 'Marchand_2017_table_4:row2:col2', 'Marchand_2017_table_4:row2:col3'] |
 | C5_dimension_Q290 | pass | [length] ** 3 |  | ['Tab3:row2:col1', 'Tab3:row2:col2', 'Tab3:row2:col3', 'Tab3:row2:col4', 'Tab3:row2:col5', 'Tab3:row2:col6', 'Marchand_2017_table_4:row3:col2', 'Marchand_2017_table_4:row3:col3'] |
-| C5_dimension_Q310 | pass | [time] |  | ['Tab3:row6:col1', 'Tab3:row6:col2', 'Tab3:row6:col3', 'Tab3:row6:col4', 'Tab3:row6:col5', 'Tab3:row6:col6', 'Marchand_2017_table_4:row5:col2', 'Marchand_2017_table_4:row5:col3'] |
 | C5_dimension_Q47 | pass | 1 / [time] |  | ['Tab3:row25:col1'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Tab3:row26:col1'] |
 | C5_dimension_Q59 | pass | [time] |  | ['Tab3:row24:col1'] |
+| C5_dimension_Q67 | pass | 1 / [time] |  | ['Tab3:row23:col1'] |
 | C5_dimension_Q69 | pass | [length] ** 3 / [time] |  | ['Tab3:row5:col1', 'Tab3:row5:col2', 'Tab3:row5:col3', 'Tab3:row5:col4', 'Tab3:row5:col5', 'Tab3:row5:col6'] |
 | C5_dimension_Q82 | pass | [length] ** 3 |  | ['Tab3:row4:col1', 'Tab3:row4:col2', 'Tab3:row4:col3', 'Tab3:row4:col4', 'Tab3:row4:col5', 'Tab3:row4:col6'] |
-| C5_dimension_Q86 | fail | [mass] * [time] / [length] ** 3 | ng/mL ([mass] / [length] ** 3) | ['Tab3:row8:col1', 'Tab3:row8:col2', 'Tab3:row8:col3', 'Tab3:row8:col4', 'Tab3:row8:col5', 'Tab3:row8:col6', 'Marchand_2017_table_4:row4:col2', 'Marchand_2017_table_4:row4:col3'] |
-| C5_unit_missing_Q370 | fail | [length] ** 3 / [time] |  | ['Tab3:row13:col1', 'Tab3:row13:col2'] |
-| C5_unit_missing_Q67 | fail | 1 / [time] |  | ['Tab3:row23:col1'] |
+| C5_unit_missing_Q63 | fail | [length] ** 3 |  | ['Tab3:row18:col1', 'Tab3:row18:col2'] |
+| C5_unit_missing_Q86 | fail | [mass] * [time] / [length] ** 3 |  | ['Tab3:row16:col1', 'Tab3:row16:col2'] |
 | C7_apparent_coherence | fail | F==1, Fm==1, no molar corr. | absolute F=-0.489 with apparent parameterization |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 150 L/h | ['Tab3:row3:col1', 'Tab3:row3:col2', 'Tab3:row3:col3', 'Tab3:row3:col4', 'Tab3:row3:col5', 'Tab3:row3:col6', 'Marchand_2017_table_4:row2:col2', 'Marchand_2017_table_4:row2:col3'] |
-| C9_phys_window_Q290 | pass | volume within physiological range | 1.9 L | ['Tab3:row2:col1', 'Tab3:row2:col2', 'Tab3:row2:col3', 'Tab3:row2:col4', 'Tab3:row2:col5', 'Tab3:row2:col6', 'Marchand_2017_table_4:row3:col2', 'Marchand_2017_table_4:row3:col3'] |
-| C9_phys_window_Q82 | pass | volume within physiological range | 29.4 L | ['Tab3:row4:col1', 'Tab3:row4:col2', 'Tab3:row4:col3', 'Tab3:row4:col4', 'Tab3:row4:col5', 'Tab3:row4:col6'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 24.4 L/h | ['Tab3:row3:col1', 'Tab3:row3:col2', 'Tab3:row3:col3', 'Tab3:row3:col4', 'Tab3:row3:col5', 'Tab3:row3:col6', 'Marchand_2017_table_4:row2:col2', 'Marchand_2017_table_4:row2:col3'] |
+| C9_phys_window_Q290 | pass | volume within physiological range | 70 L | ['Tab3:row2:col1', 'Tab3:row2:col2', 'Tab3:row2:col3', 'Tab3:row2:col4', 'Tab3:row2:col5', 'Tab3:row2:col6', 'Marchand_2017_table_4:row3:col2', 'Marchand_2017_table_4:row3:col3'] |
+| C9_phys_window_Q82 | pass | volume within physiological range | 171 L | ['Tab3:row4:col1', 'Tab3:row4:col2', 'Tab3:row4:col3', 'Tab3:row4:col4', 'Tab3:row4:col5', 'Tab3:row4:col6'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>

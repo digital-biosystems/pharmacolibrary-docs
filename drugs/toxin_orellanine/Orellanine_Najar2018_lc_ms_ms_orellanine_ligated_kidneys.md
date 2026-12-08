@@ -32,6 +32,8 @@ Najar D, Haraldsson B, Thorsell A, Sihlbom C, Nyström J, Ebefors K. Pharmacokin
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="equation_variable_orellanine kel_orellanine t1_2z_orellanine d1_orellanine auc_orellanine v_orellanine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Intercept (nmol/L) | equation variable | 3028 | nmol/L |
@@ -40,6 +42,8 @@ Najar D, Haraldsson B, Thorsell A, Sihlbom C, Nyström J, Ebefors K. Pharmacokin
 | Dose injected (nmol) | D1 | 85.4 | nmol |
 | Area under the curve (AUC, nmol × min/L) | AUC | 3494674 | nmol × min/L |
 | Volume of Distribution (VD, mL) | V | 35.1 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_orellanine/Orellanine_Najar2018_lc_ms_ms_orellanine_ligated_kidneys/Orellanine_Najar2018_lc_ms_ms_orellanine_ligated_kidneys_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -157,5 +161,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Borellanine%5D%20Orellanine_Najar2018_lc_ms_ms_orellanine_ligated_kidneys&body=Drug%3A%20orellanine%0ARecord%3A%20Orellanine_Najar2018_lc_ms_ms_orellanine_ligated_kidneys%0APaper%3A%20Najar_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_orellanine/Orellanine_Najar2018_lc_ms_ms_orellanine_ligated_kidneys%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Borellanine%5D%20Orellanine_Najar2018_lc_ms_ms_orellanine_ligated_kidneys&amp;body=Drug%3A%20orellanine%0ARecord%3A%20Orellanine_Najar2018_lc_ms_ms_orellanine_ligated_kidneys%0APaper%3A%20Najar_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_orellanine%2FOrellanine_Najar2018_lc_ms_ms_orellanine_ligated_kidneys%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 16:04 UTC</sub>

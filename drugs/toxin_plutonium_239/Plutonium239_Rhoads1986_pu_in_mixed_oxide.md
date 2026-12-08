@@ -33,10 +33,14 @@ Rhoads K, Killand BW, Mahaffey JA, Sanders CL. Lung clearance and translocation 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="a1_239pu kabs_239pu"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | 1 COMPARTMENT MODEL T1 | A1 | 55 | in Gy |
 | absorption rate | kabs | 2.0 | day -1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_plutonium_239/Plutonium239_Rhoads1986_pu_in_mixed_oxide/Plutonium239_Rhoads1986_pu_in_mixed_oxide_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -119,5 +123,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bplutonium_239%5D%20Plutonium239_Rhoads1986_pu_in_mixed_oxide&body=Drug%3A%20plutonium_239%0ARecord%3A%20Plutonium239_Rhoads1986_pu_in_mixed_oxide%0APaper%3A%20Rhoads_1986%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_plutonium_239/Plutonium239_Rhoads1986_pu_in_mixed_oxide%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bplutonium_239%5D%20Plutonium239_Rhoads1986_pu_in_mixed_oxide&amp;body=Drug%3A%20plutonium_239%0ARecord%3A%20Plutonium239_Rhoads1986_pu_in_mixed_oxide%0APaper%3A%20Rhoads_1986%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_plutonium_239%2FPlutonium239_Rhoads1986_pu_in_mixed_oxide%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-09 08:52 UTC</sub>

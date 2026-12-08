@@ -19,6 +19,10 @@
 
 **Model:** No model was generated from this record.
 
+> Copper chloride concentrations directly reduce cellular survival of HepG2 cells with a stated LD50 of 750 µM, although the paper does not specify a mathematical mechanism (e.g., Emax) or rate constants for this relationship.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
+
 - **paper:** `Schilsky_1989`
 - **model family:** `emax`
 - **driver:** `conc_no_pk`
@@ -67,6 +71,7 @@ _No second reader extracted anything for this PD record; it is not cross-checked
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

@@ -21,7 +21,7 @@ Evogliptin is a dipeptidyl peptidase-4 inhibitor used for blood glucose lowering
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| evogliptin | parent | 401.43 | C19H26F3N3O3 | DrugBank | [25022354](https://pubchem.ncbi.nlm.nih.gov/compound/25022354) | Kim_2025 |
+| evogliptin | parent | 401.43 | C19H26F3N3O3 | DrugBank | [25022354](https://pubchem.ncbi.nlm.nih.gov/compound/25022354) | Kim_2025, Park_2017_PAGE |
 
 ## Start here
 
@@ -34,6 +34,7 @@ Evogliptin is a dipeptidyl peptidase-4 inhibitor used for blood glucose lowering
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: cross_check_disputed</sub> | [Kim_2025_reference](drugs/drug_evogliptin/Evogliptin_Kim2025_reference.md) | ▶ model + simulator | 2-compartment, oral | 6 (+4 cov.) | Kim B et al., Population pharmacokinetic and pharmaco…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.13263](https://doi.org/10.1002/psp4.13263) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Park_2017_PAGE_reference](drugs/drug_evogliptin/Evogliptin_Park2017_reference.md) | — | 1-compartment (no model) | 1 | Sang-In Park et al., Population pharmacokinetic analysis of…, PAGE (2017) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -53,14 +54,24 @@ Evogliptin is a dipeptidyl peptidase-4 inhibitor used for blood glucose lowering
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 23:53 | 4:44 | 1/0/0 | 1/0/0 | 0/0/0 | 83,643/11,914 | ollama / qwen3.8:27b-mtp-q8_0 | 3 | 0/2 | 3/0 | 0 |
+| 2026-12-07 17:50 | 0:35 | 1/1/0 | 1/0/0 | 0/0/0 | 9,416/4,146 | einfracz / qwen3.8-27b | 3 | 0/2 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 37 matched, 30 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Park_2017_PAGE.pdf` | Sang-In Park et al., Population pharmacokinetic analysis of…, PAGE (2017) | popPK | 10 |  |  | The paper reports a population PK model for evogliptin with all quantitative parameters (CL/F, V2/F, Ka, IIV) explicitly stated in the text. |
+
+<sub>queue written 2026-12-07 17:50 UTC</sub>
 
 ## Screened and excluded
 
@@ -96,4 +107,4 @@ Evogliptin is a dipeptidyl peptidase-4 inhibitor used for blood glucose lowering
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bevogliptin%5D&amp;body=Drug%3A%20evogliptin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_evogliptin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-04 23:49 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 17:50 UTC</sub>

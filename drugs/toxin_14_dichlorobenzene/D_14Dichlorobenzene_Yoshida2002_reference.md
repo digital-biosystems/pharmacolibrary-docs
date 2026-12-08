@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record lacks kinetic parameters and contains Cavg (0.27 mg/day) which conflicts with the concentration dimension expected for a structural parameter.
 
 <div class="pk-model-meta" hidden drug="1,4-Dichlorobenzene" model-id="D_14Dichlorobenzene_Yoshida2002_reference" status="rejected" stale="false" population="Seven male subjects" measured-compound="1" parameterization="mechanistic" topology="1C"></div>
 
@@ -50,9 +50,13 @@ Yoshida T, Andoh K, Kosaka H, Kumagai S, Matsunaga I, Akasaka S et al. Inhalatio
 
 ### Reviewer guidance
 
+**The record lacks kinetic parameters and contains Cavg (0.27 mg/day) which conflicts with the concentration dimension expected for a structural parameter.**
+
+The model was built from an abstract-only source, so summary statistics stand in for a fitted model. The parameter Cavg is defined as average drug concentration but has units of mg/day, which mismatches the required mass/volume dimension. A second reader disagreed on the extraction of the 0.27 value, recording it as null in one field and present in another. Extracted — 1: Cavg 0.27 mg/day.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of average: this record has 0.27, the second reading none; it also differs on 2 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

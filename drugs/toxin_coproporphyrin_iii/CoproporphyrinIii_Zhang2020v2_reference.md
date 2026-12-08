@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Coproporphyrin III’s CL_ratio of 0.97 fold is a clearance ratio, not an absolute clearance or other kinetic quantity, so the record was rejected.
 
 <div class="pk-model-meta" hidden drug="Coproporphyrin III" model-id="CoproporphyrinIii_Zhang2020v2_reference" status="rejected" stale="false" population="healthy subjects" measured-compound="coproporphyrin III" parameterization="mechanistic" topology="1C"></div>
 
@@ -48,7 +48,13 @@ Zhang Y, Holenarsipur VK, Kandoussi H, Zeng J, Mariappan TT, Sinz M et al. Detec
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**Coproporphyrin III’s CL_ratio of 0.97 fold is a clearance ratio, not an absolute clearance or other kinetic quantity, so the record was rejected.**
+
+Although labeled CPI renal clearance, CL_ratio means the ratio of clearances and does not provide a clearance value. Only the abstract was read, so reported summary statistics stood in for a fitted model. Extracted — coproporphyrin iii: CL_ratio 0.97 fold.
+
+<sub>reviewed by gpt-6-luna</sub>
 
 ### All parameter columns
 

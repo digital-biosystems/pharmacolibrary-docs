@@ -1,14 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01A&quot;,&quot;href&quot;:&quot;atc/L01A.md&quot;},{&quot;label&quot;:&quot;busulfan&quot;,&quot;href&quot;:&quot;drugs/drug_busulfan/&quot;},{&quot;label&quot;:&quot;Algharably_2025_PAGE \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Busulfan_Uppugunduri2018_reference&quot;,&quot;label&quot;:&quot;Uppugunduri_2018_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_busulfan/Busulfan_Uppugunduri2018_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Busulfan_Yang2025_reference&quot;,&quot;label&quot;:&quot;Yang_2025_PAGE_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_busulfan/Busulfan_Yang2025_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Busulfan_Sakran2025_reference&quot;,&quot;label&quot;:&quot;Sakran_2025_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_busulfan/Busulfan_Sakran2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # busulfan — `Busulfan_Algharably2025_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> parameter(s) whose unit cannot belong to their code left out: 'central clearance (Cl)' 0.75 Cl ≠ Q22.
 
-<div class="pk-model-meta" hidden drug="busulfan" model-id="Busulfan_Algharably2025_reference" status="rejected" stale="false" population="pediatric patients undergoing hematopoietic stem cell transplantation" measured-compound="busulfan" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="busulfan" model-id="Busulfan_Algharably2025_reference" status="needs_review" stale="false" population="pediatric patients undergoing hematopoietic stem cell transplantation" measured-compound="busulfan" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Engi Algharably, Jonathan Gross, Lina Alasfar, Reinhold Kreutz, Johannes Schulte, Ahmed Abulfathi. Population Pharmacokinetics of Busulfan in Pediatric Patients Undergoing Hematopoietic Stem Cell Transplantation. PAGE 33 (2025) (2025).
@@ -25,22 +26,22 @@ Engi Algharably, Jonathan Gross, Lina Alasfar, Reinhold Kreutz, Johannes Schulte
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_busulfan q_busulfan v1_busulfan v2_busulfan"></div>
+<div class="pk-prov-rows" hidden data-keys="q_busulfan v1_busulfan v2_busulfan cl_busulfan"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| central clearance (Cl) | CL | 0.75 | Cl |
 | intercompartmental clearance (Q) | Q | 0.75 | L/h |
 | V1 | V1 | 10.14 | L |
 | V2 | V2 | 22.91 | L |
+| Cl | CL | 3.34 | L/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_busulfan/Busulfan_Algharably2025_reference/Busulfan_Algharably2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.6). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.6). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,18 +51,22 @@ Engi Algharably, Jonathan Gross, Lina Alasfar, Reinhold Kreutz, Johannes Schulte
 
 ### Reviewer guidance
 
+**parameter(s) whose unit cannot belong to their code left out: 'central clearance (Cl)' 0.75 Cl ≠ Q22.**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — busulfan: Q 0.75 L/h, V1 10.1 L, V2 22.9 L, CL 3.34 L/h.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of central clearance: this record has 0.75, the second reading none; it also differs on 3 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| central clearance (Cl) | `Q22` · CL | 0.75 | Cl |  |  | cl | llm_confirmed (0.6) | Algharably_2025_PAGE:abstract |
 | intercompartmental clearance (Q) | `Q30` · Q | 0.75 | L/h | 2.083e-07 | m3/s | L/h | exact (1) | Algharably_2025_PAGE:abstract |
 | V1 | `Q63` · V1 | 10.14 | L | 0.01014 | m3 | l | exact (1) | Algharably_2025_PAGE:abstract |
 | V2 | `Q64` · V2 | 22.91 | L | 0.02291 | m3 | l | exact (1) | Algharably_2025_PAGE:abstract |
+| Cl | `Q22` · CL | 3.34 | L/h | 9.278e-07 | m3/s | l/h | exact (1) | Algharably_2025_PAGE:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -74,15 +79,13 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 - dropped unlinked row (NIL): 'total body weight normalized' — extend the ontology if this is a real PK parameter (source ['Algharably_2025_PAGE:abstract'])
 - 'central clearance (Cl)': unit 'allometric exponent' is a parameter symbol — dropped
 - unit_dimension_mismatch: 'central clearance (Cl)' → Q22 (unit '[length] ** 3' vs ontology '[length] ** 3 / [time]') — route to review
+- 'central clearance (Cl)' left out of the parameters: its unit 'Cl' cannot be Q22 (CL) — see dimension_conflicts
 - 'intercompartmental clearance (Q)': unit 'allometric exponent' is a parameter symbol — dropped
 - 'volumes of distribution of central (V1) and peripheral compartments (V2)': unit 'allometric exponent' is a parameter symbol — dropped
 - dropped unlinked row (NIL): 'volumes of distribution of central (V1) and peripheral compartments (V2)' — extend the ontology if this is a real PK parameter (source ['Algharably_2025_PAGE:abstract'])
-- dropped duplicate Q22 ('Cl', value 3.34) — already have one for this compound
 - dropped duplicate Q30 ('Q', value 0.57) — already have one for this compound
-- implicit units: 'intercompartmental clearance (Q)' → L/h (from the popPK convention: 'Intercompartmental clearance (Q) is conventionally expressed in L/h in population PK models. The value 0.75 is consisten')
+- implicit units: 'intercompartmental clearance (Q)' → L/h (from the popPK convention: 'Intercompartmental clearance (Q) is a clearance parameter. The standard unit in population PK modeling is L/h (or mL/min')
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=busulfan
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
-- status held at "Needs review" — not promoted
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
 **Extraction notes:**
@@ -121,12 +124,13 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q22 | fail | [length] ** 3 / [time] | Cl ([length] ** 3) | ['Algharably_2025_PAGE:abstract'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Algharably_2025_PAGE:abstract'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Algharably_2025_PAGE:abstract'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Algharably_2025_PAGE:abstract'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Algharably_2025_PAGE:abstract'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.75 | ['Algharably_2025_PAGE:abstract'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 3.34 | ['Algharably_2025_PAGE:abstract'] |
 | C8_topology | pass |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 3.34 L/h | ['Algharably_2025_PAGE:abstract'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 10.1 L | ['Algharably_2025_PAGE:abstract'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 22.9 L | ['Algharably_2025_PAGE:abstract'] |
 
@@ -140,9 +144,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

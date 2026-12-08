@@ -27,6 +27,8 @@ Sharma S, Caritis S, Hankins G, Miodovnik M, Hebert MF, Mattison D et al. Popula
 <figure class="pk-models-diagram"><img src="drugs/toxin_17_hydroxyprogesterone_caproate/D_17HydroxyprogesteroneCaproate_Sharma2016_reference/D_17HydroxyprogesteroneCaproate_Sharma2016_reference.svg" alt="D_17HydroxyprogesteroneCaproate_Sharma2016_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="cl_f_17_hydroxyprogesterone_caproate vm_f_17_hydroxyprogesterone_caproate kfm_17_hydroxyprogesterone_caproate v_f_17_hydroxyprogesterone_caproate kabs_17_hydroxyprogesterone_caproate"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 1797 | l/d |
@@ -34,6 +36,8 @@ Sharma S, Caritis S, Hankins G, Miodovnik M, Hebert MF, Mattison D et al. Popula
 | mother to cord rate constant | kfm | 0.005 | day(-1) |
 | Vd/F | V/F | 16884.0 | L |
 | Ka | kabs | 1.5 | day−1 |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_17_hydroxyprogesterone_caproate/D_17HydroxyprogesteroneCaproate_Sharma2016_reference/D_17HydroxyprogesteroneCaproate_Sharma2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -141,6 +145,7 @@ Only the abstract was available, so reported summary statistics stand in for a f
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/toxin_17_hydroxyprogesterone_caproate/D_17HydroxyprogesteroneCaproate_Sharma2016_reference/D_17HydroxyprogesteroneCaproate_Sharma2016_reference_matlab_simbio.zip" download>D_17HydroxyprogesteroneCaproate_Sharma2016_reference_matlab_simbio.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_17_hydroxyprogesterone_caproate/D_17HydroxyprogesteroneCaproate_Sharma2016_reference/D_17HydroxyprogesteroneCaproate_Sharma2016_reference_sbml.zip" download>D_17HydroxyprogesteroneCaproate_Sharma2016_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_17_hydroxyprogesterone_caproate/D_17HydroxyprogesteroneCaproate_Sharma2016_reference/D_17HydroxyprogesteroneCaproate_Sharma2016_reference_cellml.zip" download>D_17HydroxyprogesteroneCaproate_Sharma2016_reference_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -198,5 +203,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5B17_hydroxyprogesterone_caproate%5D%20D_17HydroxyprogesteroneCaproate_Sharma2016_reference&body=Drug%3A%2017_hydroxyprogesterone_caproate%0ARecord%3A%20D_17HydroxyprogesteroneCaproate_Sharma2016_reference%0APaper%3A%20Sharma_2016%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_17_hydroxyprogesterone_caproate/D_17HydroxyprogesteroneCaproate_Sharma2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5B17_hydroxyprogesterone_caproate%5D%20D_17HydroxyprogesteroneCaproate_Sharma2016_reference&amp;body=Drug%3A%2017_hydroxyprogesterone_caproate%0ARecord%3A%20D_17HydroxyprogesteroneCaproate_Sharma2016_reference%0APaper%3A%20Sharma_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_17_hydroxyprogesterone_caproate%2FD_17HydroxyprogesteroneCaproate_Sharma2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-15 15:46 UTC</sub>

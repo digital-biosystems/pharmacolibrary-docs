@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The 2,4-dichlorophenoxyacetic acid record was rejected because the maximum binding capacity value was outside the physiological window.
 
 <div class="pk-model-meta" hidden drug="2,4-Dichlorophenoxyacetic acid" model-id="D_24DichlorophenoxyaceticAcid_Carver2018_reference" status="rejected" stale="false" population="rat" measured-compound="2" parameterization="mechanistic" topology="1C"></div>
 
@@ -59,9 +59,13 @@ Carver ZA, Han AA, Timchalk C, Weber TJ, Tyrrell KJ, Sontag RL et al. Evaluation
 
 ### Reviewer guidance
 
+**The 2,4-dichlorophenoxyacetic acid record was rejected because the maximum binding capacity value was outside the physiological window.**
+
+The maximum binding capacity parameter is recorded as 0.0022 mL, failing plausibility checks for physiological magnitude. Additionally, a parameter unit could not be converted to SI units, so its SI value was unavailable for review. Extracted — 2,4-Dichlorophenoxyacetic acid: Bmax 0.0022 mL, V 2 mL, Kp 4.45 unitless.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cells: this record has 0.0022, the second reading none; it also differs on 2 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

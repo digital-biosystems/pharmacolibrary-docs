@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper does not provide a full text, so the specific pharmacodynamic mechanism for melphalan acting on survival fraction cannot be described. No potency or rate values (such as IC50 or kout) are available in the provided record or excerpts.
+> The record specifies that melphalan concentration (M) inhibits the continuous response of survival fraction via a linear proportional model, but no full text is available to describe the underlying mechanism or provide key potency and rate values.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Russo_1986`
 - **model family:** `linear`
@@ -50,6 +50,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -61,5 +62,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmelphalan%5D%20pd_Russo_1986_survival_fraction&body=Drug%3A%20melphalan%0ARecord%3A%20pd_Russo_1986_survival_fraction%0APaper%3A%20Russo_1986%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_melphalan/pd_Russo_1986_survival_fraction%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmelphalan%5D%20pd_Russo_1986_survival_fraction&amp;body=Drug%3A%20melphalan%0ARecord%3A%20pd_Russo_1986_survival_fraction%0APaper%3A%20Russo_1986%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_melphalan%2Fpd_Russo_1986_survival_fraction%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Melphalan](drugs/toxin_melphalan/)</sub>

@@ -20,9 +20,9 @@
 
 **Model:** Model available in **Models**; browser simulation unavailable.
 
-> Linezolid concentrations drive bacterial kill (CFU decline) via an effect compartment model assuming proportional inhibition, with a higher potency but lower efficacy in combination than in monotherapy. For monotherapy, parameters are EC50 = 2.87 mg/L, Emax = 0.999 day⁻¹, Gamma = 0.215, and ke0 = 6.44 day⁻¹; for combination therapy, EC50 = 0.200 mg/L, Emax = 0.311 day⁻¹, Gamma = 1, and ke0 = 15.8 day⁻¹.
+> The model predicts the change in lung CFU over time, assuming linezolid acts via an effect compartment to inhibit bacterial production with a proportional mechanism. The estimated parameters for linezolid monotherapy are an EC50 of 2.87 mg/L, a maximum effect (Emax) of 0.999 day⁻¹, a gamma of 0.215, and an effect site rate constant (ke0) of 6.44 day⁻¹.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Strydom_2024`
 - **model family:** `effect_compartment`
@@ -101,6 +101,7 @@ Advisory:
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_linezolid/Linezolid_Strydom2024_PD_cfu/Linezolid_Strydom2024_PD_cfu_sbml.zip" download>Linezolid_Strydom2024_PD_cfu_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_linezolid/Linezolid_Strydom2024_PD_cfu/Linezolid_Strydom2024_PD_cfu_cellml.zip" download>Linezolid_Strydom2024_PD_cfu_cellml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 </div></div>
@@ -126,5 +127,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blinezolid%5D%20pd_Strydom_2024_CFU&body=Drug%3A%20linezolid%0ARecord%3A%20pd_Strydom_2024_CFU%0APaper%3A%20Strydom_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_linezolid/pd_Strydom_2024_CFU%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blinezolid%5D%20pd_Strydom_2024_CFU&amp;body=Drug%3A%20linezolid%0ARecord%3A%20pd_Strydom_2024_CFU%0APaper%3A%20Strydom_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_linezolid%2Fpd_Strydom_2024_CFU%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Linezolid](drugs/toxin_linezolid/)</sub>

@@ -58,7 +58,7 @@ It is given orally as tablets or topically as creams or foams. Roflumilast is au
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 05:38 | 0:05 | 9/0/0 | 3/1/0 | 0/0/0 | 4,052/175 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
+| 2026-12-07 09:28 | 0:01 | 9/0/0 | 3/1/0 | 0/0/0 | 3,157/34 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
 
 ## Coverage
 

@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 7.5 mg oral (N06DA02)",
+ "model_id": "Donepezil_Tsyplakova2021_reference",
+ "molar_masses": {
+  "C_central": 0.3795
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 3.888888888888889e-06,
+  "F": 1.0,
+  "MM": 0.3795,
+  "Tlag": 3052.7999999999997,
+  "VdPerKg": 0.0006328571428571428,
+  "VdpPerKg": 0.007885714285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 7.5e-06,
+  "k12": 1.2194444444444445e-05,
+  "k21": 1.2194444444444445e-05,
+  "ka": 0.0004472222222222222,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 5961.004534443675
+ },
+ "reference_peaks": {
+  "C_central": 6.929697447604262e-05
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

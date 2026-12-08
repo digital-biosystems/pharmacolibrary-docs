@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q66 unit 1/h (1 / [time]) vs [mass] / [time]; c8 unreachable/orphan compartment or unlinked metabolite.
+> C8 unreachable/orphan compartment or unlinked metabolite; parameter(s) whose unit cannot belong to their code left out: 'Elimination rates of the CSF‐1 and axatilimab complexes with CSF‐1R (V max), nM/h' 0.37 nM/h ≠ Q66; 'Dissociation constant of axatilimab/CSF‐1R complex (Kd PK ), nM' 1.11 nM ≠ Q331; 'Maximum rate of NCMC‐dependent elimination of AST (V max AST NCMC), 1/h' 0.011 1/h ≠ Q66.
 
 <div class="pk-model-meta" hidden drug="axatilimab" model-id="Axatilimab_Yang2025_reference" status="rejected" stale="false" population="healthy participants and patients with solid tumors or chronic graft-versus-host disease" measured-compound="axatilimab" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -18,32 +18,30 @@ Yang YO, Sokolov V, Volkova A, Liu X, Leon C, Kosinsky Y et al. Semimechanistic 
 
 **Population:** healthy participants and patients with solid tumors or chronic graft-versus-host disease · condition solid tumors or chronic graft-versus-host disease · age group adult · n = 325.
 
-**Dosing:** 10.5, 21, 70, 140, 210 mg, iv, multiple, every 168 h.
+**Dosing:** 10.5, 21, 70, 140, 210 mg, iv, multiple, every 14 h.
 
 ## Model
 
 **Structure:** general linear; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 8 extracted, plus 2 covariate effects.  
+**Parameters:** 6 extracted, plus 2 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v_axatilimab cl_axatilimab q_axatilimab v2_axatilimab kd_axatilimab c0_axatilimab kel_axatilimab ada_effect_coefficient_k_ada_axatilimab vmax_axatilimab bodyweight_on_vd_axatilimab"></div>
+<div class="pk-prov-rows" hidden data-keys="v_axatilimab cl_axatilimab q_axatilimab v2_axatilimab kel_axatilimab ada_effect_coefficient_k_ada_axatilimab bodyweight_on_vd_axatilimab vmax_axatilimab"></div>
 
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
-| Volume of distribution (Vd), L | V | 1.52 | L | 3.38 (3.59% RSE) |
-| Clearance (CL), L/h | CL | 8.3 | L/h | 0.006 (0.008% RSE) |
-| Intercompartmental CL (Q), L/h | Q | 2.6 | L/h |  |
-| Volume of distribution in the peripheral compartment (Vp), L | V2 | 1.8 | L | 2.55 (2.74% RSE) |
-| Dissociation constant of axatilimab/CSF‐1R complex (Kd PK ), nM | KD | 0.264 |  | 1.1 (1.11% RSE) |
-| Baseline NCMC concentration (BLNCMC), cells/μL | C0 | 5.9 |  |  |
-| CSF‐1R–independent CSF‐1 elimination rate (kdegCSF1), 1/h | kel | 3.32 | 1/h | 0.002 (0.002% RSE) |
-| ada_effect_coefficient_k_ada | ada_effect_coefficient_k_ada | 3.52 |  |  |
-| Maximum rate of NCMC‐dependent elimination of AST (V max AST NCMC), 1/h | Vmax | 5.16 | 1/h | 0.25 (0.329% RSE) |
-| bodyweight_on_vd | bodyweight_on_vd | 7.8 |  |  |
+| Volume of distribution (Vd), L | V | 3.48 | L | 3.38 (3.59% RSE) |
+| Clearance (CL), L/h | CL | 0.007 | L/h | 0.006 (0.008% RSE) |
+| Intercompartmental CL (Q), L/h | Q | 0.015 | L/h | 0.014 (0.015% RSE) |
+| Volume of distribution in the peripheral compartment (Vp), L | V2 | 2.64 | L | 2.55 (2.74% RSE) |
+| CSF‐1R–independent CSF‐1 elimination rate (kdegCSF1), 1/h | kel | 0.002 | 1/h | 0.002 (0.002% RSE) |
+| ada_effect_coefficient_k_ada | ada_effect_coefficient_k_ada | 0.489 |  |  |
+| bodyweight_on_vd | bodyweight_on_vd | 0.7 |  |  |
+| V max | Vmax | 0.289 |  | 0.25 (0.329% RSE) |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_axatilimab/Axatilimab_Yang2025_reference/Axatilimab_Yang2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -53,15 +51,15 @@ Yang YO, Sokolov V, Volkova A, Liu X, Leon C, Kosinsky Y et al. Semimechanistic 
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
-<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated (param-derived)</span></td><td>A model built from values the paper reported (a non-compartmental analysis, a review's typical values), not one it fitted: it runs and no check contradicts it, but it is not the paper's model. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q66 unit 1/h (1 / [time]) vs [mass] / [time]; c8 unreachable/orphan compartment or unlinked metabolite.**
+**C8 unreachable/orphan compartment or unlinked metabolite; parameter(s) whose unit cannot belong to their code left out: 'Elimination rates of the CSF‐1 and axatilimab complexes with CSF‐1R (V max), nM/h' 0.37 nM/h ≠ Q66; 'Dissociation constant of axatilimab/CSF‐1R complex (Kd PK ), nM' 1.11 nM ≠ Q331; 'Maximum rate of NCMC‐dependent elimination of AST (V max AST NCMC), 1/h' 0.011 1/h ≠ Q66.**
 
-A reported unit could not be converted (Vmax), so that value has no SI equivalent. Extracted — axatilimab: V 1.52 L, CL 8.3 L/h, Q 2.6 L/h, V2 1.8 L, KD 0.264, C0 5.9, kel 3.32 1/h, Vmax 5.16 1/h.
+Extracted — axatilimab: V 3.48 L, CL 0.007 L/h, Q 0.015 L/h, V2 2.64 L, kel 0.002 1/h, Vmax 0.289.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has axatilimab → csf-1 (interconversion); csf-1 → ncmcs (interconversion); ncmcs → ast (interconversion) …, the second reading none; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -71,16 +69,14 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source | IIV |
 |---|---|---|---|---|---|---|---|---|---|
-| Volume of distribution (Vd), L | `Q61` · V | 1.52 | L | 0.00152 | m3 | l | llm_confirmed (0.6) | cpt3503-tbl-0001:row2:col1, cpt3503-tbl-0001:row2:col2 | 3.38 (3.59% RSE) |
-| Clearance (CL), L/h | `Q22` · CL | 8.3 | L/h | 2.306e-06 | m3/s | l/h | space_fold (0.95) | cpt3503-tbl-0001:row3:col1, cpt3503-tbl-0001:row3:col2 | 0.006 (0.008% RSE) |
-| Intercompartmental CL (Q), L/h | `Q30` · Q | 2.6 | L/h | 7.222e-07 | m3/s | l/h | llm_corrected (0.6) | cpt3503-tbl-0001:row4:col1, cpt3503-tbl-0001:row4:col2 |  |
-| Volume of distribution in the peripheral compartment (Vp), L | `Q64` · V2 | 1.8 | L | 0.0018 | m3 | l | boundary_compartment (0.9) | cpt3503-tbl-0001:row5:col1, cpt3503-tbl-0001:row5:col2 | 2.55 (2.74% RSE) |
-| Dissociation constant of axatilimab/CSF‐1R complex (Kd PK ), nM | `Q331` · KD | 0.264 |  |  |  |  | llm_confirmed (0.6) | cpt3503-tbl-0001:row7:col1, cpt3503-tbl-0001:row7:col2 | 1.1 (1.11% RSE) |
-| Baseline NCMC concentration (BLNCMC), cells/μL | `Q86` · C0 | 5.9 |  |  |  |  | llm_corrected (0.6) | cpt3503-tbl-0001:row10:col1, cpt3503-tbl-0001:row10:col2 |  |
-| CSF‐1R–independent CSF‐1 elimination rate (kdegCSF1), 1/h | `Q47` · kel | 3.32 | 1/h | 0.0009222 | 1/s | 1/h | llm_confirmed (0.6) | cpt3503-tbl-0001:row11:col1, cpt3503-tbl-0001:row11:col2 | 0.002 (0.002% RSE) |
-| ada_effect_coefficient_k_ada | `Q900` · ada_effect_coefficient_k_ada | 3.52 |  |  |  |  |  | cpt3503-tbl-0001:row13:col1, cpt3503-tbl-0001:row13:col2 |  |
-| Maximum rate of NCMC‐dependent elimination of AST (V max AST NCMC), 1/h | `Q66` · Vmax | 5.16 | 1/h |  |  | 1/h | llm (0.6) | cpt3503-tbl-0001:row15:col1, cpt3503-tbl-0001:row15:col2 | 0.25 (0.329% RSE) |
-| bodyweight_on_vd | `Q900` · bodyweight_on_vd | 7.8 |  |  |  |  |  | cpt3503-tbl-0001:row23:col1, cpt3503-tbl-0001:row23:col2 |  |
+| Volume of distribution (Vd), L | `Q61` · V | 3.48 | L | 0.00348 | m3 | l | llm_confirmed (0.6) | cpt3503-tbl-0001:row2:col1, cpt3503-tbl-0001:row2:col2 | 3.38 (3.59% RSE) |
+| Clearance (CL), L/h | `Q22` · CL | 0.007 | L/h | 1.944e-09 | m3/s | l/h | space_fold (0.95) | cpt3503-tbl-0001:row3:col1, cpt3503-tbl-0001:row3:col2 | 0.006 (0.008% RSE) |
+| Intercompartmental CL (Q), L/h | `Q30` · Q | 0.015 | L/h | 4.167e-09 | m3/s | l/h | llm_corrected (0.6) | cpt3503-tbl-0001:row4:col1, cpt3503-tbl-0001:row4:col2 | 0.014 (0.015% RSE) |
+| Volume of distribution in the peripheral compartment (Vp), L | `Q64` · V2 | 2.64 | L | 0.00264 | m3 | l | boundary_compartment (0.9) | cpt3503-tbl-0001:row5:col1, cpt3503-tbl-0001:row5:col2 | 2.55 (2.74% RSE) |
+| CSF‐1R–independent CSF‐1 elimination rate (kdegCSF1), 1/h | `Q47` · kel | 0.002 | 1/h | 5.556e-07 | 1/s | 1/h | llm_confirmed (0.6) | cpt3503-tbl-0001:row11:col1, cpt3503-tbl-0001:row11:col2 | 0.002 (0.002% RSE) |
+| ada_effect_coefficient_k_ada | `Q900` · ada_effect_coefficient_k_ada | 0.489 |  |  |  |  |  | cpt3503-tbl-0001:row13:col1, cpt3503-tbl-0001:row13:col2 |  |
+| bodyweight_on_vd | `Q900` · bodyweight_on_vd | 0.7 |  |  |  |  |  | cpt3503-tbl-0001:row23:col1, cpt3503-tbl-0001:row23:col2 |  |
+| V max | `Q66` · Vmax | 0.289 |  |  |  |  | special_case (0.95) | cpt3503-tbl-0001:row32:col1, cpt3503-tbl-0001:row32:col2 | 0.25 (0.329% RSE) |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -129,37 +125,39 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - table section residual_error: 'b NCMC, −' routed out of structural estimates ('Residual error model, unit')
 - table section residual_error: 'b AST, −' routed out of structural estimates ('Residual error model, unit')
 - table section residual_error: 'b CPK, −' routed out of structural estimates ('Residual error model, unit')
-- dropped unlinked row (NIL): 'Elimination rates of the CSF‐1 and axatilimab complexes with CSF‐1R (V max), nM/h' — extend the ontology if this is a real PK parameter (source ['cpt3503-tbl-0001:row6:col1', 'cpt3503-tbl-0001:row6:col2'])
+- unit_dimension_mismatch: 'Elimination rates of the CSF‐1 and axatilimab complexes with CSF‐1R (V max), nM/h' → Q66 (unit '[substance] / [length] ** 3 / [time]' vs ontology '[mass] / [time]') — route to review
+- 'Elimination rates of the CSF‐1 and axatilimab complexes with CSF‐1R (V max), nM/h' left out of the parameters: its unit 'nM/h' cannot be Q66 (Vmax) — see dimension_conflicts
+- unit_dimension_mismatch: 'Dissociation constant of axatilimab/CSF‐1R complex (Kd PK ), nM' → Q331 (unit '[substance] / [length] ** 3' vs ontology '[mass] / [length] ** 3') — route to review
+- 'Dissociation constant of axatilimab/CSF‐1R complex (Kd PK ), nM' left out of the parameters: its unit 'nM' cannot be Q331 (KD) — see dimension_conflicts
 - dropped PD-category row 'Hill coefficient (Nh), −' → Q325 (Hill, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['cpt3503-tbl-0001:row8:col1', 'cpt3503-tbl-0001:row8:col2'])
 - dropped PD-category row 'Baseline CSF‐1 concentration (BLCSF1), nM' → Q324 (E0, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['cpt3503-tbl-0001:row9:col1', 'cpt3503-tbl-0001:row9:col2'])
-- dropped duplicate Q47 ('NCMC elimination rate (kdegNCMC), 1/h', value '6.46') — already have one for this compound
-- covariate level 'ADA effect coefficient (k ada), −' → Q900:ada_effect_coefficient_k_ada = 3.52 (linear_fractional on Q22)
+- dropped PD-category row 'Baseline NCMC concentration (BLNCMC), cells/μL' → Q324 (E0, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['cpt3503-tbl-0001:row10:col1', 'cpt3503-tbl-0001:row10:col2'])
+- dropped duplicate Q47 ('NCMC elimination rate (kdegNCMC), 1/h', value '0.021') — already have one for this compound
+- covariate level 'ADA effect coefficient (k ada), −' → Q900:ada_effect_coefficient_k_ada = 0.489 (linear_fractional on Q22)
 - dropped PD-category row 'Baseline AST concentration (BLAST), U/L' → Q324 (E0, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['cpt3503-tbl-0001:row14:col1', 'cpt3503-tbl-0001:row14:col2'])
-- unit_dimension_mismatch: 'Maximum rate of NCMC‐dependent elimination of AST (V max AST NCMC), 1/h' → Q66 (unit '1 / [time]' vs ontology '[length] ** 3') — route to review
-- dropped duplicate Q47 ('AST elimination rate (kdegAST), 1/h', value '5.84') — already have one for this compound
+- unit_dimension_mismatch: 'Maximum rate of NCMC‐dependent elimination of AST (V max AST NCMC), 1/h' → Q66 (unit '1 / [time]' vs ontology '[mass] / [time]') — route to review
+- 'Maximum rate of NCMC‐dependent elimination of AST (V max AST NCMC), 1/h' left out of the parameters: its unit '1/h' cannot be Q66 (Vmax) — see dimension_conflicts
+- dropped duplicate Q47 ('AST elimination rate (kdegAST), 1/h', value '0.002') — already have one for this compound
 - dropped PD-category row 'NCMC concentration resulting in 50% of maximum rate of NCMC‐dependent elimination of AST (EC50 AST NCMC), cells/μL' → Q321 (EC50, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['cpt3503-tbl-0001:row17:col1', 'cpt3503-tbl-0001:row17:col2'])
-- dropped PD-category row 'Baseline CPK concentration (BLCPK), U/L' → Q324 (E0, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['cpt3503-tbl-0001:row18:col1', 'cpt3503-tbl-0001:row18:col2'])
-- unit_dimension_mismatch: 'Maximum rate of NCMC‐dependent elimination of CPK (V max CPK NCMC), 1/h' → Q66 (unit '1 / [time]' vs ontology '[length] ** 3') — route to review
-- dropped duplicate Q66 ('Maximum rate of NCMC‐dependent elimination of CPK (V max CPK NCMC), 1/h', value '3.38') — already have one for this compound
-- dropped duplicate Q47 ('CPK elimination rate (kdegCPK), 1/h', value '6.19') — already have one for this compound
+- dropped unlinked row (NIL): 'Baseline CPK concentration (BLCPK), U/L' — extend the ontology if this is a real PK parameter (source ['cpt3503-tbl-0001:row18:col1', 'cpt3503-tbl-0001:row18:col2'])
+- unit_dimension_mismatch: 'Maximum rate of NCMC‐dependent elimination of CPK (V max CPK NCMC), 1/h' → Q66 (unit '1 / [time]' vs ontology '[mass] / [time]') — route to review
+- 'Maximum rate of NCMC‐dependent elimination of CPK (V max CPK NCMC), 1/h' left out of the parameters: its unit '1/h' cannot be Q66 (Vmax) — see dimension_conflicts
+- dropped duplicate Q47 ('CPK elimination rate (kdegCPK), 1/h', value '0.001') — already have one for this compound
 - dropped PD-category row 'NCMC concentration resulting in 50% of maximum rate of NCMC‐dependent elimination of CPK (EC50 CPK NCMC), cells/μL' → Q321 (EC50, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['cpt3503-tbl-0001:row21:col1', 'cpt3503-tbl-0001:row21:col2'])
-- covariate level 'Bodyweight on Vd' → Q900:bodyweight_on_vd = 7.8 (linear_fractional on Q22)
-- dropped unlinked row (NIL): 'CSF‐1 on CL' — extend the ontology if this is a real PK parameter (source ['cpt3503-tbl-0001:row24:col1', 'cpt3503-tbl-0001:row24:col2'])
+- covariate level 'Bodyweight on Vd' → Q900:bodyweight_on_vd = 0.7 (linear_fractional on Q22)
+- dropped duplicate Q22 ('CSF‐1 on CL', value '0.912') — already have one for this compound
 - dropped unlinked row (NIL): 'CSF‐1 on BLCSF1' — extend the ontology if this is a real PK parameter (source ['cpt3503-tbl-0001:row25:col1', 'cpt3503-tbl-0001:row25:col2'])
 - dropped unlinked row (NIL): 'Population with cancer on BLNCMC' — extend the ontology if this is a real PK parameter (source ['cpt3503-tbl-0001:row26:col1', 'cpt3503-tbl-0001:row26:col2'])
 - dropped unlinked row (NIL): 'Healthy population on BLNCMC' — extend the ontology if this is a real PK parameter (source ['cpt3503-tbl-0001:row27:col1', 'cpt3503-tbl-0001:row27:col2'])
 - dropped unlinked row (NIL): 'BLCPK on BLNCMC' — extend the ontology if this is a real PK parameter (source ['cpt3503-tbl-0001:row28:col1', 'cpt3503-tbl-0001:row28:col2'])
-- dropped duplicate Q61 ('Vd', value '5.2') — already have one for this compound
-- dropped duplicate Q22 ('CL', value '5.99') — already have one for this compound
-- dropped duplicate Q66 ('V max', value '6.92') — already have one for this compound
+- dropped duplicate Q61 ('Vd', value '0.235') — already have one for this compound
+- dropped duplicate Q22 ('CL', value '1.09') — already have one for this compound
 - dropped unlinked row (NIL): 'BLCSF1' — extend the ontology if this is a real PK parameter (source ['cpt3503-tbl-0001:row33:col1', 'cpt3503-tbl-0001:row33:col2'])
 - dropped unlinked row (NIL): 'BLNCMC' — extend the ontology if this is a real PK parameter (source ['cpt3503-tbl-0001:row34:col1', 'cpt3503-tbl-0001:row34:col2'])
 - dropped unlinked row (NIL): 'BLAST' — extend the ontology if this is a real PK parameter (source ['cpt3503-tbl-0001:row35:col1', 'cpt3503-tbl-0001:row35:col2'])
 - dropped unlinked row (NIL): 'BLCPK' — extend the ontology if this is a real PK parameter (source ['cpt3503-tbl-0001:row36:col1', 'cpt3503-tbl-0001:row36:col2'])
-- implicit units: 'Dissociation constant of axatilimab/CSF‐1R complex (Kd PK ), nM' — the LLM proposed 'nM', whose dimension does not fit Q331; left unset
-- implicit units: 'Baseline NCMC concentration (BLNCMC), cells/μL' — the LLM proposed 'cells/μL', whose dimension does not fit Q86; left unset
+- implicit units: 'V max' — the LLM proposed 'nM/h', whose dimension does not fit Q66; left unset
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=axatilimab
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - topology: transfer parameter unlinked (Q100) — add Kfm/formation-rate/rate-constant to the ontology; routing to review
 - status held at "Needs review" — not promoted
 - molar mass: none found for 'axatilimab' — its concentrations stay mass-only
@@ -203,7 +201,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 8 |  |
+| C0_has_structural_params | pass |  | 6 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C2_reference | pass |  |  |  |
@@ -212,14 +210,12 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q47 | pass | 1 / [time] |  | ['cpt3503-tbl-0001:row11:col1', 'cpt3503-tbl-0001:row11:col2'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['cpt3503-tbl-0001:row2:col1', 'cpt3503-tbl-0001:row2:col2'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['cpt3503-tbl-0001:row5:col1', 'cpt3503-tbl-0001:row5:col2'] |
-| C5_dimension_Q66 | fail | [mass] / [time] | 1/h (1 / [time]) | ['cpt3503-tbl-0001:row15:col1', 'cpt3503-tbl-0001:row15:col2'] |
-| C5_unit_missing_Q331 | fail | [mass] / [length] ** 3 |  | ['cpt3503-tbl-0001:row7:col1', 'cpt3503-tbl-0001:row7:col2'] |
-| C5_unit_missing_Q86 | fail | [mass] * [time] / [length] ** 3 |  | ['cpt3503-tbl-0001:row10:col1', 'cpt3503-tbl-0001:row10:col2'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 8.3 | ['cpt3503-tbl-0001:row3:col1', 'cpt3503-tbl-0001:row3:col2'] |
+| C5_unit_missing_Q66 | fail | [mass] / [time] |  | ['cpt3503-tbl-0001:row32:col1', 'cpt3503-tbl-0001:row32:col2'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.007 | ['cpt3503-tbl-0001:row3:col1', 'cpt3503-tbl-0001:row3:col2'] |
 | C8_topology | fail | ontology-linked transfer parameter on every edge | ['none', 'none', 'none', 'none'] |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 8.3 L/h | ['cpt3503-tbl-0001:row3:col1', 'cpt3503-tbl-0001:row3:col2'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 1.52 L | ['cpt3503-tbl-0001:row2:col1', 'cpt3503-tbl-0001:row2:col2'] |
-| C9_phys_window_Q64 | pass | volume within physiological range | 1.8 L | ['cpt3503-tbl-0001:row5:col1', 'cpt3503-tbl-0001:row5:col2'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.007 L/h | ['cpt3503-tbl-0001:row3:col1', 'cpt3503-tbl-0001:row3:col2'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 3.48 L | ['cpt3503-tbl-0001:row2:col1', 'cpt3503-tbl-0001:row2:col2'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 2.64 L | ['cpt3503-tbl-0001:row5:col1', 'cpt3503-tbl-0001:row5:col2'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Tributyltin body burden of 290 ng/g has a mass-per-mass unit that conflicts with the mass dimension assigned to this structural parameter.
 
 <div class="pk-model-meta" hidden drug="Tributyltin" model-id="Tributyltin_Undap2013_reference" status="rejected" stale="false" population="wharf roach (Ligia exotica Roux)" measured-compound="Tributyltin (TBT)" parameterization="mechanistic" topology="retention"></div>
 
@@ -50,7 +50,13 @@ Undap SL, Matsunaga S, Honda M, Sekiguchi T, Suzuki N, Khalil F et al. Accumulat
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+### Reviewer guidance
+
+**Tributyltin body burden of 290 ng/g has a mass-per-mass unit that conflicts with the mass dimension assigned to this structural parameter.**
+
+The record reports body burden as 290 ng/g, while the parameter’s assigned dimension is mass. The record was built from the abstract alone, so reported summary statistics stood in for a fitted model. Extracted — Tributyltin (TBT): body_burden 290 ng/g, t1/2z 4 d.
+
+<sub>reviewed by gpt-6-luna</sub>
 
 ### All parameter columns
 

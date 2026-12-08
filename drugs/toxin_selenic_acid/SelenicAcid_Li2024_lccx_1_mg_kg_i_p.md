@@ -35,11 +35,15 @@ Li C, Casillas-Espinosa PM, Saletti PG, Chi T, Yamakawa G, Silva J et al. Pharma
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_selenium auc_ratio_sodium_selenate auc_selenium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUCbrain (h × μg/mL) | AUCt | 180.4 | h × μg/mL |
 | AUCbrain/AUCplasma | AUC ratio | 1.026 |  |
 | AUCbrain (h × ng/mL) | AUC | 370.4 | h × ng/mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_selenic_acid/SelenicAcid_Li2024_lccx_1_mg_kg_i_p/SelenicAcid_Li2024_lccx_1_mg_kg_i_p_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -125,5 +129,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bselenic_acid%5D%20SelenicAcid_Li2024_lccx_1_mg_kg_i_p&body=Drug%3A%20selenic_acid%0ARecord%3A%20SelenicAcid_Li2024_lccx_1_mg_kg_i_p%0APaper%3A%20Li_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_selenic_acid/SelenicAcid_Li2024_lccx_1_mg_kg_i_p%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bselenic_acid%5D%20SelenicAcid_Li2024_lccx_1_mg_kg_i_p&amp;body=Drug%3A%20selenic_acid%0ARecord%3A%20SelenicAcid_Li2024_lccx_1_mg_kg_i_p%0APaper%3A%20Li_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_selenic_acid%2FSelenicAcid_Li2024_lccx_1_mg_kg_i_p%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-08 22:45 UTC</sub>

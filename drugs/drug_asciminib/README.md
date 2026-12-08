@@ -42,6 +42,27 @@ Asciminib is a protein kinase inhibitor used to treat chronic myeloid leukemia. 
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Combes_2022_BCR_ABL1](drugs/drug_asciminib/pd_Combes_2022_BCR_ABL1.md) | BCR::ABL1 transcript levels ← asciminib · disease-progression model | — | Combes FP et al., Exposure-Efficacy Analysis of Asciminib…, Clinical pharmacology and t… (2022) | [10.1002/cpt.2699](https://doi.org/10.1002/cpt.2699) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Combes_2022_BCR_ABL1_2](drugs/drug_asciminib/pd_Combes_2022_BCR_ABL1_2.md) | BCR::ABL1 transcript levels (T315I mutation subgroup) ← asciminib · direct Emax (saturable) effect | — | Combes FP et al., Exposure-Efficacy Analysis of Asciminib…, Clinical pharmacology and t… (2022) | [10.1002/cpt.2699](https://doi.org/10.1002/cpt.2699) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=asciminib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| metabolism | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | kidney | `UGT2B7` substrate | DrugBank actor |
+| metabolism | liver | `CYP2C19` inhibitor, `CYP2C9` inhibitor, `CYP3A4` inhibitor/substrate, `SLC22A1` inhibitor, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor, `UGT1A1` inhibitor, `UGT2B17` substrate, `UGT2B7` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inhibitor/substrate, `UGT1A1` inhibitor, `UGT2B17` substrate, `UGT2B7` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ABL1 (allosteric modulator), ABL1 (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -54,7 +75,7 @@ Asciminib is a protein kinase inhibitor used to treat chronic myeloid leukemia. 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 01:53 | 0:00 | 1/0/0 | 2/0/0 | 0/0/0 | 1,965/72 | einfracz / qwen3.8-27b | 2 | 1/1 | 2/0 | 0 |
+| 2026-12-07 07:58 | 0:01 | 1/0/0 | 2/0/0 | 0/0/0 | 1,738/86 | einfracz / qwen3.8-27b | 2 | 1/1 | 2/0 | 0 |
 
 ## Coverage
 
@@ -62,6 +83,16 @@ Asciminib is a protein kinase inhibitor used to treat chronic myeloid leukemia. 
 - **screened:** 1  ·  **relevant:** 1
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `LoisiosKonstantinidis_2023_PAGE.pdf` | Ioannis Loisios-Konstantinidis et al., Combining physiologically based pharmac…, PAGE (2023) | popPK | 8 |  |  | The paper describes a PBPK modeling and simulation study to inform pediatric dosing, but the extracted evidence contains no specific numeric PK parameter values (CL, V, t1/2, ka) for asciminib, only dosing recommendations and relative exposure predictions. |
+
+<sub>queue written 2026-12-07 07:58 UTC</sub>
 
 ## Screened and excluded
 
@@ -76,6 +107,8 @@ Asciminib is a protein kinase inhibitor used to treat chronic myeloid leukemia. 
 | PGx | Li_2022 | not_relevant | 2 | 5 | The paper reports population pharmacokinetics and identifies non-genetic covariates (weight, renal function), noting that T315I mutation status had no statistically significant impact on clearance. |
 | popPK | Li_2022_2 | relevant | 5 | 1 | The text describes a population PK model including clearance and absorption rate, but no numeric parameter values are present in the evidence. |
 | PGx | Li_2022_2 | not_relevant | 0 | 0 | The paper reports covariate analysis (body weight, aGFR, formulation) on PK parameters but contains no information regarding gene variants or genotypes. |
+| popPK | LoisiosKonstantinidis_2023_PAGE | irrelevant | 8 | 0 | The paper describes a PBPK modeling and simulation study to inform pediatric dosing, but the extracted evidence contains no specific numeric PK parameter values (CL, V, t1/2, ka) for asciminib, only dosing recommendations and relative exposure predictions. |
+| popPK | LoisiosKonstantinidis_2024_PAGE | irrelevant | 2 | 0 | The study is a PBPK simulation focusing on the interaction with cyclodextrins, and no standard quantitative disposition parameters (CL, V, Q, ka) for asciminib are explicitly reported in the evidence. |
 | popPK | Sy_2025 | irrelevant | 1 | 0 | The study analyzes the relationship between asciminib exposure (AUC, Cmin) and efficacy/safety, but it does not report the underlying pharmacokinetic disposition parameters (such as clearance, volume, or half-life) required for a PK model. |
 | PGx | Sy_2025 | not_relevant | 0 | 0 | The paper reports population exposure-response relationships but contains no pharmacogenomic data or gene variants. |
 | popPK | Sy_2025_2 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics and efficacy of nilotinib, with asciminib mentioned only in the conclusion as a potential candidate for future extrapolation. |

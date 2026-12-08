@@ -31,6 +31,8 @@ Kharidia J, Howgate EM, Laffont CM, Liu Y, Young MA. Evaluation of Drug-Drug Int
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="mw_buprenorphine fu_buprenorphine kp_buprenorphine fab_buprenorphine kabs_buprenorphine tlag_buprenorphine vss_buprenorphine cl_buprenorphine clint_buprenorphine clb_buprenorphine cmax_buprenorphine auc_buprenorphine theta_clint_cyp3a4_buprenorphine theta_clint_ugt1a1_buprenorphine v_buprenorphine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Molecular weight | MW | 467.64 | g/mol |
@@ -48,6 +50,8 @@ Kharidia J, Howgate EM, Laffont CM, Liu Y, Young MA. Evaluation of Drug-Drug Int
 | theta_clint_cyp3a4 | theta_clint_cyp3a4 | 472 |  |
 | theta_clint_ugt1a1 | theta_clint_ugt1a1 | 341 |  |
 | plasma volume | V | 1.0 | mL |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_buprenorphine/Buprenorphine_Kharidia2021_value_a/Buprenorphine_Kharidia2021_value_a_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -177,5 +181,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbuprenorphine%5D%20Buprenorphine_Kharidia2021_value_a&body=Drug%3A%20buprenorphine%0ARecord%3A%20Buprenorphine_Kharidia2021_value_a%0APaper%3A%20Kharidia_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_buprenorphine/Buprenorphine_Kharidia2021_value_a%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbuprenorphine%5D%20Buprenorphine_Kharidia2021_value_a&amp;body=Drug%3A%20buprenorphine%0ARecord%3A%20Buprenorphine_Kharidia2021_value_a%0APaper%3A%20Kharidia_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_buprenorphine%2FBuprenorphine_Kharidia2021_value_a%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 13:30 UTC</sub>

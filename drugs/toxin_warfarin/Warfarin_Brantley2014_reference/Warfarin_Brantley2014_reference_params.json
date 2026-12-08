@@ -12,6 +12,30 @@
  "paper_doses_mg": [
   480.0
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Brantley_2014:other_prose",
+    "value_si": 30.0
+   },
+   {
+    "source": "Brantley_2014:other_prose",
+    "value_si": 6.0
+   },
+   {
+    "source": "Brantley_2014:other_prose",
+    "value_si": 2.0
+   },
+   {
+    "source": "Brantley_2014:other_prose",
+    "value_si": 17.0
+   },
+   {
+    "source": "Brantley_2014:other_prose",
+    "value_si": 20.0
+   }
+  ]
+ },
  "parameters": {
   "A[1]": 1.0,
   "MM": 0.308333,

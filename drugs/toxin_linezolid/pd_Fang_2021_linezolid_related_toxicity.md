@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> Linezolid plasma concentrations (Cmin and AUC0-24) drive the binary probability of linezolid-related toxicity via a logistic regression model rather than a mechanistic pharmacodynamic function. Key exposure thresholds independently associated with increased toxicity include Cmin ≥6.9 mg/L at day 2 and steady state, and AUC0-24 ≥163 mg h/L at day 1, ≥207 mg h/L at day 2, and ≥210 mg h/L at steady state.
+> The paper does not provide a mechanistic pharmacodynamic model (e.g., Emax or indirect response) but identifies exposure thresholds for linezolid-related toxicity using classification and regression tree (CART) analysis. Key exposure thresholds associated with increased toxicity risk include Cmin ≥ 6.9 mg/L at day 2 and steady state, AUC0-24 ≥ 163 mg h/L on day 1, AUC0-24 ≥ 207 mg h/L on day 2, and AUC0-24 ≥ 210 mg h/L at steady state.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Fang_2021`
 - **model family:** `categorical`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blinezolid%5D%20pd_Fang_2021_linezolid_related_toxicity&body=Drug%3A%20linezolid%0ARecord%3A%20pd_Fang_2021_linezolid_related_toxicity%0APaper%3A%20Fang_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_linezolid/pd_Fang_2021_linezolid_related_toxicity%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blinezolid%5D%20pd_Fang_2021_linezolid_related_toxicity&amp;body=Drug%3A%20linezolid%0ARecord%3A%20pd_Fang_2021_linezolid_related_toxicity%0APaper%3A%20Fang_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_linezolid%2Fpd_Fang_2021_linezolid_related_toxicity%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Linezolid](drugs/toxin_linezolid/)</sub>

@@ -6,9 +6,9 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q30 unit L⁻¹ (1 / [length] ** 3) vs [length] ** 3 / [time].
+> C8 unreachable/orphan compartment or unlinked metabolite; parameter(s) whose unit cannot belong to their code left out: 'Q (L⁻¹)' 74.6 L⁻¹ ≠ Q30.
 
-<div class="pk-model-meta" hidden drug="ramipril" model-id="Ramipril_Trobec2024_reference" status="rejected" stale="false" population="patients with chronic heart failure" measured-compound="ramipril" parameterization="apparent" topology="parent_metabolite"></div>
+<div class="pk-model-meta" hidden drug="ramipril" model-id="Ramipril_Trobec2024_reference" status="rejected" stale="false" population="patients with chronic heart failure" measured-compound="ramipril" parameterization="mechanistic" topology="parent_metabolite"></div>
 
 ## Citation
 Trobec KČ, Grabnar I, Trontelj J, Lainščak M, Kos MK. Population pharmacokinetics of ramipril in patients with chronic heart failure: A real-world longitudinal study. Acta pharmaceutica (Zagreb, Croatia) 74(2):315–328 (2024).
@@ -23,14 +23,14 @@ Trobec KČ, Grabnar I, Trontelj J, Lainščak M, Kos MK. Population pharmacokine
 ## Model
 
 **Structure:** parent + metabolite; no model was built for this record.  
-**Parameterization:** CLm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 8 extracted, plus 1 covariate effect.  
+**Parameterization:** mechanistic.  
+**Parameters:** 6 extracted, plus 1 covariate effect.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_ramipril cl_ramipril v1_ramipril v2_ramipril q_ramipril cl_ramiprilat v_ramiprilat clm_f_ramiprilat theta_cl_age_ramipril"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_ramipril cl_ramipril v1_ramipril v2_ramipril cl_ramiprilat v_ramiprilat a_effect_of_age_on_cl_ramipril"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
@@ -38,11 +38,9 @@ Trobec KČ, Grabnar I, Trontelj J, Lainščak M, Kos MK. Population pharmacokine
 | CL (L h⁻¹) | CL | 194 | L h⁻¹ | 6 |
 | V1 (L) | V1 | 52.3 | L | 9 |
 | V2 (L) | V2 | 442 | L | 8 |
-| Q (L⁻¹) | Q | 74.6 | L⁻¹ | 7 |
 | CLm (L h⁻¹) | CL | 11.4 | L h⁻¹ | 6 |
 | Vm (L) | V | 91.0 | L | 10 |
-| b Effect of MDRD4 on CLm | CLm/F | 0.00988 |  | 20 |
-| theta_cl_age | theta_cl_age | -1.46 |  | 39 |
+| a_effect_of_age_on_cl | a_effect_of_age_on_cl | -1.46 |  | 39 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ramipril/Ramipril_Trobec2024_reference/Ramipril_Trobec2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,9 +56,9 @@ Trobec KČ, Grabnar I, Trontelj J, Lainščak M, Kos MK. Population pharmacokine
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q30 unit L⁻¹ (1 / [length] ** 3) vs [length] ** 3 / [time].**
+**C8 unreachable/orphan compartment or unlinked metabolite; parameter(s) whose unit cannot belong to their code left out: 'Q (L⁻¹)' 74.6 L⁻¹ ≠ Q30.**
 
-A reported unit could not be converted (Q), so that value has no SI equivalent. Extracted — ramipril: kabs 1.8 h⁻¹, CL 194 L h⁻¹, V1 52.3 L, V2 442 L, Q 74.6 L⁻¹; ramiprilat: CL 11.4 L h⁻¹, V 91 L, CLm/F 0.00988.
+Extracted — ramipril: kabs 1.8 h⁻¹, CL 194 L h⁻¹, V1 52.3 L, V2 442 L; ramiprilat: CL 11.4 L h⁻¹, V 91 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ramipril, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -74,11 +72,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | CL (L h⁻¹) | `Q22` · CL | 194 | L h⁻¹ | 5.389e-05 | m3/s | l/h | 6 | exact (1) | Trobec_2024_table_p9_1:row1:col1, Trobec_2024_table_p9_1:row1:col2, Trobec_2024_table_p9_1:row1:col3 |
 | V1 (L) | `Q63` · V1 | 52.3 | L | 0.0523 | m3 | l | 9 | exact (1) | Trobec_2024_table_p9_1:row2:col1, Trobec_2024_table_p9_1:row2:col2, Trobec_2024_table_p9_1:row2:col3 |
 | V2 (L) | `Q64` · V2 | 442 | L | 0.442 | m3 | l | 8 | exact (1) | Trobec_2024_table_p9_1:row3:col1, Trobec_2024_table_p9_1:row3:col2, Trobec_2024_table_p9_1:row3:col3 |
-| Q (L⁻¹) | `Q30` · Q | 74.6 | L⁻¹ |  |  | 1/l | 7 | exact (1) | Trobec_2024_table_p9_1:row4:col1, Trobec_2024_table_p9_1:row4:col2, Trobec_2024_table_p9_1:row4:col3 |
 | CLm (L h⁻¹) | `Q22` · CL | 11.4 | L h⁻¹ | 3.167e-06 | m3/s | l/h | 6 | exact (1) | Trobec_2024_table_p9_1:row5:col1, Trobec_2024_table_p9_1:row5:col2, Trobec_2024_table_p9_1:row5:col3 |
 | Vm (L) | `Q61` · V | 91.0 | L | 0.091 | m3 | l | 10 | exact (1) | Trobec_2024_table_p9_1:row6:col1, Trobec_2024_table_p9_1:row6:col2, Trobec_2024_table_p9_1:row6:col3 |
-| b Effect of MDRD4 on CLm | `Q351` · CLm/F | 0.00988 |  |  |  |  | 20 | llm_confirmed (0.6) | Trobec_2024_table_p9_1:row9:col1, Trobec_2024_table_p9_1:row9:col2, Trobec_2024_table_p9_1:row9:col3 |
-| theta_cl_age | `Q900` · theta_cl_age | -1.46 |  |  |  |  | 39 |  | Trobec_2024_table_p9_1:row7:col1, Trobec_2024_table_p9_1:row7:col2, Trobec_2024_table_p9_1:row7:col3 |
+| a_effect_of_age_on_cl | `Q900` · a_effect_of_age_on_cl | -1.46 |  |  |  |  | 39 |  | Trobec_2024_table_p9_1:row7:col1, Trobec_2024_table_p9_1:row7:col2, Trobec_2024_table_p9_1:row7:col3 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -89,16 +85,19 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 **Interpretation flags:**
 - unit_dimension_mismatch: 'Q (L⁻¹)' → Q30 (unit '1 / [length] ** 3' vs ontology '[length] ** 3 / [time]') — route to review
-- dropped duplicate Q22 ('a Effect of DD on CL', value '0.204') — already have one for this compound
-- dropped duplicate Q351 ('b Effect of DD on CLm', value '0.279') — already have one for this compound
+- 'Q (L⁻¹)' left out of the parameters: its unit 'L⁻¹' cannot be Q30 (Q) — see dimension_conflicts
+- covariate level 'a Effect of age on CL' → Q900:a_effect_of_age_on_cl = -1.46 (linear_fractional on Q22)
+- dropped unlinked row (NIL): 'a Effect of DD on CL' — extend the ontology if this is a real PK parameter (source ['Trobec_2024_table_p9_1:row8:col1', 'Trobec_2024_table_p9_1:row8:col2', 'Trobec_2024_table_p9_1:row8:col3'])
+- dropped unlinked row (NIL): 'b Effect of MDRD4 on CLm' — extend the ontology if this is a real PK parameter (source ['Trobec_2024_table_p9_1:row9:col1', 'Trobec_2024_table_p9_1:row9:col2', 'Trobec_2024_table_p9_1:row9:col3'])
+- dropped unlinked row (NIL): 'b Effect of DD on CLm' — extend the ontology if this is a real PK parameter (source ['Trobec_2024_table_p9_1:row10:col1', 'Trobec_2024_table_p9_1:row10:col2', 'Trobec_2024_table_p9_1:row10:col3'])
 - dropped unlinked row (NIL): 'Proportional (%)' — extend the ontology if this is a real PK parameter (source ['Trobec_2024_table_p9_1:row19:col1', 'Trobec_2024_table_p9_1:row19:col2', 'Trobec_2024_table_p9_1:row19:col3'])
 - dropped unlinked row (NIL): 'Proportionalm (%)' — extend the ontology if this is a real PK parameter (source ['Trobec_2024_table_p9_1:row20:col1', 'Trobec_2024_table_p9_1:row20:col2', 'Trobec_2024_table_p9_1:row20:col3'])
 - metabolite volume: 'Vm (L)' Q63→Q61 for ramiprilat — it is 1-compartment, so its central volume is its only volume
-- apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=ramipril
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
+- apparent-by-design (ADVISORY, codes unchanged): extravascular dosing with no identifiable F, so these reported disposition parameters are likely apparent unless the model puts first-pass in its structure — Q22 (CL (L h⁻¹)); Q63 (V1 (L)); Q64 (V2 (L)); Q22 (CLm (L h⁻¹)); Q61 (Vm (L))
+- apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=ramipril
 - template fit: PK_3M_9C — formed from central; parent 2, metabolites [1]
-- status held at "Needs review" — not promoted
 - row roles (LLM): model_class=compartmental; 21/21 row label(s) assigned, 21 linked by role; re-tagged parent→ramiprilat ×20
+- skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
@@ -170,20 +169,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 8 |  |
+| C0_has_structural_params | pass |  | 6 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C2_reference | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Trobec_2024_table_p9_1:row1:col1', 'Trobec_2024_table_p9_1:row1:col2', 'Trobec_2024_table_p9_1:row1:col3'] |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Trobec_2024_table_p9_1:row5:col1', 'Trobec_2024_table_p9_1:row5:col2', 'Trobec_2024_table_p9_1:row5:col3'] |
-| C5_dimension_Q30 | fail | [length] ** 3 / [time] | L⁻¹ (1 / [length] ** 3) | ['Trobec_2024_table_p9_1:row4:col1', 'Trobec_2024_table_p9_1:row4:col2', 'Trobec_2024_table_p9_1:row4:col3'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Trobec_2024_table_p9_1:row0:col1', 'Trobec_2024_table_p9_1:row0:col2', 'Trobec_2024_table_p9_1:row0:col3'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Trobec_2024_table_p9_1:row6:col1', 'Trobec_2024_table_p9_1:row6:col2', 'Trobec_2024_table_p9_1:row6:col3'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Trobec_2024_table_p9_1:row2:col1', 'Trobec_2024_table_p9_1:row2:col2', 'Trobec_2024_table_p9_1:row2:col3'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Trobec_2024_table_p9_1:row3:col1', 'Trobec_2024_table_p9_1:row3:col2', 'Trobec_2024_table_p9_1:row3:col3'] |
-| C5_unit_missing_Q351 | fail | [length] ** 3 / [time] |  | ['Trobec_2024_table_p9_1:row9:col1', 'Trobec_2024_table_p9_1:row9:col2', 'Trobec_2024_table_p9_1:row9:col3'] |
-| C7_apparent_coherence | pass |  |  |  |
-| C8_topology | pass |  |  |  |
+| C6_cl_magnitude | fail | &lt;= 90.0 L/h | 194 | ['Trobec_2024_table_p9_1:row1:col1', 'Trobec_2024_table_p9_1:row1:col2', 'Trobec_2024_table_p9_1:row1:col3'] |
+| C8_topology | fail |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 194 L/h | ['Trobec_2024_table_p9_1:row1:col1', 'Trobec_2024_table_p9_1:row1:col2', 'Trobec_2024_table_p9_1:row1:col3'] |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 11.4 L/h | ['Trobec_2024_table_p9_1:row5:col1', 'Trobec_2024_table_p9_1:row5:col2', 'Trobec_2024_table_p9_1:row5:col3'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 91 L | ['Trobec_2024_table_p9_1:row6:col1', 'Trobec_2024_table_p9_1:row6:col2', 'Trobec_2024_table_p9_1:row6:col3'] |

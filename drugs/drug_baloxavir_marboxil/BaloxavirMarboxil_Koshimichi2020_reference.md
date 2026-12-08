@@ -5,11 +5,11 @@
 
 # baloxavir marboxil — `BaloxavirMarboxil_Koshimichi2020_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q49 unit liters/h ([length] ** 3 / [time]) vs 1 / [time].
+> parameter(s) whose unit cannot belong to their code left out: 'Ka (liters/h)' 1.03 liters/h ≠ Q49.
 
-<div class="pk-model-meta" hidden drug="baloxavir marboxil" model-id="BaloxavirMarboxil_Koshimichi2020_reference" status="rejected" stale="false" population="influenza patients including those at high risk of complications" measured-compound="baloxavir acid" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="baloxavir marboxil" model-id="BaloxavirMarboxil_Koshimichi2020_reference" status="needs_review" stale="false" population="influenza patients including those at high risk of complications" measured-compound="baloxavir acid" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Koshimichi H, Retout S, Cosson V, Duval V, De Buck S, Tsuda Y et al. Population Pharmacokinetics and Exposure-Response Relationships of Baloxavir Marboxil in Influenza Patients at High Risk of Complications. Antimicrobial agents and chemotherapy 64(7) (2020).
@@ -27,35 +27,34 @@ Koshimichi H, Retout S, Cosson V, Duval V, De Buck S, Tsuda Y et al. Population 
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** CLm/F, Q/F, Q2/F, V1/F, V2/F, V3/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 8 extracted, plus 5 covariate effects.  
+**Parameters:** 7 extracted, plus 5 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="clm_f_baloxavir_acid v1_f_baloxavir_acid q_f_baloxavir_acid v2_f_baloxavir_acid q2_f_baloxavir_acid v3_f_baloxavir_acid kabs_baloxavir_acid tlag_baloxavir_acid theta_cl_f_wt_baloxavir_acid theta_v1_f_wt_baloxavir_acid theta_cl_f_race_baloxavir_acid theta_v1_f_race_baloxavir_acid theta_kabs_gender_baloxavir_acid"></div>
+<div class="pk-prov-rows" hidden data-keys="clm_f_baloxavir_acid v1_f_baloxavir_acid q_f_baloxavir_acid v2_f_baloxavir_acid q2_f_baloxavir_acid v3_f_baloxavir_acid tlag_baloxavir_acid effect_of_body_wt_on_cl_f_q1_f_and_q2_f_baloxavir_acid effect_of_body_wt_on_vc_f_vp1_f_and_vp2_f_baloxavir_acid effect_of_race_asian_on_cl_f_baloxavir_acid effect_of_race_asian_on_vc_f_baloxavir_acid effect_of_gender_on_ka_baloxavir_acid"></div>
 
-| label | parameter | value | unit | IIV |
-|---|---|---|---|---|
-| CL/F (liters/h) | CLm/F | 10.4 | liters/h | 39.3 (None% RSE) |
-| Vc/F (liters) | V1/F | 528 | liters | 59.7 (None% RSE) |
-| Q1/F (liters/h) | Q/F | 10.3 | liters/h |  |
-| Vp1/F (liters) | V2/F | 130 | liters |  |
-| Q2/F (liters/h) | Q2/F | 1.25 | liters/h |  |
-| Vp2/F (liters) | V3/F | 131 | liters | 26.2 (None% RSE) |
-| Ka (liters/h) | kabs | 0.905 | liters/h |  |
-| Lag time (h) | tlag | 0.323 | h |  |
-| theta_cl_f_wt | theta_cl_f_wt | 0.278 |  |  |
-| theta_v1_f_wt | theta_v1_f_wt | 0.743 |  |  |
-| theta_cl_f_race | theta_cl_f_race | 0.495 |  |  |
-| theta_v1_f_race | theta_v1_f_race | 0.523 |  |  |
-| theta_kabs_gender | theta_kabs_gender | 0.566 |  |  |
+| label | parameter | value | unit |
+|---|---|---|---|
+| CL/F (liters/h) | CLm/F | 10.8 | liters/h |
+| Vc/F (liters) | V1/F | 565 | liters |
+| Q1/F (liters/h) | Q/F | 12.4 | liters/h |
+| Vp1/F (liters) | V2/F | 141 | liters |
+| Q2/F (liters/h) | Q2/F | 1.42 | liters/h |
+| Vp2/F (liters) | V3/F | 139 | liters |
+| Lag time (h) | tlag | 0.344 | h |
+| effect_of_body_wt_on_cl_f_q1_f_and_q2_f | effect_of_body_wt_on_cl_f_q1_f_and_q2_f | 0.363 |  |
+| effect_of_body_wt_on_vc_f_vp1_f_and_vp2_f | effect_of_body_wt_on_vc_f_vp1_f_and_vp2_f | 0.833 |  |
+| effect_of_race_asian_on_cl_f | effect_of_race_asian_on_cl_f | 0.519 |  |
+| effect_of_race_asian_on_vc_f | effect_of_race_asian_on_vc_f | 0.564 |  |
+| effect_of_gender_on_ka | effect_of_gender_on_ka | 0.679 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_baloxavir_marboxil/BaloxavirMarboxil_Koshimichi2020_reference/BaloxavirMarboxil_Koshimichi2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.85). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.85). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,9 +64,9 @@ Koshimichi H, Retout S, Cosson V, Duval V, De Buck S, Tsuda Y et al. Population 
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q49 unit liters/h ([length] ** 3 / [time]) vs 1 / [time].**
+**parameter(s) whose unit cannot belong to their code left out: 'Ka (liters/h)' 1.03 liters/h ≠ Q49.**
 
-A reported unit could not be converted (kabs), so that value has no SI equivalent. None of the extracted parameters is baloxavir marboxil's own; they describe baloxavir acid. Extracted — baloxavir acid: CLm/F 10.4 liters/h, V1/F 528 liters, Q/F 10.3 liters/h, V2/F 130 liters, Q2/F 1.25 liters/h, V3/F 131 liters, kabs 0.905 liters/h, tlag 0.323 h.
+None of the extracted parameters is baloxavir marboxil's own; they describe baloxavir acid. Extracted — baloxavir acid: CLm/F 10.8 liters/h, V1/F 565 liters, Q/F 12.4 liters/h, V2/F 141 liters, Q2/F 1.42 liters/h, V3/F 139 liters, tlag 0.344 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of theta_q76_wt: this record has none, the second reading 0.743; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -75,44 +74,53 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source | IIV |
-|---|---|---|---|---|---|---|---|---|---|
-| CL/F (liters/h) | `Q351` · CLm/F | 10.4 | liters/h | 2.889e-06 | m3/s | l/h | exact (1) | T2:row3:col1, T2:row3:col2, T2:row3:col3, T2:row3:col4 | 39.3 (None% RSE) |
-| Vc/F (liters) | `Q290` · V1/F | 528 | liters | 0.528 | m3 | l | exact (1) | T2:row4:col1, T2:row4:col2, T2:row4:col3, T2:row4:col4 | 59.7 (None% RSE) |
-| Q1/F (liters/h) | `Q69` · Q/F | 10.3 | liters/h | 2.861e-06 | m3/s | l/h | exact (1) | T2:row5:col1, T2:row5:col2, T2:row5:col3, T2:row5:col4 |  |
-| Vp1/F (liters) | `Q82` · V2/F | 130 | liters | 0.13 | m3 | l | exact (1) | T2:row6:col1, T2:row6:col2, T2:row6:col3, T2:row6:col4 |  |
-| Q2/F (liters/h) | `Q80` · Q2/F | 1.25 | liters/h | 3.472e-07 | m3/s | l/h | special_case (0.95) | T2:row7:col1, T2:row7:col2, T2:row7:col3, T2:row7:col4 |  |
-| Vp2/F (liters) | `Q78` · V3/F | 131 | liters | 0.131 | m3 | l | exact (1) | T2:row8:col1, T2:row8:col2, T2:row8:col3, T2:row8:col4 | 26.2 (None% RSE) |
-| Ka (liters/h) | `Q49` · kabs | 0.905 | liters/h |  |  | l/h | exact (1) | T2:row9:col1, T2:row9:col2, T2:row9:col3, T2:row9:col4 |  |
-| Lag time (h) | `Q83` · tlag | 0.323 | h | 1163 | s | h | exact (1) | T2:row10:col1, T2:row10:col2, T2:row10:col3, T2:row10:col4 |  |
-| theta_cl_f_wt | `Q900` · theta_cl_f_wt | 0.278 |  |  |  |  |  | T2:row11:col1, T2:row11:col2, T2:row11:col3, T2:row11:col4 |  |
-| theta_v1_f_wt | `Q900` · theta_v1_f_wt | 0.743 |  |  |  |  |  | T2:row12:col1, T2:row12:col2, T2:row12:col3, T2:row12:col4 |  |
-| theta_cl_f_race | `Q900` · theta_cl_f_race | 0.495 |  |  |  |  |  | T2:row13:col1, T2:row13:col2, T2:row13:col3, T2:row13:col4 |  |
-| theta_v1_f_race | `Q900` · theta_v1_f_race | 0.523 |  |  |  |  |  | T2:row14:col1, T2:row14:col2, T2:row14:col3, T2:row14:col4 |  |
-| theta_kabs_gender | `Q900` · theta_kabs_gender | 0.566 |  |  |  |  |  | T2:row15:col1, T2:row15:col2, T2:row15:col3, T2:row15:col4 |  |
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
+|---|---|---|---|---|---|---|---|---|
+| CL/F (liters/h) | `Q351` · CLm/F | 10.8 | liters/h | 3e-06 | m3/s | l/h | exact (1) | T2:row3:col1, T2:row3:col2, T2:row3:col3, T2:row3:col4 |
+| Vc/F (liters) | `Q290` · V1/F | 565 | liters | 0.565 | m3 | l | exact (1) | T2:row4:col1, T2:row4:col2, T2:row4:col3, T2:row4:col4 |
+| Q1/F (liters/h) | `Q69` · Q/F | 12.4 | liters/h | 3.444e-06 | m3/s | l/h | exact (1) | T2:row5:col1, T2:row5:col2, T2:row5:col3, T2:row5:col4 |
+| Vp1/F (liters) | `Q82` · V2/F | 141 | liters | 0.141 | m3 | l | exact (1) | T2:row6:col1, T2:row6:col2, T2:row6:col3, T2:row6:col4 |
+| Q2/F (liters/h) | `Q80` · Q2/F | 1.42 | liters/h | 3.944e-07 | m3/s | l/h | special_case (0.95) | T2:row7:col1, T2:row7:col2, T2:row7:col3, T2:row7:col4 |
+| Vp2/F (liters) | `Q78` · V3/F | 139 | liters | 0.139 | m3 | l | exact (1) | T2:row8:col1, T2:row8:col2, T2:row8:col3, T2:row8:col4 |
+| Lag time (h) | `Q83` · tlag | 0.344 | h | 1238 | s | h | exact (1) | T2:row10:col1, T2:row10:col2, T2:row10:col3, T2:row10:col4 |
+| effect_of_body_wt_on_cl_f_q1_f_and_q2_f | `Q900` · effect_of_body_wt_on_cl_f_q1_f_and_q2_f | 0.363 |  |  |  |  |  | T2:row11:col1, T2:row11:col2, T2:row11:col3, T2:row11:col4 |
+| effect_of_body_wt_on_vc_f_vp1_f_and_vp2_f | `Q900` · effect_of_body_wt_on_vc_f_vp1_f_and_vp2_f | 0.833 |  |  |  |  |  | T2:row12:col1, T2:row12:col2, T2:row12:col3, T2:row12:col4 |
+| effect_of_race_asian_on_cl_f | `Q900` · effect_of_race_asian_on_cl_f | 0.519 |  |  |  |  |  | T2:row13:col1, T2:row13:col2, T2:row13:col3, T2:row13:col4 |
+| effect_of_race_asian_on_vc_f | `Q900` · effect_of_race_asian_on_vc_f | 0.564 |  |  |  |  |  | T2:row14:col1, T2:row14:col2, T2:row14:col3, T2:row14:col4 |
+| effect_of_gender_on_ka | `Q900` · effect_of_gender_on_ka | 0.679 |  |  |  |  |  | T2:row15:col1, T2:row15:col2, T2:row15:col3, T2:row15:col4 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><td><code>IIV</code></td><td>Reported interindividual variability.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - unit_dimension_mismatch: 'Ka (liters/h)' → Q49 (unit '[length] ** 3 / [time]' vs ontology '1 / [time]') — route to review
+- 'Ka (liters/h)' left out of the parameters: its unit 'liters/h' cannot be Q49 (kabs) — see dimension_conflicts
+- covariate level 'Effect of body wt on CL/F, Q1/F, and Q2/F' → Q900:effect_of_body_wt_on_cl_f_q1_f_and_q2_f = 0.363 (linear_fractional on Q27)
+- covariate level 'Effect of body wt on Vc/F, Vp1/F, and Vp2/F' → Q900:effect_of_body_wt_on_vc_f_vp1_f_and_vp2_f = 0.833 (linear_fractional on Q27)
+- covariate level 'Effect of race (Asian) on CL/F' → Q900:effect_of_race_asian_on_cl_f = 0.519 (linear_fractional on Q27)
+- covariate level 'Effect of race (Asian) on Vc/F' → Q900:effect_of_race_asian_on_vc_f = 0.564 (linear_fractional on Q27)
+- covariate level 'Effect of gender on Ka' → Q900:effect_of_gender_on_ka = 0.679 (linear_fractional on Q27)
 - NIL: refused to back-fill base 'CL/F' from footnote/prose loose number None (source ['T2:footnote']); the table cell was unparseable — needs review
 - NIL: refused to back-fill base 'Q/F' from footnote/prose loose number None (source ['T2:footnote']); the table cell was unparseable — needs review
+- NIL: refused to back-fill base 'Q2/F' from footnote/prose loose number None (source ['T2:footnote']); the table cell was unparseable — needs review
 - NIL: refused to back-fill base 'V1/F' from footnote/prose loose number None (source ['T2:footnote']); the table cell was unparseable — needs review
+- NIL: refused to back-fill base 'V2/F' from footnote/prose loose number None (source ['T2:footnote']); the table cell was unparseable — needs review
 - NIL: refused to back-fill base 'V3/F' from footnote/prose loose number None (source ['T2:footnote']); the table cell was unparseable — needs review
 - NIL: refused to back-fill base 'kabs' from footnote/prose loose number None (source ['T2:footnote']); the table cell was unparseable — needs review
 - NIL: refused to back-fill base 'NIL' from footnote/prose loose number None (source ['T2:footnote']); the table cell was unparseable — needs review
 - metabolite baloxavir acid: Q27→Q351 — only the metabolite is measured and fm is not identifiable, so its CL/V are apparent (fm-divided)
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=baloxavir acid
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - template fit: none — only the metabolite is modelled — no parent compartment
 - structure disagreement: deterministic 1C vs LLM 3C — review compartment count
-- status held at "Needs review" — not promoted
-- row roles (LLM): model_class=compartmental; 29/29 row label(s) assigned, 32 linked by role
+- row roles: 5 per-group rows of baloxavir acid covariate_effect but 0 reference group(s) — kept as printed
+- row roles (LLM): model_class=compartmental; 29/29 row label(s) assigned, 39 linked by role
+- molar mass: PubChem entry choice failed (JSONDecodeError)
+- molar mass: none of 4 PubChem candidate(s) is 'baloxavir acid' (LLM) — left in mass units
+- molar mass: none found for 'baloxavir acid' — its concentrations stay mass-only
 - review gap-fill skipped: this record measures 'baloxavir acid', not baloxavir_marboxil — the review values are the parent's
 
 **Extraction notes:**
@@ -147,13 +155,11 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 8 |  |
+| C0_has_structural_params | pass |  | 7 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C2_reference | pass |  |  |  |
 | C5_dimension_Q290 | pass | [length] ** 3 |  | ['T2:row4:col1', 'T2:row4:col2', 'T2:row4:col3', 'T2:row4:col4'] |
 | C5_dimension_Q351 | pass | [length] ** 3 / [time] |  | ['T2:row3:col1', 'T2:row3:col2', 'T2:row3:col3', 'T2:row3:col4'] |
-| C5_dimension_Q49 | fail | 1 / [time] | liters/h ([length] ** 3 / [time]) | ['T2:row9:col1', 'T2:row9:col2', 'T2:row9:col3', 'T2:row9:col4'] |
 | C5_dimension_Q69 | pass | [length] ** 3 / [time] |  | ['T2:row5:col1', 'T2:row5:col2', 'T2:row5:col3', 'T2:row5:col4'] |
 | C5_dimension_Q78 | pass | [length] ** 3 |  | ['T2:row8:col1', 'T2:row8:col2', 'T2:row8:col3', 'T2:row8:col4'] |
 | C5_dimension_Q80 | pass | [length] ** 3 / [time] |  | ['T2:row7:col1', 'T2:row7:col2', 'T2:row7:col3', 'T2:row7:col4'] |
@@ -161,8 +167,8 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C5_dimension_Q83 | pass | [time] |  | ['T2:row10:col1', 'T2:row10:col2', 'T2:row10:col3', 'T2:row10:col4'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q290 | pass | volume within physiological range | 528 L | ['T2:row4:col1', 'T2:row4:col2', 'T2:row4:col3', 'T2:row4:col4'] |
-| C9_phys_window_Q82 | pass | volume within physiological range | 130 L | ['T2:row6:col1', 'T2:row6:col2', 'T2:row6:col3', 'T2:row6:col4'] |
+| C9_phys_window_Q290 | pass | volume within physiological range | 565 L | ['T2:row4:col1', 'T2:row4:col2', 'T2:row4:col3', 'T2:row4:col4'] |
+| C9_phys_window_Q82 | pass | volume within physiological range | 141 L | ['T2:row6:col1', 'T2:row6:col2', 'T2:row6:col3', 'T2:row6:col4'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -174,9 +180,20 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

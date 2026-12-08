@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (goat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">goat</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> AUC and Vss have no unit.
 
 <div class="pk-model-meta" hidden drug="Amitraz" model-id="Amitraz_Nanjundappa2021_reference" status="needs_review" stale="false" population="lactating does" measured-compound="Amitraz" parameterization="mechanistic" topology="1C"></div>
 
@@ -60,9 +60,13 @@ Nanjundappa S, Nair SN, Udayan D, Kanapadinchareveetil S, Jacob M, Ravindran R e
 
 ### Reviewer guidance
 
+**AUC and Vss have no unit.**
+
+Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (Vss), so that value has no SI equivalent. Extracted — amitraz: kel 0.006 1/h, t1/2z 111 h, tmax 12 h, Cmax 8 μg/mL, AUCt 539 μg/mL·h, AUC∞ 874 μg/mL·h, AUC 0.62, MRT 168 h, … (+2).
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[auc0-t/0-inf].parameter_id`: this record has Q88, the second reading Q21; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -169,6 +173,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>

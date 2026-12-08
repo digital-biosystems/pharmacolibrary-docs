@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.80).">human + animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper); c5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q310 unit ng*hr/mL ([mass] * [time] / [length] ** 3) vs [time].
 
 <div class="pk-model-meta" hidden drug="Propyl gallate" model-id="PropylGallate_Punt2021_reference" status="rejected" stale="false" population="rats and humans (PBK model predictions)" measured-compound="propyl gallate" parameterization="mechanistic" topology="1C"></div>
 
@@ -53,9 +53,13 @@ Punt A, Pinckaers N, Peijnenburg A, Louisse J. Development of a Web-Based Toolbo
 
 ### Reviewer guidance
 
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper); c5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q310 unit ng*hr/mL ([mass] * [time] / [length] ** 3) vs [time].**
+
+A reported unit could not be converted (D1), so that value has no SI equivalent. Extracted — propyl gallate: D1 242 ng*hr/mL, AUC 274 ng*hr/mL.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 100 mg of methylparaben/kg bw: this record has none, the second reading 1436; it also differs on 3 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

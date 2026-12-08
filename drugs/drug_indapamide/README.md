@@ -22,7 +22,7 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--red">Rejected</span> | [Croixmarie_2025_PAGE_SBP](drugs/drug_indapamide/pd_Croixmarie_2025_PAGE_SBP.md) | systolic blood pressure ← indapamide · indirect response — drug inhibits the production of systolic blood pressure | — | Vincent Croixmarie et al., Comprehensive population PK/PD modeling…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Croixmarie_2025_PAGE_SBP](drugs/drug_indapamide/pd_Croixmarie_2025_PAGE_SBP.md) | systolic blood pressure ← indapamide · indirect response — drug inhibits the production of systolic blood pressure | — | Vincent Croixmarie et al., Comprehensive population PK/PD modeling…, PAGE (2025) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -36,7 +36,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:30 | 0:07 | 0/0/0 | 0/1/0 | 0/0/0 | 8,972/1,304 | einfracz / qwen3.8-27b | 6 | 3/7 | 6/0 | 0 |
+| 2026-12-07 02:30 | 0:07 | 0/0/0 | 1/0/0 | 0/0/0 | 8,972/1,304 | einfracz / qwen3.8-27b | 6 | 3/7 | 6/0 | 0 |
 
 ## Coverage
 

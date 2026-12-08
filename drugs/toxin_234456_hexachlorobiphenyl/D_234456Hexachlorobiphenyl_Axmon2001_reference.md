@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The paper reports none of the model's key parameters.
 
 <div class="pk-model-meta" hidden drug="2,3&#39;,4,4&#39;,5&#39;,6-Hexachlorobiphenyl" model-id="D_234456Hexachlorobiphenyl_Axmon2001_reference" status="rejected" stale="false" population="Swedish female fish consumers (east coast fishermen&#39;s wives)" measured-compound="2,2&#39;,4,4&#39;,5,5&#39;-hexachlorobiphenyl (CB-153)" parameterization="mechanistic" topology="1C"></div>
 
@@ -44,9 +44,13 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
+**The paper reports none of the model's key parameters.**
+
+No clearance, volume or rate constant of the model is reported in it. Only the abstract was available, so reported summary statistics stand in for a fitted model. No parameter values were extracted.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has unknown, the second reading 2,2',4,4',5,5'-hexachlorobiphenyl (CB-153). That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 

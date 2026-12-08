@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N06A&quot;,&quot;href&quot;:&quot;atc/N06A.md&quot;},{&quot;label&quot;:&quot;venlafaxine&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Venlafaxine_Wang2022_reference&quot;,&quot;label&quot;:&quot;Wang_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venlafaxine/Venlafaxine_Wang2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Maringwa_2025_HAMD&quot;,&quot;label&quot;:&quot;Maringwa_2025 \u00b7 HAMD&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_venlafaxine/pd_Maringwa_2025_HAMD.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # venlafaxine
 
@@ -20,14 +21,22 @@ Venlafaxine is a serotonin–norepinephrine reuptake inhibitor used to treat maj
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| venlafaxine | parent | 277.402 | C17H27NO2 | DrugBank | [5656](https://pubchem.ncbi.nlm.nih.gov/compound/5656) | Wang_2022 |
+| venlafaxine | parent | 277.402 | C17H27NO2 | DrugBank | [5656](https://pubchem.ncbi.nlm.nih.gov/compound/5656) | Maringwa_2025, Wang_2022 |
 | O-desmethyl venlafaxine | metabolite | 263.381 | C16H25NO2 | PubChem | [125017](https://pubchem.ncbi.nlm.nih.gov/compound/125017) | Wang_2022 |
+
+## Start here
+
+> **Wang_2022_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy volunteers and psychiatric patients, n = 151. [Run it in the simulator](drugs/drug_venlafaxine/Venlafaxine_Wang2022_reference.md?tab=Simulation) · [record](drugs/drug_venlafaxine/Venlafaxine_Wang2022_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22 — no SI value to build from</sub> | [Wang_2022_reference](drugs/drug_venlafaxine/Venlafaxine_Wang2022_reference.md) | — | parent + metabolite (no model) | 7 | Wang Z et al., Joint population pharmacokinetic modeli…, Frontiers in pharmacology (2022) | [10.3389/fphar.2022.978202](https://doi.org/10.3389/fphar.2022.978202) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: no central compartment</sub> | [Maringwa_2025_nlmixr2lib_fluoxetine_mbma](drugs/drug_venlafaxine/Venlafaxine_Maringwa2025_nlmixr2lib_fluoxetine_mbma.md) | — | nonlinear / manual (no model) | 0 | Maringwa J et al., Partial Residual Plots as an Integrated…, Clinical pharmacology and t… (2025) | [10.1002/cpt.3418](https://doi.org/10.1002/cpt.3418) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: missing key parameters — none reported by this paper</sub><br><sub>blocking: nlmixr2lib_structure_unsupported: states central_odv</sub> | [Wang_2022_nlmixr2lib](drugs/drug_venlafaxine/Venlafaxine_Wang2022_nlmixr2lib.md) | — | nonlinear / manual (no model) | 0 | Wang Z et al., Joint population pharmacokinetic modeli…, Frontiers in pharmacology (2022) | [10.3389/fphar.2022.978202](https://doi.org/10.3389/fphar.2022.978202) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): q12/q21 (hepatic flow, 90 L/h)</sub> | [↳ reference](drugs/drug_venlafaxine/Venlafaxine_Wang2022_reference.md) | ▶ model + simulator | parent 1-cmt + liver + 1 metabolite (1-cmt) | 6 |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -36,7 +45,7 @@ Venlafaxine is a serotonin–norepinephrine reuptake inhibitor used to treat maj
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by qwen3.8:27b-mtp-q8_0, p(non-human) 1.00).">in vitro</span> | [Lim_2022_5_HT_reuptake](drugs/drug_venlafaxine/pd_Lim_2022_5_HT_reuptake.md) | 5-HT reuptake ← venlafaxine · direct Emax (saturable) effect | — | Lim J et al., Differentiated HT22 cells as a novel mo…, Frontiers in pharmacology (2022) | [10.3389/fphar.2022.1062650](https://doi.org/10.3389/fphar.2022.1062650) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lindauer_2008_pupillary_light_reflex_amplitude](drugs/drug_venlafaxine/pd_Lindauer_2008_pupillary_light_reflex_amplitude.md) | pupillary light reflex amplitude ← venlafaxine · inhibition effect | — | Lindauer A et al., Pharmacokinetic/pharmacodynamic modelli…, Clinical pharmacokinetics (2008) | [10.2165/00003088-200847110-00003](https://doi.org/10.2165/00003088-200847110-00003) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lindauer_2008_pupillary_light_reflex_recovery_time](drugs/drug_venlafaxine/pd_Lindauer_2008_pupillary_light_reflex_recovery_time.md) | pupillary light reflex recovery time ← venlafaxine · inhibition effect | — | Lindauer A et al., Pharmacokinetic/pharmacodynamic modelli…, Clinical pharmacokinetics (2008) | [10.2165/00003088-200847110-00003](https://doi.org/10.2165/00003088-200847110-00003) |
-| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Maringwa_2025_HAMD](drugs/drug_venlafaxine/pd_Maringwa_2025_HAMD.md) | Change from baseline in the Hamilton Depression Rating (HAMD) scale ← venlafaxine · direct Emax (saturable) effect | — | Maringwa J et al., Partial Residual Plots as an Integrated…, Clinical pharmacology and t… (2025) | [10.1002/cpt.3418](https://doi.org/10.1002/cpt.3418) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Maringwa_2025_HAMD](drugs/drug_venlafaxine/pd_Maringwa_2025_HAMD.md) | Change from baseline in the Hamilton Depression Rating (HAMD) scale ← venlafaxine · direct Emax (saturable) effect | ▶ model + simulator | Maringwa J et al., Partial Residual Plots as an Integrated…, Clinical pharmacology and t… (2025) | [10.1002/cpt.3418](https://doi.org/10.1002/cpt.3418) |
 
 ## Pharmacogenomics (PGx)
 
@@ -78,6 +87,27 @@ Venlafaxine is a serotonin–norepinephrine reuptake inhibitor used to treat maj
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=venlafaxine).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `ABCG2` inducer | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate, `ABCG2` inducer | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inducer | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate, `ABCG2` inducer | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor/metabolism/substrate | DrugBank actor |
+| metabolism | liver | `CYP2B6` metabolism, `CYP2C19` metabolism/substrate, `CYP2C9` substrate, `CYP2D6` inhibitor/metabolism/substrate, `CYP3A4` metabolism/substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` metabolism/substrate | DrugBank actor |
+| excretion | kidney | `ABCB1` inhibitor/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCG2` inducer | DrugBank actor |
+| — | brain | `SLC6A4` inhibitor/target | DrugBank actor |
+| — | platelet | `SLC6A4` inhibitor/target | DrugBank actor |
+
+<sub>Actors without a tissue in the table: HTR2A (target), SLC6A2 (inhibitor), SLC6A3 (inhibitor).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -90,25 +120,21 @@ Venlafaxine is a serotonin–norepinephrine reuptake inhibitor used to treat maj
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 12:32 | 18:46 | 1/0/0 | 4/0/0 | 0/0/28 | 324,899/22,266 | einfracz / qwen3.8-27b | 30 | 2/25 | 23/0 | 0 |
+| 2026-12-08 00:09 | 0:02 | 3/0/0 | 4/0/0 | 0/0/28 | 2,540/30 | einfracz / qwen3.8-27b | 30 | 2/25 | 23/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 752 matched, 131 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_25 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_21 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Alves_2026.pdf` | Alves BCM et al., Enantioselective Pharmacokinetics of Ve…, Journal of clinical pharmac… (2026) | popPK | 10 | [10.1002/jcph.70194](https://doi.org/10.1002/jcph.70194) | [42011083](https://pubmed.ncbi.nlm.nih.gov/42011083) | The paper describes a population pharmacokinetic study of venlafaxine, but the specific numeric parameter values are not present in the provided abstract text. |
-| `Men_2024.pdf` | Men X et al., CYP2D6 Phenotype Influences Pharmacokin…, Clinical pharmacology and t… (2024) | popPK | 10 | [10.1002/cpt.3162](https://doi.org/10.1002/cpt.3162) | [38284409](https://pubmed.ncbi.nlm.nih.gov/38284409) | The paper describes a population PK model for venlafaxine, but the abstract provides only qualitative descriptions (e.g., "higher clearance") and lacks specific numeric parameter values which are likely in the full text or supplementary materials not provided here. |
-| `Kumar_2009.pdf` | Kumar VV et al., The effect of decontamination procedure…, Clinical pharmacology and t… (2009) | popPK | 9 | [10.1038/clpt.2009.114](https://doi.org/10.1038/clpt.2009.114) | [19606091](https://pubmed.ncbi.nlm.nih.gov/19606091) | The study reports population PK modeling of venlafaxine in human overdose, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-| `Lindauer_2008.pdf` | Lindauer A et al., Pharmacokinetic/pharmacodynamic modelli…, Clinical pharmacokinetics (2008) | popPK | 8 | [10.2165/00003088-200847110-00003](https://doi.org/10.2165/00003088-200847110-00003) | [18840027](https://pubmed.ncbi.nlm.nih.gov/18840027) | The study reports a population PK/PD model for venlafaxine in humans with quantitative parameters (e.g., variability), but specific numeric values for CL or V are not explicitly listed in the provided text. |
 | `Abbas_2022.pdf` | Abbas R et al., Lack of an Effect of Supratherapeutic D…, Clinical pharmacology in dr… (2022) | pd | 5 | [10.1002/cpdd.989](https://doi.org/10.1002/cpdd.989) | [34242472](https://www.ncbi.nlm.nih.gov/pubmed/34242472) | metadata signals extractable PD data (exposure-response) |
 | `Ahmed_2019.pdf` | Ahmed AT et al., Pharmacokinetic-Pharmacodynamic interac…, Journal of affective disord… (2019) | pd | 5 | [10.1016/j.jad.2018.12.021](https://doi.org/10.1016/j.jad.2018.12.021) | [30578947](https://www.ncbi.nlm.nih.gov/pubmed/30578947) | metadata signals extractable PD data (PK-PD) |
 | `Mégarbane_2007.pdf` | Mégarbane B et al., Pharmacokinetic/pharmacodynamic modelli…, Intensive care medicine (2007) | pd | 5 | [10.1007/s00134-006-0419-8](https://doi.org/10.1007/s00134-006-0419-8) | [17102961](https://www.ncbi.nlm.nih.gov/pubmed/17102961) | metadata signals extractable PD data (pharmacodynamicmodel) |
@@ -131,7 +157,7 @@ _25 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Marshe_2017.pdf` | Marshe VS et al., Norepinephrine Transporter Gene Variant…, The American journal of psy… (2017) | pgx | 5 | [10.1176/appi.ajp.2016.16050617](https://doi.org/10.1176/appi.ajp.2016.16050617) | [28068779](https://www.ncbi.nlm.nih.gov/pubmed/28068779) | metadata signals extractable PGX data (SLC6A2) |
 | `Montané_2018.pdf` | Montané Jaime LK et al., Impact of CYP2D6 on venlafaxine metabol…, Pharmacogenomics (2018) | pgx | 5 | [10.2217/pgs-2017-0142](https://doi.org/10.2217/pgs-2017-0142) | [29327975](https://www.ncbi.nlm.nih.gov/pubmed/29327975) | metadata signals extractable PGX data (CYP2D6) |
 
-<sub>queue written 2026-10-22 12:16 UTC</sub>
+<sub>queue written 2026-12-07 15:32 UTC</sub>
 
 ## Screened and excluded
 
@@ -207,6 +233,7 @@ _25 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Liu_2022 | not_relevant | 0 | 0 | The paper reports a population pharmacokinetic (PopPK) model for escitalopram, not venlafaxine, and contains no pharmacodynamic or exposure-response analysis. |
 | popPK | Liu_2023 | irrelevant | 0 | 0 | The paper focuses on the population pharmacokinetics of escitalopram, not venlafaxine. |
 | PD | Liu_2023 | not_relevant | 0 | 0 | The paper focuses exclusively on population pharmacokinetics (PPK) of escitalopram and does not report any pharmacodynamic (PD) or exposure-response relationships for venlafaxine or any other drug. |
+| popPK | Luecht_2019_PAGE | irrelevant | 1 | 0 | The study focuses on the drug-drug interaction effect on mirtazapine, and while venlafaxine is modeled as an inhibitor, no quantitative PK parameter values (CL, V, etc.) for venlafaxine are reported in the text. |
 | popPK | Magalhães_2020 | irrelevant | 2 | 0 | The paper describes a study population and clinical outcomes rather than reporting specific quantitative PK parameters (CL, V, ka, etc.) for venlafaxine. |
 | PD | Magalhães_2020 | not_relevant | 2 | 0 | The text is a study characterization/abstract describing PK variability and clinical outcomes (remission rates) but does not report specific numeric PD parameters (e.g., EC50, Emax) or a quantitative exposure-response model for venlafaxine. |
 | popPK | Maringwa_2025 | irrelevant | 0 | 0 | The paper is a methodological study on model diagnostics (Partial Residual Plots) in Model-Based Meta-Analysis using efficacy data (HAMD scores) for venlafaxine, not a pharmacokinetic study, and contains no PK parameters. |

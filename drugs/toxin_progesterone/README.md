@@ -58,6 +58,39 @@ The major progestational steroid that is secreted primarily by the corpus luteum
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ in_vivo_over_18_days_percentage_of_total_released](drugs/toxin_progesterone/Progesterone_Tosca2021_in_vivo_over_18_days_percentage_of_to.md) | — | 1-compartment (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Pardridge_1979_reference](drugs/toxin_progesterone/Progesterone_Pardridge1979_reference.md) | — | general linear (no model) | 0 | Pardridge WM et al., Transport of steroid hormones through t…, The Journal of clinical inv… (1979) | [10.1172/JCI109433](https://doi.org/10.1172/JCI109433) |
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=progesterone).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | skeletal muscle | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` inducer/inhibitor/substrate, `ABCG2` inducer/inhibitor | DrugBank actor |
+| distribution | blood | `ORM1` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inducer/inhibitor/substrate, `ABCC1` inhibitor, `ABCG2` inducer/inhibitor | DrugBank actor |
+| distribution | liver | `SLC22A3` inhibitor | DrugBank actor |
+| distribution | lung | `ABCC1` inhibitor | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inducer/inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inducer/inhibitor/substrate, `SLC22A3` inhibitor | DrugBank actor |
+| distribution | skeletal muscle | `SLC22A3` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inducer/inhibitor/substrate, `ABCG2` inducer/inhibitor | DrugBank actor |
+| metabolism | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | brain | `CYP2D6` substrate | DrugBank actor |
+| metabolism | kidney | `CYP3A5` substrate | DrugBank actor |
+| metabolism | liver | `CYP2A6` inducer, `CYP2C19` inhibitor/substrate, `CYP2C9` inhibitor/substrate, `CYP2D6` substrate, `CYP3A4` inducer/substrate, `CYP3A5` substrate, `CYP3A7` inhibitor/substrate, `SLC10A1` inhibitor, `SLC22A1` inhibitor, `SLCO1B1` inhibitor, `SLCO1B3` inducer | DrugBank actor |
+| metabolism | lung | `CYP1A1` substrate, `CYP1B1` substrate | DrugBank actor |
+| metabolism | skin | `CYP1B1` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP1A1` substrate, `CYP3A4` inducer/substrate, `CYP3A5` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inducer/inhibitor/substrate, `SLC22A2` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inducer/inhibitor/substrate, `ABCB11` inhibitor, `ABCG2` inducer/inhibitor | DrugBank actor |
+| — | adrenal gland | `CYP17A1` inhibitor/substrate | DrugBank actor |
+| — | prostate gland | `AR` potentiator/target | DrugBank actor |
+| — | testis | `CYP17A1` inhibitor/substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ESR1 (downregulator), ESR1 (inhibitor), ESR1 (target), ESR2 (downregulator), ESR2 (target), NR3C1 (partial agonist), NR3C2 (target), OPRK1 (activator), OPRK1 (potentiator), PGR (target), SHBG (binder), SHBG (potentiator).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -249,5 +282,5 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bprogesterone%5D&body=Drug%3A%20progesterone%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_progesterone/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bprogesterone%5D&amp;body=Drug%3A%20progesterone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_progesterone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-11 08:01 UTC</sub>

@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> No volume or clearance — not a compartmental population PK model.
+> The paper reports none of the model's key parameters.
 
 <div class="pk-model-meta" hidden drug="Arketamine" model-id="Arketamine_Weiss2023_propiverine" status="rejected" stale="false" population="healthy volunteers" measured-compound="ketamine" parameterization="mechanistic" topology="1C"></div>
 
@@ -22,19 +22,13 @@ Weiss M. Is the One-Compartment Model with First Order Absorption a Useful Appro
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 1 extracted.  
+**Parameters:** 0 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_propiverine"></div>
-
-| label | parameter | value | unit |
-|---|---|---|---|
-| ka1C | kabs | -1.5 | 1/h |
-
-<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_arketamine/Arketamine_Weiss2023_propiverine/Arketamine_Weiss2023_propiverine_provenance.json" list="off"></dbs-provenance></details>
+_No resolved parameters._
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -48,24 +42,13 @@ Weiss M. Is the One-Compartment Model with First Order Absorption a Useful Appro
 
 ### Reviewer guidance
 
-**No volume or clearance — not a compartmental population PK model.**
+**The paper reports none of the model's key parameters.**
 
-The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. None of the extracted parameters is arketamine's own; they describe propiverine.
+No clearance, volume or rate constant of the model is reported in it. No parameter values were extracted.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ketamine, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
-
-### All parameter columns
-
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
-|---|---|---|---|---|---|---|---|---|
-| ka1C | `Q49` · kabs | -1.5 | 1/h | -0.0004167 | 1/s | 1/h | llm (0.6) | Tab2:row2:col3, Tab2:row2:col4, Weiss_2023_table_1:row2:col2, Weiss_2023_table_1:row2:col3 |
-
-<details class="legend">
-<summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
-</details>
 
 ### Unresolved rows _(no Q-code or no value — not parameters)_
 
@@ -77,15 +60,15 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 **Interpretation flags:**
 - unit_dimension_unknown: 'n = 10' (equation variable)
-- unit_dimension_unknown: 'n = 10' (kabs)
+- dropped 'ka1C' → Q49 = -1.5: a rate of -1.5 is not a parameter value (source ['Tab2:row2:col3', 'Tab2:row2:col4', 'Weiss_2023_table_1:row2:col2', 'Weiss_2023_table_1:row2:col3'])
 - dropped unlinked row (NIL): 'IG1C' — extend the ontology if this is a real PK parameter (source ['Tab2:row4:col3', 'Tab2:row4:col4', 'Weiss_2023_table_1:row3:col2', 'Weiss_2023_table_1:row3:col3'])
 - dropped PD-category row 'Gamma' → Q325 (Hill, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Tab2:row6:col3', 'Tab2:row6:col4', 'Weiss_2023_table_1:row4:col2', 'Weiss_2023_table_1:row4:col3'])
-- dropped duplicate Q900 ('2IG3C', value '-1222') — already have one for this compound
-- implicit units: 'ka1C' → 1/h (from the popPK convention: 'The parameter is an absorption rate constant (ka). In pharmacokinetics, first-order rate constants are conventionally ex')
+- dropped unlinked row (NIL): '2IG3C' — extend the ontology if this is a real PK parameter (source ['Weiss_2023_table_1:row1:col2', 'Weiss_2023_table_1:row1:col3'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=ketamine
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
+- structure disagreement: deterministic 1C vs LLM 3C — review compartment count
 - status held at "Needs review" — not promoted
-- population split: 'propiverine (n = 10)' subgroup of Weiss_2023 (paper reports 2 populations: ketamine (n = 15), propiverine (n = 10))
+- population split: 'propiverine (n = 10)' subgroup of Weiss_2023 (paper reports 3 populations: ketamine (n = 15), propiverine (n = 10), trospium (n = 12))
 - review gap-fill skipped: this record measures 'ketamine', not arketamine — the review values are the parent's
 
 **Extraction notes:**
@@ -122,12 +105,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Scholar closed-form checks:**
 
-| check | status | expected | obtained | source |
-|---|---|---|---|---|
-| C0_has_structural_params | pass |  | 1 |  |
-| C0b_disposition_core | fail |  |  |  |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Tab2:row2:col3', 'Tab2:row2:col4', 'Weiss_2023_table_1:row2:col2', 'Weiss_2023_table_1:row2:col3'] |
-| C8_topology | pass |  |  |  |
+| check | status | obtained |
+|---|---|---|
+| C0_has_structural_params | fail | 0 |
+| C0b_disposition_core | fail |  |
+| C8_topology | pass |  |
 
 <details class="legend">
 <summary>Validation definitions</summary>

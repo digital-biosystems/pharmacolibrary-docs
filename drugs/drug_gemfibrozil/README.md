@@ -18,6 +18,25 @@ Gemfibrozil is a fibrate used to treat abnormal blood lipid levels, including hy
 
 _not available_
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=gemfibrozil).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `SLCO2B1` inhibitor | DrugBank actor |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| metabolism | kidney | `UGT1A9` substrate, `UGT2B7` substrate | DrugBank actor |
+| metabolism | liver | `CYP1A2` inhibitor, `CYP2C19` inhibitor, `CYP2C8` inhibitor, `CYP2C9` inhibitor, `CYP3A4` substrate, `SLCO1B1` inhibitor, `SLCO1B3` inhibitor, `SLCO2B1` inhibitor, `UGT1A1` inhibitor/substrate, `UGT1A3` inhibitor/substrate, `UGT1A9` substrate, `UGT2B17` substrate, `UGT2B7` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `UGT1A1` inhibitor/substrate, `UGT2B17` substrate, `UGT2B7` substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `SLC22A8` inhibitor | DrugBank actor |
+| excretion | liver | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: LPL (activator), PPARA (target), UGT2B4 (substrate).</sub>
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -30,7 +49,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:25 | 0:02 | 0/0/0 | 0/0/0 | 0/0/0 | 3,192/153 | einfracz / qwen3.8-27b | 14 | 3/6 | 11/3 | 0 |
+| 2026-12-07 22:09 | 0:03 | 0/0/0 | 0/0/0 | 0/0/0 | 2,270/136 | einfracz / qwen3.8-27b | 14 | 3/6 | 11/3 | 0 |
 
 ## Coverage
 
@@ -47,6 +66,7 @@ _not available_
 | PGx | Becquemont_2003 | not_relevant | 0 | 0 | The paper discusses general drug-drug interactions and metabolic pathways for antilipemics but does not report any pharmacogenomic effects (gene variants) on gemfibrozil PK/PD. |
 | PGx | Bigo_2014 | not_relevant | 0 | 0 | The study investigates the effect of gemfibrozil on bilirubin metabolism in cell lines but does not report any pharmacogenomic effects (gene variants) on PK or PD parameters. |
 | popPK | Boltes_2012 | irrelevant | 0 | 0 | The study is an in vitro toxicology assessment of chemical mixtures on algae, not a pharmacokinetic study of gemfibrozil. |
+| popPK | Calvier_2023_PAGE | irrelevant | 1 | 0 | The paper focuses on PBPK modeling of a "Drug X" and uses gemfibrozil only as a CYP2C8 inhibitor probe for DDI characterization, reporting no quantitative disposition parameters (CL, V, ka) for gemfibrozil itself. |
 | PGx | Cestari_2019 | not_relevant | 0 | 0 | The paper reports a standard pharmacokinetic study in healthy volunteers without any genetic stratification or analysis of gene variants. |
 | PGx | Dinger_2016 | not_relevant | 0 | 0 | The paper investigates CYP inhibition by tryptamines (drugs of abuse) and does not report pharmacogenomic effects on gemfibrozil. |
 | popPK | Farré_2001 | irrelevant | 0 | 0 | The study focuses on analytical methods for detecting gemfibrozil in water samples and toxicity testing, not on pharmacokinetic parameters. |
@@ -67,6 +87,8 @@ _not available_
 | PGx | Law_2006 | not_relevant | 0 | 0 | The paper discusses drug-drug interactions (statins and gemfibrozil) and adverse event rates, but does not report pharmacogenomic effects (gene variants) on PK or PD parameters. |
 | popPK | Lemaire_2009 | irrelevant | 0 | 0 | The study focuses on the pharmacodynamics of the antibiotic CEM-101, and gemfibrozil is only mentioned as a P-glycoprotein inhibitor control in an in-vitro setting. |
 | PGx | Lennernäs_2003 | not_relevant | 0 | 0 | The paper discusses the pharmacokinetics of atorvastatin and its interaction with gemfibrozil, but does not report pharmacogenomic effects on gemfibrozil's PK/PD parameters. |
+| popPK | Macwan_2015_ACoP | irrelevant | 0 | 0 | The study models the pharmacokinetics of rosuvastatin and its interaction with gemfibrozil; gemfibrozil is the perpetrator inhibitor, not the subject drug for which PK parameters are reported. |
+| PGx | Macwan_2015_ACoP | not_relevant | 1 | 0 | The paper discusses potential genetic polymorphisms (OATP1B1) only as a future extension for the model, without reporting any specific pharmacogenomic effect data. |
 | PGx | Miller_1998 | not_relevant | 0 | 0 | The paper is a general review of the clinical pharmacokinetics of fibrates and does not report any specific pharmacogenomic effects (gene variants) on gemfibrozil PK or PD parameters. |
 | popPK | Mukherjee_2002 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of PPARalpha ligand binding and coactivator recruitment, not a pharmacokinetic study. |
 | PGx | Neuvonen_2006 | not_relevant | 0 | 0 | The paper discusses drug-drug interactions involving gemfibrozil but does not report any pharmacogenomic effects (gene variants) on its PK or PD parameters. |
@@ -94,6 +116,7 @@ _not available_
 | PGx | Takanohashi_2007 | not_relevant | 0 | 0 | The paper investigates drug-drug interactions (inhibition of nateglinide metabolism by gemfibrozil) in vitro, not pharmacogenomic effects of gene variants on gemfibrozil PK/PD. |
 | PGx | Tirkkonen_2008 | not_relevant | 0 | 0 | The paper investigates drug-drug interactions (statins with fibrates/CYP3A4 inhibitors) and does not report any pharmacogenomic effects (gene variants) on PK or PD parameters. |
 | PGx | Topletz-Erickson_2022 | not_relevant | 0 | 0 | The study evaluates drug-drug interactions (pharmacokinetic effects of gemfibrozil on tucatinib) in healthy volunteers, not pharmacogenomic effects (gene variants) on gemfibrozil's PK/PD. |
+| popPK | Tuerk_2018_PAGE | relevant | 8 | 2 | The paper describes a PBPK model for gemfibrozil in humans, but specific numeric disposition parameters (CL, V, etc.) are not listed in the abstract, only model performance metrics (GMFE). |
 | PGx | Tugnait_2020 | not_relevant | 0 | 0 | The study investigates drug-drug interactions (gemfibrozil inhibiting brigatinib metabolism) rather than the pharmacogenomic effect of a gene variant on gemfibrozil's PK/PD parameters. |
 | PGx | VandenBrink_2011 | not_relevant | 0 | 0 | The paper evaluates CYP2C8 inhibition and probe substrates, mentioning gemfibrozil only as an inhibitor in a prediction context, but does not report pharmacogenomic effects (gene variants) on gemfibrozil's PK/PD. |
 | PGx | Vartanova_1994 | not_relevant | 0 | 0 | The paper reports clinical efficacy of gemfibrozil in hyperlipidemic patients but does not investigate any gene variants or pharmacogenomic effects on PK/PD parameters. |

@@ -31,6 +31,8 @@ Kong W, Pan Y, Wu Y, Hu Y, Jiang Z, Tian X et al. Microdose Cocktail Study Revea
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_f_pitavastatin v1_f_pitavastatin v2_f_pitavastatin q_f_pitavastatin kabs_pitavastatin cl_f_midazolam"></div>
+
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
 | CL/F | CL/F | 363 | L/hour | 9.20 | 9.60 (37.6% RSE) |
@@ -39,6 +41,8 @@ Kong W, Pan Y, Wu Y, Hu Y, Jiang Z, Tian X et al. Microdose Cocktail Study Revea
 | Q/F | Q/F | 34.7 | L/hour | 15.5 | 7.60 (None% RSE) |
 | k a | kabs | 7.53 | 1/hour | 16.7 | 21.5 (56.0% RSE) |
 | DISMDZ on CL/F | CL/F | 0.94 | L/hour | 52.1 |  |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_rosuvastatin/Rosuvastatin_Kong2025_reference/Rosuvastatin_Kong2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -155,5 +159,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brosuvastatin%5D%20Rosuvastatin_Kong2025_reference&body=Drug%3A%20rosuvastatin%0ARecord%3A%20Rosuvastatin_Kong2025_reference%0APaper%3A%20Kong_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_rosuvastatin/Rosuvastatin_Kong2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brosuvastatin%5D%20Rosuvastatin_Kong2025_reference&amp;body=Drug%3A%20rosuvastatin%0ARecord%3A%20Rosuvastatin_Kong2025_reference%0APaper%3A%20Kong_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_rosuvastatin%2FRosuvastatin_Kong2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-13 17:40 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Aldicarb sulfoxide&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;AldicarbSulfoxide_Perkins2000_reference&quot;,&quot;label&quot;:&quot;Perkins_2000_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aldicarb_sulfoxide/AldicarbSulfoxide_Perkins2000_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;AldicarbSulfoxide_Perkins2000_reference&quot;,&quot;label&quot;:&quot;Perkins_2000_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_aldicarb_sulfoxide/AldicarbSulfoxide_Perkins2000_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # Aldicarb sulfoxide
 
@@ -30,18 +30,12 @@ Aldicarb sulfoxide is a carbamate pesticide. Carbamate pesticides are derived fr
 | Aldicarb sulfoxide | parent | 206.26 | C7H14N2O3S | PubChem | [15437](https://pubchem.ncbi.nlm.nih.gov/compound/15437) | Perkins_2000 |
 | Aldicarb | metabolite | 190.261 | C7H14N2O2S | PubChem | [9570071](https://pubchem.ncbi.nlm.nih.gov/compound/9570071) | Perkins_2000 |
 
-## Start here
-
-> **Perkins_2000_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> juvenile channel catfish. [Run it in the simulator](drugs/toxin_aldicarb_sulfoxide/AldicarbSulfoxide_Perkins2000_reference.md?tab=Simulation) · [record](drugs/toxin_aldicarb_sulfoxide/AldicarbSulfoxide_Perkins2000_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="cat" data-age="unknown" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (cat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cat</span> | [Perkins_2000_reference](drugs/toxin_aldicarb_sulfoxide/AldicarbSulfoxide_Perkins2000_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Perkins EJ et al., In vivo acetylcholinesterase inhibition…, Toxicological sciences : an… (2000) | [10.1093/toxsci/53.2.308](https://doi.org/10.1093/toxsci/53.2.308) |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Pelekis_1997_reference](drugs/toxin_aldicarb_sulfoxide/AldicarbSulfoxide_Pelekis1997_reference.md) | — | 1-compartment (no model) | 0 | Pelekis M et al., Determination of the rate of aldicarb s…, Xenobiotica; the fate of fo… (1997) | [10.1080/004982597239877](https://doi.org/10.1080/004982597239877) |
+| <span class="pk-rf" hidden data-species="cat" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (cat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cat</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Perkins_2000_reference](drugs/toxin_aldicarb_sulfoxide/AldicarbSulfoxide_Perkins2000_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Perkins EJ et al., In vivo acetylcholinesterase inhibition…, Toxicological sciences : an… (2000) | [10.1093/toxsci/53.2.308](https://doi.org/10.1093/toxsci/53.2.308) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,13 +49,13 @@ Aldicarb sulfoxide is a carbamate pesticide. Carbamate pesticides are derived fr
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 02:48 | 1:54 | 1/1/0 | 0/0/0 | 0/0/0 | 28,176/9,458 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-06 02:48 | 1:54 | 0/2/0 | 0/0/0 | 0/0/0 | 28,176/9,458 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 6 matched, 6 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 1  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

@@ -1,0 +1,30 @@
+{
+ "dose_source": "WHO ATC DDD 600 mg parenteral (J04AB02)",
+ "model_id": "Rifampicin_Ptermann2025PAGE_reference",
+ "molar_masses": {
+  "C_central": 0.8229529999999999
+ },
+ "note": "Values for the shared PK_1C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 5.0281377216839624e-08,
+  "F": 1.0,
+  "MM": 0.8229529999999999,
+  "VdPerKg": 0.0005857142857142858,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0006,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662142
+ },
+ "reference_peaks": {
+  "C_central": 0.0146287635800728
+ },
+ "stop_time": 3024000.0,
+ "template": "PK_1C",
+ "template_fmu": "PK_1C.fmu"
+}

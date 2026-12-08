@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span>
 
-> model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t6_deviations.
+> model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t6_deviations (+1 more).
 
 <div class="pk-model-meta" hidden drug="cannabinoids" model-id="Cannabinoids_Walle2025_reference" status="model_quarantined" stale="false" population="pigs" measured-compound="cannabinoids" parameterization="apparent" topology="2C"></div>
 
@@ -45,7 +45,7 @@ Walle N, Dings C, Zaher O, Doerr AA, Peters B, Laschke MW et al. Does a carboxam
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.059). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.389). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,11 +55,11 @@ Walle N, Dings C, Zaher O, Doerr AA, Peters B, Laschke MW et al. Does a carboxam
 
 ### Reviewer guidance
 
-**model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t6_deviations.**
+**model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t6_deviations (+1 more).**
 
 Extracted — cannabinoids: CL/F 0.21 L/min/kg, V/F 23 L/kg, Q 0.04 L/min/kg.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q17: this record has 104, the second reading none; it also differs on 15 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q189: this record has 20, the second reading none; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -85,32 +85,27 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.059 (1/17 fields) | 16 |
+| `gpt-oss-120b` | not confirmed | 0.389 (7/18 fields) | 11 |
 
-<details><summary>16 field discrepancies</summary>
+<details><summary>11 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `values[Q17]` | 104 |  | only_one_extracted |
+| `gpt-oss-120b` | `model.topology_template` | 2C | 1C | mismatch |
 | `gpt-oss-120b` | `values[Q189]` | 20 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q22]` | 0.16 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q27]` | 0.21 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q22]` | 0.16 | 0.21 | mismatch |
+| `gpt-oss-120b` | `values[Q27]` | 0.21 | 0.030 | mismatch |
 | `gpt-oss-120b` | `values[Q30]` | 0.040 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q32]` | 242 | 260 | mismatch |
 | `gpt-oss-120b` | `values[Q351]` | 0.31 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q353]` | 36 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q370]` | 2.5 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q3]` | 0.030 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q40]` |  | 17 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q56]` | 0.020 | 1 | mismatch |
-| `gpt-oss-120b` | `values[Q61]` | 5.0 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q65]` | 3.2 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q74]` | 99 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q76]` | 23 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q61]` | 5.0 | 23 | mismatch |
+| `gpt-oss-120b` | `values[Q76]` | 23 | 5.0 | mismatch |
 
 </details>
 
@@ -137,16 +132,16 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
-| T3_output_variable | pass | C_central (measured=cannabinoids) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable | pass | C_central (measured=cannabinoids) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.389 (7 of 18 compared fields agree, 6 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.389 | cross-check contradicted by a second reader: verdict disputed; agreement 0.389 (7 of 18 compared fields agree, 6 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

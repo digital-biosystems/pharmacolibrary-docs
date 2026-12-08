@@ -31,6 +31,8 @@ Wang L, Sun X, Gao C, Wang J, Gong J, Chen Z et al. Toxicokinetics and postmorte
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="t1_2z_amantadine_adamantan_1_amine auct_amantadine_adamantan_1_amine cl_f_amantadine_adamantan_1_amine v_amantadine_adamantan_1_amine cmax_amantadine_adamantan_1_amine mrt_amantadine_adamantan_1_amine tmax_amantadine_adamantan_1_amine"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 (h) | t1/2z | 16.45 | h |
@@ -40,6 +42,8 @@ Wang L, Sun X, Gao C, Wang J, Gong J, Chen Z et al. Toxicokinetics and postmorte
 | Cmax (μg/mL or ng/mg) | Cmax | 197.32 | ng/mg |
 | MRT_last (h) | MRT | 36.33 | h |
 | Tmax (h) | tmax | 4 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_amantadine/Amantadine_Wang2026_lung/Amantadine_Wang2026_lung_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -159,5 +163,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bamantadine%5D%20Amantadine_Wang2026_lung&body=Drug%3A%20amantadine%0ARecord%3A%20Amantadine_Wang2026_lung%0APaper%3A%20Wang_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_amantadine/Amantadine_Wang2026_lung%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bamantadine%5D%20Amantadine_Wang2026_lung&amp;body=Drug%3A%20amantadine%0ARecord%3A%20Amantadine_Wang2026_lung%0APaper%3A%20Wang_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_amantadine%2FAmantadine_Wang2026_lung%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-12 18:49 UTC</sub>

@@ -18,9 +18,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper does not provide sufficient detail to describe a pharmacodynamic mechanism, as only a linear model family is noted without specifying the biological action of the drug on cardiac output. No potency (e.g., IC50, EC50) or rate parameters (e.g., kout, ke0) are reported in the available excerpts.
+> The record indicates that labetalol dose (mg) stimulates cardiac output (L/min) via a linear mechanism, but the specific direction (stimulation) and lack of kinetic parameters (such as EC50 or kout) are explicitly unsupported by the paper due to the absence of available full text.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Silke_1982`
 - **model family:** `linear`
@@ -48,6 +48,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -59,5 +60,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blabetalol%5D%20pd_Silke_1982_CO&body=Drug%3A%20labetalol%0ARecord%3A%20pd_Silke_1982_CO%0APaper%3A%20Silke_1982%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_labetalol/pd_Silke_1982_CO%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blabetalol%5D%20pd_Silke_1982_CO&amp;body=Drug%3A%20labetalol%0ARecord%3A%20pd_Silke_1982_CO%0APaper%3A%20Silke_1982%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_labetalol%2Fpd_Silke_1982_CO%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Labetalol](drugs/toxin_labetalol/)</sub>

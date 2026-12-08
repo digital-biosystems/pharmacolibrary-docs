@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Parathion&quot;,&quot;href&quot;:&quot;drugs/toxin_parathion/&quot;},{&quot;label&quot;:&quot;Pe\u00f1a-Egido_1988 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Parathion_Abbas1996_reference&quot;,&quot;label&quot;:&quot;Abbas_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_parathion/Parathion_Abbas1996_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Parathion_Abbas1996_reference&quot;,&quot;label&quot;:&quot;Abbas_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_parathion/Parathion_Abbas1996_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record lacks clear kinetic parameters, relying on abstract-only data where absorption rate constant was 33 h-1.
 
 <div class="pk-model-meta" hidden drug="Parathion" model-id="Parathion_PeaEgido1988_reference" status="rejected" stale="false" population="rabbits" measured-compound="Parathion" parameterization="mechanistic" topology="1C"></div>
 
@@ -51,9 +51,13 @@ Peña-Egido MJ, Rivas-Gonzalo JC, Mariño-Hernandez EL. Toxicokinetics of parath
 
 ### Reviewer guidance
 
+**The record lacks clear kinetic parameters, relying on abstract-only data where absorption rate constant was 33 h-1.**
+
+The paper only provided summary statistics because only the abstract was analyzed. A second reader disagreed on dose (1.5) and slow disposition half-life (5.08), which were missing from the original extraction. The absence of comprehensive kinetic data led to the rejection. Extracted — parathion: kabs 33 h-1.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of dose: this record has none, the second reading 1.5; it also differs on 1 more field. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

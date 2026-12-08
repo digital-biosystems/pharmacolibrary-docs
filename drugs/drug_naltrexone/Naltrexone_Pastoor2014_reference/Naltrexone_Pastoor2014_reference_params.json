@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 50 mg oral (N07BB04)",
+ "model_id": "Naltrexone_Pastoor2014_reference",
+ "molar_masses": {
+  "C_central": 0.34140089999999995
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 5.555555555555555e-07,
+  "F": 1.0,
+  "MM": 0.34140089999999995,
+  "Tlag": 0.0,
+  "VdPerKg": 2.857142857142857e-05,
+  "VdpPerKg": 0.0001,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 5e-05,
+  "k12": 8.333333333333333e-07,
+  "k21": 8.333333333333333e-07,
+  "ka": 0.0001388888888888889,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 3984.215109599591
+ },
+ "reference_peaks": {
+  "C_central": 0.003623082990131455
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

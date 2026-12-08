@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Food toxins&quot;,&quot;href&quot;:&quot;toxins/FOOD.md&quot;},{&quot;label&quot;:&quot;Salbutamol&quot;,&quot;href&quot;:&quot;drugs/toxin_salbutamol/&quot;},{&quot;label&quot;:&quot;Veseli_2026 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Salbutamol_Heuberger2018_reference&quot;,&quot;label&quot;:&quot;Heuberger_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_salbutamol/Salbutamol_Heuberger2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Salbutamol_Vet2020_reference&quot;,&quot;label&quot;:&quot;Vet_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_salbutamol/Salbutamol_Vet2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Salbutamol_Veseli2026_reference&quot;,&quot;label&quot;:&quot;Veseli_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_salbutamol/Salbutamol_Veseli2026_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Salbutamol_Covantsev2025_reference&quot;,&quot;label&quot;:&quot;Covantsev_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_salbutamol/Salbutamol_Covantsev2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Salbutamol_Heuberger2018_reference&quot;,&quot;label&quot;:&quot;Heuberger_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_salbutamol/Salbutamol_Heuberger2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Salbutamol_Veseli2026_reference&quot;,&quot;label&quot;:&quot;Veseli_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_salbutamol/Salbutamol_Veseli2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Salbutamol_Vet2020_reference&quot;,&quot;label&quot;:&quot;Vet_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_salbutamol/Salbutamol_Vet2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Salbutamol_Covantsev2025_reference&quot;,&quot;label&quot;:&quot;Covantsev_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_salbutamol/Salbutamol_Covantsev2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Salbutamol — `Salbutamol_Veseli2026_reference`
 
-> ## <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span>
 
-<div class="pk-model-meta" hidden drug="Salbutamol" model-id="Salbutamol_Veseli2026_reference" status="not_simulated" stale="false" population="Ross 308 broiler chickens" measured-compound="Salbutamol, Clenbuterol, Terbutaline" parameterization="mechanistic" topology="retention"></div>
+> Second reader disputed the record because it groups Salbutamol, Clenbuterol, and Terbutaline as the dosed compounds, though the paper focused on Salbutamol.
+
+<div class="pk-model-meta" hidden drug="Salbutamol" model-id="Salbutamol_Veseli2026_reference" status="needs_review" stale="false" population="Ross 308 broiler chickens" measured-compound="Salbutamol, Clenbuterol, Terbutaline" parameterization="mechanistic" topology="retention"></div>
 
 ## Citation
 Veseli D, Jovanov S, Hajrulai-Musliu Z. Comparative residue depletion and tissue distribution of three β-adrenergic agonists in broiler chickens. Frontiers in veterinary science 13:1967907 (2026).
@@ -29,7 +31,7 @@ Veseli D, Jovanov S, Hajrulai-Musliu Z. Comparative residue depletion and tissue
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
-> ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="kel_salbutamol t1_2z_salbutamol v_salbutamol_clenbuterol_terbutaline kabs_salbutamol_clenbuterol_terbutaline tlag_salbutamol_clenbuterol_terbutaline"></div>
 
@@ -45,7 +47,7 @@ Veseli D, Jovanov S, Hajrulai-Musliu Z. Comparative residue depletion and tissue
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,9 +57,9 @@ Veseli D, Jovanov S, Hajrulai-Musliu Z. Comparative residue depletion and tissue
 
 ### Reviewer guidance
 
-**Salbutamol PK model was built but not simulated, and a second reader disputed the multi-compound scope with 0.667 agreement.**
+**Second reader disputed the record because it groups Salbutamol, Clenbuterol, and Terbutaline as the dosed compounds, though the paper focused on Salbutamol.**
 
-The record lists kabs, tlag, V, and kel for Salbutamol, Clenbuterol, and Terbutaline, yet a second reader identified only salbutamol as the primary analyte. The model uses a single retention pool derived from the elimination rate constant of 0.491 day−1, meaning it tracks body burden rather than concentration. Although 4 of 6 fields matched between readers, the conflicting dose compound definitions prevented validation. Extracted — salbutamol: kel 0.491 day−1, t1/2z 1.41 days; Salbutamol, Clenbuterol, Terbutaline: V 0.81 l/kg, kabs 0.5 h −1, tlag 1.5 h.
+The record lists all three beta-agonists for the dose compound and primary analyte, whereas the second reader identified only salbutamol as correct. This discrepancy prevented full agreement between the readers, with only 4 of 6 compared fields matching. Additionally, the model is a single-pool retention structure that calculates body burden rather than plasma concentrations. Extracted — salbutamol: kel 0.491 day−1, t1/2z 1.41 days; Salbutamol, Clenbuterol, Terbutaline: V 0.81 l/kg, kabs 0.5 h −1, tlag 1.5 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has Salbutamol, Clenbuterol, Terbutaline, the second reading salbutamol; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
@@ -151,12 +153,13 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 |---|---|---|---|---|---|---|
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | retainedFraction (measured=Salbutamol, Clenbuterol, Terbutaline) | retainedFraction |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 1 pool(s) with their shares and half-times | nPool, A and Tb match the record |  | retention pools emitted as read (nPool, A, Tb) |
 | T3_topology_template |  | pass | retention → TK_Retention* | TK_Retention |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.667 (4 of 6 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.667 | cross-check contradicted by a second reader: verdict disputed; agreement 0.667 (4 of 6 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_t_half_terminal | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
+| T1_t_half_terminal | reference | skipped |  | 33.88 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | skipped |  | 33.88 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -178,6 +181,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_salbutamol/Salbutamol_Veseli2026_reference/Salbutamol_Veseli2026_reference_sbml.zip" download>Salbutamol_Veseli2026_reference_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_salbutamol/Salbutamol_Veseli2026_reference/Salbutamol_Veseli2026_reference_cellml.zip" download>Salbutamol_Veseli2026_reference_cellml.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>

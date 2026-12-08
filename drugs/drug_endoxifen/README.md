@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Endoxifen&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Endoxifen_Ralya2015_reference&quot;,&quot;label&quot;:&quot;Ralya_2015_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_endoxifen/Endoxifen_Ralya2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Endoxifen
 
@@ -19,7 +20,7 @@
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| endoxifen (Z-endoxifen) | parent | 373.496 | C25H27NO2 | PubChem | [10090750](https://pubchem.ncbi.nlm.nih.gov/compound/10090750) | Dilli_2022, Koubek_2022 |
+| endoxifen (Z-endoxifen) | parent | 373.496 | C25H27NO2 | PubChem | [10090750](https://pubchem.ncbi.nlm.nih.gov/compound/10090750) | Dilli_2022, Koubek_2022, Ralya_2015_ACoP |
 | N-desmethyl-4-hydroxytamoxifen | parent | — (mass units only) | — | — | — | — |
 | 4-hydroxytamoxifen | metabolite | — (mass units only) | — | — | — | — |
 | 4-hydroxytamoxifen O-glucuronide | metabolite | — (mass units only) | — | — | — | — |
@@ -27,10 +28,17 @@
 | N-desmethyltamoxifen | metabolite | — (mass units only) | — | — | — | — |
 | tamoxifen | metabolite | 371.5 | C26H29NO | PubChem | [2733526](https://pubchem.ncbi.nlm.nih.gov/compound/2733526) | Dilli_2022 |
 
+## Start here
+
+> **Ralya_2015_ACoP_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> patients with breast or gynecologic cancers, n = 63. [Run it in the simulator](drugs/drug_endoxifen/Endoxifen_Ralya2015_reference.md?tab=Simulation) · [record](drugs/drug_endoxifen/Endoxifen_Ralya2015_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T6_deviations</sub> | [Ralya_2015_ACoP_reference](drugs/drug_endoxifen/Endoxifen_Ralya2015_reference.md) | ▶ model + simulator | 2-compartment, oral | 6 | Andrew Ralya et al., Population Pharmacokinetic Model for Or… (2015) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Dilli_2022_reference](drugs/drug_endoxifen/Endoxifen_Dilli2022_reference.md) | — | parent + metabolite (no model) | 0 | Dilli Batcha JS et al., Factors Influencing Pharmacokinetics of…, Biology (2022) | [10.3390/biology12010051](https://doi.org/10.3390/biology12010051) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Koubek_2022_reference](drugs/drug_endoxifen/Endoxifen_Koubek2022_reference.md) | — | 2-compartment (no model) | 3 | Koubek EJ et al., Population Pharmacokinetics of Z-Endoxi…, Journal of clinical pharmac… (2022) | [10.1002/jcph.2053](https://doi.org/10.1002/jcph.2053) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Puszkiel_2021_reference](drugs/drug_endoxifen/Endoxifen_Puszkiel2021_reference.md) | — | general linear (no model) | 0 | Puszkiel A et al., Model-Based Quantification of Impact of…, Clinical pharmacology and t… (2021) | [10.1002/cpt.2077](https://doi.org/10.1002/cpt.2077) |
@@ -57,6 +65,15 @@
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>gene</code></td><td>Associated gene; papers with multiple genes contribute multiple records.</td></tr><tr><td><code>affects</code></td><td>Target PK/PD parameter (Q-code and name); θ scales its baseline value. Q100 denotes a non-parameter association; safety denotes adverse-reaction risk. PA identifiers indicate ClinPGx/PharmGKB guideline-derived records.</td></tr><tr><td><code>mechanism</code></td><td>Metabolism, transport, target, formation, safety_allele, or unknown.</td></tr><tr><td><code>detail</code></td><td>Source-paper identifier and full-record link.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=endoxifen).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| metabolism | brain | `CYP2D6` formation | PGx paper |
+| metabolism | liver | `CYP2D6` formation | PGx paper |
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -69,25 +86,22 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 09:04 | 5:54 | 0/3/0 | 3/0/0 | 0/0/2 | 291,523/15,437 | einfracz / qwen3.8-27b | 30 | 3/21 | 30/0 | 0 |
+| 2026-12-07 22:06 | 0:53 | 1/3/0 | 3/0/0 | 0/0/2 | 10,209/4,357 | einfracz / qwen3.8-27b | 30 | 3/21 | 30/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 528 matched, 94 returned
-- **screened:** 14  ·  **relevant:** 3
-- **records:** 3  ·  extracted 0  ·  needs review 0  ·  rejected 3  ·  stale 0
+- **screened:** 15  ·  **relevant:** 4
+- **records:** 4  ·  extracted 0  ·  needs review 1  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
 
-_18 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Koubek_2022.pdf` | Koubek EJ et al., Population Pharmacokinetics of Z-Endoxi…, Journal of clinical pharmac… (2022) | popPK | 10 | [10.1002/jcph.2053](https://doi.org/10.1002/jcph.2053) | [35358345](https://pubmed.ncbi.nlm.nih.gov/35358345) | The abstract provides specific numeric values for clearance, central volume, and peripheral volume for the subject drug Z-endoxifen. |
-| `Puszkiel_2021.pdf` | Puszkiel A et al., Model-Based Quantification of Impact of…, Clinical pharmacology and t… (2021) | popPK | 10 | [10.1002/cpt.2077](https://doi.org/10.1002/cpt.2077) | [33047329](https://pubmed.ncbi.nlm.nih.gov/33047329) | The paper reports a population pharmacokinetic model for endoxifen, and specific quantitative parameters (formation clearance reduction percentages and RSEs) are present in the abstract text. |
-| `ter_2014.pdf` | ter Heine R et al., Population pharmacokinetic modelling to…, British journal of clinical… (2014) | popPK | 9 | [10.1111/bcp.12388](https://doi.org/10.1111/bcp.12388) | [24697814](https://pubmed.ncbi.nlm.nih.gov/24697814) | The paper is a population PK study reporting that CYP phenotypes explain variability in endoxifen formation, but specific numeric parameter values (CL, V, Q) are not explicitly listed in the provided evidence text. |
-| `Mueller-Schoell_2020.pdf` | Mueller-Schoell A et al., Obesity Alters Endoxifen Plasma Levels…, Clinical pharmacology and t… (2020) | popPK | 8 | [10.1002/cpt.1960](https://doi.org/10.1002/cpt.1960) | [32578187](https://pubmed.ncbi.nlm.nih.gov/32578187) | The paper describes a population PK model for endoxifen, but specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract text. |
+| `Ralya_2015_ACoP.pdf` | Andrew Ralya et al., Population Pharmacokinetic Model for Or… (2015) | popPK | 10 |  |  | The paper presents a population PK model for endoxifen with all quantitative parameters (CL/F, V, Q, ka) explicitly listed in the text. |
 | `Chae_2015.pdf` | Chae YJ et al., Endoxifen, the active metabolite of tam…, European journal of pharmac… (2015) | pd | 4 | [10.1016/j.ejphar.2015.01.048](https://doi.org/10.1016/j.ejphar.2015.01.048) | [25680947](https://www.ncbi.nlm.nih.gov/pubmed/25680947) | metadata signals extractable PD data (IC50) |
 | `Yong_2020.pdf` | Yong YF et al., Liquid chromatography-tandem mass spect…, Journal of chromatography.… (2020) | pd | 4 | [10.1016/j.jchromb.2020.122148](https://doi.org/10.1016/j.jchromb.2020.122148) | [32416571](https://www.ncbi.nlm.nih.gov/pubmed/32416571) | metadata signals extractable PD data (IC50) |
 | `Agema_2023.pdf` | Agema BC et al., Toward model-informed precision dosing…, Biomedicine & pharmacothera… (2023) | pgx | 8 | [10.1016/j.biopha.2023.114369](https://doi.org/10.1016/j.biopha.2023.114369) | [36753957](https://www.ncbi.nlm.nih.gov/pubmed/36753957) | metadata signals extractable PGX data (CYP2D6, PK/PD-context) |
@@ -103,7 +117,7 @@ _18 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Beverage_2007.pdf` | Beverage JN et al., CYP2D6 polymorphisms and the impact on…, Journal of pharmaceutical s… (2007) | pgx | 5 | [10.1002/jps.20892](https://doi.org/10.1002/jps.20892) | [17518364](https://www.ncbi.nlm.nih.gov/pubmed/17518364) | metadata signals extractable PGX data (CYP2D6) |
 | `Higgins_2011.pdf` | Higgins MJ et al., Pharmacogenetics of endocrine therapy f…, Annual review of medicine (2011) | pgx | 5 | [10.1146/annurev-med-070909-182545](https://doi.org/10.1146/annurev-med-070909-182545) | [21226615](https://www.ncbi.nlm.nih.gov/pubmed/21226615) | metadata signals extractable PGX data (CYP2D6) |
 
-<sub>queue written 2026-10-22 09:00 UTC</sub>
+<sub>queue written 2026-12-07 22:06 UTC</sub>
 
 ## Screened and excluded
 
@@ -157,4 +171,4 @@ _18 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bendoxifen%5D&amp;body=Drug%3A%20endoxifen%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_endoxifen%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-22 09:00 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 22:06 UTC</sub>

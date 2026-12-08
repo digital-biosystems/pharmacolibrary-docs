@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01E&quot;,&quot;href&quot;:&quot;atc/L01E.md&quot;},{&quot;label&quot;:&quot;dacomitinib&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dacomitinib_RuizGarcia2020_estimate_rse&quot;,&quot;label&quot;:&quot;Ruiz-Garcia_2020_estimate_rse&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_estimate_rse.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dacomitinib_RuizGarcia2020_parameter_estimate&quot;,&quot;label&quot;:&quot;Ruiz-Garcia_2020_parameter_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_parameter_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Dacomitinib_Giri2015_reference&quot;,&quot;label&quot;:&quot;Giri_2015_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dacomitinib/Dacomitinib_Giri2015_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # dacomitinib
 
@@ -20,7 +21,14 @@ Dacomitinib is a protein kinase inhibitor used to treat non-small-cell lung carc
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| dacomitinib | parent | 469.939 | C24H25ClFN5O2 | DrugBank | [11511120](https://pubchem.ncbi.nlm.nih.gov/compound/11511120) | Liu_2024, Ruiz-Garcia_2020 |
+| dacomitinib | parent | 469.939 | C24H25ClFN5O2 | DrugBank | [11511120](https://pubchem.ncbi.nlm.nih.gov/compound/11511120) | Giri_2015_ACoP, Liu_2024, Ruiz-Garcia_2020 |
+| metabolite | metabolite | — (mass units only) | — | — | — | — |
+
+## Start here
+
+> **Ruiz-Garcia_2020_estimate_rse** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy volunteers. [Run it in the simulator](drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_estimate_rse.md?tab=Simulation) · [record](drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_estimate_rse.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
@@ -32,11 +40,33 @@ Dacomitinib is a protein kinase inhibitor used to treat non-small-cell lung carc
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q81 — no SI value to build from</sub> | [Ruiz-Garcia_2020_estimate_rse](drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_estimate_rse.md) | — | 1-compartment (no model) | 8 | Ruiz-Garcia A et al., Pharmacokinetic Models to Characterize…, Pharmaceutics (2020) | [10.3390/pharmaceutics12040330](https://doi.org/10.3390/pharmaceutics12040330) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q81 — no SI value to build from</sub> | [↳ parameter_estimate](drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_parameter_estimate.md) | — | 1-compartment (no model) | 7 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_topology_template</sub> | [Ruiz-Garcia_2020_estimate_rse](drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_estimate_rse.md) | ▶ model + simulator | 2-compartment, oral | 8 | Ruiz-Garcia A et al., Pharmacokinetic Models to Characterize…, Pharmaceutics (2020) | [10.3390/pharmaceutics12040330](https://doi.org/10.3390/pharmaceutics12040330) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_topology_template</sub> | [↳ parameter_estimate](drugs/drug_dacomitinib/Dacomitinib_RuizGarcia2020_parameter_estimate.md) | ▶ model + simulator | 2-compartment, oral | 7 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T3_topology_template</sub> | [Giri_2015_ACoP_reference](drugs/drug_dacomitinib/Dacomitinib_Giri2015_reference.md) | ▶ model + simulator | 2-compartment, IV | 6 | Nagdeep Giri et al., Population Pharmacokinetic Model (PopPK… (2015) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Liu_2024_fasted_state](drugs/drug_dacomitinib/Dacomitinib_Liu2024_fasted_state.md) | — | 1-compartment (no model) | 4 | Liu J et al., Effects of H2-Receptor Antagonists on t…, Pharmaceutics (2024) | [10.3390/pharmaceutics16010118](https://doi.org/10.3390/pharmaceutics16010118) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ fed_state](drugs/drug_dacomitinib/Dacomitinib_Liu2024_fed_state.md) | — | 1-compartment (no model) | 4 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ geometric_mean_ng_ml_geometric_cv](drugs/drug_dacomitinib/Dacomitinib_Liu2024_geometric_mean_ng_ml_geometric_cv.md) | — | 1-compartment (no model) | 1 |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=dacomitinib).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | mammary gland | `ABCG2` inhibitor/substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor/substrate | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+| metabolism | brain | `CYP2D6` inhibitor/substrate | DrugBank actor |
+| metabolism | liver | `CYP2C9` substrate, `CYP2D6` inhibitor/substrate, `CYP3A4` substrate, `SLC22A1` inhibitor, `UGT1A1` inhibitor | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate, `UGT1A1` inhibitor | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor/substrate | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor/substrate, `ABCG2` inhibitor/substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: EGFR (inhibitor), ERBB2 (target), ERBB4 (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,14 +80,24 @@ Dacomitinib is a protein kinase inhibitor used to treat non-small-cell lung carc
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 21:18 | 0:04 | 2/3/0 | 0/0/0 | 0/0/0 | 4,309/170 | einfracz / qwen3.8-27b | 6 | 0/3 | 6/0 | 0 |
+| 2026-12-07 22:02 | 1:23 | 2/4/0 | 0/0/0 | 0/0/0 | 23,773/13,025 | einfracz / qwen3.8-27b | 6 | 0/3 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 8 matched, 8 returned
-- **screened:** 2  ·  **relevant:** 2
-- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
+- **screened:** 3  ·  **relevant:** 3
+- **records:** 6  ·  extracted 0  ·  needs review 2  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Giri_2015_ACoP.pdf` | Nagdeep Giri et al., Population Pharmacokinetic Model (PopPK… (2015) | popPK | 10 |  |  | The paper presents a population pharmacokinetic model for dacomitinib in humans with all key numeric parameter estimates (CL, V1, Q, V2, F, MTT) clearly listed in Table 1. |
+
+<sub>queue written 2026-12-07 22:01 UTC</sub>
 
 ## Screened and excluded
 
@@ -74,4 +114,4 @@ Dacomitinib is a protein kinase inhibitor used to treat non-small-cell lung carc
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdacomitinib%5D&amp;body=Drug%3A%20dacomitinib%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dacomitinib%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-06 23:18 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 22:01 UTC</sub>

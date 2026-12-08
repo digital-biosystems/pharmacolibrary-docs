@@ -72,7 +72,7 @@ Captopril is an ACE inhibitor used to treat high blood pressure and certain form
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 05:32 | 17:33 | 4/1/0 | 3/0/0 | 1/0/1 | 322,397/42,214 | ollama / qwen3.8:27b-mtp-q8_0 | 42 | 20/21 | 22/20 | 0 |
+| 2026-12-07 05:47 | 0:00 | 4/1/0 | 3/0/0 | 1/0/1 | 1,187/66 | einfracz / qwen3.8-27b | 42 | 20/21 | 22/20 | 0 |
 
 ## Coverage
 
@@ -83,17 +83,18 @@ Captopril is an ACE inhibitor used to treat high blood pressure and certain form
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Myshkina_2024_PAGE.pdf` | Mariia Myshkina et al., Captopril in Focus: Establishing an Ope…, PAGE (2024) | popPK | 9 |  |  | The paper describes a PBPK model and dataset for captopril but the specific numeric parameter values are in an external database and not explicitly listed in the provided text. |
 | `Evans_1984.pdf` | Evans MA et al., Pharmacokinetic and pharmacodynamic mod…, European journal of clinica… (1984) | pd | 5 | [10.1007/BF00630293](https://doi.org/10.1007/BF00630293) | [6723764](https://www.ncbi.nlm.nih.gov/pubmed/6723764) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Garrett_2023.pdf` | Garrett M et al., Population modeling of bosutinib exposu…, Cancer medicine (2023) | pd | 5 | [10.1002/cam4.6439](https://doi.org/10.1002/cam4.6439) | [37553873](https://www.ncbi.nlm.nih.gov/pubmed/37553873) | metadata signals extractable PD data (exposure-response) |
 | `Hsyu_2013.pdf` | Hsyu PH et al., Pharmacokinetic-pharmacodynamic relatio…, Cancer chemotherapy and pha… (2013) | pd | 5 | [10.1007/s00280-012-1998-4](https://doi.org/10.1007/s00280-012-1998-4) | [23070145](https://www.ncbi.nlm.nih.gov/pubmed/23070145) | metadata signals extractable PD data (exposure-response) |
 | `Penttilä_2001.pdf` | Penttilä J et al., Pharmacokinetic-pharmacodynamic model f…, European journal of clinica… (2001) | pd | 5 | [10.1007/s002280100288](https://doi.org/10.1007/s002280100288) | [11417448](https://www.ncbi.nlm.nih.gov/pubmed/11417448) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Weinshilboum_1984.pdf` | Weinshilboum RM, Human pharmacogenetics of methyl conjug…, Federation proceedings (1984) | pgx | 5 |  | [6714437](https://www.ncbi.nlm.nih.gov/pubmed/6714437) | metadata signals extractable PGX data (COMT) |
 
-<sub>queue written 2026-10-07 05:16 UTC</sub>
+<sub>queue written 2026-12-07 05:47 UTC</sub>
 
 ## Screened and excluded
 
@@ -137,6 +138,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Manjón_2023 | not_relevant | 0 | 0 | The paper discusses 3D genome organization and Taxol resistance in cancer cells, unrelated to captopril pharmacogenomics. |
 | PGx | Marette_1993 | not_relevant | 0 | 0 | The paper studies glucose transport in brown adipocytes of diabetic rats and does not mention captopril or its pharmacokinetics/pharmacodynamics. |
 | PGx | Merz_2024 | not_relevant | 0 | 0 | The paper focuses on ONECUT1 gene variants and their role in pancreatic development and diabetes, with no mention of captopril or its pharmacokinetic/pharmacodynamic parameters. |
+| popPK | Myshkina_2024_PAGE | relevant | 9 | 2 | The paper describes a PBPK model and dataset for captopril but the specific numeric parameter values are in an external database and not explicitly listed in the provided text. |
 | PGx | Nademanee_1995 | not_relevant | 0 | 0 | The paper focuses on bone marrow transplantation outcomes and HLA matching, with no mention of captopril or its pharmacokinetics/pharmacodynamics. |
 | PGx | Nagai_2015 | not_relevant | 0 | 0 | The paper investigates the pharmacogenomics of warfarin, not captopril. |
 | PGx | Ohara_2014 | not_relevant | 0 | 0 | The paper investigates pharmacogenomic effects on warfarin, not captopril. |

@@ -44,7 +44,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-11 08:56 | 51:24 | 0/0/0 | 2/3/0 | 0/0/0 | 934,951/28,021 | einfracz / qwen3.8-27b | 27 | 12/15 | 27/0 | 0 |
+| 2026-11-11 08:56 | 51:24 | 0/0/0 | 2/3/0 | 0/0/0 | 934,951/28,021 | einfracz / qwen3.8-27b | 28 | 12/15 | 28/0 | 0 |
 
 ## Coverage
 
@@ -175,5 +175,5 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmonoisobutyl_phthalic_acid%5D&body=Drug%3A%20monoisobutyl_phthalic_acid%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_monoisobutyl_phthalic_acid/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmonoisobutyl_phthalic_acid%5D&amp;body=Drug%3A%20monoisobutyl_phthalic_acid%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_monoisobutyl_phthalic_acid%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

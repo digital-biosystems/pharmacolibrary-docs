@@ -56,7 +56,7 @@ This semi-synthetic opioid serves as an analgesic for pain and suppresses cough.
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 05:06 | 1:11 | 0/1/0 | 0/0/0 | 0/0/4 | 107,882/6,204 | einfracz / qwen3.8-27b | 20 | 2/7 | 12/2 | 0 |
+| 2026-12-07 12:16 | 0:00 | 0/1/0 | 0/0/0 | 0/0/4 | 1,384/75 | einfracz / qwen3.8-27b | 20 | 2/7 | 12/2 | 0 |
 
 ## Coverage
 
@@ -67,11 +67,10 @@ This semi-synthetic opioid serves as an analgesic for pain and suppresses cough.
 
 ## Full-text requests
 
-_13 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Bond_2017.pdf` | Bond M et al., Effect of Food on the Pharmacokinetics…, Clinical drug investigation (2017) | popPK | 8 | [10.1007/s40261-017-0575-3](https://doi.org/10.1007/s40261-017-0575-3) | [28948482](https://pubmed.ncbi.nlm.nih.gov/28948482) | The study reports population PK modeling for hydrocodone, but the specific numeric parameter values (CL, V, Q, ka) are not listed in the provided text, only summary ratios (Cmax, AUC) and model predictions. |
 | `Graziani_2016.pdf` | Graziani M et al., Gender difference in prescription opioi…, Pharmacological research (2016) | pgx | 8 | [10.1016/j.phrs.2016.04.012](https://doi.org/10.1016/j.phrs.2016.04.012) | [27107788](https://www.ncbi.nlm.nih.gov/pubmed/27107788) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Linares_2015.pdf` | Linares OA et al., Individualized Hydrocodone Therapy Base…, The Clinical journal of pain (2015) | pgx | 8 | [10.1097/AJP.0000000000000214](https://doi.org/10.1097/AJP.0000000000000214) | [25621429](https://www.ncbi.nlm.nih.gov/pubmed/25621429) | metadata signals extractable PGX data (CYP2D6, PK/PD-context) |
 | `Nahid_2025.pdf` | Nahid NA et al., CYP2D6 Phenotypes and Emergency Departm…, JAMA network open (2025) | pgx | 8 | [10.1001/jamanetworkopen.2025.23543](https://doi.org/10.1001/jamanetworkopen.2025.23543) | [40720122](https://www.ncbi.nlm.nih.gov/pubmed/40720122) | metadata signals extractable PGX data (CYP2D6, PK/PD-context) |
@@ -85,7 +84,7 @@ _13 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Patel_2021.pdf` | Patel JN et al., Potentially actionable pharmacogenetic…, Supportive care in cancer :… (2021) | pgx | 5 | [10.1007/s00520-021-06170-4](https://doi.org/10.1007/s00520-021-06170-4) | [33758969](https://www.ncbi.nlm.nih.gov/pubmed/33758969) | metadata signals extractable PGX data (CYP2B6) |
 | `Stamer_2010.pdf` | Stamer UM et al., Personalized therapy in pain management…, Pharmacogenomics (2010) | pgx | 5 | [10.2217/pgs.10.47](https://doi.org/10.2217/pgs.10.47) | [20504256](https://www.ncbi.nlm.nih.gov/pubmed/20504256) | metadata signals extractable PGX data (CYP2D6) |
 
-<sub>queue written 2026-10-07 05:05 UTC</sub>
+<sub>queue written 2026-12-07 12:16 UTC</sub>
 
 ## Screened and excluded
 
@@ -97,6 +96,7 @@ _13 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Bell_2015 | not_relevant | 1 | 0 | The paper is a review of pharmacogenomic associations with opioid response and does not report any concentration-effect or dose-response PD models or numeric PD parameters for hydrocodone. |
 | PGx | Bell_2015 | not_relevant | 2 | 1 | The text only mentions hydrocodone in passing when listing CYP2D6 substrates, but does not report any pharmacogenomic effects on its PK or PD parameters. |
 | popPK | Bond_2017 | relevant | 8 | 2 | The study reports population PK modeling for hydrocodone, but the specific numeric parameter values (CL, V, Q, ka) are not listed in the provided text, only summary ratios (Cmax, AUC) and model predictions. |
+| popPK | Cao_2024_PAGE | relevant | 8 | 2 | PBPK model reports DDI metrics (CmaxR, AUCR) and GMFE, but lacks explicit base PK parameter values (CL, V, ka, t1/2) in the text. |
 | PGx | Cavallari_2026 | not_relevant | 1 | 0 | The paper is a clinical trial on prescribing behavior and pain outcomes, not a study characterizing the pharmacokinetic or pharmacodynamic parameters of hydrocodone itself. |
 | PGx | Chanfreau-Coffinier_2022 | not_relevant | 0 | 0 | The paper describes an epidemiological analysis of prescription patterns and prevalence of CYP2D6 phenotypes/interactions, but does not report specific PK or PD parameter changes resulting from these genetic variants. |
 | PD | Coates_2023 | not_relevant | 2 | 0 | The paper is a minireview of drug-drug interactions and metabolism; it does not report original pharmacodynamic data or numeric PD parameters (e.g., Emax, EC50) for hydrocodone. |
@@ -108,6 +108,7 @@ _13 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Grimsrud_2022 | not_relevant | 1 | 0 | The paper identifies patients with CYP2D6 variants who took hydrocodone but does not report any pharmacokinetic or pharmacodynamic data, nor does it quantify the effect of the genotype on the drug's parameters. |
 | popPK | Guenther_2018 | irrelevant | 3 | 0 | The study focuses on bioavailability and abuse potential (Cmax, AUC comparisons) rather than reporting specific pharmacokinetic disposition parameters (CL, V, ka, or compartmental models). |
 | PD | Guenther_2018 | not_relevant | 2 | 1 | The study reports PK parameters and PD endpoint means (Drug Liking VAS) but does not provide a concentration-effect model, Emax/EC50 parameters, or a derivable exposure-response curve. |
+| popPK | Gülave_2021_PAGE | irrelevant | 2 | 0 | This is a PBPK modeling study focused on CNS distribution mechanisms (BBB transport) rather than the quantification of standard systemic disposition parameters (CL, V, t1/2) for hydrocodone. |
 | PGx | Hendrickson_2012 | not_relevant | 0 | 0 | The paper is a review of opioid transfer into breast milk and does not report specific pharmacogenomic effect sizes or quantitative data on how CYP2D6 genotypes alter hydrocodone PK parameters. |
 | PGx | Kleine-Brueggeney_2010 | not_relevant | 2 | 0 | The text is a general review mentioning hydrocodone as a substrate of CYP2D6 but provides no specific pharmacokinetic or pharmacodynamic data or effect sizes. |
 | PD | Manca_2023 | not_relevant | 0 | 0 | The paper describes a UHPLC-MS/MS analytical method for quantifying opioids in tissues and reports concentration data, but it does not model or report any pharmacodynamic (exposure-response or dose-response) relationships or PD parameters. |

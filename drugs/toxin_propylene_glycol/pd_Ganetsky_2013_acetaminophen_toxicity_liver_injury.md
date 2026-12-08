@@ -17,9 +17,9 @@
 
 **Model:** No model was generated from this record.
 
-> The paper describes the mechanism of propylene glycol affecting acetaminophen toxicity/liver injury as inhibition, though the specific mathematical model family and effect form are not resolved. No specific potency or rate values, such as IC50, Imax, or kinetic rate constants, are provided in the available text.
+> No pharmacodynamic model is described in the paper excerpts, as no full text is available to link propylene glycol concentrations to acetaminophen toxicity. Therefore, the mechanism, direction of effect, and potency parameters cannot be reported.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Ganetsky_2013`
 - **model family:** `unknown`
@@ -48,5 +48,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpropylene_glycol%5D%20pd_Ganetsky_2013_acetaminophen_toxicity_liver_injury&body=Drug%3A%20propylene_glycol%0ARecord%3A%20pd_Ganetsky_2013_acetaminophen_toxicity_liver_injury%0APaper%3A%20Ganetsky_2013%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_propylene_glycol/pd_Ganetsky_2013_acetaminophen_toxicity_liver_injury%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpropylene_glycol%5D%20pd_Ganetsky_2013_acetaminophen_toxicity_liver_injury&amp;body=Drug%3A%20propylene_glycol%0ARecord%3A%20pd_Ganetsky_2013_acetaminophen_toxicity_liver_injury%0APaper%3A%20Ganetsky_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_propylene_glycol%2Fpd_Ganetsky_2013_acetaminophen_toxicity_liver_injury%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Propylene glycol](drugs/toxin_propylene_glycol/)</sub>

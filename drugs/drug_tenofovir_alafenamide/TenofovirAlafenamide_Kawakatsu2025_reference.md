@@ -4,11 +4,11 @@
 
 # tenofovir alafenamide — `TenofovirAlafenamide_Kawakatsu2025_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
 > The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
 
-<div class="pk-model-meta" hidden drug="tenofovir alafenamide" model-id="TenofovirAlafenamide_Kawakatsu2025_reference" status="rejected" stale="false" population="children and adolescents with HIV-1" measured-compound="tenofovir_alafenamide" parameterization="apparent" topology="parent_metabolite"></div>
+<div class="pk-model-meta" hidden drug="tenofovir alafenamide" model-id="TenofovirAlafenamide_Kawakatsu2025_reference" status="needs_review" stale="false" population="children and adolescents with HIV-1" measured-compound="tenofovir_alafenamide" parameterization="apparent" topology="parent_metabolite"></div>
 
 ## Citation
 Sonoko Kawakatsu, Yanan Zheng, Anita Wen, Vinicius Adriano Vieira, Xiaoning Wang. Population Pharmacokinetic Analysis of Tenofovir Alafenamide (TAF) and Tenofovir (TFV) in Adolescents and Children with HIV-1. PAGE 33 (2025) (2025).
@@ -20,14 +20,14 @@ Sonoko Kawakatsu, Yanan Zheng, Anita Wen, Vinicius Adriano Vieira, Xiaoning Wang
 ## Model
 
 **Structure:** parent + metabolite; no model was built for this record.  
-**Parameterization:** CL/F, Q/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameterization:** CL/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_tenofovir_alafenamide v1_tenofovir_alafenamide cl_f_tenofovir v2_f_tenofovir q_f_tenofovir"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_tenofovir_alafenamide v1_tenofovir_alafenamide cl_f_tenofovir v2_f_tenofovir"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -35,13 +35,12 @@ Sonoko Kawakatsu, Yanan Zheng, Anita Wen, Vinicius Adriano Vieira, Xiaoning Wang
 | central volume (V/F) | V1 | 28.0 | L |
 | apparent TFV clearance | CL/F | 10.5 | L/h |
 | apparent peripheral volume | V2/F | 871 | L |
-| apparent intercompartmental clearance | Q/F | 3780 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Kawakatsu2025_reference/TenofovirAlafenamide_Kawakatsu2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.9). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.9). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,7 +62,6 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 | central volume (V/F) | `Q63` · V1 | 28.0 | L | 0.028 | m3 | l | exact (1) | Kawakatsu_2025_PAGE:abstract |
 | apparent TFV clearance | `Q27` · CL/F | 10.5 | L/h | 2.917e-06 | m3/s | l/h | exact (1) | Kawakatsu_2025_PAGE:abstract |
 | apparent peripheral volume | `Q82` · V2/F | 871 | L | 0.871 | m3 | l | exact (1) | Kawakatsu_2025_PAGE:abstract |
-| apparent intercompartmental clearance | `Q69` · Q/F | 3780 | L |  |  | l | exact (1) | Kawakatsu_2025_PAGE:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -77,12 +75,12 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 - covariate category for allometric_exponent from footnote/prose kept as documentation only (['Kawakatsu_2025_PAGE:abstract', 'Kawakatsu_2025_PAGE:abstract'])
 - dropped value-less row: 'parameter estimates (95% CI) were 10.5 L/h (10.1, 10.9) for apparent TFV clearance, 871 L (799, 950) for apparent peripheral volume, and 3780 L (2240, 6370) for apparent intercompartmental clearance'
 - unit_dimension_mismatch: 'apparent intercompartmental clearance' → Q69 (unit '[length] ** 3' vs ontology '[length] ** 3 / [time]') — route to review
+- 'apparent intercompartmental clearance' left out of the parameters: its unit 'L' cannot be Q69 (Q/F) — see dimension_conflicts
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=tenofovir_alafenamide
-- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - topology: transfer parameter unlinked (Q100) — add Kfm/formation-rate/rate-constant to the ontology; routing to review
 - template fit: PK_3M_9C — formed from central; parent 1, metabolites [1]
 - status held at "Needs review" — not promoted
-- row roles (LLM): model_class=compartmental; 8/8 row label(s) assigned, 5 linked by role; re-tagged tenofovir_alafenamide→parent ×3, tenofovir_alafenamide→tenofovir ×4
+- row roles (LLM): model_class=compartmental; 8/8 row label(s) assigned, 5 linked by role; re-tagged tenofovir_alafenamide→parent ×2, tenofovir_alafenamide→tenofovir ×3
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 
 **Extraction notes:**
@@ -115,16 +113,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |
+| C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Kawakatsu_2025_PAGE:abstract'] |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Kawakatsu_2025_PAGE:abstract'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Kawakatsu_2025_PAGE:abstract'] |
-| C5_dimension_Q69 | fail | [length] ** 3 / [time] | L ([length] ** 3) | ['Kawakatsu_2025_PAGE:abstract'] |
 | C5_dimension_Q82 | pass | [length] ** 3 |  | ['Kawakatsu_2025_PAGE:abstract'] |
 | C7_apparent_coherence | pass |  |  |  |
-| C8_topology | pass |  |  |  |
+| C8_topology | fail |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 30.8 L/h | ['Kawakatsu_2025_PAGE:abstract'] |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 10.5 L/h | ['Kawakatsu_2025_PAGE:abstract'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 28 L | ['Kawakatsu_2025_PAGE:abstract'] |
@@ -140,9 +137,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 

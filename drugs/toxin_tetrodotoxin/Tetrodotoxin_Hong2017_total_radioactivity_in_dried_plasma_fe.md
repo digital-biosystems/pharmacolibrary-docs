@@ -33,6 +33,8 @@ Hong B, Chen H, Han J, Xie Q, He J, Bai K et al. A Study of 11-[³H]-Tetrodotoxi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="tmax_tetrodotoxin cmax_tetrodotoxin auct_tetrodotoxin auc_tetrodotoxin mrt_tetrodotoxin t1_2z_tetrodotoxin cl_tetrodotoxin v_tetrodotoxin"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tmax (h) | tmax | 0.11 | h |
@@ -43,6 +45,8 @@ Hong B, Chen H, Han J, Xie Q, He J, Bai K et al. A Study of 11-[³H]-Tetrodotoxi
 | t½ (h) | t1/2z | 2.59 | h |
 | CL | CL | 1349.4 | mL/h/kg |
 | Vd | V | 1824.68 | mL/kg |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_tetrodotoxin/Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_fe/Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_fe_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -149,6 +153,7 @@ Without a unit the value cannot be converted, so the model cannot use it. The ch
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_tetrodotoxin/Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_fe/Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_fe_sbml.zip" download>Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_fe_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_tetrodotoxin/Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_fe/Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_fe_cellml.zip" download>Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_fe_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -202,5 +207,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btetrodotoxin%5D%20Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_fe&body=Drug%3A%20tetrodotoxin%0ARecord%3A%20Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_fe%0APaper%3A%20Hong_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_tetrodotoxin/Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_fe%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btetrodotoxin%5D%20Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_fe&amp;body=Drug%3A%20tetrodotoxin%0ARecord%3A%20Tetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_fe%0APaper%3A%20Hong_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_tetrodotoxin%2FTetrodotoxin_Hong2017_total_radioactivity_in_dried_plasma_fe%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-11 03:42 UTC</sub>

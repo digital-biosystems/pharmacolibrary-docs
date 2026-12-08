@@ -22,9 +22,9 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [VegasRodriguez_2025_PAGE_CD4](drugs/drug_lenacapavir/pd_VegasRodriguez_2025_PAGE_CD4.md) | CD4+ T cells ← lenacapavir · disease-progression model | — | Alberto Vegas Rodriguez et al., INTEGRATED POPULATION PKPD MODELLING OF…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [VegasRodriguez_2025_PAGE_HIV_RNA](drugs/drug_lenacapavir/pd_VegasRodriguez_2025_PAGE_HIV_RNA.md) | viral RNA ← lenacapavir · disease-progression model | — | Alberto Vegas Rodriguez et al., INTEGRATED POPULATION PKPD MODELLING OF…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Vegas_2025_HIV_RNA](drugs/drug_lenacapavir/pd_Vegas_2025_HIV_RNA.md) | HIV-RNA biomarker turnover ← lenacapavir | — | Vegas Rodriguez A et al., Integrated Population Pharmacokinetic-p…, The AAPS journal (2025) | [10.1208/s12248-025-01136-4](https://doi.org/10.1208/s12248-025-01136-4) |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [VegasRodriguez_2025_PAGE_CD4](drugs/drug_lenacapavir/pd_VegasRodriguez_2025_PAGE_CD4.md) | CD4+ T cells ← lenacapavir · disease-progression model | — | Alberto Vegas Rodriguez et al., INTEGRATED POPULATION PKPD MODELLING OF…, PAGE (2025) | — |
-| <span class="pk-badge pk-badge--red">Rejected</span> | [VegasRodriguez_2025_PAGE_HIV_RNA](drugs/drug_lenacapavir/pd_VegasRodriguez_2025_PAGE_HIV_RNA.md) | viral RNA ← lenacapavir · disease-progression model | — | Alberto Vegas Rodriguez et al., INTEGRATED POPULATION PKPD MODELLING OF…, PAGE (2025) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -38,7 +38,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:37 | 0:00 | 0/0/0 | 1/2/0 | 0/0/0 | 1,955/73 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
+| 2026-12-07 06:33 | 0:00 | 0/0/0 | 3/0/0 | 0/0/0 | 1,416/80 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
 
 ## Coverage
 
@@ -53,15 +53,16 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Imperial_2025_PAGE.pdf` | Marjorie Imperial et al., Population Pharmacokinetic Analysis of…, PAGE (2025) | popPK | 9 |  |  | The paper reports a population PK model for lenacapavir with qualitative covariate effects, but specific numeric parameter values (CL, V, Q, ka) are not listed in the provided text. |
+| `Imperial_2024_PAGE.pdf` | Marjorie Z. Imperial et al., Step-Wise Population Pharmacokinetic Mo…, PAGE (2024) | popPK | 10 |  |  | The paper describes a population PK model for lenacapavir in humans, providing specific absorption parameters (lag times, bioavailability, phase percentages) but lacks the central disposition parameters (CL, V) typically required for full characterization. |
 
-<sub>queue written 2026-12-07 02:37 UTC</sub>
+<sub>queue written 2026-12-07 06:33 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Canales_2025 | irrelevant | 4 | 2 | The paper is a medicinal chemistry discovery review that primarily reports in vitro/in silico parameters (predCL, EC50) and qualitative PK characteristics, rather than providing a quantitative population-PK model with CL/V/Q values for lenacapavir. |
+| popPK | Imperial_2024_PAGE | relevant | 10 | 4 | The paper describes a population PK model for lenacapavir in humans, providing specific absorption parameters (lag times, bioavailability, phase percentages) but lacks the central disposition parameters (CL, V) typically required for full characterization. |
 | popPK | Imperial_2025_PAGE | relevant | 9 | 3 | The paper reports a population PK model for lenacapavir with qualitative covariate effects, but specific numeric parameter values (CL, V, Q, ka) are not listed in the provided text. |
 | popPK | Jogiraju_2025 | relevant | 3 | 5 | The study reports non-compartmental pharmacokinetic parameters (Cmax, AUC, Ctrough, Tmax) for lenacapavir in humans, but does not report specific disposition parameters like clearance (CL), volume of distribution (V), or half-life, nor does it provide a compartmental or population-PK model. |
 | popPK | Margot_2021 | irrelevant | 0 | 0 | The study reports in-vitro virological susceptibility (EC50) data for HIV mutants, not pharmacokinetic parameters (CL, V, ka) for lenacapavir. |

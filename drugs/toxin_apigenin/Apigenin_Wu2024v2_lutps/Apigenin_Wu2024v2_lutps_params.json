@@ -8,6 +8,30 @@
  "observables": [
   "retainedFraction"
  ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Wu_2024_2:other_prose",
+    "value_si": 21.5
+   },
+   {
+    "source": "Wu_2024_2:other_prose",
+    "value_si": 4.0
+   },
+   {
+    "source": "Wu_2024_2:other_prose",
+    "value_si": 60.0
+   },
+   {
+    "source": "Wu_2024_2:other_prose",
+    "value_si": 49.1
+   },
+   {
+    "source": "Wu_2024_2:other_prose",
+    "value_si": 6.4
+   }
+  ]
+ },
  "parameters": {
   "A[1]": 1.0,
   "MM": 0.27024000000000004,

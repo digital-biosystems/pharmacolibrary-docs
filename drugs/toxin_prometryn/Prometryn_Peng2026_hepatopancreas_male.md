@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> The record is rejected because prometryn parameters Cmax, AUC0-120 h, and AUC0-∞ use mass-based units instead of volume-based units.
 
 <div class="pk-model-meta" hidden drug="Prometryn" model-id="Prometryn_Peng2026_hepatopancreas_male" status="rejected" stale="false" population="red swamp crayfish (Procambarus clarkii)" measured-compound="Prometryn" parameterization="apparent" topology="1C"></div>
 
@@ -59,9 +59,13 @@ Peng J, Wan Y, Yu Y, Mao T, Zhou J, Zhang L et al. Comprehensive assessment of p
 
 ### Reviewer guidance
 
+**The record is rejected because prometryn parameters Cmax, AUC0-120 h, and AUC0-∞ use mass-based units instead of volume-based units.**
+
+The parameter Cmax is recorded as 1906.00 µg/kg, which represents a mass ratio rather than a concentration. The area under the curve parameters AUC0-120 h and AUC0-∞ are given as 49989.25 h·μg/kg and 50441.17 h·μg/kg, respectively. These mass-based units conflict with the required volume-based dimensions for concentration and area under the curve metrics. Extracted — prometryn: kel 0.0248 1/h, t1/2z 28 h, tmax 12 h, Cmax 1.91e+03 µg/kg, AUCt 5e+04 h·μg/kg, AUC∞ 5.04e+04 h·μg/kg, AUC/dose 5.25e+03 h·μg·kg/L/mg, AUC%ext 0.896, … (+2).
+
 Independently confirmed by `gpt-oss-120b`.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

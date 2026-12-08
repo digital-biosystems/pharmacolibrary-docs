@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01X&quot;,&quot;href&quot;:&quot;atc/L01X.md&quot;},{&quot;label&quot;:&quot;panobinostat&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Panobinostat_Savelieva2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Savelieva_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_panobinostat/Panobinostat_Savelieva2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Panobinostat_Savelieva2015_nlmixr2lib_allometric&quot;,&quot;label&quot;:&quot;Savelieva_2015_nlmixr2lib_allometric&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_panobinostat/Panobinostat_Savelieva2015_nlmixr2lib_allometric.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # panobinostat
 
@@ -22,11 +23,45 @@ Panobinostat is an antineoplastic agent and histone deacetylase inhibitor used t
 |---|---|---|---|---|---|---|
 | panobinostat | parent | 349.434 | C21H23N3O2 | DrugBank | [6918837](https://pubchem.ncbi.nlm.nih.gov/compound/6918837) | Savelieva_2015 |
 
+## Start here
+
+> **Savelieva_2015_nlmixr2lib** — <span class="pk-badge pk-badge--orange">Needs review</span> Advanced hematologic and solid tumors, including cutaneous T-cell lymphoma, chronic myeloid leukemia, multiple myeloma, Hodgkin lymphoma, non-Hodgkin lymphoma and advanced solid tumors, n = 581. [Run it in the simulator](drugs/drug_panobinostat/Panobinostat_Savelieva2015_nlmixr2lib.md?tab=Simulation) · [record](drugs/drug_panobinostat/Panobinostat_Savelieva2015_nlmixr2lib.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Savelieva_2015 · CL</text><circle cx="351.0" cy="30.0" r="4" fill="#ef6c00"><title>Savelieva_2015 · CL: 28.83 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Savelieva_2015 · CL</text><circle cx="371.9" cy="46.0" r="4" fill="#ef6c00"><title>Savelieva_2015 · CL: 33.09 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Savelieva_2015 · CL</text><circle cx="371.9" cy="62.0" r="4" fill="#ef6c00"><title>Savelieva_2015 · CL: 33.1 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Savelieva_2015 · V1</text><circle cx="328.3" cy="30.0" r="4" fill="#ef6c00"><title>Savelieva_2015 · V1: 24.84 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Savelieva_2015 · V1</text><circle cx="361.3" cy="46.0" r="4" fill="#ef6c00"><title>Savelieva_2015 · V1: 30.86 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Savelieva_2015_reference](drugs/drug_panobinostat/Panobinostat_Savelieva2015_reference.md) | — | 1-compartment (no model) | 1 (+3 cov.) | Savelieva M et al., Population pharmacokinetics of intraven…, European journal of clinica… (2015) | [10.1007/s00228-015-1846-7](https://doi.org/10.1007/s00228-015-1846-7) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_t_half_beta</sub> | [Savelieva_2015_nlmixr2lib](drugs/drug_panobinostat/Panobinostat_Savelieva2015_nlmixr2lib.md) | ▶ model + simulator | 3-compartment, oral | 8 | Savelieva M et al., Population pharmacokinetics of intraven…, European journal of clinica… (2015) | [10.1007/s00228-015-1846-7](https://doi.org/10.1007/s00228-015-1846-7) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_t_half_beta</sub> | [↳ nlmixr2lib_allometric](drugs/drug_panobinostat/Panobinostat_Savelieva2015_nlmixr2lib_allometric.md) | ▶ model + simulator | 3-compartment, oral | 9 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [↳ reference](drugs/drug_panobinostat/Panobinostat_Savelieva2015_reference.md) | — | 1-compartment (no model) | 1 (+3 cov.) |  |  |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=panobinostat).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | small intestine | `ABCB1` substrate | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` substrate | DrugBank actor |
+| distribution | placenta | `ABCB1` substrate | DrugBank actor |
+| distribution | testis | `ABCB1` substrate | DrugBank actor |
+| metabolism | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | brain | `CYP2D6` inhibitor | DrugBank actor |
+| metabolism | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| metabolism | liver | `CYP2D6` inhibitor, `CYP3A4` substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` substrate | DrugBank actor |
+| excretion | kidney | `ABCB1` substrate | DrugBank actor |
+| excretion | liver | `ABCB1` substrate | DrugBank actor |
+
+<sub>Actors without a tissue in the table: HDAC1 (inhibitor).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -40,24 +75,14 @@ Panobinostat is an antineoplastic agent and histone deacetylase inhibitor used t
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 22:36 | 0:56 | 1/0/0 | 0/0/0 | 0/0/0 | 128,791/4,696 | einfracz / qwen3.8-27b | 4 | 0/4 | 3/1 | 0 |
+| 2026-12-07 19:27 | 0:01 | 3/0/0 | 0/0/0 | 0/0/0 | 3,949/107 | einfracz / qwen3.8-27b | 4 | 0/4 | 3/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 6 matched, 6 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Sharma_2015.pdf` | Sharma S et al., A phase I, open-label, multicenter stud…, Cancer chemotherapy and pha… (2015) | popPK | 8 | [10.1007/s00280-014-2612-8](https://doi.org/10.1007/s00280-014-2612-8) | [25377157](https://pubmed.ncbi.nlm.nih.gov/25377157) | The study is a Phase I PK study of panobinostat in humans, reporting AUC, renal clearance, and metabolite ratios, which are quantitative disposition parameters, though specific CL/F and V values are likely in the full text or tables not fully detailed here. |
-
-<sub>queue written 2026-10-06 22:35 UTC</sub>
 
 ## Screened and excluded
 
@@ -65,6 +90,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 |---|---|---|---|---|---|
 | popPK | Peer_2018 | irrelevant | 0 | 0 | The study models the pharmacokinetics and pharmacodynamics of belinostat, with panobinostat mentioned only as a comparator agent. |
 | popPK | Shen_2025 | irrelevant | 0 | 0 | This is a mechanistic high-throughput screening study for SIRT1 up-regulators, not a pharmacokinetic study, and does not report quantitative PK parameters for panobinostat. |
+| popPK | Weber_2016_PAGE | irrelevant | 0 | 0 | The study focuses on modeling safety adverse events (thrombocytopenia, etc.) in a drug combination, and explicitly states that PK parameters were fixed from previous analyses with no individual PK data provided in this work. |
 | popPK | Wei_2014 | irrelevant | 0 | 0 | This is an in vitro mechanistic study of HIV latency reversal where panobinostat is used as a comparator agent, and no pharmacokinetic parameters (CL, V, etc.) are reported. |
 
 

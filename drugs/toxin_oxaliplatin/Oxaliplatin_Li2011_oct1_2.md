@@ -33,6 +33,8 @@ Li S, Chen Y, Zhang S, More SS, Huang X, Giacomini KM. Role of organic cation tr
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="auct_total_platinum auc_total_platinum cl_total_platinum clr_total_platinum vss_total_platinum cmax_total_platinum"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC0-48 (μM*hr) | AUCt | 434 | μM*hr |
@@ -41,6 +43,8 @@ Li S, Chen Y, Zhang S, More SS, Huang X, Giacomini KM. Role of organic cation tr
 | CLR(ml/min*kg) | CLR | 0.221 | ml/min*kg |
 | VSS (L/kg) | Vss | 1.90 | L/kg |
 | Cmax (μM) | Cmax | 43.1 | μM |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_oxaliplatin/Oxaliplatin_Li2011_oct1_2/Oxaliplatin_Li2011_oct1_2_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -167,5 +171,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Boxaliplatin%5D%20Oxaliplatin_Li2011_oct1_2&body=Drug%3A%20oxaliplatin%0ARecord%3A%20Oxaliplatin_Li2011_oct1_2%0APaper%3A%20Li_2011%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_oxaliplatin/Oxaliplatin_Li2011_oct1_2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Boxaliplatin%5D%20Oxaliplatin_Li2011_oct1_2&amp;body=Drug%3A%20oxaliplatin%0ARecord%3A%20Oxaliplatin_Li2011_oct1_2%0APaper%3A%20Li_2011%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_oxaliplatin%2FOxaliplatin_Li2011_oct1_2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 11:01 UTC</sub>

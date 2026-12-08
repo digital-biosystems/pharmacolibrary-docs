@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Brodifacoum&quot;,&quot;href&quot;:&quot;drugs/toxin_brodifacoum/&quot;},{&quot;label&quot;:&quot;Seljetun_2020 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Brodifacoum_Breckenridge1985_reference&quot;,&quot;label&quot;:&quot;Breckenridge_1985_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_brodifacoum/Brodifacoum_Breckenridge1985_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brodifacoum_Gunja2011_reference&quot;,&quot;label&quot;:&quot;Gunja_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_brodifacoum/Brodifacoum_Gunja2011_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brodifacoum_Olmos2007_reference&quot;,&quot;label&quot;:&quot;Olmos_2007_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_brodifacoum/Brodifacoum_Olmos2007_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brodifacoum_Vandenbroucke2008_reference&quot;,&quot;label&quot;:&quot;Vandenbroucke_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_brodifacoum/Brodifacoum_Vandenbroucke2008_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brodifacoum_Boermans1991_reference&quot;,&quot;label&quot;:&quot;Boermans_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_brodifacoum/Brodifacoum_Boermans1991_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Brodifacoum_Breckenridge1985_reference&quot;,&quot;label&quot;:&quot;Breckenridge_1985_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_brodifacoum/Brodifacoum_Breckenridge1985_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brodifacoum_Gunja2011_reference&quot;,&quot;label&quot;:&quot;Gunja_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_brodifacoum/Brodifacoum_Gunja2011_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brodifacoum_Olmos2007_reference&quot;,&quot;label&quot;:&quot;Olmos_2007_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_brodifacoum/Brodifacoum_Olmos2007_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brodifacoum_Vandenbroucke2008_reference&quot;,&quot;label&quot;:&quot;Vandenbroucke_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_brodifacoum/Brodifacoum_Vandenbroucke2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brodifacoum_Boermans1991_reference&quot;,&quot;label&quot;:&quot;Boermans_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_brodifacoum/Brodifacoum_Boermans1991_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Brodifacoum intercompartment clearance was recorded as 2 years, a time unit incompatible with the clearance dimension required by the one-compartment model.
 
 <div class="pk-model-meta" hidden drug="Brodifacoum" model-id="Brodifacoum_Seljetun2020_reference" status="rejected" stale="false" population="dogs" measured-compound="Brodifacoum" parameterization="mechanistic" topology="1C"></div>
 
@@ -51,9 +51,13 @@ Seljetun KO, Vindenes V, Øiestad EL, Brochmann GW, Eliassen E, Moe L. Determina
 
 ### Reviewer guidance
 
+**Brodifacoum intercompartment clearance was recorded as 2 years, a time unit incompatible with the clearance dimension required by the one-compartment model.**
+
+The record assigns a value of 2 years to the apparent intercompartment clearance, creating a dimensional conflict between time and volume/time. A second reader could not retrieve this parameter value, while also identifying a different value of 8 for a subsequent parameter not present in the record. Extracted — brodifacoum: Q2 2 years.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 2: this record has 2, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

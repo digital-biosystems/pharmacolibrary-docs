@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;toxins/DRUG.md&quot;},{&quot;label&quot;:&quot;Medroxyprogesterone Acetate&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;MedroxyprogesteroneAcetate_Francis2021_reference&quot;,&quot;label&quot;:&quot;Francis_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_medroxyprogesterone_acetate/MedroxyprogesteroneAcetate_Francis2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;MedroxyprogesteroneAcetate_Utaaker1988_reference&quot;,&quot;label&quot;:&quot;Utaaker_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_medroxyprogesterone_acetate/MedroxyprogesteroneAcetate_Utaaker1988_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;MedroxyprogesteroneAcetate_Smith1993_reference&quot;,&quot;label&quot;:&quot;Smith_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_medroxyprogesterone_acetate/MedroxyprogesteroneAcetate_Smith1993_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;MedroxyprogesteroneAcetate_Smith1993_reference&quot;,&quot;label&quot;:&quot;Smith_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_medroxyprogesterone_acetate/MedroxyprogesteroneAcetate_Smith1993_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;MedroxyprogesteroneAcetate_Francis2021_reference&quot;,&quot;label&quot;:&quot;Francis_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_medroxyprogesterone_acetate/MedroxyprogesteroneAcetate_Francis2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;MedroxyprogesteroneAcetate_Utaaker1988_reference&quot;,&quot;label&quot;:&quot;Utaaker_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_medroxyprogesterone_acetate/MedroxyprogesteroneAcetate_Utaaker1988_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Medroxyprogesterone Acetate
 
@@ -31,7 +31,7 @@ Medroxyprogesterone acetate (INN, USAN, BAN), also known as 17‘±-hydroxy-6‘
 
 ## Start here
 
-> **Smith_1993_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> dogs and rats. [Run it in the simulator](drugs/toxin_medroxyprogesterone_acetate/MedroxyprogesteroneAcetate_Smith1993_reference.md?tab=Simulation) · [record](drugs/toxin_medroxyprogesterone_acetate/MedroxyprogesteroneAcetate_Smith1993_reference.md)
+> **Smith_1993_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> dogs and rats. [Run it in the simulator](drugs/toxin_medroxyprogesterone_acetate/MedroxyprogesteroneAcetate_Smith1993_reference.md?tab=Simulation) · [record](drugs/toxin_medroxyprogesterone_acetate/MedroxyprogesteroneAcetate_Smith1993_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -45,11 +45,31 @@ Medroxyprogesterone acetate (INN, USAN, BAN), also known as 17‘±-hydroxy-6‘
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="dog" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span> | [Smith_1993_reference](drugs/toxin_medroxyprogesterone_acetate/MedroxyprogesteroneAcetate_Smith1993_reference.md) | ▶ model + simulator | retention, 1 pool | 3 | Smith D et al., Pharmacokinetics and bioavailability of…, Biopharmaceutics & drug dis… (1993) | [10.1002/bdd.2510140407](https://doi.org/10.1002/bdd.2510140407) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: unreported model parameter default(s): F</sub> | [Francis_2021_reference](drugs/toxin_medroxyprogesterone_acetate/MedroxyprogesteroneAcetate_Francis2021_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 (+2 cov.) | Francis J et al., A Semimechanistic Pharmacokinetic Model…, Clinical pharmacology and t… (2021) | [10.1002/cpt.2324](https://doi.org/10.1002/cpt.2324) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: a value printed only as a range — the record carries its midpoint</sub> | [Utaaker_1988_reference](drugs/toxin_medroxyprogesterone_acetate/MedroxyprogesteroneAcetate_Utaaker1988_reference.md) | ▶ model + simulator | 1-compartment, IV | 4 | Utaaker E et al., Pharmacokinetics and metabolism of medr…, Journal of steroid biochemi… (1988) | [10.1016/0022-4731(88)90312-3](https://doi.org/10.1016/0022-4731(88)90312-3) |
-| <span class="pk-rf" hidden data-species="dog" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span> | [Smith_1993_reference](drugs/toxin_medroxyprogesterone_acetate/MedroxyprogesteroneAcetate_Smith1993_reference.md) | ▶ model + simulator | retention, 1 pool | 3 | Smith D et al., Pharmacokinetics and bioavailability of…, Biopharmaceutics & drug dis… (1993) | [10.1002/bdd.2510140407](https://doi.org/10.1002/bdd.2510140407) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Bonny_2014_reference](drugs/toxin_medroxyprogesterone_acetate/MedroxyprogesteroneAcetate_Bonny2014_reference.md) | — | 1-compartment (no model) | 0 | Bonny AE et al., A pilot study of depot medroxyprogester…, Contraception (2014) | [10.1016/j.contraception.2014.01.017](https://doi.org/10.1016/j.contraception.2014.01.017) |
 | <span class="pk-rf" hidden data-species="fish" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Steele_2013_reference](drugs/toxin_medroxyprogesterone_acetate/MedroxyprogesteroneAcetate_Steele2013_reference.md) | — | 1-compartment (no model) | 0 | Steele WB et al., Tissue-specific bioconcentration of the…, Environmental toxicology an… (2013) | [10.1016/j.etap.2013.09.013](https://doi.org/10.1016/j.etap.2013.09.013) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=medroxyprogesterone_acetate).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| absorption | skeletal muscle | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| absorption | small intestine | `ABCB1` inhibitor | DrugBank actor |
+| distribution | blood | `ALB` binder | DrugBank actor |
+| distribution | blood-brain barrier | `ABCB1` inhibitor | DrugBank actor |
+| distribution | placenta | `ABCB1` inhibitor | DrugBank actor |
+| distribution | testis | `ABCB1` inhibitor | DrugBank actor |
+| metabolism | liver | `CYP2C8` inhibitor, `CYP2C9` inhibitor, `CYP3A4` inducer/substrate | DrugBank actor |
+| metabolism | small intestine | `CYP3A4` inducer/substrate | DrugBank actor |
+| excretion | bile duct | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+| excretion | kidney | `ABCB1` inhibitor | DrugBank actor |
+| excretion | liver | `ABCB1` inhibitor | DrugBank actor |
+
+<sub>Actors without a tissue in the table: ESR1 (target), GABRA1 (inhibitor), HSD3B2 (inhibitor), PGR (target).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -69,7 +89,7 @@ Medroxyprogesterone acetate (INN, USAN, BAN), also known as 17‘±-hydroxy-6‘
 
 - **PubMed hits:** 1285 matched, 175 returned
 - **screened:** 17  ·  **relevant:** 6
-- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
+- **records:** 5  ·  extracted 1  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

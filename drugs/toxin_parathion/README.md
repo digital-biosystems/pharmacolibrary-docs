@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Parathion&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Parathion_Abbas1996_reference&quot;,&quot;label&quot;:&quot;Abbas_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_parathion/Parathion_Abbas1996_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Parathion_Abbas1996_reference&quot;,&quot;label&quot;:&quot;Abbas_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_parathion/Parathion_Abbas1996_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Parathion
 
@@ -44,7 +44,7 @@ LC50: 84.0 mg (Inhalation, Rat)
 
 ## Start here
 
-> **Abbas_1996_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> rainbow trout. [Run it in the simulator](drugs/toxin_parathion/Parathion_Abbas1996_reference.md?tab=Simulation) · [record](drugs/toxin_parathion/Parathion_Abbas1996_reference.md)
+> **Abbas_1996_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> rainbow trout. [Run it in the simulator](drugs/toxin_parathion/Parathion_Abbas1996_reference.md?tab=Simulation) · [record](drugs/toxin_parathion/Parathion_Abbas1996_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -52,7 +52,7 @@ LC50: 84.0 mg (Inhalation, Rat)
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="fish" data-age="unknown" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span> | [Abbas_1996_reference](drugs/toxin_parathion/Parathion_Abbas1996_reference.md) | ▶ model + simulator | 1-compartment, IV | 4 | Abbas R et al., Toxicokinetics of parathion and paraoxo…, Toxicology and applied phar… (1996) | [10.1006/taap.1996.0024](https://doi.org/10.1006/taap.1996.0024) |
+| <span class="pk-rf" hidden data-species="fish" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span><br><sub>blocking: cross_check_disputed</sub> | [Abbas_1996_reference](drugs/toxin_parathion/Parathion_Abbas1996_reference.md) | ▶ model + simulator | 1-compartment, IV | 4 | Abbas R et al., Toxicokinetics of parathion and paraoxo…, Toxicology and applied phar… (1996) | [10.1006/taap.1996.0024](https://doi.org/10.1006/taap.1996.0024) |
 | <span class="pk-rf" hidden data-species="in vitro" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 0.00).">in vitro</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Foxenberg_2007_reference](drugs/toxin_parathion/Parathion_Foxenberg2007_reference.md) | — | nonlinear / manual (no model) | 0 | Foxenberg RJ et al., Human hepatic cytochrome p450-specific…, Drug metabolism and disposi… (2007) | [10.1124/dmd.106.012427](https://doi.org/10.1124/dmd.106.012427) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no kinetic quantity — no half-life, rate constant, volume or clearance (exposur…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Gosselin_2004_reference](drugs/toxin_parathion/Parathion_Gosselin2004_reference.md) | — | general linear (no model) | 2 | Gosselin NH et al., Toxicokinetic modeling of parathion and…, Toxicology mechanisms and m… (2004) | [10.1080/15376520490446392](https://doi.org/10.1080/15376520490446392) |
 | <span class="pk-rf" hidden data-species="pig" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Lessire_1996_reference](drugs/toxin_parathion/Parathion_Lessire1996_reference.md) | — | 1-compartment (no model) | 0 | Lessire F et al., Relationship between parathion and para…, Toxicology and applied phar… (1996) | [10.1006/taap.1996.0118](https://doi.org/10.1006/taap.1996.0118) |
@@ -85,7 +85,7 @@ LC50: 84.0 mg (Inhalation, Rat)
 
 - **PubMed hits:** 309 matched, 168 returned
 - **screened:** 7  ·  **relevant:** 7
-- **records:** 6  ·  extracted 1  ·  needs review 0  ·  rejected 5  ·  stale 0
+- **records:** 6  ·  extracted 0  ·  needs review 1  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

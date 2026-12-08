@@ -15,13 +15,17 @@ Depemokimab is a monoclonal antibody that treats asthma and nasal polyps. It is 
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zecchin_2022_PAGE_reference](drugs/drug_depemokimab/Depemokimab_Zecchin2022_reference.md) | — | general linear (no model) | 4 | Chiara Zecchin et al., Model informed drug development to acce…, PAGE (2022) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Barceló_2023_PAGE_blood_eosinophil_count](drugs/drug_depemokimab/pd_Barcel_2023_PAGE_blood_eosinophil_count.md) | blood eosinophil count ← depemokimab · indirect response — drug inhibits the production of blood eosinophil count | — | Catalina Barceló et al., Use of informative prior distributions…, PAGE (2023) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Tanneau_2025_PAGE_BEC](drugs/drug_depemokimab/pd_Tanneau_2025_PAGE_BEC.md) | blood eosinophil count ← depemokimab · indirect response — drug inhibits the production of blood eosinophil count | — | Lénaïg Tanneau et al., Assessment of Phase 1 pharmacokinetic-p…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zecchin_2022_PAGE_EOS](drugs/drug_depemokimab/pd_Zecchin_2022_PAGE_EOS.md) | blood eosinophils ← depemokimab · indirect response — drug inhibits the production of blood eosinophils | — | Chiara Zecchin et al., Model informed drug development to acce…, PAGE (2022) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -35,13 +39,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 02:13 | 0:11 | 0/0/0 | 1/0/0 | 0/0/0 | 8,767/2,323 | einfracz / qwen3.8-27b | 3 | 0/1 | 3/0 | 0 |
+| 2026-12-07 10:19 | 0:50 | 1/0/0 | 3/0/0 | 0/0/0 | 18,343/8,948 | einfracz / qwen3.8-27b | 3 | 0/1 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 6 matched, 6 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 1  ·  **relevant:** 1
+- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -50,14 +54,15 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Tanneau_2025_PAGE.pdf` | Lénaïg Tanneau et al., Assessment of Phase 1 pharmacokinetic-p…, PAGE (2025) | popPK | 9 |  |  | The paper reports quantitative PKPD parameters (EC50, Emax, Hill factor) for depemokimab in humans, but lacks explicit clearance (CL) or volume (V) values which are typically central to PK characterization. |
+| `Zecchin_2022_PAGE.pdf` | Chiara Zecchin et al., Model informed drug development to acce…, PAGE (2022) | popPK | 10 |  |  | The evidence explicitly lists quantitative population PK parameters (CL/F, V/F, ka, t1/2) for depemokimab in human subjects. |
 
-<sub>queue written 2026-12-07 02:13 UTC</sub>
+<sub>queue written 2026-12-07 10:18 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Barceló_2023_PAGE | relevant | 9 | 3 | Reports a PKPD model for depemokimab with quantitative PD parameters (Emax, EC50, half-life of effect) and baseline eosinophil counts, but explicit PK disposition parameters (CL, V) are not provided in the text. |
 | popPK | Gevaert_2025 | irrelevant | 0 | 0 | The paper reports clinical efficacy and safety endpoints (nasal polyps score, obstruction score) for depemokimab but does not provide quantitative population pharmacokinetic parameters (CL, V, etc.). |
 | PGx | Gevaert_2025 | not_relevant | 0 | 0 | The paper is a clinical trial evaluating the efficacy and safety of depemokimab and does not report pharmacogenomic effects on its pharmacokinetic or pharmacodynamic parameters. |
 | popPK | Tanneau_2025_PAGE | relevant | 9 | 3 | The paper reports quantitative PKPD parameters (EC50, Emax, Hill factor) for depemokimab in humans, but lacks explicit clearance (CL) or volume (V) values which are typically central to PK characterization. |
@@ -68,4 +73,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdepemokimab%5D&amp;body=Drug%3A%20depemokimab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_depemokimab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 10:18 UTC</sub>

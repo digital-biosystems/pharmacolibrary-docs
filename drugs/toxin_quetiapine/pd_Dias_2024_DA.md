@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> The pharmacodynamic model describes unbound quetiapine brain concentrations stimulating dopamine release and synthesis in the medial prefrontal cortex via a semi-mechanistic pool compartment with an effect compartment, with estimated ke0 values ranging from 0.450 to 1.01 h⁻¹. The key rate constants include Kin values between 0.299 and 0.913 ng/mL·h and modulation rates (Kmod) between 0.529 and 1.27 h⁻¹, driven by the drug's binding to D2 receptors.
+> Unbound quetiapine concentrations in the brain stimulate dopamine extracellular concentrations in the medial prefrontal cortex via a direct effect on the production term within an indirect response model with an effect compartment. Key parameters include EQTP values ranging from 33.6 to 100.7, Ke0 between 0.450 and 1.01 h^-1, and DA baseline (DA0) values from 0.222 to 0.340 ng/mL, with a typical Kin of 0.313 ng/mL·h described in the text.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Dias_2024`
 - **model family:** `indirect_response_iii`
@@ -84,6 +84,7 @@ Dias BB et al., Pharmacokinetic/pharmacodynamic modelin…, CPT: pharmacometrics
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -95,5 +96,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bquetiapine%5D%20pd_Dias_2024_DA&body=Drug%3A%20quetiapine%0ARecord%3A%20pd_Dias_2024_DA%0APaper%3A%20Dias_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_quetiapine/pd_Dias_2024_DA%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bquetiapine%5D%20pd_Dias_2024_DA&amp;body=Drug%3A%20quetiapine%0ARecord%3A%20pd_Dias_2024_DA%0APaper%3A%20Dias_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_quetiapine%2Fpd_Dias_2024_DA%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Quetiapine](drugs/toxin_quetiapine/)</sub>

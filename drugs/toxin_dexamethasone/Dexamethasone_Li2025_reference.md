@@ -31,6 +31,8 @@ Li L, van Hulst AM, Verwaaijen EJ, van den Heuvel-Eibrink MM, van den Akker ELTE
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cl_dexamethasone v_f_dexamethasone t1_2z_dexamethasone cl_dexamethasone_2 kabs_dexamethasone tlag_dexamethasone"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | estimated apparent dexamethasone total clearance | CL | 26 | L/h/70 kg |
@@ -39,6 +41,8 @@ Li L, van Hulst AM, Verwaaijen EJ, van den Heuvel-Eibrink MM, van den Akker ELTE
 | reduction in both the clearance of dexamethasone and the extent to which dexamethasone was metabolized to 6β-hydroxydexamethasone | CL | 50 | L/h/70 kg |
 | K a | kabs | 0.773 | day -1 |
 | t lag | tlag | 0.29 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_dexamethasone/Dexamethasone_Li2025_reference/Dexamethasone_Li2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -157,5 +161,5 @@ The output variable is the parent drug concentration, conflicting with the recor
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdexamethasone%5D%20Dexamethasone_Li2025_reference&body=Drug%3A%20dexamethasone%0ARecord%3A%20Dexamethasone_Li2025_reference%0APaper%3A%20Li_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_dexamethasone/Dexamethasone_Li2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdexamethasone%5D%20Dexamethasone_Li2025_reference&amp;body=Drug%3A%20dexamethasone%0ARecord%3A%20Dexamethasone_Li2025_reference%0APaper%3A%20Li_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_dexamethasone%2FDexamethasone_Li2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 10:58 UTC</sub>

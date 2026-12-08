@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> T3_derived_parameters.
+> T3_derived_parameters; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="cilazapril" model-id="Cilazapril_Meredith1989_reference" status="needs_review" stale="false" population="essential hypertension" measured-compound="cilazaprilat" parameterization="apparent" topology="1C"></div>
 
@@ -51,7 +51,7 @@ Meredith PA, Elliott HL, Reid JL, Francis RJ. The pharmacokinetics and angiotens
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.467). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.571). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,11 +61,11 @@ Meredith PA, Elliott HL, Reid JL, Francis RJ. The pharmacokinetics and angiotens
 
 ### Reviewer guidance
 
-**T3_derived_parameters.**
+**T3_derived_parameters; x1_cross_check.**
 
 A reported unit could not be converted (equation variable), so that value has no SI equivalent. None of the extracted parameters is cilazapril's own; they describe cilazaprilat. Extracted — cilazaprilat: kel 0.6 h-1, kabs 3.32 h-1, V/F 30.5 l, t1/2z 1.4 h, CLm/F 16 l h-1, Ct 3 ng ml-1.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has none, the second reading cilazapril → cilazaprilat (metabolism); it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has cilazaprilat, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -127,20 +127,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.467 (7/15 fields) | 8 |
+| `gpt-oss-120b` | not confirmed | 0.571 (8/14 fields) | 6 |
 
-<details><summary>8 field discrepancies</summary>
+<details><summary>6 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [] | [['cilazapril', 'cilazaprilat', 'metabolism']] | mismatch |
+| `gpt-oss-120b` | `parameters[derived parameters: cl/f (initial)].parameter_id` | Q351 | Q27 | mismatch |
 | `gpt-oss-120b` | `parameters[derived parameters: ct,90]` | 3.0 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[derived parameters: t1/2,2]` |  | 74.7 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[fitted coefficients: c150]` |  | 0.089 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[fitted coefficients: ka]` |  | 3.32 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[fitted coefficients: ka]` | 3.32 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[fitted coefficients: p]` | 3.23 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[fitted coefficients: v/f].parameter_id` | Q76 | Q290 | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | cilazaprilat | unknown | mismatch |
 
 </details>
 
@@ -169,17 +167,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
-| T3_derived_parameters | fail | 1 deterministic parameter derivation(s) emitted | not correctly bound: ['CL/F'] | rate-derived clearance must be the value the Modelica model uses |
-| T3_output_variable | pass | C_central (measured=cilazaprilat) | C_central | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_derived_parameters | fail | 1 deterministic parameter derivation(s) emitted | not correctly bound: ['CL/F'] |  | rate-derived clearance must be the value the Modelica model uses |
+| T3_output_variable | pass | C_central (measured=cilazaprilat) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.571 (8 of 14 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.571 | cross-check contradicted by a second reader: verdict disputed; agreement 0.571 (8 of 14 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

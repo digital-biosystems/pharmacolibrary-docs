@@ -46,7 +46,7 @@ Amiloride is a potassium-sparing diuretic used to treat high blood pressure, swe
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 17:45 | 3:38 | 0/1/0 | 1/0/0 | 0/0/0 | 68,441/7,123 | ollama / qwen3.8:27b-mtp-q8_0 | 5 | 1/4 | 5/0 | 0 |
+| 2026-12-07 07:53 | 0:01 | 0/1/0 | 1/0/0 | 0/0/0 | 1,903/86 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 0 |
 
 ## Coverage
 
@@ -57,21 +57,19 @@ Amiloride is a potassium-sparing diuretic used to treat high blood pressure, swe
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Jain_2026.pdf` | Jain M et al., Population Pharmacokinetics of Intranas…, European journal of drug me… (2026) | popPK | 10 | [10.1007/s13318-026-01011-3](https://doi.org/10.1007/s13318-026-01011-3) | [42236625](https://pubmed.ncbi.nlm.nih.gov/42236625) | The paper reports a population pharmacokinetic model for amiloride with specific numeric values for clearance, volume, and absorption rate constants provided in the abstract. |
-| `Segre_1998.pdf` | Segre G et al., Amiloride pharmacokinetics in rat, European journal of drug me… (1998) | popPK | 10 | [10.1007/BF03189343](https://doi.org/10.1007/BF03189343) | [9725485](https://pubmed.ncbi.nlm.nih.gov/9725485) | The paper describes a compartmental PK model for amiloride in rats, but no numeric parameter values are present in the provided evidence. |
-| `Savic_2007.pdf` | Savic RM et al., Implementation of a transit compartment…, Journal of pharmacokinetics… (2007) | popPK | 8 | [10.1007/s10928-007-9066-0](https://doi.org/10.1007/s10928-007-9066-0) | [17653836](https://pubmed.ncbi.nlm.nih.gov/17653836) | The paper describes a population PK model for amiloride, but the specific numeric parameter values are not present in the provided evidence text. |
 | `Snelder_2014.pdf` | Snelder N et al., Drug effects on the CVS in conscious ra…, British journal of pharmaco… (2014) | pd | 5 | [10.1111/bph.12824](https://doi.org/10.1111/bph.12824) | [24962208](https://www.ncbi.nlm.nih.gov/pubmed/24962208) | metadata signals extractable PD data (PKPD) |
 
-<sub>queue written 2026-10-06 17:42 UTC</sub>
+<sub>queue written 2026-12-07 07:53 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Alimpertis_2023_PAGE | irrelevant | 2 | 0 | This is a methodology paper regarding a new absorption concept (Finite Absorption Time); while amiloride is listed as one of many drugs analyzed in the context of intranasal delivery, no specific quantitative PK parameter values for amiloride are provided in the text. |
 | popPK | Bukanova_2025 | irrelevant | 0 | 0 | The study is an in-vitro electrophysiology experiment measuring receptor binding and chloride currents, not a pharmacokinetic study of amiloride disposition. |
 | popPK | Cargnelli_1994 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of amiloride's effect on ouabain in guinea-pig atria, reporting no pharmacokinetic parameters. |
 | PGx | Chu_2003 | not_relevant | 0 | 0 | The paper investigates the transcriptional regulation of the ENaC alpha-subunit by Sp1/Sp3 and PP1, but does not report any pharmacogenomic effects of gene variants on the pharmacokinetics or pharmacodynamics of amiloride. |
@@ -117,5 +115,5 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bamiloride%5D&body=Drug%3A%20amiloride%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_amiloride/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bamiloride%5D&amp;body=Drug%3A%20amiloride%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_amiloride%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-06 17:42 UTC</sub>

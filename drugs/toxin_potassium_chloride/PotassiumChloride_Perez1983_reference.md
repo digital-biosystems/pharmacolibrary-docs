@@ -31,11 +31,15 @@ Perez GO, Pelleya R, Oster JR, Kem DC, Vaamonde CA. Blunted kaliuresis after an 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="clr_potassium_plasma_k k12_potassium_plasma_k equation_variable_potassium_plasma_k"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | creatinine clearance (patients) | CLR | 32 | ml/min |
 | amount of retained potassium translocated into the intracellular compartment (patients) | k12 | 14 | mEq |
 | amount of retained potassium translocated into the intracellular compartment (control subjects) | equation variable | 7 | mEq |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_potassium_chloride/PotassiumChloride_Perez1983_reference/PotassiumChloride_Perez1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -152,5 +156,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpotassium_chloride%5D%20PotassiumChloride_Perez1983_reference&body=Drug%3A%20potassium_chloride%0ARecord%3A%20PotassiumChloride_Perez1983_reference%0APaper%3A%20Perez_1983%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_potassium_chloride/PotassiumChloride_Perez1983_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpotassium_chloride%5D%20PotassiumChloride_Perez1983_reference&amp;body=Drug%3A%20potassium_chloride%0ARecord%3A%20PotassiumChloride_Perez1983_reference%0APaper%3A%20Perez_1983%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_potassium_chloride%2FPotassiumChloride_Perez1983_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 17:25 UTC</sub>

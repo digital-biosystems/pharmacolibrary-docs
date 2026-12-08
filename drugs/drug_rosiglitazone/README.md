@@ -43,7 +43,7 @@ Rosiglitazone is a thiazolidinedione medication used to treat type 2 diabetes me
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 03:15 | 0:01 | 2/1/0 | 0/0/0 | 0/0/0 | 3,201/142 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
+| 2026-12-07 18:17 | 0:03 | 2/1/0 | 0/0/0 | 0/0/0 | 3,812/117 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
@@ -52,6 +52,16 @@ Rosiglitazone is a thiazolidinedione medication used to treat type 2 diabetes me
 - **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Perdaems_2017_PAGE.pdf` | Nathalie Perdaems et al., Multi-species translational PK/PD model…, PAGE (2017) | popPK | 5 |  |  | The study describes PK/PD modeling of rosiglitazone in mice and monkeys, but specific numeric PK parameter values (CL, V, ka) are not present in the evidence, only glucose/insulin clearance rates and a non-PK Ka. |
+
+<sub>queue written 2026-12-07 18:17 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
@@ -59,6 +69,7 @@ Rosiglitazone is a thiazolidinedione medication used to treat type 2 diabetes me
 | popPK | Kilford_2025_PAGE | irrelevant | 2 | 0 | Rosiglitazone is used only as a probe substrate in a PBPK modeling study for drug-drug interaction networks, and no specific quantitative PK parameter values (CL, V, etc.) are reported in the provided text. |
 | PGx | Kilford_2025_PAGE | not_relevant | 0 | 0 | The paper reports the development of PBPK models for drug-drug interactions and does not investigate any genetic variants or pharmacogenomic effects on rosiglitazone pharmacokinetics. |
 | popPK | Kulkarni_2016 | relevant | 9 | 2 | The study reports quantitative PK parameters (AUC, clearance, half-life) for rosiglitazone in mice, but specific numeric values for clearance and half-life are not explicitly listed in the provided text, only relative changes (2.5-fold AUC). |
+| popPK | Perdaems_2017_PAGE | relevant | 5 | 1 | The study describes PK/PD modeling of rosiglitazone in mice and monkeys, but specific numeric PK parameter values (CL, V, ka) are not present in the evidence, only glucose/insulin clearance rates and a non-PK Ka. |
 
 
 </details>

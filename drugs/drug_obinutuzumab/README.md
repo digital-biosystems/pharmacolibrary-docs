@@ -17,6 +17,7 @@ Obinutuzumab is a monoclonal antibody that treats various blood cancers, includi
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Gibiansky_2016_PAGE_2_reference](drugs/drug_obinutuzumab/Obinutuzumab_Gibiansky2016_reference.md) | — | 2-compartment (no model) | 5 | Ekaterina Gibiansky et al., Population Pharmacokinetic of Obinutuzu…, PAGE (2016) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Gibiansky_2014_reference](drugs/drug_obinutuzumab/Obinutuzumab_Gibiansky2014_reference.md) | — | 2-compartment (no model) | 5 (+5 cov.) | Gibiansky E et al., Population Pharmacokinetics of Obinutuz…, CPT: pharmacometrics & syst… (2014) | [10.1038/psp.2014.42](https://doi.org/10.1038/psp.2014.42) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Gibiansky_2019_reference](drugs/drug_obinutuzumab/Obinutuzumab_Gibiansky2019_reference.md) | — | 1-compartment (no model) | 3 (+1 cov.) | Gibiansky E et al., Pharmacokinetics, exposure, efficacy an…, British journal of clinical… (2019) | [10.1111/bcp.13974](https://doi.org/10.1111/bcp.13974) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Zhai_2017_clla_b](drugs/drug_obinutuzumab/Obinutuzumab_Zhai2017_clla_b.md) | — | 1-compartment (no model) | 4 | Zhai J et al., Pharmacokinetics of obinutuzumab in Chi…, British journal of clinical… (2017) | [10.1111/bcp.13232](https://doi.org/10.1111/bcp.13232) |
@@ -42,13 +43,13 @@ Obinutuzumab is a monoclonal antibody that treats various blood cancers, includi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 18:30 | 25:55 | 0/12/0 | 0/0/0 | 0/0/0 | 528,074/63,674 | ollama / qwen3.8:27b-mtp-q8_0 | 10 | 0/10 | 10/0 | 0 |
+| 2026-12-07 19:51 | 0:01 | 1/12/0 | 0/0/0 | 0/0/0 | 1,280/88 | einfracz / qwen3.8-27b | 10 | 0/10 | 10/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 17 matched, 16 returned
-- **screened:** 3  ·  **relevant:** 3
-- **records:** 12  ·  extracted 0  ·  needs review 0  ·  rejected 12  ·  stale 0
+- **screened:** 4  ·  **relevant:** 4
+- **records:** 13  ·  extracted 1  ·  needs review 0  ·  rejected 12  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -57,9 +58,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Grimm_2019.pdf` | Grimm HP et al., PKPD Assessment of the Anti-CD20 Antibo…, Journal of pharmaceutical s… (2019) | popPK | 9 | [10.1016/j.xphs.2019.07.013](https://doi.org/10.1016/j.xphs.2019.07.013) | [31351865](https://pubmed.ncbi.nlm.nih.gov/31351865) | The paper describes a PK/PKPD study of obinutuzumab in cynomolgus monkeys with a compartmental model, but specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
+| `Gibiansky_2014_ACoP_3.pdf` | Ekaterina Gibiansky et al., Population Pharmacokinetics of Obinutuz… (2014) | popPK | 10 |  |  | The paper reports a population PK model for obinutuzumab with specific parameter relationships (e.g., 17% lower for lymphomas), but the absolute numeric values are explicitly stated to be in Table 1, which is not included in the evidence. |
 
-<sub>queue written 2026-10-07 18:08 UTC</sub>
+<sub>queue written 2026-12-07 19:51 UTC</sub>
 
 ## Screened and excluded
 
@@ -67,8 +68,10 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 |---|---|---|---|---|---|
 | popPK | Al-Sawaf_2021 | irrelevant | 0 | 0 | The paper analyzes minimal residual disease (MRD) kinetics and clinical outcomes, not the pharmacokinetic disposition parameters (CL, V, etc.) of obinutuzumab. |
 | popPK | Bender_2024 | irrelevant | 0 | 0 | The study focuses on the population pharmacokinetics of mosunetuzumab, with obinutuzumab serving only as a prior therapy/comparator for receptor occupancy calculations rather than the subject drug. |
+| popPK | Calvier_2021_PAGE | irrelevant | 0 | 0 | The study focuses on SAR441344, VIB4920, and IDEC131 (anti-CD40L agents), not obinutuzumab. |
 | popPK | Edlund_2022 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics and exposure-response of acalabrutinib and its metabolite ACP-5862, with obinutuzumab serving only as a co-administered comparator agent. |
 | popPK | Frances_2022 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of glofitamab, with obinutuzumab used only as a pretreatment agent for B-cell debulking. |
+| popPK | Gibiansky_2014_ACoP_3 | relevant | 10 | 3 | The paper reports a population PK model for obinutuzumab with specific parameter relationships (e.g., 17% lower for lymphomas), but the absolute numeric values are explicitly stated to be in Table 1, which is not included in the evidence. |
 | popPK | Grimm_2019 | relevant | 9 | 2 | The paper describes a PK/PKPD study of obinutuzumab in cynomolgus monkeys with a compartmental model, but specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
 | popPK | Jamois_2019 | relevant | 9 | 4 | The paper reports a population PK model for obinutuzumab with specific quantitative parameters (half-lives of 13.2 and 21.6 days, clearance ratios, and AUC values), although the final parameter estimates are referenced in Supporting Information. |
 | popPK | Lu_2020 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of polatuzumab vedotin, with obinutuzumab serving only as a co-administered comparator agent. |
@@ -81,4 +84,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bobinutuzumab%5D&amp;body=Drug%3A%20obinutuzumab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_obinutuzumab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 18:09 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 19:25 UTC</sub>

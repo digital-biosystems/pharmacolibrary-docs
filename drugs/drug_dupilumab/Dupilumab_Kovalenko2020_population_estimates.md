@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;D11A&quot;,&quot;href&quot;:&quot;atc/D11A.md&quot;},{&quot;label&quot;:&quot;dupilumab&quot;,&quot;href&quot;:&quot;drugs/drug_dupilumab/&quot;},{&quot;label&quot;:&quot;Kovalenko_2020 \u00b7 population_estimates&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dupilumab_Kovalenko2020_population_estimates&quot;,&quot;label&quot;:&quot;Kovalenko_2020_population_estimates&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dupilumab/Dupilumab_Kovalenko2020_population_estimates.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Zhang_2025_FEV1&quot;,&quot;label&quot;:&quot;Zhang_2025 \u00b7 FEV1&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dupilumab/pd_Zhang_2025_FEV1.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dupilumab_Kovalenko2020_population_estimates&quot;,&quot;label&quot;:&quot;Kovalenko_2020_population_estimates&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dupilumab/Dupilumab_Kovalenko2020_population_estimates.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Dupilumab_Zhang2019_reference&quot;,&quot;label&quot;:&quot;Zhang_2019_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dupilumab/Dupilumab_Zhang2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2025_FEV1&quot;,&quot;label&quot;:&quot;Zhang_2025 \u00b7 FEV1&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dupilumab/pd_Zhang_2025_FEV1.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2017_ACoP_6_TARC&quot;,&quot;label&quot;:&quot;Zhang_2017_ACoP_6 \u00b7 TARC&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dupilumab/pd_Zhang_2017_ACoP_6_TARC.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2017_ACoP_7_FEV1&quot;,&quot;label&quot;:&quot;Zhang_2017_ACoP_7 \u00b7 FEV1&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dupilumab/pd_Zhang_2017_ACoP_7_FEV1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # dupilumab — `Dupilumab_Kovalenko2020_population_estimates`
 
-> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
+> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-> The covariate scenarios were not simulated; cross_check_disputed (+1 more).
-
-<div class="pk-model-meta" hidden drug="dupilumab" model-id="Dupilumab_Kovalenko2020_population_estimates" status="needs_review" stale="false" population="healthy volunteers and patients with moderate‐to‐severe atopic dermatitis" measured-compound="dupilumab" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="dupilumab" model-id="Dupilumab_Kovalenko2020_population_estimates" status="simulated" stale="false" population="healthy volunteers and patients with moderate‐to‐severe atopic dermatitis" measured-compound="dupilumab" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Kovalenko P, Davis JD, Li M, Rippley R, Ardeleanu M, Shumel B et al. Base and Covariate Population Pharmacokinetic Analyses of Dupilumab Using Phase 3 Data. Clinical pharmacology in drug development 9(6):756–767 (2020).
@@ -19,7 +17,7 @@ Kovalenko P, Davis JD, Li M, Rippley R, Ardeleanu M, Shumel B et al. Base and Co
 
 **Population:** healthy volunteers and patients with moderate‐to‐severe atopic dermatitis · condition atopic dermatitis · age group adult · n = 2115.
 
-**Dosing:** 300 mg, sc, multiple, every 168 h.
+**Dosing:** 300 mg, sc, multiple, every 14 h.
 
 ## Model
 
@@ -31,20 +29,18 @@ Kovalenko P, Davis JD, Li M, Rippley R, Ardeleanu M, Shumel B et al. Base and Co
 <figure class="pk-models-diagram"><img src="drugs/drug_dupilumab/Dupilumab_Kovalenko2020_population_estimates/Dupilumab_Kovalenko2020_population_estimates.svg" alt="Dupilumab_Kovalenko2020_population_estimates diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
-
-<div class="pk-prov-rows" hidden data-keys="v_dupilumab kel_dupilumab cl_dupilumab cl_bmi_dupilumab theta_v1_weight_power_dupilumab theta_v1_albumin_power_dupilumab theta_q319_weight_power_dupilumab theta_cl_albumin_power_dupilumab theta_cl_race_cl_white_dupilumab theta_kel_bmi_power_dupilumab theta_kel_race_ke_white_dupilumab"></div>
+<div class="pk-prov-rows" hidden data-keys="v_dupilumab kel_dupilumab cl_dupilumab theta_q314_weight_power_dupilumab theta_v1_albumin_power_dupilumab theta_q319_weight_power_dupilumab theta_cl_albumin_power_dupilumab theta_q319_bmi_power_dupilumab theta_cl_race_cl_white_dupilumab theta_kel_bmi_power_dupilumab theta_kel_race_ke_white_dupilumab"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| Vc (L) | V | 2.74 | L |
+| Vc (L) | V | 2.73 | L |
 | ke (1/d) | kel | 0.0477 | 1/d |
 | CL (L/d) | CL | 0.130 | L/d |
-| cl_bmi | cl_bmi | 0.372 |  |
-| theta_v1_weight_power | theta_v1_weight_power | 0.817 |  |
-| theta_v1_albumin_power | theta_v1_albumin_power | -0.653 |  |
+| theta_q314_weight_power | theta_q314_weight_power | 0.811 |  |
+| theta_v1_albumin_power | theta_v1_albumin_power | -0.550 |  |
 | theta_q319_weight_power | theta_q319_weight_power | 0.806 |  |
 | theta_cl_albumin_power | theta_cl_albumin_power | -0.800 |  |
+| theta_q319_bmi_power | theta_q319_bmi_power | 0.372 |  |
 | theta_cl_race_cl_white | theta_cl_race_cl_white | -0.118 |  |
 | theta_kel_bmi_power | theta_kel_bmi_power | 0.368 |  |
 | theta_kel_race_ke_white | theta_kel_race_ke_white | -0.123 |  |
@@ -57,7 +53,7 @@ Kovalenko P, Davis JD, Li M, Rippley R, Ardeleanu M, Shumel B et al. Base and Co
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.269). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.269). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -67,26 +63,26 @@ Kovalenko P, Davis JD, Li M, Rippley R, Ardeleanu M, Shumel B et al. Base and Co
 
 ### Reviewer guidance
 
-**The covariate scenarios were not simulated; cross_check_disputed (+1 more).**
+**Simulated; the covariate scenarios were not simulated (advisory).**
 
-The base model was simulated, not the covariate effects the record defines. Extracted — dupilumab: V 2.74 L, kel 0.0477 1/d, CL 0.13 L/d.
+The base model was simulated, not the covariate effects the record defines.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on bioavailability: this record has none, the second reading 0.642; it also differs on 18 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| Vc (L) | `Q61` · V | 2.74 | L | 0.00274 | m3 | l | exact (1) | Kovalenko_2020_table_2:row3:col1, Kovalenko_2020_table_2:row3:col3 |
-| ke (1/d) | `Q47` · kel | 0.0477 | 1/d | 5.521e-07 | 1/s | 1/h | exact (1) | Kovalenko_2020_table_2:row4:col3 |
+| Vc (L) | `Q61` · V | 2.73 | L | 0.00273 | m3 | l | exact (1) | Kovalenko_2020_table_2:row3:col1, Kovalenko_2020_table_2:row3:col3 |
+| ke (1/d) | `Q47` · kel | 0.0477 | 1/d | 5.521e-07 | 1/s | 1/d | exact (1) | Kovalenko_2020_table_2:row4:col3 |
 | CL (L/d) | `Q22` · CL | 0.130 | L/d | 1.505e-09 | m3/s | l/d | exact (1) | Kovalenko_2020_table_2:row5:col1 |
-| cl_bmi | `Q900` · cl_bmi | 0.372 |  |  |  |  |  | Kovalenko_2020_table_2:row11:col1 |
-| theta_v1_weight_power | `Q900` · theta_v1_weight_power | 0.817 |  |  |  |  |  | Kovalenko_2020_table_2:row7:col1, Kovalenko_2020_table_2:row7:col3 |
-| theta_v1_albumin_power | `Q900` · theta_v1_albumin_power | -0.653 |  |  |  |  |  | Kovalenko_2020_table_2:row8:col1, Kovalenko_2020_table_2:row8:col3 |
+| theta_q314_weight_power | `Q900` · theta_q314_weight_power | 0.811 |  |  |  |  |  | Kovalenko_2020_table_2:row7:col1, Kovalenko_2020_table_2:row7:col3 |
+| theta_v1_albumin_power | `Q900` · theta_v1_albumin_power | -0.550 |  |  |  |  |  | Kovalenko_2020_table_2:row8:col1, Kovalenko_2020_table_2:row8:col3 |
 | theta_q319_weight_power | `Q900` · theta_q319_weight_power | 0.806 |  |  |  |  |  | Kovalenko_2020_table_2:row9:col1 |
 | theta_cl_albumin_power | `Q900` · theta_cl_albumin_power | -0.800 |  |  |  |  |  | Kovalenko_2020_table_2:row10:col1 |
+| theta_q319_bmi_power | `Q900` · theta_q319_bmi_power | 0.372 |  |  |  |  |  | Kovalenko_2020_table_2:row11:col1 |
 | theta_cl_race_cl_white | `Q900` · theta_cl_race_cl_white | -0.118 |  |  |  |  |  | Kovalenko_2020_table_2:row13:col1 |
 | theta_kel_bmi_power | `Q900` · theta_kel_bmi_power | 0.368 |  |  |  |  |  | Kovalenko_2020_table_2:row14:col3 |
 | theta_kel_race_ke_white | `Q900` · theta_kel_race_ke_white | -0.123 |  |  |  |  |  | Kovalenko_2020_table_2:row16:col3 |
@@ -99,13 +95,12 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on bioavai
 ## Departures & gaps
 
 **Interpretation flags:**
-- covariate level 'CL ∼ BMI' → Q900:cl_bmi = 0.372 (power on Q22)
 - dropped duplicate Q22 ('CL ∼ EASI', value '0.140') — already have one for this compound
 - dropped duplicate Q47 ('ke ∼ EASI', value '0.143') — already have one for this compound
+- covariate effect for Q314 has no base parameter row (kept as unattached equation-variable)
 - covariate effect for Q319 has no base parameter row (kept as unattached equation-variable)
-- implicit units: 'ke (1/d)' → 1/d (from the popPK convention: "The parameter 'ke' is the elimination rate constant. While the paper states the half-life in days (25.4 days) and implie")
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=dupilumab
-- structure disagreement: deterministic 1C vs LLM 2C — review compartment count
+- structure disagreement: deterministic 1C vs LLM 3C — review compartment count
 - 1C volume normalization: Q63→Q61 (single-compartment model has no central/peripheral split; 'Vc (L)' is the general volume)
 - population split: 'population estimates' subgroup of Kovalenko_2020 (paper reports 2 populations: population estimate of covariate coefficient, population estimates)
 - molar mass: none found for 'dupilumab' — its concentrations stay mass-only
@@ -193,19 +188,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.13 | ['Kovalenko_2020_table_2:row5:col1'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 0.00542 L/h | ['Kovalenko_2020_table_2:row5:col1'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 2.74 L | ['Kovalenko_2020_table_2:row3:col1', 'Kovalenko_2020_table_2:row3:col3'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 2.73 L | ['Kovalenko_2020_table_2:row3:col1', 'Kovalenko_2020_table_2:row3:col3'] |
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|---|
-| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
-| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_output_variable |  | pass | C_central (measured=dupilumab) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.269 (7 of 26 compared fields agree, 15 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.269 | cross-check contradicted by a second reader: verdict disputed; agreement 0.269 (7 of 26 compared fields agree, 15 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| check | scenario | status | expected | obtained | note |
+|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_output_variable |  | pass | C_central (measured=dupilumab) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  |  | no engineer deviations to adjudicate |
+| X1_cross_check |  | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -221,16 +216,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_dupilumab/Dupilumab_Kovalenko2020_population_estimates/Dupilumab_Kovalenko2020_population_estimates_modelica.zip" download>Dupilumab_Kovalenko2020_population_estimates_modelica.zip</a> <span class="pk-size">(4.8 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_dupilumab/Dupilumab_Kovalenko2020_population_estimates/Dupilumab_Kovalenko2020_population_estimates_modelica.zip" download>Dupilumab_Kovalenko2020_population_estimates_modelica.zip</a> <span class="pk-size">(4.5 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_dupilumab/Dupilumab_Kovalenko2020_population_estimates/Dupilumab_Kovalenko2020_population_estimates_fmi.zip" download>Dupilumab_Kovalenko2020_population_estimates_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_dupilumab/Dupilumab_Kovalenko2020_population_estimates/Dupilumab_Kovalenko2020_population_estimates_matlab.zip" download>Dupilumab_Kovalenko2020_population_estimates_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_dupilumab/Dupilumab_Kovalenko2020_population_estimates/Dupilumab_Kovalenko2020_population_estimates_matlab_simbio.zip" download>Dupilumab_Kovalenko2020_population_estimates_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_dupilumab/Dupilumab_Kovalenko2020_population_estimates/Dupilumab_Kovalenko2020_population_estimates_sbml.zip" download>Dupilumab_Kovalenko2020_population_estimates_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_dupilumab/Dupilumab_Kovalenko2020_population_estimates/Dupilumab_Kovalenko2020_population_estimates_cellml.zip" download>Dupilumab_Kovalenko2020_population_estimates_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_dupilumab/Dupilumab_Kovalenko2020_population_estimates/Dupilumab_Kovalenko2020_population_estimates_nlmixr2.zip" download>Dupilumab_Kovalenko2020_population_estimates_nlmixr2.zip</a> <span class="pk-size">(2.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
 </div></div>
 
 ## Model interface
@@ -244,7 +240,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 0.0003 | kg |
 | input | model | `Cl` | 1.505e-09 | m3/s |
-| input | model | `VdPerKg` | 3.914e-05 | m3/kg |
+| input | model | `VdPerKg` | 3.9e-05 | m3/kg |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 

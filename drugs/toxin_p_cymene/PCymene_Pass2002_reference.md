@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).
 
 <div class="pk-model-meta" hidden drug="p-Cymene" model-id="PCymene_Pass2002_reference" status="rejected" stale="false" population="liver microsomes from terpene-treated and control brushtail possums, koalas and rats" measured-compound="cuminyl alcohol" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -53,9 +53,13 @@ Pass GJ, McLean S, Stupans I, Davies NW. Microsomal metabolism and enzyme kineti
 
 ### Reviewer guidance
 
+**no kinetic quantity — no half-life, rate constant, volume or clearance (exposure/outcome paper).**
+
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is p cymene's own; they describe cuminyl alcohol. Extracted — cuminyl alcohol: CLint 128 microl mg protein(-1) min(-1).
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has p-cymene → cuminyl alcohol (metabolite); cuminyl alcohol → cumic acid (metabolite), the second reading none; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 

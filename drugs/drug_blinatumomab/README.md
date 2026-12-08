@@ -22,7 +22,7 @@ Blinatumomab is a bi-specific T-cell engager antibody used to treat relapsed or 
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Hijazi_2018 · CL</text><circle cx="313.3" cy="30.0" r="4" fill="#ef6c00"><title>Hijazi_2018 · CL: 2.25 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Kuchimanchi_2019 · CL</text><circle cx="362.5" cy="46.0" r="4" fill="#ef6c00"><title>Kuchimanchi_2019 · CL: 3.11 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Kuchimanchi_2019 · V</text><circle cx="413.5" cy="30.0" r="4" fill="#ef6c00"><title>Kuchimanchi_2019 · V: 4.35 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Hijazi_2018 · V</text><circle cx="504.6" cy="46.0" r="4" fill="#ef6c00"><title>Hijazi_2018 · V: 7.92 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Clements_2020 · CL</text><circle cx="311.2" cy="30.0" r="4" fill="#78909c"><title>Clements_2020 · CL: 2.22 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Hijazi_2018 · CL</text><circle cx="313.3" cy="46.0" r="4" fill="#ef6c00"><title>Hijazi_2018 · CL: 2.25 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Kuchimanchi_2019 · CL</text><circle cx="362.5" cy="62.0" r="4" fill="#ef6c00"><title>Kuchimanchi_2019 · CL: 3.11 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Kuchimanchi_2019 · V</text><circle cx="413.5" cy="30.0" r="4" fill="#ef6c00"><title>Kuchimanchi_2019 · V: 4.35 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Hijazi_2018 · V</text><circle cx="504.6" cy="46.0" r="4" fill="#ef6c00"><title>Hijazi_2018 · V: 7.92 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Clements_2020 · V1</text><circle cx="461.8" cy="62.0" r="4" fill="#78909c"><title>Clements_2020 · V1: 5.98 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -30,10 +30,11 @@ Blinatumomab is a bi-specific T-cell engager antibody used to treat relapsed or 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Clements_2020_nlmixr2lib](drugs/drug_blinatumomab/Blinatumomab_Clements2020_nlmixr2lib.md) | — | 1-compartment (no model) | 2 | Clements JD et al., Population Pharmacokinetics of Blinatum…, Clinical pharmacokinetics (2020) | [10.1007/s40262-019-00823-8](https://doi.org/10.1007/s40262-019-00823-8) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ 45_kg](drugs/drug_blinatumomab/Blinatumomab_Clements2020_45_kg.md) | — | 1-compartment (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ 45_kg_2](drugs/drug_blinatumomab/Blinatumomab_Clements2020_45_kg_2.md) | — | 1-compartment (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a descriptive PD paper's PK values, not a model…</sub> | [Hijazi_2018_reference](drugs/drug_blinatumomab/Blinatumomab_Hijazi2018_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Hijazi Y et al., Pharmacokinetic and Pharmacodynamic Rel…, Current clinical pharmacolo… (2018) | [10.2174/1574884713666180518102514](https://doi.org/10.2174/1574884713666180518102514) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a descriptive PD paper's PK values, not a model…</sub> | [Kuchimanchi_2019_reference](drugs/drug_blinatumomab/Blinatumomab_Kuchimanchi2019_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Kuchimanchi M et al., Exposure-response analysis of blinatumo…, British journal of clinical… (2019) | [10.1111/bcp.13864](https://doi.org/10.1111/bcp.13864) |
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Clements_2020_45_kg](drugs/drug_blinatumomab/Blinatumomab_Clements2020_45_kg.md) | — | 1-compartment (no model) | 0 | Clements JD et al., Population Pharmacokinetics of Blinatum…, Clinical pharmacokinetics (2020) | [10.1007/s40262-019-00823-8](https://doi.org/10.1007/s40262-019-00823-8) |
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ 45_kg_2](drugs/drug_blinatumomab/Blinatumomab_Clements2020_45_kg_2.md) | — | 1-compartment (no model) | 0 |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -43,6 +44,16 @@ Blinatumomab is a bi-specific T-cell engager antibody used to treat relapsed or 
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Hijazi_2018_kdep](drugs/drug_blinatumomab/pd_Hijazi_2018_kdep.md) | B-cell–specific depletion rate ← blinatumomab · direct Emax (saturable) effect | ▶ model + simulator | Hijazi Y et al., Pharmacokinetic and Pharmacodynamic Rel…, Current clinical pharmacolo… (2018) | [10.2174/1574884713666180518102514](https://doi.org/10.2174/1574884713666180518102514) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Kuchimanchi_2019_CR](drugs/drug_blinatumomab/pd_Kuchimanchi_2019_CR.md) | complete remission ← blinatumomab · categorical (graded) response model | — | Kuchimanchi M et al., Exposure-response analysis of blinatumo…, British journal of clinical… (2019) | [10.1111/bcp.13864](https://doi.org/10.1111/bcp.13864) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Kuchimanchi_2019_OS](drugs/drug_blinatumomab/pd_Kuchimanchi_2019_OS.md) | overall survival ← blinatumomab · time-to-event model | — | Kuchimanchi M et al., Exposure-response analysis of blinatumo…, British journal of clinical… (2019) | [10.1111/bcp.13864](https://doi.org/10.1111/bcp.13864) |
+
+## ADME sites
+
+Tissue mappings from DrugBank molecular actors and paper-derived PGx genes. Compare drugs in [Sites & interactions](sites?drugs=blinatumomab).
+
+| process | tissue | actors (role) | evidence |
+|---|---|---|---|
+| excretion | kidney | <sub>named in DrugBank's ADME text</sub> | DrugBank ADME |
+
+<sub>Actors without a tissue in the table: CD19 (activator), CD19 (antibody), CD19 (regulator), CD3D (activator), CD3D (antibody).</sub>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,13 +67,13 @@ Blinatumomab is a bi-specific T-cell engager antibody used to treat relapsed or 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 01:57 | 0:02 | 2/2/0 | 4/0/0 | 0/0/0 | 3,234/307 | einfracz / qwen3.8-27b | 5 | 1/4 | 4/1 | 0 |
+| 2026-12-08 02:39 | 0:01 | 3/2/0 | 4/0/0 | 0/0/0 | 2,480/31 | einfracz / qwen3.8-27b | 5 | 1/4 | 4/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 8 matched, 8 returned
 - **screened:** 3  ·  **relevant:** 2
-- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
+- **records:** 5  ·  extracted 1  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -70,8 +81,13 @@ Blinatumomab is a bi-specific T-cell engager antibody used to treat relapsed or 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Debir_2026_PAGE | irrelevant | 3 | 0 | The paper describes a mechanistic QSP/PBPK model focused on cytokine dynamics and B-cell depletion, referencing literature PK parameters rather than reporting original quantitative PK parameter values (CL, V, Q) in the text. |
+| popPK | Demin_2017_ACoP_2 | irrelevant | 2 | 0 | The paper describes a QSP model for target prioritization rather than reporting quantitative PK parameter estimates (CL, V, etc.) for blinatumomab, and no numeric PK values are provided in the evidence. |
+| popPK | Demin_2018_PAGE | irrelevant | 2 | 0 | The paper describes a mechanistic Quantitative Systems Pharmacology (QSP) model focused on disease dynamics and cell populations rather than reporting standard quantitative disposition parameters (CL, V, Q, ka) for blinatumomab, and no numeric PK parameter values are provided in the evidence. |
+| popPK | Demin_2019_PAGE | irrelevant | 4 | 2 | The paper describes a QSP model that reproduces clinical PK data but does not report specific quantitative population PK parameter estimates (CL, V, etc.) in the evidence provided. |
 | popPK | Flowers_2023 | irrelevant | 2 | 0 | The paper describes an in vitro mathematical model for trimer formation and dose prediction, not a study reporting quantitative pharmacokinetic disposition parameters (CL, V, half-life) for blinatumomab. |
 | PGx | Flowers_2023 | not_relevant | 0 | 0 | The paper discusses mathematical modeling of T-cell engager mechanisms and dose prediction but does not report any gene variants or pharmacogenomic effects on PK/PD parameters. |
+| popPK | Hosseini_2016_ACoP | irrelevant | 1 | 0 | The paper is a systems pharmacology (QSP) model focused on an experimental anti-CD20/CD3 antibody (CD20-TDB), using blinatumomab only as a reference/comparator for validation, and no quantitative PK parameters (CL, V, etc.) for blinatumomab are reported in the text. |
+| popPK | Jiang_2017_ACoP | irrelevant | 2 | 0 | This is a PBPK modeling study focused on mechanism (target engagement/cytokine release) rather than reporting standard quantitative compartmental PK parameters like CL or V, and no numeric values are present in the provided text. |
 | popPK | Jiang_2020 | relevant | 8 | 2 | The paper describes a PBPK/PD model for blinatumomab PK in humans, but specific numeric parameter values (CL, V, etc.) are not explicitly listed in the provided abstract evidence. |
 | PGx | Jiang_2020 | not_relevant | 0 | 0 | The paper describes a PBPK/PD model for blinatumomab but does not investigate the impact of gene variants or genotypes on PK or PD parameters. |
 | popPK | Kuchimanchi_2019 | relevant | 4 | 4 | The study is an exposure-response analysis (not a primary PK modeling study) but cites specific mean PK parameters (CL 3.11 L/h, V 4.35 L, t1/2 2.10 h) in the introduction. |

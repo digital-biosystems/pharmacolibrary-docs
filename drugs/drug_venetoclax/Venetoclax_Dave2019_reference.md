@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01X&quot;,&quot;href&quot;:&quot;atc/L01X.md&quot;},{&quot;label&quot;:&quot;venetoclax&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/&quot;},{&quot;label&quot;:&quot;Dave_2019 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Venetoclax_Liu2026_reference&quot;,&quot;label&quot;:&quot;Liu_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Liu2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_deng_201915&quot;,&quot;label&quot;:&quot;Zhao_2024_deng_201915&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_deng_201915.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_gong_202316&quot;,&quot;label&quot;:&quot;Zhao_2024_gong_202316&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_gong_202316.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_jones_201611&quot;,&quot;label&quot;:&quot;Zhao_2024_jones_201611&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_jones_201611.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_minocha_201817&quot;,&quot;label&quot;:&quot;Zhao_2024_minocha_201817&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_minocha_201817.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_samineni_2022a18&quot;,&quot;label&quot;:&quot;Zhao_2024_samineni_2022a18&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_samineni_2022a18.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_samineni_2022b19&quot;,&quot;label&quot;:&quot;Zhao_2024_samineni_2022b19&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_samineni_2022b19.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Dave_2019_B_lymphocytes&quot;,&quot;label&quot;:&quot;Dave_2019 \u00b7 B-lymphocytes&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/pd_Dave_2019_B_lymphocytes.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Venetoclax_Liu2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Liu_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Liu2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Liu2026_reference&quot;,&quot;label&quot;:&quot;Liu_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Liu2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Yang2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Yang_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Yang2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zhao_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Dave2019_reference&quot;,&quot;label&quot;:&quot;Dave_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Dave2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_deng_201915&quot;,&quot;label&quot;:&quot;Zhao_2024_deng_201915&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_deng_201915.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_gong_202316&quot;,&quot;label&quot;:&quot;Zhao_2024_gong_202316&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_gong_202316.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_jones_201611&quot;,&quot;label&quot;:&quot;Zhao_2024_jones_201611&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_jones_201611.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_minocha_201817&quot;,&quot;label&quot;:&quot;Zhao_2024_minocha_201817&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_minocha_201817.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_samineni_2022a18&quot;,&quot;label&quot;:&quot;Zhao_2024_samineni_2022a18&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_samineni_2022a18.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Venetoclax_Zhao2024_samineni_2022b19&quot;,&quot;label&quot;:&quot;Zhao_2024_samineni_2022b19&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/Venetoclax_Zhao2024_samineni_2022b19.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Dave_2019_B_lymphocytes&quot;,&quot;label&quot;:&quot;Dave_2019 \u00b7 B-lymphocytes&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_venetoclax/pd_Dave_2019_B_lymphocytes.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # venetoclax — `Venetoclax_Dave2019_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> C2 negative clearance/volume in a covariate scenario or base (implausible — base value or shift is wrong); c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
+> The model does not reproduce the paper's terminal half-life (paper 17, model 25.1); the covariate scenarios were not simulated (+1 more).
 
-<div class="pk-model-meta" hidden drug="venetoclax" model-id="Venetoclax_Dave2019_reference" status="rejected" stale="false" population="healthy subjects" measured-compound="venetoclax" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="venetoclax" model-id="Venetoclax_Dave2019_reference" status="needs_review" stale="false" population="healthy subjects" measured-compound="venetoclax" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Dave N, Gopalakrishnan S, Mensing S, Salem AH. Model-Informed Dosing of Venetoclax in Healthy Subjects: An Exposure-Response Analysis. Clinical and translational science 12(6):625–632 (2019).
@@ -23,34 +23,39 @@ Dave N, Gopalakrishnan S, Mensing S, Salem AH. Model-Informed Dosing of Venetocl
 
 ## Model
 
-**Structure:** 1-compartment; no model was built for this record.  
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 9 extracted, plus 1 covariate effect.  
-**Availability:** No model was generated from this record.
+**Parameters:** 8 extracted, plus 1 covariate effect.  
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_venetoclax/Venetoclax_Dave2019_reference/Venetoclax_Dave2019_reference.svg" alt="Venetoclax_Dave2019_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_venetoclax v2_venetoclax q_venetoclax v3_venetoclax kabs_venetoclax tlag_venetoclax cl_venetoclax t1_2z_venetoclax feedback_exponent_venetoclax v_f_venetoclax"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_venetoclax v2_venetoclax q_venetoclax v3_venetoclax kabs_venetoclax tlag_venetoclax t1_2z_venetoclax feedback_exponent_venetoclax v_f_venetoclax"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
-| CL/F (L/day) | CL/F | 1 | L/day |
-| V2 (L) | V2 | 0.29 | L |
-| Q (L/day) | Q | 1.47 | L/day |
-| V3 (L) | V3 | 0.65 | L |
-| KA (1/day) | kabs | 1.53 | 1/day |
-| ALAG (day) | tlag | 4.91 | day |
-| Rifampin on CL | CL | -0.178 |  |
-| t1/2 (days) | t1/2z | 0.1 | days |
-| feedback_exponent | feedback_exponent | 20.9 |  |
+| CL/F (L/day) | CL/F | 449 | L/day |
+| V2 (L) | V2 | 99 | L |
+| Q (L/day) | Q | 130 | L/day |
+| V3 (L) | V3 | 147 | L |
+| KA (1/day) | kabs | 3.83 | 1/day |
+| ALAG (day) | tlag | 0.04 | day |
+| t1/2 (days) | t1/2z | 37.5 | days |
+| feedback_exponent | feedback_exponent | 0.1 |  |
 | apparent volume of distribution (Vd/F) | V/F | 181.0 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_venetoclax/Venetoclax_Dave2019_reference/Venetoclax_Dave2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
+## Caveats
+
+- Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.087). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.087). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,9 +65,9 @@ Dave N, Gopalakrishnan S, Mensing S, Salem AH. Model-Informed Dosing of Venetocl
 
 ### Reviewer guidance
 
-**C2 negative clearance/volume in a covariate scenario or base (implausible — base value or shift is wrong); c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
+**The model does not reproduce the paper's terminal half-life (paper 17, model 25.1); the covariate scenarios were not simulated (+1 more).**
 
-Extracted — venetoclax: CL/F 1 L/day, V2 0.29 L, Q 1.47 L/day, V3 0.65 L, kabs 1.53 1/day, tlag 4.91 day, CL -0.178, t1/2z 0.1 days, … (+1).
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — venetoclax: CL/F 449 L/day, V2 99 L, Q 130 L/day, V3 147 L, kabs 3.83 1/day, tlag 0.04 day, t1/2z 37.5 days, V/F 181 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has venetoclax, the second reading unknown; it also differs on 20 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -72,15 +77,14 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
-| CL/F (L/day) | `Q27` · CL/F | 1 | L/day | 1.157e-08 | m3/s | l/d | exact (1) | cts12665-tbl-0002:row2:col1, cts12665-tbl-0002:row2:col2, cts12665-tbl-0002:row2:col4 |
-| V2 (L) | `Q64` · V2 | 0.29 | L | 0.00029 | m3 | l | exact (1) | cts12665-tbl-0002:row3:col1, cts12665-tbl-0002:row3:col2, cts12665-tbl-0002:row3:col4, cts12665-tbl-0002:row3:col5 |
-| Q (L/day) | `Q30` · Q | 1.47 | L/day | 1.701e-08 | m3/s | l/d | exact (1) | cts12665-tbl-0002:row4:col1, cts12665-tbl-0002:row4:col2, cts12665-tbl-0002:row4:col3, cts12665-tbl-0002:row4:col4, cts12665-tbl-0002:row4:col5 |
-| V3 (L) | `Q77` · V3 | 0.65 | L | 0.00065 | m3 | l | exact (1) | cts12665-tbl-0002:row5:col1, cts12665-tbl-0002:row5:col2, cts12665-tbl-0002:row5:col4, cts12665-tbl-0002:row5:col5 |
-| KA (1/day) | `Q49` · kabs | 1.53 | 1/day | 1.771e-05 | 1/s | 1/h | exact (1) | cts12665-tbl-0002:row6:col1, cts12665-tbl-0002:row6:col2, cts12665-tbl-0002:row6:col4, cts12665-tbl-0002:row6:col5 |
-| ALAG (day) | `Q83` · tlag | 4.91 | day | 4.242e+05 | s | d | exact (1) | cts12665-tbl-0002:row7:col1, cts12665-tbl-0002:row7:col2, cts12665-tbl-0002:row7:col4, cts12665-tbl-0002:row7:col5 |
-| Rifampin on CL | `Q22` · CL | -0.178 |  |  |  |  | llm_confirmed (0.6) | cts12665-tbl-0002:row8:col1, cts12665-tbl-0002:row8:col2, cts12665-tbl-0002:row8:col3, cts12665-tbl-0002:row8:col4 |
-| t1/2 (days) | `Q57` · t1/2z | 0.1 | days | 8640 | s | d | exact (1) | cts12665-tbl-0002:row10:col1, cts12665-tbl-0002:row10:col2, cts12665-tbl-0002:row10:col4, cts12665-tbl-0002:row10:col5 |
-| feedback_exponent | `Q900` · feedback_exponent | 20.9 |  |  |  |  |  | cts12665-tbl-0002:row11:col1, cts12665-tbl-0002:row11:col2, cts12665-tbl-0002:row11:col4, cts12665-tbl-0002:row11:col5 |
+| CL/F (L/day) | `Q27` · CL/F | 449 | L/day | 5.197e-06 | m3/s | l/d | exact (1) | cts12665-tbl-0002:row2:col1, cts12665-tbl-0002:row2:col2, cts12665-tbl-0002:row2:col4 |
+| V2 (L) | `Q64` · V2 | 99 | L | 0.099 | m3 | l | exact (1) | cts12665-tbl-0002:row3:col1, cts12665-tbl-0002:row3:col2, cts12665-tbl-0002:row3:col4, cts12665-tbl-0002:row3:col5 |
+| Q (L/day) | `Q30` · Q | 130 | L/day | 1.505e-06 | m3/s | l/d | exact (1) | cts12665-tbl-0002:row4:col1, cts12665-tbl-0002:row4:col2, cts12665-tbl-0002:row4:col3, cts12665-tbl-0002:row4:col4, cts12665-tbl-0002:row4:col5 |
+| V3 (L) | `Q77` · V3 | 147 | L | 0.147 | m3 | l | exact (1) | cts12665-tbl-0002:row5:col1, cts12665-tbl-0002:row5:col2, cts12665-tbl-0002:row5:col4, cts12665-tbl-0002:row5:col5 |
+| KA (1/day) | `Q49` · kabs | 3.83 | 1/day | 4.433e-05 | 1/s | 1/d | exact (1) | cts12665-tbl-0002:row6:col1, cts12665-tbl-0002:row6:col2, cts12665-tbl-0002:row6:col4, cts12665-tbl-0002:row6:col5 |
+| ALAG (day) | `Q83` · tlag | 0.04 | day | 3456 | s | d | exact (1) | cts12665-tbl-0002:row7:col1, cts12665-tbl-0002:row7:col2, cts12665-tbl-0002:row7:col4, cts12665-tbl-0002:row7:col5 |
+| t1/2 (days) | `Q57` · t1/2z | 37.5 | days | 3.24e+06 | s | d | half_life_rule (0.95) | cts12665-tbl-0002:row10:col1, cts12665-tbl-0002:row10:col2, cts12665-tbl-0002:row10:col4, cts12665-tbl-0002:row10:col5 |
+| feedback_exponent | `Q900` · feedback_exponent | 0.1 |  |  |  |  |  | cts12665-tbl-0002:row11:col1, cts12665-tbl-0002:row11:col2, cts12665-tbl-0002:row11:col4, cts12665-tbl-0002:row11:col5 |
 | apparent volume of distribution (Vd/F) | `Q76` · V/F | 181.0 | L | 0.181 | m3 | L | review_gapfill (0.7) | Liu_2026:review |
 
 <details class="legend">
@@ -90,13 +94,18 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Departures & gaps
 
+**Deviations:**
+- `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
+- `topology_from_parameters`: topology 1C but the record's peripheral parameters describe 2 compartment(s) — built as 2C
+
 **Interpretation flags:**
 - column 'parameter (units)' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
-- covariate level 'Feedback exponent' → Q900:feedback_exponent = 20.9 (power on Q27)
-- implicit units: 'KA (1/day)' → 1/day (from the paper text: "The parameter line explicitly states the unit: 'KA (1/day) = 1.53'")
+- dropped unlinked row (NIL): 'Rifampin on CL' — extend the ontology if this is a real PK parameter (source ['cts12665-tbl-0002:row8:col1', 'cts12665-tbl-0002:row8:col2', 'cts12665-tbl-0002:row8:col3', 'cts12665-tbl-0002:row8:col4'])
+- covariate level 'Feedback exponent' → Q900:feedback_exponent = 0.1 (power on Q27)
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=venetoclax
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - gap-filled Q76 (V/F) from Liu_2026's review values (primary lacked it)
+- nonmem_v2_central: 'V2 (L)' read as the central volume and 'V3 (L)' as the peripheral one (ADVAN4 numbering, no V1/Vc reported)
 
 **Extraction notes:**
 - unparsed cell cts12665-tbl-0002:row2:col3 = 'Low fat on F1'
@@ -154,10 +163,10 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 8 |  |
+| C0_has_structural_params | pass |  | 7 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C2_base_sign_Q22 | fail |  | -0.178 |  |
+| C2_reference | pass |  |  |  |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['cts12665-tbl-0002:row2:col1', 'cts12665-tbl-0002:row2:col2', 'cts12665-tbl-0002:row2:col4'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['cts12665-tbl-0002:row4:col1', 'cts12665-tbl-0002:row4:col2', 'cts12665-tbl-0002:row4:col3', 'cts12665-tbl-0002:row4:col4', 'cts12665-tbl-0002:row4:col5'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['cts12665-tbl-0002:row6:col1', 'cts12665-tbl-0002:row6:col2', 'cts12665-tbl-0002:row6:col4', 'cts12665-tbl-0002:row6:col5'] |
@@ -166,12 +175,27 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q76 | pass | [length] ** 3 |  | ['Liu_2026:review'] |
 | C5_dimension_Q77 | pass | [length] ** 3 |  | ['cts12665-tbl-0002:row5:col1', 'cts12665-tbl-0002:row5:col2', 'cts12665-tbl-0002:row5:col4', 'cts12665-tbl-0002:row5:col5'] |
 | C5_dimension_Q83 | pass | [time] |  | ['cts12665-tbl-0002:row7:col1', 'cts12665-tbl-0002:row7:col2', 'cts12665-tbl-0002:row7:col4', 'cts12665-tbl-0002:row7:col5'] |
-| C5_unit_missing_Q22 | fail | [length] ** 3 / [time] |  | ['cts12665-tbl-0002:row8:col1', 'cts12665-tbl-0002:row8:col2', 'cts12665-tbl-0002:row8:col3', 'cts12665-tbl-0002:row8:col4'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 0.0417 L/h | ['cts12665-tbl-0002:row2:col1', 'cts12665-tbl-0002:row2:col2', 'cts12665-tbl-0002:row2:col4'] |
-| C9_phys_window_Q64 | fail | volume within physiological range | 0.29 L | ['cts12665-tbl-0002:row3:col1', 'cts12665-tbl-0002:row3:col2', 'cts12665-tbl-0002:row3:col4', 'cts12665-tbl-0002:row3:col5'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 18.7 L/h | ['cts12665-tbl-0002:row2:col1', 'cts12665-tbl-0002:row2:col2', 'cts12665-tbl-0002:row2:col4'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 99 L | ['cts12665-tbl-0002:row3:col1', 'cts12665-tbl-0002:row3:col2', 'cts12665-tbl-0002:row3:col4', 'cts12665-tbl-0002:row3:col5'] |
 | C9_phys_window_Q76 | pass | volume within physiological range | 181 L | ['Liu_2026:review'] |
+
+**Reviewer per-scenario checks:**
+
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable |  | pass | C_central (measured=venetoclax) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | fail | 1C → PK_1C* | PK_2C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | skipped |  | 2.987e-05 |  | the transcribed record carries no number for this value |
+| T1_t_half_beta | reference | fail | 17 | 25.14 | 1.479 | reported 17.0 hours→SI vs simulated h |
+| T1_t_half_beta | reference | fail | 35 | 25.14 | 0.7182 | reported 35.0 hours→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -183,13 +207,74 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_venetoclax/Venetoclax_Dave2019_reference/Venetoclax_Dave2019_reference_modelica.zip" download>Venetoclax_Dave2019_reference_modelica.zip</a> <span class="pk-size">(4.8 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_venetoclax/Venetoclax_Dave2019_reference/Venetoclax_Dave2019_reference_fmi.zip" download>Venetoclax_Dave2019_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_venetoclax/Venetoclax_Dave2019_reference/Venetoclax_Dave2019_reference_matlab.zip" download>Venetoclax_Dave2019_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_venetoclax/Venetoclax_Dave2019_reference/Venetoclax_Dave2019_reference_matlab_simbio.zip" download>Venetoclax_Dave2019_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_venetoclax/Venetoclax_Dave2019_reference/Venetoclax_Dave2019_reference_sbml.zip" download>Venetoclax_Dave2019_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_venetoclax/Venetoclax_Dave2019_reference/Venetoclax_Dave2019_reference_cellml.zip" download>Venetoclax_Dave2019_reference_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_venetoclax/Venetoclax_Dave2019_reference/Venetoclax_Dave2019_reference_nlmixr2.zip" download>Venetoclax_Dave2019_reference_nlmixr2.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+</tbody></table>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-08).</p>
+</div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | compound | `MM` | 0.8685 | kg/mol |
+| input | dosing | `F` | 1 | 1 |
+| input | dosing | `Tlag` | 3456 | s |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 1e-05 | kg |
+| input | model | `Cl` | 5.197e-06 | m3/s |
+| input | model | `VdPerKg` | 0.001414 | m3/kg |
+| input | model | `VdpPerKg` | 0.0021 | m3/kg |
+| input | model | `k12` | 1.505e-06 | m3/s |
+| input | model | `k21` | 1.505e-06 | m3/s |
+| input | model | `ka` | 4.433e-05 | 1/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `central.C` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Dave N, Gopalakrishnan S, Mensing S, Salem AH. Model-Informed Dosing of Venetoclax in Healthy Subjects: An Exposure-Response Analysis. Clinical and translational science 12(6):625–632 (2019). [doi:10.1111/cts.12665](https://doi.org/10.1111/cts.12665)
+
+**This record:** Pharmacolibrary, model `Venetoclax_Dave2019_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_venetoclax/Venetoclax_Dave2019_reference>
+
+```bibtex
+@misc{pharmacolibrary_VenetoclaxDave2019reference,
+  title  = {{Pharmacolibrary model Venetoclax_Dave2019_reference}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_venetoclax/Venetoclax_Dave2019_reference},
+  note   = {Parameters from doi:10.1111/cts.12665},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 10 mg, single dose, first-order absorption (ka 0.16 /h, lag 57.6 min, F 1). Doses in the paper: 10–400 mg.
+
+<dbs-fmusim paramsurl="drugs/drug_venetoclax/Venetoclax_Dave2019_reference/Venetoclax_Dave2019_reference_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_venetoclax/Venetoclax_Dave2019_reference/Venetoclax_Dave2019_reference_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `Venetoclax_Dave2019_reference_params.json` · controls `Venetoclax_Dave2019_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 

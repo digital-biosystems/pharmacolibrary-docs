@@ -33,8 +33,9 @@
 | <span class="pk-rf" hidden data-species="cat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (cat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Heavner_1979_reference](drugs/drug_arketamine/Arketamine_Heavner1979_reference.md) | — | 1-compartment (no model) | 0 | Heavner JE et al., Ketamine kinetics: decerebrate vs. inta…, Canadian journal of physiol… (1979) | [10.1139/y79-134](https://doi.org/10.1139/y79-134) |
 | <span class="pk-rf" hidden data-species="dog" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Kaka_1980_reference](drugs/drug_arketamine/Arketamine_Kaka1980_reference.md) | — | general linear (no model) | 0 | Kaka JS et al., Pharmacokinetics of ketamine and two me…, Journal of pharmacokinetics… (1980) | [10.1007/BF01065193](https://doi.org/10.1007/BF01065193) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Stojanova_2026_reference](drugs/drug_arketamine/Arketamine_Stojanova2026_reference.md) | — | 2-compartment (no model) | 8 | Stojanova J et al., Continuous Subcutaneous Ketamine Infusi…, Pharmacotherapy (2026) | [10.1002/phar.70150](https://doi.org/10.1002/phar.70150) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Weiss_2023_ketamine](drugs/drug_arketamine/Arketamine_Weiss2023_ketamine.md) | — | 1-compartment (no model) | 0 | Weiss M, Is the One-Compartment Model with First…, Pharmaceutical research (2023) | [10.1007/s11095-023-03582-1](https://doi.org/10.1007/s11095-023-03582-1) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [↳ propiverine](drugs/drug_arketamine/Arketamine_Weiss2023_propiverine.md) | — | 1-compartment (no model) | 1 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Weiss_2023_ketamine](drugs/drug_arketamine/Arketamine_Weiss2023_ketamine.md) | — | 1-compartment (no model) | 1 | Weiss M, Is the One-Compartment Model with First…, Pharmaceutical research (2023) | [10.1007/s11095-023-03582-1](https://doi.org/10.1007/s11095-023-03582-1) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ propiverine](drugs/drug_arketamine/Arketamine_Weiss2023_propiverine.md) | — | 1-compartment (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ trospium](drugs/drug_arketamine/Arketamine_Weiss2023_trospium.md) | — | 1-compartment (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Wieber_1975_reference](drugs/drug_arketamine/Arketamine_Wieber1975_reference.md) | — | 1-compartment (no model) | 0 | Wieber J et al., Pharmacokinetics of ketamine in man, Der Anaesthesist (1975) | — |
 
 ## Pharmacodynamics (PD)
@@ -55,13 +56,13 @@
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 09:37 | 5:37 | 1/6/0 | 1/0/0 | 0/0/0 | 339,536/21,458 | einfracz / qwen3.8-27b | 29 | 3/26 | 29/0 | 0 |
+| 2026-10-22 09:37 | 5:37 | 1/7/0 | 1/0/0 | 0/0/0 | 339,536/21,458 | einfracz / qwen3.8-27b | 29 | 3/26 | 29/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1533 matched, 186 returned
 - **screened:** 35  ·  **relevant:** 4
-- **records:** 7  ·  extracted 0  ·  needs review 1  ·  rejected 6  ·  stale 0
+- **records:** 8  ·  extracted 0  ·  needs review 1  ·  rejected 7  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests

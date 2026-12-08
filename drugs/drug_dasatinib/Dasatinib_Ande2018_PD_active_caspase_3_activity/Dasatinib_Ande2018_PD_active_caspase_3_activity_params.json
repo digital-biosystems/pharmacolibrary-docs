@@ -6,13 +6,13 @@
  ],
  "parameters": {
   "E0": 1.0,
-  "exposure_per_s": 1.0,
+  "exposure_per_s": 1e-06,
   "slope": 63200.0
  },
  "reference_peaks": {},
  "reference_points": {
   "0": 1.0,
-  "1.0": 63201.000000000015
+  "1e-06": 1.0632
  },
  "stop_time": 1000.0,
  "subtitle": "active caspase-3 activity against dasatinib and everolimus concentration",
@@ -27,10 +27,10 @@
    "si_unit": "1"
   },
   "exposure": {
-   "display_only": true,
+   "display_only": false,
    "display_unit": "nM",
-   "factor": 1.0,
-   "si_unit": "1"
+   "factor": 1e-06,
+   "si_unit": "mol/m3"
   },
   "response_unit": "",
   "slope": {
@@ -42,9 +42,9 @@
  },
  "x_axis": {
   "display_unit": "nM",
-  "factor": 1.0,
+  "factor": 1e-06,
   "label": "dasatinib and everolimus concentration",
-  "per_s": 1.0,
+  "per_s": 1e-06,
   "variable": "exposure"
  },
  "y_axis": {

@@ -1,0 +1,33 @@
+{
+ "dose_source": "WHO ATC DDD 1000 mg parenteral (J01GB06)",
+ "model_id": "Amikacin_Alabdulkarim2026_nlmixr2lib",
+ "molar_masses": {
+  "C_central": 0.5856024999999999
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "C_central"
+ ],
+ "parameters": {
+  "Cl": 2.1468361111111112e-08,
+  "F": 1.0,
+  "MM": 0.5856024999999999,
+  "VdPerKg": 0.00041913857142857145,
+  "VdpPerKg": 0.00043226,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.001,
+  "k12": 2.958694444444444e-07,
+  "k21": 2.958694444444444e-07,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 660.0000000662028
+ },
+ "reference_peaks": {
+  "C_central": 0.03397335692415408
+ },
+ "stop_time": 4838400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

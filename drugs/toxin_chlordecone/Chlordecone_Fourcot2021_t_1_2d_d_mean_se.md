@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Chlordecone&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/&quot;},{&quot;label&quot;:&quot;Fourcot_2021 \u00b7 t_1_2d_d_mean_se&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chlordecone_Coppens2026_reference&quot;,&quot;label&quot;:&quot;Coppens_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Coppens2026_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlordecone_Emond2022_reference&quot;,&quot;label&quot;:&quot;Emond_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Emond2022_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlordecone_Fourcot2020_model_estimate&quot;,&quot;label&quot;:&quot;Fourcot_2020_model_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Fourcot2020_model_estimate.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlordecone_SaintHilaire2020_reference&quot;,&quot;label&quot;:&quot;Saint-Hilaire_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_SaintHilaire2020_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Nedellec_2016_developmental_cognitive_impairment&quot;,&quot;label&quot;:&quot;Nedellec_2016 \u00b7 developmental cognitive impairment&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/pd_Nedellec_2016_developmental_cognitive_impairment.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chlordecone_Coppens2026_reference&quot;,&quot;label&quot;:&quot;Coppens_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Coppens2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlordecone_Emond2022_reference&quot;,&quot;label&quot;:&quot;Emond_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Emond2022_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlordecone_SaintHilaire2020_reference&quot;,&quot;label&quot;:&quot;Saint-Hilaire_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_SaintHilaire2020_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chlordecone_Fourcot2020_model_estimate&quot;,&quot;label&quot;:&quot;Fourcot_2020_model_estimate&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/Chlordecone_Fourcot2020_model_estimate.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Nedellec_2016_developmental_cognitive_impairment&quot;,&quot;label&quot;:&quot;Nedellec_2016 \u00b7 developmental cognitive impairment&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/toxin_chlordecone/pd_Nedellec_2016_developmental_cognitive_impairment.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span>
 
-> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+> Chlordecone parameters QH, Ct, and Q carry day or mg units that conflict with their required time or mass-volume dimensions.
 
 <div class="pk-model-meta" hidden drug="Chlordecone" model-id="Chlordecone_Fourcot2021_t_1_2d_d_mean_se" status="rejected" stale="false" population="ewes" measured-compound="Chlordecone" parameterization="mechanistic" topology="retention"></div>
 
@@ -56,9 +56,13 @@ Fourcot A, Feidt C, Le Roux Y, Thomé JP, Rychen G, Fournier A. Characterization
 
 ### Reviewer guidance
 
+**Chlordecone parameters QH, Ct, and Q carry day or mg units that conflict with their required time or mass-volume dimensions.**
+
+The record lists the hepatic blood flow QH as 21.1 d and the drug concentration at time t as 21.3 d. Additionally, the intercompartmental clearance Q is specified as 0.1 mg. These day and mass units are dimensionally inconsistent with flow and clearance values, causing the model to be rejected. Extracted — chlordecone: QH 21.1 d, Ct 21.3 d, t1/2z 3.3 times the serum half-life, Q 0.1 mg.
+
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 3.3 times the serum half-life: this record has 3.3, the second reading none; it also differs on 3 more fields. That field does not shape the model.
 
-_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+<sub>reviewed by qwen3.8-27b</sub>
 
 ### All parameter columns
 

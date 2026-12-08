@@ -31,11 +31,15 @@ Zamani P, Tan V, Soto-Calderon H, Beraun M, Brandimarto JA, Trieu L et al. Pharm
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="cmax_nitric_oxide_metabolites_nitrate_nitrite tmax_nitric_oxide_metabolites_nitrate_nitrite t1_2z_nitric_oxide_metabolites_nitrate_nitrite"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Peak nitric oxide metabolites concentrations | Cmax | 259.3 | μmol/L |
 | time to peak | tmax | 3.5 | hours |
 | median half-life | t1/2z | 73.0 | minutes |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_potassium_nitrate/PotassiumNitrate_Zamani2017_reference/PotassiumNitrate_Zamani2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -154,5 +158,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpotassium_nitrate%5D%20PotassiumNitrate_Zamani2017_reference&body=Drug%3A%20potassium_nitrate%0ARecord%3A%20PotassiumNitrate_Zamani2017_reference%0APaper%3A%20Zamani_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_potassium_nitrate/PotassiumNitrate_Zamani2017_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpotassium_nitrate%5D%20PotassiumNitrate_Zamani2017_reference&amp;body=Drug%3A%20potassium_nitrate%0ARecord%3A%20PotassiumNitrate_Zamani2017_reference%0APaper%3A%20Zamani_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_potassium_nitrate%2FPotassiumNitrate_Zamani2017_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-14 17:47 UTC</sub>

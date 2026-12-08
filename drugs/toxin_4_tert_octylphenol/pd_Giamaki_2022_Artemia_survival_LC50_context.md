@@ -20,9 +20,9 @@
 
 **Model:** No model was generated from this record.
 
-> The provided text identifies 4-tert-octylphenol as the driver for Artemia survival in an LC50 context, measured in μg/mL, but does not specify a pharmacodynamic mechanism or effect form. No potency (e.g., LC50 value), rate, or maximal effect parameters are stated in the excerpts.
+> The paper does not provide the model mechanism or parameter values because no full text is available.
 >
-> <sub>Source-based summary by qwen3.8-flash-next from the paper's text; not human-verified</sub>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Giamaki_2022`
 - **model family:** `unknown`
@@ -50,6 +50,7 @@ _No resolved parameters._
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>No model archives available.</p>
 </div></div>
@@ -61,5 +62,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5B4_tert_octylphenol%5D%20pd_Giamaki_2022_Artemia_survival_LC50_context&body=Drug%3A%204_tert_octylphenol%0ARecord%3A%20pd_Giamaki_2022_Artemia_survival_LC50_context%0APaper%3A%20Giamaki_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_4_tert_octylphenol/pd_Giamaki_2022_Artemia_survival_LC50_context%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5B4_tert_octylphenol%5D%20pd_Giamaki_2022_Artemia_survival_LC50_context&amp;body=Drug%3A%204_tert_octylphenol%0ARecord%3A%20pd_Giamaki_2022_Artemia_survival_LC50_context%0APaper%3A%20Giamaki_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_4_tert_octylphenol%2Fpd_Giamaki_2022_Artemia_survival_LC50_context%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [4-Tert-octylphenol](drugs/toxin_4_tert_octylphenol/)</sub>

@@ -14,9 +14,19 @@ Sulindac is a non-steroidal anti-inflammatory drug of the arylalkanoic acid clas
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q963093](https://www.wikidata.org/wiki/Q963093), [Wikipedia](https://en.wikipedia.org/wiki/Sulindac?oldid=1339456381) (CC BY-SA 4.0) and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| sulindac | parent | 356.411 | C20H17FO3S | DrugBank | [1548887](https://pubchem.ncbi.nlm.nih.gov/compound/1548887) | Song_2016_PAGE |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Song_2016_PAGE_reference](drugs/drug_sulindac/Sulindac_Song2016_reference.md) | — | 1-compartment (no model) | 2 | Byungjeong Song et al., Application of different methodologies…, PAGE (2016) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -36,25 +46,24 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 01:21 | 0:27 | 0/0/0 | 0/1/0 | 0/0/0 | 56,746/1,454 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 19:45 | 0:15 | 1/0/0 | 0/1/0 | 0/0/0 | 6,265/1,968 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 13 matched, 13 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 1  ·  **relevant:** 1
+- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Berg_2013.pdf` | Berg AK et al., Population pharmacokinetic model for ca…, Journal of clinical pharmac… (2013) | popPK | 10 | [10.1002/jcph.26](https://doi.org/10.1002/jcph.26) | [23436338](https://pubmed.ncbi.nlm.nih.gov/23436338) | The paper reports a population pharmacokinetic model for sulindac, but no numeric parameter values are present in the provided evidence. |
-| `Sung_2020.pdf` | Sung JW et al., Population Pharmacokinetics of Sulindac…, Pharmaceutical research (2020) | popPK | 10 | [10.1007/s11095-020-2765-6](https://doi.org/10.1007/s11095-020-2765-6) | [31993760](https://pubmed.ncbi.nlm.nih.gov/31993760) | The study is a population PK analysis of sulindac in humans, but the specific numeric parameter values (CL, V, etc.) are not included in the provided evidence. |
+| `Song_2016_PAGE.pdf` | Byungjeong Song et al., Application of different methodologies…, PAGE (2016) | popPK | 10 |  |  | The paper reports quantitative population PK parameters (Vd/F, CL/F) for sulindac in humans directly in the text. |
 
-<sub>queue written 2026-10-07 01:21 UTC</sub>
+<sub>queue written 2026-12-07 19:45 UTC</sub>
 
 ## Screened and excluded
 
@@ -78,5 +87,5 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsulindac%5D&body=Drug%3A%20sulindac%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_sulindac/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsulindac%5D&amp;body=Drug%3A%20sulindac%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sulindac%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 19:45 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pollutants&quot;,&quot;href&quot;:&quot;toxins/POLL.md&quot;},{&quot;label&quot;:&quot;1,3,7,8-Tetrachlorodibenzo-p-dioxin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_1378TetrachlorodibenzoPDioxin_Philips2006_reference&quot;,&quot;label&quot;:&quot;Philips_2006_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_1378_tetrachlorodibenzo_p_dioxin/D_1378TetrachlorodibenzoPDioxin_Philips2006_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_1378TetrachlorodibenzoPDioxin_Michalek1999_reference&quot;,&quot;label&quot;:&quot;Michalek_1999_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_1378_tetrachlorodibenzo_p_dioxin/D_1378TetrachlorodibenzoPDioxin_Michalek1999_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;D_1378TetrachlorodibenzoPDioxin_Michalek1999_reference&quot;,&quot;label&quot;:&quot;Michalek_1999_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_1378_tetrachlorodibenzo_p_dioxin/D_1378TetrachlorodibenzoPDioxin_Michalek1999_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;D_1378TetrachlorodibenzoPDioxin_Philips2006_reference&quot;,&quot;label&quot;:&quot;Philips_2006_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_1378_tetrachlorodibenzo_p_dioxin/D_1378TetrachlorodibenzoPDioxin_Philips2006_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # 1,3,7,8-Tetrachlorodibenzo-p-dioxin
 
@@ -35,7 +35,7 @@ Chronic Oral: 0.000001 ug/kg/day
 
 ## Start here
 
-> **Philips_2006_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> Xenopus laevis embryos and tadpoles. [Run it in the simulator](drugs/toxin_1378_tetrachlorodibenzo_p_dioxin/D_1378TetrachlorodibenzoPDioxin_Philips2006_reference.md?tab=Simulation) · [record](drugs/toxin_1378_tetrachlorodibenzo_p_dioxin/D_1378TetrachlorodibenzoPDioxin_Philips2006_reference.md)
+> **Philips_2006_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> Xenopus laevis embryos and tadpoles. [Run it in the simulator](drugs/toxin_1378_tetrachlorodibenzo_p_dioxin/D_1378TetrachlorodibenzoPDioxin_Philips2006_reference.md?tab=Simulation) · [record](drugs/toxin_1378_tetrachlorodibenzo_p_dioxin/D_1378TetrachlorodibenzoPDioxin_Philips2006_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -43,8 +43,8 @@ Chronic Oral: 0.000001 ug/kg/day
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="other animal" data-age="unknown" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span> | [Philips_2006_reference](drugs/toxin_1378_tetrachlorodibenzo_p_dioxin/D_1378TetrachlorodibenzoPDioxin_Philips2006_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Philips BH et al., Developmental differences in eliminatio…, Marine environmental resear… (2006) | [10.1016/j.marenvres.2006.04.027](https://doi.org/10.1016/j.marenvres.2006.04.027) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q47 — no SI value to build from</sub> | [Michalek_1999_reference](drugs/toxin_1378_tetrachlorodibenzo_p_dioxin/D_1378TetrachlorodibenzoPDioxin_Michalek1999_reference.md) | ▶ model + simulator | retention, 1 pool | 2 | Michalek JE et al., Pharmacokinetics of TCDD in veterans of…, Journal of toxicology and e… (1999) | [10.1080/009841099157584](https://doi.org/10.1080/009841099157584) |
+| <span class="pk-rf" hidden data-species="other animal" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span><br><sub>blocking: cross_check_disputed</sub> | [Philips_2006_reference](drugs/toxin_1378_tetrachlorodibenzo_p_dioxin/D_1378TetrachlorodibenzoPDioxin_Philips2006_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Philips BH et al., Developmental differences in eliminatio…, Marine environmental resear… (2006) | [10.1016/j.marenvres.2006.04.027](https://doi.org/10.1016/j.marenvres.2006.04.027) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -64,7 +64,7 @@ Chronic Oral: 0.000001 ug/kg/day
 
 - **PubMed hits:** 133 matched, 59 returned
 - **screened:** 9  ·  **relevant:** 9
-- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests

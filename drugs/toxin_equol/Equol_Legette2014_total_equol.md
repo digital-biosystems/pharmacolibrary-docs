@@ -35,6 +35,8 @@ Legette LL, Prasain J, King J, Arabshahi A, Barnes S, Weaver CM. Pharmacokinetic
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="kel_equol_glucuronides kabs_equol_glucuronides cmax_equol_glucuronides auct_equol_glucuronides cl_f_equol_glucuronides v1_f_equol_glucuronides"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | HL (h) | kel | 21.9 | h |
@@ -43,6 +45,8 @@ Legette LL, Prasain J, King J, Arabshahi A, Barnes S, Weaver CM. Pharmacokinetic
 | AUC0–24 (nmol/L·*h) | AUCt | 104337 | nmol/L·*h |
 | CL/F (L/h) | CL/F | 0.08 | L/h |
 | V/F (L) | V1/F | 2.32 | L |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_equol/Equol_Legette2014_total_equol/Equol_Legette2014_total_equol_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -153,5 +157,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bequol%5D%20Equol_Legette2014_total_equol&body=Drug%3A%20equol%0ARecord%3A%20Equol_Legette2014_total_equol%0APaper%3A%20Legette_2014%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_equol/Equol_Legette2014_total_equol%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bequol%5D%20Equol_Legette2014_total_equol&amp;body=Drug%3A%20equol%0ARecord%3A%20Equol_Legette2014_total_equol%0APaper%3A%20Legette_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_equol%2FEquol_Legette2014_total_equol%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-10 05:08 UTC</sub>

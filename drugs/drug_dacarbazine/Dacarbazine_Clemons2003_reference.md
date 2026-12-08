@@ -48,7 +48,7 @@ Clemons M, Ranson M, Margison JM, El Teraifi H, Griffiths A, Kelly J et al. Phar
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.533). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.467). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,7 +62,7 @@ Clemons M, Ranson M, Margison JM, El Teraifi H, Griffiths A, Kelly J et al. Phar
 
 A reported unit could not be converted (Q and Q2), so that value has no SI equivalent. Extracted — dacarbazine: AUC 32.3 hr · μg/ml, V1 34.6 l, CLm/F 36.6 l/hr, Q 0.33 hr-1, Q2 0.53 hr-1, t1/2α 0.44 hr, t1/2β 1.9 hr.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has 5-azacytidine, the second reading dacarbazine; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has dacarbazine, the second reading DTIC; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -121,19 +121,20 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.533 (8/15 fields) | 7 |
+| `gpt-oss-120b` | not confirmed | 0.467 (7/15 fields) | 8 |
 
-<details><summary>7 field discrepancies</summary>
+<details><summary>8 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['dacarbazine', '5-azacytidine', 'metabolism']] | [['dacarbazine', 'aic', 'metabolism']] | mismatch |
+| `gpt-oss-120b` | `model.links` | [['dacarbazine', '5-azacytidine', 'metabolism']] | [] | mismatch |
 | `gpt-oss-120b` | `model.parameterization` | apparent | mechanistic | mismatch |
 | `gpt-oss-120b` | `parameters[cl].parameter_id` | Q351 | Q22 | mismatch |
-| `gpt-oss-120b` | `parameters[dose/m2]` |  | 400 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[k12].parameter_id` | Q30 | Q301 | mismatch |
 | `gpt-oss-120b` | `parameters[k21].parameter_id` | Q99 | Q302 | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | 5-azacytidine | dacarbazine | mismatch |
+| `gpt-oss-120b` | `parameters[vc].parameter_id` | Q63 | Q61 | mismatch |
+| `gpt-oss-120b` | `screen.dose_compound` | dacarbazine | DTIC | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | 5-azacytidine | DTIC | mismatch |
 
 </details>
 

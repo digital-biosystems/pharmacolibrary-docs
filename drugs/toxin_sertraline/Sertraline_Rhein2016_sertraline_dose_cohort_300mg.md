@@ -27,6 +27,8 @@ Rhein J, Morawski BM, Hullsiek KH, Nabeta HW, Kiggundu R, Tugume L et al. Effica
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 ## Parameters
+<div class="pk-prov-rows" hidden data-keys="t1_2z_sertraline cl_sertraline v_sertraline kabs_sertraline tlag_sertraline"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | Receiving TB Therapy | t1/2z | 7 | h |
@@ -34,6 +36,8 @@ Rhein J, Morawski BM, Hullsiek KH, Nabeta HW, Kiggundu R, Tugume L et al. Effica
 | V, L | V | 6470.0 | L |
 | Ka (h-1) | kabs | 0.5 | h-1 |
 | Tlag | tlag | 0.3 | h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_sertraline/Sertraline_Rhein2016_sertraline_dose_cohort_300mg/Sertraline_Rhein2016_sertraline_dose_cohort_300mg_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -154,6 +158,7 @@ Rhein J, Morawski BM, Hullsiek KH, Nabeta HW, Kiggundu R, Tugume L et al. Effica
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/toxin_sertraline/Sertraline_Rhein2016_sertraline_dose_cohort_300mg/Sertraline_Rhein2016_sertraline_dose_cohort_300mg_sbml.zip" download>Sertraline_Rhein2016_sertraline_dose_cohort_300mg_sbml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/toxin_sertraline/Sertraline_Rhein2016_sertraline_dose_cohort_300mg/Sertraline_Rhein2016_sertraline_dose_cohort_300mg_cellml.zip" download>Sertraline_Rhein2016_sertraline_dose_cohort_300mg_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>TK_Retention_1.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -205,5 +210,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsertraline%5D%20Sertraline_Rhein2016_sertraline_dose_cohort_300mg&body=Drug%3A%20sertraline%0ARecord%3A%20Sertraline_Rhein2016_sertraline_dose_cohort_300mg%0APaper%3A%20Rhein_2016%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_sertraline/Sertraline_Rhein2016_sertraline_dose_cohort_300mg%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsertraline%5D%20Sertraline_Rhein2016_sertraline_dose_cohort_300mg&amp;body=Drug%3A%20sertraline%0ARecord%3A%20Sertraline_Rhein2016_sertraline_dose_cohort_300mg%0APaper%3A%20Rhein_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_sertraline%2FSertraline_Rhein2016_sertraline_dose_cohort_300mg%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-16 03:23 UTC</sub>

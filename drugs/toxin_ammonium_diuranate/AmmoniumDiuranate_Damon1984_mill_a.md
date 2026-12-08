@@ -32,10 +32,14 @@ Damon EG, Eidson AF, Hahn FF, Griffith WC, Guilmette RA. Comparison of early lun
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
+<div class="pk-prov-rows" hidden data-keys="a1_uranium a2_uranium"></div>
+
 | label | parameter | value | unit |
 |---|---|---|---|
 | A1 (%) | A1 | 86 | % |
 | A2 (%) | A2 | 15 | % |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_ammonium_diuranate/AmmoniumDiuranate_Damon1984_mill_a/AmmoniumDiuranate_Damon1984_mill_a_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -116,5 +120,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bammonium_diuranate%5D%20AmmoniumDiuranate_Damon1984_mill_a&body=Drug%3A%20ammonium_diuranate%0ARecord%3A%20AmmoniumDiuranate_Damon1984_mill_a%0APaper%3A%20Damon_1984%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_ammonium_diuranate/AmmoniumDiuranate_Damon1984_mill_a%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bammonium_diuranate%5D%20AmmoniumDiuranate_Damon1984_mill_a&amp;body=Drug%3A%20ammonium_diuranate%0ARecord%3A%20AmmoniumDiuranate_Damon1984_mill_a%0APaper%3A%20Damon_1984%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_ammonium_diuranate%2FAmmoniumDiuranate_Damon1984_mill_a%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-09 05:00 UTC</sub>
