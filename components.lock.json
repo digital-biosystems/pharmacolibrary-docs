@@ -1,30 +1,22 @@
 {
   "schema": 1,
-  "release": "84aca85553584055",
+  "release": "9245aa305344dc68",
   "release_repository": "https://github.com/digital-biosystems/dbs-components",
-  "release_checkout_commit": "b90a895ced5a1821eab470f4ba27474388bb279a",
-  "release_manifest_sha256": "be4fe9c336e3e28618c01550544a2bb6440849c6ba5b3eda74f56a9fb02ab4ec",
-  "source_commit": "3f6b82c36585bdaae0cb7d7ff158f3256d922367",
-  "source_tree_sha256": "1fa04124bcb2c8d18b7dbe691e14610654cadaee6b65a1c10659d14736a459cf",
-  "base": "assets/vendor/dbs-components/84aca85553584055/",
+  "release_checkout_commit": "fe457fb7b23192999dcd9662a8c8ecb555a9a83e",
+  "release_manifest_sha256": "9b41fdb5435ccb32e65a8b76eb942c79e408ba426cb81296e56489590c1d395a",
+  "source_commit": "56e54f2f014ced2041433c43c82447b30443156b",
+  "source_tree_sha256": "30f7f51b8927d2c9ade245eba23cc4c0cf5a705c8529ded0c2b44edcdffa8a1d",
+  "base": "assets/vendor/dbs-components/9245aa305344dc68/",
   "entrypoints": {
     "dbs-fmusim": [
       "dbs-shared.js",
       "dbs-fmusim.js"
-    ],
-    "dbs-provenance": [
-      "dbs-shared.js",
-      "dbs-provenance.js"
     ]
   },
   "files": {
     "dbs-fmusim.js": {
       "sha256": "5f0f34b6efffaea77037d557dec45a58cace00652ee65d1f3503d79fe5c5dda7",
       "bytes": 44548
-    },
-    "dbs-provenance.js": {
-      "sha256": "f586ae51d1ebc631b3958b36aab631c10e4af750a764b55412e91931488a53c5",
-      "bytes": 23703
     },
     "dbs-shared.js": {
       "sha256": "c20b4eb66febd69a2d7e911483b59a2fca241a2c763e410f65eaaa76d7b6c515",
@@ -35,5 +27,5 @@
       "bytes": 444
     }
   },
-  "release_checkout_dirty": true
+  "release_checkout_dirty": false
 }
